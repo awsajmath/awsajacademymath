@@ -53,7 +53,7 @@ L = dict(
              a="9,000,000", notes="Previous 8,000,000, next 9,000,000. Look at the hundred thousands: 9. Past the midpoint 8,500,000."),
         dict(wide=True, prompt="Round 547,639 to the nearest:",
              svg=ans_table(["nearest 100", "nearest 1,000", "nearest 10,000", "nearest 100,000"]), work="",
-             a="547,600; 548,000; 550,000; 500,000", notes="This is a test question. One number, 4 places. Each time: find the 2 multiples, then look at the next digit down."),
+             a="547,600; 548,000; 550,000; 500,000", notes="This is an assessment question. One number, 4 places. Each time: find the 2 multiples, then look at the next digit down."),
         dict(wide=True, prompt="Circle all the numbers that round to 38,000 (nearest 1,000).", work=choices(["37,500", "38,499", "38,500", "37,499", "38,050"]),
              a="37,500, 38,499 and 38,050", notes="Between 37,500 and 38,499. 37,500 is exactly halfway: it rounds up to 38,000. 38,500 rounds up to 39,000."),
         dict(wide=True, prompt="Round 65,000 to the nearest 10,000. Circle it.", work=mc(["60,000", "70,000", "65,000"]), a="b) 70,000",
@@ -93,7 +93,7 @@ L["guide"] = guide(
     words=["“Which multiples of ___ is it between?”", "“Which is it closer to?”", "“Which column do we look at to round to the nearest ___?”",
            "“It is exactly halfway: which way do we round?”"],
     routine="Read it, mark the 2 multiples and the midpoint, say “closer to ___”, write the value, check with the next digit.",
-    route=["Round 427,241 to the nearest 10,000: 430,000.", "The same number to the nearest 100,000: 400,000.", "Fix Tiny: nearest 1,000 → look at the hundreds.",
+    route=["Round 427,241 to the nearest 10,000: 430,000.", "The same number to the nearest 100,000: 400,000.", "Fix Tiny: nearest 1,000 → look at the hundreds.", "We Do 1, partly worked: 563,180; the multiples and midpoint are found; students round to 560,000.",
            "The nearest 1,000,000 (new).", "One number to 4 places in a table.", "Halfway rounds up; which numbers round to ___?"],
     ido_watch=["<b>Looks at the thousands to round to 1,000:</b> “Look at the NEXT digit down.”", "<b>Writes 420,000 for 10,000:</b> “Is it past the midpoint?”"],
     talk="Partner A names the 2 multiples. Partner B finds the midpoint and says which one is closer. Both say the stem.",
@@ -137,7 +137,7 @@ attach(L, {
     "wedo": [
         N("In this problem we round to a million.", "Look at the hundred thousands: 9. Past 8,500,000: 9,000,000.", ["Multiples: 8,000,000 and 9,000,000.", "Next digit: 9.", "Write 9,000,000."],
           "Frame: “8,982,604 is closer to 9,000,000.”", "Line from 8 to 9 million.", "Writing 8,000,000. Response: “Is it past the midpoint?”", tools=[NL(8000000, 9000000, 100000)]),
-        N("In this problem we round one number 4 ways. This is a test question.", "Each place has its own 2 multiples: 547,600; 548,000; 550,000; 500,000.",
+        N("In this problem we round one number 4 ways. This is an assessment question.", "Each place has its own 2 multiples: 547,600; 548,000; 550,000; 500,000.",
           ["Hundred: look at the tens (3): 547,600.", "Thousand: hundreds (6): 548,000.", "Ten thousand: thousands (7): 550,000.", "Hundred thousand: TTh (4): 500,000."],
           "Frame: “___ rounded to the nearest ___ is ___.”", "Place value chart; circle the next digit each time.", "Writing 540,000 for ten thousand. Response: “Look at the thousands: 7.”",
           tools=[{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "547639"}]),
@@ -334,3 +334,36 @@ _sst(L, {
         ({"k": "pvchart", "digits": "4,712,300", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "numberline", "from": 4000000, "to": 5000000, "step": 100000, "labels": "all", "marks": [4500000, 4712300]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the 2 multiples and the midpoint are found; students round
+_line = {"k": "numberline", "from": 560000, "to": 570000, "step": 1000, "labels": "all", "marks": [565000, 563180]}
+add_problem(L, "wedo", dict(wide=True, prompt="Round 563,180 to the nearest 10,000.", svg=nl(560000, 570000, 10, labels={0, 5, 10}, arrows=(563180,)),
+                            work=fr("Multiples: 560,000 and 570,000. Midpoint: 565,000.") + fr(RND("10,000")), a="560,000",
+                            notes="Partly worked: the 2 multiples and the midpoint are found. Students decide which multiple is closer and write it."),
+            dict(intro="In this problem we finish the last step.", point="563,180 is between 560,000 and 570,000. It is before the midpoint 565,000, so it is closer to 560,000.",
+                 steps=["Read the done part: multiples 560,000 and 570,000, midpoint 565,000.", "Is 563,180 before or past the midpoint? Before.", "Students write 560,000."],
+                 say="“The multiples and the midpoint are found. Is the arrow before or past 565,000? Which multiple is closer?”", student="“563,180 rounded to the nearest 10,000 is 560,000.”",
+                 ell="Frame: “___ is closer to ___.”", tier2="Point to the midpoint on the line. Move a finger from the arrow to each end.",
+                 watch="Writing 570,000 or 563,000. Response: “Is it past the midpoint? Is 563,000 a multiple of 10,000?”",
+                 stuck="Reteach the prerequisite: before or past the midpoint. On a 0 to 10 line, is 3 before or past 5? It is closer to 0.", tools=[NL(560000, 570000, 1000)]),
+            _R(563180, 560000, 570000, "560,000", "10,000"),
+            best=[_line, {"k": "pvchart", "digits": "563,180", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}],
+            tools=({"k": "pvchart", "digits": "563,180", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, _line), at=0)
+# decision 7: the first 3 You Do problems are already ★ "Round to the nearest ___" (46,372; 273,815; 3,250,000)
+_M = "Reteach the prerequisite: the 2 multiples either side. On a 200,000 to 300,000 line, find the multiples of 10,000 next to 237,000."
+_P = "Reteach the prerequisite: before or past the midpoint. On a 0 to 10 line, 3 is before 5 and 7 is past 5."
+_N = "Reteach the prerequisite: the next digit down. Underline the rounding place in a chart, then circle the digit to its right."
+_H = "Reteach the prerequisite: halfway rounds up. On a 60 to 70 line, 65 is halfway: it rounds up to 70."
+fill_teacher(L, {
+    "prereq": [("“Which multiples of 100? Is it past 3,450?”", _P), ("“Count in 10,000s.”", None), ("“Half of 10 thousand?”", "Reteach the prerequisite: half of 10 is 5. Show 10 counters in 2 equal groups.")],
+    "ido": [(None, _M), ("“Which multiples of 100,000? Where is the midpoint now?”", _M), ("“To round to the nearest 1,000, which digit do we look at?”", _N)],
+    "wedo": [(None, None), ("“Is it past the midpoint 8,500,000?”", _P), ("“Each time, find the 2 multiples. Look at the next digit down.”", _N),
+             ("“Which numbers are closer to 38,000? Halfway rounds up.”", _H), ("“65,000 is exactly halfway. Up or down?”", _H)],
+    "youdo": [(None, _P), (None, _P), (None, _M), (None, _N), (None, _M), (None, _H), (None, _H), (None, _H)],
+    "exit": [("“Read it yourself. Look at the next digit each time.”", _N), ("“Read it yourself. Is it past the midpoint?”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Round to the nearest ___" problems

@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Dealing unequally or jumping to the answer without dealing. Remainders.",
     strands=["addition (fluency)", "counting (last month)", "fractions (last month)", "subtraction (last term)"],
     checks=["3 plates with 3 each: equal.", "12 in groups of 3: 4 groups.", "1 ten is 10 ones."],
-    gate="if “share equally” is not secure, stay here. Run the TA pre-teach: share 12 cubes into 3 groups, one at a time, saying the stem.",
+    gate="if “share equally” is not secure, stay here. Run the instructional assistant pre-teach: share 12 cubes into 3 groups, one at a time, saying the stem.",
     vocab=[("share", "give the same number to each group"), ("equal groups", "the same number in each group"), ("in each group", "how many 1 group has")],
     words=["“How many altogether? How many groups?”", "“One for you, one for you, one for you …”", "“How many in each group?”",
            "“15 ÷ 3 = 5: 15 shared into 3 groups is 5 in each.”"],
@@ -122,7 +122,7 @@ attach(L, {
     "prereq": [
         N("In this problem we check if the groups are equal.", "Equal groups have the same number in each: 3, 3, 3.", ["Count each plate: 3, 3, 3.", "They are the same.", "Circle yes."],
           "Frame: “The groups are equal.”", "Count real counters on plates.", "Circling no. Response: “Count each plate. Are they the same?”", tools=[EG(3, 3)],
-          stuck="Gate: if equal groups are not secure, run the TA pre-teach first."),
+          stuck="Gate: if equal groups are not secure, run the instructional assistant pre-teach first."),
         N("In this problem we find how many groups of 3.", "Grouping: 12 in groups of 3 makes 4 groups.", ["Count the plates.", "Each has 3.", "Write 4."],
           "Frame: “There are 4 groups of 3.”", "Make groups of 3 with real counters.", "Writing 3. Response: “How many plates?”", tools=[EG(4, 3)]),
         N("In this problem we count the ones in 1 ten.", "A ten rod is 10 ones.", ["Count the cubes in the rod.", "Write 10."],

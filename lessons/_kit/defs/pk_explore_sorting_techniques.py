@@ -16,6 +16,16 @@ def hoops_btns(a, b, s=58, w=340, h=150):
     return side(hoop([(B + k, c) for k, c in a], w=w, h=h, s=s), hoop([(B + k, c) for k, c in b], w=w, h=h, s=s), gap=36)
 
 
+def kid(hat=False, s=90):
+    """a child (head and shoulders); hat = a party hat on the head (picture fixes, Dec: the hat is worn, not floating)."""
+    from defs._w07_k import _place
+    c = one("child", s)
+    if not hat:
+        return svg._svg(s + 8, s + 8 + s * 0.42, _place(c, 0, s * 0.42))
+    h = one("hat", s * 0.5)
+    return svg._svg(s + 8, s + 8 + s * 0.42, _place(c, 0, s * 0.42) + _place(h, (s + 8) / 2 - (s * 0.5 + 8) / 2, s * 0.02))
+
+
 MIX = [("round4", RED), ("square2", GRN), ("heart2", RED), ("round2", PUR), ("star2", YEL), ("round4", BLU), ("square4", RED), ("round2", YEL)]
 
 L = dict(
@@ -62,7 +72,7 @@ L = dict(
         dict(prompt="Sort the animals. Find another way.", svg=mixed(["bird", "cow", "bee", "dog", "duck", "cat"], w=520, h=240, s=82, seed=3),
              a="for example: can fly (bird, bee, duck) and cannot fly; or 4 legs and not 4 legs",
              notes="ASK: 'How can we sort the animals?' Try 'can fly and cannot fly'. Then ASK: 'Is there another way?' Children explain their way to a partner."),
-        dict(prompt="Line up if you are wearing a hat.", svg=side(*[one("child", 90) for _ in range(3)], one("hat", 70), gap=24),
+        dict(prompt="Line up if you are wearing a hat.", svg=side(kid(True), kid(), kid(True), kid(), gap=34),
              a="children sort themselves into 2 groups",
              notes="Children sort themselves: 'Stand here if you have a hat. Stand there if you do not.' Then sort another way: 'long hair and short hair'. "
                    "SAY: 'You can be in a group for one rule and a different group for another rule.'"),
@@ -74,8 +84,8 @@ L = dict(
              a="the 3 round buttons"),
         dict(stars=2, prompt="Circle all the buttons with 2 holes.", svg=_w(btngrid([("round2", RED, 1), ("round4", RED, 1), ("square2", BLU, 1), ("square4", BLU, 1), ("round2", YEL, 1)], s=100)),
              a="the 3 buttons with 2 holes"),
-        dict(stars=3, prompt="Draw 1 more button in each hoop.", svg=_w(stack(hoop([(B + "round4", RED), (B + "round2", RED)], w=320, h=150, s=80), hoop([(B + "round4", BLU), (B + "round2", YEL)], w=320, h=150, s=80), gap=24)),
-             a="a red button in the red hoop; a button that is not red in the other hoop"),
+        dict(stars=3, prompt="Red buttons. Blue buttons. Draw 1 more button in each hoop.", svg=_w(stack(hoop([(B + "round4", RED), (B + "round2", RED)], w=320, h=150, s=80), hoop([(B + "round4", BLU), (B + "round2", BLU)], w=320, h=150, s=80), gap=24)),
+             a="a red button in the red hoop; a blue button in the blue hoop"),
     ],
     exit=[
         dict(wide=True, prompt="Sort the buttons. Say: “I sorted by ___.”", svg=frame(btns([("round4", RED, 1.25), ("square2", BLU, 0.7), ("round2", RED, 0.7), ("round4", YEL, 1.25), ("square4", RED, 1.25), ("round2", BLU, 0.7)], s=74, gap=26), pad=14), work="",
@@ -159,9 +169,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Find all the buttons with 2 holes.", steps=["Look at the holes.", "2 holes? Circle it.", "4 holes? Leave it."],
         tools=[{"k": "objects", "label": "Buttons", "items": [{"kind": "ball", "n": 2, "color": "red"}, {"kind": "ball", "n": 2, "color": "blue"}, {"kind": "ball", "n": 1, "color": "yellow"}]}], point="★★ Sort by holes: count the holes on each button.", ell="Frame: “These have 2 holes.”", tier2="Touch each hole and count to 2.",
         tell="“Look at the holes, not the shape.”", watch="Circling all the round ones. Response: “The rule is holes. How many holes?”"),
-    _gd(intro="These hoops are sorted. Draw 1 more button in each.", steps=["Look at the first hoop: red.", "Draw a red button there.", "Look at the other hoop: not red.", "Draw a button that is not red."],
-        tools=[{"k": "objects", "label": "Buttons", "items": [{"kind": "ball", "n": 2, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}, {"kind": "ball", "n": 1, "color": "yellow"}]}], point="★★★ Find what is the same in each hoop, then add one that fits.", ell="Frame: “These are red. These are not red.”", tier2="Give crayons: red and blue only.",
-        tell="“What is the same in each hoop?”", watch="Drawing a red button in the second hoop. Response: “What is the same in this hoop? Not red. Is yours red?”",
+    _gd(intro="These hoops are sorted. Draw 1 more button in each.", steps=["Look at the first hoop: red.", "Draw a red button there.", "Look at the other hoop: blue.", "Draw a blue button there."],
+        tools=[{"k": "objects", "label": "Buttons", "items": [{"kind": "ball", "n": 2, "color": "red"}, {"kind": "ball", "n": 2, "color": "blue"}]}], point="★★★ Find what is the same in each hoop, then add one that fits.", ell="Frame: “These are red. These are blue.”", tier2="Give crayons: red and blue only.",
+        tell="“What is the same in each hoop?”", watch="Drawing a red button in the second hoop. Response: “What is the same in this hoop? Blue. Is yours blue?”",
         reveals="Finds the rule from the groups. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -236,8 +246,8 @@ _sup26(L, {
            "“Round like a circle: these go together.”", [{"k": "shapes2d", "shapes": ["circle", "square"]}]),
         _S(["Give out real buttons with 2 and 4 holes.", "Touch each hole and count: 1, 2."], ["Count the holes on each button.", "Circle each one with 2."],
            "“Count the holes: 2 holes go together.”", [_B(("red", 2, 1), ("blue", 2, 1), ("yellow", 1, 1))]),
-        _S(["Put 2 red buttons in one hoop and a blue and a yellow in the other.", "Pick 1 more for each hoop: a red one, a not red one."], ["Say what is the same in each hoop: red, not red.", "Draw a red button and a blue button."],
-           "“This hoop is red, so a red button fits. The other is not red.”", [_B(("red", 2, 1), ("blue", 1, 1), ("yellow", 1, 1))]),
+        _S(["Put 2 red buttons in one hoop and 2 blue buttons in the other.", "Pick 1 more for each hoop: a red one, a blue one."], ["Say what is the same in each hoop: red, blue.", "Draw a red button and a blue button."],
+           "“This hoop is red, so a red button fits. The other hoop is blue.”", [_B(("red", 2, 1), ("blue", 2, 1))]),
     ],
     "exit": [
         _S(["Give the child the 6 real buttons and 2 hoops.", "Sort them one way. Tip out and sort another way."], ["Point to a hoop and say what is the same.", "Say: “I sorted by ___.”"],
@@ -324,13 +334,13 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='say', prompt='How have the buttons been sorted?', frame='It is ___.', correct_when='Says it (or points while the adult says it): by color: red and not red', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 3, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'green'}, {'kind': 'ball', 'n': 1, 'color': 'purple'}, {'kind': 'ball', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}]}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to by size: big and small', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 2, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'ball', 'n': 1, 'color': 'purple', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'yellow', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'green', 'size': 'small'}]}),
+        dict(mode='say', prompt='How are the buttons sorted now?', frame='I sorted by ___.', correct_when='Says it (or points while the adult says it): by size: big and small', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 2, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'ball', 'n': 1, 'color': 'purple', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'yellow', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'green', 'size': 'small'}]}),
     ],
     "wedo": [
         dict(mode='say', prompt='How have the buttons been sorted?', frame='It is ___.', correct_when='Says it (or points while the adult says it): by holes: 2 holes and 4 holes', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 1, 'color': 'purple', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'yellow', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'green', 'size': 'small'}, {'kind': 'ball', 'n': 2, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}]}),
         dict(mode='say', prompt='How have the buttons been sorted?', frame='It is ___.', correct_when='Says it (or points while the adult says it): by shape: round and not round', tool={'k': 'shapes2d', 'shapes': ['circle', 'square'], 'show': ['sides']}),
         dict(mode='say', prompt='Sort them, then tell me your rule.', frame='I sorted by ___.', correct_when='Sorts by one rule and names it: for example: can fly (bird, bee, duck) and cannot fly; or 4 legs and not 4 legs', tool={'k': 'datatable', 'cols': ['can fly', 'cannot fly'], 'rows': ['animals'], 'data': [['?', '?']], 'answers': [3, 3], 'title': 'Sort the animals'}),
-        dict(mode='build', prompt='Line up if you are wearing a hat.', correct_when='Builds it: children sort themselves into 2 groups', tool={'k': 'objects', 'label': 'Children', 'items': [{'kind': 'teddy', 'n': 3, 'color': 'brown'}]}),
+        dict(mode='point', prompt='Point to the children wearing a hat.', choices=[1, 2, 3, 4], at=[1, 3], answers=[1, 3], correct_when='Points to the 2 children with a hat (1st and 3rd); then the class lines up: hat and no hat'),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to all the big buttons.', correct_when='Points to the 3 big buttons', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'green', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red'}]}),
@@ -342,3 +352,47 @@ set_nopencil(L, {
         dict(mode='say', prompt='Sort them, then tell me your rule.', frame='I sorted by ___.', correct_when='Sorts by one rule and names it: any one way (color, size, shape or holes); then another way', tool={'k': 'objects', 'label': 'Buttons', 'items': [{'kind': 'ball', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue', 'size': 'small'}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_SAME = "Reteach the prerequisite: same and different: hold up 2 buttons. “Same color? Same size? Same shape?” Then find one more that is the same."
+_ONE = "Reteach the prerequisite: sort by one rule: put out red and blue cubes. “Red ones here.” Children put every red cube in the red pot."
+_RED4 = ["red button", "red button", "green button", "blue button", "yellow button"]
+# a partly worked We Do 1 (the I Do 1 type): the buttons are sorted into red and not red, but 1 red button is still out; children put it in and say the rule
+add_problem(L, "wedo", dict(prompt="Where does the last button go?",
+                            svg=side(hoops_btns([("round4", RED), ("square2", RED)], [("round2", BLU), ("star2", YEL), ("square4", GRN)], w=300), btns([("heart2", RED, 1)], s=80), gap=30),
+                            a="in the red hoop. “I sorted by color: red and not red.”",
+                            notes="Partly worked: the buttons are sorted, red and not red. One red button is still out. Children put it in the red hoop and say: “I sorted by color.”"),
+            dict(intro="In this problem we finish the last step.", point="The buttons are sorted by color: red and not red. The last button is red, so it goes with the red buttons.",
+                 steps=["Point to the first hoop: all red.", "Point to the other hoop: not red.", "Children put the last button: red, so the red hoop.", "Say: “I sorted by color.”"],
+                 say="“What is the same in this hoop? Where does the last button go?”", student="“I sorted by color: red and not red.”",
+                 ell="Frame: “It is red. It goes here.”", tier2="Sort real buttons into 2 real hoops.",
+                 watch="Putting it with the hearts or by shape. Response: “Look at this hoop. What is the same? Red. Is the last button red?”", stuck=_ONE,
+                 tools=[_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1), ("green", 1, 1))]),
+            _S(["Put 2 hoops on the floor: red buttons and not red buttons.", "Give a child the last button: red. Which hoop?"], ["Point to each button in a hoop: red, red.", "Draw a line from the last button to the red hoop."],
+               "“Red goes with red. I sorted by color.”", [_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1), ("green", 1, 1))]),
+            best=[_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1), ("green", 1, 1)), V(["red"], _RED4 + ["red button"])],
+            tools=(_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1), ("green", 1, 1)), V(["red"], _RED4 + ["red button"])),
+            nopencil=dict(mode='point', prompt='Point to where the last button goes.', choices=['left', 'right'], answer='left', at='left',
+                          correct_when='Points to the red hoop (on the left): sorted by color', tool=_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1), ("green", 1, 1))), at=0)
+# 3 ★ of one type in a row (circle all the ___ buttons: sort by one rule): big, round, and a new red; "2 holes" (★★) follows
+_RB = [("round4", RED, 1), ("square2", BLU, 1), ("heart2", RED, 1), ("round2", YEL, 1), ("star2", RED, 1)]
+add_problem(L, "youdo", dict(stars=1, prompt="Circle all the red buttons.", svg=_w(btngrid(_RB)), a="the 3 red buttons"),
+            dict(intro="In this problem we find all the red buttons.", steps=["Look at each button.", "Is it red?", "Circle all 3 red buttons."],
+                 point="★ Sort by color: all the red buttons go together.", tell="“Look at the color.”", ell="Frame: “This button is red.”",
+                 tier2="Sort real buttons: red in a red pot.", watch="Circling the yellow button. Response: “Is it red? Find red.”", stuck=_ONE,
+                 tools=[_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1))]),
+            _S(["Put out 5 real buttons: 3 red, a blue, a yellow.", "Put each red one in a red pot."], ["Point to each button and say its color.", "Circle each red one."],
+               "“Red, red, red: they go together.”", [_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1))]),
+            best=[_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1)), V(["red"], ["red button", "red button", "red button", "blue button", "yellow button"])],
+            tools=(_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1)), V(["red"], ["red button", "red button", "red button", "blue button", "yellow button"])),
+            nopencil=dict(mode='point', prompt='Point to all the red buttons.', correct_when='Points to the 3 red buttons', tool=_B(("red", 3, 1), ("blue", 1, 1), ("yellow", 1, 1))), at=2)
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _SAME)],
+    "ido": [(None, _ONE), (None, "Reteach the prerequisite: big and small: hold a big ball and a small ball. “Which is big?” Then sort 4 real buttons: big, small.")],
+    "wedo": [(None, None), (None, _SAME), (None, _SAME), (None, _ONE), (None, _ONE)],
+    "youdo": [(None, "Reteach the prerequisite: big and small: put a big and a small button side by side. “Which is big?”"), (None, _SAME), (None, None), (None, _SAME), (None, _ONE)],
+    "exit": [("“Sort the buttons. How did you sort?”", _ONE)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle all the ___ buttons" problems

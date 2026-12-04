@@ -30,7 +30,7 @@ L = dict(
              high=dict(q=f'Circle the heavier one.{V(_w(side(one("brick", 90), one("feather", 90), gap=50)))}', a="the brick", slide="Circle the heavier one.")),
     ],
     prereq=[
-        dict(q=f'Is it full or empty?{V(side(container("cup", 1, 130), container("cup", 0, 130), gap=70))}', a="the first cup is full; the second is empty", slide="Is it full or empty?"),
+        dict(q=f'Which cup is full? Which cup is empty?{V(side(container("cup", 1, 130), container("cup", 0, 130), gap=70))}', a="the first cup is full; the second is empty", slide="Which cup is full? Which cup is empty?"),
         dict(q=f'Show me the bigger box.{V(side(BX(60, 55), BX(140, 130), gap=60, valign="bottom"))}', a="the big box (right)", slide="Show me the bigger box."),
     ],
     intro=dict(
@@ -54,8 +54,8 @@ L = dict(
         dict(prompt="Which holds more: the bucket or the cup?", svg=cups(160, 80, kinds=("bucket", "cup")),
              a="the bucket holds more",
              notes="Fill a cup with sand and tip it into the bucket. Do it again and again. SAY: 'The bucket holds more. The cup holds less.'"),
-        dict(prompt="Full or empty?", svg=side(container("bottle", 1, 140), container("bottle", 0.5, 140), container("bottle", 0, 140), gap=40),
-             a="full, half full, empty",
+        dict(prompt="Which bottle is full? Which is empty?", svg=side(container("bottle", 1, 150), container("bottle", 0, 150), gap=90),
+             a="the first bottle is full; the second is empty",
              notes="Fill one bottle to the top: 'full'. Pour some out: 'not full'. Tip it all out: 'empty'. Children show full (hand at the top) and empty (hand at the bottom)."),
         dict(prompt="Which holds more? Pour to find out.", svg=side(container("bottle", 0, 160), container("cup", 0, 110), gap=60, valign="bottom"),
              a="test it: fill one and pour into the other",
@@ -66,7 +66,7 @@ L = dict(
              a="the bucket (right)"),
         dict(stars=1, prompt="Circle the full cup.", svg=_w(side(container("cup", 0, 120), container("cup", 1, 120), container("cup", 0.4, 120), gap=40)),
              a="the middle cup"),
-        dict(stars=2, prompt="Match each toy to a box it fits in. Draw a line.", svg=match([one("teddy", 120), one("ball", 50)], [BX(50, 45), BX(130, 120)], gap=50),
+        dict(stars=2, prompt="Match the big teddy and the small ball to a box each fits in. Draw a line.", svg=match([one("teddy", 130), one("ball", 44)], [BX(56, 50), BX(150, 140)], gap=50),
              a="the big teddy to the big box; the small ball to the small box"),
         dict(stars=3, prompt="Draw something that fits in the box.", svg=_w(BX(220, 160, "#fff6e0")),
              a="any object small enough, drawn inside the box"),
@@ -138,8 +138,8 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "jug", "scale": False, "jugs": [0.3, 1]}], point="The bucket holds more: many cups of sand go in before it is full.", say="“Which holds the most? How do you know?”", student="“The bucket holds more.”",
         ell="Count the cups out loud together.", tier2="Use the sand tray.", watch="Saying the cup holds more (it was full first). Response: “It was full first because it holds less. Pour the cup in. Is the bucket full?”"),
     _gd(intro="Look at the bottles. Full or empty?", steps=["Point to the full bottle.", "Point to the empty bottle.", "Say each word."],
-        tools=[{"k": "jug", "scale": False, "jugs": [1, 0.5, 0]}], point="Full: no more can go in. Empty: nothing inside. Half full is in between.", say="“Is it full or empty? How do you know?”", student="“It is full.” “It is empty.”",
-        ell="Gesture: hand at the top, hand at the bottom.", tier2="Fill and empty a real bottle.", watch="Calling the middle bottle full. Response: “Can more go in? Yes. So it is not full.”"),
+        tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}], point="Full: no more can go in. Empty: nothing inside.", say="“Is it full or empty? How do you know?”", student="“It is full.” “It is empty.”",
+        ell="Gesture: hand at the top, hand at the bottom.", tier2="Fill and empty a real bottle.", watch="Calling the empty bottle full. Response: “Is there water inside? No. So it is empty.”"),
     _gd(intro="Look at the tall bottle and the wide cup.", steps=["Guess which holds more.", "Fill one.", "Pour it into the other.", "Say what you find."],
         tools=[{"k": "jug", "scale": False, "jugs": [0, 0]}], point="Tall does not always hold more. A wide one can hold more. Pour to find out.", say="“How can you find out? Why can we not just look?”", student="“I poured it. The ___ holds more.”",
         ell="Frame: “I think ___. I found ___.”", tier2="Do the pour with a partner.", watch="Choosing the tall one without testing. Response: “Tall is one way to be big. Wide is another. Let's pour and see.”"),
@@ -332,7 +332,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the set with more.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the set on the left (4 apples)', tool={'k': 'matchline', 'a': 4, 'b': 2, 'kind_a': 'apple', 'kind_b': 'apple'}),
     ],
     "prereq": [
-        dict(mode='point', prompt='Point to show your answer.', choices=['full', 'empty'], answer='full', at='left', correct_when='Points to the first cup is full; the second is empty', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0]}),
+        dict(mode='point', prompt='Point to the full cup.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first cup (full); the second is empty', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0]}),
         dict(mode='build', prompt='Show me the bigger box.', correct_when='Builds it: the big box (right)', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'size': 'small'}, {'kind': 'cube', 'n': 1}]}),
     ],
     "ido": [
@@ -342,7 +342,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the bottle that holds more.', correct_when='Points to the big bottle holds more', tool={'k': 'jug', 'scale': False, 'jugs': [0.4, 1]}),
         dict(mode='point', prompt='Point to the one that holds more: the bucket or the cup.', correct_when='Points to the bucket holds more', tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 1]}),
-        dict(mode='hold_up', card='word', prompt='Show the full card or the empty card.', choices=['full', 'empty'], answer='full', correct_when='Shows full: full, half full, empty', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.5, 0]}),
+        dict(mode='point', prompt='Point to the full bottle.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first bottle (full); the second is empty', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0]}),
         dict(mode='point', prompt='Point to the one that holds more.', correct_when='Points to test it: fill one and pour into the other', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0]}),
     ],
     "youdo": [

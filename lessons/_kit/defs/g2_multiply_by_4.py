@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Drilling the whole 4 times-table for recall (that is a later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, money, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Double 6.</li><li>Count groups of 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 4s is not reliable, run the TA pre-teach first (count in 4s; 5 rows of 4; 3 rows of 4).</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 4s is not reliable, run the instructional assistant pre-teach first (count in 4s; 5 rows of 4; 3 rows of 4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>double</b> = 2 times as many</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups? How many in each group?”</li><li>“Write the repeated addition, then the × fact.”</li><li>“Double it, then double again. What do you get?”</li></ul>
 <h4>Routine</h4><p>Count it in 4s, say the stem, write the × fact, check by doubling twice. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -124,7 +124,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as students say it together. Frame: “After 12 comes ___.”",
         tier2="Count along a number line in 4s, or whisper 1, 2, 3 and say the 4s loudly.",
         watch="Uneven steps such as 14. Response: “Start at 12. Count on 4 more on your fingers: 13, 14, 15, 16.”",
-        stuck="Gate: if counting in 4s is not reliable, run the TA pre-teach first."),
+        stuck="Gate: if counting in 4s is not reliable, run the instructional assistant pre-teach first."),
     _gd(point="Double a number.", say="“Double 6? 6 and 6 more.”",
         ell="Pre-teach “double” with two hands showing the same number. Frame: “Double 6 is ___.”",
         tier2="Build 6 and 6 more on two ten frames and count the total.",

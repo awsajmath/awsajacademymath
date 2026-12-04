@@ -91,7 +91,7 @@ L["guide"] = guide(
     avoid="“Add a zero” as a trick (say “× 3 tens, so the answer is tens”); skipping the estimate; the × 9 and × 99 shortcuts (next step).",
     strands=["multiply (fluency)", "place value (last week)", "perimeter (last term)", "add (last month)"],
     checks=["147 × 6 = 882.", "12 × 6 = 72, so 12 × 60 = 720.", "7,242 + 36,210 = 43,452."],
-    gate="if 3-digit × 1-digit with exchange is not secure (147 × 6), stay there: run the TA pre-teach first.",
+    gate="if 3-digit × 1-digit with exchange is not secure (147 × 6), stay there: run the instructional assistant pre-teach first.",
     vocab=[("partial product", "the answer for one row"), ("placeholder", "a 0 in the ones for the tens row"), ("estimate", "a close answer from rounded numbers")],
     words=["“Estimate first: about how big is the answer?”", "“Which digit first? The ones.”", "“Before the tens row, what do we write? A 0.”",
            "“Add the 2 partial products. Line up the columns.”"],

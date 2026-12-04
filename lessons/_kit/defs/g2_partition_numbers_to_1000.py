@@ -50,9 +50,9 @@ L = dict(
              notes="ASK: “How many tens?” (0.) SAY: “There are no tens. The 0 keeps the tens place. The parts are 400 and 6.” Write 406 = 400 + 6."),
     ],
     wedo=[
-        dict(prompt="Complete the part-whole model.", svg=pw(425, [400, None, None]), work="",
-             a="20 and 5 · 425 = 400 + 20 + 5",
-             notes="ASK: “What is the 2 worth? What is the 5 worth?” Partners say the stem together."),
+        dict(prompt="Complete the part-whole model.", svg=pw(425, [400, 20, None]), work="",   # partly worked (decision 7): students finish the last part
+             a="5 · 425 = 400 + 20 + 5",
+             notes="Partly worked: 400 and 20 are done. ASK: “What is the 5 worth?” Students write the last part. Partners say the stem together."),
         dict(prompt="What is the number? Complete the part-whole model.", svg=hto_chart(2, 6, 1), work=vis(pw(None, [None, None, None], r=28)),
              a="261 · 261 = 200 + 60 + 1",
              notes="Count each column. SAY: “2 hundreds, 6 tens and 1 one. The number is 261.” Then write the values."),
@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>538 = 500 + 3 + 8 (the tens digit, not its value). Other ways to partition come next lesson.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, money, subtract tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 24 = 20 + 4.</li><li>Part-whole model to 100.</li><li>Count hundreds, tens and ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student writes 24 = 2 + 4, stop. Build 24 with rods and cubes and partition it in a part-whole model (TA pre-teach) before 3-digit numbers.</div>""",
+<div class="dnm"><b>Gate:</b> if a student writes 24 = 2 + 4, stop. Build 24 with rods and cubes and partition it in a part-whole model (instructional assistant pre-teach) before 3-digit numbers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>part</b> = a piece of the whole</li><li><b>whole</b> = all of it, the number</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of this digit? Where is it?”</li><li>“What is the whole? What are the parts?”</li><li>“Write it as an addition: ___ + ___ + ___.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it: place, value, part, addition. Choral, partner, alone.</p>""",
@@ -134,8 +134,8 @@ for p, g in zip(L["ido"], [
         tier2="Build it: 4 flats, no rods, 6 cubes.", watch="Reading 406 as 46. Response: “Read the chart: 4 hundreds. It is 406.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem the whole is 425 and one part is 400.", steps=["The 2 is in the tens: 20.", "The 5 is in the ones: 5.", "Write 425 = 400 + 20 + 5."], tools=[{"k": "partwhole", "whole": 425, "parts": [400, "?", "?"]}],
-        point="Find the missing parts by value.", say="“What is the 2 worth?”", student="“20 is a part and 5 is a part.”", ell="Partners say the stem together.", tier2="Build 425 with blocks.",
+    _gd(intro="In this problem we finish the last step.", steps=["Read the parts that are done: 400 and 20.", "The 5 is in the ones: 5.", "Write 5. Say: 425 = 400 + 20 + 5."], tools=[{"k": "partwhole", "whole": 425, "parts": [400, 20, "?"]}],
+        point="2 parts are done. Find the last part by value.", say="“400 and 20 are done. What is the 5 worth?”", student="“20 is a part and 5 is a part.”", ell="Partners say the stem together.", tier2="Build 425 with blocks.",
         watch="Writing 2 and 5. Response: “The 2 is in the tens place. Count the rods.”"),
     _gd(intro="In this problem we read the chart and partition the number.", steps=["Count the 100s: 2.", "Count the 10s: 6. Count the 1s: 1.", "Write 261 on top.", "Write 200, 60 and 1 below."], tools=[PV(261)],
         point="Chart to number to parts.", say="“How many hundreds? Tens? Ones?”", student="“2 hundreds, 6 tens and 1 one. The number is 261.”", ell="Point to each column heading.",
@@ -287,7 +287,7 @@ set_best(L, {
         [{"k": "partwhole", "whole": 406, "parts": [400, 6]}, {"k": "pvchart", "digits": 406, "show": "hidden"}, {"k": "arrowcards", "n": 406, "split": True}],
     ],
     "wedo": [
-        [{"k": "partwhole", "whole": 425, "parts": [400, "?", "?"]}, {"k": "pvchart", "digits": 425, "show": "hidden"}, {"k": "arrowcards", "n": 425, "split": True}],
+        [{"k": "partwhole", "whole": 425, "parts": [400, 20, "?"]}, {"k": "pvchart", "digits": 425, "show": "hidden"}, {"k": "arrowcards", "n": 425, "split": True}],
         [{"k": "partwhole", "whole": 261, "parts": [200, 60, 1]}, {"k": "pvchart", "digits": 261, "show": "hidden"}, {"k": "arrowcards", "n": 261, "split": True}],
         [{"k": "pvchart", "digits": 462, "show": "hidden"}, {"k": "arrowcards", "n": 462, "split": True}, {"k": "base10", "a": 462, "op": "show"}],
         [{"k": "partwhole", "whole": 738, "parts": [700, 30, 8]}, {"k": "pvchart", "digits": 738, "show": "hidden"}, {"k": "arrowcards", "n": 738, "split": True}],
@@ -326,7 +326,7 @@ set_support_tools(L, {
         ([{"k": "base10", "a": 406, "op": "show"}, {"k": "pvchart", "digits": 406}], {"k": "partwhole", "whole": 406, "parts": [400, 6]}),
     ],
     "wedo": [
-        ([{"k": "base10", "a": 425, "op": "show"}, {"k": "pvchart", "digits": 425}], {"k": "partwhole", "whole": 425, "parts": [400, "?", "?"]}),
+        ([{"k": "base10", "a": 425, "op": "show"}, {"k": "pvchart", "digits": 425}], {"k": "partwhole", "whole": 425, "parts": [400, 20, "?"]}),
         ({"k": "pvchart", "digits": 261, "show": "hidden"}, {"k": "partwhole", "whole": 261, "parts": [200, 60, 1]}),
         ([{"k": "base10", "a": 462, "op": "show"}, {"k": "pvchart", "digits": 462}], {"k": "pvchart", "digits": 462, "show": "hidden"}),
         ([{"k": "base10", "a": 738, "op": "show"}, {"k": "pvchart", "digits": 738}], {"k": "partwhole", "whole": 738, "parts": [700, 30, 8]}),
@@ -369,7 +369,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the part-whole model to partition 406.', correct_when='Builds it: 406 = 400 + 6', tool={'k': 'partwhole', 'whole': 406, 'parts': [400, 6]}),
     ],
     "wedo": [
-        dict(mode='say', prompt='Tell me your answer.', frame='20 is a part and ___ is a part.', correct_when='Says it (or points while the adult says it): 20 and 5 · 425 = 400 + 20 + 5', tool={'k': 'partwhole', 'whole': 425, 'parts': [400, '?', '?']}),
+        dict(mode='say', prompt='Tell me your answer.', frame='20 is a part and ___ is a part.', correct_when='Says it (or points while the adult says it): 5 · 425 = 400 + 20 + 5', tool={'k': 'partwhole', 'whole': 425, 'parts': [400, 20, '?']}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[260, 261, 262], answer=261, correct_when='Shows 261 (number cards, arrow cards or base ten): 261 · 261 = 200 + 60 + 1', tool={'k': 'partwhole', 'whole': 261, 'parts': [200, 60, 1]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'pvchart', 'digits': 462, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'partwhole', 'whole': 738, 'parts': [700, 30, 8]}),
@@ -389,3 +389,18 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[200, 300, 400], answer=300, correct_when='Shows 300 (number cards, arrow cards or base ten): 300', tool={'k': 'pvchart', 'digits': 390, 'show': 'hidden'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import fill_teacher  # noqa: E402
+_V = "Reteach the prerequisite: the value of each digit. Build the number with base 10 and say each part: hundreds, tens, ones."
+_Z = "Reteach the prerequisite: 0 holds a place. Build the number: no rods means no tens part."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count in 100s with flats."), (None, "Reteach the prerequisite: the order of the places. Put digit cards on an H T O chart.")],
+    "ido": [(None, _V), (None, _V), (None, _Z)],
+    "wedo": [(None, _V), (None, "Reteach the prerequisite: read a place value chart. Count each column, then write each value."), (None, _V), (None, _V)],
+    "youdo": [(None, _V), (None, "Reteach the prerequisite: read a place value chart. Count each column, then write each value."), (None, _V), (None, _V), (None, _Z), (None, _V),
+              (None, "Reteach the prerequisite: the tens digit is worth tens. Build 538 and count the rods: 30."), (None, "Reteach the prerequisite: put parts back together. Build each part with base 10.")],
+    "exit": [("“Read it yourself. Hundreds, tens, ones.”", _V), ("“Read it yourself. Which place is the 3 in?”", _V)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ part-whole problems

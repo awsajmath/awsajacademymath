@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Reading only the start number, assuming steps of 1 or 1,000, or placing a number before finding one interval's value.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, fractions, rounding, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number lines to 1,000: halfway between 0 and 1,000 is 500.</li><li>Divide: 1,000 ÷ 5 = 200.</li><li>Intervals, not marks: 0 to 1,000 with 5 gaps.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot divide mentally (1,000 ÷ 10, 10,000 ÷ 10, then 1,000 ÷ 5 and 1,000 ÷ 2), stay here: every interval value is one of those divisions. Run the flashback and the WR TA Pre-teach.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot divide mentally (1,000 ÷ 10, 10,000 ÷ 10, then 1,000 ÷ 5 and 1,000 ÷ 2), stay here: every interval value is one of those divisions. Run the flashback and the WR instructional assistant Pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the start and end values?”</li><li>“How many intervals? Count the gaps.”</li><li>“Difference ÷ intervals: what is one worth?”</li><li>“Where is the midpoint of this interval?”</li></ul>
 <h4>Routine</h4><p>Read the ends, find the difference, count intervals, divide, count on, say the value. Choral, partner, on your own.</p>""",
@@ -162,7 +162,7 @@ for p, g in zip(L["exit"], [
     _gd(intro='In this problem we read the arrow.', steps=['Each interval: 5,000 ÷ 5 = 1,000.', 'Count 3 jumps from 0.', 'The arrow is at 3,000.'], tools=[{'k': 'numberline', 'from': 0, 'to': 5000, 'step': 1000, 'labels': 'ends', 'marks': [3000]}], point="0 to 5,000 in 5 intervals: 1,000 each, the arrow is at 3,000.", ell="Read the question aloud.", tier2="Allow students to draw the jumps.",
         watch="Writing 3 or 300. Response: “Each jump is 1,000.”", reveals="Difference ÷ intervals, then count on."),
     _gd(intro='In this problem we find halfway between 2,000 and 3,000.', steps=['The difference is 1,000.', 'Half is 500.', '2,000 + 500 = 2,500.'], tools=[{'k': 'numberline', 'from': 2000, 'to': 3000, 'step': 500, 'labels': 'ends'}], point="Halfway between 2,000 and 3,000 is 2,500.", ell="Frame on the board: “Halfway between ___ and ___ is ___.”", tier2="Allow a paper strip to fold.",
-        watch="Writing 2,050 or 2,000.5. Response: “Half of 1,000 is 500.”", reveals="Midpoint of an interval. Students who miss it need the TA pre-teach."),
+        watch="Writing 2,050 or 2,000.5. Response: “Half of 1,000 is 500.”", reveals="Midpoint of an interval. Students who miss it need the instructional assistant pre-teach."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov).

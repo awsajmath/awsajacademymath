@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Letters and expressions (Step 3), 2-step machines (Step 2), and negative numbers from subtraction this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), primes (last week), common factors (last month), division (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>
-<div class="dnm"><b>Gate:</b> if inverse operations are not secure, finding the input will fail. Run the TA pre-teach: choose a function (for example “+ 5”), a student passes an input on a whiteboard, you hand back the output.</div>""",
+<div class="dnm"><b>Gate:</b> if inverse operations are not secure, finding the input will fail. Run the instructional assistant pre-teach: choose a function (for example “+ 5”), a student passes an input on a whiteboard, you hand back the output.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>input</b> = the number that goes in</li><li><b>function</b> = the rule</li><li><b>output</b> = the number that comes out</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the input? What is the function? What is the output?”</li><li>“Do the rule. What comes out?”</li><li>“This machine is just a calculation. Which one?”</li><li>“We know the output. How do we get back to the input?”</li><li>“Which operation undoes this one?”</li></ul>
 <h4>Routine</h4><p>Read it, point to the machine, say the rule, solve it, check it. Rehearse: choral, partner, on your own.</p>""",
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
         ell="Teach “undo”: do it, then undo it (step forward, step back). Frame: “− 9 undoes + 9.”",
         tier2="Forced choice with counters: add 9 counters, then ask “Do I add or take away to get back?”",
         watch="Choosing + 9 (the same operation). Say: “Adding again makes it bigger. How do we get back?”",
-        stuck="Gate: if inverses are not secure, run the TA pre-teach before finding inputs."),
+        stuck="Gate: if inverses are not secure, run the instructional assistant pre-teach before finding inputs."),
     _gd(point="Find a missing number with the inverse: 84 ÷ 12.", say="“12 times what is 84? Use the times table, or 84 ÷ 12.”",
         ell="Read it as “12 times what is 84?” Choral, then partners. Frame: “12 times ___ is 84.”",
         tier2="Count in 12s: 12, 24, 36 … on fingers.",

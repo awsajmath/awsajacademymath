@@ -31,7 +31,7 @@ L = dict(
         dict(q=f'How many dots? Do not count.{V(side(die(3, s=90), die(2, s=90), gap=40))}', a="3 and 2", slide="How many dots? Do not count."),
     ],
     intro=dict(
-        vocab=[("part", "some of it"), ("whole", "all of it"), ("altogether", "all of them")],
+        vocab=[("part", "some of it"), ("whole", "all of it"), ("in all", "all of them")],
         svg=_bug(4, 2, s=190),
         rule="2 parts make the whole. Move the spots: the whole stays the same.",
         stem="___ is a part and ___ is a part. The whole is ___.",
@@ -41,7 +41,7 @@ L = dict(
              notes="Show the 6 card. Count out 6 counters. Put 3 on each wing. Point to one wing: 'This is a part.' The other: 'This is a part.' "
                    "Sweep the whole ladybug: 'The whole is 6.' All say the stem."),
         dict(prompt="Can you find another way?", svg=_bug(4, 2, s=240), a="“4 is a part and 2 is a part. The whole is 6.”",
-             notes="Slide 1 counter from the right wing to the left wing. Count each wing: 4 and 2. ASK: 'How many altogether?' Count all: still 6. "
+             notes="Slide 1 counter from the right wing to the left wing. Count each wing: 4 and 2. ASK: 'How many in all?' Count all: still 6. "
                    "SAY: 'We only moved the spots. The whole is still 6.'"),
     ],
     wedo=[
@@ -91,7 +91,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), 1 more (last week), capacity (last month), position (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 8 counters.</li><li>See 3 and 2 without counting.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 6 to 8 accurately, the parts will not make sense. Secure counting the whole first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>altogether</b> = all of them</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>in all</b> = all of them</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you find another way?”</li><li>“What is the same? What is different?”</li><li>“If 4 is a part, what is the other part?”</li></ul>
 <h4>Routine</h4><p>Count the whole, split it on the wings, count each part, say the stem, find another way.</p>
 <h4>Resources</h4><p>Ladybug templates (a line down the middle), counters, numeral cards 6, 7, 8.</p>""",
@@ -113,7 +113,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each star; add a real counter; pour water between real containers; use a real ball and box.")
 L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts that make 6, 7 or 8.",
                        point="2 parts make the whole. The whole stays the same when the parts change.",
-                       ell="Pre-teach 3 words: part (cover one wing), whole (sweep the whole ladybug), altogether (arms round all of it).",
+                       ell="Pre-teach 3 words: part (cover one wing), whole (sweep the whole ladybug), in all (arms round all of it).",
                        student="“___ is a part and ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real counters on a big ladybug. Count the whole again after every move.")
 attach(L,
@@ -133,7 +133,7 @@ attach(L,
     ido=[
         _gd(intro="In this problem we put 6 spots on the ladybug.", steps=["Count 6 counters.", "Put 3 on each wing.", "Point: a part, a part, the whole.", "Say the stem."],
             tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-            point="2 parts make the whole. Each wing is a part: 3 and 3. All the spots are the whole: 6.", say="“This wing is a part. That wing is a part. How many spots altogether?”", student="“3 is a part and 3 is a part. The whole is 6.”",
+            point="2 parts make the whole. Each wing is a part: 3 and 3. All the spots are the whole: 6.", say="“This wing is a part. That wing is a part. How many spots in all?”", student="“3 is a part and 3 is a part. The whole is 6.”",
             ell="Cover one wing: “a part”. Sweep the ladybug: “the whole”.", tier2="Real counters on a big ladybug template.",
             watch="Saying the whole is 3. Response: “3 is one wing, a part. Count all the spots. The whole is 6.”"),
         _gd(intro="In this problem we find another way to make 6.", steps=["Slide 1 spot across.", "Count the parts: 4 and 2.", "Count the whole: 6.", "Say the stem."],
@@ -145,7 +145,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we put 8 spots on the ladybug.", steps=["Count 8 counters.", "Put 4 on each wing.", "Say the stem."],
             tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}],
-            point="8 is 4 and 4. Each wing has a part; both wings together are the whole.", say="“How many on each wing? How many altogether?”", student="“4 is a part and 4 is a part. The whole is 8.”",
+            point="8 is 4 and 4. Each wing has a part; both wings together are the whole.", say="“How many on each wing? How many in all?”", student="“4 is a part and 4 is a part. The whole is 8.”",
             ell="Frame: “___ is a part.”", tier2="Count each wing with a finger.",
             watch="Miscounting a wing. Response: “Touch each spot once.”"),
         _gd(intro="In this problem we find another way to make 8.", steps=["Slide 1 spot across.", "Count: 5 and 3.", "Say the stem.", "Say what is the same."],
@@ -155,7 +155,7 @@ attach(L,
             watch="Only finding one way. Response: “Move one counter to the other wing. Is that a new way? Is it still 8?”"),
         _gd(intro="In this problem we put 7 spots on the ladybug.", steps=["Count 7 counters.", "Put 5 on one wing, 2 on the other.", "Say the stem."],
             tools=[{"k": "partwhole", "whole": 7, "parts": [5, 2]}],
-            point="7 is 5 and 2. On a ten frame we see 5 in the top row and 2 more.", say="“How many on this wing? How many altogether?”", student="“5 is a part and 2 is a part. The whole is 7.”",
+            point="7 is 5 and 2. On a ten frame we see 5 in the top row and 2 more.", say="“How many on this wing? How many in all?”", student="“5 is a part and 2 is a part. The whole is 7.”",
             ell="Frame: “The whole is ___.”", tier2="Use a ten frame: 5 and 2.",
             watch="Saying 8. Response: “Count the whole again, one touch each: 7.”"),
         _gd(intro="In this problem we find another way to make 7.", steps=["Slide 1 spot across.", "Count: 4 and 3.", "Say the stem.", "Find more ways."],
@@ -179,7 +179,7 @@ attach(L,
             tools=[{"k": "partwhole", "whole": 7, "parts": [5, "?"], "answer": 2}],
             point="★★ The whole is 7. 5 is a part; count on from 5 to 7: the other part is 2.", ell="Frame: “If 5 is a part, the other part is 2.”", tier2="Use 7 counters: put 5 on, how many are left?",
             tell="“The whole is 7. Count on.”",
-            watch="Drawing 7 spots. Response: “There are 5 already. We need 7 altogether. Count on: 6, 7.”"),
+            watch="Drawing 7 spots. Response: “There are 5 already. We need 7 in all. Count on: 6, 7.”"),
         _gd(intro="In this problem we make 8 two ways.", steps=["Draw spots on the first ladybug: 8.", "Draw spots on the second: 8 a new way.", "Say the parts."],
             tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}],
             point="★★★ Find 2 ways to make 8: move the spots, the whole stays 8.", ell="Frame: “___ is a part and ___ is a part.”", tier2="Use 8 real counters and move them.",
@@ -332,3 +332,47 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many spots on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 (4 is a part and 2 is a part. The whole is 6.); then splits 6 ...', tool={'k': 'partmat', 'whole': 6, 'parts': [4, 2], 'start': 'whole', 'kind': 'ladybug spot', 'hide': 'part'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+_CIRC = lambda a, c: _w(side(ladybug(a, c, s=190), stack(*[numcard(n, w=56, h=62, fs=44) for n in (6, 7, 8)], gap=10), gap=36))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 6 counters, 2 already on one wing; students put the rest on the other wing
+add_problem(L, "wedo", dict(prompt="Put 6 spots on the ladybug.", svg=_bug(2, 0, n=6, s=230),
+                            work=_fr("This wing: 2. The other wing: ___"), a="4 on the other wing. “2 is a part and 4 is a part. The whole is 6.”",
+                            notes="Partly worked: 2 spots are already on one wing. Students count on to 6 (3, 4, 5, 6), put 4 spots on the other wing and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="6 is made of 2 and 4. One wing is done: 2. Count on to 6: the other wing has 4.",
+                 steps=["Read the first line: this wing, 2.", "Count on to 6 as you put spots on the other wing: 3, 4, 5, 6.", "Say the stem."],
+                 say="“2 spots are on this wing. The whole is 6. How many go on the other wing?”", student="“2 is a part and 4 is a part. The whole is 6.”",
+                 ell="Cover one wing: “a part”. Sweep the ladybug: “the whole”.", tier2="6 real counters on a big ladybug template: 2 are on already.",
+                 watch="Putting 6 spots on the other wing. Response: “The 2 spots count too. The whole is 6. Count on from 2.”",
+                 stuck="Reteach the prerequisite: count out 6 counters. Move each one as you count: 1 to 6.", tools=[{"k": "partwhole", "whole": 6, "parts": [2, "?"], "answer": 4}]),
+            _bugS(6, 2, 4, miss=True), best=b.PWB(6, 2, _K, q=True), tools=b.PWS(6, 2, _K),
+            nopencil=dict(mode='build', prompt='Put counters on the other wing to make 6.', correct_when='Builds it: 4 on the other wing. “2 is a part and 4 is a part. The whole is 6.”',
+                          tool={'k': 'partmat', 'whole': 6, 'parts': [2, 4], 'start': 'whole', 'kind': 'ladybug spot', 'hide': 'part'}), at=0)
+# decision 7: 3 ★ problems of one type in a row (count the spots, circle the whole): 4 and 2, a new 5 and 2, a new 5 and 3
+for _a, _c, _at in ((5, 2, 1), (5, 3, 2)):
+    _wh = _a + _c
+    add_problem(L, "youdo", dict(stars=1, prompt="Count the spots. Circle the whole.", svg=_CIRC(_a, _c), a=f"{_wh}"),
+                dict(intro="In this problem we count the spots and find the whole.", steps=[f"Count the parts: {_a} and {_c}.", f"Count all the spots: {_wh}.", f"Circle {_wh}."],
+                     tools=[{"k": "partwhole", "whole": _wh, "parts": [_a, _c]}],
+                     point=f"★ The whole is all the spots on both wings: {_a} and {_c} make {_wh}.", ell=f"Frame: “The whole is {_wh}.”", tier2="Put a counter on each spot.",
+                     tell="“Count all the spots.”", watch=f"Circling {_a} (one part). Response: “That is a part, one wing. Count both wings.”",
+                     stuck="Reteach the prerequisite: count to 8 with one touch for each spot. Put a counter on each spot as you count."),
+                _bugS(_wh, _a, _c), best=b.PWB(_wh, _a, _K), tools=b.PWS(_wh, _a, _K),
+                nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many spots on your fingers.', choices=[6, 7, 8], answer=_wh,
+                              correct_when=f'Shows {_wh} (fingers or the {_wh} card): {_wh}', tool={'k': 'partmat', 'whole': _wh, 'parts': [_a, _c], 'start': 'whole', 'kind': 'ladybug spot'}), at=_at)
+set_stars(L["youdo"][3], 2)     # "Draw 3 spots on the other wing. Make 6." (a missing part) follows as ★★
+_C = "Reteach the prerequisite: count out 8 counters. Move each one as you count: 1 to 8."
+_P2 = "Reteach the prerequisite: part and whole. Cover one wing: a part. Sweep the whole ladybug: the whole."
+_O = "Reteach the prerequisite: count on from a part. Hold up 5 fingers and count on to 7: 6, 7."
+_M = "Reteach the prerequisite: moving spots does not change the whole. Count 6 counters, move 1 across, count again: still 6."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: see small groups. Flash a dice of 3 and a dice of 2. Say each one.")],
+    "ido": [(None, _P2), (None, _M)],
+    "wedo": [(None, None), (None, _C), (None, _M), (None, _C), (None, _M)],
+    "youdo": [(None, _C), (None, _C), (None, _C), (None, _O), (None, _O), (None, _M)],
+    "exit": [("“The whole is 6. Count on from 4. How many on the other wing?”", "Reteach the prerequisite: count on from 4 to 6 with fingers: 5, 6.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the ★ "Count the spots. Circle the whole." problems

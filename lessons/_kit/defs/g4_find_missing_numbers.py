@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Working out both full calculations. Moving both numbers in an addition.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, measure, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Inverse: 80 + 40 = 120, so 120 − 80 = 40.</li><li>Part-whole: whole 50, part 30, other part 20.</li><li>Subtract across zeros: 1,000 − 473 = 527.</li></ul>
-<div class="dnm"><b>Gate:</b> if inverse is not secure, students cannot use a fact family. Run the TA Pre-teach first: 40 + 80 = 120, check by subtracting.</div>""",
+<div class="dnm"><b>Gate:</b> if inverse is not secure, students cannot use a fact family. Run the instructional assistant Pre-teach first: 40 + 80 = 120, check by subtracting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite operation</li><li><b>total</b> = the answer to an addition</li><li><b>difference</b> = the gap between two numbers</li></ul>
 <h4>Routine</h4><p>Read it, ask “total or difference?”, draw the bar or line, say what changed, say the stem, write the number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Fact family from one fact: whole − part = part.</li><li>Same total: 47 + 74 = 46 + 75.</li><li>Same difference: 68 − 54 = 67 − 53.</li></ol>
@@ -120,7 +120,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Inverse: subtraction undoes addition.", say="“80 + 40 = 120. What subtraction checks it?”",
         ell="Teach “inverse” = opposite. Frame: “120 − 80 = 40.”", tier2="Bar: 120 on top, 80 and 40 below.",
         watch="Writing 200 (adding). “Subtract: take 80 away from 120.”",
-        stuck="Gate: run the TA Pre-teach if this fails."),
+        stuck="Gate: run the instructional assistant Pre-teach if this fails."),
     _gd(point="Whole − part = part.", say="“Which is the whole? Which are the parts?”",
         ell="Point and say: “whole”, “part”. Frame: “The whole is 50. The parts are 30 and 20.”",
         tier2="Cover the ? part; count on from 30 to 50.", watch="Writing 80 (50 + 30). “The whole is the long bar.”"),

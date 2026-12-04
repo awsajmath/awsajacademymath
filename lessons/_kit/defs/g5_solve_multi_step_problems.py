@@ -155,9 +155,9 @@ L = dict(
         dict(prompt="A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?",
              svg=vstack(tiles(), P(3, "tiles", grid=True), gap=14), work="", a="40 ÷ 5 = 8 cm long; 4 m = 400 cm; 400 ÷ 8 = 50 tiles",
              notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Convert so the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
-        dict(prompt="There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?",
-             work=ANS("sweets"), multistep=True, a="16 − 9 = 7 bags; 7 × 12 = 84 sweets",
-             notes="Watch the word: 9 BAGS, not 9 sweets. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
+        dict(prompt="There are 12 candies in a bag. Friends have 16 bags. They eat 9 bags. How many candies are left?",
+             work=ANS("sweets"), multistep=True, a="16 − 9 = 7 bags; 7 × 12 = 84 candies",
+             notes="Watch the word: 9 BAGS, not 9 candies. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
     ],
     youdo=[
         dict(stars=1, prompt="There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?",
@@ -185,8 +185,8 @@ L = dict(
              a="Packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs × QR 4 = QR 180. Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper."),
     ],
     exit=[
-        dict(wide=True, prompt="There are 12 sweets in a bag. There are 16 bags. They eat 9 sweets. How many sweets are left?",
-             work=ANS("sweets"), multistep=True, a="12 × 16 = 192; 192 − 9 = 183 sweets"),
+        dict(wide=True, prompt="There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?",
+             work=ANS("sweets"), multistep=True, a="12 × 16 = 192; 192 − 9 = 183 candies"),
         dict(wide=True, prompt="A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?",
              work=ANS("full boxes"), multistep=True, a="561 − 45 = 516; 516 ÷ 24 = 21 r 12, so 21 full boxes"),
     ],
@@ -202,7 +202,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rushing to one calculation; stopping at a middle step (466 seats, not 35 spare); mixing units (m and cm).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, prime numbers, decimals, angles.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× and ÷ methods: 55 × 6 = 330.</li><li>Choose the operation: “each box holds 6”, 4 boxes, so ×.</li><li>Convert units: 4 m = 400 cm.</li></ul>
-<div class="dnm"><b>Gate:</b> if × and ÷ methods are not secure, the calculating will swamp the planning. Run the TA pre-teach (846 ÷ 2 with place value counters), or allow a calculator so the focus stays on choosing the operation.</div>""",
+<div class="dnm"><b>Gate:</b> if × and ÷ methods are not secure, the calculating will swamp the planning. Run the instructional assistant pre-teach (846 ÷ 2 with place value counters), or allow a calculator so the focus stays on choosing the operation.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one part of the working</li><li><b>altogether</b> = the total: add</li><li><b>left / spare</b> = what is still there: subtract</li></ul>
 <h4>Teacher words</h4><ul><li>“What can you work out first?”</li><li>“What calculation is needed for this step?”</li><li>“Now use that answer. What is the next step?”</li><li>“Have we answered the question that was asked?”</li></ul>
 <h4>Routine</h4><p>Read it twice, underline the facts and the question, plan the steps, solve each step, check the answer fits the question.</p>""",
@@ -213,7 +213,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is the first step × or ÷?” Then ask why. Or give step 1 so the student only continues.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A line for each step is given on the first two ★ problems. A calculator may be used for the ★★★ problems: the planning is the learning.</p>
 <h4>Skip if overloaded</h4><p>Protect: the “What first?” plan, one step at a time, and check the question. Reduce or skip: the sticker books and water packs until two-step problems are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 × 16 = 192, 192 − 9 = 183 sweets. Shows: plans × then − in order.</li><li>561 − 45 = 516, 516 ÷ 24 = 21 r 12, so 21 full boxes. Shows: multi-step with a remainder rounded down.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 × 16 = 192, 192 − 9 = 183 candies. Shows: plans × then − in order.</li><li>561 − 45 = 516, 516 ÷ 24 = 21 r 12, so 21 full boxes. Shows: multi-step with a remainder rounded down.</li></ul>
 <h4>Show call</h4><p>“A shop has 4 crates of 36 water bottles. It sells 85 bottles. How many bottles are left?” “What did you work out first? Then?” (4 × 36 = 144, then 144 − 85 = 59 bottles.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I can work out ___. Then I can use that to find ___.” · “My answer is ___, which answers ‘how many ___?’”</p><h4>Support</h4><p>I Do shows the step planner: one box per step, then the answer with its unit. Every problem has grid paper beside it: write one step on each line. The first two ★ problems have a line for each step.</p>""",
@@ -270,10 +270,10 @@ for p, g in zip(L["wedo"], [
         point="Find a hidden fact first (one tile is 40 ÷ 5 = 8 cm long), and make the units match (4 m = 400 cm).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the number of tiles.”",
         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
         tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Convert so the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
-    _gd(intro="In this problem we find how many sweets are left.",
-        steps=["Circle the unit: 9 bags, not 9 sweets.", "Step 1: bags left: 16 − 9 = 7.", "Step 2: sweets left: 7 × 12 = 84.", "Check the question: how many sweets? 84."],
-        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 12, "total": "?", "unit": "sweets", "answer": 84, "label": "Step 2: sweets left"}],
-        point="Read the unit: 9 BAGS are eaten, not 9 sweets.", say="“9 sweets or 9 bags?”",
+    _gd(intro="In this problem we find how many candies are left.",
+        steps=["Circle the unit: 9 bags, not 9 candies.", "Step 1: bags left: 16 − 9 = 7.", "Step 2: candies left: 7 × 12 = 84.", "Check the question: how many candies? 84."],
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 12, "total": "?", "unit": "sweets", "answer": 84, "label": "Step 2: candies left"}],
+        point="Read the unit: 9 BAGS are eaten, not 9 candies.", say="“9 candies or 9 bags?”",
         ell="Point to the word “bags” in the problem and circle it. Frame: “They eat 9 bags.”",
         tier2="Draw 16 bags as boxes and cross out 9.",
         watch="192 − 9 = 183 (that is a different question).", stuck="Bags left first: 16 − 9 = 7."),
@@ -356,11 +356,11 @@ for p, g in zip(L["youdo"], [
         watch="Using 44 packs (4 children with no water).", reveals="Multi-step with rounding up, then comparing costs.", tier2="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find how many sweets are left.",
-        steps=["Circle the unit: 9 sweets.", "Step 1: all sweets: 12 × 16 = 192.", "Step 2: sweets left: 192 − 9 = 183."],
+    _gd(intro="In this problem we find how many candies are left.",
+        steps=["Circle the unit: 9 candies.", "Step 1: all candies: 12 × 16 = 192.", "Step 2: candies left: 192 − 9 = 183."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags"}, {"k": "barmodel", "mode": "partwhole", "whole": 192, "parts": [9, "?"], "unit": "sweets", "answer": 183, "label": "Step 2: left"}],
         point="× then −: 192 − 9 = 183.",
-        ell="Remind once: circle the unit word (“sweets”).",
+        ell="Remind once: circle the unit word (“candies”).",
         tier2="Write “Step 1” and “Step 2” on the grid. Allow 12 × 16 as 12 × 10 + 12 × 6.",
         watch="84 (taking 9 bags as in We Do). Note who does not reread the unit.",
         reveals="Plans × then − in order. Students who write 84 have read “9 bags”: check the unit."),
@@ -434,8 +434,8 @@ _add_support(L, {
         _S(["Draw one tile on grid paper: 5 squares wide, 40 squares in all: 8 long.", "4 m is 400 cm.", "How many 8 cm tiles make 400 cm? 50."],
            ["Rectangle 5 by 8 = 40.", "Bar of 400 in groups of 8: 50."], "“First the tile length, then change meters to cm, then divide.”",
            [{"k": "grid", "cols": 8, "rows": 5}, {"k": "convert", "pair": "m-cm", "rows": [4]}, GR_(400, 8, 50, "cm")]),
-        _S(["Put out 16 bags (cups).", "Take away 9 bags: 7 left.", "7 bags of 12 sweets: 84."], ["Bar model: 16 − 9 = 7 bags.", "7 × 12 = 84 sweets."],
-           "“They eat bags, not sweets. Find the bags left first.”", [PW_(16, [9, "?"], 7, "bags"), EQ_(7, 12, 84, "sweets")]),
+        _S(["Put out 16 bags (cups).", "Take away 9 bags: 7 left.", "7 bags of 12 candies: 84."], ["Bar model: 16 − 9 = 7 bags.", "7 × 12 = 84 candies."],
+           "“They eat bags, not candies. Find the bags left first.”", [PW_(16, [9, "?"], 7, "bags"), EQ_(7, 12, 84, "sweets")]),
     ],
     "youdo": [
         _S(["Make 5 packs of 8 pencils: 40.", "Give out 26: 14 left."], ["Bar: 5 × 8 = 40.", "Bar: whole 40, parts 26 and ?: 14."], "“First all the pencils, then take some away.”",
@@ -463,7 +463,7 @@ _add_support(L, {
            [GR_(268, 6, "44 r 4", "bottles"), GR_(268, 9, "29 r 7", "bottles"), {"k": "barmodel", "mode": "compare", "bars": [{"label": "packs of 6", "value": 180}, {"label": "packs of 9", "value": 150}], "diff": "?", "unit": "QR"}]),
     ],
     "exit": [
-        _S(["16 bags of 12: 192 sweets.", "They eat 9 sweets (not bags): 183."], ["Bar: 16 × 12 = 192.", "Bar: 192 − 9 = 183."], "“Read the unit: 9 sweets.”",
+        _S(["16 bags of 12: 192 candies.", "They eat 9 candies (not bags): 183."], ["Bar: 16 × 12 = 192.", "Bar: 192 − 9 = 183."], "“Read the unit: 9 candies.”",
            [EQ_(16, 12, 192, "sweets"), PW_(192, [9, "?"], 183, "sweets")]),
         _S(["561 books, take away 45: 516.", "Fill boxes of 24: 21 full boxes, 12 books left."], ["Bar: 561 − 45 = 516.", "Bar of 516 in groups of 24: 21 r 12."], "“Only full boxes count: 21.”",
            [PW_(561, [45, "?"], 516, "books"), GR_(516, 24, "21 r 12", "books")]),
@@ -515,7 +515,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "barbuilder", "story": "A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?", "target": {"mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm"}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
-        [{"k": "barbuilder", "story": "There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?", "target": {"mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}],
+        [{"k": "barbuilder", "story": "There are 12 candies in a bag. Friends have 16 bags. They eat 9 bags. How many candies are left?", "target": {"mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}],
     ],
     "youdo": [
         [{"k": "barbuilder", "story": "There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?", "target": {"mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs"}, {"k": "equalgroups", "groups": 5, "each": 8, "total": "?"}],
@@ -530,7 +530,7 @@ _sb(L, {
         [{"k": "barbuilder", "story": "268 children need 1 bottle of water each. A pack of 6 costs QR 4. A pack of 9 costs QR 5. 1. Circle the cheaper packs. 2. Find how much cheaper.", "target": {"mode": "group", "total": 268, "each": 6, "groups": "?", "unit": "bottles", "answer": "44 r 4", "label": "Step 1: packs of 6", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 268, "each": 6, "groups": "?", "unit": "bottles", "answer": "44 r 4", "label": "Step 1: packs of 6"}],
     ],
     "exit": [
-        [{"k": "barbuilder", "story": "There are 12 sweets in a bag. There are 16 bags. They eat 9 sweets. How many sweets are left?", "target": {"mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags"}],
+        [{"k": "barbuilder", "story": "There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?", "target": {"mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags"}],
         [{"k": "barbuilder", "story": "A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?", "target": {"mode": "partwhole", "whole": 561, "parts": [45, "?"], "unit": "books", "answer": 516, "label": "Step 1: books left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 561, "parts": [45, "?"], "unit": "books", "answer": 516, "label": "Step 1: books left"}],
     ],
 })

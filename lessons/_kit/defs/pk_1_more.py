@@ -110,7 +110,7 @@ L = dict(
              a="3. “1 more than 2 is 3.”",
              notes="ASK: 'How many apples?' (2) 'If we put 1 more, how many?' A child adds a real counter on the class five frame. Count forwards from 2: '2 ... 3.' "
                    "A child points to 3 on the number track. All say: '1 more than 2 is 3.'"),
-        dict(prompt="4 balls. 1 more. Is the five frame full?", svg=_plus1(fiveframe(4, "ball", s=110), "ball", s=96),
+        dict(prompt="4 balls. 1 more. How many now?", svg=_plus1(fiveframe(4, "ball", s=110), "ball", s=96),
              a="5. The five frame is full. “1 more than 4 is 5.”",
              notes="ASK: 'How many balls?' (4) 'How many gaps?' (1) Put 1 more: 'Now it is full. 4 ... 5.' Children jump from 4 to 5 on a floor number track. "
                    "All say: '1 more than 4 is 5.'"),
@@ -126,8 +126,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw 1 more date on the dish.", svg=_w(_dish(3)),
              a="1 date drawn; now there are 4 dates"),
-        dict(stars=1, prompt="2 balls, 1 more. Circle how many.",
-             svg=_w(stack(side(line_of("ball", 2, s=78, gap=20), one("ball", 78, "#3f9b3a"), gap=40), track(1, 5, s=72), gap=24)),
+        dict(stars=1, prompt="2 balls. 1 more. How many now? Circle the number.",
+             svg=_w(stack(side(line_of("ball", 2, s=78, gap=20), one("ball", 78, "#3f9b3a"), gap=40), numcards([2, 3, 4], w=70, h=84, fs=54, gap=24), gap=24)),
              a="3"),
         dict(stars=2, prompt="Here are 3 ducks. Circle the group with 1 more.",
              svg=_w(stack(frame(line_of("duck", 3, s=68, gap=14), pad=10, fill="#fff7d6"), side(F(grid_of("duck", 4, per=2, s=56, gap=12)), F(grid_of("duck", 5, per=3, s=56, gap=12)), gap=24), gap=26)),
@@ -239,7 +239,7 @@ for p, g in zip(L["youdo"], [
         tell="“Draw just one. 1 more is one.”",
         watch="Drawing 2 or more. Response: “1 more is just one. Count from 3: 4. Cross out the extra.”"),
     _gd(intro="In this problem we find 1 more than 2.",
-        steps=["Count the balls: 2.", "1 more: count forwards, 2 ... 3.", "Find 3 on the track.", "Circle 3."],
+        steps=["Count the balls: 2.", "1 more: count forwards, 2 ... 3.", "Find the 3 card.", "Circle 3."],
         tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 2}, {"k": "tenframe", "count": 2}],
         point="2 balls and 1 more is 3. On the track, 1 more is one step along.", ell="Frame: “1 more than 2 is 3.”", tier2="Put a finger on 2, then step one place.",
         tell="“The next number.”",
@@ -451,3 +451,78 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5', tool={'k': 'tenframe', 'count': 3, 'five': True}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with counting numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): 3 ducks are counted (1, 2, 3); children count the 1 more duck
+_base = fiveframe(3, "duck", s=110)
+_more = svg._svg(116, 116, "")
+_xs = [4 + 55 + i * 110 for i in range(3)] + [_size(_base)[0] + 40 + _size(caption(_more, "1 more", fs=24))[0] / 2]
+add_problem(L, "wedo", dict(prompt="3 ducks. 1 more. How many now?", svg=_counted(_plus1(_base, "duck", s=96), _xs, ["1", "2", "3", None]),
+                            a="4. “1 more than 3 is 4.”",
+                            notes="Partly worked: the 3 ducks in the frame are counted (1, 2, 3). Children count the 1 more duck and say how many now. "
+                                  "SAY: 'We counted 1, 2, 3. 1 more duck. Do not start again. 3 ... ?' All say: '1 more than 3 is 4.'"),
+            dict(intro="In this problem we finish the last step.", point="3 ducks are counted. 1 more is the next number: 3 ... 4. 1 more than 3 is 4.",
+                 steps=["Point to the counted ducks: 1, 2, 3.", "Point to the 1 more duck.", "Children say the next number: 4."],
+                 say="“We counted 1, 2, 3. Touch the 1 more duck. What number comes next?”", student="“1 more than 3 is 4.”",
+                 ell="Frame: “Now there are ___.” Show 3 fingers, put 1 more up.", tier2="Put 3 counters on a five frame. Add 1. Count all.",
+                 watch="Saying 3 (does not count the new duck). Response: “Touch the new duck. We say the next number: 4.”",
+                 stuck="Reteach the prerequisite: say the next number: count 1, 2, 3 with fingers, then “what comes next?” on a 1 to 5 track.",
+                 tools=[TF5(3), NT5(3)]),
+            _S(["Put 3 counters on a five frame.", "Put 1 more in the next box.", "Count on: 3 ... 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+               "“1 more than 3 is 4.”", [TF5(3), NT5(3)]),
+            best=[_MORE(3, "duck"), b.FV(3), _T5(3, hide=[4])], tools=(b.FV(3), _T5(3)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): 4. “1 more than 3 is 4.”', tool={'k': 'tenframe', 'count': 3, 'five': True}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: ___ and 1 more, how many now? circle the number (fish 3, balls 2, cars 1)
+def _more1(n, kind, plural, at):
+    prob = dict(stars=1, prompt=f"{n} {plural if n > 1 else kind}. 1 more. How many now? Circle the number.",
+                svg=_w(stack(side(line_of(kind, n, s=78, gap=20), one(kind, 78, "#3f9b3a"), gap=40), numcards([n, n + 1, n + 2], w=70, h=84, fs=54, gap=24), gap=24)),
+                a=f"{n + 1}")
+    note = dict(intro=f"In this problem there {'are' if n > 1 else 'is'} {n} {plural if n > 1 else kind} and 1 more.", point=f"★ {n} and 1 more is {n + 1}. 1 more is the next number.",
+                steps=[f"Count: {', '.join(str(i + 1) for i in range(n))}.", f"1 more: count forwards, {n} ... {n + 1}.", f"Circle {n + 1}."],
+                tell="“Do not start again. Count on 1.”", ell=f"Frame: “1 more than {n} is {n + 1}.”", tier2=f"Put {n} counters down. Add 1. Count all.",
+                watch=f"Circling {n}. Response: “There is 1 more {kind}. Count all of them: {n + 1}.”",
+                stuck="Reteach the prerequisite: say the next number: point to a number on a 1 to 5 track and step 1 box along.",
+                tools=[TF5(n), NT5(n)])
+    sup = _S([f"Put {n} counters on a five frame.", "Put 1 more in the next box.", f"Count: {n + 1}."], [f"Point to {n} on the track.", f"Step 1 box along: {n + 1}. Circle {n + 1}."],
+             f"“{n} and 1 more is {n + 1}.”", [TF5(n), NT5(n)])
+    add_problem(L, "youdo", prob, note, sup, best=[b.OB(kind, n), _T5(n, hide=[n + 1]), b.FV(n)], tools=(b.OB(kind, n + 1), _T5(n)),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[n, n + 1, n + 2], answer=n + 1,
+                              correct_when=f'Points to or taps {n + 1}: {n} and 1 more is {n + 1}', tool={'k': 'objects', 'kind': kind, 'n': n}),
+                at=at)
+
+
+_more1(3, "fish", "fish", 0)       # then the 2 balls (★)
+_more1(1, "car", "cars", 2)
+move(L, "youdo", 3, 1)             # [fish, date dish, balls, car] -> the date dish (★) follows the 3 of one type
+move(L, "youdo", 2, 3)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_N = "Reteach the prerequisite: say the next number: point to a number on a 1 to 5 track and step 1 box along."
+_C = "Reteach the prerequisite: count a small group: touch each one once and say one number for each. The last number is how many."
+fill_teacher(L, {
+    "prereq": [(None, _C), (None, None)],
+    "ido": [(None, _N), (None, _N)],
+    "wedo": [(None, None), (None, _N), (None, _C), (None, "Reteach the prerequisite: build towers of 1, 2 and 3 cubes. Put them in a line: each one is 1 more."), (None, _N)],
+    "youdo": [(None, None), (None, _N), (None, None), (None, _C), (None, _N), (None, _C)],
+    "exit": [("“Put 1 more counter. How many now? Point to it on the track.”", _N)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "1 more. How many now?" problems (all that fit beside the exit ticket)

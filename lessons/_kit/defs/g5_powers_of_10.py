@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Complete.", work=frs("63 × {B} = 6,300", "9,000 ÷ {B} = 9"), a="100; 1,000"),
         dict(prompt="Start with 24. Do × 1,000, then ÷ 100. Find the output.", work=frs("24 × 1,000 = {B}", "{B} ÷ 100 = {B}"),
              a="24,000; 240. Overall it is × 10."),
-        dict(prompt="Jack says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("35 × 10 × 10 = {B}"),
+        dict(prompt="Rami says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("35 × 10 × 10 = {B}"),
              a="False. 35 × 10 × 10 = 3,500 = 35 × 100."),
     ],
     youdo=[
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the ways to make 4,700 from 47.", work=choices(["× 100", "× 10 × 10", "× 20", "× 1,000 ÷ 10"]),
              a="× 100, × 10 × 10, × 1,000 ÷ 10"),
         dict(stars=2, prompt="Complete.", work=frs("{B} × 100 = 52,000", "{B} ÷ 10 = 306"), a="520; 3,060"),
-        dict(stars=3, prompt="A school bus drives 1,200 km in 10 weeks. It drives the same each week. Find how far it drives in 1 week and in 100 weeks.",
+        dict(stars=3, prompt="A school bus drives 1,200 km in 10 weeks. It drives the same each week. How far does it drive in 1 week? How far in 100 weeks?",
              work=frs("1 week: {B} km", "100 weeks: {B} km"), a="120 km; 12,000 km", multistep=True),
         dict(stars=3, prompt="Look at the pattern. Explain it.", work=big("6 × 10 = 60") + big("6 × 100 = 600") + big("6 × 1,000 = 6,000") +
              fr("Each time the 6 moves {B} more place left.") + lines(1),
@@ -90,11 +90,11 @@ L["guide"] = guide(
     vocab=[("10 times the size", "× 10"), ("one-tenth the size", "÷ 10"), ("power of 10", "10, 100, 1,000")],
     words=["“How many places do the digits move? Which way?”", "“Is the answer bigger or smaller? How do you know?”", "“× 10 and × 10 again: how many places?”"],
     routine="Read it, decide left or right, count the places, move every digit, fill empty places with 0, check the size.",
-    route=["256 × 100 and × 1,000 on the chart.", "48,310 ÷ 10: 1 place right.", "Gattegno: 78,500 down 2 rows.",
-           "Missing × and ÷.", "× 1,000 then ÷ 100.", "Jack: × 10 twice is not × 20."],
+    route=["256 × 100 and × 1,000 on the chart.", "48,310 ÷ 10: 1 place right.", "We Do 1, partly worked: 314 × 100 is done; students find 314 × 1,000.", "Gattegno: 78,500 down 2 rows.",
+           "Missing × and ÷.", "× 1,000 then ÷ 100.", "Rami: × 10 twice is not × 20."],
     ido_watch=["<b>Writes 2,560 for × 100:</b> “× 100 is 2 places.”", "<b>Writes 48,31:</b> “Move every digit. Read the places.”"],
     talk="Partner A says a number and × or ÷ 10, 100 or 1,000; partner B moves digit cards on the chart and reads the answer.",
-    wedo_watch=["<b>Moves up for ÷:</b> “One-hundredth is smaller: down.”", "<b>Agrees with Jack:</b> “Work out 35 × 10 × 10 and 35 × 20.”"],
+    wedo_watch=["<b>Moves up for ÷:</b> “One-hundredth is smaller: down.”", "<b>Agrees with Rami:</b> “Work out 35 × 10 × 10 and 35 × 20.”"],
     stuck="Use digit cards on a place value chart. Move them, then fill empty places with 0 cards.",
     indep="Check every student's first ★ problem within 2 minutes. Place value charts, digit cards and a Gattegno chart on the tables.",
     skip="Protect: × and ÷ by 10, 100, 1,000 on the chart. Leave the bus story and the Explain until the moves are secure.",
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we use 2 steps.", "24 × 1,000 = 24,000 (3 left); ÷ 100 = 240 (2 right). Overall 1 place left: × 10.",
           ["× 1,000: 3 places left.", "÷ 100: 2 places right.", "Overall: 1 place left."], "Frame: “Overall it is ×___.”", "Digit cards.",
           "Stopping after step 1. Response: “What is the next step?”", tools=[PVT(24000, C6)]),
-        N("In this problem we check Jack.", "× 10 then × 10: 2 places left = × 100. 35 × 10 × 10 = 3,500; 35 × 20 = 700.",
+        N("In this problem we check Rami.", "× 10 then × 10: 2 places left = × 100. 35 × 10 × 10 = 3,500; 35 × 20 = 700.",
           ["35 × 10 = 350.", "350 × 10 = 3,500.", "Circle False."], "Frame: “× 10 twice is ×___.”", "Gattegno: up 2 rows.",
           "Circling True. Response: “Is 3,500 the same as 700?”", tools=[PVT(3500, C6)]),
     ],
@@ -296,7 +296,7 @@ _sb(L, {
         [{"k": "pvslide", "n": "100", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": 4700, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "arrowcards", "n": "4700"}],
         [{"k": "pvslide", "n": "52,000", "op": "÷", "by": 10, "steps": True}, {"k": "pvchart", "digits": 52000, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "arrowcards", "n": "52000"}],
         [{"k": "pvslide", "n": "6", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": 6000, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "arrowcards", "n": "6000"}],
-        [{"k": "barbuilder", "story": "A school bus drives 1,200 km in 10 weeks. It drives the same each week. Find how far it drives in 1 week and in 100 weeks.", "target": {"mode": "share", "total": 1200, "groups": 10, "each": "?", "answer": 120, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 1200, "groups": 10, "each": "?", "answer": 120}, {"k": "pvchart", "digits": 12000, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}],
+        [{"k": "barbuilder", "story": "A school bus drives 1,200 km in 10 weeks. It drives the same each week. How far does it drive in 1 week? How far in 100 weeks?", "target": {"mode": "share", "total": 1200, "groups": 10, "each": "?", "answer": 120, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 1200, "groups": 10, "each": "?", "answer": 120}, {"k": "pvchart", "digits": 12000, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}],
     ],
     "exit": [
         [{"k": "pvslide", "n": "5,241", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": 5241, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "arrowcards", "n": "5241"}],
@@ -340,3 +340,51 @@ _sst(L, {
         ({"k": "pvchart", "digits": 4600, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 920, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+
+
+def _bt(n, ans):
+    k = len(str(ans)) - 1
+    lo = ans // 10 ** k * 10 ** k
+    pv = {"k": "pvchart", "digits": ans, "show": "hidden", "cols": C6}
+    nl = {"k": "numberline", "from": lo, "to": lo + 10 ** k, "step": 10 ** (k - 1), "labels": "ends", "marks": [ans]}
+    return [pv, {"k": "arrowcards", "n": str(ans)}, nl], (dict(pv, digits=n), nl)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): × 100 is done; students do × 1,000 (a new chart of the same kind for the last step)
+_b, _t = _bt(314, 314000)
+add_problem(L, "wedo", dict(prompt="Find 314 × 100. Then 314 × 1,000.", svg=shift(314, C6, 3, lab="× 1,000"), work=fr("314 × 100 = 31,400. 314 × 1,000 = {B}"),
+                            a="314,000", notes="Partly worked: 314 × 100 = 31,400 is done. Students find 314 × 1,000: every digit moves 3 places left."),
+            dict(intro="In this problem we finish the last step.", point="× 100 moved the digits 2 places left: 31,400. × 1,000 moves them 3 places left: 314,000.",
+                 steps=["Read the done part: 314 × 100 = 31,400 (2 places left).", "× 1,000: every digit moves 3 places left.", "0s fill the hundreds, tens and ones: students write 314,000."],
+                 say="“× 100 is done: 2 places. × 1,000: how many places? Which way?”", student="“314,000 is 1,000 times the size of 314.”",
+                 ell="Frame: “The digits move ___ places ___.”", tier2="Digit cards 3, 1, 4 on a chart. Move them 3 places, then add 0 cards.",
+                 watch="Writing 31,400 again or 3,140. Response: “× 1,000 is 3 places. Count them on the chart.”",
+                 stuck="Reteach the prerequisite: × 10 moves every digit 1 place left. Show 314 × 10 = 3,140 with digit cards, then do it 2 more times.", tools=[PVT(314000, C6)]),
+            P10("314", "× 1,000", "314,000", "“× 100 is 2 places left. × 1,000 is 3 places: 314,000.”"), best=_b, tools=_t, at=0)
+# decision 7: 3 ★ problems of one type in a row (multiply by 10, 100 or 1,000); a new 58 × 100
+_b, _t = _bt(58, 5800)
+add_problem(L, "youdo", dict(stars=1, prompt="Complete.", work=fr("58 × 100 = {B}"), a="5,800"),
+            dict(intro="In this problem we multiply by 100.", point="★ 2 places left: 5,800.", steps=["Write 58.", "Move 2 places left.", "0s fill the tens and ones."],
+                 tell="“× 100: 2 places.”", ell="Frame: “58 × 100 = ___.”", tier2="Digit cards.", watch="Writing 580. Response: “× 100 is 2 places.”",
+                 stuck="Reteach the prerequisite: × 10 moves every digit 1 place left. Show 58 × 10 = 580 with digit cards, then × 10 again.", tools=[PVT(5800, C6)]),
+            P10("58", "× 100", "5,800"), best=_b, tools=_t, at=2)
+set_stars(L["youdo"][3], 2)     # one-hundredth the size follows as ★★
+_X = "Reteach the prerequisite: × 10 moves every digit 1 place left. Show 34 × 10 = 340 with digit cards on a chart."
+_Y = "Reteach the prerequisite: ÷ 10 moves every digit 1 place right. Show 500 ÷ 10 = 50 with digit cards on a chart."
+_T = "Reteach the prerequisite: 10 tens make 100. Swap a hundred flat for 10 ten rods."
+_I = "Reteach the prerequisite: the inverse. × 100 is undone by ÷ 100. Move digit cards 2 places left, then 2 places right."
+fill_teacher(L, {
+    "prereq": [("“Which way do the digits move? How many places?”", None), ("“÷ 10: which way do the digits move?”", _Y), ("“How many tens in 1 hundred?”", _T)],
+    "ido": [(None, _X), (None, _Y)],
+    "wedo": [(None, None), ("“÷ makes it smaller: up or down? How many rows?”", _Y), ("“How many places did the digits move?”", _X),
+             ("“× 1,000: how many places? Then ÷ 100: how many places back?”", _I), ("“Work out 35 × 10 × 10. Then 35 × 20.”", _X)],
+    "youdo": [(None, _X), (None, _X), (None, _X), (None, _Y), (None, _X), (None, _X), (None, _I), (None, _X),
+              (None, "Reteach the prerequisite: share into equal groups. Share 12 counters into 2 groups, then 1,200 into 10 groups.")],
+    "exit": [("“Read it yourself. How many places? Which way?”", _X), ("“Read it yourself. Work out both.”", _X)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "multiply by 10, 100 or 1,000" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

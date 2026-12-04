@@ -1,0 +1,23 @@
+{"slug": "g3-multiply-by-1-and-0",
+ "slides": [
+  {"n": 1, "say": "Today we multiply by 1 and by 0.", "ask": "What is any number × 0?", "look_for": {"right": "0: groups of nothing make nothing.", "mistake": "Says 4 × 0 = 4: treats × 0 like + 0."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 3?", "look_for": {"right": "1: 24 · 2: 83 · 3: 375 · 4: 200", "mistake": "Writes 425 for 503 − 128: takes the small digit from the big one."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Is 238 closer to 200 or 300?", "look_for": {"right": "1: 24 · 2: 83 · 3: 375 · 4: 200", "mistake": "Writes 73 for 56 + 27: forgets the new ten."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 12 + 0?", "look_for": {"right": "A: 12 · B: 12 · C: 13", "mistake": "Writes 0 for 12 + 0: mixes up + 0 and × 0."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Why is 12 + 0 still 12?", "look_for": {"right": "A: 12 · B: 12 · C: 13", "mistake": "Writes 7 for 4 × 3: adds 4 + 3."}},
+  {"n": 6, "say": "Any number × 1 is the same number, and any number × 0 is 0.", "ask": "What is 4 lots of 0?", "look_for": {"right": "0", "mistake": "Says 4 × 0 = 4."}},
+  {"n": 7, "say": "There is 1 strawberry on each of 4 plates.", "ask": "How many strawberries in all?", "look_for": {"right": "4 and 4", "mistake": "Writes 5: adds 4 + 1."}},
+  {"n": 8, "say": "There are 0 strawberries on each of 4 plates.", "ask": "How many strawberries in all?", "look_for": {"right": "0", "mistake": "Writes 4: counts the plates."}},
+  {"n": 9, "say": "The 1 does not change the number, so 5 × 1 = 5.", "ask": "What is 5 × 3?", "look_for": {"right": "5; 5 × 3 = 15", "mistake": "Writes 6 for 5 × 1: adds 5 + 1."}},
+  {"n": 10, "say": "Let's count the plates and the strawberries on each.", "ask": "How many on each plate?", "look_for": {"right": "6 × 1 = 6", "mistake": "Writes 6 × 6: uses the plates twice."}},
+  {"n": 11, "say": "There are 0 flowers in each of 8 vases.", "ask": "How many flowers in all?", "look_for": {"right": "8 × 0 = 0", "mistake": "Writes 8 × 0 = 8: counts the vases."}},
+  {"n": 12, "say": "Tiny says 9 × 0 = 9.", "ask": "Is Tiny right?", "look_for": {"right": "False: 9 lots of 0 = 0.", "mistake": "Circles True: mixes up × 0 and × 1."}},
+  {"n": 13, "say": "Let's find each product, then compare.", "ask": "What is 379 × 0?", "look_for": {"right": "b) 1 × 7 = 7", "mistake": "Picks 379 × 0: thinks the big number makes a big product."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 7 × 0?", "look_for": {"right": "1: 5 × 1 = 5 · 2: 3, 9, 0 · 3: b) 95 × 0 and c) 0 × 16 · 4: b = 3", "mistake": "Misses 0 × 16: thinks the 0 must come second."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How did you find b without working it out?", "look_for": {"right": "1: 5 × 1 = 5 · 2: 3, 9, 0 · 3: b) 95 × 0 and c) 0 × 16 · 4: b = 3", "mistake": "Writes 7 × 0 = 7: treats × 0 like + 0."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 15 lots of 0?", "look_for": {"right": "1: 11 and 0 · 2: False, 15 lots of 0 = 0.", "mistake": "Writes 12 for 11 × 1: adds 1."}},
+  {"n": 17, "say": "Find the number that makes each fact true.", "ask": "What times 12 makes 0?", "look_for": {"right": "14, 0", "mistake": "Writes 13 for 1 × ? = 14: thinks it is + 1."}},
+  {"n": 18, "say": "Use the rules for × 0 and × 1.", "ask": "What times 25 makes 25?", "look_for": {"right": "b = 0; b = 1", "mistake": "Writes b = 37 for 37 × b = 0."}},
+  {"n": 19, "say": "Eva says 1 × 8 = 9.", "ask": "Is Eva right?", "look_for": {"right": "False: 1 lot of 8 = 8; Eva added.", "mistake": "Circles True: adds 1 + 8."}},
+  {"n": 20, "say": "Look at all the cards before you multiply.", "ask": "Is there a 0 on a card?", "look_for": {"right": "0: one factor is 0, so the product is 0.", "mistake": "Multiplies 3 × 4 × 9 and misses the 0."}}
+ ]}

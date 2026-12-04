@@ -122,7 +122,7 @@ attach(L, {
     ],
     "ido": [
         _gd(intro="5 beanbags. Some are inside the hoop. Some are outside.", steps=["Count the whole: 5.", "Count inside: 3.", "Count outside: 2.", "Say the stem."],
-            tools=PW(5, 3, 2), point="5 is made of 3 and 2. Inside is one part, outside is the other part; all the beanbags are the whole.", say="“How many inside? How many outside? How many altogether?”",
+            tools=PW(5, 3, 2), point="5 is made of 3 and 2. Inside is one part, outside is the other part; all the beanbags are the whole.", say="“How many inside? How many outside? How many in all?”",
             student="“3 is a part and 2 is a part. The whole is 5.”", ell="Point in for inside, out for outside.",
             tier2="Real beanbags and a hoop.", watch="Saying the whole is 3. Response: “That is a part, the ones inside. The whole is all of them. Count them all.”"),
         _gd(intro="Throw the 5 beanbags again.", steps=["Count inside: 4.", "Count outside: 1.", "Say the stem.", "Count all: still 5."],
@@ -142,15 +142,15 @@ attach(L, {
             ell="Show an empty hand: “none, 0.”", tier2="Point to the empty floor: “none.”",
             watch="Saying there is no part. Response: “Outside has none. None is a part: 0.”"),
         _gd(intro="5 teddies. Some hide under the blanket.", steps=["Count the teddies we can see: 3.", "Count on: 4, 5.", "2 are hiding.", "Lift the blanket to check."],
-            tools=PW(5, 3, 2), point="We can find a hidden part: 5 altogether, 3 we can see, so 2 are hiding.", say="“How many are hiding? How do you know?”", student="“3 is a part and 2 is a part. The whole is 5.”",
+            tools=PW(5, 3, 2), point="We can find a hidden part: 5 in all, 3 we can see, so 2 are hiding.", say="“How many are hiding? How do you know?”", student="“3 is a part and 2 is a part. The whole is 5.”",
             ell="Frame: “If 3 is a part, the other part is ___.”", tier2="Count on with fingers from 3.",
-            watch="Saying 5 are hiding. Response: “5 altogether. 3 we can see. Count on from 3 to 5: 2 more.”"),
+            watch="Saying 5 are hiding. Response: “5 in all. 3 we can see. Count on from 3 to 5: 2 more.”"),
     ],
     "youdo": [
         _gd(intro="Look at the hoop. How many beanbags are outside?", steps=["Look outside the hoop.", "Count: 1.", "Circle 1."],
             tools=PW(4, 3, 1), point="Outside is one part: 1 beanbag.", ell="Frame: “1 is a part.”", tier2="Put a finger on the outside beanbag.",
             tell="“Count only outside.”", watch="Circling 3. Response: “Is that inside or outside? We want the outside part.”"),
-        _gd(intro="Look at the hoop. How many beanbags altogether?", steps=["Count inside: 1.", "Count outside: 2.", "Count all: 3. Circle 3."],
+        _gd(intro="Look at the hoop. How many beanbags in all?", steps=["Count inside: 1.", "Count outside: 2.", "Count all: 3. Circle 3."],
             tools=PW(3, 1, 2), point="The whole is both parts together: count all the beanbags.", ell="Frame: “The whole is 3.”", tier2="Touch each beanbag once.",
             tell="“Count all of them.”", watch="Circling 2. Response: “That is a part. The whole is all of them. Count them all.”"),
         _gd(intro="The whole is 4. Color 2 parts.", steps=["Color some cubes red.", "Color the rest blue.", "Say the parts."],
@@ -158,7 +158,7 @@ attach(L, {
             tell="“Color all 4. Use 2 colors.”", watch="Using 1 color. Response: “That is 4 and 0. Can you use 2 colors to show 2 parts?”"),
         _gd(intro="The whole is 5. 2 are inside.", steps=["Count inside: 2.", "Count on as you draw: 3, 4, 5.", "Draw 3 beanbags outside."],
             tools=PW(5, 2, 3), point="★★★ 2 are inside. 3 more make 5, so 3 are outside.", ell="Frame: “If 2 is a part, the other part is 3.”", tier2="Use 5 counters and a paper hoop.",
-            tell="“5 altogether.”", watch="Drawing 5 outside. Response: “5 is the whole, all the beanbags. Count all of them.”", reveals="Finds a missing part. Skip if overloaded."),
+            tell="“5 in all.”", watch="Drawing 5 outside. Response: “5 is the whole, all the beanbags. Count all of them.”", reveals="Finds a missing part. Skip if overloaded."),
     ],
     "exit": [
         _gd(intro="5 beanbags. 1 is inside.", steps=["Count inside: 1.", "Count on: 2, 3, 4, 5.", "Say: “4 are outside. The whole is 5.”"],
@@ -216,7 +216,7 @@ _add26(L, {
     "wedo": [
         (None, HOOP(2, 2)), (None, HOOP(1, 2)), (None, HOOP(5, 0)),
         (None, _S(["Put 5 teddies out. Hide 2 under a cloth.", "Count the ones you see: 3. Count on with fingers: 4, 5.", "Lift the cloth: 2."],
-                  ["Draw 3 teddies and 2 boxes for the hidden ones.", "Count on: 4, 5."], "“5 altogether. 3 we can see, so 2 are hiding.”",
+                  ["Draw 3 teddies and 2 boxes for the hidden ones.", "Count on: 4, 5."], "“5 in all. 3 we can see, so 2 are hiding.”",
                   [PWT(5, 3, "?", answers=[2]), {"k": "fingers", "n": 5}])),
     ],
     "youdo": [
@@ -343,3 +343,42 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “1 is a part and 4 is a part. The whole is 5.”', tool={'k': 'partwhole', 'whole': 5, 'parts': [1, '?'], 'answers': [4]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the whole and the inside part are counted; students count the outside part
+add_problem(L, "wedo", dict(prompt="5 beanbags. How many are inside? How many are outside?", svg=hoop(2, 3, s=60, w=220, h=140),
+                            work=_fr("Inside: 2. Outside: ___"), a="3 outside. “2 is a part and 3 is a part. The whole is 5.”",
+                            notes="Partly worked: the whole (5) and the inside part (2) are already counted. Students count the outside part and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="5 is made of 2 and 3. The inside part is counted: 2. The outside part is 3.",
+                 steps=["Read the first line: inside, 2.", "Count the beanbags outside: 1, 2, 3.", "Say the stem."],
+                 say="“2 are inside. We counted them. How many are outside? Say the stem.”", student="“2 is a part and 3 is a part. The whole is 5.”",
+                 ell="Point in for inside, out for outside.", tier2="Real beanbags and a hoop: 2 inside, 3 outside.",
+                 watch="Saying 5 are outside. Response: “5 is all of them. Count only outside.”",
+                 stuck="Reteach the prerequisite: count to 5 with one touch for each beanbag. Move each beanbag as you count it.", tools=PW(5, 2, 3)),
+            HOOP(2, 3), best=[_M(5, [2, 3]), _P(5, [2, 3]), b.FV(2, 3)], tools=(_M(5, [2, 3]), _DL(5, [2, 3])),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many are outside on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): “2 is a part and 3 is a part. The whole is 5.”',
+                          tool={'k': 'partmat', 'whole': 5, 'parts': [2, 3], 'start': 'whole', 'kind': 'beanbag'}), at=0)
+# decision 7: 3 ★ problems of one type in a row (count the beanbags in the hoop picture, circle the number): outside, all, and a new inside
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Count the beanbags inside. Circle the number.", svg=side(hoop(2, 3, s=50, w=200, h=130), NC(), gap=40), a="2"),
+            dict(intro="Look at the hoop. How many beanbags are inside?", steps=["Look inside the hoop.", "Count: 1, 2.", "Circle 2."],
+                 point="★ Inside is one part: 2 beanbags.", ell="Frame: “2 is a part.”", tier2="Put a finger on each beanbag inside.",
+                 tell="“Count only inside.”", watch="Circling 3. Response: “Is that inside or outside? We want the inside part.”",
+                 stuck="Reteach the prerequisite: inside and outside. Stand inside a hoop, then step outside.", tools=PW(5, 2, 3)),
+            HOOP(2, 3), best=[_P(5, [2, 3]), _M(5, [2, 3], start="parts"), b.FV(2, 3)], tools=(_M(5, [2, 3]), _DL(5, [2, 3])),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many beanbags are inside.', choices=[1, 2, 3], answer=2,
+                          correct_when='Points to or taps 2: 2', tool={'k': 'partwhole', 'whole': 5, 'parts': [2, 3]}), at=2)
+_C = "Reteach the prerequisite: count to 5 with one touch for each object. Move each beanbag as you count it."
+_P2 = "Reteach the prerequisite: part and whole. Put 5 beanbags in a line. Cover some with your hand: a part. Lift your hand: the whole."
+_Z = "Reteach the prerequisite: 0 means none. Show an empty hand: 0 beanbags."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count the red counters only. Point to each red counter and say 1 number."), (None, None)],
+    "ido": [(None, _C), (None, _P2)],
+    "wedo": [(None, None), (None, _C), (None, _C), (None, _Z), (None, "Reteach the prerequisite: count on from 3. Hold up 3 fingers and say 4, 5.")],
+    "youdo": [(None, _C), (None, _C), (None, _C), (None, _P2), (None, "Reteach the prerequisite: count on from 2 to 5 with fingers: 3, 4, 5.")],
+    "exit": [("“Count the inside part. How many are outside?”", "Reteach the prerequisite: count on from 1 to 5 with fingers: 2, 3, 4, 5.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the beanbags. Circle the number." problems

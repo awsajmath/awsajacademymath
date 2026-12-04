@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Different denominators (later steps).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A fraction as counted parts: 3 fifths.</li><li>Improper to mixed: 6/5 = 1 1/5.</li><li>1 whole = 7/7.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot show a fraction as counted equal parts on a bar, run the TA pre-teach: draw 6/10 on a bar, then 6/10 + 2/10: “2 more equal parts need to be shaded in.”</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot show a fraction as counted equal parts on a bar, run the instructional assistant pre-teach: draw 6/10 on a bar, then 6/10 + 2/10: “2 more equal parts need to be shaded in.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts</li><li><b>denominator</b> = the size of the part, it stays</li><li><b>mixed number</b> = wholes and a fraction</li></ul>
 <h4>Teacher words</h4><ul><li>“The denominators are the same. What do we do to the numerators?”</li><li>“Does the bottom number change? Why not?”</li><li>“Show me on the bar: shade more, or cross out.”</li><li>“Your answer is more than 1. Write it as a mixed number.”</li></ul>
 <h4>Routine</h4><p>Read it, model it on a bar, say the rule, combine the numerators, convert if more than 1.</p>""",
@@ -146,7 +146,7 @@ L["warm_guide"] = warm_guide(['multiply', 'fractions', 'time', 'money'], "Give a
 for p, g in zip(L["prereq"], [
     _gd(intro="We count the shaded fifths.", point="A fraction as counted equal parts: 3 fifths.", say="“How many fifths are shaded?”", ell="Count aloud: “1 fifth, 2 fifths, 3 fifths.”",
         tier2="Touch each shaded part.", watch="Writing 3/2 (shaded over unshaded). “The bottom counts ALL the parts.”",
-        stuck="Gate: if this fails, run the TA pre-teach (6/10 on a bar) first."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (6/10 on a bar) first."),
     _gd(intro="We write 6/5 as a mixed number.", point="Improper to mixed: 6/5 = 5/5 + 1/5 = 1 1/5.", say="“How many fifths make 1 whole?”", ell="Frame: “6/5 is ___ whole and ___ fifth.”",
         tier2="Draw two bars in fifths and shade 6 parts.", watch="Writing 1 6/5. “Take the whole out first: 6 − 5 = 1 left.”"),
     _gd(intro="We write 1 whole as sevenths.", point="1 whole = 7/7.", say="“1 = how many sevenths?”", ell="Choral: “1 whole is 7 sevenths.”",

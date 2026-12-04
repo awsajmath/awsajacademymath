@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Ordering a whole set (next step). Comparing 14% and 0.4 by the digits. Mixed numbers and improper fractions.",
     strands=["divide facts (fluency)", "percentages (last week)", "algebra (last month)", "decimals (last term)"],
     checks=["31% means 31 out of 100.", "4 fifths = 80 hundredths (× 20).", "0.1 = 10 hundredths."],
-    gate="if “percent = out of 100” is not secure, shade 31 on a hundred square, then 1 fourth → 25 hundredths → 0.25 → 25% (TA pre-teach).",
+    gate="if “percent = out of 100” is not secure, shade 31 on a hundred square, then 1 fourth → 25 hundredths → 0.25 → 25% (instructional assistant pre-teach).",
     vocab=[("percent", "out of 100"), ("decimal", "a number with a decimal point"), ("hundredths", "1 whole split into 100 equal parts")],
     words=["“What does the percent mean? Out of how many?”", "“How many hundredths is that? So what is the decimal?”",
            "“Can we make the denominator 10 or 100?”", "“Before you compare, put them in the same form.”"],

@@ -61,7 +61,7 @@ L = dict(
                    "One child picks the start number; another says 'on' or 'back'."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the number that comes after 39.", svg=stack(ntrack(36, 40, s=72, hide=(40,)), cards([40, 30], w=90, h=104, fs=62, gap=70), gap=36, write=True),
+        dict(stars=1, prompt="Circle the number that comes after 39.", svg=stack(ntrack(36, 40, s=72, hide=(40,)), cards([40, 30], w=90, h=104, fs=62, gap=70), gap=36),
              a="40"),
         dict(stars=1, prompt="Circle the number that comes before 20.", svg=stack(ntrack(19, 22, s=72, hide=(19,)), cards([21, 19], w=90, h=104, fs=62, gap=70), gap=36, write=True),
              a="19 (on the right)"),
@@ -341,3 +341,56 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes after 29.', choices=[19, 20, 21], answer=20, correct_when='Points to or taps 20: 20 and 30', tool={'k': 'numbertrack', 'from': 15, 'to': 35, 'hide': [20, 30]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type: say the next number): 26, 27, 28, 29 are already said (shaded); children say 30
+add_problem(L, "wedo", dict(prompt="We say 26, 27, 28, 29. You say the next number.", svg=ntrack(26, 30, s=90, hide=(30,), fill={n: LIGHT for n in range(26, 30)}),
+                            a="30. “After 29 comes 30: a new ten.”",
+                            notes="Partly worked: 26, 27, 28, 29 are said (the yellow boxes). Point along them together, then the class says the next number: 30."),
+            dict(intro="In this problem we finish the last step.", point="26 to 29 are done. After 29 comes a new ten: thirty. It is like 19 and 20.",
+                 steps=["Point to each yellow box and say it together: 26, 27, 28, 29.", "Point to the gap.", "The class says: “30.”"],
+                 say="“26, 27, 28, 29 ... You say?”", student="“After 29 comes 30.”",
+                 ell="Forced choice: “30 or 20?”", tier2="Count on along a floor track and step onto the gap.",
+                 watch="Saying “twenty-ten”. Response: “After 19 comes 20. After 29 comes 30.”",
+                 stuck="Reteach the prerequisite: after 19 comes 20. Count 15 to 20 on the hundred square, then 25 to 30.", tools=[HS(shade=[29, 30])]),
+            _AFT(29, 30, 25, 31, "“After 29 comes a new ten: 30.”"),
+            best=[NT(20, 40, marker=29, hide=[30]), HU(100, window=[21, 40], hide=[30]), bt.CS(10, **{"from": 0})], tools=(NT(25, 31, marker=29, hide=[30]), HU(100, window=[21, 40], hide=[30])),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that comes after 29.', choices=[20, 30, 31], answer=30,
+                          correct_when='Points to or taps 30', tool={'k': 'numbertrack', 'from': 25, 'to': 31, 'hide': [30], 'marker': 29}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (circle the number that comes after ...): after 39, then a new after 29 and a new after 30
+def _after(a, lo, choices, at):
+    n = a + 1
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Circle the number that comes after {a}.",
+                                 svg=stack(ntrack(lo, n, s=72, hide=(n,)), cards(choices, w=90, h=104, fs=62, gap=70), gap=36), a=str(n)),
+                dict(intro=f"In this problem we find the number after {a}.", steps=[f"Point and say: {', '.join(str(i) for i in range(lo, n))}.", "Step to the gap.", f"Circle {n}."],
+                     point=f"★ The next number is 1 more. After {a} comes {n}.", ell=f"Frame: “{n} comes after {a}.”", tier2="Count on along a floor track.",
+                     tell="“Say the numbers. Then step forward.”", watch=f"Circling {[c for c in choices if c != n][0]}. Response: “Say it with me: {', '.join(str(i) for i in range(lo, n))} ...?”",
+                     stuck="Reteach the prerequisite: the next number. Play I say, you say from 10 to 20 first.", tools=[HS(shade=[a, n])]),
+                _AFT(a, n, lo, n + 1, f"“After {a} comes {n}.”"),
+                best=[NT(lo, n + 1, marker=a, hide=[n]), HU(100, window=[21, 40], hide=[n])], tools=(NT(lo, n + 1, marker=a, hide=[n]), HU(100, window=[21, 40], hide=[n])),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that comes after {a}.', choices=sorted(choices), answer=n,
+                              correct_when=f'Points to or taps {n}', tool={'k': 'numbertrack', 'from': lo, 'to': n + 2, 'hide': [n], 'marker': a}),
+                at=at)
+
+
+_after(29, 26, [20, 30], 1)
+_after(30, 27, [31, 13], 2)
+_NX = "Reteach the prerequisite: the next number. Play I say, you say from 10 to 20 first."
+_TEN = "Reteach the prerequisite: after 19 comes 20. Count 15 to 20 on the hundred square, then 25 to 30."
+fill_teacher(L, {
+    "prereq": [(None, _NX), (None, "Reteach the prerequisite: count to 10 on fingers, one finger for each number.")],
+    "ido": [(None, "Reteach the prerequisite: count to 10 together, then say what comes after 10."), (None, _TEN)],
+    "wedo": [(None, None), (None, _TEN), (None, _TEN), (None, "Reteach the prerequisite: say 1, 2, 3, then 21, 22, 23 while pointing on the hundred square."),
+             (None, "Reteach the prerequisite: count back from 10. Walk back along a floor track.")],
+    "youdo": [(None, _TEN), (None, None), (None, None), (None, "Reteach the prerequisite: count back 1. Stand on 20 on a floor track and step back: 19."),
+              (None, "Reteach the prerequisite: count along a full track first, then cover one number."),
+              (None, "Reteach the prerequisite: say 1, 2, 3, 4, then 21, 22, 23, 24 while pointing on the hundred square.")],
+    "exit": [("“What comes after 19? What comes after 29?”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the number that comes after ..." problems

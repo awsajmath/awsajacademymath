@@ -212,7 +212,7 @@ def _sub(k, letter, v, c=0, op="+"):
 
 SUP = {
     "prereq": [_sub(3, "cube", 5),
-               _S(["Show 4 cubes each with an x sticker: 4 groups of x.", "4x is 4 × x, not 4 + x."], ["Draw 4 equal boxes labelled x."], "“A number next to a letter means multiply.”",
+               _S(["Show 4 cubes each with an x sticker: 4 groups of x.", "4x is 4 × x, not 4 + x."], ["Draw 4 equal boxes labeled x."], "“A number next to a letter means multiply.”",
                   [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "x", "total": "?"}]),
                _S(["Make 3 groups of 5 counters: 15. Add 1 more: 16."], ["Cover the + 1 with a card. Work out 3 × 5 first."], "“Multiply first, then add.”", [CT(16), MC(3)])],
     "ido": [_sub(2, "a", 5, 1),

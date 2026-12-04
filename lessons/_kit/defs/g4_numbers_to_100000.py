@@ -88,7 +88,7 @@ L["guide"] = guide(
     avoid="Reading digit by digit (“three, six, eight ...”); numbers past 100,000 (next step); rounding.",
     strands=["multiply (fluency)", "money (last term)", "mass (last term)", "fractions (last term)"],
     checks=["2,571 from a chart.", "The 5 in 5,402 is 5,000.", "The 0 in 2,050 holds the hundreds."],
-    gate="if reading a Th H T O chart is not secure, build 2,571 with counters first (TA pre-teach).",
+    gate="if reading a Th H T O chart is not secure, build 2,571 with counters first (instructional assistant pre-teach).",
     vocab=[("ten thousands", "10 thousands"), ("place value", "what a digit is worth in its place"), ("comma", "splits the thousands from the ones")],
     words=["“What number is shown?”", "“What is the value of this digit? How do you know?”", "“Read it in two parts. Where is the comma?”", "“Which places changed? Why?”"],
     routine="Read it, put it on the chart, say each digit's value, write it in numerals and words, explain the 0.",
@@ -359,3 +359,57 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_PL = ("ten thousands", "thousands", "hundreds", "tens", "ones")
+
+
+def _read(n, say=None):
+    """a "What number is shown?" support card for a 5-digit number"""
+    d = [int(c) for c in f"{n:05d}"]
+    return S([f"Put {d[0]}, {d[1]}, {d[2]}, {d[3]} and {d[4]} counters in the TTh, Th, H, T, O columns.", "Count each column. Write the digits.", "Put the comma before the last 3 digits."],
+             [f"Write {d[0] * 10000:,} + {d[1] * 1000:,} + {d[2] * 100} + {d[3] * 10} + {d[4]}.", f"Write {n:,}."],
+             say or "“How many in each place? That is the digit.”", [PS(f"{n:,}")])
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): each place is counted; students write the number
+add_problem(L, "wedo", dict(prompt="What number is shown?", svg=pvc(21314, C5), work=fr("2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones is " + bx("21,314") + "."),
+                            a="21,314", notes="Partly worked: each place is counted. Students write the number with the comma."),
+            dict(intro="In this problem we finish the last step.", point="Each place is counted: 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones. Students write 21,314. The comma comes before the last 3 digits.",
+                 steps=["Read the line: 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones.", "Write the digits in order: 2, 1, 3, 1, 4.", "Put the comma: 21,314."],
+                 say="“Each place is counted. Write the number. Where does the comma go?”", student="“The number is 21,314. Twenty-one thousand, three hundred fourteen.”",
+                 ell="Frame: “The number is ___.”", tier2="Counters on a chart: count each column again.",
+                 watch="Writing 2,1314. Response: “The comma goes before the last 3 digits.”",
+                 stuck="Reteach the prerequisite: read a 4-digit number from counters. Build 1,314 on a Th H T O chart.", tools=[PVT(21314, C5)]),
+            _read(21314, "“Read 21, say thousand, read 314.”"),
+            best=[PVT(21314, C5), {"k": "base10", "a": 21314, "op": "show"}], tools=(PVT(21314, C5), PVT(21314, C5)), at=0)
+# decision 7: 3 ★ problems of one type in a row (What number is shown?): 24,153 and new 31,205 and 42,163; then the value of the 3 and the missing part
+for _n, _at in ((31205, 1), (42163, 2)):
+    _ds = f"{_n:,}"; _d = [int(c) for c in f"{_n:05d}"]
+    add_problem(L, "youdo", dict(stars=1, prompt="What number is shown?", svg=pvc(_n, C5), work=fr(bx(_ds)), a=_ds),
+                dict(intro="In this problem we read a number from counters.",
+                     point=", ".join(f"{v} {p}" for v, p in zip(_d, _PL)) + f": {_ds}." + (" No tens: write 0." if _d[3] == 0 else ""),
+                     steps=["Count each place.", "Write it." + (" Write 0 for the empty tens." if _d[3] == 0 else ""), "Put the comma."],
+                     ell="Frame: “There are ___ ten thousands ...”", tier2="Point and count.",
+                     watch=("Writing 3,125. Response: “The tens are empty. Write 0.”" if _d[3] == 0 else f"Writing {str(_n)[0]},{str(_n)[1:]}. Response: “The comma goes before the last 3 digits.”"),
+                     tell="“Count every place.”", stuck="Reteach the prerequisite: read a 4-digit number from counters. Build 2,571 on a Th H T O chart.", tools=[PVT(_n, C5)]),
+                _read(_n), best=[PVT(_n, C5), {"k": "base10", "a": _n, "op": "show"}], tools=(PVT(_n, C5), PVT(_n, C5)), at=_at)
+_R = "Reteach the prerequisite: read a 4-digit number from counters. Build 2,571 on a Th H T O chart and count each column."
+_V = "Reteach the prerequisite: the value of a digit in a 4-digit number. In 5,402, the 5 is 5 thousands: 5,000."
+_X = "Reteach the prerequisite: 10 hundreds make 1 thousand. Swap 10 hundred counters for 1 thousand counter."
+_N = "Reteach the prerequisite: count in 1,000s on a number line: 60,000, 61,000, 62,000."
+fill_teacher(L, {
+    "prereq": [("“Count each column. Where does the comma go?”", None), ("“Which place is the 5 in?”", "Reteach the prerequisite: the value of a digit in a 3-digit number. In 348, the 4 is 40."),
+               ("“Cover the 0. What number is left?”", "Reteach the prerequisite: the 0 placeholder. Build 2,050 with no hundreds counters.")],
+    "ido": [(None, _R), ("“3 more tens. 3 more hundreds. Which places change?”", _X)],
+    "wedo": [(None, None), ("“Which place is the 5 in? What is it worth?”", _V), ("“Count 4 places from the right. Is it a 6?”", _V),
+             ("“What is each mark worth? Count in 1,000s.”", _N), ("“Is Tiny right? Build 40,020.”", "Reteach the prerequisite: the 0 placeholder. Build 4,020 and 40,020 side by side.")],
+    "youdo": [(None, _R), (None, None), (None, None), (None, _V), (None, _V), (None, _V),
+              (None, "Reteach the prerequisite: read a number in 2 parts. Say 41, then thousand, then 206."), (None, _N), (None, _X),
+              (None, "Reteach the prerequisite: the 0 placeholder. Build 30,500 and 3,500 side by side.")],
+    "exit": [("“Read it yourself. Read it in 2 parts.”", _V), ("“Read it yourself. One part for each place that is not 0.”", _V)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What number is shown?" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

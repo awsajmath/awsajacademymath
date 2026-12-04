@@ -115,7 +115,7 @@ L["guide"] = guide(
     avoid="Joining freehand curves. Plotting before checking the scale. Scales with uneven jumps.",
     strands=["multiply facts (fluency)", "time (last week)", "money (last month)", "subtract (last term)"],
     checks=["Count in 10s.", "Count in 5s.", "100 ÷ 2 = 50."],
-    gate="if reading a scale that goes up in 2s, 5s or 10s is not secure, read values off a 2s and a 10s scale first (TA pre-teach).",
+    gate="if reading a scale that goes up in 2s, 5s or 10s is not secure, read values off a 2s and a 10s scale first (instructional assistant pre-teach).",
     vocab=[("scale", "the numbers along the side"), ("axis", "the number line across or up the side"), ("plot", "mark a point: across, then up")],
     words=["“What is the greatest number? What scale reaches it?”", "“Same jump every line.”", "“Across to the time, then up to the value.”",
            "“Join the points with a ruler.”"],

@@ -53,9 +53,9 @@ L = dict(
         dict(q=f'How many apples? Touch each one.{V(line_of("apple", 3, s=70, gap=26))}', a="3", slide="How many apples? Touch each one and count."),
     ],
     intro=dict(
-        vocab=[("count", "touch each one, say a number"), ("altogether", "all of them"), ("same amount", "the same how many")],
+        vocab=[("count", "touch each one, say a number"), ("in all", "all of them"), ("same amount", "the same how many")],
         svg=side(caption(touch_count("button", 4, s=70, gap=16), "count"),
-                 caption(loop_around(dice_of("flower", 5, s=170, ps=58)), "altogether"),
+                 caption(loop_around(dice_of("flower", 5, s=170, ps=58)), "in all"),
                  caption(side(grid_of("fish", 4, per=2, s=62, gap=14), line_of("fish", 4, s=56, gap=10), gap=36), "same amount"), gap=56),
         rule="Touch each one and say a number. The last number tells how many.",
         stem="There are 4 ___. I counted 4.",
@@ -108,7 +108,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the cookies out loud. How many?", svg=line_of("cookie", 5, s=92, gap=30), work="",
-             a="5 (touches each cookie once and says “5 altogether”)"),
+             a="5 (touches each cookie once and says “5 in all”)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list (the same as the set {"learn", "ido", "wedo"}) so the lesson stays JSON-safe
@@ -124,19 +124,19 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud; children point first, then circle. Rotate: size, sorting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Say the number names 1 to 5 in order: touch 5 stones.</li><li>Touch and count 3 apples; the last number tells how many: 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 4 objects touching each one once, pause. Count real objects one by one, moving each into a line, before any dice or pictures.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>altogether</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
-<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“How many did you count?”</li><li>“Where can you see 4 or 5?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>in all</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
+<h4>Teacher words</h4><ul><li>“How many are there in all?”</li><li>“How many did you count?”</li><li>“Where can you see 4 or 5?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, check it. Chant 1 to 5 first, then touch and count; stress the last number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Chant 1 to 5 together.</li><li>Touch and count each set: 4 chicks.</li><li>Say the last number: “There are 4 chicks.”</li><li>Count 5 strawberries, then see 5 on a dice: same amount.</li></ol>
 <h4>Watch for</h4><ul><li><b>Skips or touches one twice:</b> “Touch each one. One number for each.” Move the objects into a line.</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Match a picture to the number 4 or 5, sort picture cards into 2 hoops (stand up for 5, sit for 4), say the sentence, then the feely bag.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: 3 fish are counted (1, 2, 3); children count on 4, 5 and circle 5. Then match a picture to the number 4 or 5, sort picture cards into 2 hoops (stand up for 5, sit for 4), say the sentence, then the feely bag.</p>
 <h4>Watch for</h4><ul><li><b>Counts again when asked how many:</b> “You said 5, so there are 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the picture. Check every child's first ★ problem within 2 minutes. Counters on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count, recognize, find 4 and 5. Do 4 before 5. Leave the spread-out stars (★★) and the dice drawing (★★★) until counting 4 and 5 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle 4 or 5). Leave coloring 4, the spread-out stars and the dice drawing (Extra Practice) until counting 4 and 5 is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 in all”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 or 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
+<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 or 5 ___.” “There are ___ in all.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 1 slides and adult-led ideas (hoop sort, picture cards, feely bag); sheet ideas from the MW4K Count the Pictures and Identifying Number 4s sheets, redrawn. Materials: 2 hoops, picture cards showing 4 and 5, multilink cubes, a feely bag, counters, a big dice.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
@@ -145,13 +145,13 @@ for p, g in zip(L["prereq"], [
     _gd(intro="Here are 5 stones. We say a number on each one.", steps=["Touch the first stone: 1.", "Touch the next stone: 2.", "Go on: 3, 4, 5."], tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 1}], point="Say the number names 1 to 5 in order: each number is 1 more, one for each stone.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
         tier2="Put 5 real mats on the floor; the child jumps from mat to mat and says each number.",
         watch="Saying numbers out of order (1, 2, 4). Response: chant 1 to 5 slowly together, pointing to each stone."),
-    _gd(intro="Here are some apples. How many?", steps=["Touch each apple once.", "Say 1, 2, 3.", "The last number is how many: 3."], tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, {"k": "tenframe", "count": 3}], point="Touch each one; the last number tells how many.", say="“How many apples altogether? How do you know?”", ell="Frame: “There are 3 apples.”",
+    _gd(intro="Here are some apples. How many?", steps=["Touch each apple once.", "Say 1, 2, 3.", "The last number is how many: 3."], tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, {"k": "tenframe", "count": 3}], point="Touch each one; the last number tells how many.", say="“How many apples in all? How do you know?”", ell="Frame: “There are 3 apples.”",
         tier2="Give 3 real counters; the child moves each one as they count.",
         watch="Counting again from 1 when asked how many. Response: “You said 3 last. The last number tells how many. So there are 3.”",
         stuck="Gate: if a child cannot count 4 objects touching each once, count real objects in a line before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Touch each one and say a number. The last number tells how many.",
-                       ell="Pre-teach 3 words: count (touch and say), altogether (arms round the group), same amount (two hands level).",
+                       ell="Pre-teach 3 words: count (touch and say), in all (arms round the group), same amount (two hands level).",
                        student="“There are 4 ___. I counted 4.” Rehearse: choral, partner, on your own.",
                        tier2="Model first with real objects on a five frame or in a line. Leave them out while the child says the total.")
 for p, g in zip(L["ido"], [
@@ -191,7 +191,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing 5 or more. Response: “Count your dots. Do you have 4? Cross one out.”", reveals="Can count out a set to match. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Here are some cookies. Count them out loud.", steps=["Touch each cookie once.", "Say 1, 2, 3, 4, 5.", "Say: “5 altogether.”"], tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "tenframe", "count": 5}], point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 altogether”. Note who touches twice or counts again.",
+    _gd(intro="Here are some cookies. Count them out loud.", steps=["Touch each cookie once.", "Say 1, 2, 3, 4, 5.", "Say: “5 in all.”"], tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "tenframe", "count": 5}], point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 in all”. Note who touches twice or counts again.",
         ell="Frame: “There are 5 cookies.”", tier2="Allow the child to move each cookie card as they count.",
         watch="Touching one cookie twice (says 6). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -251,7 +251,7 @@ _add26(L, {
     ],
     "exit": [
         _S(["Give 5 real cookies or cookie cards.", "Move each one as you count it."], ["Touch each cookie once.", "Say the last number: 5."],
-           "“One touch, one number. 5 altogether.”", [_TF(5), {"k": "counters", "n": 5, "color": "yellow"}]),
+           "“One touch, one number. 5 in all.”", [_TF(5), {"k": "counters", "n": 5, "color": "yellow"}]),
     ],
 })
 
@@ -315,6 +315,7 @@ _sst(L, {
 # ---------- No-pencil way (handoff/team/NOPENCIL.md, Tim 28 Nov): every problem can also be answered without writing:
 # point, tap, hold up fingers or a card, build, sort, match or say. Generated by rule from each problem, then checked by hand.
 from lessons import set_nopencil  # noqa: E402
+from defs._pk_a import np_pic  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'dice', 'n': 1, 'value': 3}),
@@ -331,8 +332,8 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 strawberries. 5 dots. The same amount.', tool={'k': 'matchline', 'a': 5, 'b': 5, 'kind_a': 'strawberry', 'kind_b': 'dot'}),
     ],
     "wedo": [
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['dice', '5'], ['pencil pot', '4']], correct_when='Moves or points each one to its match: dice to 5; pencil pot to 4', tool={'k': 'dice', 'n': 1, 'value': 5}),
-        dict(mode='sort', prompt='Put each one in its group.', groups={'4': ['cars', 'frogs'], '5': ['birds', 'bees']}, correct_when='Moves or points each one to its group: 4: cars, frogs; 5: birds, bees', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 4}, {'kind': 'fish', 'n': 4, 'color': 'green'}, {'kind': 'star', 'n': 5}, {'kind': 'flower', 'n': 5}]}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['dice', '5'], ['pencil pot', '4']], pics={'dice': np_pic(dice(5, s=130)), 'pencil pot': np_pic(pot(4, s=62))}, correct_when='Moves or points each one to its match: dice to 5; pencil pot to 4', tool={'k': 'dice', 'n': 1, 'value': 5}),
+        dict(mode='sort', prompt='Put each one in its group.', groups={'4': ['cars', 'frogs'], '5': ['birds', 'bees']}, pics={'cars': np_pic(grid_of('car', 4, per=2, s=56, gap=16)), 'birds': np_pic(dice_of('bird', 5, s=150, ps=40)), 'frogs': np_pic(scat('frog', 4, w=180, h=180, s=60, seed=4)), 'bees': np_pic(grid_of('bee', 5, per=3, s=62, gap=12))}, correct_when='Moves or points each one to its group: 4: cars, frogs; 5: birds, bees', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 4}, {'kind': 'fish', 'n': 4, 'color': 'green'}, {'kind': 'star', 'n': 5}, {'kind': 'flower', 'n': 5}]}),
         dict(mode='say', prompt='Show it with counters and say it.', frame='There are ___ ___.', correct_when='Shows it and says it: “There are 5 pencils.”', tool={'k': 'countmat', 'n': 5, 'kind': 'pencil', 'layout': 'line'}),
         dict(mode='point', prompt='Point to the shape with 4 cubes.', correct_when='Points to The red shape (4 cubes). The blue line has 5 cubes.', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'red', 'len': 4, 'color': 'red'}, {'name': 'blue', 'len': 5, 'color': 'blue'}], 'units': True}),
     ],
@@ -343,6 +344,74 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 4 dots', tool={'k': 'dice', 'n': 1, 'value': 4}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (touches each cookie once and says “5 altogether”)', tool={'k': 'countmat', 'n': 5, 'kind': 'cookie', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (touches each cookie once and says “5 in all”)', tool={'k': 'countmat', 'n': 5, 'kind': 'cookie', 'layout': 'line'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs import _pk_a as _A  # noqa: E402
+
+
+def _counted(kind, n, k, s=80, gap=24):
+    """n pictures in a line; the first k are already counted (their numbers under them, in blue, like touch_count)."""
+    body = _A._pics(kind, [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)], s)
+    body += "".join(f'<text x="{6+s/2+i*(s+gap)}" y="{s+46}" {_A._F} font-size="30" font-weight="700" fill="{_A.BLU}" text-anchor="middle">{i+1}</text>'
+                    for i in range(k))
+    return svg._svg(12 + n * (s + gap) - gap, s + 56, body)
+
+
+_NC45 = lambda: numcards([4, 5], w=80, h=92, fs=62, gap=70)
+# decision 7: a partly worked We Do 1 (the I Do 1 type, count how many): 3 fish are counted, children count on 4, 5 and circle 5
+add_problem(L, "wedo", dict(prompt="How many fish? Circle the number.", svg=stack(_counted("fish", 5, 3, s=86, gap=26), _NC45(), gap=30),
+                            a="5. “There are 5 fish.”", notes="Partly worked: the first 3 fish are counted (1, 2, 3). Children count on: 4, 5, and circle 5."),
+            dict(intro="In this problem we finish the last step.", point="3 fish are counted: 1, 2, 3. Count on: 4, 5. The last number tells how many: 5.",
+                 steps=["Read the numbers with me: 1, 2, 3.", "Touch the next fish: 4. The last fish: 5.", "Children circle 5."],
+                 say="“1, 2, 3 are counted. Touch the next fish. What comes next? How many fish?”", student="“There are 5 fish.”",
+                 ell="Frame: “There are ___ fish.”", tier2="Put a counter on each fish, then move the counters into a five frame.",
+                 watch="Starting again at 1 on the fourth fish. Response: “We said 1, 2, 3. What comes next?”",
+                 stuck="Reteach the prerequisite: say the numbers 1 to 5 in order. Jump on 5 mats and say a number on each.",
+                 tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "numcards", "from": 4, "to": 5}]),
+            _S(["Put 5 toy fish in a line. Count 3 with the class: 1, 2, 3.", "Children touch the next fish: 4, then 5.", "Find the number card 5."],
+               ["Point to the blue numbers 1, 2, 3.", "Point to the next fish: 4, 5. Circle 5."], "“1, 2, 3 ... 4, 5. The last number tells how many: 5.”",
+               [_TF(5), {"k": "numcards", "from": 4, "to": 5}]),
+            best=[CM(5, "fish", "line"), TF5(5), bt.NC(4, 5)], tools=(CM(5, "fish", "line"), bt.NC(4, 5)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many fish.', choices=[4, 5, 6], answer=5,
+                          correct_when='Points to or taps 5: 5 fish', tool={'k': 'countmat', 'n': 5, 'kind': 'fish', 'layout': 'line'}),
+            at=0)
+# decision 7: 3 ★ problems of one type in a row (how many? circle the number): new apples (4), cars (5) and flowers (4), then the ducks (5)
+for _k, _pl, _n, _at in (("apple", "apples", 4, 1), ("car", "cars", 5, 2), ("flower", "flowers", 4, 3)):
+    add_problem(L, "youdo", dict(stars=1, prompt=f"How many {_pl}? Circle the number.",
+                                 svg=stack(line_of(_k, _n, s=70, gap=18), _NC45(), gap=30), a=str(_n)),
+                dict(intro=f"Here are some {_pl}. How many?", steps=[f"Touch each {_k}.", "Say " + ", ".join(str(i + 1) for i in range(_n)) + ".", f"The last number is {_n}.", f"Circle {_n}."],
+                     point=f"★ Count {_n} {_pl} and find the number {_n}.", ell=f"Frame: “There are {_n} {_pl}.”", tier2=f"Put a counter on each {_k} as you count.",
+                     tell="“Touch each one. The last number tells how many.”",
+                     watch=f"Circling {9 - _n} (missed or counted a {_k} twice). Response: “Touch each {_k} again, slowly.”",
+                     stuck="Reteach the prerequisite: one touch, one number. Move 5 real counters into a line as you count them.",
+                     tools=[{"k": "counters", "n": _n, "color": "red"}, {"k": "numcards", "from": 4, "to": 5}]),
+                _S([f"Put a counter on each {_k}.", "Move the counters into a five frame." + (" 1 box is empty: 4." if _n == 4 else " Full: 5.")],
+                   [f"Cross off each {_k} as you count.", "Circle the number you said last."], f"“The last number tells how many: {_n}.”",
+                   [_TF(_n), {"k": "numcards", "from": 4, "to": 5}]),
+                best=[CM(_n, _k, "line"), TF5(_n), bt.NC(4, 5)], tools=(TF5(_n), bt.NC(4, 5)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {_pl}.', choices=[4, 5, 6], answer=_n,
+                              correct_when=f'Points to or taps {_n}: {_n}', tool={'k': 'countmat', 'n': _n, 'kind': _k, 'layout': 'line'}),
+                at=_at)
+move(L, "youdo", 0, 3)               # the ducks (3 and 2 in rows, too tall for a third problem on the sheet) go fourth: ★, Extra Practice
+set_stars(L["youdo"][4], 2)          # "Color 4 balls" (count out 4 and stop) follows as ★★
+_O = "Reteach the prerequisite: one touch, one number. Move 5 real counters into a line as you count them."
+_N = "Reteach the prerequisite: say the numbers 1 to 5 in order. Jump on 5 mats and say a number on each."
+fill_teacher(L, {
+    "prereq": [(None, _N), (None, None)],
+    "ido": [(None, _O), (None, "Reteach the prerequisite: same amount. Match 5 counters to 5 dots, 1 to 1: none left over.")],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count a set, then find the number. Count 4 counters, then point to the card 4."),
+             (None, "Reteach the prerequisite: 4 or 5? Put a counter on each picture and fill a five frame: 4 has 1 empty box."),
+             (None, "Reteach the prerequisite: the last number tells how many. Count 3 cubes, then ask “How many?”"),
+             (None, "Reteach the prerequisite: count cubes by touch. Count the 2 shapes on the table first, then in the bag.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _O),
+              (None, "Reteach the prerequisite: count out and stop. Give me 3 counters from a pile, then 4."),
+              (None, "Reteach the prerequisite: big is not more. Count 2 big blocks and 3 small blocks: which has more?"),
+              (None, "Reteach the prerequisite: same amount. Put a counter on each dice dot, then draw a dot for each counter.")],
+    "exit": [("“Count the cookies out loud. Touch each one. How many?”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number." problems

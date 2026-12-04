@@ -137,7 +137,7 @@ attach(L,
         _gd(intro="In this problem we find 12: a full ten and 2.",
             steps=["Point to the full frame: 10.", "Count on: 11, 12.", "Circle 12."],
             tools=[TF(12)],
-            point="12 is 10 and 2: the full frame is 10, then count on 2.", say="“How many altogether? How do you know the full frame is 10?”", ell="Frame: “I can see 1 ten and 2.”",
+            point="12 is 10 and 2: the full frame is 10, then count on 2.", say="“How many in all? How do you know the full frame is 10?”", ell="Frame: “I can see 1 ten and 2.”",
             tier2="Build it with real counters.", watch="Circling 2. Response: “Count the full frame too: 10. Then 11, 12.”",
             stuck="Gate: if a child cannot count to 10 in order, count on and back to 10 every day first."),
     ],
@@ -374,3 +374,41 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[10, 11, 12], answer=11, correct_when='Shows 11 (the 11 card): 11 comes after 10; 11, 12, 13', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 10, 'hide': [11, 13]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the children have counted 9, 10, 11; students say the next number
+add_problem(L, "wedo", dict(prompt="The children count. What comes after 11?", svg=kids_count([9, 10, 11, "?"], h=130, gap=110),
+                            work=_fr("9, 10, 11 ... After 11 comes ___."), a="12. “12 comes after 11.”",
+                            notes="Partly worked: the count 9, 10, 11 is already said. Students say the next number: 12. All say: '12 comes after 11.'"),
+            dict(intro="In this problem we finish the last step.", point="Counting keeps going in the same order: after 11 comes 12. 12 is 10 and 2.",
+                 steps=["Read the count with the class: 9, 10, 11.", "Point to the next child.", "Say: “12 comes after 11.”"],
+                 say="“9, 10, 11 ... What comes next?”", student="“12 comes after 11.”",
+                 ell="Frame: “___ comes after 11.”", tier2="Step along a floor number track: 9, 10, 11, 12.",
+                 watch="Saying 13 or 21. Response: “Say it with me from 9: 9, 10, 11 ... 12.”",
+                 stuck="Reteach the prerequisite: count to 10 and say what comes next. Count 7, 8, 9 on a track and step to 10.", tools=[NT(9, 13, marker=11, hide=[12]), TF(12)]),
+            _after(11, 9, 13), best=[b.NT(9, 13, marker=11, hide=[12]), _TT(2), b.RK(12)], tools=(b.CT(10, 2), b.NT(9, 13, marker=11, hide=[12])),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that comes after 11.', choices=[11, 12, 13], answer=12,
+                          correct_when='Points to or taps 12: 12. “12 comes after 11.”', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 11, 'hide': [12]}), at=0)
+# decision 7: 3 ★ problems of one type in a row (what comes next, circle it): after 11, after 12, and a new after 10
+add_problem(L, "youdo", dict(stars=1, prompt="Circle the number that comes after 10.", svg=stack(ntrack(8, 11, s=78, hide=(11,)), cards([9, 11], w=90, h=104, fs=62, gap=70), gap=36, write=True),
+                             a="11 (on the right)"),
+            dict(intro="In this problem we find the number after 10.", steps=["Count along the track: 8, 9, 10.", "Say the next number: 11.", "Circle 11."],
+                 tools=[NT(8, 11, marker=10, hide=[11]), TF(11)], point="★ After 10 comes 11: 10 and 1 more.", ell="Frame: “11 comes after 10.”",
+                 tier2="Step along a floor number track.", tell="“Count along, then say the next number.”", watch="Circling 9. Response: “9 comes before 10. What comes after?”",
+                 stuck="Reteach the prerequisite: count to 10 and say what comes next. Count 7, 8, 9 on a track and step to 10."),
+            _after(10, 8, 11), best=[b.NT(8, 11, marker=10, hide=[11]), _TT(1), b.RK(11)], tools=(b.CT(10, 1), b.NT(8, 11, marker=10, hide=[11])),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that comes after 10.', choices=[9, 10, 11], answer=11,
+                          correct_when='Points to or taps 11: 11', tool={'k': 'numbertrack', 'from': 8, 'to': 11, 'marker': 10, 'hide': [11]}), at=2)
+_N = "Reteach the prerequisite: count to 10 and say what comes next. Count 7, 8, 9 on a track and step to 10."
+_T = "Reteach the prerequisite: 10 and some more. Fill a ten frame, then add 1, 2 or 3 counters and count on from 10."
+fill_teacher(L, {
+    "prereq": [(None, _N), (None, None)],
+    "ido": [(None, _N), (None, _N)],
+    "wedo": [(None, None), (None, _N), (None, _T), (None, "Reteach the prerequisite: count on from a number. Put a counter on 10 and step 1, 2."), (None, _N)],
+    "youdo": [(None, _N), (None, _N), (None, _N), (None, "Reteach the prerequisite: find a gap in a count. Lay number cards 9 to 12 with one face down."), (None, _T)],
+    "exit": [("“Say what comes after 10. Then count on: 11, 12 ...”", _N)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "what comes next" problems

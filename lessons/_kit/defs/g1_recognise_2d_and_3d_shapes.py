@@ -114,7 +114,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will name 2D and 3D shapes and sort them into flat and solid."
 
-L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 3 · Step 1 · Recognise 2-D and 3-D shapes"
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 3 · Step 1 · Recognize 2-D and 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/10w7fOhOPIjWBdchP2JX_6IOh59WPJEu0/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A 2D shape is flat. A 3D shape is solid: you can hold it. We name each shape and sort it: “A ___ is a 2D shape.” “A ___ is a 3D shape.”</p>
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting sides, corners, faces or edges: later steps this block.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, counting, place value, subtract tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a triangle.</li><li>Name a sphere.</li><li>Name a pentagon.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot name the Grade K shapes the usual way up (circle, square, triangle, cube, sphere, cylinder), run the TA pre-teach first: pick up each shape and name it.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot name the Grade K shapes the usual way up (circle, square, triangle, cube, sphere, cylinder), run the instructional assistant pre-teach first: pick up each shape and name it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>2D shape</b> = a flat shape</li><li><b>3D shape</b> = a solid shape you can hold</li><li><b>solid</b> = it takes up space</li></ul>
 <h4>Teacher words</h4><ul><li>“Is this shape flat or solid?”</li><li>“Name this shape.”</li><li>“It is turned. Is it still the same shape?”</li><li>“Which shapes are 2D? Which are 3D? How do you know?”</li></ul>
 <h4>Routine</h4><p>See it, touch it (flat or solid?), say it, sort it. Choral, partner, alone.</p>""",
@@ -146,7 +146,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the triangle.", steps=["Say the name of each shape.", "Find the triangle.", "Circle B."], tools=[SH("square", "triangle", "circle")],
         point="Name a 2D shape from Grade K.", say="“Which is the triangle?”", ell="Point and say each name with the class: square, triangle, circle.",
         tier2="Hold real tiles; forced choice: “triangle or circle?”", watch="Circling the square. Response: “A triangle has 3 sides. Count them.”",
-        stuck="Gate: if naming is not secure, run the TA pre-teach first."),
+        stuck="Gate: if naming is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find the sphere.", steps=["Say the name of each solid.", "Find the sphere.", "Circle B."], tools=[S3("cube", "sphere", "cylinder")],
         point="Name a 3D shape from Grade K.", say="“Which is the sphere?”", ell="Teach “sphere” with a real one: “round all over”.",
         tier2="Hold the real cube, sphere and cylinder.", watch="Calling it a circle. Response: “Can you hold it? It is solid: a sphere.”"),

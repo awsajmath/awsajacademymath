@@ -1,6 +1,6 @@
 """PK4 · Sharing (WRM Reception Summer Block 4 Step 2).
-Sources: the teaching slides (the bears share the picnic one at a time: there are 8 altogether, they are shared equally
-between 2; 10 altogether; 6 shared between 2, then between 3 (Daddy Bear joins), then between 4 (the baby bears join):
+Sources: the teaching slides (the bears share the picnic one at a time: there are 8 in all, they are shared equally
+between 2; 10 in all; 6 shared between 2, then between 3 (Daddy Bear joins), then between 4 (the baby bears join):
 any left over?; Your turn: teddies, plates and loose parts: share them fairly; are there any left over? what if
 another teddy joins?), the step page and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
@@ -27,21 +27,21 @@ L = dict(
         vocab=[("share equally", "give the same to each"), ("each", "every one"), ("left over", "the ones still there at the end")],
         svg=share_row([3, 3], "teddy", "cookie", s=46, ws=100, w=170),
         rule="Share 1 at a time until none are left. Each one gets the same.",
-        stem="There are ___ in each. There are ___ altogether.",
+        stem="There are ___ in each. There are ___ in all.",
     ),
     ido=[
         dict(prompt="Share 6 shells between 2 teddies. Find how many each.", svg=stack(pile(6, "shell", 54), share_row([3, 3], "teddy", "shell", s=46, ws=100, w=180), gap=20),
-             a="3 each. “There are 3 in each. There are 6 altogether.”",
-             notes="Count the shells together: 6 altogether. SAY: 'One for this teddy, one for this teddy.' Deal one at a time until none are left. "
-                   "Count each plate: 3 and 3. All say: 'They are shared equally between 2. There are 3 in each. There are 6 altogether.'"),
+             a="3 each. “There are 3 in each. There are 6 in all.”",
+             notes="Count the shells together: 6 in all. SAY: 'One for this teddy, one for this teddy.' Deal one at a time until none are left. "
+                   "Count each plate: 3 and 3. All say: 'They are shared equally between 2. There are 3 in each. There are 6 in all.'"),
         dict(prompt="Share 10 buttons between 2 teddies. Find how many each.", svg=to_share(10, 2, "button", s=46, ws=100, w=200, per=5),
-             a="5 each. “There are 5 in each. There are 10 altogether.”",
+             a="5 each. “There are 5 in each. There are 10 in all.”",
              notes="Children deal the 10 buttons one at a time. ASK: 'Are there any left?' Keep going until the pile is empty. "
                    "Count each plate: 5 and 5. All say the stem."),
     ],
     wedo=[
         dict(prompt="Daddy Bear joins. Share 6 dates between 3 teddies.", svg=to_share(6, 3, "date", s=48, ws=96, w=150),
-             a="2 each. “There are 2 in each. There are 6 altogether.”",
+             a="2 each. “There are 2 in each. There are 6 in all.”",
              notes="Same 6 dates, 3 plates now. Deal one at a time to each teddy. Count: 2, 2, 2. ASK: 'More teddies: more or fewer each?' (fewer)"),
         dict(prompt="2 baby bears join. Share 6 dates between 4 teddies. Find the left over.", svg=leftover(1, 4, 2, "date", s=46, ws=86, w=130),
              a="1 each, 2 left over",
@@ -52,7 +52,7 @@ L = dict(
              notes="Children deal 7 strawberries to 2 teddies. ASK: 'How many in each?' (3) 'Any left over?' (1) "
                    "All say: 'There are 3 in each. There is 1 left over.'"),
         dict(prompt="Share 9 cookies between 3 teddies. Find how many each.", svg=to_share(9, 3, "cookie", s=46, ws=96, w=170, per=5),
-             a="3 each. “There are 3 in each. There are 9 altogether.”",
+             a="3 each. “There are 3 in each. There are 9 in all.”",
              notes="A child deals the 9 cookies to 3 teddies. The class says 'one, one, one' each round. Count each plate: 3. "
                    "ASK: 'Any left over?' (no)"),
     ],
@@ -68,7 +68,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Share 8 cookies between 2 teddies. Draw them.", svg=to_share(8, 2, "cookie", s=54, ws=100, w=230, per=8), work="",
-             a="4 on each plate (8 altogether)"),
+             a="4 on each plate (8 in all)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -77,7 +77,7 @@ L["student_intro"] = "In this lesson we will share things equally. We will find 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 4 · Step 2 · Sharing"
 L["guide_url"] = "https://drive.google.com/file/d/1_LDNaiD8pG0wR8Uw3fPsosXVp4QSQTOz/view"
 L["guide"] = guide(
-    one_line="We share a set equally by giving 1 at a time until none are left: “They are shared equally between ___. There are ___ in each. There are ___ altogether.”",
+    one_line="We share a set equally by giving 1 at a time until none are left: “They are shared equally between ___. There are ___ in each. There are ___ in all.”",
     dnm="deal one at a time and keep going until the pile is empty. Sometimes some are left over, and that is OK.",
     model="Real loose parts dealt one for each teddy onto plates.",
     avoid="The ÷ sign, “divide” and grouping (Step 3). Making every example share evenly: left over is a learning point.",
@@ -87,15 +87,15 @@ L["guide"] = guide(
     words=["<b>share equally</b> = give the same to each", "<b>each</b> = every one", "<b>left over</b> = the ones still there at the end"],
     tw=["“Share them equally. How many does each teddy get?”", "“Are there any left over?”", "“What will happen if another teddy joins?”"],
     resources="Teddies (4), plates, a picnic blanket, loose parts (shells, buttons, dates, cookies or counters).",
-    ido_route=["6 between 2: 3 each.", "10 between 2: 5 each.", "Count each plate; say in each and altogether."],
+    ido_route=["6 between 2: 3 each.", "10 between 2: 5 each.", "Count each plate; say in each and in all."],
     ido_watch=["<b>Puts a handful on one plate:</b> model “one ... one ... one” slowly."],
     wedo="Share 6 between 3, then between 4 (2 left over), 7 between 2 (1 left over), 9 between 3.",
     wedo_watch=["<b>Stops before the pile is empty:</b> “Keep sharing until none are left.”", "<b>Hides the left over one:</b> “Sometimes there is one left over. That is OK.”"],
     youdo="Read each prompt aloud. Counters, teddies and paper plates on the tables: share real counters, then draw.",
     skip="Protect: share between 2, count each plate. Leave 4 teddies (★★) and left over (★★★) until sharing between 2 is secure.",
-    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 altogether)", "“Share 7 between 2. Any left over?” (3 each, 1 left over)"],
+    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 in all)", "“Share 7 between 2. Any left over?” (3 each, 1 left over)"],
     show_call="Give a child 6 objects and 2 teddies: “Share these equally. How many does each teddy get?”",
-    stems="“There are ___ in each.” “There are ___ altogether.” “There is ___ left over.”",
+    stems="“There are ___ in each.” “There are ___ in all.” “There is ___ left over.”",
     support="Cross out each one as you share it. Start with 4 between 2.")
 attach(L,
     prereq=[
@@ -110,12 +110,12 @@ attach(L,
     ido=[
         _gd(intro="We share 6 shells between 2 teddies.", steps=["Count all: 6.", "Give 1 to each teddy.", "Again until none are left.", "Count each: 3."],
             tools=EG(2, 3, "shells"),
-            point="Share one at a time, so each teddy gets the same. Stop when none are left.", say="“One for this teddy, one for this teddy. Is it fair?”", student="“There are 3 in each. There are 6 altogether.”",
+            point="Share one at a time, so each teddy gets the same. Stop when none are left.", say="“One for this teddy, one for this teddy. Is it fair?”", student="“There are 3 in each. There are 6 in all.”",
             ell="Chant: one, one; one, one.", tier2="Hand-over-hand dealing.",
             watch="Dealing 2 at once. Response: “One at a time.”"),
         _gd(intro="We share 10 buttons between 2 teddies.", steps=["Deal one at a time.", "Check the pile: any left?", "Count each: 5.", "Say the stem."],
             tools=EG(2, 5, "buttons"),
-            point="Keep going until none are left, so every button is shared.", say="“Are there any left?”", student="“There are 5 in each. There are 10 altogether.”",
+            point="Keep going until none are left, so every button is shared.", say="“Are there any left?”", student="“There are 5 in each. There are 10 in all.”",
             ell="Frame: “There are ___ in each.”", tier2="Cross out each button as it is shared.",
             watch="Stopping early. Response: “Look at the pile. Keep sharing.”"),
     ],
@@ -137,8 +137,8 @@ attach(L,
             watch="Hiding the left over one. Response: “That is OK. Say: 1 left over.”"),
         _gd(intro="We share 9 cookies between 3 teddies.", steps=["Say one, one, one each round.", "Count each: 3.", "Any left over? No."],
             tools=EG(3, 3, "cookies"),
-            point="Give one to each of the 3 plates, then again. Count each plate: the same is fair.", say="“How many each?”", student="“There are 3 in each. There are 9 altogether.”",
-            ell="Frame: “There are ___ altogether.”", tier2="Cross out each cookie as you share it.",
+            point="Give one to each of the 3 plates, then again. Count each plate: the same is fair.", say="“How many each?”", student="“There are 3 in each. There are 9 in all.”",
+            ell="Frame: “There are ___ in all.”", tier2="Cross out each cookie as you share it.",
             watch="Unequal plates. Response: “Count each plate. Same number?”"),
     ],
     youdo=[
@@ -149,7 +149,7 @@ attach(L,
         _gd(intro="In this problem we share 3 apples between 3 teddies.", steps=["Give 1 apple to each teddy.", "None are left.", "Count each: 1.", "Circle 1."],
             tools=EG(3, 1, "apples"),
             point="3 apples and 3 teddies: one each uses them all, so each teddy gets 1.", ell="Frame: “Each teddy gets 1.”", tier2="Give 3 real counters and 3 teddies.",
-            tell="“Count one plate.”", watch="Circling 3 (altogether). Response: “How many on one plate?”"),
+            tell="“Count one plate.”", watch="Circling 3 (in all). Response: “How many on one plate?”"),
         _gd(intro="In this problem we share 8 buttons between 4 teddies.", steps=["Give 1 to each teddy.", "Again.", "Count each: 2."],
             tools=EG(4, 2, "buttons"),
             point="★★ One for each teddy, then again, so all 4 plates stay the same.", ell="Frame: “There are 2 in each.”", tier2="Cross out each button as you draw it.",
@@ -297,14 +297,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many shells on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'countmat', 'n': 8, 'kind': 'shell', 'layout': 'scatter'}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 each. “There are 3 in each. There are 6 altogether.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'shells'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 each. “There are 5 in each. There are 10 altogether.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'total': 10, 'item': 'buttons'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 each. “There are 3 in each. There are 6 in all.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'shells'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 each. “There are 5 in each. There are 10 in all.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'total': 10, 'item': 'buttons'}),
     ],
     "wedo": [
-        dict(mode='build', prompt='Share 6 dates between 3 teddies.', correct_when='Builds it: 2 each. “There are 2 in each. There are 6 altogether.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'dates'}),
+        dict(mode='build', prompt='Share 6 dates between 3 teddies.', correct_when='Builds it: 2 each. “There are 2 in each. There are 6 in all.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'dates'}),
         dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 1 each, 2 left over', tool={'k': 'equalgroups', 'groups': 4, 'each': 1, 'total': 6, 'remainder': 2, 'item': 'dates'}),
         dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 3 each, 1 left over', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'strawberries'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 each. “There are 3 in each. There are 9 altogether.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'cookies'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 each. “There are 3 in each. There are 9 in all.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'cookies'}),
     ],
     "youdo": [
         dict(mode='build', prompt='Share 4 cookies between 2 plates.', correct_when='Builds it: 2 cookies on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 4, 'item': 'cookies'}),
@@ -313,6 +313,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one left over.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 2 on each plate; 1 cookie circled (left over)', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 5, 'remainder': 1, 'item': 'cookies'}),
     ],
     "exit": [
-        dict(mode='build', prompt='Share 8 cookies between 2 teddies.', correct_when='Builds it: 4 on each plate (8 altogether)', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'cookies'}),
+        dict(mode='build', prompt='Share 8 cookies between 2 teddies.', correct_when='Builds it: 4 on each plate (8 in all)', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'cookies'}),
     ],
 })

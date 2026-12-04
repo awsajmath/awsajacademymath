@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Calling numbers outside the times tables prime without testing (51 = 3 × 17, 57 = 3 × 19, 87 = 3 × 29). Index notation (2³ × 3): repeated × is enough.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, decimals, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>All the factors of 8: 1, 2, 4, 8.</li><li>A factor divides with no remainder: 3 is a factor of 12.</li><li>Divisibility: 51 is ÷3 (digit sum 6).</li></ul>
-<div class="dnm"><b>Gate:</b> students must list all the factors of a number. If not, build arrays with counters first (TA Pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> students must list all the factors of a number. If not, build arrays with counters first (instructional assistant Pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides with no remainder</li><li><b>prime</b> = exactly 2 factors: 1 and itself</li><li><b>composite</b> = more than 2 factors</li></ul>
 <h4>Routine</h4><p>Read the number, build or list the factors, count them, say prime or composite, give the reason.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Factors of 7 and 8: count them.</li><li>Settle 1 (not prime) and 2 (prime, even).</li><li>Sieve 1 to 30: the primes are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</li></ol>
@@ -123,7 +123,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="List all the factors.", say="“Start at 1. Work up in pairs.”",
         ell="Frame: “The factors of 8 are 1, 2, 4 and 8.”", tier2="Build 8 counters in rectangles: 1 × 8, 2 × 4.",
-        watch="Missing 1 or 8. “Is 1 a factor? Is the number itself?”", stuck="Gate: if this fails, run the TA Pre-teach."),
+        watch="Missing 1 or 8. “Is 1 a factor? Is the number itself?”", stuck="Gate: if this fails, run the instructional assistant Pre-teach."),
     _gd(point="A factor divides with no remainder.", say="“Does 12 share into 3 equal groups?”",
         ell="Frame: “3 is a factor of 12 because 12 ÷ 3 = 4.”", tier2="12 counters into 3 cups.",
         watch="Confusing factor and multiple. “Factors divide INTO 12.”"),

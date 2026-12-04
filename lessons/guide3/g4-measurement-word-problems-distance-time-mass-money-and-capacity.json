@@ -1,0 +1,194 @@
+{
+ "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to solve word problems about distance, time, mass, money and capacity.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to solve word problems about distance, time, mass, money and capacity.",
+    "mistake": "Mixes units: takes 750 g from 2 kg and writes 2 − 750."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 467 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 42 · 2: 470 · 3: 135 · 4: 28 m²",
+    "mistake": "Writes 460: rounds down when the ones digit is 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 467 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 42 · 2: 470 · 3: 135 · 4: 28 m²",
+    "mistake": "Writes 460: rounds down when the ones digit is 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "A: 1,000 · B: 60 · C: 825",
+    "mistake": "Picks 100: thinks time goes in 100s."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "A: 1,000 · B: 60 · C: 825",
+    "mistake": "Picks 100: thinks time goes in 100s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do after we read the problem twice?",
+   "look_for": {
+    "right": "Draw a bar model or a number line, then choose +, −, × or ÷.",
+    "mistake": "Picks an operation without drawing."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Omar walks there and back, so add the 2 walks.",
+   "ask": "What is the total distance?",
+   "look_for": {
+    "right": "1,300 m",
+    "mistake": "Writes 650 m: counts only one walk."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add 1 hour, then add 30 minutes.",
+   "ask": "When does the film end?",
+   "look_for": {
+    "right": "5:45 p.m.",
+    "mistake": "Writes 5:45 a.m. or 4:45 p.m."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Line up the points, then add.",
+   "ask": "What is the total cost?",
+   "look_for": {
+    "right": "QR 6.75",
+    "mistake": "Writes QR 6.70: does not line up the points."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change 2 kg to 2,000 g first.",
+   "ask": "How much flour is left?",
+   "look_for": {
+    "right": "1,250 g (2 kg = 2,000 g)",
+    "mistake": "Writes 748: takes 2 from 750."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change 2 L to 2,000 mL first.",
+   "ask": "How many cups can you fill?",
+   "look_for": {
+    "right": "8 cups (2,000 ÷ 250 = 8)",
+    "mistake": "Writes 125: divides 250 by 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change is what is left from QR 10.",
+   "ask": "What is Ali's change?",
+   "look_for": {
+    "right": "QR 6.25",
+    "mistake": "Writes QR 7.35: does not exchange."
+   }
+  },
+  {
+   "n": 13,
+   "say": "4 days of 45 minutes: multiply.",
+   "ask": "How many minutes in 4 days?",
+   "look_for": {
+    "right": "180 minutes (3 hours)",
+    "mistake": "Writes 49: adds 45 + 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "mistake": "Forgets to make the units match, or forgets the unit."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "mistake": "Forgets to make the units match, or forgets the unit."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much juice is left?",
+   "look_for": {
+    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 6:55 a.m.",
+    "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
+   }
+  },
+  {
+   "n": 17,
+   "say": "4 apples, all the same: multiply.",
+   "ask": "What is the mass of 4 apples?",
+   "look_for": {
+    "right": "600 g",
+    "mistake": "Writes 154 g: adds 150 + 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Change 1 L to 1,000 mL first.",
+   "ask": "How much water is left?",
+   "look_for": {
+    "right": "600 mL (1 L = 1,000 mL)",
+    "mistake": "Takes 1 from 400: mixes L and mL."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add 3 groups, or multiply by 3.",
+   "ask": "What is the cost of 3 notebooks?",
+   "look_for": {
+    "right": "QR 7.50",
+    "mistake": "Writes QR 6.50: adds the ones only."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add 3/4 two times.",
+   "ask": "What is the total distance?",
+   "look_for": {
+    "right": "6/4",
+    "mistake": "Writes 6/8: adds the bottom numbers too."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the cost first, then the change.",
+   "ask": "What are the cost and the change?",
+   "look_for": {
+    "right": "cost QR 13 · change QR 7 (6.50 × 2 = 13, 20 − 13 = 7)",
+    "mistake": "Stops at the cost and forgets the change."
+   }
+  }
+ ]
+}

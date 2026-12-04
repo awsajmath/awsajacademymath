@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Writing the machine as algebra (2n + 1): that is Step 3. Keep it as machines and arithmetic.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), order of operations (last week), 4-digit × 1-digit (last month), rounding (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1-step machine (Step 1): 5 → × 3 → 15.</li><li>Inverse operations: × 5 is undone by ÷ 5.</li><li>Run a 1-step machine backwards: ? → − 8 → 2, the input is 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if inverse operations are not secure, backward work will fail. Rehearse “What undoes this?” for ×, ÷, +, − before the lesson. TA pre-teach: 1-step machines with a missing function, then feed one output into the next machine.</div>""",
+<div class="dnm"><b>Gate:</b> if inverse operations are not secure, backward work will fail. Rehearse “What undoes this?” for ×, ÷, +, − before the lesson. instructional assistant pre-teach: 1-step machines with a missing function, then feed one output into the next machine.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>function</b> = a rule</li><li><b>inverse</b> = the operation that undoes it</li><li><b>in order</b> = one box, then the next</li></ul>
 <h4>Teacher words</h4><ul><li>“Do the first box, then carry that number into the next box.”</li><li>“To find the input, start at the output and undo the last box first.”</li><li>“Same functions: does the order change the answer? Try both.”</li><li>“What single step would give the same output?”</li></ul>
 <h4>Routine</h4><p>Read it, run box 1, carry the number, run box 2, say it. Rehearse: choral, partner, on your own.</p>""",

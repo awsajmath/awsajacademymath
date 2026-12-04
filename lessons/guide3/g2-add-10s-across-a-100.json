@@ -1,0 +1,194 @@
+{
+ "slug": "g2-add-10s-across-a-100",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add 10s across a 100: we jump to the next hundred first.",
+   "ask": "What comes after 290 when we count in 10s?",
+   "look_for": {
+    "right": "300",
+    "mistake": "Saying 2,100 or 200 after 290."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 + 9?",
+   "look_for": {
+    "right": "1: 16 · 2: 1 half · 3: 9 o’clock · 4: 21",
+    "mistake": "Writing 19 in box 4: counting on 1, not 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "1: 16 · 2: 1 half · 3: 9 o’clock · 4: 21",
+    "mistake": "Writing 12 o'clock: reading the long hand."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 100 − 70?",
+   "look_for": {
+    "right": "A: 30 · B: 300, 310 · C: 30",
+    "mistake": "Writing 2,100 or 200 after 290."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What two numbers come after 290?",
+   "look_for": {
+    "right": "A: 30 · B: 300, 310 · C: 30",
+    "mistake": "Writing 70 for 50 is 20 and ___ (adding)."
+   }
+  },
+  {
+   "n": 6,
+   "say": "To add 10s, jump to the next hundred first, then add the rest.",
+   "ask": "How many tens make 1 hundred?",
+   "look_for": {
+    "right": "10 tens make 1 hundred.",
+    "mistake": "Thinking only the tens digit changes."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count on 6 tens from 270: 280, 290, 300, 310, 320, 330.",
+   "ask": "What is 270 + 60?",
+   "look_for": {
+    "right": "270 + 60 = 330",
+    "mistake": "Stopping at 300."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I split 50 into 20 and 30, so 583 + 20 lands on 603.",
+   "ask": "What is 583 + 50?",
+   "look_for": {
+    "right": "50 = 20 + 30 · 583 + 20 = 603 · 603 + 30 = 633",
+    "mistake": "Splitting 50 as 10 + 40 and landing on 593."
+   }
+  },
+  {
+   "n": 9,
+   "say": "8 tens and 5 tens make 13 tens: 1 hundred and 3 tens.",
+   "ask": "What is 380 + 50?",
+   "look_for": {
+    "right": "13 tens = 1 hundred 3 tens · 380 + 50 = 430",
+    "mistake": "Writing 3130 or 330."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Let's count in 10s from 250 to 300.",
+   "ask": "How many tens from 250 to 300?",
+   "look_for": {
+    "right": "5 tens (250 + 50 = 300)",
+    "mistake": "Writing 5 instead of 5 tens or 50."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Jump to 505 first, then to 525, and add the jumps.",
+   "ask": "What is the missing number in 465 + ___ = 525?",
+   "look_for": {
+    "right": "+40 to 505 · +20 to 525 · 465 + 60 = 525",
+    "mistake": "Writing 40 and forgetting the second jump."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's add 5 tens to 271 and see which digits change.",
+   "ask": "What is 271 + 50?",
+   "look_for": {
+    "right": "321 · No: the hundreds changed too",
+    "mistake": "Writing 221 and keeping 2 hundreds."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 261 + 50?",
+   "look_for": {
+    "right": "1: 11 tens · 311 · 2: +20 to 404 · +40 to 444 · 444 · 3: 4 (772 + 40 = 812)",
+    "mistake": "Writing 211 or 2111 for 261 + 50."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is 384 + 60?",
+   "look_for": {
+    "right": "1: 11 tens · 311 · 2: +20 to 404 · +40 to 444 · 444 · 3: 4 (772 + 40 = 812)",
+    "mistake": "Writing 440 and dropping the ones."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 376 + 50?",
+   "look_for": {
+    "right": "+30 to 406 · +20 to 426 · 426",
+    "mistake": "Writing 326 or 420."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Count on one more 10 from 490.",
+   "ask": "What comes after 490?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Circling 491 (adding 1) or 4100."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Jump to 600 first, then add the rest.",
+   "ask": "What is 560 + 90?",
+   "look_for": {
+    "right": "+50 · 650",
+    "mistake": "Writing 600 and stopping at the hundred."
+   }
+  },
+  {
+   "n": 18,
+   "say": "5 tens and 7 tens make 12 tens, so exchange 10 tens.",
+   "ask": "What is 452 + 70?",
+   "look_for": {
+    "right": "12 tens · 522",
+    "mistake": "Writing 422 and not changing the hundreds."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count in 10s from 610 to 700.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "90",
+    "mistake": "Circling 9 or 100."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add 40 first, then add 50.",
+   "ask": "How many liters are in the tank now?",
+   "look_for": {
+    "right": "215 · 215 + 50 = 265 liters",
+    "mistake": "Writing 115 or 255 for 175 + 40."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Add 7 tens and look at each digit.",
+   "ask": "What is 568 + 70?",
+   "look_for": {
+    "right": "638 · the tens and the hundreds",
+    "mistake": "Circling only the tens."
+   }
+  }
+ ]
+}

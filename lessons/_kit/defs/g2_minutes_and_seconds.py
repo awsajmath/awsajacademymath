@@ -226,7 +226,7 @@ sup(L, {
           "“Fastest means the shortest time.”", [TABLE(["minutes", "seconds"], ["Ali", "Sara", "Omar"], [[1, 40], [1, 3], [1, 30]], corner="Name")]),
     ],
     "youdo": [
-        S(["Count to 60 while a timer runs 1 minute.", "1 minute is 60 seconds."], ["Draw 1 bar labelled 60 seconds = 1 minute."], "“60 seconds make 1 minute.”",
+        S(["Count to 60 while a timer runs 1 minute.", "1 minute is 60 seconds."], ["Draw 1 bar labeled 60 seconds = 1 minute."], "“60 seconds make 1 minute.”",
           [CV("min-s", [1, 2]), NL(0, 60, 10, marks=[60])]),
         _watch(3, 25), _to_s(2, 0), _to_s(4, 42),
         S(["Count out 100 cubes. Take out a strip of 60.", "40 are left: 1 minute and 40 seconds."], ["Draw a bar of 100. Cut off 60. 40 is left."],

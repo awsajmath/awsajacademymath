@@ -126,7 +126,7 @@ L["guide"] = guide(
     avoid="Reflections and rotations (next steps). Measuring the gap between shapes. Dropping the direction word.",
     strands=["divide (fluency)", "measurement (last week)", "angles (last month)", "addition (last term)"],
     checks=["Read a point in 4 quadrants: (2, −3).", "Count left past 0: 2 left of 1 is −1.", "A translation is a slide."],
-    gate="if plotting points with negative numbers is not secure, go back to reading and plotting in 4 quadrants. Run the TA pre-teach (translate points in the first quadrant) first.",
+    gate="if plotting points with negative numbers is not secure, go back to reading and plotting in 4 quadrants. Run the instructional assistant pre-teach (translate points in the first quadrant) first.",
     vocab=[("translate", "slide a shape: no turn, no flip, same size"), ("vertex", "a corner of a shape"),
            ("corresponding vertex", "the matching corner on the other shape")],
     words=["“To translate means to slide: no turning, no flipping.”", "“How many squares right or left? How many up or down?”",

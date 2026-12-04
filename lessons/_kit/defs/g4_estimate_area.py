@@ -143,7 +143,7 @@ L["guide"] = guide(
     avoid="Counting every square the shape touches as a whole square. Asking for one exact number. Area formulas for curves.",
     strands=["multiply (fluency)", "addition (last month)", "rounding (last term)", "fractions (last term)"],
     checks=["Count squares: area 6 cm².", "2 half squares make 1 whole square.", "Area of a 4 cm by 3 cm rectangle: 12 cm²."],
-    gate="if counting squares to find area is not secure, stay here. Run the TA pre-teach: count and mark the squares of 6-square shapes, then a shape with half squares.",
+    gate="if counting squares to find area is not secure, stay here. Run the instructional assistant pre-teach: count and mark the squares of 6-square shapes, then a shape with half squares.",
     vocab=[("estimate", "a close answer, not exact: say “about”"), ("area", "the space inside a flat shape, in squares"),
            ("square centimeter (cm²)", "a square 1 cm long and 1 cm wide")],
     words=["“How many whole squares are covered?”", "“Are there part squares you can put together?”", "“Is this square more or less than half covered?”",
@@ -182,7 +182,7 @@ attach(L, {
           "Cut a paper square in half along the diagonal; put it back together.", "Saying 2. Response: “2 halves, but how many whole squares?”", tools=[GR(3, 2)]),
         N("In this problem we find the area of a rectangle.", "4 squares in each row and 3 rows: 4 × 3 = 12 squares, 12 cm².", ["Count the squares in 1 row: 4.", "Count the rows: 3.", "4 × 3 = 12."],
           "Frame: “The area is 12 cm².”", "Draw it on grid paper and count.", "Adding 4 + 3. Response: “3 rows of 4: multiply.”",
-          stuck="Gate: if counting squares for area is not secure, run the TA pre-teach first.", tools=[GR(4, 3)]),
+          stuck="Gate: if counting squares for area is not secure, run the instructional assistant pre-teach first.", tools=[GR(4, 3)]),
     ],
     "ido": [
         N("In this problem we estimate the area of a curved shape.", "The curved edge cuts squares, so we count whole squares, then add the part squares put together: an estimate.",

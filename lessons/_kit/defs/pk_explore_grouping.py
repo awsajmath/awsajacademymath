@@ -1,6 +1,6 @@
 """PK4 · Explore grouping (WRM Reception Summer Block 4 Step 3).
 Sources: the teaching slides (we need to put the sheep in equal groups in each field: the groups are not equal
-because ...; how many fields will we need? groups of 2: there are 4 groups of 2, there are 8 sheep altogether; horses
+because ...; how many fields will we need? groups of 2: there are 4 groups of 2, there are 8 sheep in all; horses
 in groups of 4: 2 groups; hens in groups of 3: 3 groups, 1 hen left over; Your turn: 6 sheep, 2 in each field: how
 many fields? what about groups of 3?), the step page and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
@@ -24,16 +24,16 @@ L = dict(
         dict(q=f'Count the sheep.{V(crossed("sheep", 8, 0, s=66, gap=18, per=4))}', a="8", slide="Count the sheep."),
     ],
     intro=dict(
-        vocab=[("group", "things put together"), ("groups of 2", "2 in each group"), ("altogether", "all of them")],
+        vocab=[("group", "things put together"), ("groups of 2", "2 in each group"), ("in all", "all of them")],
         svg=loops([2, 2, 2], "sheep", s=64),
         rule="Groups of 2 means 2 in each group. We count the groups.",
-        stem="There are ___ groups of ___. There are ___ altogether.",
+        stem="There are ___ groups of ___. There are ___ in all.",
     ),
     ido=[
         dict(prompt="Put 2 sheep in each field. How many fields do we need?", svg=stack(pile(8, "sheep", 56, per=8), fields([0, 0, 0, 0, 0], "sheep", 60, w=170, per=5, gap=14), gap=20),
-             a="4 fields. “There are 4 groups of 2. There are 8 sheep altogether.”",
+             a="4 fields. “There are 4 groups of 2. There are 8 sheep in all.”",
              notes="Count the sheep: 8. SAY: '2 sheep go in each field.' Move 2 sheep into a field: 'That is a group of 2.' Fill the next field. "
-                   "Keep going until no sheep are left. Count the fields: 4. All say: 'There are 4 groups of 2. There are 8 sheep altogether.'"),
+                   "Keep going until no sheep are left. Count the fields: 4. All say: 'There are 4 groups of 2. There are 8 sheep in all.'"),
         dict(prompt="Are the groups equal? Why not?", svg=fields([3, 1, 2, 2], "sheep", 58, w=200, per=4, gap=16),
              a="not equal: one field has 3 and one has 1",
              notes="Point to each field and count: 3, 1, 2, 2. ASK: 'Are the groups equal?' (no) 'How can we make them equal?' "
@@ -41,15 +41,15 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Put the cows in groups of 4. How many fields?", svg=stack(pile(8, "cow", 52, per=8), fields([0, 0, 0], "cow", 52, w=220, per=3, gap=24), gap=20),
-             a="2 groups of 4; 8 cows altogether",
+             a="2 groups of 4; 8 cows in all",
              notes="Count the cows: 8. Children move 4 into each field. ASK: 'How many fields?' (2) "
                    "Compare with the sheep: 'Groups of 2 made 4 groups. Groups of 4 made 2 groups.'"),
         dict(prompt="Put the chicks in groups of 3. Any left over?", svg=spread(10, "chick", per=5, s=60, gx=34, gy=30, write=False),
-             a="3 groups of 3, 1 chick left over (10 altogether)",
+             a="3 groups of 3, 1 chick left over (10 in all)",
              notes="Children make groups of 3 with 10 chick counters. ASK: 'How many groups?' (3) 'Any left over?' (1) "
                    "All say: 'There are 3 groups of 3. There is 1 left over.'"),
         dict(prompt="Put 3 cakes on each plate. How many plates?", svg=stack(pile(6, "cakeslice", 56, per=6), side(plate(0, "cakeslice", 56, w=200), plate(0, "cakeslice", 56, w=200), plate(0, "cakeslice", 56, w=200), gap=30), gap=20),
-             a="2 plates (2 groups of 3; 6 cakes altogether)",
+             a="2 plates (2 groups of 3; 6 cakes in all)",
              notes="Put out 6 cakes. SAY: '3 cakes go on each plate.' A child fills a plate, then the next. ASK: 'How many plates?' (2)"),
         dict(prompt="Groups of 2 or groups of 3: which makes more groups?", svg=stack(loops([2, 2, 2], "ball", s=56), loops([3, 3], "ball", s=56), gap=30),
              a="groups of 2 make more groups (3 groups); groups of 3 make 2 groups",
@@ -67,8 +67,8 @@ L = dict(
              a="2 groups of 3; 1 apple left over"),
     ],
     exit=[
-        dict(wide=True, prompt="Draw 2 sheep in each field. Count the fields you use.", svg=stack(pile(6, "sheep", 54, per=6), fields([0, 0, 0, 0], "sheep", 54, w=180, per=4, gap=14), gap=16, write=True), work="",
-             a="3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in each pot: 2 pots, 1 left over"),
+        dict(wide=True, prompt="Put the 6 sheep 2 in a field. How many fields do you use? Circle.", svg=stack(pile(6, "sheep", 54, per=6), fields([0, 0, 0, 0], "sheep", 54, w=180, per=4, gap=14), numcards([2, 3, 4], write=False), gap=16, write=True), work="",
+             a="3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in each pot: 2 pots, 1 left over"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -77,17 +77,17 @@ L["student_intro"] = "In this lesson we will make equal groups. We will count th
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 4 · Step 3 · Explore grouping"
 L["guide_url"] = "https://drive.google.com/file/d/1V_sf_ApkNMcutlb_xjSfHVkjsMbS-Lt3/view"
 L["guide"] = guide(
-    one_line="Grouping means putting the same number in each group and counting how many groups: “There are ___ groups of ___. There are ___ altogether.”",
+    one_line="Grouping means putting the same number in each group and counting how many groups: “There are ___ groups of ___. There are ___ in all.”",
     dnm="count the groups, not how many in each (that is sharing).",
     model="Small-world animals placed into fields (or pencils into pots), a set number in each.",
     avoid="The ÷ sign, “divide”, number sentences or written recording.",
     warm="",
     check=["Say if 2 plates are shared equally (Step 2).", "Count 8 sheep."],
     gate="if a child cannot count 8 objects one to one, count small sets first; grouping needs counting.",
-    words=["<b>group</b> = things put together", "<b>groups of 2</b> = 2 in each group", "<b>altogether</b> = all of them"],
+    words=["<b>group</b> = things put together", "<b>groups of 2</b> = 2 in each group", "<b>in all</b> = all of them"],
     tw=["“Put ___ in each group. How many groups can you make?”", "“Are the groups equal? How do you know?”", "“Is there anything left over?”"],
     resources="Small-world animals (sheep, cows, chicks), green paper fields, plates, pencil pots and pencils, balls.",
-    ido_route=["8 sheep, 2 in each field: 4 fields.", "Unequal fields: why not equal?", "Say the stem: groups of, altogether."],
+    ido_route=["8 sheep, 2 in each field: 4 fields.", "Unequal fields: why not equal?", "Say the stem: groups of, in all."],
     ido_watch=["<b>Counts the sheep in a field, not the fields:</b> “How many groups? Count the fields.”"],
     wedo="Cows in groups of 4, chicks in groups of 3 with 1 left over, cakes on plates, groups of 2 or 3: which makes more groups?",
     wedo_watch=["<b>Makes unequal groups:</b> “Count each group. Same number?”", "<b>Ignores the left over one:</b> “Is there 1 left over?”"],
@@ -95,7 +95,7 @@ L["guide"] = guide(
     skip="Protect: make groups of 2 and count the groups. Leave groups of 3 with a left over (★★★) for later.",
     exit_items=["“Here are 6 sheep. Put 2 in each field. How many fields?” (3)", "“Here are 7 pencils, 3 in each pot. What happens?” (2 pots, 1 pencil left over)"],
     show_call="Show 8 objects: “Put them in groups of 2. How many groups? Now groups of 4. How many now?” Bigger groups, fewer groups.",
-    stems="“There are ___ groups of ___.” “There are ___ altogether.” “The groups are equal because each has the same.” “There is 1 left over.”",
+    stems="“There are ___ groups of ___.” “There are ___ in all.” “The groups are equal because each has the same.” “There is 1 left over.”",
     support="Put out exactly the right number of fields. Count “1, 2: a group” as each group is made.")
 attach(L,
     prereq=[
@@ -110,7 +110,7 @@ attach(L,
     ido=[
         _gd(intro="We put 2 sheep in each field.", steps=["Count all: 8.", "Put 2 in a field.", "Fill the next field.", "Count the fields: 4."],
             tools=EG(4, 2, "sheep"),
-            point="Grouping: put the same number in each group, then count the groups. 8 sheep in 2s fill 4 fields.", say="“2 in each field. How many fields do we need? How do you know?”", student="“There are 4 groups of 2. There are 8 sheep altogether.”",
+            point="Grouping: put the same number in each group, then count the groups. 8 sheep in 2s fill 4 fields.", say="“2 in each field. How many fields do we need? How do you know?”", student="“There are 4 groups of 2. There are 8 sheep in all.”",
             ell="Frame: “There are ___ groups of ___.”", tier2="Move real animals.",
             watch="Putting 3 in a field. Response: “The rule is 2 in each field. Take 1 out.”"),
         _gd(intro="We check if the groups are equal.", steps=["Count each field.", "Same number?", "Move 1 sheep to make them equal."],
@@ -311,13 +311,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'countmat', 'n': 8, 'kind': 'sheep', 'layout': 'scatter'}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 fields. “There are 4 groups of 2. There are 8 sheep altogether.”', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'sheep', 'mode': 'groups', 'size': 2}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 fields. “There are 4 groups of 2. There are 8 sheep in all.”', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'sheep', 'mode': 'groups', 'size': 2}),
         dict(mode='say', prompt='Why not?', frame='It is ___.', correct_when='Says it (or points while the adult says it): not equal: one field has 3 and one has 1', tool={'k': 'sharemat', 'n': 8, 'groups': 4, 'kind': 'sheep'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 groups of 4; 8 cows altogether', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'cows', 'mode': 'groups', 'size': 4}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 3 groups of 3, 1 chick left over (10 altogether)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 plates (2 groups of 3; 6 cakes altogether)', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'cakes', 'mode': 'groups', 'size': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 groups of 4; 8 cows in all', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'cows', 'mode': 'groups', 'size': 4}),
+        dict(mode='tap', card='number', prompt='Point to how many chicks are left over.', choices=[0, 1, 2], answer=1, correct_when='Points to or taps 1: 3 groups of 3, 1 chick left over (10 in all)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 plates (2 groups of 3; 6 cakes in all)', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'cakes', 'mode': 'groups', 'size': 3}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to groups of 2 make more groups (3 groups); groups of 3 make 2 groups', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'ball', 'mode': 'groups', 'size': 2}),
     ],
     "youdo": [
@@ -327,6 +327,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one left over.', correct_when='Points to 2 groups of 3; 1 apple left over', tool={'k': 'sharemat', 'n': 7, 'groups': 2, 'kind': 'apples', 'mode': 'groups', 'size': 3}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in ...', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'sheep', 'mode': 'groups', 'size': 2}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in ...', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'sheep', 'mode': 'groups', 'size': 2}),
     ],
 })

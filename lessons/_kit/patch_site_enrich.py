@@ -67,8 +67,13 @@ US_METRIC = re.compile(r'\b(centi|milli|kilo|Centi|Milli|Kilo|)(metre|litre|Metr
 
 def us_metric(t):
     """'Equivalent lengths (kilometres and metres)' -> 'Equivalent lengths (kilometers and meters)'."""
-    return US_METRIC.sub(lambda m: m.group(1) + m.group(2)[:-2] + 'er' + m.group(3), t) if t else t
+    t = US_METRIC.sub(lambda m: m.group(1) + m.group(2)[:-2] + 'er' + m.group(3), t) if t else t
+    return us_title(t) if t else t      # and recognize, subitize, visualize (Tim, 4 Dec: every title in US spelling)
 
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from us_titles import us_title  # noqa: E402
 
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 

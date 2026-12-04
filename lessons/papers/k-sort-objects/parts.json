@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-sort-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-sort-objects/warmup-core.json",
+    "support": "lessons/papers/k-sort-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-sort-objects/homework-core.json",
+    "support": "lessons/papers/k-sort-objects/homework-support.json"
+   }
+  }
+ ]
+}

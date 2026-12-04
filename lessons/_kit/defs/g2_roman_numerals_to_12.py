@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Numerals above XII. Telling the time to 5 minutes (next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, money, length, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read o’clock.</li><li>Read half past.</li><li>1 less than 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if o’clock and half past are shaky, run the TA pre-teach with a clock with hands that move: 4 o’clock, then half past 4.</div>""",
+<div class="dnm"><b>Gate:</b> if o’clock and half past are shaky, run the instructional assistant pre-teach with a clock with hands that move: 4 o’clock, then half past 4.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>Roman numerals</b> = letters for numbers: I is 1, V is 5, X is 10</li><li><b>before</b> = on the left: take away. IV is 5 − 1</li><li><b>after</b> = on the right: add. VI is 5 + 1</li></ul>
 <h4>Teacher words</h4><ul><li>“Where have you seen Roman numerals?” (clocks, book chapters)</li><li>“Is the small letter before or after the big one?”</li><li>“How do we write 4? Why not IIII?”</li></ul>
 <h4>Routine</h4><p>See the numeral card, match it on the clock, say the stem, write it.</p>""",
@@ -123,7 +123,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 4s 3 times; c
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read o’clock.", steps=["The minute hand points to 12.", "The hour hand points to 4.", "Circle 4 o’clock."], tools=[CLK("4:00")],
         point="Read o’clock.", say="“Where is the minute hand?”", ell="Frame: “It is ___ o’clock.”", tier2="Use a clock with hands that move.",
-        watch="Reading the minute hand as the hour. Response: “The short hand shows the hour.”", stuck="Gate: run the TA pre-teach with a moving clock."),
+        watch="Reading the minute hand as the hour. Response: “The short hand shows the hour.”", stuck="Gate: run the instructional assistant pre-teach with a moving clock."),
     _gd(intro="In this problem we read half past.", steps=["The minute hand points to 6.", "The hour hand is past 2.", "Circle half past 2."], tools=[CLK("2:30")],
         point="Read half past.", say="“The minute hand on 6 is half past.”", ell="Frame: “It is half past ___.”", tier2="Shade half of a paper clock.",
         watch="Saying half past 3. Response: “The hour hand has just passed 2.”"),

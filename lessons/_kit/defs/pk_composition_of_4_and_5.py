@@ -31,7 +31,7 @@ L = dict(
              a="4", slide="How many dots? Circle the number."),
     ],
     intro=dict(
-        vocab=[("part", "some of them"), ("whole", "all of them"), ("altogether", "all of them counted")],
+        vocab=[("part", "some of them"), ("whole", "all of them"), ("in all", "all of them counted")],
         svg=LP(3, 2, s=44, W=300, H=180),
         rule="5 is made of 2 parts. The parts make the whole.",
         stem="___ is a part and ___ is a part. The whole is ___.",
@@ -91,11 +91,11 @@ L["guide"] = guide(
     rotate="shapes, position",
     check=["Touch and count 5 frogs.", "See 4 dots and find the numeral 4."],
     gate="if a child cannot count 5 objects, go back to counting and subitizing 4 and 5 first.",
-    words=["<b>part</b> = some of them", "<b>whole</b> = all of them", "<b>altogether</b> = all of them counted"],
+    words=["<b>part</b> = some of them", "<b>whole</b> = all of them", "<b>in all</b> = all of them counted"],
     tw=["“How many frogs are on the log? In the pool?”", "“What is the whole?”", "“Can you find another way?”"],
     routine="Count the whole, count each part, show it on the five frame, say the stem, count the whole again.",
     ido_route=["5 frogs: 4 on the log and 1 in the pool.", "1 more jumps in: 3 and 2. Still 5."],
-    ido_watch=["<b>Says the part is the whole:</b> “That is one part. How many altogether?”"],
+    ido_watch=["<b>Says the part is the whole:</b> “That is one part. How many in all?”"],
     wedo="More splits of 5 (0 and 5, 1 and 4), then 4 frogs, then towers of 4 in 2 colors.",
     wedo_watch=["<b>New split, new total:</b> “Count them all again. Still 5.”"],
     youdo="Read each prompt aloud. Five frames, red and yellow counters on the tables. Check every child's first ★ problem.",
@@ -111,7 +111,7 @@ L["guide"] = guide(
 L["warm_guide"] = WARM_GUIDE
 L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts that make 4 and 5.",
                        point="The parts make the whole.",
-                       ell="Pre-teach 3 words: part (one hand), whole (both hands together), altogether (sweep over all).",
+                       ell="Pre-teach 3 words: part (one hand), whole (both hands together), in all (sweep over all).",
                        student="“___ is a part and ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
                        tier2="A five frame with double-sided counters; count the whole every time.")
 PW = lambda w, a, b: [{"k": "partwhole", "whole": w, "parts": [a, b]}, {"k": "tenframe", "count": w}]
@@ -127,7 +127,7 @@ attach(L, {
     ],
     "ido": [
         _gd(intro="5 frogs. Some are on the log. Some are in the pool.", steps=["Count all the frogs: 5.", "Count the log: 4.", "Count the pool: 1.", "Say the stem."],
-            tools=PW(5, 4, 1), point="5 is made of 4 and 1. The log is one part, the pool is the other; all the frogs are the whole.", say="“How many on the log? In the pool? How many altogether?”",
+            tools=PW(5, 4, 1), point="5 is made of 4 and 1. The log is one part, the pool is the other; all the frogs are the whole.", say="“How many on the log? In the pool? How many in all?”",
             student="“4 is a part and 1 is a part. The whole is 5.”", ell="One hand for each part, both hands for the whole.",
             tier2="Real frogs and a five frame with counters.", watch="Saying the whole is 4. Response: “That is a part, the log. Count them all: the whole is 5.”"),
         _gd(intro="One more frog jumps into the pool.", steps=["Move 1 frog.", "Flip 1 counter.", "Count the parts: 3 and 2.", "Count all: still 5."],
@@ -155,13 +155,13 @@ attach(L, {
             tell="“Count only the pool.”", watch="Circling 4. Response: “4 is the whole. We want the pool part. How many in the pool?”"),
         _gd(intro="The whole is 4. 2 frogs are on the log.", steps=["Count the log: 2.", "Count on: 3, 4.", "Draw 2 frogs in the pool."],
             tools=PW(4, 2, 2), point="2 are on the log. 2 more make 4, so 2 are in the pool.", ell="Frame: “If 2 is a part, the other part is 2.”", tier2="Use 4 counters: put 2, then the rest.",
-            tell="“4 frogs altogether.”", watch="Drawing 4 in the pool. Response: “4 is the whole, all the frogs. Count all the frogs.”"),
+            tell="“4 frogs in all.”", watch="Drawing 4 in the pool. Response: “4 is the whole, all the frogs. Count all the frogs.”"),
         _gd(intro="Color the five frame red and yellow.", steps=["Color some boxes red.", "Color the rest yellow.", "Say the parts."],
             tools=PW(5, 3, 2), point="★★ Make your own 2 parts of 5: each color is a part; the full five frame is the whole.", ell="Frame: “___ is a part and ___ is a part.”", tier2="Flip real counters on a five frame first.",
             tell="“Color every box. Use 2 colors.”", watch="Leaving boxes empty. Response: “The whole is 5. Color all 5.”"),
         _gd(intro="The whole is 4. 1 apple is a part.", steps=["Count the apple: 1.", "Count on to 4: 2, 3, 4.", "Draw 3 apples."],
             tools=PW(4, 1, 3), point="★★★ 1 is a part. 3 more make 4, so the other part is 3.", ell="Frame: “If 1 is a part, the other part is 3.”", tier2="Use 4 counters on 2 plates.",
-            tell="“4 apples altogether.”", watch="Drawing 4 apples. Response: “4 is the whole. Count both plates.”", reveals="Finds a missing part. Skip if overloaded."),
+            tell="“4 apples in all.”", watch="Drawing 4 apples. Response: “4 is the whole. Count both plates.”", reveals="Finds a missing part. Skip if overloaded."),
     ],
     "exit": [
         _gd(intro="5 frogs. 2 are on the log.", steps=["Count the log: 2.", "Count on: 3, 4, 5.", "Say: “3 are in the pool. The whole is 5.”"],
@@ -317,3 +317,55 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “2 is a part and 3 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [2, 3], 'start': 'whole', 'kind': 'frog', 'hide': 'part'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+_NC5 = lambda: numcards([1, 2, 3, 4, 5], w=56, h=66, fs=44, gap=12)
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the frogs on the log are counted; students count the pool and say the stem
+add_problem(L, "wedo", dict(prompt="How many frogs are on the log? How many are in the pool?", svg=LP(2, 3, s=52, W=380, H=230),
+                            work=_fr("On the log: 2. In the pool: ___"), a="3 in the pool. “2 is a part and 3 is a part. The whole is 5.”",
+                            notes="Partly worked: the frogs on the log are already counted (2). Students count the frogs in the pool and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="5 is made of 2 and 3. The log part is counted: 2. The pool part is 3.",
+                 steps=["Read the first line: on the log, 2.", "Count the frogs in the pool: 1, 2, 3.", "Say the stem."],
+                 say="“2 are on the log. We counted them. How many are in the pool? Say the stem.”", student="“2 is a part and 3 is a part. The whole is 5.”",
+                 ell="One hand for each part, both hands for the whole.", tier2="Real frogs and a five frame: 2 red, 3 yellow.",
+                 watch="Saying 5 are in the pool. Response: “5 is all the frogs. Count only the pool.”",
+                 stuck="Reteach the prerequisite: count to 5 with one touch for each frog. Put a counter on each frog as you count.", tools=PW(5, 2, 3)),
+            _pw(5, 2, 3), best=b.PWB(5, 2, _F), tools=b.PWS(5, 2, _F),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many are in the pool on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): “2 is a part and 3 is a part. The whole is 5.”',
+                          tool={'k': 'partmat', 'whole': 5, 'parts': [2, 3], 'start': 'whole', 'kind': 'frog'}), at=0)
+# decision 7: 3 ★ problems of one type in a row (count the frogs in one place, circle the number): pool, a new log, a new pool
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Count the frogs on the log. Circle the number.",
+                             svg=side(log_pond(4, 1, s=52, W=380, H=210), _NC5(), gap=40), a="4"),
+            dict(intro="5 frogs. How many are on the log?", steps=["Look at the log.", "Count: 1, 2, 3, 4.", "Circle 4."],
+                 point="★ The log is one part: 4 frogs.", ell="Frame: “4 is a part.”", tier2="Put a counter on each frog on the log.",
+                 tell="“Count only the log.”", watch="Circling 1. Response: “That is the pool. We want the log.”",
+                 stuck="Reteach the prerequisite: count to 5 with one touch for each frog. Put a counter on each frog as you count.", tools=PW(5, 4, 1)),
+            _pw(5, 4, 1), best=b.PWB(5, 4, _F), tools=b.PWS(5, 4, _F),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many frogs are on the log.', choices=[3, 4, 5], answer=4,
+                          correct_when='Points to or taps 4: 4', tool={'k': 'partmat', 'whole': 5, 'parts': [4, 1], 'start': 'whole', 'kind': 'frog'}), at=1)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Count the frogs in the pool. Circle the number.",
+                             svg=side(log_pond(3, 2, s=52, W=380, H=210), _NC5(), gap=40), a="2"),
+            dict(intro="5 frogs. How many are in the pool?", steps=["Look at the pool.", "Count: 1, 2.", "Circle 2."],
+                 point="★ The pool is one part: 2 frogs.", ell="Frame: “2 is a part.”", tier2="Put a counter on each frog in the pool.",
+                 tell="“Count only the pool.”", watch="Circling 3. Response: “That is the log. We want the pool.”",
+                 stuck="Reteach the prerequisite: on and in. Put a toy frog on a box, then in a cup.", tools=PW(5, 3, 2)),
+            _pw(5, 3, 2), best=b.PWB(5, 3, _F), tools=b.PWS(5, 3, _F),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many frogs are in the pool.', choices=[1, 2, 3], answer=2,
+                          correct_when='Points to or taps 2: 2', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'frog'}), at=2)
+set_stars(L["youdo"][3], 2)     # "The whole is 4. Draw the frogs in the pool." (a missing part) follows as ★★
+_C = "Reteach the prerequisite: count to 5 with one touch for each frog. Put a counter on each frog as you count."
+_P2 = "Reteach the prerequisite: part and whole. Put 5 frogs in a line. Cover some with your hand: a part. Lift your hand: the whole."
+_O = "Reteach the prerequisite: count on from a part. Hold up 2 fingers and count on to 4: 3, 4."
+fill_teacher(L, {
+    "prereq": [(None, _C), (None, None)],
+    "ido": [(None, _C), (None, _P2)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: 0 means none. Show an empty log: 0 frogs."), (None, _C), (None, _P2),
+             (None, "Reteach the prerequisite: build a tower of 4 cubes. Count the cubes: 1, 2, 3, 4.")],
+    "youdo": [(None, _C), (None, _C), (None, _C), (None, _O), (None, "Reteach the prerequisite: 2 colors show 2 parts. Put 3 red and 2 yellow counters in a line."), (None, _O)],
+    "exit": [("“Count the frogs on the log. How many are in the pool?”", "Reteach the prerequisite: count on from 2 to 5 with fingers: 3, 4, 5.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the ★ "Count the frogs. Circle the number." problems

@@ -30,7 +30,7 @@ CHOOSE = re.compile(r"\b(circle|choose|tick|underline|colou?r|which\b.*\b(greate
 HOW = re.compile(r"\b(circle|write|tick|point|colou?r|underline|draw|show|say|explain|label|match|shade|fill|use|tell|put|choose|order|find)\b", re.I)
 
 def txt(el): return re.sub(r"\s+", " ", el.get_text(" ")).strip() if el else ""
-def has_box(el): return bool(el and el.select(".sbox"))
+def has_box(el): return bool(el and el.select(".sbox, .spick, .sch"))   # an answer box, or choice boxes to circle (cpv-lesson-fixes, 4 Dec)
 
 def audit(L):
     html = open(os.path.join(ROOT, "lessons", L, "index.html"), encoding="utf-8").read()
@@ -68,6 +68,7 @@ def audit(L):
                     yd = secs[n - 2] if n >= 2 else None
                     t = yd.select("template.ypop") if yd else []
                     extra = i < len(t) and BeautifulSoup(t[i].decode_contents(), "lxml").select(".pvis, .frame, .bignum")
+                if extra and li.select(".yw, .ymini"): extra = None      # the row shows the problem itself (its work line or a small picture)
                 if extra: bad.append(txt(q).replace("★", "").strip())
             if bad: hit("2", f"{len(bad)} of {len(rows)} rows, e.g. \"{bad[0]}\"")
         # problem-like units: (prompt text, work text, has picture, has box, element)
@@ -86,7 +87,7 @@ def audit(L):
             if frame is not None and ft and not pic and CHOOSE.search(prompt) and not has_box(frame) and not re.fullmatch(r"([A-D]\s*)+", ft):
                 hit("3", f"{prompt} | {ft}")
             # 4 stray letters
-            if frame is not None and re.fullmatch(r"([A-D])(\s+[A-D])+", ft):
+            if frame is not None and re.fullmatch(r"([A-D])(\s+[A-D])+", ft) and not has_box(frame):
                 hit("4", f"{prompt} | {ft}" + (" (under a picture)" if pic else ""))
             # 5 broken prompt: box, then ": instruction"
             for t in (el.select(".ctxt, .wtxt, .etxt, .prompt, .frame") or [el]):

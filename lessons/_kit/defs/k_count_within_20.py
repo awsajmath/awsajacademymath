@@ -1,5 +1,5 @@
 """Kindergarten · Count within 20.
-Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 1 teaching slides, worksheet, TA pre-teach, true or false
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 1 teaching slides, worksheet, instructional assistant pre-teach, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two ten frames for the "10 and a bit" of teen
 numbers, big number tracks with boxes to fill, rows of pictures and a scattered set to count (CCSS test K.CC.B.5).
 Built by year batch yb37 in the new design (warm4, intros, tools, test formats)."""
@@ -49,7 +49,7 @@ L = dict(
              , work="", a="16 and 15"),
         dict(wide=True, prompt="Count the cubes. Write the number.", svg=frames20(17, cell=44, col="#2f6fd1"),
              work=fr("There are {B} cubes."), a="17"),
-        dict(prompt="Ron counts: 13, 14, 15, 16, 18, 19. Which number did Ron miss? Circle it.",
+        dict(prompt="Amir counts: 13, 14, 15, 16, 18, 19. What number is missing? Circle it.",
              work=choices([12, 17, 20]), a="17"),
     ],
     youdo=[
@@ -59,7 +59,7 @@ L = dict(
              work=fr("There are {B} frogs."), a="11"),
         dict(stars=3, wide=True, prompt="Circle the number <b>after</b> 15. Then circle the number <b>before</b> 20.",
              work=fr("After 15:") + choices([14, 16, 51]) + fr("Before 20:") + choices([19, 21, 2]), a="16. 19."),
-        dict(stars=3, prompt="Jo counts back from 16 to 10. Circle all the numbers Jo says.", work=choices([15, 19, 13, 17, 12]),
+        dict(stars=3, prompt="Noor counts back from 16 to 10. Circle all the numbers Noor says.", work=choices([15, 19, 13, 17, 12]),
              a="15, 13 and 12"),
         dict(stars=3, wide=True, prompt="Count the counters. Write the number.", svg=frames20(18, cell=44),
              work=fr("There are {B} counters."), a="18 (not 81)"),
@@ -77,7 +77,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We count forward and back to 20, and count objects to 20, seeing each teen number as 10 and some more: “10 and 4 more is 14.”</p>
 <div class="dnm"><b>Do not miss:</b> 11, 12, 13 and 15 do not sound like 1, 2, 3 and 5. Say “ten and 1 more is eleven”. Write the 1 (the ten) first: 16, not 61.</div>
 <h4>Key model</h4><p>Two ten frames (a full ten and some more) and a 0 to 20 number track.</p>
-<h4>Avoid</h4><p>“Fiveteen” and “twoteen”: practise the real names out loud every day.</p>""",
+<h4>Avoid</h4><p>“Fiveteen” and “twoteen”: practice the real names out loud every day.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count a ten frame (fluency), compare (last week), shapes (last month), add (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 8 stars.</li><li>10 comes after 9.</li><li>Read the number 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot count 10 objects one to one, work on counting to 10 with counters first.</div>""",
@@ -113,7 +113,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the number ten.", point="Ten is written with 2 digits: a 1 and a 0. A full ten frame is 10.",
         say="“Which card says ten? It has a 1 and a 0.”", ell="Frame: “This is ten.” Show 10 fingers.", tier2="Fill a real ten frame with 10 counters, then show the 10 card.",
         watch="Circling 1 or 0. Response: “Ten needs both digits: 1 and 0.”",
-        stuck="Gate: if a student cannot count 10 one to one, practise counting to 10 with counters first.",
+        stuck="Gate: if a student cannot count 10 one to one, practice counting to 10 with counters first.",
         tools=[{"k": "tenframe", "count": 10}]),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
@@ -137,9 +137,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count 17 cubes.", point="10 and 7 more is 17. Start at 10, count on 7.",
         say="“The full frame is 10. Count on.”", ell="Frame: “There are 17 cubes.”", tier2="Cover the full frame: “That is 10.” Then count on.",
         watch="Writing 71. Response: “Seventeen is 1 ten and 7 ones. The 1 goes first.”", tools=[{"k": "tenframe", "count": 10, "count2": 7, "frames": 2}]),
-    _gd(intro="In this problem we find the number Ron missed.", point="Counting on, every number comes once: 16, 17, 18.",
-        say="“Count with me from 13. Listen for every number.”", ell="Frame: “Ron missed ___.”", tier2="Point along a number track as the class counts.",
-        watch="Circling 20. Response: “Ron stopped at 19. What is between 16 and 18?”", tools=[{"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}]),
+    _gd(intro="In this problem we find the missing number.", point="Counting on, every number comes once: 16, 17, 18.",
+        say="“Count with me from 13. Listen for every number.”", ell="Frame: “The missing number is ___.”", tier2="Point along a number track as the class counts.",
+        watch="Circling 20. Response: “Amir stops at 19. What is between 16 and 18?”", tools=[{"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count on from 10 and back from 20.", point="★ On: each box is 1 more (13, 14). Back: each box is 1 less (18, 17, 16).",
@@ -161,10 +161,10 @@ for p, g in zip(L["youdo"], [
         tier2="Number track: finger on 15, move 1 box forward; finger on 20, move 1 box back.",
         watch="Circling 51 or 21. Response: “Find it on the track. Is it next to 15? Is it just behind 20?”",
         tools=[{"k": "numbertrack", "from": 10, "to": 20, "marker": 15}]),
-    _gd(intro="In this problem we circle all the numbers Jo says.", point="★★★ Counting back from 16 to 10: 15, 14, 13, 12, 11. So 15, 13 and 12.",
-        steps=["Count back from 16 to 10 out loud.", "Look at each card.", "Did Jo say it? Circle it."], tell="“Circle more than one number.”",
+    _gd(intro="In this problem we circle all the numbers Noor says.", point="★★★ Counting back from 16 to 10: 15, 14, 13, 12, 11. So 15, 13 and 12.",
+        steps=["Count back from 16 to 10 out loud.", "Look at each card.", "Did Noor say it? Circle it."], tell="“Circle more than one number.”",
         ell="Teach “circle all”. Read each card aloud.", tier2="Number track 10 to 16: point and count back.",
-        watch="Circling 17 or 19. Response: “Jo starts at 16. Does Jo say 17?”", reveals="Knows which numbers are in a count. Skip if overloaded.",
+        watch="Circling 17 or 19. Response: “Noor starts at 16. Does Noor say 17?”", reveals="Knows which numbers are in a count. Skip if overloaded.",
         tools=[{"k": "numbertrack", "from": 16, "to": 10}]),
     _gd(intro="In this problem we count 18 counters.", point="★★★ 10 and 8 more is 18. Write the 1 first.",
         steps=["Full frame: 10.", "Count on 8: 11 to 18.", "Write 18: the 1 first."], tell="“Eighteen: you hear the 8 first, but you write the 1 first.”",
@@ -173,12 +173,12 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we fill in the track.", point="16, 17, 18, 19, 20.", reveals="Says the numbers to 20 in order.",
-        ell="Read the numbers aloud.", tier2="Allow a number track.", watch="Skipping a number. Note it; practise I count, you count."),
+        ell="Read the numbers aloud.", tier2="Allow a number track.", watch="Skipping a number. Note it; practice I count, you count."),
     _gd(intro="In this problem we count 15 counters.", point="10 and 5 more is 15.", reveals="Counts on from 10 and writes a teen number.",
         ell="Read it aloud.", tier2="Allow counters.", watch="Writing 51. Note it; reteach “the 1 first”."),
 ]): p["guide"] = g
-L["ido"].pop(1)  # counting on along a track is shown on the Learn slide and practised in We Do 1 (count back) and You Do 2
-L["wedo"].pop(1)  # counting a teen number on ten frames is modelled in I Do 1 and practised in You Do 6; keeps K at 4 pages
+L["ido"].pop(1)  # counting on along a track is shown on the Learn slide and practiced in We Do 1 (count back) and You Do 2
+L["wedo"].pop(1)  # counting a teen number on ten frames is modeled in I Do 1 and practiced in You Do 6; keeps K at 4 pages
 big_boxes(L)
 finish(L)
 
@@ -217,8 +217,8 @@ _SUP = {
     ],
     "ido": [_teen(14)],
     "wedo": [_trk(18, 14, [16, 15]),
-             dict(concrete=["Lay number cards 13 to 19.", "Count along: 13, 14, 15, 16 ...", "17 is between 16 and 18: Ron missed it."],
-                  visual=["Write Ron's numbers on a track.", "Find the gap after 16.", "Write 17 in the gap."], say="“16, 17, 18. Ron missed 17.”",
+             dict(concrete=["Lay number cards 13 to 19.", "Count along: 13, 14, 15, 16 ...", "17 is between 16 and 18: Amir skips it."],
+                  visual=["Write Amir's numbers on a track.", "Find the gap after 16.", "Write 17 in the gap."], say="“16, 17, 18. Amir skips 17.”",
                   tools=[{"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}])],
     "youdo": [dict(concrete=["Lay cards 10 to 14: step forward and say 13, 14.", "Lay cards 20 to 16: step back and say 18, 17, 16.", "Turn each card over to check."],
                    visual=["Track 1: each box is 1 more.", "Track 2: each box is 1 less.", "Write 13, 14 and 18, 17, 16."],
@@ -231,7 +231,7 @@ _SUP = {
                    visual=["Ring 15 on a track. Hop right: 16.", "Ring 20. Hop left: 19."], say="“After 15 is 16. Before 20 is 19.”",
                    tools=[{"k": "numbertrack", "from": 14, "to": 21, "marker": 15}]),
               dict(concrete=["Lay cards 16 down to 10.", "Say each card as you step: 15, 14, 13, 12, 11.", "Circle the cards you said: 15, 13, 12."],
-                   visual=["Write 16, 15, 14, 13, 12, 11, 10 on a track.", "Tick each choice that is on the track."], say="“Jo says 15, 14, 13, 12, 11. Not 17 or 19.”",
+                   visual=["Write 16, 15, 14, 13, 12, 11, 10 on a track.", "Tick each choice that is on the track."], say="“Noor says 15, 14, 13, 12, 11. Not 17 or 19.”",
                    tools=[{"k": "numbertrack", "from": 16, "to": 10}]),
               _teen(18)],
     "exit": [_trk(16, 20, [18, 19]), _teen(15)],
@@ -315,18 +315,18 @@ set_support_tools(L, {
         ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
     ],
     "wedo": [
-        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 18, "to": 14, "hide": [16, 15]}),
+        ({"k": "numcards", "from": 14, "to": 18, "hide": [16, 15]}, {"k": "numbertrack", "from": 18, "to": 14, "hide": [16, 15]}),
         ({"k": "numcards", "from": 13, "to": 19, "hide": [17]}, {"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}),
     ],
     "youdo": [
-        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 1, "to": 1}),
+        ({"k": "numcards", "from": 10, "to": 20}, {"k": "numbertrack", "from": 10, "to": 20}),
         ({"k": "tenframe", "count": 1}, {"k": "countmat", "n": 11, "kind": "frog", "layout": "scatter"}),
         ({"k": "numbertrack", "from": 10, "to": 20, "marker": 15}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [15]}),
         ({"k": "numcards", "from": 10, "to": 16}, {"k": "numbertrack", "from": 10, "to": 16}),
         ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
     ],
     "exit": [
-        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "tenframe", "count": 18, "frames": 2}),
+        ({"k": "numcards", "from": 16, "to": 20, "hide": [18, 19]}, {"k": "numbertrack", "from": 16, "to": 20, "hide": [18, 19]}),
         ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
     ],
 })
@@ -358,7 +358,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='13, ___.', correct_when='Says it (or points while the adult says it): 13, 14. 18, 17, 16.', tool={'k': 'numbertrack', 'from': 10, 'to': 14, 'hide': [13, 14]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many frogs.', choices=[10, 11, 12], answer=11, correct_when='Shows the 11 card: 11', tool={'k': 'countmat', 'n': 11, 'kind': 'frog', 'layout': 'scatter'}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[15, 16, 17], answer=16, correct_when='Points to or taps 16: 16. 19.', tool={'k': 'numbertrack', 'from': 10, 'to': 20, 'marker': 15}),
-        dict(mode='tap', card='number', prompt='Point to all the numbers Jo says.', choices=[15, 19, 13, 17, 12], answers=[15, 13, 12], correct_when='Points to 15, 13 and 12', tool={'k': 'numbertrack', 'from': 16, 'to': 10}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers Noor says.', choices=[15, 19, 13, 17, 12], answers=[15, 13, 12], correct_when='Points to 15, 13 and 12', tool={'k': 'numbertrack', 'from': 16, 'to': 10}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many counters.', choices=[17, 18, 19], answer=18, correct_when='Shows the 18 card: 18 (not 81)', tool={'k': 'tenframe', 'count': 10, 'count2': 8, 'frames': 2}),
     ],
     "exit": [
@@ -366,3 +366,56 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many counters.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 15', tool={'k': 'tenframe', 'count': 15, 'frames': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+TF2 = lambda k: {"k": "tenframe", "count": 10, "count2": k, "frames": 2}
+_HOLD = lambda n: dict(mode='hold_up', card='number', prompt='Hold up the number card for how many counters.', choices=[n - 1, n, n + 1], answer=n,
+                       correct_when=f'Shows the {n} card: {n}', tool=TF2(n - 10))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the full frame is already called 10; students count on and write 16
+add_problem(L, "wedo", dict(wide=True, prompt="Count the counters. Start at 10.", svg=frames20(16, cell=40),
+                            work=fr("The full frame is 10.") + fr("10 and 6 more is {B}."), a="16",
+                            notes="Partly worked: the full frame is already 10. Students count on the 6 counters: 11 to 16, and write 16."),
+            dict(intro="In this problem we finish the last step.", point="The full frame is 10. We count on the next frame: 11, 12, 13, 14, 15, 16. 10 and 6 more is 16.",
+                 steps=["Read the first line: the full frame is 10.", "Point to the next frame. Count on: 11 to 16.", "Write 16: the 1 first."],
+                 say="“The full frame is 10. Do not count from 1. Count on: 11, 12 ...”", student="“10 and 6 more is 16.”",
+                 ell="Frame: “10 and ___ more is ___.”", tier2="Real ten frames: cover the full frame and say 10, then count on.",
+                 watch="Writing 61. Response: “Sixteen is 1 ten and 6 ones. Write the 1 first.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with 10 counters and count them once, then say “10” for a full frame.",
+                 tools=[TF2(6)]),
+            _teen(16), best=[TF2(6), {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "towers": [10, 6]}],
+            tools=({"k": "tenframe", "count": 10, "count2": 6, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 6}), nopencil=_HOLD(16), at=0)
+
+
+def _count(n, kind="counters"):
+    """a ★ You Do of the I Do 1 type: count a teen number on 2 ten frames, start at 10."""
+    k = n - 10
+    return (dict(stars=1, wide=True, prompt="Count the counters. Write the number.", svg=frames20(n, cell=40), work=fr("There are {B} counters."), a=str(n)),
+            dict(intro=f"In this problem we count {n} counters.", point=f"★ The full frame is 10. Count on {k}: 10 and {k} more is {n}.",
+                 steps=["Full frame: 10.", f"Count on: {', '.join(str(i) for i in range(11, n + 1))}.", f"Write {n}: the 1 first."],
+                 tell="“Start at 10. Count on.”", ell=f"Frame: “There are {n} counters.”", tier2="Cover the full frame, say 10, count on.",
+                 watch=f"Writing {str(k) + '1'}. Response: “1 ten and {k} ones. Write the 1 first.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with 10 counters, count them once, then say “10” for a full frame.",
+                 tools=[TF2(k)]),
+            _teen(n), dict(best=[TF2(k), {"k": "rekenrek", "beads": 20, "show": n}, {"k": "cube", "towers": [10, k]}],
+                           tools=({"k": "tenframe", "count": 10, "count2": k, "frames": 2}, {"k": "bundles", "tens": 1, "ones": k}), nopencil=_HOLD(n)))
+
+
+# decision 7: 3 ★ of one type in a row (count a teen number on ten frames, the I Do 1 type): 2 new (12, 13), then the 18 one
+for _i, _n in enumerate((12, 13)):
+    _pr, _nt, _sp, _kw = _count(_n)
+    add_problem(L, "youdo", _pr, _nt, _sp, at=_i, **_kw)
+move(L, "youdo", 6, 2)          # count 18 counters (★★★ before: write the 1 first)
+set_stars(L["youdo"][2], 1)
+_T = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with 10 counters, count them once, then say “10” for a full frame."
+_O = "Reteach the prerequisite: count to 20 on a number track, finger on each box, then count back from 20."
+_1 = "Reteach the prerequisite: one touch, one number. Count 8 counters in a line, moving each one as you count."
+fill_teacher(L, {
+    "prereq": [(None, _1), (None, "Reteach the prerequisite: count 1 to 10 on a number track. Step forward for after."), (None, None)],
+    "ido": [(None, _T)],
+    "wedo": [(None, None), (None, _O), (None, _O)],
+    "youdo": [(None, None), (None, None), (None, _T), (None, _O), (None, _1), (None, _O), (None, _O)],
+    "exit": [("“Read it yourself. Say each number.”", _O), ("“Read it yourself. Start at 10.”", _T)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the counters" teen problems

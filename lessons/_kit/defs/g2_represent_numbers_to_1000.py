@@ -45,16 +45,16 @@ L = dict(
         stem="There are ___ hundreds, ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="What number has been made?", svg=B10(5, 4, 8, s=10),
+        dict(wide=True, prompt="What number is shown?", svg=B10(5, 4, 8, s=10),
              work=eqs("{B} hundreds {B} tens {B} ones", "The number is {B}."), a="5 hundreds 4 tens 8 ones. The number is 548",
              notes="DO: Touch each flat: '100, 200, 300, 400, 500.' Then each rod: '510, 520, 530, 540.' Then each cube: '541 … 548.' SAY: '5 hundreds, 4 tens and 8 ones make 548.'"),
-        dict(wide=True, prompt="The pieces are mixed up. What number has been made?", svg=base10_jumble(3, 1, 6, s=9, maxw=520),
+        dict(wide=True, prompt="The pieces are mixed up. What number is shown?", svg=base10_jumble(3, 1, 6, s=9, maxw=520),
              work=eqs("{B} hundreds {B} tens {B} ones", "The number is {B}."), a="3 hundreds 1 ten 6 ones. The number is 316",
              notes="THINK ALOUD: 'The pieces are mixed up. I sort them first: hundreds, then tens, then ones.' Circle each kind in a different color. SAY: 'The order of the pieces does not change the number: 316.'"),
     ],
     wedo=[
-        dict(prompt="Count the sweets. A box has 100.", svg=mixed(6, 0, 5),
-             work=eq("{B} sweets"), a="605 sweets (6 hundreds, 0 tens, 5 ones)",
+        dict(prompt="Count the dates. A box has 100.", svg=mixed(6, 0, 5),
+             work=eq("{B} dates"), a="605 dates (6 hundreds, 0 tens, 5 ones)",
              notes="Count the boxes in 100s, then the ones. ASK: 'How many tens?' (none.) SAY: 'We write 0 in the tens place: 605.'"),
         dict(prompt="Circle 342 crayons.", svg=_w(mixed(5, 6, 5)), work="",
              a="Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons",
@@ -69,20 +69,20 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="What number is shown?", svg=B10(4, 3, 1), work=eq("{B}"), a="431"),
         dict(stars=1, prompt="The pieces are mixed up. What number is shown?", svg=base10_jumble(5, 2, 9, s=7, maxw=380), work=eq("{B}"), a="529"),
-        dict(stars=1, prompt="Count the sweets. A box has 100. A bag has 10.", svg=mixed(2, 7, 0),
-             work=eq("{B} sweets"), a="270 sweets"),
+        dict(stars=1, prompt="Count the dates. A box has 100. A bag has 10.", svg=mixed(2, 7, 0),
+             work=eq("{B} dates"), a="270 dates"),
         dict(stars=2, prompt="Complete the part-whole model.", svg=svg.part_whole(None, [500, 20, 7]), work="", a="527"),
         dict(stars=2, wide=True, prompt="Draw base 10 to show 540.", svg=pv3(0, 0, 0, blank=True, cw=190), work="",
              a="5 hundreds, 4 tens, 0 ones"),
         dict(stars=2, prompt="The number is 573. Some pieces are hidden. Find the hidden pieces.", svg=B10(3, 5, 1, s=8),
              work=eqs("{B} hundreds", "{B} tens", "{B} ones"), a="2 hundreds, 2 tens, 2 ones are hidden"),
-        dict(stars=3, wide=True, prompt="Tiny says, “Dora and Eva made the same number.” Is Tiny correct?",
-             svg=svg.stack(labelled("Dora", B10(2, 2, 2, s=8)), labelled("Eva", B10(1, 12, 2, s=8)), gap=14),
-             work=yes_no() + eq("The number is {B}."), a="Yes. Eva used 10 tens instead of 1 hundred. Both make 222"),
+        dict(stars=3, wide=True, prompt="Tiny says: “Dana and Aisha make the same number.” Is Tiny right? Circle Yes or No.",
+             svg=svg.stack(labelled("Dana", B10(2, 2, 2, s=8)), labelled("Aisha", B10(1, 12, 2, s=8)), gap=14),
+             work=yes_no() + eq("The number is {B}."), a="Yes. Aisha uses 10 tens for 1 hundred. Both make 222"),
         dict(stars=3, prompt="Complete the part-whole model.", svg=svg.part_whole(540, [500, None]), work="", a="40"),
     ],
     exit=[
-        dict(prompt="What number has been made?", svg=B10(2, 5, 8),
+        dict(prompt="What number is shown?", svg=B10(2, 5, 8),
              work=eqs("{B} hundreds {B} tens {B} ones", "The number is {B}."), a="2 hundreds 5 tens 8 ones. The number is 258"),
         dict(prompt="Draw base 10 to show 307.", svg=pv3(0, 0, 0, blank=True, cw=190), work=eq("{B} tens"),
              a="3 hundreds, 0 tens, 7 ones (0 tens)"),
@@ -94,7 +94,7 @@ L["warm4"] = [
     W(f'Circle the triangle.<div class="vis">{svg.shapes_row()}</div>', "the triangle", "Circle the triangle.", "Shapes", "last term"),
     W(f'Count the money.<div class="vis">{coins_svg([50, 10, 10, 5], grade="Grade 2")}</div>' + eq("{B} dirhams"), "75 dirhams",
       "Count the money: 50 dh, 10 dh, 10 dh, 5 dh. ___ dirhams", "Money", "last month"),
-    W(f'The pencil is 14 cm. The crayon is 9 cm. Find how much longer the pencil is.<div class="vis">{svg.bar_model([9, (5, "?")], whole=14, unit=18)}</div>' + eq("{B} cm"),
+    W(f'The pencil is 14 cm. The crayon is 9 cm. How much longer is the pencil?<div class="vis">{svg.bar_model([9, (5, "?")], whole=14, unit=18)}</div>' + eq("{B} cm"),
       "5 cm (14 − 9 = 5)", "The pencil is 14 cm. The crayon is 9 cm. How much longer is the pencil?", "Length", "last week"),
 ]
 L["student_intro"] = "In this lesson we will show 3-digit numbers with base 10. We will count the hundreds, tens and ones."
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting every piece as 1. Mixing up 240 and 204.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, shapes, money, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count boxes of 10.</li><li>Count flats in 100s.</li><li>10 tens = 100.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count in 10s and 100s, run the TA pre-teach first: count pencils in 1s, then boxes of 10, then boxes of 100.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count in 10s and 100s, run the instructional assistant pre-teach first: count pencils in 1s, then boxes of 10, then boxes of 100.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundreds</b> = flats, each worth 100</li><li><b>tens</b> = rods, each worth 10</li><li><b>ones</b> = cubes, each worth 1</li></ul>
 <h4>Teacher words</h4><ul><li>“Is this piece worth 100, 10 or 1?”</li><li>“Sort the pieces first. Then count.”</li><li>“Are there any tens? What do we write?”</li></ul>
 <h4>Routine</h4><p>Sort, count hundreds, then tens, then ones, say the stem, write the number.</p>""",
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>605 written as 65:</b> “How many tens? Write 0 to hold the place.”</li><li><b>Hidden pieces:</b> compare each place, one at a time.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Base 10 on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read base 10 in order, mixed-up pieces, one number with a 0. Leave Dora and Eva until reading base 10 is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read base 10 in order, mixed-up pieces, one number with a 0. Leave Dana and Aisha until reading base 10 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 hundreds, 5 tens, 8 ones = 258. Shows: reads base 10 in order.</li><li>307: 3 flats, 7 cubes, 0 tens. Shows: draws a number with an empty place.</li></ul>
 <h4>Show call</h4><p>Show 4 flats and 6 cubes. “What number is this? Why is there a 0?” (406.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -138,7 +138,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count boxes of 10.", steps=["Touch each box.", "Count in 10s: 10, 20 … 60.", "Write 60."],
         tools=[{"k": "bundles", "tens": 6, "ones": 0}], point="Each box is 10, so count the boxes in 10s: 6 tens is 60.", say="“Each box is 10.”",
         ell="Frame: “There are ___.”", tier2="Count in 10s on fingers.", watch="Writing 6. Response: “6 boxes of 10. Count in 10s.”",
-        stuck="Gate: if counting in 10s is not secure, run the TA pre-teach."),
+        stuck="Gate: if counting in 10s is not secure, run the instructional assistant pre-teach."),
     _gd(intro="In this problem we count hundred flats.", steps=["Touch each flat.", "Count 100, 200, 300, 400.", "Write 400."],
         tools=[{"k": "pvchart", "digits": 400}], point="Each flat is 100 (10 tens), so count the flats in 100s: 4 hundreds is 400.", say="“Each flat is 100.”",
         ell="Frame: “There are ___.”", tier2="Touch real flats.", watch="Writing 4. Response: “4 hundreds is 400.”"),
@@ -164,7 +164,7 @@ for p, g in zip(L["ido"], [
         watch="Writing the digits in picture order (613). Response: “Hundreds first. How many hundreds?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we count boxes of 100 and single sweets.",
+    _gd(intro="In this problem we count boxes of 100 and single dates.",
         steps=["Count the boxes: 100 … 600.", "Count on the ones: 601 … 605.", "There are no tens: write 0 tens.", "Write 605."],
         tools=[{"k": "pvchart", "digits": 605}],
         point="No tens means a 0 in the tens place, so 605 is not 65.", say="“How many tens? What do we write?”",
@@ -206,8 +206,8 @@ for p, g in zip(L["youdo"], [
         watch="Writing 925. Response: “Which pieces are hundreds?”"),
     _gd(intro="In this problem we count boxes of 100 and bags of 10.", steps=["Count the boxes: 100, 200.", "Count on the bags: 210 … 270.", "No ones: write 0.", "Write 270."],
         tools=[{"k": "pvchart", "digits": 270}],
-        point="No single sweets means no ones, so a 0 holds the ones place: 270.", tell="“Are there any ones? Write 0 if not.”",
-        ell="Frame: “There are ___ sweets.”", tier2="Use flats and rods for the boxes and bags.",
+        point="No single dates means no ones, so a 0 holds the ones place: 270.", tell="“Are there any ones? Write 0 if not.”",
+        ell="Frame: “There are ___ dates.”", tier2="Use flats and rods for the boxes and bags.",
         watch="Writing 27. Response: “2 hundreds. Is 27 more than 200?”"),
     _gd(intro="In this problem we find the whole from 3 parts.", steps=["Read 500, 20, 7.", "5 hundreds, 2 tens, 7 ones.", "Write 527."],
         tools=[{"k": "partwhole", "whole": "?", "parts": [500, 20, 7], "answer": 527}],
@@ -225,11 +225,11 @@ for p, g in zip(L["youdo"], [
         point="★★ 573 needs 5 hundreds, 7 tens, 3 ones; we see 3, 5, 1, so 2 of each are hidden (need minus see).", tell="“Check one place at a time.”",
         ell="Frame: “___ hundreds are hidden.”", tier2="Build 573, then match the picture.",
         watch="Writing 0 tens hidden. Response: “We need 7 tens. We see 5.”"),
-    _gd(intro="In this problem we check if Dora and Eva made the same number.",
-        steps=["Dora: 2 hundreds, 2 tens, 2 ones = 222.", "Eva: 1 hundred, 12 tens, 2 ones.", "12 tens = 1 hundred and 2 tens.", "Eva also has 222. Circle Yes."],
+    _gd(intro="In this problem we check if Dana and Aisha make the same number.",
+        steps=["Dana: 2 hundreds, 2 tens, 2 ones = 222.", "Aisha: 1 hundred, 12 tens, 2 ones.", "12 tens = 1 hundred and 2 tens.", "Aisha also has 222. Circle Yes."],
         tools=[{"k": "pvchart", "digits": 222}],
-        point="★★★ 10 tens can stand for 1 hundred, so a number can be made in different ways.", tell="“Count Eva's tens. 10 tens is 1 hundred.”",
-        ell="Frame: “They made the same number because ___.”", tier2="Swap 10 rods for 1 flat with real base 10.",
+        point="★★★ 10 tens can stand for 1 hundred, so a number can be made in different ways.", tell="“Count Aisha's tens. 10 tens is 1 hundred.”",
+        ell="Frame: “They make the same number because ___.”", tier2="Swap 10 rods for 1 flat with real base 10.",
         watch="Saying no because the pieces look different. Response: “Count the value, not the pieces.”",
         reveals="Exchange: 10 tens = 1 hundred. Skip if overloaded."),
     _gd(intro="In this problem we find the missing part. The whole is 540.",
@@ -276,7 +276,7 @@ sup(L, {
     ],
     "ido": [_made(548), _made(316, True)],
     "wedo": [
-        S(["Count the boxes of 100: 600. No bags of 10. Count the single sweets: 605."], ["Draw H T O. Write 6, 0, 5."], "“6 hundreds, 0 tens, 5 ones is 605.”",
+        S(["Count the boxes of 100: 600. No bags of 10. Count the single dates: 605."], ["Draw H T O. Write 6, 0, 5."], "“6 hundreds, 0 tens, 5 ones is 605.”",
           [PV(605), PWM(605, [600, 5])]),
         S(["Count out 3 boxes of 100, 4 boxes of 10, 2 singles.", "Circle them: 300, 340, 342."], ["Draw a place value chart: 3 squares, 4 sticks, 2 dots."],
           "“342 is 3 hundreds, 4 tens and 2 ones.”", [PV(342)]),
@@ -286,13 +286,13 @@ sup(L, {
     ],
     "youdo": [
         _made(431), _made(529, True),
-        S(["Count the boxes of 100: 200. Count the bags of 10: 70.", "No single sweets: 270."], ["Draw H T O. Write 2, 7, 0."], "“2 hundreds and 7 tens is 270.”",
+        S(["Count the boxes of 100: 200. Count the bags of 10: 70.", "No single dates: 270."], ["Draw H T O. Write 2, 7, 0."], "“2 hundreds and 7 tens is 270.”",
           [PV(270), PWM(270, [200, 70])]),
         S(["Build 500, 20 and 7 with base 10.", "Push them together: 527."], ["Draw the part-whole: parts 500, 20, 7. Whole 527."], "“The parts make the whole.”",
           [PWM("?", [500, 20, 7], answer=527), PV(527)]),
         S(["Build 540: 5 flats and 4 rods. No cubes."], ["Draw 5 squares and 4 sticks. Write 0 ones."], "“540 is 5 hundreds, 4 tens, 0 ones.”", [PV(540)]),
         _hidden(573, 351, 222),
-        S(["Build Dora’s number: 2 flats, 2 rods, 2 cubes.", "Build Eva’s: 1 flat, 12 rods, 2 cubes. Swap 10 rods for 1 flat: the same."],
+        S(["Build Dana’s number: 2 flats, 2 rods, 2 cubes.", "Build Aisha’s: 1 flat, 12 rods, 2 cubes. Swap 10 rods for 1 flat: the same."],
           ["Draw both in a place value chart. 10 tens = 1 hundred."], "“10 tens is the same as 1 hundred. Both are 222.”", [PV(222)]),
         S(["Build 540 with base 10.", "Take away the 5 flats: 4 rods are left, 40."], ["Draw the part-whole: whole 540, parts 500 and ?."], "“540 is 500 and 40.”",
           [PWM(540, [500, "?"], answer=40), PV(540)]),
@@ -417,8 +417,8 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 cm (fingers or the 5 card): 5 cm (14 − 9 = 5)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'crayon', 'value': 9}, {'label': 'pencil', 'value': 14}], 'diff': '?', 'unit': 'cm', 'answer': 5}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='number', prompt='Show how many How many? ___ with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'base10', 'a': 60, 'op': 'show'}),
-        dict(mode='hold_up', card='number', prompt='Show how many How many? ___ with your number cards.', choices=[300, 400, 500], answer=400, correct_when='Shows 400 (number cards, arrow cards or base ten): 400', tool={'k': 'base10', 'a': 400, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'base10', 'a': 60, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[300, 400, 500], answer=400, correct_when='Shows 400 (number cards, arrow cards or base ten): 400', tool={'k': 'base10', 'a': 400, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[0, 100, 200], answer=100, correct_when='Shows 100 (number cards, arrow cards or base ten): 100', tool={'k': 'base10', 'a': 100, 'op': 'show'}),
     ],
     "ido": [
@@ -426,7 +426,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hundreds ___ ten ___ ones.', correct_when='Says 3 hundreds 1 ten 6 ones (or holds up the number cards): 3 hundreds 1 ten 6 ones. The number is 316', tool={'k': 'base10', 'a': 316, 'op': 'show'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[604, 605, 606], answer=605, correct_when='Shows 605 sweets (number cards, arrow cards or base ten): 605 sweets (6 hundreds, 0 tens, 5 ones)', tool={'k': 'base10', 'a': 605, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[604, 605, 606], answer=605, correct_when='Shows 605 dates (number cards, arrow cards or base ten): 605 dates (6 hundreds, 0 tens, 5 ones)', tool={'k': 'base10', 'a': 605, 'op': 'show'}),
         dict(mode='point', prompt='Point to 342 crayons.', correct_when='Points to Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons', tool={'k': 'base10', 'a': 342, 'op': 'show'}),
         dict(mode='point', prompt='Point to the hidden pieces.', correct_when='Points to 1 hundred, 1 ten, 3 ones are hidden', tool={'k': 'base10', 'a': 214, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[274, 275, 276], answer=275, correct_when='Shows 275 (number cards, arrow cards or base ten): 275', tool={'k': 'partwhole', 'whole': '?', 'parts': [200, 70, 5], 'answer': 275}),
@@ -434,11 +434,11 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[430, 431, 432], answer=431, correct_when='Points to or taps 431: 431', tool={'k': 'base10', 'a': 431, 'op': 'show'}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[528, 529, 530], answer=529, correct_when='Points to or taps 529: 529', tool={'k': 'base10', 'a': 529, 'op': 'show'}),
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[260, 270, 280], answer=270, correct_when='Shows 270 sweets (number cards, arrow cards or base ten): 270 sweets', tool={'k': 'base10', 'a': 270, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[260, 270, 280], answer=270, correct_when='Shows 270 dates (number cards, arrow cards or base ten): 270 dates', tool={'k': 'base10', 'a': 270, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[526, 527, 528], answer=527, correct_when='Shows 527 (number cards, arrow cards or base ten): 527', tool={'k': 'partwhole', 'whole': '?', 'parts': [500, 20, 7], 'answer': 527}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ ones.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 5 hundreds, 4 tens, 0 ones (or holds up the number cards): 5 hundreds, 4 tens, 0 ones', tool={'k': 'base10', 'a': 540, 'op': 'show'}),
         dict(mode='point', prompt='Point to the hidden pieces.', correct_when='Points to 2 hundreds, 2 tens, 2 ones are hidden', tool={'k': 'base10', 'a': 573, 'op': 'show'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Eva used 10 tens instead of 1 hundred. Both make 222', tool={'k': 'base10', 'a': 222, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Aisha uses 10 tens for 1 hundred. Both make 222', tool={'k': 'base10', 'a': 222, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40', tool={'k': 'partwhole', 'whole': 540, 'parts': [500, '?'], 'answer': 40}),
     ],
     "exit": [
@@ -446,3 +446,40 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': '___ ones.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}], correct_when='Says 3 hundreds, 0 tens, 7 ones (or holds up the number cards): 3 hundreds, 0 tens, 7 ones (0 tens)', tool={'k': 'base10', 'a': 307, 'op': 'show'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the hundreds, tens and ones line is done; students write the number
+add_problem(L, "wedo", dict(wide=True, prompt="What number is shown?", svg=B10(3, 6, 2, s=10),
+                            work=eqs("3 hundreds 6 tens 2 ones", "The number is {B}."), a="362",
+                            notes="Partly worked: the first line is done. Students write the number."),
+            dict(intro="In this problem we finish the last step.", point="The first line is done: 3 hundreds, 6 tens, 2 ones. Students write the number: 362.",
+                 steps=["Read the first line together: 3 hundreds, 6 tens, 2 ones.", "Touch the flats, rods and cubes: 300, 360, 362.", "Students write 362."],
+                 say="“The first line is done. 3 hundreds, 6 tens and 2 ones. What is the number?”",
+                 student="“3 hundreds, 6 tens and 2 ones make 362.”", ell="Frame: “The number is ___.”", tier2="Build 362 with real base 10 first.",
+                 watch="Writing 11 (counting pieces). Response: “What is a flat worth? A rod?”",
+                 stuck="Reteach the prerequisite: count in 100s, then 10s, then 1s. Touch each piece and say its value.",
+                 tools=[{"k": "base10", "a": 362, "op": "show"}, {"k": "pvchart", "digits": 362}]),
+            dict(concrete=["Build 362 with base 10: 3 flats, 6 rods, 2 cubes.", "Count the flats in 100s, the rods in 10s, the cubes in 1s."],
+                 visual=["Draw a place value chart. Write 3, 6, 2."], say="“Count the hundreds, then the tens, then the ones.”",
+                 tools=[PV(362)]),
+            best=[{"k": "base10", "a": 362, "op": "show"}, {"k": "pvchart", "digits": 362}, {"k": "arrowcards", "n": 362, "split": True}],
+            tools=([{"k": "base10", "a": 362, "op": "show"}, {"k": "pvchart", "digits": 362}], {"k": "pvchart", "digits": 362}),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the right number.', choices=[263, 326, 362], answer=362, correct_when='Points to or taps 362: 362', tool={'k': 'base10', 'a': 362, 'op': 'show'}),
+            at=0)
+_V = "Reteach the prerequisite: count in 100s, then 10s, then 1s. Touch each piece and say its value."
+_P = "Reteach the prerequisite: add the parts. Build each part with base 10 and put them together."
+_HID = "Reteach the prerequisite: whole take away a part. Build the whole, cover the pieces you see, count what is left."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count in 100s with flats."), (None, "Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat.")],
+    "ido": [(None, _V), (None, "Reteach the prerequisite: sort pieces into flats, rods and cubes before counting.")],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: 0 holds a place. Build 605: no rods, so write 0 tens."),
+             (None, "Reteach the prerequisite: the first digit is the hundreds. Build 342 before circling."), (None, _HID), (None, _P)],
+    "youdo": [(None, _V), (None, "Reteach the prerequisite: sort pieces into flats, rods and cubes before counting."),
+              (None, "Reteach the prerequisite: 0 holds a place. No single dates: write 0 ones."), (None, _P),
+              (None, "Reteach the prerequisite: draw a flat as a square, a rod as a stick, a cube as a dot."), (None, _HID),
+              (None, "Reteach the prerequisite: 10 tens make 100. Swap 10 rods for 1 flat."), (None, _HID)],
+    "exit": [("“Read it yourself. Count the hundreds, tens and ones.”", _V), ("“Read it yourself. How many tens in 307?”", "Reteach the prerequisite: 0 holds a place. Build 307: no rods.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What number is shown?" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

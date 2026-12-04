@@ -367,7 +367,7 @@ def toc_html(PAC, G, gname, units, pages, year):
                 f'<div class="sub">{esc(u["name"])} · {esc(wk)}{" · " + esc(dates) if dates else ""}</div>')
         body = rows_html(u, pages)
     return f"""<html><head><style>{BASE_CSS}{TOC_CSS}</style></head><body><div class="tocwrap">{head}
-<table>{body}</table><div class="note">Grey lessons are coming soon: they will be added when they are ready.
+<table>{body}</table><div class="note">Gray lessons are coming soon: they will be added when they are ready.
 Lessons start on a right-hand page; print double-sided (flip on long edge).</div></div></body></html>"""
 
 

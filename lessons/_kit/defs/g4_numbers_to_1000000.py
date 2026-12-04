@@ -378,3 +378,55 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _read(n, say=None):
+    """a "What number is shown?" support card (plain dict for add_problem) for a 6-digit number"""
+    th, on = divmod(n, 1000)
+    return dict(concrete=["Put counters in the grouped chart: the thousands group, then the ones group.", f"Count the thousands group: {th}. Say “thousand”.", f"Count the ones group: {on:03d}."],
+                visual=["Cover the ones group with a card. Read the thousands group.", f"Uncover it. Write {n:,}."],
+                say=say or "“Read the thousands group, say thousand, then read the ones group.”", tools=[PVT(n, C6)])
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): both groups are read; students write the number
+add_problem(L, "wedo", dict(prompt="What number is shown?", svg=pvc(325140, C6, group=True),
+                            work=fr("Thousands: 325. Ones: 140. The number is " + bx("325,140") + "."), a="325,140",
+                            notes="Partly worked: the thousands group (325) and the ones group (140) are read. Students write the number with the comma."),
+            dict(intro="In this problem we finish the last step.", point="Both groups are read: 325 thousand and 140. Students write 325,140. The comma goes between the 2 groups.",
+                 steps=["Read the line: thousands 325, ones 140.", "Write 325, then a comma, then 140.", "Read it: 325 thousand, 140."],
+                 say="“The thousands group is 325. The ones group is 140. Write the number. Where does the comma go?”", student="“The number is 325,140.”",
+                 ell="Frame: “___ thousand, ___.”", tier2="Cover the ones group with a card. Read the thousands group first.",
+                 watch="Writing 325140 or 32,5140. Response: “The comma goes between the 2 groups.”",
+                 stuck="Reteach the prerequisite: read a 5-digit number from counters. Build 25,140 on a TTh Th H T O chart.", tools=[PVT(325140, C6)]),
+            _read(325140, "“325 thousand, 140.”"),
+            best=[PVT(325140, C6), {"k": "arrowcards", "n": 325140, "split": True}], tools=(PVT(325140, C6), PVT(325140, C6)), at=0)
+# decision 7: 3 ★ problems of one type in a row (What number is shown?): 215,403 and new 132,051 and 241,320; then the value of the 4 and the chart
+for _n, _at in ((132051, 1), (241320, 2)):
+    _ds = f"{_n:,}"; _th, _on = divmod(_n, 1000)
+    add_problem(L, "youdo", dict(stars=1, prompt="What number is shown?", svg=pvc(_n, C6, group=True), work=fr(bx(_ds)), a=_ds),
+                dict(intro="In this problem we read a 6-digit number.", point=f"Thousands part {_th}, ones part {_on:03d}: {_ds}." + (" The hundreds are empty: 0." if _on < 100 else ""),
+                     steps=["Count each place.", "Read in 2 groups.", "Write it."], ell="Frame: “___ thousand, ___.”", tier2="Cover one group.",
+                     watch=("Writing 132,51. Response: “The hundreds are empty: 0.”" if _on < 100 else f"Writing {_n}. Response: “The comma goes between the 2 groups.”"),
+                     tell="“Count every place, even empty ones.”",
+                     stuck="Reteach the prerequisite: read a 5-digit number from counters. Build 42,305 on a TTh Th H T O chart.", tools=[PVT(_n, C6)]),
+                _read(_n), best=[PVT(_n, C6), {"k": "arrowcards", "n": _n, "split": True}], tools=(PVT(_n, C6), PVT(_n, C6)), at=_at)
+_R = "Reteach the prerequisite: read a 5-digit number from counters. Build 42,305 on a TTh Th H T O chart and count each column."
+_V = "Reteach the prerequisite: the value of a digit in a 5-digit number. In 42,305, the 4 is 4 ten thousands: 40,000."
+_Z = "Reteach the prerequisite: the 0 placeholder. Build 403,210 and 43,210 side by side. Point to the empty place."
+fill_teacher(L, {
+    "prereq": [("“Count each column. Is a place empty?”", None), ("“Say the places from the right with me.”", "Reteach the prerequisite: 10 in one place make 1 in the next. Swap 10 ten counters for 1 hundred counter."),
+               ("“60,000. Then 20. Where does each part go?”", _Z)],
+    "ido": [(None, _R), ("“Which place did we add to? Only that digit changes.”", _V)],
+    "wedo": [(None, None), ("“Is Tiny right? Is a place empty?”", _Z), ("“Find the 7. Which place is it in?”", _V),
+             ("“Count 4 places from the right. Is it an 8?”", _V), ("“Which place is the 2 in? What is it worth?”", _V)],
+    "youdo": [(None, _R), (None, None), (None, None), (None, _V), (None, _Z), (None, _V),
+              (None, "Reteach the prerequisite: compare by the biggest place. Put 99,999 and 100,000 in charts, ones under ones."),
+              (None, "Reteach the prerequisite: add 1 counter to one place. Build 304,521 and add 1 hundred thousand counter."),
+              (None, _V), (None, "Reteach the prerequisite: count on 1 from 99,999 on a chart: 100,000.")],
+    "exit": [("“Read it yourself. Which place is the 4 in?”", _V), ("“Read it yourself. Read it in 2 groups.”", _Z)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What number is shown?" problems

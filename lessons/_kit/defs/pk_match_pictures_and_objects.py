@@ -111,10 +111,10 @@ L["guide"] = {
 <h4>Routine</h4><p>Name it, hold it next to each card, put it on its card, say the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the object: “I can see a pear.”</li><li>Hold it next to each card: “Same?”</li><li>Put it on its card and say the stem.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks a picture cannot match a real thing:</b> “The picture shows a pear. Same shape, same color.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Match the button, find the teddy's shadow, play snap with picture cards, then tidy-up with picture labels.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the sheep and the acorn cards are checked and crossed out (not the same); children check the duck card and circle it. Then match the button, find the teddy's shadow, play snap with picture cards, then tidy-up with picture labels.</p>
 <h4>Watch for</h4><ul><li><b>Shouts “match” for different cards:</b> “Look again. Are they the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Real objects and picture cards on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: match an object to its picture card. Leave the ★★ lines and the ★★★ snap cards until this is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (circle the card that matches). Leave the mug, the lines and the snap cards (Extra Practice) until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Give the child a ball. The child finds the ball card and says: “The ball matches the picture.”</li><li>If time: show a car card and a cup. “Do these match?” (No. They are different.)</li></ul>
 <h4>Show call</h4><p>Hold up a pencil and a pencil card. “Do they match? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -337,3 +337,78 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the card that matches.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the ball card (last). “The ball matches the picture.”', tool={'k': 'matchline', 'a': 1, 'b': 1, 'kind_a': 'ball', 'kind_b': 'ball card'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs._w07_k import _size  # noqa: E402
+
+
+def _crossed_one(kind, s):
+    """one picture with a red cross over it: checked, not the same."""
+    t = one(kind, s)
+    w, h = _size(t)
+    x = (f'<line x1="{w*0.1}" y1="{h*0.1}" x2="{w*0.9}" y2="{h*0.9}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>'
+         f'<line x1="{w*0.9}" y1="{h*0.1}" x2="{w*0.1}" y2="{h*0.9}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>')
+    return t[:t.rfind("</svg>")] + x + "</svg>"
+
+
+def _obj_cards_part(kind, kinds, k, ts=120):
+    """the lesson's obj_cards picture (the object on its yellow mat, the picture cards below), the first k cards already checked and crossed out."""
+    return stack(target(kind, ts), side(*[card(_crossed_one(kd, 76) if i < k else one(kd, 76), size=104) for i, kd in enumerate(kinds)], gap=22), gap=26)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type, match the object to its picture card): 2 cards are checked and crossed out; children check the duck card
+add_problem(L, "wedo", dict(prompt="Match the duck to its picture card.", svg=_obj_cards_part("duck", ["sheep", "acorn", "duck", "pear"], 2),
+                            a="the duck card (third). “The duck matches the picture.”",
+                            notes="Partly worked: the sheep and the acorn cards are checked. They are crossed out: not the same. Children check the duck card: the same. They circle it."),
+            dict(intro="In this problem we finish the last step.", point="The sheep and the acorn cards are crossed out: not the same as the duck. The next card shows a duck: it matches the toy duck.",
+                 steps=["Hold the duck by the sheep card: “Same? No.” It is crossed out.", "By the acorn card: “Same? No.” It is crossed out.", "By the duck card: “Same? Yes!” Children circle it."],
+                 say="“Sheep: no. Acorn: no. Check the next card. Same?”", student="“The duck matches the picture. They are the same.”",
+                 ell="Frame: “The ___ matches the picture.”", tier2="A real toy duck and 4 picture cards on the table.",
+                 watch="Circling the pear (keeps going past the match). Response: “Stop and check: is it a duck?”",
+                 stuck="Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”",
+                 tools=[MC("duck")]),
+            _S(["Put a toy duck on the mat and 4 picture cards in a line.", "Hold the duck by the sheep card, then the acorn card: no.", "Children hold it by the duck card: yes."],
+               ["Point to the crossed-out cards.", "Point to the duck card. Circle it."], "“Same? No. Same? No. Same? Yes! The duck matches the picture.”", [MC("duck")]),
+            best=[MC("duck"), bt.ML(1, 4, "duck", "card")], tools=(MC("duck"), bt.ML(1, 4, "duck", "card")),
+            nopencil=dict(mode='point', prompt='Point to the card that matches.', answer=3, at=3, correct_when='Points to the duck card (third). “The duck matches the picture.”',
+                          tool={'k': 'matchline', 'a': 1, 'b': 1, 'kind_a': 'duck', 'kind_b': 'duck card'}),
+            at=0)
+
+
+def _card_match(kind, kinds, where, at):
+    """a You Do ★ "Circle the match." (the object on top, 3 picture cards) with its note, support card, best tools and No writing way."""
+    pos = ["left", "middle", "right"][kinds.index(kind)]
+    add_problem(L, "youdo", dict(stars=1, prompt="Circle the match.", svg=stack(target(kind, 100), cards(kinds), gap=26), a=f"the {kind} card ({where})"),
+                dict(intro=f"Here is a {kind}. Find its picture card.", steps=[f"Look at the {kind} on the mat.", "Check each card: same?", f"Circle the {kind} card."],
+                     point=f"★ The picture card that matches shows the same thing: a {kind}.", ell=f"Frame: “The {kind} matches the picture.”",
+                     tier2=f"Hold a real {kind} or a toy by each card.", tell="“Find the card that is the same.”",
+                     watch=f"Circling a different card. Response: “Is it a {kind}? Hold it next to the card.”",
+                     stuck="Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”", tools=[MC(kind)]),
+                _S([f"Hold a real {kind} or a toy.", "Hold it next to each picture card.", "Which card is the same?"],
+                   [f"Look at the {kind} on top.", "Point to the same card below. Circle it."], f"“The {kind} matches the picture.”", [MC(kind)]),
+                best=[MC(kind), bt.ML(1, 3, kind, "card")], tools=(MC(kind), bt.ML(1, 3, kind, "card")),
+                nopencil=dict(mode='point', prompt='Point to the card that matches.', choices=['left', 'middle', 'right'], answer=pos, at=pos,
+                              correct_when=f'Points to the {kind} card ({where})', tool={'k': 'matchline', 'a': 1, 'b': 1, 'kind_a': kind, 'kind_b': kind + ' card'}),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (circle the card that matches): 3 new ones (an apple, a teddy, a key); the mug (★, taller on the sheet) follows
+_card_match("apple", ["apple", "key", "duck"], "left", 0)
+_card_match("teddy", ["book", "teddy", "car"], "middle", 1)
+_card_match("key", ["fish", "ball", "key"], "right", 2)
+set_stars(L["youdo"][4], 2)          # "Match each one to its shadow" follows as ★★
+_RO = "Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”"
+_NM = "Reteach the prerequisite: name the objects. Hold up each one: “I can see a ___.”"
+_SH = "Reteach the prerequisite: a shadow has the same shape. Hold a toy in front of a lamp and look at its shadow."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _NM)],
+    "ido": [(None, _RO), (None, _RO)],
+    "wedo": [(None, None), (None, _RO), (None, _SH), (None, "Reteach the prerequisite: same or different. Turn over 2 cards: “Same? Different?”"),
+             (None, "Reteach the prerequisite: a picture shows a thing. Hold a real pencil by a pencil picture: “Same.”")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _RO), (None, _SH), (None, _RO),
+              (None, "Reteach the prerequisite: same or different. Turn over 2 cards: “Same? Different?”")],
+    "exit": [("“Find the card that matches. Say: The ball matches the picture.”", _RO)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the card that matches" problems

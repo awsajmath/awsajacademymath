@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="Adding the denominators (1/4 + 1/3 = 2/7). Changing only one fraction. Changing the numerator only.",
     strands=["multiply facts (fluency)", "simplify (last week)", "round numbers (last month)", "divide (last term)"],
     checks=["A common multiple of 4 and 6: 12.", "1/3 = 4/12.", "Related denominators: 5/8 + 1/4 = 7/8."],
-    gate="if students cannot list multiples or find equivalent fractions, practice with a multiplication chart and strips first (TA pre-teach).",
+    gate="if students cannot list multiples or find equivalent fractions, practice with a multiplication chart and strips first (instructional assistant pre-teach).",
     vocab=[("denominator", "the equal parts in 1 whole"), ("common multiple", "a number in both times tables"), ("simplify", "divide top and bottom by the same number")],
     words=["“Are the parts the same size?”", "“What number do both denominators go into?”", "“What did you multiply by? Top and bottom.”",
            "“Is the answer more than 1? Can you simplify?”"],
@@ -149,7 +149,7 @@ finish(L, {
               ["5 and 2 both go into 10.", "1/5 = 2/10, 1/2 = 5/10.", "2 + 5 = 7: circle 7/10."], "Frame: “5 and 2 both go into ___.”",
               "Strips in tenths.", "Circling 2/7 (added the denominators). Response: “Are the parts the same size?”",
               [tools_fl([2, 5, 10])], tell="“Find a common multiple first.”"),
-        n_frac((1, 4), (5, 6), reveals="CCSS test item: 1/4 + 5/6 = 1 1/12."),
+        n_frac((1, 4), (5, 6), reveals="CCSS assessment item: 1/4 + 5/6 = 1 1/12."),
         n_frac((7, 8), (2, 3), "−"),
         n_frac((1, 5), (3, 4), intro="We find how much Noor drinks in all.", ell="Frame: “Noor drinks ___ l in all.” Point to “in all”: add."),
         n_frac((4, 5), (5, 4), tell="“The answer is more than 1. Write a mixed number.”"),
@@ -161,7 +161,7 @@ finish(L, {
     ],
     "exit": [
         n_frac((1, 5), (3, 4), you=False, reveals="Common denominator, changes both, adds: 19/20."),
-        n_frac((2, 3), (3, 4), you=False, reveals="Adds and writes an answer over 1 as a mixed number: 1 5/12 (CCSS test type)."),
+        n_frac((2, 3), (3, 4), you=False, reveals="Adds and writes an answer over 1 as a mixed number: 1 5/12 (CCSS assessment type)."),
     ],
 })
 

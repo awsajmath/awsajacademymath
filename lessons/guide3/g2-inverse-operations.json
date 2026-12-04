@@ -1,0 +1,167 @@
+{
+ "slug": "g2-inverse-operations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use the inverse to check addition and subtraction.",
+   "ask": "What undoes addition?",
+   "look_for": {
+    "right": "Subtraction.",
+    "mistake": "Checking an addition by doing the same addition again."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 14 − 6?",
+   "look_for": {
+    "right": "1: 8 · 2: 36 · 3: 407 · 4: 60",
+    "mistake": "Writing 12: taking 2, not 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What number is 4 hundreds and 7 ones?",
+   "look_for": {
+    "right": "1: 8 · 2: 36 · 3: 407 · 4: 60",
+    "mistake": "Writing 47 and leaving out the 0 tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is the whole if the parts are 50 and 3?",
+   "look_for": {
+    "right": "A: 53 · B: 5 · C: 45",
+    "mistake": "Writing 8: adding 5 + 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "If 5 + 8 = 13, what is 13 − 8?",
+   "look_for": {
+    "right": "A: 53 · B: 5 · C: 45",
+    "mistake": "Writing 21: adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Subtraction undoes addition: whole − part = other part.",
+   "ask": "If 20 + 5 = 25, what is 25 − 5?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Adding again instead of subtracting."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The whole is 13 and the parts are 5 and 8.",
+   "ask": "What are the two subtractions?",
+   "look_for": {
+    "right": "5 + 8 = 13 · 8 + 5 = 13 · 13 − 5 = 8 · 13 − 8 = 5",
+    "mistake": "Writing 8 − 5 = 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I take one part from the whole to check.",
+   "ask": "Is 39 + 43 = 82 correct?",
+   "look_for": {
+    "right": "43, so Yes, correct (82 − 43 = 39 also checks it)",
+    "mistake": "Doing 39 + 43 again."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Take the part from the whole to find the missing part.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "33 + 25 = 58 · 58 − 25 = 33",
+    "mistake": "Adding 58 + 25 = 83."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take 75 from 100 and see if you get 35.",
+   "ask": "Is Teddy correct?",
+   "look_for": {
+    "right": "100 − 75 = 25, not 35. No. (75 + 35 = 110)",
+    "mistake": "Redoing 75 + 35 and getting 100."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 36 − 10?",
+   "look_for": {
+    "right": "1: 9 + 8 = 17 · 8 + 9 = 17 · 17 − 9 = 8 · 17 − 8 = 9 · 2: 26 · 3: 56. Yes, correct",
+    "mistake": "Writing 9 − 8 = 1 in the fact family."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is 56 − 23 = 33 correct?",
+   "look_for": {
+    "right": "1: 9 + 8 = 17 · 8 + 9 = 17 · 17 − 9 = 8 · 17 − 8 = 9 · 2: 26 · 3: 56. Yes, correct",
+    "mistake": "Adding 56 + 23 to check."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What are the two subtractions for the bar?",
+   "look_for": {
+    "right": "45 − 32 = 13 · 45 − 13 = 32",
+    "mistake": "Writing 32 − 13: taking the whole from a part."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Add the answer and the part to check the whole.",
+   "ask": "Is Sam correct?",
+   "look_for": {
+    "right": "63 + 32 = 95, so No. 85 − 32 = 53",
+    "mistake": "Fixing it to 63 again."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Take 46 from 74 and see if you get 38.",
+   "ask": "Is Teddy correct?",
+   "look_for": {
+    "right": "74 − 46 = 28, not 38. No. (46 + 38 = 84)",
+    "mistake": "Writing 74 − 38 − 46."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Add 22 and 28 to check.",
+   "ask": "Is Lee correct?",
+   "look_for": {
+    "right": "22 + 28 = 50. Yes",
+    "mistake": "Writing 50 − 28 = 22 again."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Take away both parts, then add back to check.",
+   "ask": "How many pages are left?",
+   "look_for": {
+    "right": "90 − 35 = 55 · 55 − 25 = 30 pages left · Check: 30 + 25 + 35 = 90",
+    "mistake": "Adding 35 + 25 = 60 and stopping."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The biggest number is the whole.",
+   "ask": "What are the two additions?",
+   "look_for": {
+    "right": "24 + 51 = 75 · 51 + 24 = 75 · 75 − 24 = 51 · 75 − 51 = 24",
+    "mistake": "Writing 24 + 75."
+   }
+  }
+ ]
+}

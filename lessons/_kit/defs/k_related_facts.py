@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Two ten frames, then the part-whole model, then the bar model (whole on top, parts below).</p>
 <h4>Avoid</h4><p>The word “commutative”. Numbers over 20.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The parts can swap: 4 + 5 = 5 + 4.</li><li>Find the whole from 2 parts.</li><li>5 + 3 = 8, so 15 + 3 = 18.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot find a whole from 2 parts, stay there. Run the TA pre-teach: drop 5 counters on a part-whole mat and say the facts.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot find a whole from 2 parts, stay there. Run the instructional assistant pre-teach: drop 5 counters on a part-whole mat and say the facts.</div>""",
     "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>fact family</b> = the facts for the same 3 numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“Can you swap the parts?”</li><li>“Which number comes first when we take away?”</li></ul>
 <h4>Routine</h4><p>Point part, part, whole (add). Point whole, part, part (subtract). Say each fact aloud.</p>""",
@@ -144,7 +144,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the whole. The parts are 3 and 4.", steps=["Put 3 counters and 4 counters.", "Push them together.", "Count: 7."],
         tools=[PW(7, 3, 4)], point="The whole is both parts together.", say="“3 and 4 make ___.”", ell="Point: part, part, whole.",
         tier2="Real counters on a part-whole mat.", watch="Writing 1 (4 − 3). Response: “The whole is all of them.”",
-        stuck="Gate: if a whole from 2 parts is shaky, run the TA pre-teach first."),
+        stuck="Gate: if a whole from 2 parts is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we use 5 + 3 = 8 to find 15 + 3.", steps=["5 + 3 = 8.", "15 is 10 and 5.", "10 and 8 make 18."],
         tools=[T((10, 5))], point="15 + 3 is 10 more than 5 + 3.", say="“5 + 3 = 8. What is 10 more?”", ell="Frame: “15 + 3 = ___.”",
         tier2="A full ten frame and 5 more, then add 3.", watch="Writing 8. Response: “Is there a full ten too?”"),
@@ -193,7 +193,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem the whole comes first in every fact.", steps=["The whole is 19.", "19 = 4 + 15.", f"15 = 19 {M} 4."],
         tools=[BM(19, 4, 15)], point="★★ = means “is the same as”: the whole can come first.", ell="Read “19 is the same as 4 plus 15.”",
         tier2="Give the first number of each fact.", tell="“Read the = as “is the same as”.”", watch="Writing 23 = 4 + 19. Response: “Which is the whole?”"),
-    _gd(intro="In this problem we circle all the facts that match. Tests ask it this way.", steps=["Whole: 17. Parts: 10 and 7.", "Check each fact.", "Circle every one that matches."],
+    _gd(intro="In this problem we circle all the facts that match. Assessments ask it this way.", steps=["Whole: 17. Parts: 10 and 7.", "Check each fact.", "Circle every one that matches."],
         tools=[PW(17, 10, 7)], point="★★ More than one can be right.", ell="Teach “all”: every one.", tier2="Read each fact; point to the numbers on the model.",
         tell="“There is more than one answer.”", watch=f"Circling 7 {M} 17 = 10. Response: “Whole first.”"),
     _gd(intro=f"In this problem we check Tiny. Is 9 {M} 13 = 4?", steps=["The whole is 13.", "The whole comes first.", f"13 {M} 9 = 4, not 9 {M} 13.", "Circle No."],

@@ -79,7 +79,7 @@ L = dict(
              a="× 3; 24 g tea; 1,200 mL milk"),
         dict(stars=2, prompt="A recipe for 3 people uses 2 eggs and 150 g flour. Circle all the amounts for 6 people.",
              work=choices(["4 eggs", "300 g flour", "5 eggs", "150 g flour"]), a="4 eggs and 300 g flour"),
-        dict(stars=2, prompt="Biscuits for 4 people use 120 g butter. Find the butter for 6 people.",
+        dict(stars=2, prompt="Cookies for 4 people use 120 g butter. Find the butter for 6 people.",
              svg=rtab(["people", "butter (g)"], [[4, 120], [2, None], [6, None]], arrows=[(0, 1, "÷ 2")]), a="60 g; 180 g (120 + 60)",
              multistep=True),
         dict(stars=3, prompt="4 cakes use 50 g sugar. Sara has 200 g sugar. Find the greatest number of cakes she can make.",
@@ -91,8 +91,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.",
              work=frs("{B} g butter", "{B} g oats"), a="100 g; 180 g"),
-        dict(wide=True, prompt="6 biscuits use 60 g chocolate chips. Amir has 240 g. Find the greatest number of biscuits.",
-             work=fr("{B} biscuits"), a="24 (240 ÷ 60 = 4; 6 × 4 = 24)", multistep=True),
+        dict(wide=True, prompt="6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.",
+             work=fr("{B} cookies"), a="24 (240 ÷ 60 = 4; 6 × 4 = 24)", multistep=True),
     ],
 )
 L["student_intro"] = "In this lesson we will scale recipes. We multiply or divide every ingredient by the same number."
@@ -121,7 +121,7 @@ L["guide"] = guide(
     stuck="Find the amount for 1 person first, then multiply. Use a bar model: 1 part = 1 person.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to work on.",
     skip="Protect: × 2 and ÷ 2 on every ingredient (★ 1 to 3). Leave the greatest number (★★★ 7) and the waffles (★★★ 8) until scaling is secure.",
-    exits=["100 g butter, 180 g oats (÷ 2).", "24 biscuits (240 ÷ 60 = 4; 6 × 4)."],
+    exits=["100 g butter, 180 g oats (÷ 2).", "24 cookies (240 ÷ 60 = 4; 6 × 4)."],
     show="Show the waffles. “Mo says he can make 4 waffles. True or false? How do you know?” False: 4 waffles need 100 mL milk.",
     stems="“The recipe makes ___.” “I multiply each ingredient by ___.” “For 10, I add the amounts for 8 and 2.” “1 portion needs ___.”",
     support="Ratio table strips, recipe cards, a multiplication chart, a bar model.",
@@ -200,7 +200,7 @@ attach(L, {
     "exit": [
         N("In this problem we halve a recipe.", "10 to 5 is ÷ 2: 100 g butter and 180 g oats.", ["200 ÷ 2 = 100.", "360 ÷ 2 = 180."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 195 g (200 − 5). Note it.", reveals="Scales every ingredient."),
-        N("In this problem we find the greatest number.", "240 ÷ 60 = 4 lots. 6 × 4 = 24 biscuits.", ["240 ÷ 60 = 4.", "6 × 4 = 24."],
+        N("In this problem we find the greatest number.", "240 ÷ 60 = 4 lots. 6 × 4 = 24 cookies.", ["240 ÷ 60 = 4.", "6 × 4 = 24."],
           "Read the question aloud.", "Read aloud.", "Writing 4. Note it.", reveals="Uses a unit to find the greatest number."),
     ],
 })
@@ -280,7 +280,7 @@ _cards("youdo", [SC_("2 people", "4 people", [("chickpeas", 100, "g")], "×", 2)
                       "“How many recipes fit? Then how many cakes.”", [{"k": "barmodel", "mode": "group", "total": 200, "each": 50, "groups": "?", "answer": 4}]),
                  SC_("8 waffles", "4 waffles", [("flour", 140, "g"), ("eggs", 4, ""), ("milk", 200, "mL")], "÷", 2, "Mo has only 70 mL milk, not 100 mL: false.")])
 _cards("exit", [SC_("10 flapjacks", "5 flapjacks", [("butter", 200, "g"), ("oats", 360, "g")], "÷", 2),
-                _sup(["Put 240 g as 4 bags of 60 g.", "Each bag makes 6 biscuits.", "4 × 6 = 24 biscuits."], ["Bar of 240 in parts of 60."], "“How many recipes fit?”",
+                _sup(["Put 240 g as 4 bags of 60 g.", "Each bag makes 6 cookies.", "4 × 6 = 24 cookies."], ["Bar of 240 in parts of 60."], "“How many recipes fit?”",
                      [{"k": "barmodel", "mode": "group", "total": 240, "each": 60, "groups": "?", "answer": 4}])])
 
 L["warm4_guides"] = [

@@ -220,7 +220,7 @@ _p = dict(stars=2, prompt="Color the cars red. Color the boats blue. Count each 
           svg=vehicles_row("cbbcbcb"), work=frs("Cars {B} Boats {B}", "In all {B}"),
           a="Cars 3, boats 4, in all 7",
           guide=_gd(intro="In this problem the cars and boats are mixed up in one row. We sort them by coloring.",
-              point="★★ This is the test format: coloring sorts the row into 2 groups. Each thing gets one color, so we can count each group "
+              point="★★ This is the assessment format: coloring sorts the row into 2 groups. Each thing gets one color, so we can count each group "
                     "and no thing is counted twice. The 2 groups together are all the things: 3 and 4 make 7.",
               steps=["Point to each picture: “car” or “boat”?", "Color every car red.", "Color every boat blue.",
                      "Count the red ones: 3. Write 3.", "Count the blue ones: 4. Write 4.", "Count them all: 7. Write 7."],

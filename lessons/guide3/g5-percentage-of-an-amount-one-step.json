@@ -1,0 +1,176 @@
+{
+ "slug": "g5-percentage-of-an-amount-one-step",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a percentage of an amount.",
+   "ask": "How do we find 10%?",
+   "look_for": {
+    "right": "Divide by 10.",
+    "mistake": "Dividing by 100."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 480 ÷ 4?",
+   "look_for": {
+    "right": "1: 120 · 2: 4,000 · 3: 25 · 4: 8",
+    "mistake": "Writing 12 or 1,200."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many vertices does a cube have?",
+   "look_for": {
+    "right": "1: 120 · 2: 4,000 · 3: 25 · 4: 8",
+    "mistake": "Saying 6, the number of faces."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1 quarter of 20?",
+   "look_for": {
+    "right": "A: 312 · B: 5 · C: 1 tenth (1 over 10)",
+    "mistake": "Writing 4 by dividing by 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 10% as a fraction?",
+   "look_for": {
+    "right": "A: 312 · B: 5 · C: 1 tenth (1 over 10)",
+    "mistake": "Writing 1/100."
+   }
+  },
+  {
+   "n": 6,
+   "say": "50% divide by 2, 25% divide by 4, 10% divide by 10.",
+   "ask": "What is 10% of 120?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writing 1.2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "50% is half.",
+   "ask": "What is 50% of 120?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Dividing by 50."
+   }
+  },
+  {
+   "n": 8,
+   "say": "25% is one quarter.",
+   "ask": "What is 25% of 120?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Dividing by 25."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 10%, then double it.",
+   "ask": "What is 20% of 120?",
+   "look_for": {
+    "right": "12; 24",
+    "mistake": "Dividing by 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "10% is one tenth.",
+   "ask": "What is 10% of QR 380?",
+   "look_for": {
+    "right": "QR 38",
+    "mistake": "Writing QR 3.80."
+   }
+  },
+  {
+   "n": 11,
+   "say": "1% is one hundredth.",
+   "ask": "What is 1% of 4,000?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Writing 400."
+   }
+  },
+  {
+   "n": 12,
+   "say": "50% is half.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Divide by 2.",
+    "mistake": "Agreeing to divide by 50."
+   }
+  },
+  {
+   "n": 13,
+   "say": "25% is one quarter.",
+   "ask": "Which finds 25% of 640?",
+   "look_for": {
+    "right": "b) 640 ÷ 4 = 160",
+    "mistake": "Choosing 640 ÷ 25."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 50% of 624?",
+   "look_for": {
+    "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: 1,280; 256; 1,024 books",
+    "mistake": "Writing 312 for 25%."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many books are left?",
+   "look_for": {
+    "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: 1,280; 256; 1,024 books",
+    "mistake": "Stopping at 1,280."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 25% of 240?",
+   "look_for": {
+    "right": "1: 60; 24 · 2: 38; 76",
+    "mistake": "Writing 24 by dividing by 10."
+   }
+  },
+  {
+   "n": 17,
+   "say": "10% is one tenth.",
+   "ask": "Which equal 10% of 250?",
+   "look_for": {
+    "right": "250 ÷ 10, 25, half of 50",
+    "mistake": "Circling 250 ÷ 100."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each one.",
+   "ask": "Is 25% of 80 equal to 4?",
+   "look_for": {
+    "right": "True. False (20). True.",
+    "mistake": "Saying true by dividing by 20."
+   }
+  },
+  {
+   "n": 19,
+   "say": "20% is 2 lots of 10%.",
+   "ask": "What is 20% of 150?",
+   "look_for": {
+    "right": "15; 30. 20% is 2 lots of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.",
+    "mistake": "Writing 7.5 by dividing by 20."
+   }
+  }
+ ]
+}

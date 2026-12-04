@@ -1,6 +1,6 @@
 """Kindergarten · 20, 30, 40 and 50.
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 2 teaching slides, worksheet, answers, true or false,
-TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a loose pile of counters
+instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a loose pile of counters
 then full ten frames, bundles of 10 straws, base 10 tens, a Base 10 | Number | How many tens? table, labeled
 picture choices, a bean-bag hoop and bags of 10 dates."""
 import svg
@@ -64,7 +64,7 @@ L = dict(
         dict(prompt="Complete the table.", svg=tens_tab([(2, True, False), (3, False, True), (5, False, False)], s=9, cw=(190, 110, 160)),
              a="2 tens · 30 · 50 and 5 tens",
              notes="Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 50?' (5)."),
-        dict(prompt="Mo scores 10 points for each bean bag in the hoop. Mo scores 50 points. How many bean bags are in the hoop?",
+        dict(prompt="Mona gets 10 points for each bean bag in the hoop. Mona has 50 points. How many bean bags are in the hoop?",
              svg=_w(hoop_throw(0, 0, s=44)), work=fr("10, 20, 30, 40, 50.") + fr("{B} bean bags"), a="5 bean bags",
              notes="DO: Draw a bean bag in the hoop for each 10 as you count: '10, 20, 30, 40, 50.' ASK: 'How many bean bags?' (5)."),
         dict(prompt="Tiny says: “19 is greater than 20, because 9 is greater than 0.” Is Tiny right?", svg=named([("19", 19), ("20", 20)], cell=22),
@@ -87,7 +87,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="How many tens? What number?", svg=tfn(40, cell=26, per=4), work=fr(STEM), a="There are 4 tens in 40."),
-        dict(wide=True, prompt="Ron has 4 tens. Sam has 1 more ten than Ron. What is Sam's number?", work=fr("Sam: {B}"), a="50"),
+        dict(wide=True, prompt="Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?", work=fr("Khalid: {B}"), a="50"),
     ],
 )
 
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Numbers between the tens (34, 47): this step is only 20, 30, 40 and 50. Counting a full ten frame one by one.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is 10.</li><li>12 is 1 ten and 2 ones.</li><li>2 tens is equal to 20.</li></ul>
-<div class="dnm"><b>Gate:</b> if a full ten frame is still counted one by one, stay here. Run the TA pre-teach: 10 counters into a frame, “10 ones is equal to 1 ten.”</div>""",
+<div class="dnm"><b>Gate:</b> if a full ten frame is still counted one by one, stay here. Run the instructional assistant pre-teach: 10 counters into a frame, “10 ones is equal to 1 ten.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ones</b> = single things</li><li><b>ten</b> = 10 ones together</li><li><b>tens</b> = how many full groups of 10</li></ul>
 <h4>Teacher words</h4><ul><li>“Are these easy to count? What could we do?”</li><li>“How many full tens?”</li><li>“3 ten frames are full, so I have made ...?”</li></ul>
 <h4>Routine</h4><p>Group it, count the tens, say it, write it.</p>""",
@@ -123,7 +123,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Tens and ones to 20.", say="“How many full tens? How many more?”", ell="Frame: “1 ten and 2 ones.”", tier2="Fill a frame and 2 more counters with real counters.",
         watch="Writing 12 tens. Response: “How many full frames? Just 1.”"),
     _gd(point="2 tens is 20.", say="“Count the tens: 10, 20.”", ell="Choral count in tens with a clap.", tier2="Lay 2 rods next to 2 full ten frames.",
-        watch="Writing 2. Response: “2 tens means 2 groups of 10: 10, 20.”", stuck="Gate: if this breaks, run the TA pre-teach first."),
+        watch="Writing 2. Response: “2 tens means 2 groups of 10: 10, 20.”", stuck="Gate: if this breaks, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Group ones into tens, then count the tens.", ell="Pre-teach 3 words: ones, ten, tens. One finger for one, ten fingers for a ten.",
                        student="“There are ___ ones in ___. There are ___ tens in ___.” Rehearse: choral, partner, on your own.",
@@ -141,7 +141,7 @@ for p, g in zip(L["wedo"], [
         tier2="Check one picture at a time; cover the others.", watch="Circling D (29). Response: “Is the last frame full?”"),
     _gd(point="Link base 10, the number and the tens.", say="“How many tens in 50?”", student="“There are 5 tens in 50.”", ell="Read each column heading aloud.",
         tier2="Build each row with real rods.", watch="Writing 3 in the number box. Response: “3 rods: count in tens.”"),
-    _gd(point="Count in tens to solve a problem.", say="“Each bean bag is 10 points.”", student="“Mo has 5 bean bags in the hoop.”", ell="Act it out: throw a bean bag and say “10”.",
+    _gd(point="Count in tens to solve a problem.", say="“Each bean bag is 10 points.”", student="“Mona has 5 bean bags in the hoop.”", ell="Act it out: throw a bean bag and say “10”.",
         tier2="Use real bean bags or cubes, one for each 10.", watch="Writing 50. Response: “50 is the points. How many bean bags?”"),
     _gd(point="Compare the tens first: 20 is greater than 19.", say="“How many full tens in each?”", student="“20 is greater than 19.”", ell="Frame: “20 has 2 tens. 19 has 1 ten.”",
         tier2="Build both on ten frames.", watch="Agreeing with Tiny. Response: “Which has more full tens?”"),
@@ -151,7 +151,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Touch each bundle. 2. Count in tens: 10, 20, 30. 3. Write 30.", tell="“Each bundle is 10.”", watch="Writing 3. Response: “Count in tens, not ones.”"),
     _gd(point="Ones and tens in 20.", ell="Read both sentences aloud first.", tier2="Fill 2 real ten frames.",
         steps="1. 2 full frames is 20 ones. 2. Write 20. 3. 2 full frames is 2 tens. 4. Write 2.", tell="“Ones are the counters. Tens are the full frames.”",
-        watch="Writing 2 ones. Response: “How many counters altogether?”"),
+        watch="Writing 2 ones. Response: “How many counters in all?”"),
     _gd(point="Count rods in tens.", ell="Frame: “There are 5 tens in 50.”", tier2="Lay real rods next to the picture.",
         steps="1. Count the rods: 5 tens. 2. Count in tens: 10, 20, 30, 40, 50. 3. Write 5 and 50.", tell="“Each rod is 10.”", watch="Writing 5 in both boxes. Response: “5 tens. Count them in tens.”"),
     _gd(point="★★ Count in tens on a track.", ell="Choral count in tens first.", tier2="Put a rod on each box.",
@@ -201,7 +201,7 @@ upgrade(L, {
     "wedo": [
         dict(intro="In this problem we find the pictures that show 30.", steps=["Count the tens in each picture.", "Look for ones left over.", "Exactly 3 full tens is 30.", "Circle A and C."], tools=[TF(30), BU(2, 1)]),
         dict(intro="In this problem we complete a tens table.", steps=["Count the rods in each row.", "Count in tens to find the number.", "Write the tens and the number."], tools=[BU(3)]),
-        dict(intro="In this problem Mo scores 10 points for each bean bag.", steps=["Count in tens: 10, 20, 30, 40, 50.", "Draw 1 bean bag for each 10.", "Count the bean bags: 5."],
+        dict(intro="In this problem Mona gets 10 points for each bean bag.", steps=["Count in tens: 10, 20, 30, 40, 50.", "Draw 1 bean bag for each 10.", "Count the bean bags: 5."],
              tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}]),
         dict(intro="In this problem we check Tiny's idea about 19 and 20.", steps=["20 has 2 full tens.", "19 has 1 ten and 9 ones.", "More tens is greater.", "Circle no and greater."], tools=[TF(19), TF(20)]),
     ],
@@ -217,7 +217,7 @@ upgrade(L, {
     ],
     "exit": [
         dict(intro="In this problem we count 4 full ten frames.", steps=["Count the frames in tens: 10, 20, 30, 40.", "Write 4 and 40."]),
-        dict(intro="In this problem Sam has 1 more ten than Ron.", steps=["Ron has 4 tens: 40.", "1 more ten: 5 tens.", "Write 50."]),
+        dict(intro="In this problem Khalid has 1 more ten than Omar.", steps=["Omar has 4 tens: 40.", "1 more ten: 5 tens.", "Write 50."]),
     ],
 }, WARM4, "In this lesson we will make 20, 30, 40 and 50 with tens. We will count the tens: 10, 20, 30.",
    "Say the dice number without counting, then check; lay real ribbons side by side; count back on fingers; count on from 10 along the line.",
@@ -304,7 +304,7 @@ add_support(L, {
     "exit": [
         S(["Fill 4 ten frames.", "Count the full frames in tens: 10, 20, 30, 40."], ["Draw 4 full frames.", "Write 10, 20, 30, 40 under them."],
           "“4 full tens is 40.”", [TF(40), BU(4)]),
-        S(["Give Ron 4 rods.", "Add 1 more rod for Sam: 5 rods.", "Count in tens: 50."], ["Draw 4 rods, then 1 more rod.", "Count: 10, 20, 30, 40, 50."],
+        S(["Give Omar 4 rods.", "Add 1 more rod for Khalid: 5 rods.", "Count in tens: 50."], ["Draw 4 rods, then 1 more rod.", "Count: 10, 20, 30, 40, 50."],
           "“1 more ten is a whole rod: 40, then 50.”", [BU(5), NL10(50, (40, 50))]),
     ],
 })
@@ -461,3 +461,58 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[49, 50, 51], answer=50, correct_when='Shows the 50 card: 50', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _frames(t, stars=None, done=False):
+    """the I Do 1 type: t full ten frames; how many tens, what number. done: the tens are counted (written) already."""
+    work = (fr(f"{t} full ten frames.") + fr(f"{t} tens = {{B}}")) if done else fr(STEM)
+    p = dict(prompt="How many tens? What number?", svg=tfn(10 * t, cell=26, per=min(t, 3)), work=work, a=f"There are {t} tens in {10 * t}.")
+    if stars: p["stars"] = stars
+    sup = S([f"Fill {t} ten frames with counters.", f"Count the full frames in tens: {', '.join(str(10 * i) for i in range(1, t + 1))}."],
+            [f"Draw {t} full ten frames.", f"Write {', '.join(str(10 * i) for i in range(1, t + 1))} under them."],
+            f"“{t} full frames is {t} tens: {10 * t}.”", [TF(10 * t), BU(t)])
+    best = [TF(10 * t), BU(t), NL10(50, tuple(10 * i for i in range(1, t + 1)))]
+    tools = (TF(10 * t), BU(t))
+    np = dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[10 * t - 1, 10 * t, 10 * t + 1], answer=10 * t,
+              correct_when=f'Shows the {10 * t} card: There are {t} tens in {10 * t}.', tool=TF(10 * t))
+    return p, sup, best, tools, np
+
+
+_FT = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with real counters and say “1 ten”."
+_C10 = "Reteach the prerequisite: count in tens to 50. Clap and count: 10, 20, 30, 40, 50."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the counters are in 5 full frames and the tens are written; students write 50
+p, sup, best, tools, np = _frames(5, done=True)
+p["notes"] = "Partly worked: the counters are already in 5 full ten frames and the first line says 5 tens. Students count in tens and write 50."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="The counters are already in ten frames: 5 full frames. 5 tens is 50.",
+                 steps=["Read the first line together: 5 full ten frames.", "Touch each frame: 10, 20, 30, 40, 50.", "Students write 50 in the box."],
+                 say="“5 ten frames are full. Count them in tens: 10, 20 ...”", student="“5 tens = 50. I have made 50.”",
+                 ell="Point to each full frame and say “ten”.", tier2="Fill 5 real ten frames, one frame at a time.",
+                 watch="Writing 5. Response: “5 tens means 5 full frames: 10, 20, 30, 40, 50.”", stuck=_C10, tools=[TF(50), BU(5)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (how many tens, what number): new ten frames 20 and 30, then the 5 rods (50)
+from defs._cpvfix import move  # noqa: E402
+move(L, "youdo", 2, 0)                                # 5 rods: “How many tens? What number?”
+for t, at in ((2, 0), (3, 1)):
+    p, sup, best, tools, np = _frames(t, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro=f"In this problem we count {t} full ten frames.", point=f"★ {t} full frames is {t} tens: {10 * t}.",
+                     steps=[f"Count the full frames: {t} tens.", f"Count in tens: {', '.join(str(10 * i) for i in range(1, t + 1))}.", f"Write {t} and {10 * t}."],
+                     tell="“Each full frame is 10.”", ell=f"Frame: “There are {t} tens in {10 * t}.”", tier2="Fill real ten frames.",
+                     watch=f"Writing {t} in both boxes. Response: “{t} tens. Now count them in tens.”", stuck=_FT, tools=[TF(10 * t), BU(t)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: 1 to 1 counting to 10. Put 1 counter in each box and count."), (None, _FT), (None, None)],
+    "ido": [(None, _FT), (None, _C10)],
+    "wedo": [(None, None), (None, _FT), (None, _C10), (None, _C10), (None, _FT)],
+    "youdo": [(None, None), (None, None), (None, "Reteach the prerequisite: a rod is 10. Lay 10 cubes along a rod: the same."), (None, _C10),
+              (None, "Reteach the prerequisite: a full ten frame is 10 ones. Fill 2 frames and count all the counters."),
+              (None, "Reteach the prerequisite: 1 more ten. Add 1 rod to 2 rods and count in tens."), (None, _C10),
+              (None, "Reteach the prerequisite: a ten is 10 ones, not 1. Lay 10 cubes along 1 rod."), (None, _C10),
+              (None, "Reteach the prerequisite: a ten is 10 ones. Count the counters in one full frame: 10.")],
+    "exit": [("“Read it yourself. Count the tens.”", _FT), ("“Read it yourself. 1 more ten.”", "Reteach the prerequisite: 1 more ten. Add 1 rod to 4 rods and count in tens.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “How many tens? What number?” problems

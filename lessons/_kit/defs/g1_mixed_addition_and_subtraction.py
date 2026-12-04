@@ -203,7 +203,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method: not taught yet. Do not let the words “more” or “difference” decide on their own: look at the model.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, counting, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read + and −: 63 − 21 is a subtraction.</li><li>Add two 2-digit numbers, no exchange: 31 + 26 = 57.</li><li>1 ten = 10 ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if adding and subtracting two 2-digit numbers without exchange is not secure, stay there. Run the TA pre-teach: build 17 + 21, then 48 − 14 with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if adding and subtracting two 2-digit numbers without exchange is not secure, stay there. Run the instructional assistant pre-teach: build 17 + 21, then 48 − 14 with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add (+)</b> = join, count on</li><li><b>subtract (−)</b> = take away, find the difference</li><li><b>exchange</b> = swap 1 ten for 10 ones</li></ul>
 <h4>Teacher words</h4><ul><li>“Look at the symbol first: add or subtract?”</li><li>“Which do we look at first? The ones.”</li><li>“Can the ones take away? If not, exchange 1 ten for 10 ones.”</li></ul>
 <h4>Routine</h4><p>Read the symbol, model it, say the action, do it, check. Choral, partner, alone.</p>""",
@@ -238,7 +238,7 @@ for p, g in zip(L["prereq"], [
         point="Ones with ones, tens with tens.", say="“Show 31 + 26 with base 10. Ones first.”",
         ell="Frame: “1 one + 6 ones = ___ ones.”", tier2="Build 31, add 2 rods and 6 cubes, count.",
         watch="Adding a ten to a one. Response: “Ones with ones, tens with tens.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (17 + 21, then 48 − 14 with base 10)."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (17 + 21, then 48 − 14 with base 10)."),
     _gd(intro="In this problem we count the ones in 1 ten.",
         steps=["Look at the rod.", "Count the cubes in it: 10.", "Write 10."],
         tools=[T_B(10), {"k": "tenframe", "count": 10}],

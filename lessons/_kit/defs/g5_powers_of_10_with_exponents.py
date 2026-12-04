@@ -270,7 +270,7 @@ L["youdo"][6] = dict(stars=3, wide=True, prompt="Circle True or False for each o
                                ell="Teach True = right, False = not right. Frame: “It is false because the digits move ___.”",
                                tier2="Place value chart; check one equation at a time; say the stem for each.",
                                watch="Calling 149.3 ÷ 10¹ = 1,493 true (moved the wrong way). Response: “÷ makes it smaller. Which way do the digits move?”",
-                               reveals="Uses the exponent and the sign together, as on the test."))
+                               reveals="Uses the exponent and the sign together, as on the assessment."))
 L["student_intro"] = "In this lesson we will multiply and divide by 10¹, 10² and 10³. The exponent tells how many places the digits move."
 L["warm4"] = [
     dict(q=calc("9 × 6 ="), a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),

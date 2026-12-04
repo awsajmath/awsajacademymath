@@ -1,0 +1,176 @@
+{
+ "slug": "g4-read-and-interpret-line-graphs",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a line graph and find differences.",
+   "ask": "How do we read a value on a line graph?",
+   "look_for": {
+    "right": "Go up to the line, then across to the scale.",
+    "mistake": "Reads the graph by eye and guesses."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 72 ÷ 8?",
+   "look_for": {
+    "right": "1: 9 · 2: b) 10s · 3: 324 · 4: 26",
+    "mistake": "Writes 8 or 7 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 72 ÷ 8?",
+   "look_for": {
+    "right": "1: 9 · 2: b) 10s · 3: 324 · 4: 26",
+    "mistake": "Writes 8 or 7 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What comes next after 0, 500, 1,000?",
+   "look_for": {
+    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
+    "mistake": "Writes 1,100 in box A: counts on in 100s."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What comes next after 0, 500, 1,000?",
+   "look_for": {
+    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
+    "mistake": "Writes 1,100 in box A: counts on in 100s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find a difference on a line graph?",
+   "look_for": {
+    "right": "Read 2 values and subtract.",
+    "mistake": "Adds the 2 values."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read March and January, then subtract.",
+   "ask": "How many more cars were sold in March?",
+   "look_for": {
+    "right": "1,500 more cars",
+    "mistake": "Adds them: writes 3,500."
+   }
+  },
+  {
+   "n": 8,
+   "say": "There is no point here, so we estimate.",
+   "ask": "What is the heart rate at 2 and a half minutes?",
+   "look_for": {
+    "right": "about 80",
+    "mistake": "Says it is exactly 80."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each small line is worth 5.",
+   "ask": "How much did the heart rate go up?",
+   "look_for": {
+    "right": "70 − 60 = 10",
+    "mistake": "Reads 65 for 70: counts small lines as 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the Doha line first.",
+   "ask": "How much warmer is Doha than London in April?",
+   "look_for": {
+    "right": "20 °C",
+    "mistake": "Reads the wrong line."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Go up from week 4 to the line, then across.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. At week 4 it is 70 cm.",
+    "mistake": "Agrees with Tiny: does not rule a line."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each sentence on the graph.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circles only one: stops after the first true one."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is the height at week 5?",
+   "look_for": {
+    "right": "1: 80 · 2: 3,000 · 3: a) Jan · 4: 15 · 5: About 75 cm. It is between 70 and 80.",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
+   "look_for": {
+    "right": "1: 80 · 2: 3,000 · 3: a) Jan · 4: 15 · 5: About 75 cm. It is between 70 and 80.",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much does the heart rate fall?",
+   "look_for": {
+    "right": "1: 5 · 2: No. There is no reading there, only an estimate.",
+    "mistake": "Adds 100 + 95 instead of finding the difference."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each sentence on the graph.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circles only one: stops after the first true one."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look only at the Doha line.",
+   "ask": "How many months is Doha above 25 °C?",
+   "look_for": {
+    "right": "3 months (Apr, May, Jun)",
+    "mistake": "Counts the London line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each sentence on the graph.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "False. True. False.",
+    "mistake": "Says London is warmer in March: reads the wrong line."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find June first: half of April.",
+   "ask": "What is the total for March, April and June?",
+   "look_for": {
+    "right": "7,000 cars",
+    "mistake": "Adds 3,000 for June: forgets the half."
+   }
+  }
+ ]
+}

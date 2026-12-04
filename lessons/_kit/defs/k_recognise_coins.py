@@ -67,7 +67,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 2 · Recognise coins (adapted to Qatari dirhams)"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 2 · Recognize coins (adapted to Qatari dirhams)"
 L["guide_url"] = "https://drive.google.com/file/d/1BTXBuKH1V_36TEn4w_NpiuPpzBgFbTXI/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Each coin has a name and a value, read from the number on it: “This is a ___ dirham coin. Its value is ___ dirhams.”</p>
