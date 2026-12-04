@@ -24,11 +24,11 @@
     { id: 'warmup', label: 'Warm-up', sub: 'The warm-up and quick check page' },
     { id: 'sheet', label: 'Sheet', sub: 'I Do, We Do, You Do' },
     { id: 'exit', label: 'Exit ticket', sub: 'The last check' },
-    { id: 'homework', label: 'Homework', sub: 'Practice to take home' },
+    { id: 'homework', label: 'Homework', sub: 'Practice to take home (Core; Support too for a Tier 2-3 class)' },
     { id: 'extra', label: 'Extra Practice', sub: 'More problems for early finishers or another day' }
   ];
   const IDS = PARTS.map(p => p.id);
-  const DEFAULT = ['warmup', 'sheet', 'exit'];
+  const DEFAULT = ['warmup', 'sheet', 'exit', 'homework'];   // Homework: where the lesson has a homework paper (coordinator, 4 Dec)
   const labelOf = id => (PARTS.find(p => p.id === id) || {}).label || id;
 
   function getParts() {
@@ -66,6 +66,52 @@
     try { const r = await fetch(dir + 'index.html'); if (!r.ok) return null;
       const m = (await r.text()).match(/"sheetMap":\s*(\[[^\]]*\])/); return m ? JSON.parse(m[1]) : null;
     } catch (e) { return null; }
+  }
+
+  /* ---------- papers built in the player (lessons/papers/<slug>/parts.json, PAPER_ITEM_FORMAT.md): homework, warm-up ----------
+     The paper player's print view (lessons/paper/?src=<json>&print=sheet.html) is loaded in a hidden frame; each of its
+     pages (inline SVG and text, one style block) is drawn to a canvas through an SVG image, with its fonts inlined, and
+     added to the pack as an image page of the same size (210 x 279 mm). */
+  async function getPartsJson(dir) {          // the lesson's parts.json, or null
+    try { const slug = dir.replace(/\/$/, '').split('/').pop(); const r = await fetch(abs('lessons/papers/' + slug + '/parts.json')); return r.ok ? await r.json() : null; } catch (e) { return null; }
+  }
+  const paperSrc = (pj, key, level) => { const pt = ((pj && pj.parts) || []).find(x => x.key === key); return pt && pt.levels ? pt.levels[level] || '' : ''; };
+  const dataUrlCache = {};
+  async function dataUrl(url) {
+    if (!dataUrlCache[url]) dataUrlCache[url] = fetch(url).then(r => r.ok ? r.blob() : null).then(b => b ? new Promise(ok => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(b); }) : '').catch(() => '');
+    return dataUrlCache[url];
+  }
+  async function paperPages(src) {        // [{ png: Uint8Array, w, h }] in CSS px, or null
+    const fr = document.createElement('iframe');
+    fr.setAttribute('aria-hidden', 'true'); fr.tabIndex = -1;
+    fr.style.cssText = 'position:fixed;left:-10000px;top:0;width:900px;height:1200px;border:0;visibility:hidden';
+    fr.src = abs('lessons/paper/?src=' + encodeURIComponent(src) + '&print=sheet.html');
+    document.body.appendChild(fr);
+    try {
+      await new Promise((ok, no) => { fr.onload = ok; setTimeout(() => no(new Error('the paper did not load')), 20000); });
+      const d = fr.contentDocument; let last = -1, same = 0;
+      for (let i = 0; i < 100 && same < 4; i++) { await new Promise(r => setTimeout(r, 150)); const n = d.querySelectorAll('.page').length; same = n && n === last ? same + 1 : 0; last = n; }
+      try { await d.fonts.ready; } catch (e) { }
+      const pages = [...d.querySelectorAll('.page')]; if (!pages.length) return null;
+      let css = [...d.querySelectorAll('style')].map(x => x.textContent).join('\n');
+      const urls = [...new Set((css.match(/url\(([^)]+)\)/g) || []).map(u => u.slice(4, -1).replace(/^['"]|['"]$/g, '')))].filter(u => !/^data:/.test(u));
+      for (const u of urls) { const du = await dataUrl(new URL(u, d.baseURI).href); css = css.split(u).join(du); }
+      const out = [];
+      for (const pg of pages) {
+        const r = pg.getBoundingClientRect(), w = Math.round(r.width), h = Math.round(r.height), k = 2.5;
+        const cl = pg.cloneNode(true); cl.style.margin = '0'; cl.style.boxShadow = 'none';
+        const html = new XMLSerializer().serializeToString(cl);
+        const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '"><foreignObject x="0" y="0" width="100%" height="100%">' +
+          '<div xmlns="http://www.w3.org/1999/xhtml" class="pprint" style="width:' + w + 'px;height:' + h + 'px;background:#fff"><style>' + css.replace(/[<&]/g, c => (c === '<' ? '\\3c ' : '&amp;')) + '</style>' + html + '</div></foreignObject></svg>';
+        const img = new Image();
+        await new Promise((ok, no) => { img.onload = ok; img.onerror = () => no(new Error('a paper page could not be drawn')); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); });
+        const cv = document.createElement('canvas'); cv.width = w * k; cv.height = h * k;
+        const g = cv.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, cv.width, cv.height); g.drawImage(img, 0, 0, cv.width, cv.height);
+        const blob = await new Promise(ok => cv.toBlob(ok, 'image/png'));
+        out.push({ png: new Uint8Array(await blob.arrayBuffer()), w, h });
+      }
+      return out;
+    } finally { fr.remove(); }
   }
 
   /* ---------- the sheet's pages by part ---------- */
@@ -130,11 +176,12 @@
       for (const L of lessons) {
         const dir = dirOf(L);
         const need = k => parts.includes(k);
-        const [sheetB, map, warmB, homeB, extraB] = await Promise.all([
+        const [sheetB, map, warmB, homeB, pj, extraB] = await Promise.all([
           need('warmup') || need('sheet') || need('exit') ? getBytes(L.sheet ? abs(L.sheet) : dir + 'sheet.pdf') : null,
           need('warmup') || need('sheet') || need('exit') ? getSheetMap(dir) : null,
           need('warmup') ? getBytes(dir + 'warmup.pdf') : null,
           need('homework') ? getBytes(dir + 'homework.pdf') : null,
+          need('homework') ? getPartsJson(dir) : null,
           need('extra') ? getBytes(L.extra ? abs(L.extra) : dir + 'extra.pdf') : null]);
         const sheet = sheetB ? await PDFDocument.load(sheetB) : null;
         const n = sheet ? sheet.getPageCount() : 0;
@@ -179,8 +226,16 @@
         }
         // Homework
         if (need('homework')) {
+          const levels = ['core'].concat(opts.support ? ['support'] : []), srcs = levels.map(lv => paperSrc(pj, 'homework', lv)).filter(Boolean);
           if (homeB) { const d = await PDFDocument.load(homeB); await addPages(d, d.getPageIndices()); }
-          else miss(L, 'homework', 'no homework PDF yet');
+          else if (srcs.length) {
+            for (const src of srcs) {
+              const pgs = await paperPages(src).catch(() => null);
+              if (!pgs) { miss(L, 'homework', 'the homework paper could not be drawn'); continue; }
+              for (const x of pgs) { const im = await out.embedPng(x.png), W = x.w * 0.75, H = x.h * 0.75; out.addPage([W, H]).drawImage(im, { x: 0, y: 0, width: W, height: H }); }
+            }
+          }
+          else miss(L, 'homework', 'no homework paper yet');
         }
         // Extra Practice
         if (need('extra')) {
@@ -217,5 +272,5 @@
     el.onchange = () => { const v = setParts([...el.querySelectorAll('input:checked')].map(i => i.value)); if (onChange) onChange(v); };
   }
 
-  window.AwsajPack = { parts: PARTS, getParts, setParts, build, mountPicker, _sheetLayout: sheetLayout };
+  window.AwsajPack = { parts: PARTS, getParts, setParts, build, mountPicker, hasPaper: async (path, key) => !!paperSrc(await getPartsJson(dirOf({ path })), key, 'core'), _sheetLayout: sheetLayout, _paperPages: paperPages };
 })();

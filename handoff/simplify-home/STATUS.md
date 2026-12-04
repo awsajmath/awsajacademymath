@@ -16,7 +16,7 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 ## Tests (all 4 steps, main merged in)
 - menus_test 110 passed, 0 failed.
 - lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, since the tabs are gone).
-- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 84 passed, 0 failed.
+- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 85 passed, 0 failed.
 
 ## Screenshots (1366 x 768)
 - `handoff/simplify-home/1-home-no-setup.png`
@@ -33,13 +33,15 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 2. Intervention pathway "today": there is no Intervention calendar. I count Intervention weeks from the week the group started (set in My class) at 2 lessons a week (coordinator: keep this until Tim sets a calendar).
 3. The weekly quiz and the CCSS domain assessment are placed on the week's last day (Thursday). Recommendation: keep; the quiz reviews the week.
 4. Strand assessment for the grade level pathway shows the form to use (A, then B, alternating per strand), with Print and Key for that form only. Recommendation: keep (WHEN in assess.js says to alternate).
-5. Homework: no lesson has a homework PDF yet (the warm-up and homework papers are HTML pilots on `warmup-audit`), so Homework is off by default and, when ticked, the pack says "Homework (no homework PDF yet)" and prints the rest. The mockup had Homework ticked. Recommendation: tick it by default once `lessons/<slug>/homework.pdf` exists; pack.js picks those files up by itself.
+5. (Answered: Homework now comes from the homework papers, ticked by default.) Earlier: no lesson had a homework PDF yet (the warm-up and homework papers are HTML pilots on `warmup-audit`), so Homework is off by default and, when ticked, the pack says "Homework (no homework PDF yet)" and prints the rest. The mockup had Homework ticked. Recommendation: tick it by default once `lessons/<slug>/homework.pdf` exists; pack.js picks those files up by itself.
 
 ## Coordinator follow-ups (4 Dec)
 - Visible "rung" renamed: "Grade 1 Intervention", "Intervention week 2 of 6", "Intervention pre-assessment" / "post-assessment"; My class says "Level" with "Grade N Intervention" options. The setup link key is now `level=` (`rung=` still read).
 - One week label everywhere: "Week 14" on the Today heading, the lesson pill ("Week 14 · lesson 2 of 4") and "This week · Week 14" on the assessments. (The earlier W13 and W14 screenshots were different days, 8 and 15 December.)
 - "Groups in my class" (ELL, Tier 2-3) in My class: `awsaj_class.groups` = `["ell", "tier23"]` (agreed with simplify-player), in the setup link as `&groups=ell,tier23`. `index.html#setup` opens My class (the lesson Guide's "change" link).
 - Mockup 10 is now on main: the panel follows its idea (set once, "pacing: Standard · change" chip on the lesson list).
+
+- Homework in the pack (coordinator, 4 Dec): from the homework papers on main (`lessons/papers/<slug>/parts.json`, `homework-core.json`, `homework-support.json`; 147 lessons). The paper player's print view loads in a hidden frame and each page is drawn into the same PDF (fonts inlined), so the pack stays one PDF. Core always; Support too when My class has Tier 2-3. Homework is ticked by default; a lesson with no homework paper is listed in the note. Picture: `handoff/simplify-home/4-homework-in-pack.png`. Found in the paper itself (not the pack): G3 Round to the nearest 10 homework Core Q13 "What time is it?" draws the half-shaded bars over the choices, and Q11 "What number is the arrow on?" has no number line (for papers-in-player).
 
 ## Left
 - Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.

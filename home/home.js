@@ -312,7 +312,7 @@
     var L = props.L, week = props.list.filter(function (x) { return x.path; });
     var go = function (which, lessons) {
       if (busy || !parts.length) return; setBusy(which);
-      P.build(lessons.map(function (x) { return { path: x.path, sheet: x.sheet, extra: x.extra, title: x.title }; }), parts).then(function () { setBusy(""); }, function () { setBusy(""); });
+      P.build(lessons.map(function (x) { return { path: x.path, sheet: x.sheet, extra: x.extra, title: x.title }; }), parts, { support: ((load() || {}).groups || []).indexOf("tier23") >= 0 }).then(function () { setBusy(""); }, function () { setBusy(""); });
     };
     var n = parts.length, word = n === 1 ? "part" : "parts";
     return h("div", { className: "hm-pack", "data-pack": props.id },

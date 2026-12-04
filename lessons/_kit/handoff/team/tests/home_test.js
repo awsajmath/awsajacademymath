@@ -187,16 +187,16 @@ async function printPack(b) {
   const G = '#maToday [data-pack=grade] ';
   const parts = () => p.evaluate(g => [...document.querySelectorAll(g + '[data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart), G);
   ok((await p.$$(G + '[data-pack-part]')).length === 5, "Print today's pack: 5 parts (Warm-up, Sheet, Exit ticket, Homework, Extra Practice)");
-  ok((await parts()).join() === 'warmup,sheet,exit', 'default parts: Warm-up, Sheet, Exit ticket');
+  ok((await parts()).join() === 'warmup,sheet,exit,homework', 'default parts: Warm-up, Sheet, Exit ticket, Homework');
   const title = await p.evaluate(() => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent);
   ok(await p.evaluate(([g, t]) => document.querySelector(g.trim()).innerText.includes(t + ' · one PDF'), [G, title]), "the pack names today's lesson");
-  ok(await p.evaluate(g => /Print 3 parts/.test(document.querySelector(g + '[data-act=printpack]').textContent), G), 'the button says how many parts');
+  ok(await p.evaluate(g => /Print 4 parts/.test(document.querySelector(g + '[data-act=printpack]').textContent), G), 'the button says how many parts');
   // change the parts right there: remembered, and the same on every card
   await p.click(G + '[data-pack-part=extra]'); await p.waitForTimeout(100);
-  ok((await parts()).join() === 'warmup,sheet,exit,extra', 'a part ticked right on the card');
-  ok(await p.evaluate(() => [...document.querySelectorAll('#maToday [data-pack=intervention] [data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart).join() === 'warmup,sheet,exit,extra'), 'the intervention card uses the same parts');
+  ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'a part ticked right on the card');
+  ok(await p.evaluate(() => [...document.querySelectorAll('#maToday [data-pack=intervention] [data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart).join() === 'warmup,sheet,exit,homework,extra'), 'the intervention card uses the same parts');
   await p.reload(); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
-  ok((await parts()).join() === 'warmup,sheet,exit,extra', 'the parts are remembered after a reload');
+  ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'the parts are remembered after a reload');
   await p.evaluate(SPY);
   const ready = () => p.waitForFunction(g => !document.querySelector(g + '[data-act=printpack]').disabled, G);
   await p.click(G + '[data-act=printpack]');
@@ -207,13 +207,14 @@ async function printPack(b) {
   await p.waitForFunction(() => window.__packs.length === 2, null, { timeout: 60000 });
   r = await p.evaluate(() => window.__packs[1]);
   const nWeek = await p.evaluate(() => document.querySelectorAll('#maToday [data-today=grade] [data-week-lesson]').length);
-  ok(r.n === nWeek && r.n >= 3 && r.pages > 4 * r.n && !r.err && r.parts.join() === 'warmup,sheet,exit,extra', "this week's pack: every lesson of the week, the same parts " + JSON.stringify({ n: r.n, pages: r.pages, msg: r.msg }));
-  // Homework: no homework PDF yet, so the pack says so and prints the rest
-  await ready(); await p.click(G + '[data-pack-part=homework]'); await p.waitForTimeout(100);
-  await p.click(G + '[data-act=printpack]');
-  await p.waitForFunction(() => window.__packs.length === 3, null, { timeout: 30000 });
-  r = await p.evaluate(() => window.__packs[2]);
-  ok(r.pages > 0 && /Homework/.test(r.msg), 'a part that does not exist yet is listed, the rest still prints ' + JSON.stringify(r.msg));
+  ok(r.n === nWeek && r.n >= 3 && r.pages > 4 * r.n && !r.err && r.parts.join() === 'warmup,sheet,exit,homework,extra', "this week's pack: every lesson of the week, the same parts " + JSON.stringify({ n: r.n, pages: r.pages, msg: r.msg }));
+  // Homework from the homework paper (lessons/papers/<slug>/parts.json): drawn into the same PDF; Support too for a Tier 2-3 class
+  r = await p.evaluate(async t => { const L = AwsajHome.gradeWeek(AwsajHome.load(), AwsajHome.when(), await AwsajAssess.load('')).find(x => x.title === t);
+    const a = await window.__packBuild([L], ['sheet'], { open: false, note: false }), b = await window.__packBuild([L], ['homework'], { open: false, note: false }), c = await window.__packBuild([L], ['homework'], { open: false, note: false, support: true });
+    return { sheet: a.pageCount, hw: b.pageCount, hw2: c.pageCount, msg: b.message + c.message }; }, title);
+  ok(r.hw >= 1 && r.hw2 === 2 * r.hw && !r.msg, 'Homework pages from the homework paper (Core; Core and Support for Tier 2-3) ' + JSON.stringify(r));
+  r = await p.evaluate(async () => { const x = await window.__packBuild([{ path: 'lessons/g3-convert-to-the-24-hour-clock/', title: 'Clock' }], ['sheet', 'homework'], { open: false, note: false }); return { pages: x.pageCount, msg: x.message }; });
+  ok(r.pages > 0 && /Homework/.test(r.msg), 'a lesson with no homework paper: the pack says so and prints the rest ' + JSON.stringify(r.msg));
   // nothing ticked: Print waits
   await ready();
   for (const id of ['warmup', 'sheet', 'exit', 'homework', 'extra']) await p.click(G + `[data-pack-part=${id}]`);
