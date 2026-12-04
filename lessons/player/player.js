@@ -2148,4 +2148,7 @@
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
+  // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
+  if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
 })();
