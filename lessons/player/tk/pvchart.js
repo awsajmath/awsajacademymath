@@ -4,8 +4,11 @@
    number needs (never losing a digit); with no cols the chart has at least H T O; show 'number' shows the number at once,
    'hidden' has no number field, 'digits' opens with digit cards. pv100 / pv10 / pv1 (the old one-counter pieces) add one
    counter to Hundreds / Tens / Ones (opening the chart in Counters mode).
-   Gestures: + / − on the headings; drag a counter one column left = exchange 10 for 1 (right = break 1 into 10); ring 10
-   counters = exchange (fewer = a group bubble); drag a counter out of the chart = take it away. Every gesture is a bubble action. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. + / − over each column; tap a column (or a counter) to pick
+   it; drag a counter one column left = exchange 10 for 1 (right = break 1 into 10); ring 10 counters = exchange; drag a
+   counter off the chart = take it away; tap a digit's ? to show it (tap it again to hide it). Under the picture, for the
+   picked column: Exchange 10 for 1, Break 1 into 10; behind the gear: Counters | Digits, Bigger places − / +, Smaller
+   places − / +. Show steps: each column, biggest first (2 hundreds = 200). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
@@ -79,8 +82,29 @@
     fix(ctx) { const s = ctx.s; ['c', 'd', 'k'].forEach(x => { if (!s.col[x] || typeof s.col[x] !== 'object') s.col[x] = {}; }); s.n = s.n || {}; },
     sync(s) { s.cols.forEach(p => { const a = s.col.c[p] = s.col.c[p] || [], c = cnt(s, p); if (a.length > c) a.length = c; while (a.length < c) a.push(null); }); },
     read(ctx) { const s = ctx.s; return s.show === 'hidden' ? [] : [{ k: 'n', label: 'Number', val: valueTxt(s), big: true }]; },
-    edit: {
-      n: ctx => ({ title: 'Make a number (up to 9,999,999.999)', value: valueTxt(ctx.s).replace(/,/g, ''), dot: true, ok: v => def.setNum(ctx.s, v), bad: 'That number does not fit the chart' }),
+    // what the model shows (tools_touch_test): the counters' number (in Counters mode), the digits on show, the number field
+    shows(ctx) { const s = ctx.s, out = s.mode === 'counters' ? [valueTxt(s)] : []; s.cols.forEach(p => { if (ctx.shown('d' + p)) out.push(String(cnt(s, p))); }); if (s.show !== 'hidden' && ctx.shown('n')) out.push(valueTxt(s)); return out; },
+    // the number is the answer: its field and its digits stay "?" (show: 'number' would show it at once)
+    hideAnswer(cfg, A) { const v = W1.num(cfg.digits != null ? cfg.digits : cfg.n != null ? cfg.n : cfg.value); if (cfg.show === 'number' && A.hit(v)) cfg.show = 'tap'; return cfg; },
+    // the picked column (a tap on it, or on one of its counters): the ones, else the lowest
+    pick: ctx => { const s = ctx.s, p = ctx.sel && ctx.sel.col; return s.cols.includes(p) ? p : s.cols.includes(0) ? 0 : s.cols[s.cols.length - 1]; },
+    controls(ctx) {
+      const s = ctx.s, p = this.pick(ctx), hi = s.cols[0], lo = s.cols[s.cols.length - 1], nm = INFO(p)[2];
+      const keep = () => { ctx.sel = { col: p }; };
+      return [
+        { t: 'btn', k: 'up', label: p + 1 <= 6 ? `${nm}: exchange 10 for 1 ${one(p + 1, 1)}` : `${nm}: exchange 10`, ic: 'make', pri: cnt(s, p) >= 10, dis: !this.canUp(s, p), why: this.why(s, 'up', p), run: () => { keep(); return this.up(ctx, p); } },
+        { t: 'btn', k: 'down', label: p - 1 >= -3 ? `${nm}: break 1 into 10 ${one(p - 1, 2)}` : `${nm}: break 1`, ic: 'brk', dis: !this.canDown(s, p), why: this.why(s, 'down', p), run: () => { keep(); return this.down(ctx, p); } },
+        s.mode === 'counters' && !ctx._heads ? { t: 'step', k: 'cn', label: nm, val: cnt(s, p), min: 0, max: MAX, inc: () => { keep(); return this.step(ctx, p, 1); }, dec: () => { keep(); return this.step(ctx, p, -1); } } : null,
+        { t: 'seg', k: 'mode', label: 'Show the places with', val: s.mode, opt: true, opts: [['counters', 'Counters'], ['digits', 'Digits']], pick: v => { s.mode = v; if (v === 'digits') s.cols.forEach(q => { s.rev['d' + q] = true; }); } },
+        { t: 'step', k: 'hi', label: 'Bigger places', val: hi, html: INFO(hi)[1], min: lo, max: 6, opt: true, inc: () => this.cut(ctx, hi + 1, lo), dec: () => { if (this.cut(ctx, hi - 1, lo) === false) { ctx.toast(`Take the ${INFO(hi)[2].toLowerCase()} away first`); return false; } } },
+        { t: 'step', k: 'lo', label: 'Smaller places', val: -lo, html: INFO(lo)[1], min: -hi, max: 3, opt: true, inc: () => this.cut(ctx, hi, lo - 1), dec: () => { if (this.cut(ctx, hi, lo + 1) === false) { ctx.toast(`Take the ${INFO(lo)[2].toLowerCase()} away first`); return false; } } },
+      ];
+    },
+    // Show steps: each column, biggest first
+    steps(ctx) {
+      const s = ctx.s;
+      return s.cols.filter(p => cnt(s, p) || p >= 0).map(p => { const c = cnt(s, p), v = c * Math.pow(10, p);
+        return { say: `${c} ${one(p, c)} = ${fmt(+v.toFixed(3))}`, run: S => { S.rev['d' + p] = true; } }; });
     },
     setNum(s, v) {
       if (!(v >= 0) || v >= 1e7) return false;
@@ -88,27 +112,16 @@
       const ks = Object.keys(d).map(Number).filter(k => d[k] || k < 0), hi = Math.max(...s.cols, ...ks), lo = Math.min(...s.cols, ...ks);
       s.cols = range(hi, lo); s.cols.forEach(p => { s.n[p] = d[p] || 0; }); s.col.c = {};
     },
-    settings: {
-      hi: ctx => ({ title: 'The first column', value: ctx.s.cols[0], choice: PV.filter(c => c[0] >= ctx.s.cols[ctx.s.cols.length - 1]).map(c => [c[0], c[2]]), ok: v => def.cut(ctx, +v, ctx.s.cols[ctx.s.cols.length - 1]), bad: 'Take the counters out of that column first' }),
-      lo: ctx => ({ title: 'The last column', value: ctx.s.cols[ctx.s.cols.length - 1], choice: PV.filter(c => c[0] <= ctx.s.cols[0]).map(c => [c[0], c[2]]), ok: v => def.cut(ctx, ctx.s.cols[0], +v), bad: 'Take the counters out of that column first' }),
-    },
     cut(ctx, hi, lo) {
+      if (hi > 6 || lo < -3 || hi < lo) return false;
       const s = ctx.s, cols = range(hi, lo);
       if (s.cols.some(p => !cols.includes(p) && cnt(s, p))) return false;
       s.cols = cols; cols.forEach(p => { if (s.n[p] == null) s.n[p] = 0; }); Object.keys(s.n).forEach(p => { if (!cols.includes(+p)) delete s.n[p]; });
     },
-    extras(ctx) {
-      const s = ctx.s, a = INFO(s.cols[0]), z = INFO(s.cols[s.cols.length - 1]);
-      return `<div class="wy-seg" role="group" aria-label="Show the places with">` + [['counters', 'Counters'], ['digits', 'Digits']].map(([m, l]) => `<button type="button" data-mode="${m}" aria-pressed="${s.mode === m}" title="${l}" aria-label="${l}">${l}</button>`).join('') + '</div>' +
-        `<span class="wy-set small">Columns <button type="button" data-f="hi" title="The first column" aria-label="The first column: ${a[2]}">${a[1]}</button> to <button type="button" data-f="lo" title="The last column" aria-label="The last column: ${z[2]}">${z[1]}</button></span>`;
-    },
-    headClick(ctx, b) {
-      if (b.dataset.mode && b.dataset.mode !== ctx.s.mode) ctx.act(() => { ctx.s.mode = b.dataset.mode; if (ctx.s.mode === 'digits') ctx.s.cols.forEach(p => { ctx.s.rev['d' + p] = true; }); });
-    },
     answer(ctx, on) { void on; },
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx; this.sync(s);
+      const { s, v } = ctx; this.sync(s); ctx._inDraw = true;
       const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []);
       let g = '';
       s.cols.forEach(p => {
@@ -135,11 +148,12 @@
       if (G.hasPt) { const x = G.X(-1) - G.PT / 2; g += `<circle cx="${x}" cy="${G.by + G.bodyH - 18}" r="9" class="pv-pt"/>` + (s.mode === 'counters' ? `<circle cx="${x}" cy="${G.dy + 62}" r="7" class="pv-pt"/>` : ''); }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Place value chart">${g}</svg>`;
       size(ctx, G.W, G.H);
-      this.heads(ctx, G);
+      this.heads(ctx, G); ctx._inDraw = false;
     },
     heads(ctx, G) {        // + / − on each heading (hidden when a column is too narrow for them: the column bubble has Add / Take)
       const { v, s } = ctx; G = G || geo(s);
-      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 124, key = s.cols.join(',') + ':' + steps;
+      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 132, key = s.cols.join(',') + ':' + steps;
+      if (ctx._heads !== steps) { const was = ctx._heads; ctx._heads = steps; if (was != null && !ctx._inDraw) setTimeout(() => { if (ctx.root.isConnected) ctx.draw(); }, 0); }
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
       v.head.innerHTML = s.cols.map(p => {
         const x = G.X(p), [, sh, name] = INFO(p);
@@ -191,65 +205,13 @@
       if (t === 'c') { const [p, k] = r.split('_'), a = s.col.c[p]; if (a && +k < a.length) a[+k] = c; return; }
       if (c) s.col[t][r] = c; else delete s.col[t][r];
     },
-    ctrActs(ctx, p, ref) {
-      const s = ctx.s; if (!cnt(s, p)) return null;
-      const k = ref.k = Math.min(ref.k, cnt(s, p) - 1); ctx.sel = { ids: [p + '_' + k] };
-      const L = p + 1 <= 6 ? INFO(p + 1)[2] : '', R = p - 1 >= -3 ? INFO(p - 1)[2] : '';
-      return { title: `1 ${one(p, 1)}`, acts: [
-        { id: 'up', ic: 'make', label: `Exchange 10 for 1 ${p + 1 <= 6 ? one(p + 1, 1) : ''}`.trim(), hint: L ? `Or drag it to the ${L}` : 'No bigger place', pri: cnt(s, p) >= 10, dis: !this.canUp(s, p), why: this.why(s, 'up', p), run: () => this.up(ctx, p, [k]) },
-        { id: 'down', ic: 'brk', label: p - 1 >= -3 ? `Break into 10 ${one(p - 1, 2)}` : 'Break into 10', hint: R ? `Or drag it to the ${R}` : 'No smaller place', pri: cnt(s, p) < 10, dis: !this.canDown(s, p), why: this.why(s, 'down', p), run: () => this.down(ctx, p, k) },
-        { id: 'col', ic: 'palette', label: 'Color', hint: `Color this ${one(p, 1)} to show a group`, colour: { get: () => s.col.c[p][ref.k] || null, set: x => { s.col.c[p][ref.k] = x; } } },
-        { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it out of the chart', run: () => this.take(ctx, p, [k]) }] };
-    },
-    colActs(ctx, p) {
-      const s = ctx.s; if (!s.cols.includes(p)) return null; ctx.sel = { col: p };
-      const on = ctx.shown('d' + p), name = INFO(p)[2];
-      return { title: name, acts: [
-        { id: 'add', ic: 'plus', label: `Add 1 ${one(p, 1)}`, hint: `Or tap + above ${name}`, pri: true, dis: cnt(s, p) >= MAX, why: `That column is full (${MAX})`, run: () => this.step(ctx, p, 1) },
-        { id: 'sub', ic: 'minus', label: `Take 1 ${one(p, 1)}`, hint: `Or tap − above ${name}`, dis: !cnt(s, p), why: `There are no ${one(p, 2)} to take away`, run: () => this.step(ctx, p, -1) },
-        { id: 'dig', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide this digit' : 'Show this digit', hint: on ? 'It shows ? until you tap it' : 'Or tap the ? under the column', run: () => { s.rev['d' + p] = !on; if (on) s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Color this column', hint: `Every ${one(p, 1)} in this column`, colour: { get: () => s.col.k[p] || null, set: x => { if (x) s.col.k[p] = x; else delete s.col.k[p]; s.col.c[p] = (s.col.c[p] || []).map(() => x); } } }] };
-    },
-    digActs(ctx, p) {
-      const s = ctx.s; if (!s.cols.includes(p)) return null; ctx.sel = { col: p };
-      const name = INFO(p)[2];
-      return { title: `${name} digit`, acts: [
-        { id: 'chg', ic: 'pencil', label: 'Change the digit', hint: 'Pick 0 to 9', pri: true, close: true, run: () => { setTimeout(() => { const el = ctx.v.box.querySelector(`[data-dg="${p}"]`); if (el) this.pickDigit(ctx, el, p); }, 0); return false; } },
-        { id: 'dig', ic: 'eyeoff', label: 'Hide this digit (?)', hint: 'Tap the ? to show it again', run: () => { s.rev['d' + p] = false; s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color the digit card', colour: { get: () => s.col.d[p] || null, set: x => { if (x) s.col.d[p] = x; else delete s.col.d[p]; } } }] };
-    },
-    groupActs(ctx, p, ref) {
-      const s = ctx.s; if (ref.gone || !ref.ids.length) return null;
-      ctx.sel = { ids: ref.ids.map(k => p + '_' + k) }; const n = ref.ids.length;
-      return { title: `${n} ${one(p, n)} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show this group in one color', pri: true, colour: { get: () => s.col.c[p][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col.c[p][i] = x; }); } } },
-        { id: 'up', ic: 'make', label: 'Exchange 10 for 1', hint: `Circle 10 ${one(p, 2)} to exchange`, dis: true, why: `Circle 10 ${one(p, 2)} to exchange them` },
-        { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled counters', close: true, run: () => { this.take(ctx, p, ref.ids); ref.gone = true; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a counter or a column picks that column; a digit's ? shows it, a shown digit hides
+    tap(ctx, el) {
       TK.closePops();
-      const c = el.closest && el.closest('[data-ctr]'), d = el.closest && el.closest('[data-dg]'), k = el.closest && el.closest('[data-col]');
-      const s = ctx.s;
-      if (c) { const [p, kk] = c.dataset.ctr.split('_').map(Number), ref = { k: kk }; ctx.sel = { ids: [p + '_' + kk] }; ctx.draw(); return ctx.bubble(at, () => this.ctrActs(ctx, p, ref)); }
-      if (d) {
-        const p = +d.dataset.dg;
-        if (!ctx.shown('d' + p)) return ctx.act(() => { s.rev['d' + p] = true; });             // a "?" digit: show it (nothing lost)
-        if (s.mode === 'counters') { ctx.sel = { col: p }; ctx.draw(); return ctx.bubble(at, () => this.colActs(ctx, p)); }
-        ctx.sel = { col: p }; ctx.draw();
-        return ctx.bubble(at, () => this.digActs(ctx, p));
-      }
-      if (k) { const p = +k.dataset.col; ctx.sel = { col: p }; ctx.draw(); return ctx.bubble(at, () => this.colActs(ctx, p)); }
-    },
-    pickDigit(ctx, anchor, p) {
-      const s = ctx.s, h = `<div class="kp-title">${INFO(p)[2]}: pick a digit</div><div class="kp-keys">` + Array.from({ length: 10 }, (_, d) => `<button type="button" data-d="${d}"${cnt(s, p) === d ? ' class="ok"' : ''}>${d}</button>`).join('') + '</div>';
-      const box = document.createElement('div'); box.className = 'wy wy-pop wy-kp digits'; box.innerHTML = h; document.body.appendChild(box);
-      const r = anchor.getBoundingClientRect(); box.style.left = clamp(r.left, 8, innerWidth - box.offsetWidth - 8) + 'px'; box.style.top = clamp(r.bottom + 10, 8, innerHeight - box.offsetHeight - 8) + 'px';
-      const close = () => { box.remove(); document.removeEventListener('pointerdown', out, true); };
-      const out = e => { if (!box.contains(e.target)) close(); };
-      setTimeout(() => document.addEventListener('pointerdown', out, true), 0);
-      box.addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (!b) return; close(); ctx.act(() => { s.n[p] = +b.dataset.d; }); });
-      box.addEventListener('keydown', e => { if (/^\d$/.test(e.key)) { close(); ctx.act(() => { s.n[p] = +e.key; }); } if (e.key === 'Escape') close(); });
-      box.tabIndex = -1; box.focus();
+      const c = el.closest && el.closest('[data-ctr]'), d = el.closest && el.closest('[data-dg]'), k = el.closest && el.closest('[data-col]'), s = ctx.s;
+      if (d) { const p = +d.dataset.dg; ctx.sel = { col: p }; return ctx.act(() => { const on = ctx.shown('d' + p); s.rev['d' + p] = !on; if (on) s.all = false; }); }
+      const p = c ? +c.dataset.ctr.split('_')[0] : k ? +k.dataset.col : null;
+      if (p != null) { ctx.sel = { col: p }; ctx.draw(); }
     },
     // pv100 / pv10 / pv1: one more counter in that place (opens the chart if it is not open)
     piece(key) {
@@ -287,7 +249,7 @@
         ring: (ids, rect, e) => {
           const s = ctx.s, p = this._ringP; if (p == null) return ctx.draw();
           if (ids.length >= 10 && this.canUp(s, p)) return ctx.act(() => this.up(ctx, p, ids));
-          const ref = { ids }; ctx.sel = { ids: ids.map(k => p + '_' + k) }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, p, ref));
+          ctx.sel = { col: p }; ctx.draw(); void e;
         },
         inside: r => {
           const s = ctx.s, g = G(); if (s.mode !== 'counters') return [];
@@ -304,16 +266,16 @@
       { demo: 'step', say: 'Tap + or − above a column to add or take away a counter.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-step[data-d="1"]') || def.ctrC(ctx, ctx.s.cols[ctx.s.cols.length - 1], 0)] }) },
       { demo: 'drag', say: 'Drag a counter one column left to exchange 10 for 1. Right breaks it into 10.', show: ctx => { const s = ctx.s, p = s.cols.find(q => cnt(s, q)) ?? s.cols[s.cols.length - 1], g = geo(s); return { pts: [def.ctrC(ctx, p, 0), P2S(ctx, g.X(p) - g.cw * 0.2, g.by + 40), P2S(ctx, g.X(p) - g.cw * 0.5, g.by + 60)] }; } },
       { demo: 'circle', say: 'Draw a ring around 10 counters. They make 1 of the next place.', show: ctx => { const s = ctx.s, p = s.cols[s.cols.length - 1], g = geo(s); return { pts: ellipse(ctx, g.X(p) + g.cw / 2, g.by + 110, g.cw * 0.5, 110) }; } },
-      { demo: 'tap', say: 'Tap a counter or a column. A bubble shows what you can do.', show: ctx => { const s = ctx.s, p = s.cols.find(q => cnt(s, q)) ?? s.cols[0], g = geo(s); return { tap: true, pts: [cnt(s, p) && s.mode === 'counters' ? def.ctrC(ctx, p, 0) : P2S(ctx, g.X(p) + g.cw / 2, g.by + 30)] }; } },
-      { demo: 'field', say: 'Tap a ? to see the digit or the number. Tap the number to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]') || elC(ctx, '[data-dg]')] }) },
+      { demo: 'tap', say: 'Tap a column, then Exchange 10 for 1 or Break 1 into 10.', show: ctx => { const s = ctx.s, p = s.cols.find(q => cnt(s, q)) ?? s.cols[0], g = geo(s); return { tap: true, pts: [cnt(s, p) && s.mode === 'counters' ? def.ctrC(ctx, p, 0) : P2S(ctx, g.X(p) + g.cw / 2, g.by + 30)] }; } },
+      { demo: 'field', say: 'Tap a ? to see the digit or the number.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]') || elC(ctx, '[data-dg]')] }) },
     ],
     tips: ['Ask "How many tens make 1 hundred?" before a student drags 10 tens to the Hundreds, then let them check.',
       'Counters mode is the concrete step; switch to Digits to read the same number as digit cards.',
       'Keep the digits hidden (?) and ask students to count each column first; 👁 shows them all.',
       'Ringing 10 counters is the same move as exchanging 10 real counters for 1.',
-      'Use Columns (top right) to add thousands or decimal places; counters are never lost.'],
+      'The gear adds thousands (Bigger places) or decimal places (Smaller places); counters are never lost.'],
     coach: [
-      { at: ctx => { const s = ctx.s, g = geo(s), p = s.cols[s.cols.length - 1]; return R2S(ctx, g.X(p), g.by, g.cw, Math.min(g.bodyH, 160)); }, say: 'Tap a counter or a column to see what you can do.', side: 'above' },
+      { at: ctx => { const s = ctx.s, g = geo(s), p = s.cols[s.cols.length - 1]; return R2S(ctx, g.X(p), g.by, g.cw, Math.min(g.bodyH, 160)); }, say: 'Tap a column, then use the buttons under the chart.', side: 'above' },
       { at: ctx => { const s = ctx.s, g = geo(s), p = s.cols[Math.max(0, s.cols.length - 2)]; return R2S(ctx, g.X(p), g.by, g.cw * 2, 120); }, say: 'Drag a counter one column left to exchange 10 for 1.', side: 'above' },
       HELPBTN],
     geo, valueTxt, cnt, pvParse,
