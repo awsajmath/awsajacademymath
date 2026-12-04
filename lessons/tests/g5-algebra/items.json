@@ -128,14 +128,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11",
+       "answer": "( ) = 11",
        "accept": [
-        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -169,21 +170,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
        "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 × (8 + 5)",
-        "(8 + 5) × 4",
-        "4 x (8 + 5)",
-        "(8 + 5) x 4",
-        "4×(8+5)",
-        "(8+5)×4",
-        "4x(8+5)",
-        "(8+5)x4"
+        "4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -216,6 +212,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 25.",
        "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
        "form": "as on paper",
@@ -256,14 +254,15 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
        "form_prompt": "Find the input. Undo the last box first.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
        "accept": [
-        "12",
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
@@ -298,6 +297,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form": "as on paper",
@@ -305,8 +306,7 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12",
-        "0; 4; 8; 12"
+        "0, 4, 8, 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -335,6 +335,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form": "as on paper",
@@ -380,14 +382,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "( ) = 14",
        "accept": [
-        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -421,21 +424,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
        "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 × (8 + 7)",
-        "(8 + 7) × 6",
-        "6 x (8 + 7)",
-        "(8 + 7) x 6",
-        "6×(8+7)",
-        "(8+7)×6",
-        "6x(8+7)",
-        "(8+7)x6"
+        "6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -468,6 +466,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 35.",
        "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
        "form": "as on paper",
@@ -508,14 +508,15 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
        "form_prompt": "Find the input. Undo the last box first.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
        "accept": [
-        "12",
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
@@ -550,6 +551,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form": "as on paper",
@@ -557,8 +560,7 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20",
-        "15; 20"
+        "15, 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",
@@ -587,6 +589,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Look at the pairs. Complete the sentence.",
        "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
        "form": "as on paper",
@@ -716,14 +720,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11",
+       "answer": "( ) = 11",
        "accept": [
-        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -757,21 +762,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
        "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 × (8 + 5)",
-        "(8 + 5) × 4",
-        "4 x (8 + 5)",
-        "(8 + 5) x 4",
-        "4×(8+5)",
-        "(8+5)×4",
-        "4x(8+5)",
-        "(8+5)x4"
+        "4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -804,6 +804,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 25.",
        "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
        "form": "as on paper",
@@ -844,6 +846,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form": "as on paper",
@@ -851,8 +855,7 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12",
-        "0; 4; 8; 12"
+        "0, 4, 8, 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -881,6 +884,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form": "as on paper",
@@ -926,14 +931,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "( ) = 14",
        "accept": [
-        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -967,21 +973,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
        "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 × (8 + 7)",
-        "(8 + 7) × 6",
-        "6 x (8 + 7)",
-        "(8 + 7) x 6",
-        "6×(8+7)",
-        "(8+7)×6",
-        "6x(8+7)",
-        "(8+7)x6"
+        "6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -1014,6 +1015,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 35.",
        "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
        "form": "as on paper",
@@ -1054,6 +1057,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form": "as on paper",
@@ -1061,8 +1066,7 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20",
-        "15; 20"
+        "15, 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",
@@ -1091,6 +1095,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Look at the pairs. Complete the sentence.",
        "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
        "form": "as on paper",
@@ -1220,14 +1226,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11",
+       "answer": "( ) = 11",
        "accept": [
-        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -1261,21 +1268,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
        "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 × (8 + 5)",
-        "(8 + 5) × 4",
-        "4 x (8 + 5)",
-        "(8 + 5) x 4",
-        "4×(8+5)",
-        "(8+5)×4",
-        "4x(8+5)",
-        "(8+5)x4"
+        "4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -1308,6 +1310,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 25.",
        "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
        "form": "as on paper",
@@ -1348,6 +1352,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
        "form": "as on paper",
@@ -1355,8 +1361,7 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12",
-        "0; 4; 8; 12"
+        "0, 4, 8, 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -1385,6 +1390,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
        "form": "as on paper",
@@ -1430,14 +1437,15 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
        "form_prompt": "Work it out. Write the value of each layer.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "( ) = 14",
        "accept": [
-        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -1471,21 +1479,16 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
        "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 × (8 + 7)",
-        "(8 + 7) × 6",
-        "6 x (8 + 7)",
-        "(8 + 7) x 6",
-        "6×(8+7)",
-        "(8+7)×6",
-        "6x(8+7)",
-        "(8+7)x6"
+        "6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -1518,6 +1521,8 @@
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Rule + 8, output 35.",
        "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
        "form": "as on paper",
@@ -1558,6 +1563,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
        "form": "as on paper",
@@ -1565,8 +1572,7 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20",
-        "15; 20"
+        "15, 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",
@@ -1595,6 +1601,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
        "prompt": "Look at the pairs. Complete the sentence.",
        "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
        "form": "as on paper",
