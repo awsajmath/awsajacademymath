@@ -18,7 +18,8 @@ Only the first copy that is not a review moves; a title not on a pacing is skipp
 Same edits to handoff/scripts/pacing.json (the kit's copy); schedule.json is rebuilt from it (spaced.build_schedule).
 PK4 (Patterns and relationships, W39) and Grade 5 Projects & Taskmaster (W38) are already last: no week changes; their
 strand changes in lessons/_kit/strands/units.json.
-The site's app code gets the 8-strand labels, icon and the new block's end note (APP).
+Question 8 (Tim, 4 Dec): every review copy (st.rv) goes last in its week (order_reviews) and the lesson list never
+pulls one into a unit's run (APP). The site's app code gets the 8-strand labels, icon and the new block's end note (APP).
 The site's Units tab (CURRICULUM) gets the same change: a core unit "Operations and Algebra" in each grade's OA domain
 (see patch_curriculum). The run log goes to handoff/ops-algebra-strand/pacing_moves.json.
 """
@@ -198,6 +199,29 @@ def patch(P, log):
     return changed
 
 
+def order_reviews(P, log):
+    """Question 8: in every week of every grade and pacing, each review copy (st.rv) goes after the week's new lessons.
+    A week is cut at its domain assessments and MAP entries first, so no lesson changes block. Stable, so safe to rerun."""
+    changed = 0
+    for g, G in P['grades'].items():
+        for w in G['weeks']:
+            for tr in TRACKS:
+                t = T(w, tr)
+                if not t or not t.get('st'): continue
+                out, seg = [], []
+                for st in t['st'] + [None]:
+                    if st is None or st.get('f') in ('exam', 'map') or is_exam(st):
+                        out += [x for x in seg if not x.get('rv')] + [x for x in seg if x.get('rv')]
+                        seg = []
+                        if st is not None: out.append(st)
+                    else:
+                        seg.append(st)
+                if [id(x) for x in out] != [id(x) for x in t['st']]:
+                    t['st'] = out; changed += 1
+    if changed: log.append(f'reviews last in the week: {changed} week lists reordered')
+    return bool(changed)
+
+
 # Units tab (CURRICULUM): a core unit "Operations and Algebra" in each grade's OA domain holds the moved steps, so the
 # unit map (handoff/team/tests/build_unit_map.py), the strand mapping and the unit assessments see the new unit.
 # Its number is the unit id's last part (grade.domain.num): free numbers, so no id is reused. Grade 5's "Algebra" unit
@@ -256,6 +280,16 @@ APP = [
      '      !enrich && asA && u.part === 2 ? h("p", { className: "ll-help", "data-block-note": b }, "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (part1 ? maBlockName(part1) : "the domain") + "; the unit post-assessment checks these lessons.") :\n      !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b,'),
     ('const domains=units.filter(u=>u.kind==="domain").sort((a,b)=>a.a.localeCompare(b.a)).map(u=>data.domains.find(d=>d.code===u.dom)).filter(Boolean);',
      'const domains=units.filter(u=>u.kind==="domain").sort((a,b)=>a.a.localeCompare(b.a)).map(u=>data.domains.find(d=>d.code===u.dom)).filter((d,i,all)=>d&&all.indexOf(d)===i);'),
+    # Question 8 (Tim, 4 Dec, "review lessons last in the week, labeled Review"): a review copy (st.rv) is never a unit
+    # lesson; it keeps its own slot, does not count toward a unit's home block, and is labeled Review.
+    ('const raw = maBlockSteps(pg, b, tr).map((st, i) => ({ st, i, id: x.kind === "enrich" ? "" : (LU[maNorm(st.n)] || "") }));\n    const cnt = {}; raw.forEach(r => { if (r.id) cnt[r.id] = (cnt[r.id] || 0) + 1; });',
+     'const raw = maBlockSteps(pg, b, tr).map((st, i) => ({ st, i, id: x.kind === "enrich" ? "" : (LU[maNorm(st.n)] || ""), rv: !!st.rv }));\n    const cnt = {}; raw.forEach(r => { if (r.id && !r.rv) cnt[r.id] = (cnt[r.id] || 0) + 1; });   // review copies do not make a home'),
+    ('B.raw.forEach(r => { if (r.id && (homes[r.id] || []).includes(b) && !main.includes(r.id)) main.push(r.id); });\n    const queue = main.flatMap(id => B.raw.filter(r => r.id === id));',
+     'B.raw.forEach(r => { if (r.id && !r.rv && (homes[r.id] || []).includes(b) && !main.includes(r.id)) main.push(r.id); });\n    const queue = main.flatMap(id => B.raw.filter(r => r.id === id && !r.rv));'),
+    ('      if (!(r.id && main.includes(r.id))) return Object.assign({}, r, { wk, other: true });',
+     '      if (!(r.id && main.includes(r.id)) || r.rv) return Object.assign({}, r, { wk, other: true });   // a review keeps its slot'),
+    ('      const I = r.id ? unitInfo[r.id] : null, nm = r.id ? ((UN[r.id] || {}).name || r.id) : "";\n      if (!r.id) { r.why = "Not in a unit yet";',
+     '      const I = r.id ? unitInfo[r.id] : null, nm = r.id ? ((UN[r.id] || {}).name || r.id) : "";\n      if (r.st.rv) { r.why = "Review"; r.whyText = nm ? "Review of Unit: " + nm + (I ? ", taught in " + I.first.wk : "") : "A review lesson"; return; }\n      if (!r.id) { r.why = "Not in a unit yet";'),
 ]
 
 
@@ -276,9 +310,13 @@ def main():
     site_changed = patch(D['PACING'], log)
     clog = []
     site_changed |= patch_curriculum(D['CURRICULUM'], clog)
+    rlog = []
+    site_changed |= order_reviews(D['PACING'], rlog)
     P = json.load(open(PJ, encoding='utf-8'))
     log2 = []
     pj_changed = patch(P, log2)
+    pj_changed |= order_reviews(P, [])
+    print('; '.join(rlog))
     print(json.dumps(log, indent=1, ensure_ascii=False)[:6000])
     if dry:
         return
@@ -294,7 +332,7 @@ def main():
         os.makedirs(os.path.dirname(LOG), exist_ok=True)
         old = json.load(open(LOG, encoding='utf-8')) if os.path.exists(LOG) else {}
         done = lambda L: [x for x in L if not (isinstance(x, str) and x.endswith('already done'))]
-        for k, L in (('site', log), ('pacing_json', log2), ('units_tab', clog)):
+        for k, L in (('site', log), ('pacing_json', log2), ('units_tab', clog), ('reviews', rlog)):
             if done(L): old[k] = L
         json.dump(old, open(LOG, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     if pj_changed:
