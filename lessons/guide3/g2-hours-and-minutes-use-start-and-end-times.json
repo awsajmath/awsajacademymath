@@ -34,7 +34,7 @@
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "A: 60 · B: 30 · C: 25",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for A: thinks there are 100 minutes in an hour."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many minutes is it?",
    "look_for": {
     "right": "45 (15 + 30)",
-    "mistake": "Writing 85."
+    "mistake": "Writes 85: takes 11:45 from 12:30 like whole numbers, not counting on."
    }
   },
   {

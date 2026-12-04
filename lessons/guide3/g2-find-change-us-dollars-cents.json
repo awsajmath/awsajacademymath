@@ -142,7 +142,7 @@
    "ask": "Is the change QR 2 and 50 dh?",
    "look_for": {
     "right": "True",
-    "mistake": "Circling false."
+    "mistake": "Circles False: counts up from QR 2 to QR 5 and forgets the 50 dh."
    }
   },
   {

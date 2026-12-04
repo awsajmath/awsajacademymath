@@ -70,7 +70,7 @@
    "ask": "Which lines are vertical?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling B."
+    "mistake": "Circles B: thinks a slanted line is vertical because it goes up."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which way do you draw it?",
    "look_for": {
     "right": "a line straight up and down, 3 squares long",
-    "mistake": "Drawing across."
+    "mistake": "Draws a line across: mixes up vertical and horizontal."
    }
   },
   {
