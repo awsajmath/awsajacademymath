@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many cubes in the tower?",
    "look_for": {
-    "right": "A: < · B: 4 · C: 12",
+    "right": "5: < · 6: 4 · 7: 12",
     "mistake": "Counts only the cubes it can see."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many cubes in the tower?",
    "look_for": {
-    "right": "A: < · B: 4 · C: 12",
+    "right": "5: < · 6: 4 · 7: 12",
     "mistake": "Counts only the cubes it can see."
    }
   },

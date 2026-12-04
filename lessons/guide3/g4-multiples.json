@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
-    "right": "A: 15, 20 · B: 30 · C: Yes",
+    "right": "5: 15, 20 · 6: 30 · 7: Yes",
     "mistake": "Writes 11, 12: counts in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
-    "right": "A: 15, 20 · B: 30 · C: Yes",
+    "right": "5: 15, 20 · 6: 30 · 7: Yes",
     "mistake": "Writes 11, 12: counts in 1s."
    }
   },

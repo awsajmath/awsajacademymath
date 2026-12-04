@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 21 + ___ = 100?",
    "look_for": {
-    "right": "A: 3 · B: 79 · C: 20",
+    "right": "5: 3 · 6: 79 · 7: 20",
     "mistake": "Writes 89: makes each digit add to 10."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 21 + ___ = 100?",
    "look_for": {
-    "right": "A: 3 · B: 79 · C: 20",
+    "right": "5: 3 · 6: 79 · 7: 20",
     "mistake": "Writes 89: makes each digit add to 10."
    }
   },

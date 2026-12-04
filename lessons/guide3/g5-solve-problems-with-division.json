@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 180 ÷ 6?",
    "look_for": {
-    "right": "A: 100 · B: 30 · C: 21",
-    "mistake": "Writing 3 for B: loses the 0."
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writing 3 for problem 6: loses the 0."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 84 ÷ 4?",
    "look_for": {
-    "right": "A: 100 · B: 30 · C: 21",
-    "mistake": "Writes 12 for C: swaps the tens and ones."
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writes 12 for problem 7: swaps the tens and ones."
    }
   },
   {

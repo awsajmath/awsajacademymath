@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0.3 × 6?",
    "look_for": {
-    "right": "A: 1.8 · B: 2.1 · C: × (the whole is unknown)",
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
     "mistake": "Writing 18 or 0.18."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 8.4 ÷ 4?",
    "look_for": {
-    "right": "A: 1.8 · B: 2.1 · C: × (the whole is unknown)",
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
     "mistake": "Writing 2.01."
    }
   },

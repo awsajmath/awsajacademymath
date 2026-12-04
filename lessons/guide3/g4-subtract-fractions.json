@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7/10 − 3/10?",
    "look_for": {
-    "right": "A: 4/10 · B: 6/8 · C: 3",
+    "right": "5: 4/10 · 6: 6/8 · 7: 3",
     "mistake": "Writes 4/0 in box A: subtracts the denominators."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 7/10 − 3/10?",
    "look_for": {
-    "right": "A: 4/10 · B: 6/8 · C: 3",
+    "right": "5: 4/10 · 6: 6/8 · 7: 3",
     "mistake": "Writes 4/0 in box A: subtracts the denominators."
    }
   },

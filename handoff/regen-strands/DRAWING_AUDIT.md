@@ -4,9 +4,9 @@ Made by `node lessons/regen/drawing_audit.js PORT` (Tim, 4 Dec: "make sure you a
 
 Every strand type: 20 problems (codes v1 to v20, spread over the type's grades, settings and Easier, Same and Harder), drawn with the key on, on demo-size cards (325 x 690 px) by `demo_strands.html`'s own renderer, at 1x and 2x.
 
-**Result: 0 problems found** in 68 types (2720 cards checked).
+**Result: 0 problems found** in 69 types (2760 cards checked).
 
-**The picture matches the numbers:** the solvers in `strands/*_test.js` read every picture (they count shaded and equal parts, bar and circle part sizes, array rows and columns, number-line marks and hops, column digits, counters and blocks) and work the answer out from it. `node lessons/regen/strands_test.js 20`: 21755 problems, 386189 checks passed, 0 failed (1.1 s).
+**The picture matches the numbers:** the solvers in `strands/*_test.js` read every picture (they count shaded and equal parts, bar and circle part sizes, array rows and columns, number-line marks and hops, column digits, counters and blocks) and work the answer out from it. `node lessons/regen/strands_test.js 20`: 21965 problems, 391286 checks passed, 0 failed (1.0 s).
 
 Checks on every card: **cut** (a part runs past the card edge), **clip** (the drawing runs outside its own SVG area), **text** (two labels in a picture overlap), **over** (two parts of the card overlap), **box** (a digit outside its answer box, or two boxes overlap), **fill** (the picture uses under 55% of its area both ways), **small** (a label in the picture is drawn under 11 px tall on the card).
 
@@ -30,6 +30,7 @@ One sheet per type, 20 cards each, key on: `audit/<type>.png`.
 | addsub_three | addsub | 0 | [addsub_three.jpg](audit/addsub_three.jpg) |
 | addsub_double | addsub | 0 | [addsub_double.jpg](audit/addsub_double.jpg) |
 | addsub_moreless | addsub | 0 | [addsub_moreless.jpg](audit/addsub_moreless.jpg) |
+| addsub_lessmore | addsub | 0 | [addsub_lessmore.jpg](audit/addsub_lessmore.jpg) |
 | addsub_factfamily | addsub | 0 | [addsub_factfamily.jpg](audit/addsub_factfamily.jpg) |
 | addsub_estimate | addsub | 0 | [addsub_estimate.jpg](audit/addsub_estimate.jpg) |
 | addsub_change | addsub | 0 | [addsub_change.jpg](audit/addsub_change.jpg) |

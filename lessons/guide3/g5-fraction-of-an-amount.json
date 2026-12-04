@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/3 of 12?",
    "look_for": {
-    "right": "A: 300 · B: 4 · C: 6",
+    "right": "5: 300 · 6: 4 · 7: 6",
     "mistake": "Choosing 36 by multiplying."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which number is the denominator in 5/6?",
    "look_for": {
-    "right": "A: 300 · B: 4 · C: 6",
+    "right": "5: 300 · 6: 4 · 7: 6",
     "mistake": "Saying 5."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
-    "right": "A: 5 · B: 100 · C: 12",
+    "right": "5: 5 · 6: 100 · 7: 12",
     "mistake": "Writes 10: thinks 1 foot is 10 inches."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
-    "right": "A: 5 · B: 100 · C: 12",
+    "right": "5: 5 · 6: 100 · 7: 12",
     "mistake": "Writes 10: thinks 1 foot is 10 inches."
    }
   },

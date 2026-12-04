@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 16 × 3?",
    "look_for": {
-    "right": "A: 60 · B: 48 · C: centimeter",
+    "right": "5: 60 · 6: 48 · 7: centimeter",
     "mistake": "Writing 38 or 19."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which unit is metric?",
    "look_for": {
-    "right": "A: 60 · B: 48 · C: centimeter",
+    "right": "5: 60 · 6: 48 · 7: centimeter",
     "mistake": "Choosing foot."
    }
   },

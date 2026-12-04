@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What undoes × 100?",
    "look_for": {
-    "right": "A: 2 · B: right · C: ÷ 100",
+    "right": "5: 2 · 6: right · 7: ÷ 100",
     "mistake": "Picks ÷ 10: undoes with the wrong number."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What undoes × 100?",
    "look_for": {
-    "right": "A: 2 · B: right · C: ÷ 100",
+    "right": "5: 2 · 6: right · 7: ÷ 100",
     "mistake": "Picks ÷ 10: undoes with the wrong number."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths make 1 one?",
    "look_for": {
-    "right": "A: 10 · B: 10 · C: 3.3",
+    "right": "5: 10 · 6: 10 · 7: 3.3",
     "mistake": "Writes 1 in box A: mixes up ones and tenths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many tenths make 1 one?",
    "look_for": {
-    "right": "A: 10 · B: 10 · C: 3.3",
+    "right": "5: 10 · 6: 10 · 7: 3.3",
     "mistake": "Writes 1 in box A: mixes up ones and tenths."
    }
   },

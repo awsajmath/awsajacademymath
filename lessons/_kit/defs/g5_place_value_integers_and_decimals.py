@@ -10,7 +10,8 @@ from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, Wm, cal
 C5 = ["T", "O", "t", "h", "th"]
 ch = lambda *v: dchart(C5, list(v), cw=124, r=21, short=True)
 dg = lambda n, cols=C5: dchart(cols, num_digits(cols, n), mode="digits", cw=112, short=True)
-READ = ("{B} tens, {B} ones, {B} tenths, {B} hundredths, {B} thousandths", "The number is {B}.")
+# Tim, 4 Dec: "Tens: [ ]" (never "1 tens"); short lines that never break in the middle of a phrase
+READ = ('Tens: {B} &nbsp; Ones: {B}', 'Tenths: {B} &nbsp; Hundredths: {B}', 'Thousandths: {B}', "The number is {B}.")
 PVD = lambda d: PV_T(d, ["T", "O", "t", "h", "th"])
 
 WARM4 = [
@@ -41,7 +42,7 @@ L = dict(
         stem="There are ___ tens, ___ ones, ___ tenths, ___ hundredths and ___ thousandths. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Complete the sentences.", svg=ch(2, 3, 5, 0, 7), work=frs(*READ), a="2, 3, 5, 0, 7. 23.507.",
+        dict(wide=True, prompt="Complete the sentences.", svg=ch(2, 3, 5, 0, 7), work=frs(*READ), a="2 tens, 3 ones, 5 tenths, 0 hundredths, 7 thousandths; 23.507",
              notes="2 tens, 3 ones, then the decimal point. 5 tenths, 0 hundredths, 7 thousandths: 23.507."),
         dict(wide=True, prompt="Write the value of each digit in 43.027.", svg=dg("43.027"),
              work=frs("The 4 is worth {B}.", "The 3 is worth {B}.", "The 2 is worth {B}.", "The 7 is worth {B}."), a="40; 3; 0.02; 0.007",
@@ -54,7 +55,7 @@ L = dict(
              a="True. True."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Complete the sentences.", svg=ch(1, 4, 0, 6, 2), work=frs(*READ), a="1, 4, 0, 6, 2. 14.062."),
+        dict(stars=1, wide=True, prompt="Complete the sentences.", svg=ch(1, 4, 0, 6, 2), work=frs(*READ), a="1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths; 14.062"),
         dict(stars=1, prompt="Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.", work=big("{B}"), a="50.38"),
         dict(stars=1, prompt="Write the value of the 8.", work=big("2.381") + fr("The 8 is worth {B}."), a="0.08"),
         dict(stars=2, prompt="Complete.", work=frs("36.205 = 30 + 6 + {B} + 0.005", "8.47 = 8 + {B} + {B}"), a="0.2; 0.4 + 0.07"),

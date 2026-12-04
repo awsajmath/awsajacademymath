@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What angle does the protractor show?",
    "look_for": {
-    "right": "A: bigger · B: 50° · C: 6 cm",
+    "right": "5: bigger · 6: 50° · 7: 6 cm",
     "mistake": "Reads 130°: uses the wrong scale."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What angle does the protractor show?",
    "look_for": {
-    "right": "A: bigger · B: 50° · C: 6 cm",
+    "right": "5: bigger · 6: 50° · 7: 6 cm",
     "mistake": "Reads 130°: uses the wrong scale."
    }
   },

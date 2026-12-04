@@ -155,6 +155,66 @@
     return window.AwsajClock.clockSVG(h, m, { size: 200 });
   }
   const clocksIn = x => String(x == null ? '' : x).replace(/<svg\b[\s\S]*?<\/svg>/g, newClock);
+  /* small grids, graphs and charts on cards (Tim, 4 Dec, mockup handoff/mockups/coord-grid/C-question-left.png): the
+     question and its answer boxes in a left column, the drawing big on the right at the card's full height; the x axis
+     blue (#1565C0), the y axis red (#D32F2F), as in the Grid map tool; axis labels at least the answer digits' size
+     (sizeAxisLabels, once the slide or page is laid out). A grid: 6 or more light grid lines and two axes; a graph or
+     chart: two axes and bars, or a prompt about a graph, chart or what people chose. */
+  const XC = '#1565C0', YC = '#D32F2F';
+  function chartSvg(sv, prompt) {
+    if (!/^\s*<svg[\s>]/i.test(sv || '') || isClockSvg(sv)) return null;
+    const doc = new DOMParser().parseFromString(sv, 'image/svg+xml'), root = doc.documentElement;
+    if (!root || root.nodeName !== 'svg') return null;
+    const num = (e, k) => parseFloat(e.getAttribute(k));
+    const lines = [...root.querySelectorAll('line')], dark = l => /^#(222|000|111|333)/i.test(l.getAttribute('stroke') || '') && num(l, 'stroke-width') >= 1.8;
+    const hx = lines.filter(l => dark(l) && Math.abs(num(l, 'y1') - num(l, 'y2')) < 0.5 && Math.abs(num(l, 'x2') - num(l, 'x1')) > 60);
+    const vy = lines.filter(l => dark(l) && Math.abs(num(l, 'x1') - num(l, 'x2')) < 0.5 && Math.abs(num(l, 'y2') - num(l, 'y1')) > 60);
+    const light = lines.filter(l => /#c9d3de|#ccc|#ddd|#d0d7e1/i.test(l.getAttribute('stroke') || '')).length;
+    const bars = root.querySelectorAll('rect').length, about = /graph|chart|chose|pictogram|tally|table/i.test(prompt || '') && !/place.value/i.test(prompt || '');
+    // a table chart (tally, pictogram) has no axes: the same layout, nothing to colour
+    if (!hx.length || !vy.length) return about && bars >= 2 ? new XMLSerializer().serializeToString(root) : null;
+    const isGrid = light >= 6, isChart = bars >= 2 || about;
+    if (!isGrid && !isChart) return null;
+    // the axes: the lowest long horizontal line (x) and the leftmost long vertical line (y)
+    const X = hx.sort((a, b) => num(b, 'y1') - num(a, 'y1'))[0], Y = vy.sort((a, b) => num(a, 'x1') - num(b, 'x1'))[0];
+    const ax = num(X, 'y1'), ay = num(Y, 'x1');
+    X.setAttribute('stroke', XC); X.setAttribute('stroke-width', Math.max(3.5, num(X, 'stroke-width') * 1.4));
+    Y.setAttribute('stroke', YC); Y.setAttribute('stroke-width', Math.max(3.5, num(Y, 'stroke-width') * 1.4));
+    // arrowheads at the axes' ends take their axis's colour
+    root.querySelectorAll('polygon').forEach(pg => { const pts = (pg.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number);
+      const ys = pts.filter((v, i) => i % 2), xs = pts.filter((v, i) => !(i % 2));
+      if (ys.every(v => Math.abs(v - ax) < 9)) pg.setAttribute('fill', XC); else if (xs.every(v => Math.abs(v - ay) < 9)) pg.setAttribute('fill', YC); });
+    // labels: under the x axis blue, left of the y axis red (bold, marked to be sized later)
+    root.querySelectorAll('text').forEach(t => { const x = num(t, 'x'), y = num(t, 'y'), w = t.textContent.trim();
+      if (!/^-?[\d.,]+$|^[xy]$/i.test(w)) return;
+      if (y > ax + 2 && (/^x$/i.test(w) || x >= ay - 2)) { t.setAttribute('fill', XC); t.setAttribute('class', 'pp-axl'); t.setAttribute('font-weight', '700'); }
+      else if (x < ay - 2 || /^y$/i.test(w)) { t.setAttribute('fill', YC); t.setAttribute('class', 'pp-axl'); t.setAttribute('font-weight', '700'); } });
+    // the axis letters at the axes' ends (clear of the numbers once they grow); a big point
+    const xR = Math.max(num(X, 'x1'), num(X, 'x2')), yT = Math.min(num(Y, 'y1'), num(Y, 'y2'));
+    root.querySelectorAll('text').forEach(t => { const w = t.textContent.trim();
+      if (w === 'x') { t.setAttribute('x', xR + 14); t.setAttribute('y', ax); t.setAttribute('text-anchor', 'start'); t.setAttribute('dominant-baseline', 'central'); }
+      if (w === 'y') { t.setAttribute('x', ay); t.setAttribute('y', yT - 14); t.setAttribute('text-anchor', 'middle'); } });
+    if (isGrid) root.querySelectorAll('circle').forEach(c => { const r = num(c, 'r'), f = (c.getAttribute('fill') || '').toLowerCase();
+      if (r > 0 && r < 12 && f && f !== 'none' && !/^#?fff/.test(f) && f !== 'white') c.setAttribute('r', (r * 1.8).toFixed(1)); });
+    return new XMLSerializer().serializeToString(root);
+  }
+  /* the axis labels at least as big as the answer digits (px on screen), then the drawing's viewBox around its ink so
+     the bigger labels are not cut off. digitPx: the rendered height of an answer digit's font. */
+  const gapOf = (ts, key) => { const v = ts.map(t => parseFloat(t.getAttribute(key))).sort((a, b) => a - b), d = v.slice(1).map((x, i) => x - v[i]).filter(x => x > 1); return d.length ? Math.min(...d) : 1e9; };
+  function sizeAxisLabels(sv, digitPx) {
+    const vb = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number); if (vb.length !== 4 || !digitPx) return;
+    for (let k = 0; k < 3; k++) {
+      const r = sv.getBoundingClientRect(), v = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+      const sc = Math.min(r.width / v[2], r.height / v[3]); if (!(sc > 0)) return;
+      // never so big that neighbouring numbers touch: at most 85% of the spacing between them
+      const lab = [...sv.querySelectorAll('text.pp-axl')].filter(t => /^-?[\d.,]+$/.test(t.textContent.trim()));
+      const xs = lab.filter(t => t.getAttribute('fill') === XC), ys = lab.filter(t => t.getAttribute('fill') === YC);
+      const cap = t => t.getAttribute('fill') === XC ? (xs.length > 1 ? gapOf(xs, 'x') / Math.max(1, ...xs.map(u => u.textContent.trim().length * 0.6)) : 1e9) : (ys.length > 1 ? gapOf(ys, 'y') : 1e9);
+      sv.querySelectorAll('text.pp-axl').forEach(t => { const f = parseFloat(t.getAttribute('font-size')) || 16; const want = Math.min(digitPx / sc, 0.85 * cap(t));
+        if (want > f) t.setAttribute('font-size', want.toFixed(1)); });
+      try { const b = sv.getBBox(), pad = 4; sv.setAttribute('viewBox', `${(b.x - pad).toFixed(1)} ${(b.y - pad).toFixed(1)} ${(b.width + 2 * pad).toFixed(1)} ${(b.height + 2 * pad).toFixed(1)}`); } catch (e) { return; }
+    }
+  }
 
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
@@ -171,6 +231,7 @@
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
+    if (o.svg) { const c = chartSvg(o.svg, o.prompt); if (c) { o.svg = c; o.side = true; } }
     if (o.work != null) o.parts = workParts(o, isKey);
     return o;
   }
@@ -239,8 +300,19 @@
     }
     if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
-    else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
+    else if (o.answer_line) {
+      // each blank its own joined box (boxes: a count, or one count per blank); the key fills them from the answer's numbers.
+      // Coordinates "( ___ , ___ )": the x box blue and the y box red, with "x across" and "y up" under them (Tim, 4 Dec)
+      const nb = (o.answer_line.match(/_{3,}/g) || []).length, nums = key ? String(o.paper_answer || o.answer || '').match(/\d[\d,]*/g) || [] : [];
+      const xy = nb === 2 && /\(\s*_{3,}\s*,\s*_{3,}\s*\)/.test(o.answer_line);
+      let bi = 0;
+      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${esc(o.answer_line).replace(/_{3,}/g, () => { const i = bi++;
+        const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
+        const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
+        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; })}</div>`;
+    }
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
+    if (o.side) cls += ' pp-side';
     return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
       (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
   }
@@ -465,6 +537,12 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
+/* grids, graphs and charts: the question and its boxes on the left, the drawing on the right at the card's full height */
+.pp-card.pp-side{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:4mm;align-items:start}
+.pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;height:auto;min-height:var(--fh,0)}
+.pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap}
+.pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:.5mm}.pp-xy small{font:700 9pt Lexend,sans-serif}
+.pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
@@ -551,6 +629,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        if (c.classList.contains('pp-side')) w = Math.max(w, 150);      // question left, drawing right: the full row
         c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
@@ -568,9 +647,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - (n - 1) * 3 * PX) / n;
         const wmax = Math.min(per, 45 * PX) / ar, wmin = 25 * PX / ar;
         return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
-      const f = fg.querySelector('svg');
+      const f = fg.querySelector('svg'), side = c.classList.contains('pp-side');
       const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
-      const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
+      const w = Math.min((side ? c.clientWidth * 0.58 : c.clientWidth - 8 * PX) / (ar || 1), side ? 110 * PX : 75 * PX), m = Math.min((side ? 55 : +fg.dataset.min) * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
       return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
@@ -597,16 +676,17 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
       let narrow = false;
       // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
-      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F }; });
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F, side: c.classList.contains('pp-side') }; });
       const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
       /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
          held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
          rest of the card); so small drawings grow first and drawings in a row look alike. Spare room after that goes to
          the drawings up to their full size: never blank space while a drawing could still grow. */
       const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
-      const capOf = (x, f, capped) => Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left)
+      const capOf = (x, f, capped) => x.side ? 1e9 : Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left); beside the question: no cap
+      const cardH = (x, h, capped) => { const fs = x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0); return x.side ? Math.max(x.rest, fs + 6 * PX) : x.rest + fs; };
       const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
-        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0))); return a + h1 - h0; }, 0);
+        const h1 = Math.max(...r.map(x => cardH(x, h, capped))); return a + h1 - h0; }, 0);
       const room = pb.clientHeight, fits = total(0, true) <= room + 1;
       const search = capped => { let lo = 0, hi = 400 * PX; for (let k = 0; k < 28; k++) { const mid = (lo + hi) / 2; if (total(mid, capped) <= room) lo = mid; else hi = mid; } return lo; };
       let h = search(true), capped = true;
@@ -667,6 +747,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       }
       build(bounds); done = true;
     }
+    // axis labels at least the answer digits' size (the digit font is 0.72 of the digit space)
+    const dmm = parseFloat(getComputedStyle(pagesEl.querySelector('.page')).getPropertyValue('--dw')) || 12;
+    pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
@@ -710,6 +793,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
+    // grids and charts: the axis labels at least as big as the answer digits on the shown slide
+    const sizeOn = () => { const S = document.querySelector('#stage section.on'); if (!S) return;
+      const st = document.getElementById('stage'), k = st ? st.getBoundingClientRect().width / 1600 : 1, d = S.querySelector('.pp-box i');
+      const px = (d ? parseFloat(getComputedStyle(d).fontSize) : 76) * k;
+      S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px)); };
+    new MutationObserver(() => requestAnimationFrame(sizeOn)).observe(document.getElementById('stage') || document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
+    setTimeout(sizeOn, 300);
     return;
   }
   if (Q.get('print')) {

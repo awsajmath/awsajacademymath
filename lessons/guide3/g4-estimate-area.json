@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the area of the shape?",
    "look_for": {
-    "right": "A: 6 cm² · B: 1 · C: 12 cm²",
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
     "mistake": "Counts the corners, not the squares."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the area of the shape?",
    "look_for": {
-    "right": "A: 6 cm² · B: 1 · C: 12 cm²",
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
     "mistake": "Counts the corners, not the squares."
    }
   },

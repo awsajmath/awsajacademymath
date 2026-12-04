@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7/8 − 1/4?",
    "look_for": {
-    "right": "A: 3 · B: 5/8 ( 1/4 = 2/8 ) · C: 1 7/6",
+    "right": "5: 3 · 6: 5/8 ( 1/4 = 2/8 ) · 7: 1 7/6",
     "mistake": "Writes 5 in box A: adds instead of subtracting."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 7/8 − 1/4?",
    "look_for": {
-    "right": "A: 3 · B: 5/8 ( 1/4 = 2/8 ) · C: 1 7/6",
+    "right": "5: 3 · 6: 5/8 ( 1/4 = 2/8 ) · 7: 1 7/6",
     "mistake": "Writes 5 in box A: adds instead of subtracting."
    }
   },

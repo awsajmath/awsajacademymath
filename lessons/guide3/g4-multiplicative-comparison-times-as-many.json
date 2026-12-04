@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 + 5 + 5 as a multiplication?",
    "look_for": {
-    "right": "A: 3 × 5 = 15 · B: 24 · C: 16",
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
     "mistake": "Writes 5 × 5: counts the 5s wrong."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 5 + 5 + 5 as a multiplication?",
    "look_for": {
-    "right": "A: 3 × 5 = 15 · B: 24 · C: 16",
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
     "mistake": "Writes 5 × 5: counts the 5s wrong."
    }
   },

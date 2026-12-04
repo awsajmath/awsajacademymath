@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
-    "right": "A: Yes · B: B · C: 6",
+    "right": "5: Yes · 6: B · 7: 6",
     "mistake": "Says no: does not try to fold."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
-    "right": "A: Yes · B: B · C: 6",
+    "right": "5: Yes · 6: B · 7: 6",
     "mistake": "Says no: does not try to fold."
    }
   },

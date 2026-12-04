@@ -140,13 +140,13 @@ async function today(b) {
 
 async function assessments(b) {
   const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
-  // Tuesday 15 December 2026: Week 14
-  let { ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00');
+  // Tuesday 8 December 2026: Week 13 (ops-algebra-strand, 4 Dec: G3 Place Value moved up a week; it was 15 Dec, Week 14)
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00');
   await home(p); await p.waitForSelector('#maWeekAssess [data-assess-row]', { timeout: 20000 }); await p.waitForTimeout(300);
   const R = await p.evaluate(() => ({ wk: document.querySelector('#maWeekAssess').dataset.week, rows: [...document.querySelectorAll('#maWeekAssess [data-assess-row]')].map(e => ({ k: e.dataset.assessRow, day: e.dataset.day, text: e.innerText, links: [...e.querySelectorAll('a[data-alink]')].map(a => [a.dataset.alink, a.getAttribute('href')]) })) }));
-  ok(R.wk === 'W14', 'This week assessments: W14');
-  ok(await p.evaluate(() => /This week · Week 14/i.test(document.querySelector('#maWeekAssess').innerText) && [...document.querySelectorAll('#maToday [data-today]')].every(e => e.dataset.week === 'W14' && /Week 14 · lesson/.test(e.innerText)) && /Week 14/.test(document.querySelector('#maToday .hm-head').innerText)), 'the same week (Week 14) on Today, the lesson pills and the assessments');
-  const exp = await p.evaluate(() => new Promise(r => Promise.all([AwsajAssess.load(''), AwsajHome.loadQuizzes(), fetch('lessons/intervention/pathways.json').then(x => x.json())]).then(([as, q, pw]) => r(AwsajHome.yearAssessments(AwsajHome.load(), as, q, pw).filter(e => e.wk === 'W14').map(e => e.path + ':' + e.type)))));
+  ok(R.wk === 'W13', 'This week assessments: W13');
+  ok(await p.evaluate(() => /This week · Week 13/i.test(document.querySelector('#maWeekAssess').innerText) && [...document.querySelectorAll('#maToday [data-today]')].every(e => e.dataset.week === 'W13' && /Week 13 · lesson/.test(e.innerText)) && /Week 13/.test(document.querySelector('#maToday .hm-head').innerText)), 'the same week (Week 13) on Today, the lesson pills and the assessments');
+  const exp = await p.evaluate(() => new Promise(r => Promise.all([AwsajAssess.load(''), AwsajHome.loadQuizzes(), fetch('lessons/intervention/pathways.json').then(x => x.json())]).then(([as, q, pw]) => r(AwsajHome.yearAssessments(AwsajHome.load(), as, q, pw).filter(e => e.wk === 'W13').map(e => e.path + ':' + e.type)))));
   ok(R.rows.map(r => r.k).join('|') === exp.join('|') && R.rows.length >= 2, 'only this week\'s assessments, by day ' + R.rows.map(r => r.day + ' ' + r.k).join(', '));
   const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu'];
   ok(R.rows.every((r, i) => DAYS.includes(r.day) && (!i || DAYS.indexOf(r.day) >= DAYS.indexOf(R.rows[i - 1].day))), 'days in order, school days only');
@@ -167,9 +167,9 @@ async function assessments(b) {
   // the Assessment calendar: the whole year by week
   await p.click('#maWeekAssess [data-act=calendar]'); await p.waitForSelector('#maCalendar [data-cal-week]'); await p.waitForTimeout(400);
   const K = await p.evaluate(() => ({ weeks: [...document.querySelectorAll('#maCalendar [data-cal-week]')].map(e => e.dataset.calWeek), now: (document.querySelector('#maCalendar .hm-calwk.now') || {}).dataset,
-    nowTop: document.querySelector('#maCalendar [data-cal-week=W14]').getBoundingClientRect().top, rows: document.querySelectorAll('#maCalendar [data-assess-row]').length,
+    nowTop: document.querySelector('#maCalendar [data-cal-week=W13]').getBoundingClientRect().top, rows: document.querySelectorAll('#maCalendar [data-assess-row]').length,
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
-  ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W14', `calendar: ${K.weeks.length} weeks, this week marked`);
+  ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W13', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
   ok(['grade:Strand assessment, Form A', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Intervention pre-assessment', 'intervention:Intervention post-assessment', 'intervention:Weekly quiz'].every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
@@ -227,8 +227,8 @@ async function printPack(b) {
 async function teachParts(b) {
   const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
   const real = h => { const u = h.split('#')[0]; const m = /^lessons\/paper\/\?src=([^&]+)/.exec(u); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, u, /\/$/.test(u) ? 'index.html' : '')); };
-  // Tuesday 15 December: Week 14, the Place Value unit post-assessment day
-  let { ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00');
+  // Tuesday 8 December: Week 13, the Place Value unit post-assessment day (was 15 Dec, Week 14, before the one-week move)
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00');
   await home(p); await p.waitForSelector('#maToday [data-today=grade] .hm-tp [data-parts]', { timeout: 20000 }); await p.waitForTimeout(800);
   const T = await p.evaluate(() => { const c = document.querySelector('#maToday [data-today=grade]'), t = c.querySelector('.hm-tp [data-act=teach]').getBoundingClientRect(), q = c.querySelector('.hm-tp [data-parts]').getBoundingClientRect();
     return { side: Math.abs(t.top - q.top) < 4 && q.left > t.right, h: q.height, chips: [...c.querySelectorAll('.hm-chipw')].map(w => !!w.querySelector('[data-act=teach]') && !!w.querySelector('[data-parts]')),
@@ -264,7 +264,7 @@ async function teachParts(b) {
   ok(await p.evaluate(() => { const s = [...document.querySelectorAll('[data-sec]')].find(e => { const r = e.getBoundingClientRect(); return r.width > 300 && r.height > 200 && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none' && r.left >= -5 && r.left < innerWidth / 2; }); return s ? s.dataset.sec : ''; }) === 'Exit', 'the Exit ticket Slides link opens the exit ticket slide');
   await ctx.close();
   // a lesson with no papers and no Extra Practice: "coming"
-  ({ ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00'));
+  ({ ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00'));
   await home(p); await p.waitForSelector('#maToday [data-parts]', { timeout: 20000 });
   await p.evaluate(() => AwsajHome.openParts({ path: 'lessons/g3-convert-to-the-24-hour-clock/', sheet: 'lessons/g3-convert-to-the-24-hour-clock/sheet.pdf', title: 'Convert to the 24-hour clock' }));
   await p.waitForSelector('#maParts [data-part-row=practice]'); await p.waitForTimeout(800);
@@ -283,7 +283,7 @@ async function teachParts(b) {
 // the teacher's place (Tim, 4 Dec, "When a class falls behind"): Today follows the last lesson taught, per pathway
 async function catchUp(b) {
   const SHOT = process.env.HOME_SHOTS;     // set to a folder to save the screenshots
-  const DAY = '2026-12-15T08:00:00';      // Tuesday 15 December: Week 14, the third school day
+  const DAY = '2026-12-08T08:00:00';      // Tuesday 8 December: Week 13, the third school day (Place Value post-assessment day)
   let { ctx, p } = await withClass(b, CLASS, DAY);
   await home(p); await p.waitForSelector('#maToday [data-today=intervention] [data-track]', { timeout: 20000 }); await p.waitForTimeout(400);
   const seq = () => p.evaluate(() => new Promise(r => AwsajAssess.load('').then(as => { const c = AwsajHome.load(), S = AwsajHome.gradeSeq(c, as), P = AwsajHome.place(S, c.taught.grade, AwsajHome.when()); r({ S: S.map(e => ({ wk: e.wk, j: e.j, n: e.n, path: e.path, title: e.title })), next: P.next, cal: P.cal, lag: P.lag }); })));
@@ -350,8 +350,62 @@ async function catchUp(b) {
   await noErr(p, 'exit mark'); await ctx.close();
 }
 
+// the intervention group of a grade level class (Tim, 4 Dec, B2): one line, a dot per day, assessment day red
+async function groupLine(b) {
+  const SHOT = process.env.HOME_SHOTS;
+  const G = Object.assign({}, CLASS, { iv: { strand: '' }, teach: 'group', ivg: { 'counting-place-value': { lv: 'G2', pre: false } } });
+  const read = p => p.evaluate(() => { const g = document.querySelector('#maGroup'); if (!g) return null;
+    return { text: g.querySelector('.hm-gline').innerText, lag: +g.dataset.lag, unit: g.dataset.groupUnit, dots: [...g.querySelectorAll('[data-dot]')].map(d => d.dataset.dot + (d.classList.contains('d') ? 'd' : '') + (d.classList.contains('c') ? 'c' : '')), open: !!g.querySelector('[data-group-catchup]') }; });
+  // on track: Tuesday 8 December
+  let { ctx, p } = await withClass(b, G, '2026-12-08T08:00:00');
+  await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
+  let R = await read(p);
+  ok(R && /Grade 2 Intervention: day 4 of 6\. Assessment Tue 15 Dec\. Back with the class Wed 16 Dec\./.test(R.text), 'the one line: ' + (R && R.text));
+  ok(R.unit === 'G3.NBT.1' && R.dots.length === 6 && R.dots[5] === 'a' && R.dots.filter(d => /c/.test(d)).length === 1 && /c/.test(R.dots[3]), '6 day dots, today ringed, the assessment day last ' + R.dots.join(' '));
+  ok(!/\brung\b|\btest\b|—/i.test(R.text), 'line wording');
+  ok(await p.evaluate(() => { const g = document.querySelector('#maGroup').getBoundingClientRect(), t = document.querySelector('#maToday [data-today=grade]').getBoundingClientRect(); return g.bottom <= t.top && g.height < 130; }), 'a slim line above the Today card');
+  ok(await p.evaluate(() => !!document.querySelector('#maToday [data-today=grade] [data-clip]')), "the lesson's paperclip on Today");
+  if (SHOT) await p.screenshot({ path: SHOT + '/7-group-on-track.png' });
+  // behind: the group has done 1 day; today is day 4
+  await p.evaluate(() => { const c = AwsajHome.load(); c.ivg['counting-place-value'].unit = 'G3.NBT.1'; c.ivg['counting-place-value'].done = 1; AwsajHome.save(c); }); await p.waitForTimeout(300);
+  R = await read(p);
+  ok(R.lag === 2 && /day 2 of 6/.test(R.text) && /2 days behind/.test(R.text), 'behind: "2 days behind" ' + R.text);
+  await p.click('#maGroup [data-act=groupbehind]'); await p.waitForSelector('[data-group-catchup]');
+  const sug = await p.evaluate(() => document.querySelector('[data-group-catchup]').innerText);
+  ok(/To catch up:/.test(sug) && /in one day|optional/.test(sug) && /Do that/.test(sug) && /Levels:/.test(sug), 'one suggestion, Do that, the levels ' + sug.replace(/\n/g, ' | '));
+  if (SHOT) { await p.evaluate(() => scrollTo(0, document.querySelector('#maGroup').getBoundingClientRect().top + scrollY - 160)); await p.waitForTimeout(150); await p.screenshot({ path: SHOT + '/7-group-behind-tapped.png' }); }
+  await p.click('[data-group-catchup] [data-act=groupdo]'); await p.waitForTimeout(300);
+  R = await read(p); ok(R.lag === 1, 'Do that: one day caught up ' + R.text);
+  // Move up now: the next level, the plan works out again
+  await p.click('#maGroup [data-act=groupbehind]'); await p.click('[data-group-catchup] [data-act=moveup]'); await p.waitForTimeout(300);
+  R = await read(p); const c1 = await store(p);
+  ok(c1.ivg['counting-place-value'].now === 'G3' && R && /back with the class for this unit/.test(R.text) && !(R.dots || []).length, 'Move up from Grade 2 Intervention in a G3 class: "Back with the class now" ' + (R && R.text));
+  // Group lesson done, prerequisite switch, setup link
+  await p.evaluate(() => { const c = AwsajHome.load(); c.ivg['counting-place-value'] = { lv: 'G1', pre: true }; AwsajHome.save(c); }); await p.waitForTimeout(300);
+  R = await read(p); ok(R && /Grade 1 Intervention/.test(R.text), 'start level Grade 1: ' + R.text);
+  ok(await p.evaluate(() => /&teach=group&ivg=counting-place-value:G1:1/.test(AwsajHome.toHash(AwsajHome.load()))), 'teach and the group start levels are in the setup link');
+  await p.click('#maGroup [data-act=groupdone]'); await p.waitForTimeout(200);
+  ok((await store(p)).ivg['counting-place-value'].done === 4, 'Group lesson done counts the day');
+  // My class: I teach; per strand start level and prerequisite lessons
+  await p.click('#maToday [data-act=setup]'); await p.waitForSelector('#maSetup [data-teach=group]');
+  const M = await p.evaluate(() => ({ rows: document.querySelectorAll('#maSetup [data-ivg]').length, opts: [...document.querySelectorAll('#maSetup [data-ivg-lv="addition-subtraction"] option')].map(o => o.textContent), pre: !!document.querySelector('#maSetup [data-ivg-pre="counting-place-value"]') }));
+  ok(M.rows === 7 && M.opts.join('|') === 'Grade level|PK4 Intervention|Kindergarten Intervention|Grade 1 Intervention|Grade 2 Intervention' && M.pre, 'My class: 7 strands, start levels below the class grade, the prerequisite switch ' + M.opts.join(', '));
+  if (SHOT) { await p.evaluate(() => document.querySelector('#maSetup [data-ivg]').scrollIntoView({ block: 'center' })); await p.screenshot({ path: SHOT + '/7-my-class-group.png' }); }
+  await p.click('#maSetup [data-teach=grade]'); await p.click('#maSetup [data-close]'); await p.waitForTimeout(300);
+  ok(!(await p.$('#maGroup')), 'Grade level only: no group line');
+  await noErr(p, 'group'); await sideways(p, 'group'); await ctx.close();
+  // the assessment day
+  ({ ctx, p } = await withClass(b, G, '2026-12-08T08:00:00'));
+  await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
+  R = await read(p);
+  ok(/day 6 of 6/.test(R.text) && /c/.test(R.dots[5]) && /^a/.test(R.dots[5]), 'Tue 15 Dec: day 6, the assessment day ' + R.text);
+  if (SHOT) await p.screenshot({ path: SHOT + '/7-group-assessment-day.png' });
+  await noErr(p, 'group day 6'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
+  try { await groupLine(b); } catch (e) { ok(false, 'group line crashed: ' + e.message); }
   try { await catchUp(b); } catch (e) { ok(false, 'catch-up crashed: ' + e.message); }
   try { await teachParts(b); } catch (e) { ok(false, 'teach and parts crashed: ' + e.message); }
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }

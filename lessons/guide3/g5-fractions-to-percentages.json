@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What times 5 makes 100?",
    "look_for": {
-    "right": "A: 20 · B: 17% · C: 6",
+    "right": "5: 20 · 6: 17% · 7: 6",
     "mistake": "Writing 95."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many eighths are in 3 fourths?",
    "look_for": {
-    "right": "A: 20 · B: 17% · C: 6",
+    "right": "5: 20 · 6: 17% · 7: 6",
     "mistake": "Writing 3 or 8."
    }
   },
