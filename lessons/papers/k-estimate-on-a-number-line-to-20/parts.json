@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-estimate-on-a-number-line-to-20",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-estimate-on-a-number-line-to-20/warmup-core.json",
+    "support": "lessons/papers/k-estimate-on-a-number-line-to-20/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-estimate-on-a-number-line-to-20/homework-core.json",
+    "support": "lessons/papers/k-estimate-on-a-number-line-to-20/homework-support.json"
+   }
+  }
+ ]
+}

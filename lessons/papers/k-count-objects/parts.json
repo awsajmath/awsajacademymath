@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-count-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-objects/warmup-core.json",
+    "support": "lessons/papers/k-count-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-count-objects/homework-core.json",
+    "support": "lessons/papers/k-count-objects/homework-support.json"
+   }
+  }
+ ]
+}

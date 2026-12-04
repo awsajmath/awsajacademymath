@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-10-100-1000-10000-100000-more-or-less",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-10-100-1000-10000-100000-more-or-less/warmup-core.json",
+    "support": "lessons/papers/g4-10-100-1000-10000-100000-more-or-less/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-10-100-1000-10000-100000-more-or-less/homework-core.json",
+    "support": "lessons/papers/g4-10-100-1000-10000-100000-more-or-less/homework-support.json"
+   }
+  }
+ ]
+}
