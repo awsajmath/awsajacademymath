@@ -18,11 +18,23 @@ choices, answer-box shapes) and pattern 6 (key labels, waiting for Tim's key dec
 ## Grades
 | Grade | State | Tests |
 |---|---|---|
-| PK4 | in progress: compare-mass done (Tim's example); 4 lesson slices and the assessments in progress | menus 110/0, checker 2082/0 |
-| K to G5 | not started | |
+| PK4 | done: compare-mass (Tim's example), 4 lesson slices (about 170 rows) and the PK assessments (about 40 rows) | menus 110 passed 0 failed; checker 2082/0; cards 32 failed, all old (pk-1-less, pk-conceptual-subitising-to-10, pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3; was 34) |
+| K to G5 | stopped at the usage limit; partial work held on picture-fixes-k ... -g5 (see below) | |
 
 cards_test: 34 fails already there after merging cpv-lesson-fixes (pk-1-less, pk-conceptual-subitising-to-10,
 pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3); none from this branch.
+
+## PK4 (done)
+- Rows: every wrong and misleading PK4 row is fixed except a few that need player changes (listed under Questions), plus the
+  "can't tell what it is" rows re-rated to misleading. Lesson slices: 1-less to composition-of-1-2-and-3 (38 fixed), composition-of-1-5
+  to double-to-8 (41 fixed), doubles-to-10 to how-many-did-i-add (about 44 fixed), how-many-did-i-take-away to visualise (43 of 44;
+  the apple-banana-pear pattern tool needs a player change). Assessments: about 40 rows across unit, rung and strand PK forms.
+- Before/after: one pair per fixed row in `pk4/pairs/` (236 pairs, JPEG); the worst ones as PNG in `pk4/`; 30 of them on
+  `pk4-contact-sheet.png`. Every after picture was looked at again: none still wrong.
+- Shared code: `_pk_a.balance()` objects in the pans; `held()` (child with one object per hand); `defs/_hands.py ahand()` draws the
+  approved hands.js hands (warm-up "Count the fingers" and the PK hand helpers now use it), embedded as an image so a repeated copy
+  never turns into a brown square; `_pk_a.pos()` objects rest on / sit in the box, table, chair; `lessons._np_pics` No-writing cards
+  draw the count, the color and the size; new Fluent pictures (cat, 3 children, grandma, school, slide).
 
 ## Before/after screenshots
 - `pk4/compare-mass-ido1-{before,after}.png`: "Which is heavier?" was a bucket, a blank person and a blue blob; now a child holds a
@@ -62,5 +74,13 @@ drawings (coordinate with the tools-frame session). Send the sheet for Tim BEFOR
 | G5 | worktree-agent-a854b595383a6088e | dd2acb61 | about 60 rows (all wrong), 6 assessments, pairs | 3 re-renders; 2 rung assessments |
 Pushed (Tim, 4 Dec) as picture-fixes-k, picture-fixes-g1 ... picture-fixes-g5; not merged.
 
-## Questions for Tim
-(none yet)
+## Questions for Tim (from the PK4 work; recommendation first)
+1. Player (for the player owner): hold-up boards show no picture (`nopencil.js`, one line); tools and banners stay open after a slide
+   change; number cards printed in a picture show again above the tap tiles; the pattern maker can't show the lesson's own things
+   (banana, pear, clap/jump, shell/feather); the pattern blocks have no circle or long rectangle; the Position tool is a table only.
+   Recommend the player owner takes all six.
+2. The older `_pk_b3.scale()` balance still stands objects on the pan rim: recommend switching it to the in-pan placement.
+3. The "1 dot" No-writing card draws a bigger dot than the 2 and 3 dot cards: recommend one dot size (one line in `_np_pics`).
+4. pk-represent-9-and-10: the new Exit repeats its You Do star item: recommend keeping it (or 10 counters).
+5. PK assessment headers still say "Unit test" / "Strand test", and some cards use inner "1. 2." numbering: recommend the wording
+   session takes both.
