@@ -16,6 +16,10 @@ whole pixels) leaves it at 2.5 px.
     python3 answer_boxes.py [files...]   restyles already published pages in place (no re-render): inserts
                                          JOINED_CSS right after the FRAC_SHEET_CSS text, where a re-render puts it.
                                          With no files: every lessons/**/*.html with a digit strip. Safe to run twice.
+    python3 answer_boxes.py --pdf files...  re-prints each page's PDF (x.html -> x.pdf) from the saved HTML with the
+                                         sheet builder's own WeasyPrint set-up (render_sheet_weasy._patched), which
+                                         gives the published PDF pixel for pixel. A key whose HTML carries the teacher
+                                         notes: only its answer pages are re-printed; the notes pages are kept.
 """
 import os, re, sys, glob
 
@@ -41,6 +45,35 @@ def restyle(html):
     return html.replace('</head>', f'<style>{JOINED_CSS}</style></head>', 1)
 
 
+NOTES_AT = '<style>@media screen { .knotes'                    # render_test.append_notes_to_html adds the notes here
+
+
+def reprint(html_path, fc=None):
+    """re-print html_path's PDF beside it. Returns (old pages, new pages)."""
+    import render_sheet_weasy as RW
+    from weasyprint import HTML
+    from pypdf import PdfReader, PdfWriter
+    pdf = os.path.splitext(html_path)[0] + '.pdf'
+    h = open(html_path, encoding='utf-8').read()
+    notes = NOTES_AT in h
+    if notes: h = h[:h.index(NOTES_AT)] + h[h.rindex('</body>'):]
+    with RW._patched():
+        doc = HTML(string=h, base_url=os.path.dirname(os.path.abspath(html_path)) + '/').render(font_config=fc)
+    old = len(PdfReader(pdf).pages)
+    if not notes:
+        doc.write_pdf(pdf); return old, len(doc.pages)
+    n = len(doc.pages)
+    student = pdf.replace('-key.pdf', '.pdf')                # the key is printed on the student's page plan
+    if os.path.exists(student) and student != pdf and len(PdfReader(student).pages) != n:
+        raise RuntimeError(f'{pdf}: {n} answer pages, the student PDF has {len(PdfReader(student).pages)}')
+    tmp = pdf + '.answers.tmp'
+    doc.write_pdf(tmp)
+    w = PdfWriter(); w.append(tmp); w.append(pdf, pages=(n, old))
+    with open(pdf + '.tmp', 'wb') as f: w.write(f)
+    os.replace(pdf + '.tmp', pdf); os.remove(tmp)
+    return old, len(PdfReader(pdf).pages)
+
+
 def main(files):
     root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
     files = files or sorted(glob.glob(os.path.join(root, '**', '*.html'), recursive=True))
@@ -55,4 +88,11 @@ def main(files):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1:])
+    if sys.argv[1:2] == ['--pdf']:
+        from weasyprint.text.fonts import FontConfiguration
+        fc = FontConfiguration()
+        for f in sys.argv[2:]:
+            o, n = reprint(f, fc)
+            print(f, o, n, 'OK' if o == n else 'PAGE COUNT CHANGED', flush=True)
+    else:
+        main(sys.argv[1:])
