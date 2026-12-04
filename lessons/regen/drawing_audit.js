@@ -133,7 +133,7 @@ async function auditPage(page, type, items) {
       await page.evaluate(() => document.fonts.ready);
       const items = plan(type);
       const res = await auditPage(page, type, items);
-      if (scale === 1) await page.locator('#sheet').screenshot({ path: path.join(SHEETS, type + '.png') });
+      if (scale === 1) await page.locator('#sheet').screenshot({ path: path.join(SHEETS, type + '.jpg'), type: 'jpeg', quality: 72 });
       res.issues.forEach((x) => { x.scale = scale; });
       let row = results.find((r) => r.type === type);
       if (!row) results.push(row = { type, strand: owner[type], issues: [] });
@@ -168,7 +168,7 @@ async function auditPage(page, type, items) {
   L.push('## Contact sheets', '');
   L.push('One sheet per type, 20 cards each, key on: `' + path.relative(path.dirname(MD), SHEETS) + '/<type>.png`.', '');
   L.push('| Type | Strand | Problems | Sheet |', '|---|---|---|---|');
-  for (const r of results) L.push('| ' + r.type + ' | ' + r.strand + ' | ' + r.issues.length + ' | [' + r.type + '.png](' + path.relative(path.dirname(MD), path.join(SHEETS, r.type + '.png')) + ') |');
+  for (const r of results) L.push('| ' + r.type + ' | ' + r.strand + ' | ' + r.issues.length + ' | [' + r.type + '.jpg](' + path.relative(path.dirname(MD), path.join(SHEETS, r.type + '.jpg')) + ') |');
   fs.writeFileSync(MD, L.join('\n') + '\n');
   console.log('\n' + total + ' drawing problems in ' + types.length + ' types; ' + solverLine);
   console.log('wrote ' + path.relative(ROOT, MD));

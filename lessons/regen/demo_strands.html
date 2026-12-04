@@ -107,6 +107,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 }
 /* fraction answer (provisional; see handoff/regen-strands/STATUS.md): numerator and denominator joined boxes stacked with a bar */
 .fr{display:inline-flex;flex-direction:column;align-items:center;gap:.12em;vertical-align:middle}
+.fr .fnum{font-weight:400;line-height:1;padding:.05em 0}
 .fr .bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
 .mixed{display:inline-flex;align-items:center;gap:.25em}
 .frame .ftext{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-size:.8em;vertical-align:middle}
@@ -205,14 +206,23 @@ function frameHTML(p, key, cm, avail) {
     }).join('') + '</div>';
   }
   const holes = p.frame.split('[]').length - 1;
+  // a box written as part of a fraction in the frame ("[]/6", "3/[]") is drawn stacked: box over the number, or number over the box
+  const stackHole = (bits, i, box) => {
+    const after = /^\/(\d+)/.exec(bits[i + 1]), before = /(\d+)\/$/.exec(bits[i]);
+    if (after) { bits[i + 1] = bits[i + 1].slice(after[0].length); return '<span class="fr">' + box + '<span class="bar2"></span><span class="fnum">' + after[1] + '</span></span>'; }
+    if (before) { bits[i] = bits[i].slice(0, -before[0].length); return '<span class="fr"><span class="fnum">' + before[1] + '</span><span class="bar2"></span>' + box + '</span>'; }
+    return box;
+  };
   if (holes === 1) {
-    const [a, b] = p.frame.split('[]');
+    const bits = p.frame.split('[]');
     const room = null; // fitLines() scales the whole line after drawing
-    return '<div class="frame">' + textHTML(a) + answerHTML(p, key, cm, room) + textHTML(b) + '</div>';
+    const box = stackHole(bits, 0, answerHTML(p, key, cm, room));
+    return '<div class="frame">' + textHTML(bits[0]) + box + textHTML(bits[1]) + '</div>';
   }
   if (holes > 1 && holes === p.boxes.length) {
     const bits = p.frame.split('[]'), room = null;
-    return '<div class="frame">' + bits.map((t, i) => i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + answerHTML(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, room) + '</span>' : textHTML(t)).join('') /* the text before a box wraps with its box ("r [ ]" stays together) */ + '</div>';
+    const boxes = bits.slice(0, holes).map((t, i) => stackHole(bits, i, answerHTML(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, room)));
+    return '<div class="frame">' + bits.map((t, i) => i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + boxes[i] + '</span>' : textHTML(t)).join('') /* the text before a box wraps with its box ("r [ ]" stays together) */ + '</div>';
   }
   return '<div class="frame' + (p.frame.length > 28 ? ' words' : '') + '">' + textHTML(p.frame) + '</div>';
 }
