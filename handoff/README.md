@@ -14,12 +14,12 @@ Tim is moving this work to another Claude account. The paste-in prompt is `hando
 | `tools-frame` | Shared tool frame in `lessons/player/tk/tk.js` and `tk.css`: bottom bar, Load this problem (whole problem, answer hidden), Show steps with an auto-loop, a settings gear, Feedback always visible, and the fraction bar showing two models (½ above tenths) as the first converted tool. Then the top 5 tools by use. | WIP. It had started the new fraction bar (`tk/fractionbar.js`). Not yet: the other tools, `tools_touch_test.js`, before and after screenshots. Must merge main. **Change from Tim: Feedback stays visible, not behind the gear.** |
 | `paper-pilot` | Shared paper parts: per-digit answer boxes (sizes in DESIGN.md), option 5 lettered choices, hops variant 1b in `pv_shift`. One pilot lesson per grade, output in `lessons/_pp/`. Test: `paper_pilot_test.py`. | WIP. It edited `render_sheet2.py`, `_w07_g5.py` and the PK defs, and had started the test. Tim reviews the pilot before rollout. Add the approved hands here too. |
 | `audit-assessments` | Fixes from `handoff/mockups/audit/REPORT.md` for lesson and unit assessments. A1 to A6 (Google Form keys) are done. | WIP: G3 fractions re-rendered (items.json, html, pdf, cut-outs). It was checking question 5's print layout. |
-| `checker-fixes` | Assessment checker fixes 2, 3, 6, 7, and 52 Review and support lessons mapped to their strand unit. | Mostly done: 19 unit assessments and the Geometry strand assessment re-rendered. Its test `checker_test.py` was just added. Run the tests, then merge. |
-| `lesson-colors` | A different color for each unit on the grade page lesson list (Tim: "not all that blue"). | WIP: `index.html` and `lessonlist_test.js` edited. Run `lessonlist_test.js`, show Tim a screenshot, then merge. |
+| `checker-fixes` | Assessment checker fixes 2, 3, 6, 7, and 52 Review and support lessons mapped to their strand unit. | **MERGED to main (3613284bb).** checker_test 2078/0. |
+| `lesson-colors` | A different color for each unit on the grade page lesson list (Tim: "not all that blue"). | **MERGED to main (e7fe1a4ca).** Screenshot: `mockups/lesson-list/unit-colors-g3.png`. |
 | `picture-audit-pk4`, `-k`, `-g1` to `-g5` | By-eye picture audit reports, `handoff/picture-audit/<GRADE>.md`, from 7 cloud sessions on the old account. | Partial: every grade has its assessment findings. Most are still going through the lessons. Finish the lessons, combine the reports, show Tim about 10 per grade, then fix grade by grade. |
 
 **Next steps (in order):**
-1. Finish and merge `checker-fixes` and `lesson-colors` (show Tim the unit colors).
+1. ~~Finish and merge `checker-fixes` and `lesson-colors`.~~ Done 4 Dec.
 2. Finish `tools-frame`: Feedback always visible. Show Tim screenshots of the fraction bar and the top tools before converting the rest.
 3. Hands are **APPROVED** (Tim, 4 Dec).
    - Put `handoff/mockups/hands/hands.js` into one shared module.
