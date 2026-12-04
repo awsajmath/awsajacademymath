@@ -1,6 +1,6 @@
 # Papers that need more than one page (print view, minimum sizes)
 
-Built by `lessons/_kit/handoff/team/papers_print_audit.js --list` (paper player print fit, 4 Dec). Minimums: answer boxes 1.2 cm (facts; PK4 and K 2 cm), other boxes the grade size, clocks 3.5 cm, other drawings 15 mm or their own size, drawing labels 3.5 mm, card text 15 pt (PK4 and K 17 pt). "Over" is how much more the questions need at those minimums: trim about that much (one picture card is roughly 35 to 50 mm, one fact row about 20 mm).
+Built by `lessons/_kit/handoff/team/tests/papers_print_audit.js <port> --list` (paper player print fit, 4 Dec). Minimums: answer boxes 1.2 cm (facts; PK4 and K 2 cm), other boxes the grade size, clocks 3.5 cm, other drawings 15 mm or their own size, drawing labels 3.5 mm, card text 15 pt (PK4 and K 17 pt). "Over" is how much more the questions need at those minimums: trim about that much (one picture card is roughly 35 to 50 mm, one fact row about 20 mm).
 
 133 of 588 papers (109 homework, 24 warm-ups). One page holds about 229 mm.
 
