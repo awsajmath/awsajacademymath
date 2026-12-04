@@ -510,7 +510,7 @@ TEACHER = dict(
     going_over='Do not go over the answers with the class before the unit. The review lessons and the unit teach them.',
     next=['For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.',
           'Most of the class misses a preskill: teach its review lesson to the whole class.',
-          'Unit questions 3 of 3: may already know this unit; check with the post-assessment and consider faster pacing.'],
+          'Unit questions: they show what is still to learn; no action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment.'],
 )
 
 

@@ -14,7 +14,7 @@ Step 6 (the Week 1 weekly quiz) is a marked placeholder. The quiz screenshots we
 
 | What | Where |
 |---|---|
-| Data (one source): 23 preskills, 46 questions, 24 units and rungs, 23 review lesson specs, guidance rules | `lessons/_kit/tests/preskills_cpv.json` |
+| Data (one source): 25 preskills and readiness checks, 50 questions, 24 units and rungs, 25 review lesson specs, guidance rules | `lessons/_kit/tests/preskills_cpv.json` |
 | Builder and checker for the data | `lessons/_kit/preskills/build_preskills_cpv.py` |
 | Review lesson specs (source) | `lessons/_kit/preskills/review_lessons.py` |
 | Review lesson specs, readable | `handoff/preskills-pilot/review-lesson-specs.md` (generated) |
@@ -34,6 +34,17 @@ python3 lessons/_kit/preskills/build_review_lessons.py       # does not touch le
 python3 lessons/_kit/preskills/make_specs.py
 ```
 
+## Tim's decisions after the pilot (applied)
+1. **Readiness checks (RC1, RC2)** for PK.CC.1 and the PK rung: "Match objects" and "Same or different" (pre-math: matching, same and different, pointing). Same "For the teacher" box, labeled RC. Sample: `lessons/tests/preskills-pilot/pk-cc-1/`.
+2. **PK4 links:** new data file `lessons/_kit/strands/cpv_preskills_links.json` (`pk_unit_links`, each with a reason in `pk_unit_links_why`). The builder adds them to `requires`, and the PK4 preskills are now picked from them automatically (`how_picked`), with "needed for" computed. A new preskill "Count 1, 2 and 3" was added for PK.CC.3.
+3. **G4.NBT.5:** its 2 critical-path steps are in the same new file (`g4_nbt_5_steps`, added to the Grade 4 rung). Its preskills are picked from them. Its short pre-assessment and its full unit assessment (the post-assessment, 8 questions from its 2 lessons) are in `lessons/tests/preskills-pilot/g4-nbt-5/` (`preskills.html`, `post.html` and keys). The lesson problems keep their own numbers; at merge, `render_unit_test.py` gives the post new numbers like every unit.
+4. **New numbers** on all 22 reused strand questions (`NEW_NUMBERS` in the builder): same type and picture helper, answers worked out again.
+5. **Unit questions hand-picked** for all 17 units and 7 rungs (`CORE_PICK`): the main ideas, easy to hard, one idea each. Four 2-part questions are split to their one-idea part (PK.CC.5 Q2, K.NBT.2 Q4, G4.NBT.1 Q1, G4 rung Q1). The checker fails on a unit question that starts "1. ...".
+6. Assessment player view: a separate helper (not here). The preskills items carry id, prompt, read_aloud, answer/accept, kind, choices, picture and `render` (the picture helper call), so they map to an item format directly. `handoff/assessment-player/PAPER_ITEM_FORMAT.md` was not pushed yet; match it when it is.
+7. **Unit line,** word for word: "Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment." It is in the box and on the key's Part 2.
+
+Also: the K rung short pre is now 3 pages (K cards 2 a row); "Circle the bigger / smaller / warmer" questions are circled in place; review lessons use one answer box per number marked with its answer, so the shared joined digit strip (branch `answer-boxes-joined`, `lessons/_kit/answer_boxes.py`) styles them once that branch makes every number answer a digit strip (a shared-kit change, left to that branch).
+
 ## How the preskills were chosen
 1. **Critical path first.** Every preskill is one or more steps marked critical (power standard) or connection in `lessons/intervention/pathways.json`. The checker fails if a step is not on the critical path.
 2. **From earlier grades.** PK4 units, and a few Kindergarten units, use earlier units of the same grade; each one is flagged.
@@ -41,40 +52,40 @@ python3 lessons/_kit/preskills/make_specs.py
 4. **"Needed for" is computed, not typed.** It lists the unit's or rung's critical steps whose prerequisite chain (`requires`) reaches the preskill step. The key prints it.
 5. **Questions come from before the unit.** The checker fails if a question's source lesson is inside the unit or rung it serves. Because of this, the G1 and G2 strand questions that sit inside G1.NBT.1 or G2.NBT.1 were not used there; new questions from the earlier lesson were written instead.
 
-**Question sources (46 in all).**
-- **22 reused strand questions.** These are the Form A and Form B items, with the same picture helper and read-aloud.
-- **24 new questions.** Each one is modeled on a problem in its source lesson and drawn with that lesson's own picture helper, with new numbers.
+**Question sources (50 in all).**
+- **22 from strand questions,** with new numbers (decision 4): the same type, picture helper and read-aloud pattern.
+- **28 new questions.** Each one is modeled on a problem in its source lesson and drawn with that lesson's own picture helper, with new numbers.
 - **Every question carries:** `preskill`, `review_lesson`, `section: "preskills"`, `read_aloud`, `answer`/`accept` (letters accepted for choices), `ccss`, `source_lesson` and `how`. Choice items also name the mistake behind each wrong choice in `mistakes`.
 
 ## Preskill list per unit and rung
 Full table with the critical-path step and "needed for": `handoff/preskills-pilot/preskills-by-unit.md`.
 
-| Unit or rung | Preskills (earliest first) | Short pre: questions |
+| Unit or rung | Preskills or readiness checks (earliest first) | Short pre: questions |
 |---|---|---|
-| PK.CC.1 | none: first unit of the strand (Tim to decide) | 3 |
-| PK.CC.2 | 1. Match objects; 2. Find the group with more | 7 |
-| PK.CC.3 | 1. Find the group with more; 2. 1 more (to 5) | 7 |
-| PK.CC.4 | 1. 1 more (to 5); 2. Count to 5 | 7 |
-| PK.CC.5 | 1. 1 more (to 5); 2. Count to 5 | 7 |
-| PK.CC.6 | 1. 1 more (to 5); 2. Count to 5; 3. Count 6, 7 and 8 | 9 |
-| PK.CC.7 | 1. Count 6, 7 and 8; 2. Count to 10; 3. Compare numbers to 10 | 9 |
-| K.CC.1 | 1. 1 more (to 5); 2. Count to 10; 3. Compare numbers to 10 | 9 |
-| K.CC.2 | 1. 1 less (to 10); 2. Compare numbers to 10; 3. Count to 20 | 9 |
-| K.NBT.1 | 1. 1 less (to 10); 2. Count to 20; 3. Count past 20 | 9 |
-| K.NBT.2 | 1. Count to 20; 2. Count past 20 | 7 |
-| G1.NBT.1 | 1. Compare numbers to 20; 2. Count in 10s to 100; 3. Tens and ones | 9 |
-| G2.NBT.1 | 1. Tens and ones; 2. Split a number into tens and ones; 3. Number line to 100 | 9 |
-| G3.NBT.1 | 1. Number line to 100; 2. Hundreds, tens and ones; 3. Number line to 1,000 | 9 |
-| G4.NBT.1 | 1. Number line to 1,000; 2. Read 3-digit numbers; 3. Round to the nearest 100 | 9 |
-| G4.NBT.5 | 1. 1 less (to 10); 2. Compare numbers to 100; 3. Number line to 1,000 (by hand: no steps, no assessment yet) | 6 |
-| G5.NBT.1 | 1. Value of a digit to 1,000,000; 2. Find 10,000 more; 3. Number line to 1,000,000 | 9 |
-| Rung PK | none: bottom rung (Tim to decide) | 3 |
-| Rung K | 1. 1 more (to 5); 2. Count to 10; 3. Compare numbers to 10; 4. Count to 20 | 11 |
-| Rung G1 | same as G1.NBT.1 | 9 |
-| Rung G2 | same as G2.NBT.1 | 9 |
-| Rung G3 | same as G3.NBT.1 | 9 |
-| Rung G4 | same as G4.NBT.1 | 9 |
-| Rung G5 | same as G5.NBT.1 | 9 |
+| PK.CC.1 | RC1 Match objects; RC2 Same or different | 7 |
+| PK.CC.2 | PS1 Match objects; PS2 Find the group with more | 7 |
+| PK.CC.3 | PS1 Count 1, 2 and 3; PS2 1 more (to 5) | 7 |
+| PK.CC.4 | PS1 1 less (to 10); PS2 Count to 5 | 7 |
+| PK.CC.5 | PS1 1 more (to 5); PS2 Count to 5 | 7 |
+| PK.CC.6 | PS1 Find the group with more; PS2 1 more (to 5); PS3 Count 6, 7 and 8 | 9 |
+| PK.CC.7 | PS1 1 more (to 5); PS2 Count to 10; PS3 Compare numbers to 10 | 9 |
+| K.CC.1 | PS1 1 more (to 5); PS2 Count to 10; PS3 Compare numbers to 10 | 9 |
+| K.CC.2 | PS1 1 less (to 10); PS2 Compare numbers to 10; PS3 Count to 20 | 9 |
+| K.NBT.1 | PS1 1 less (to 10); PS2 Count to 20; PS3 Count past 20 | 9 |
+| K.NBT.2 | PS1 Count to 20; PS2 Count past 20 | 7 |
+| G1.NBT.1 | PS1 Compare numbers to 20; PS2 Count in 10s to 100; PS3 Tens and ones | 9 |
+| G2.NBT.1 | PS1 Tens and ones; PS2 Split a number into tens and ones; PS3 Number line to 100 | 9 |
+| G3.NBT.1 | PS1 Number line to 100; PS2 Hundreds, tens and ones; PS3 Number line to 1,000 | 9 |
+| G4.NBT.1 | PS1 Number line to 1,000; PS2 Read 3-digit numbers; PS3 Round to the nearest 100 | 9 |
+| G4.NBT.5 | PS1 1 less (to 10); PS2 Compare numbers to 100; PS3 Number line to 1,000 | 9 |
+| G5.NBT.1 | PS1 Value of a digit to 1,000,000; PS2 Find 10,000 more; PS3 Number line to 1,000,000 | 9 |
+| Rung PK | RC1 Match objects; RC2 Same or different | 7 |
+| Rung K | PS1 1 more (to 5); PS2 Count to 10; PS3 Compare numbers to 10; PS4 Count to 20 | 11 |
+| Rung G1 | PS1 Compare numbers to 20; PS2 Count in 10s to 100; PS3 Tens and ones | 9 |
+| Rung G2 | PS1 Tens and ones; PS2 Split a number into tens and ones; PS3 Number line to 100 | 9 |
+| Rung G3 | PS1 Number line to 100; PS2 Hundreds, tens and ones; PS3 Number line to 1,000 | 9 |
+| Rung G4 | PS1 Number line to 1,000; PS2 Read 3-digit numbers; PS3 Round to the nearest 100 | 9 |
+| Rung G5 | PS1 Value of a digit to 1,000,000; PS2 Find 10,000 more; PS3 Number line to 1,000,000 | 9 |
 
 **Short pre-assessment** (Tim, 4 Dec). It takes about 10 minutes and has 2 parts:
 - **Part 1, Preskills:** 2 questions per preskill.
@@ -177,7 +188,7 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
 | 2 Answer boxes | Short pre-assessments and keys: every number answer is one joined box (Option 2: thick border, light gray dashed dividers), one space per digit, commas on the dividers, red digits on keys, no wide box (checked: no `class="box"` left). Measured with getBoundingClientRect: G2 1.50 cm, G4 1.20 cm, K rung 2.00 cm. Review lessons: one box per digit, but the engine's separate boxes and size (see "Not done"). |
 | 3 Choices | A, B, C list at the bottom (option 5) where the choices are answers to work out. "Circle the bigger / smaller / row" questions: the numbers big, centered, on one line, circled in place, no letters. Picture rows to compare: boxed rows, no letters, kept one above the other so the one-to-one lining up shows. |
 | 3b Focus picture | The pictures are centered and fill the card width or height (the packer grows them). PS2 counters on the G4 page and some strand pictures stay smaller than the card. |
-| 4 No dead space, clipping, arrows | G2.NBT.1 and G4.NBT.1 papers are 2 full pages; the unit questions share page 2 evenly. Keys add a teacher wording page. The K rung paper is 4 pages (11 questions on K-size full-width cards) and its last page is part full. No clipping. Arrows meet their heads. Headings use Lexend. |
+| 4 No dead space, clipping, arrows | G2.NBT.1 and G4.NBT.1 papers are 2 full pages; the unit questions share page 2 evenly. Keys add a teacher wording page. The K rung paper is now 3 pages (K cards 2 a row). No clipping. Arrows meet their heads. Headings use Lexend. |
 | 5 Picture counts | Checked by eye on every sample question. Q3 (G2) now shows one picture (the part-whole model), not two. |
 | 6 Wording scan | PASS on all rendered pages and on the data (the checker now also scans `ps_rule`, `teacher`, `if_stuck`, `no_writing`). |
 | 7 Speaker icons | None. |
@@ -205,11 +216,6 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
 - **"Teen numbers"** was dropped from the library: after the choices were re-aligned to the critical path, no unit or rung used it (the checker now fails on an unused preskill).
 
 ## What Tim must decide
-1. **PK.CC.1 and the PK rung** have nothing before them. Is a pre with no Preskills section OK (3 unit questions only)?
-2. **PK4 units:** the pathway data has no prerequisite links between PK4 units, so their preskills were chosen by hand from earlier PK4 units. OK?
-3. **G4.NBT.5 Negative Numbers** has no Intervention steps and no unit assessment. Its preskills were chosen by hand. Build it, or leave it out of the pilot?
-4. **Reused strand questions** repeat the exact questions the student saw at placement (22 of 46). Should the numbers be changed?
-5. **Rungs G1 to G5** have the same preskills as their grade's unit (one Counting and Place Value unit per grade). OK?
-6. **The 3 unit questions** were picked automatically (G2.NBT.1 and G4.NBT.1 by hand). Check them, and drop any that ask 2 things (G4 Q7 has 2 blanks; several PK ones say "1. ... 2. ...").
-7. **Supports on assessment questions.** You asked for the same options as lesson problems (Additional supports, ELL, Tier 2-3, Concrete / visual, No-writing, Show steps, Show answer). The review lessons have them all except Show steps (it is on the tools-frame branch, not main). The short pre-assessment is paper and Form with no player, so its key has only the read-aloud, the No-writing way and "if stuck" per question. Should assessments get a player view with these buttons (a new feature for every assessment)?
-8. **Review lesson slides** keep the usual I Do, We Do and You Do names, with "With objects / With pictures / With numbers" in each prompt. Is that enough, or should the step names change for review lessons?
+1. The PK4 links in `cpv_preskills_links.json` (9 links, each with a reason): check them before they go into `prereq.json`.
+2. G4.NBT.5's 2 steps and their prerequisites (count back, number line to 1,000, compare numbers): OK?
+3. Review lesson answer boxes: they become joined digit strips when `answer-boxes-joined` makes every number answer a strip in `render_sheet2` (that branch's change).

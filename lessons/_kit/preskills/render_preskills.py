@@ -242,9 +242,7 @@ def build(t, L, d, key=False):
                f'{"one per key idea" if key else "Try your best. It is OK not to know yet."}</span></div>')
         dec = ''
         if key and not post:
-            L3 = d['core_rule']['lines']
-            dec = ('<div class="decide">' + ' '.join(f'<b>{k} of 3:</b> {H.escape(v)}' for k, v in L3.items() if k in ('3', '2')) +
-                   ' <b>0 or 1 of 3:</b> teach the unit; record the starting point.</div>')
+            dec = f'<div class="decide">{H.escape(d["unit_line"])}</div>'     # decision 7, word for word
         REG = {} if all(c.get('lesson') for c in core) else core_items(t['target'])
         cells = []
         for j, c in enumerate(core):
