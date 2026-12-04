@@ -106,7 +106,7 @@
    "ask": "Does all the data fit?",
    "look_for": {
     "right": "False. 9 is greater than 5.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not check that a bar of 9 goes past 5."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Must the bars be the same width?",
    "look_for": {
     "right": "True. Only the height shows the total.",
-    "mistake": "Circling False."
+    "mistake": "Circles False: thinks a bar can be wider to show more."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which bar is wrong?",
    "look_for": {
     "right": "Walk (it shows 5, the table says 3)",
-    "mistake": "Circling Car."
+    "mistake": "Circles Car: reads the Car bar against the wrong line of the scale."
    }
   },
   {

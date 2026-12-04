@@ -97,7 +97,7 @@
    "ask": "What is double 40?",
    "look_for": {
     "right": "Double 4 = 8, so double 40 = 80",
-    "mistake": "Writing 44 or 48."
+    "mistake": "Writes 44: puts two 4s side by side instead of doubling 4 tens."
    }
   },
   {

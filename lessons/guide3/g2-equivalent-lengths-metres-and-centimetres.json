@@ -34,7 +34,7 @@
    "ask": "How many cm are in 1 m?",
    "look_for": {
     "right": "A: 100 · B: 45 · C: 400",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for A: mixes up cm in a meter with mm in a cm."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many cm is 3 m?",
    "look_for": {
     "right": "300 cm",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: thinks 1 m is 10 cm, not 100 cm."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many m is 700 cm?",
    "look_for": {
     "right": "7 m",
-    "mistake": "Writing 70."
+    "mistake": "Writes 70: divides 700 by 10, not by 100."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many cm is 4 m?",
    "look_for": {
     "right": "400 cm",
-    "mistake": "Writing 40."
+    "mistake": "Writes 40: thinks 1 m is 10 cm, not 100 cm."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many cm is 1 m 50 cm?",
    "look_for": {
     "right": "150 cm",
-    "mistake": "Writing 105."
+    "mistake": "Writes 105: writes half a meter as 5 cm, not 50 cm."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "How many m is 500 cm?",
    "look_for": {
     "right": "5",
-    "mistake": "Writing 50."
+    "mistake": "Writes 50: divides 500 by 10, not by 100."
    }
   },
   {
    "n": 18,
-   "say": "300 cm is 3 m, and 80 cm is left.",
+   "say": "Find the whole meters in 380 cm, then the cm left over.",
    "ask": "What is 380 cm in m and cm?",
    "look_for": {
     "right": "3 m 80 cm",

@@ -97,7 +97,7 @@
    "ask": "What is 24 ÷ 8?",
    "look_for": {
     "right": "3 (each part is 3)",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: writes the number of parts, not the size of each part."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "How many bags are there?",
    "look_for": {
     "right": "5 bags; 5 × 8 = 40",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: writes the kg in each bag, not the number of bags."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which numbers divide by 8 exactly?",
    "look_for": {
     "right": "32 and 64",
-    "mistake": "Circling 28."
+    "mistake": "Circles 28: thinks 28 is in the 8s, but 3 × 8 = 24."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which numbers divide by 8 exactly?",
    "look_for": {
     "right": "32 and 64",
-    "mistake": "Circling 28."
+    "mistake": "Circles 28: thinks 28 is in the 8s, but 3 × 8 = 24."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "What is 8 ÷ 8?",
    "look_for": {
     "right": "1",
-    "mistake": "Writing 8 or 0."
+    "mistake": "Writes 0: thinks sharing 8 onto 8 plates leaves none on each plate."
    }
   },
   {
    "n": 19,
-   "say": "6 × 8 = 48, so 48 ÷ 8 = 6.",
+   "say": "Use the multiplication fact to help you divide.",
    "ask": "What is 48 ÷ 8?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: writes the group size, not the number of 8s."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many groups of 8 are in 56?",
    "look_for": {
     "right": "b) 7",
-    "mistake": "Circling 8."
+    "mistake": "Circles 8: picks the group size, not the number of groups."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many boxes are there?",
    "look_for": {
     "right": "9 boxes",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: writes the pencils in each box, not the number of boxes."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "5 groups of 8 make 40.",
+   "say": "Use the fact 5 × 8 = 40 to help you divide.",
    "ask": "What is 40 ÷ 8?",
    "look_for": {
     "right": "5. 5 groups of 8 make 40.",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: writes the group size, not the number of groups."
    }
   }
  ]

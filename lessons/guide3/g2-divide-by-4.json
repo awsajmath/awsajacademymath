@@ -79,7 +79,7 @@
    "ask": "What is 32 ÷ 4?",
    "look_for": {
     "right": "8",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: writes the group size, not the number of groups."
    }
   },
   {

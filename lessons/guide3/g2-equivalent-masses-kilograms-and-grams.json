@@ -70,7 +70,7 @@
    "ask": "What is 10 × 100 g?",
    "look_for": {
     "right": "1,000 g",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10: counts the weights, not the grams in each weight."
    }
   },
   {
@@ -88,25 +88,25 @@
    "ask": "What is 650 g + ___ = 1 kg?",
    "look_for": {
     "right": "350",
-    "mistake": "Writing 450."
+    "mistake": "Writes 450: counts 700, 800, 900, 1,000 as 4 hundreds, then adds 50."
    }
   },
   {
    "n": 11,
-   "say": "Half of 1,000 g is 500 g.",
+   "say": "Share 1,000 g into 2 equal parts.",
    "ask": "How many grams is half a kilogram?",
    "look_for": {
     "right": "500",
-    "mistake": "Writing 2 or 50."
+    "mistake": "Writes 50: halves 100, not 1,000."
    }
   },
   {
    "n": 12,
-   "say": "1,000 g split into 4 parts is 250 g.",
+   "say": "Share 1,000 g into 4 equal parts.",
    "ask": "How many grams is 1 quarter of a kilogram?",
    "look_for": {
     "right": "250",
-    "mistake": "Writing 400."
+    "mistake": "Writes 400: thinks 1 quarter of a kilogram means 4 hundred grams."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False; 1,000",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not see Tiny swapped the units; 1 kg = 1,000 g."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False; 1,000",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not see Tiny swapped the units; 1 kg = 1,000 g."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Do the weights make 1 kg?",
    "look_for": {
     "right": "Yes (500 + 500 = 1,000)",
-    "mistake": "Circling No."
+    "mistake": "Circles No: thinks it takes more than 2 weights to make 1 kg."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "1,000 g split into 4 parts is 250 g.",
+   "say": "Share 1,000 g into 4 equal parts.",
    "ask": "Which mass is 1 quarter of a kilogram?",
    "look_for": {
     "right": "b) 250 g",
-    "mistake": "Circling 4 g or 400 g."
+    "mistake": "Circles 400 g: thinks 1 quarter means 4 hundred grams."
    }
   },
   {
