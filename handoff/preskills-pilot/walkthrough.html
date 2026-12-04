@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preskills walkthrough</title>
+<style>
+:root { --ink: #1d232b; --muted: #5b6570; --line: #d9dee4; --bg: #fbfaf7; --card: #ffffff; --violet: #6B4FBB; --teal: #0F7C7A; --red: #B3261E; --blue: #1f5fa8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #e9edf1; --muted: #a9b3bd; --line: #3a424b; --bg: #15191d; --card: #1d2329; } }
+:root[data-theme="dark"] { --ink: #e9edf1; --muted: #a9b3bd; --line: #3a424b; --bg: #15191d; --card: #1d2329; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 28px 16px 60px; }
+h1 { font-size: 30px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 22px; }
+.who { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 26px; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 0 0 22px; }
+.step h2 { margin: 0 0 6px; font-size: 22px; display: flex; gap: 12px; align-items: center; }
+.n { flex: none; width: 34px; height: 34px; border-radius: 50%; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+.s1 .n { background: var(--violet); } .s2 .n, .s3 .n { background: var(--teal); } .s4 .n { background: var(--blue); } .s5 .n { background: #3f8a4f; } .s6 .n { background: var(--teal); }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: color-mix(in srgb, var(--teal) 10%, transparent); }
+.ok { color: #2e7d32; font-weight: 700; } .no { color: var(--red); font-weight: 700; }
+.decide { border-left: 5px solid var(--red); background: color-mix(in srgb, var(--red) 7%, transparent); padding: 10px 14px; border-radius: 6px; margin: 10px 0; }
+.why { border-left: 5px solid var(--teal); background: color-mix(in srgb, var(--teal) 7%, transparent); padding: 10px 14px; border-radius: 6px; margin: 10px 0; }
+img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; display: block; margin: 10px 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 700px) { .pair { grid-template-columns: 1fr; } }
+a { color: var(--blue); }
+.note { color: var(--muted); font-size: 14px; }
+.placeholder { border: 2px dashed var(--teal); border-radius: 10px; padding: 18px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+<main>
+<h1>Preskills walkthrough</h1>
+<p class="sub">Counting and Place Value pilot · one sample student, one Grade 2 unit · branch preskills-pilot</p>
+
+<div class="who"><b>Student:</b> SAMPLE-0001 (a sample, not a real student), Grade 2.<br>
+<b>Unit:</b> Grade 2, Unit G2.NBT.1 Place Value (W01 to W03), the first Grade 2 Counting and Place Value unit.<br>
+<span class="note">Every result on this page is an example, made up to show the steps.</span></div>
+
+<section class="step s1">
+<h2><span class="n">1</span>Strand assessment: the student places on the grade level pathway</h2>
+<p>Every student takes the Counting and Place Value strand assessment. Each grade has 3 questions. A grade is passed with 2 of 3. The scorer stops after the first grade with 0 or 1 right.</p>
+<table><tr><th>Grade</th><th>PK4</th><th>K</th><th>G1</th><th>G2</th><th>G3 to G5</th></tr>
+<tr><td>Right (example)</td><td class="ok">3 / 3</td><td class="ok">3 / 3</td><td class="ok">2 / 3</td><td class="no">1 / 3</td><td>not scored (stop rule)</td></tr></table>
+<p><b>Secure at:</b> Grade 1. <b>Start at:</b> Grade 2. That is 0 grades below Grade 2, so SAMPLE-0001 is on the <b>grade level pathway</b> for this strand.</p>
+<img src="walkthrough-1-strand-assessment.png" alt="First page of the Counting and Place Value strand assessment, Form A">
+<p class="note">The real page: <a href="../../lessons/tests/strand-counting-place-value/A.html">strand assessment, Form A</a>. Its title still says "Strand test" on main; that page is not changed on this branch (another branch owns the assessment pages).</p>
+</section>
+
+<section class="step s2">
+<h2><span class="n">2</span>The unit pre-assessment: short, about 10 minutes</h2>
+<p>Part 1 is the <b>Preskills</b>: 3 preskills, 2 questions each. Part 2 is <b>3 unit questions</b>, one per key idea of the unit. The full assessment is given only as the post-assessment.</p>
+<div class="why"><b>Why these 3 preskills?</b> They come from the Intervention <b>critical path</b>, earliest needed first:
+<ol style="margin:6px 0 0">
+<li><b>Tens and ones</b> (Kindergarten step "Groups of tens and ones", a critical step). Needed for: Represent numbers to 100, Partition numbers to 100, Hundreds.</li>
+<li><b>Split a number into tens and ones</b> (Grade 1 step "Flexibly partition numbers to 100", a connection step). Needed for: Represent numbers to 100, Partition numbers to 100, Hundreds.</li>
+<li><b>Number line to 100</b> (Grade 1 steps "10s and 1s on the number line to 100" and "10s on the number line to 100", connection steps). Needed for: Number line to 100.</li>
+</ol></div>
+<table><tr><th>Part</th><th>Questions</th><th>SAMPLE-0001 (example)</th></tr>
+<tr><td>Preskill 1: Tens and ones</td><td>1, 2</td><td class="no">0 of 2 (wrote 43 for 34 and 62 for 26: tens and ones swapped)</td></tr>
+<tr><td>Preskill 2: Split a number into tens and ones</td><td>3, 4</td><td class="ok">2 of 2</td></tr>
+<tr><td>Preskill 3: Number line to 100</td><td>5, 6</td><td class="ok">2 of 2</td></tr>
+<tr><td>Part 2: unit questions</td><td>7, 8, 9</td><td>1 of 3</td></tr></table>
+<img src="walkthrough-2-short-pre-assessment.png" alt="The short pre-assessment: Preskills questions 1 to 6, then 3 unit questions">
+<p class="note">The real page: <a href="../../lessons/tests/preskills-pilot/g2-nbt-1/preskills.html">short pre-assessment, G2.NBT.1</a>. Part 2 shows the 3 chosen questions from the current unit pre-assessment (<a href="../../lessons/tests/g2-place-value/standard-pre.html">standard pre-assessment</a>, questions 4, 3 and 6), renumbered 7 to 9.</p>
+</section>
+
+<section class="step s3">
+<h2><span class="n">3</span>The key and the teacher's decision</h2>
+<p>The key gives guidance for each preskill. <b>The teacher decides.</b></p>
+<table><tr><th>Right on a preskill</th><th>Key says</th></tr>
+<tr><td>2 of 2</td><td>No review needed.</td></tr>
+<tr><td>1 of 2 (1 wrong)</td><td>Weak. Best to do the review lesson. (A strong suggestion, not required.)</td></tr>
+<tr><td>0 of 2 (2 wrong)</td><td>Do the review lesson before the unit.</td></tr>
+<tr><td>Most of the class misses it</td><td>Teach the review lesson to the whole class.</td></tr></table>
+<div class="decide"><b>SAMPLE-0001:</b> Tens and ones, 2 wrong: <b>do the review lesson "Tens and ones" before the unit.</b> Split a number and Number line to 100: no review needed.<br>
+<b>Unit questions:</b> 1 of 3: teach the unit; record it as the starting point for growth. (3 of 3 would say: may already know this unit; check with the post-assessment and consider faster pacing.)</div>
+<div class="pair"><img src="walkthrough-3-key-preskills.png" alt="Key, Preskills part, with the review lesson guidance"><img src="walkthrough-3-key-unit-questions.png" alt="Key, unit questions part, with the 3 of 3 line"></div>
+<p class="note">The real key: <a href="../../lessons/tests/preskills-pilot/g2-nbt-1/preskills-key.html">short pre-assessment key, G2.NBT.1</a>.</p>
+</section>
+
+<section class="step s4">
+<h2><span class="n">4</span>The review lesson: Tens and ones</h2>
+<p>Before W01, the instructional assistant teaches the review lesson to SAMPLE-0001 and anyone else who needs it, in a small group, with the Group view. 20 minutes, one skill: <b>objects first, then pictures, then numbers</b>. Every objects problem says what to use when there are no objects ("No objects? Use the picture.").</p>
+<div class="pair"><img src="walkthrough-4-review-lesson-objects.png" alt="I Do slide: with objects, build 34"><img src="walkthrough-4-review-lesson-pictures.png" alt="We Do slide: with pictures"></div>
+<div class="pair"><img src="walkthrough-4-review-lesson-numbers.png" alt="You Do slide: with numbers"><img src="walkthrough-4-review-lesson-group-view.png" alt="Group view for the instructional assistant"></div>
+<p class="note">The real lesson: <a href="../../lessons/review-cpv-tens-and-ones/">Review lesson: Tens and ones</a> · <a href="../../lessons/review-cpv-tens-and-ones/group.html">Group view</a>.</p>
+</section>
+
+<section class="step s5">
+<h2><span class="n">5</span>The unit on the Grade 2 page</h2>
+<p>Then SAMPLE-0001 starts the unit with the class: Grade 2, Number and Operations in Base Ten, <b>Unit: Place Value</b>, W01 to W03. The grade page shows the strand assessment before the unit and the unit pre-assessment on its first day.</p>
+<img src="walkthrough-5-grade-page.png" alt="Grade 2 page: Unit Place Value, strand assessment and unit pre-assessment">
+<p class="note">The real page: <a href="../../index.html">home page</a>, then Grade 2, then D1 Number and Operations in Base Ten. Later step (not built in the pilot): list the review lessons with the unit as "Before the unit: review lessons", in the unit's color.</p>
+</section>
+
+<section class="step s6">
+<h2><span class="n">6</span>Week 1 weekly quiz (assessment + review)</h2>
+<div class="placeholder" id="weekly-quiz-placeholder"><b>PLACEHOLDER for step 6.</b> The weekly quiz screenshots (walkthrough-week1-quiz.png and walkthrough-week1-key.png) were not on branch weekly-quiz-pilot when this page was made. The main session will add them here.</div>
+</section>
+</main>
+</body>
+</html>
