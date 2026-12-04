@@ -329,3 +329,11 @@ nofrac(L)
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 subtracts within 1,000 (3.NBT.A.2)."
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('youdo', 2)], 46, 170)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

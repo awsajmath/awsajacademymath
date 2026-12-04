@@ -421,10 +421,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1202,10 +1201,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1871,10 +1869,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",

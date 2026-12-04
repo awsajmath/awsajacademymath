@@ -70,8 +70,8 @@ L = dict(
              a="6 eighths"),
         dict(wide=True, prompt="Find the difference between the 2 bars.", svg=side(DIFF(8, 7, 3, w=380), EQ((7, 8), MINUS, (3, 8), "=", (None, 8))), work="",
              a="4 eighths"),
-        dict(wide=True, prompt="Start at the blue dot. Count back 5 sixths.",
-             svg=side(NL(6, 0, 2, start=7, hops=[(5, ORANGE, None)], back=True, marks={7: (7, 6)}, w=560), EQ((7, 6), MINUS, (5, 6), "=", (None, 6))), work="",
+        dict(wide=True, prompt="Start at 7 sixths, the blue dot. Count back 5 sixths.",
+             svg=side(NL(6, 0, 2, start=7, hops=[(5, ORANGE, None)], back=True, w=560), EQ((7, 6), MINUS, (5, 6), "=", (None, 6))), work="",
              a="2 sixths"),
     ],
     wedo=[

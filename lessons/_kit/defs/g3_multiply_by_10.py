@@ -6,6 +6,9 @@ CCSS test items added (NBT test Q9 to Q12, 3.NBT.A.3): a multiple of 10 × a 1-d
 row ("8 × 2 = 16, so 80 × 2 = 16 tens"), and word problems (7 books × 40 pages; 30 m 6 times).
 Never "add a zero" (Guide D and lessons/README.md): the digits move 1 place to the left and 0 holds the ones place."""
 from defs._yb20 import BOX, choices, finish, sheet_guide, warm_guide, _gd, big, fr, pvx, vcol, strip, tens_rods, track
+from defs._pic_size import paper as _paper
+_pvx = pvx
+pvx = lambda *a, **k: _paper(_pvx(*a, **k), 46, 150)   # picture fixes G3 (pattern 7): counters big enough to count on paper
 from defs._w07_g3 import clock
 from lessons import money_svg
 
@@ -341,3 +344,7 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 4, "each": 50, "total": "?", "answer": 200}, {"k": "column", "op": "x", "a": "50", "b": "4", "mode": "steps"}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

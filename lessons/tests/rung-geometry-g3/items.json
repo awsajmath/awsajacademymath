@@ -148,14 +148,17 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "This polygon has 8 straight sides. Write the name.",
        "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "octagon",
+       "answer": "octagon; equal",
        "accept": [
-        "octagon"
+        "octagon; equal",
+        "octagon, equal"
        ],
        "paper_answer": "octagon; equal",
        "answer_full": "octagon; equal",
@@ -163,6 +166,8 @@
        "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-1.png",
        "source_lesson": {
@@ -182,6 +187,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
        "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
        "form": "as on paper",
@@ -197,6 +204,8 @@
        "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-2.png",
        "source_lesson": {
@@ -216,6 +225,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Circle all the triangles.",
        "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -233,6 +244,8 @@
        "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-3.png",
        "source_lesson": {
@@ -252,6 +265,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Name the triangle.",
        "form_prompt": "Name the triangle. It is ___",
        "form": "as on paper",
@@ -267,6 +282,8 @@
        "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-4.png",
        "source_lesson": {
@@ -286,6 +303,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Circle all the rectangles, rhombuses and squares.",
        "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -301,6 +320,8 @@
        "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-5.png",
        "source_lesson": {
@@ -320,8 +341,10 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -332,9 +355,11 @@
        "paper_answer": "square",
        "answer_full": "square",
        "points": 1,
-       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-6.png",
        "source_lesson": {
@@ -363,6 +388,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
        "form_prompt": "Count the sides. Write the name. It is a ___ .",
        "form": "as on paper",
@@ -378,6 +405,8 @@
        "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-1.png",
        "source_lesson": {
@@ -397,6 +426,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Is this shape a polygon? Circle.",
        "form_prompt": "Is this shape a polygon? Circle.",
        "form": "as on paper",
@@ -413,6 +444,8 @@
        "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-2.png",
        "source_lesson": {
@@ -432,24 +465,26 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Circle all the isosceles triangles.",
        "form_prompt": "Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A; C",
+       "answer": "A and C",
        "accept": [
-        "A; C",
-        "A, C",
-        "C; A",
-        "C, A"
+        "A and C",
+        "a and c"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C (D has 3 equal sides: equilateral)",
+       "answer_full": "A and C (B and D have no equal sides)",
        "points": 1,
        "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-3.png",
        "source_lesson": {
@@ -469,6 +504,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
        "form_prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
        "form": "as on paper",
@@ -490,6 +527,8 @@
        "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-4.png",
        "source_lesson": {
@@ -509,6 +548,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Circle the name of the shape.",
        "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -524,6 +565,8 @@
        "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-5.png",
        "source_lesson": {
@@ -543,6 +586,8 @@
        "ccss": [
         "3.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
        "prompt": "Count the right angles.",
        "form_prompt": "Count the right angles. ___ right angles",
        "form": "as on paper",
@@ -558,6 +603,8 @@
        "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-6.png",
        "source_lesson": {

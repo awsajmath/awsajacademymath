@@ -42,7 +42,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">270 is between 200 and {SBOX}</p>', a="300", slide="270 is between 200 and ___"),
         dict(q=f'What is the <b>tens</b> digit in 384?<p class="big">{SBOX}</p>', a="8", slide="What is the tens digit in 384?"),
-        dict(q=f'A multiple of 100 ends in…{choices(["0", "00"])}', a="00", slide="A multiple of 100 ends in 0 or 00?"),
+        dict(q=f'A multiple of 100 ends in…{choices(["50", "00"])}', a="00", slide="A multiple of 100 ends in 50 or 00?"),
     ],
     intro=dict(
         vocab=[("multiple of 100", "ends in 00"), ("between", "the two either side"), ("closer", "fewer jumps away")],

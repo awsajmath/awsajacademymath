@@ -189,6 +189,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Write a multiplication for the strawberries.",
        "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -197,8 +199,7 @@
        "answer": "6; 1; 6",
        "accept": [
         "6; 1; 6",
-        "6, 1, 6",
-        "1; 6; 6"
+        "6, 1, 6"
        ],
        "paper_answer": "6 × 1 = 6",
        "answer_full": "6 × 1 = 6",
@@ -230,6 +231,8 @@
         "3.OA.B.5",
         "3.OA.B.6"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5 · 3.OA.B.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -269,6 +272,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -307,6 +312,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -343,6 +350,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Complete the factor rainbow for 20.",
        "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -379,6 +388,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Use the array. Complete.",
        "form_prompt": "Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -417,6 +428,8 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
        "prompt": "A menu has 3 breads and 7 fillings. How many sandwiches?",
        "form_prompt": "A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -425,8 +438,7 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21",
-        "7; 3; 21"
+        "3, 7, 21"
        ],
        "paper_answer": "3 × 7 = 21",
        "answer_full": "3 × 7 = 21",
@@ -459,15 +471,16 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Work out 18 × 4. Partition 18 into 10 and 8.",
        "form_prompt": "Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "40; 32; 40; 32; 72",
+       "answer": "40 + 32 = 72",
        "accept": [
-        "40; 32; 40; 32; 72",
-        "40, 32, 40, 32, 72"
+        "40 + 32 = 72"
        ],
        "paper_answer": "40 + 32 = 72",
        "answer_full": "40 + 32 = 72",
@@ -505,6 +518,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Write a multiplication for the strawberries.",
        "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -513,8 +528,7 @@
        "answer": "7; 1; 7",
        "accept": [
         "7; 1; 7",
-        "7, 1, 7",
-        "1; 7; 7"
+        "7, 1, 7"
        ],
        "paper_answer": "7 × 1 = 7",
        "answer_full": "7 × 1 = 7",
@@ -546,6 +560,8 @@
         "3.OA.B.5",
         "3.OA.B.6"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5 · 3.OA.B.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -585,6 +601,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -623,6 +641,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -659,6 +679,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing numbers.",
        "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -696,6 +718,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Split 12 into 2 × 6. Complete.",
        "form_prompt": "Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -734,6 +758,8 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
        "prompt": "A menu has 5 breads and 6 fillings. How many sandwiches?",
        "form_prompt": "A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -742,8 +768,7 @@
        "answer": "5; 6; 30",
        "accept": [
         "5; 6; 30",
-        "5, 6, 30",
-        "6; 5; 30"
+        "5, 6, 30"
        ],
        "paper_answer": "5 × 6 = 30",
        "answer_full": "5 × 6 = 30",
@@ -776,15 +801,17 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Work out 7 × 9. Use 7 × 10.",
        "form_prompt": "Work out 7 × 9. Use 7 × 10. 7 × 10 = (a) ___ (b) ___ − 7 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "70; 70; 63",
+       "answer": "70; 7; 63",
        "accept": [
-        "70; 70; 63",
-        "70, 70, 63"
+        "70; 7; 63",
+        "70, 7, 63"
        ],
        "paper_answer": "70 − 7 = 63",
        "answer_full": "70 − 7 = 63",
@@ -951,6 +978,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Write a multiplication for the strawberries.",
        "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -959,8 +988,7 @@
        "answer": "6; 1; 6",
        "accept": [
         "6; 1; 6",
-        "6, 1, 6",
-        "1; 6; 6"
+        "6, 1, 6"
        ],
        "paper_answer": "6 × 1 = 6",
        "answer_full": "6 × 1 = 6",
@@ -991,6 +1019,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1029,6 +1059,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -1065,15 +1097,17 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
        "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; 20; 14",
+       "answer": "2; 0. 20; 14",
        "accept": [
-        "20; 20; 14",
-        "20, 20, 14"
+        "2; 0. 20; 14",
+        "2, 0. 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -1102,6 +1136,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Complete the factor rainbow for 20.",
        "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1138,6 +1174,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Use the array. Complete.",
        "form_prompt": "Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1176,6 +1214,8 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
        "prompt": "A menu has 3 breads and 7 fillings. How many sandwiches?",
        "form_prompt": "A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1184,8 +1224,7 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21",
-        "7; 3; 21"
+        "3, 7, 21"
        ],
        "paper_answer": "3 × 7 = 21",
        "answer_full": "3 × 7 = 21",
@@ -1227,6 +1266,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Write a multiplication for the strawberries.",
        "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1235,8 +1276,7 @@
        "answer": "7; 1; 7",
        "accept": [
         "7; 1; 7",
-        "7, 1, 7",
-        "1; 7; 7"
+        "7, 1, 7"
        ],
        "paper_answer": "7 × 1 = 7",
        "answer_full": "7 × 1 = 7",
@@ -1267,6 +1307,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1305,6 +1347,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -1341,15 +1385,17 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
        "form_prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "28; 28; 7",
+       "answer": "2; 8. 28; 7",
        "accept": [
-        "28; 28; 7",
-        "28, 28, 7"
+        "2; 8. 28; 7",
+        "2, 8. 28, 7"
        ],
        "paper_answer": "7 teams",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
@@ -1378,6 +1424,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing numbers.",
        "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1415,6 +1463,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Split 12 into 2 × 6. Complete.",
        "form_prompt": "Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1453,6 +1503,8 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
        "prompt": "A menu has 5 breads and 6 fillings. How many sandwiches?",
        "form_prompt": "A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1461,8 +1513,7 @@
        "answer": "5; 6; 30",
        "accept": [
         "5; 6; 30",
-        "5, 6, 30",
-        "6; 5; 30"
+        "5, 6, 30"
        ],
        "paper_answer": "5 × 6 = 30",
        "answer_full": "5 × 6 = 30",
@@ -1640,6 +1691,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1678,6 +1731,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Split 7 rows of 4. Find 7 × 4.",
        "form_prompt": "Split 7 rows of 4. Find 7 × 4. 7 × 4 = (5 × 4) + (2 × 4) = ___",
        "form": "as on paper",
@@ -1714,6 +1769,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -1750,6 +1807,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -1786,15 +1845,17 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
        "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; 20; 14",
+       "answer": "2; 0. 20; 14",
        "accept": [
-        "20; 20; 14",
-        "20, 20, 14"
+        "2; 0. 20; 14",
+        "2, 0. 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -1823,15 +1884,17 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
        "form_prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "28; 28; 7",
+       "answer": "2; 8. 28; 7",
        "accept": [
-        "28; 28; 7",
-        "28, 28, 7"
+        "2; 8. 28; 7",
+        "2, 8. 28, 7"
        ],
        "paper_answer": "7 teams",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
@@ -1860,6 +1923,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Complete the factor rainbow for 20.",
        "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1896,6 +1961,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing numbers.",
        "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1942,6 +2009,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1980,6 +2049,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
        "prompt": "Find both products.",
        "form_prompt": "Find both products. 2 × 5 = (a) ___ 5 × 2 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2017,6 +2088,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "Find the rule. Write the missing output.",
        "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
@@ -2053,6 +2126,8 @@
        "ccss": [
         "3.OA.D.9"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.9",
        "prompt": "The rule is add 5. Write the missing outputs.",
        "form_prompt": "The rule is add 5. Write the missing outputs.",
        "form": "as on paper",
@@ -2060,8 +2135,7 @@
        "choices": [],
        "answer": "11, 13",
        "accept": [
-        "11, 13",
-        "11; 13"
+        "11, 13"
        ],
        "paper_answer": "11, 13",
        "answer_full": "11, 13",
@@ -2090,6 +2164,8 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
        "form_prompt": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
        "form": "as on paper",
@@ -2126,15 +2202,17 @@
        "ccss": [
         "3.OA.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
        "prompt": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.",
        "form_prompt": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. 3 × 8 = (a) ___ 40 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24; 24; 16",
+       "answer": "24.; 24; 16",
        "accept": [
-        "24; 24; 16",
-        "24, 24, 16"
+        "24.; 24; 16",
+        "24., 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -2163,6 +2241,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Find all the factor pairs of 15.",
        "form_prompt": "Find all the factor pairs of 15.",
        "form": "as on paper",
@@ -2199,6 +2279,8 @@
        "ccss": [
         "3.OA.A.4"
        ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
        "prompt": "Write the factor pair.",
        "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
        "form": "rephrased",

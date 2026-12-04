@@ -41,3 +41,57 @@ def enlarge(L, which, mm=60, maxw=170):
             if isinstance(v, str) and '<svg' in v:
                 p[key] = paper(v, mm, maxw)
                 break
+
+
+def _is_clock(svg):
+    """an analog clock face: a circle and the numbers 12, 3, 6 and 9 as text."""
+    if '<circle' not in svg:
+        return False
+    nums = set(re.findall(r'<text\b[^>]*>\s*(\d{1,2})\s*</text>', svg))
+    return {'12', '3', '6', '9'} <= nums
+
+
+def _outer_svgs(s):
+    """(start, end) of each top-level <svg>...</svg> in s."""
+    out, i = [], 0
+    while True:
+        j = s.find('<svg', i)
+        if j < 0:
+            return out
+        depth, k = 0, j
+        while True:
+            a, b = s.find('<svg', k), s.find('</svg>', k)
+            if b < 0:
+                return out
+            if 0 <= a < b:
+                depth += 1; k = a + 4
+            else:
+                depth -= 1; k = b + 6
+                if depth == 0:
+                    break
+        out.append((j, k)); i = k
+
+
+def clocks_on_paper(L, mm=38, maxw=170):
+    """Tim, 4 Dec: every analog clock is at least 3.5 cm across on paper. Gives each clock picture in a lesson's problems
+    (warm-up, check, I Do, We Do, You Do, exit) a minimum printed height of mm. A picture holding a clock and more
+    (2 clocks side by side, a clock and a time line) gets it too, so its clocks stay large."""
+    parts = []
+    for key in ('warm4', 'prereq', 'ido', 'wedo', 'youdo', 'exit'):
+        parts += [p for p in (L.get(key) or []) if isinstance(p, dict)]
+    for w in L.get('warm') or []:
+        if isinstance(w, dict):
+            parts += [v for v in (w.get('low'), w.get('high')) if isinstance(v, dict)]
+    n = 0
+    for p in parts:
+        for key in ('svg', 'q', 'work'):
+            v = p.get(key)
+            if not isinstance(v, str) or '<svg' not in v:
+                continue
+            for a, b in reversed(_outer_svgs(v)):
+                piece = v[a:b]
+                if _is_clock(piece):
+                    v = v[:a] + paper(piece, mm, maxw) + v[b:]
+                    n += 1
+            p[key] = v
+    return n

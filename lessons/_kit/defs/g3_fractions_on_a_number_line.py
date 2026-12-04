@@ -354,3 +354,7 @@ set_support_tools(L, {
               ([PF(4), PF(5)], {"k": "fractionlines", "dens": [4, 5]})],
     "exit": [(PF(7), NLB(7)), (PF(5), NLB(5))],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

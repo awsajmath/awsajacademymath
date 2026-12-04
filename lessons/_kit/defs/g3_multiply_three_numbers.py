@@ -21,7 +21,7 @@ L = dict(
         W(f'Add the fractions.{big(f"2/7 + 3/7 = {BOX}")}', "5/7", "2/7 + 3/7 = ___", "Fractions", "last week"),
         W(f'Write the total.{vis(money_svg([1], [25, 10], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 35 dh",
           "A QR 1 note, a 25 dh coin and a 10 dh coin. Total = QR ___ and ___ dh", "Money", "last month"),
-        W(f'Write the time.{vis(svg.clock(4, 35, r=70))}{fr(f"{BOX} : {BOX}")}', "4:35", "What time is it? (4:35)", "Time", "last term"),
+        W(f'Write the time.{vis(svg.clock(4, 35, r=70))}{fr(f"{BOX} : {BOX}")}', "4:35", "What time is it?", "Time", "last term"),
     ],
     prereq=[
         dict(q=f'{big(f"5 × 6 = {BOX}")}{big(f"6 × 5 = {BOX}")}', a="30 and 30", slide="5 × 6 = ___ and 6 × 5 = ___"),
@@ -41,7 +41,7 @@ L = dict(
              notes="SAY: 'One array is 3 rows of 2: 3 × 2 = 6.' Touch each array: 'There are 4 arrays. 4 groups of 6.' Write 6 × 4 = 24. "
                    "SAY: 'So 3 × 2 × 4 = 24. Multiply two numbers first, then the third.'"),
         dict(prompt="Use the cards 2, 5 and 3. Does the order change the product?", svg=cards([2, 5, 3]),
-             work=fr(f"2 × 5 × 3 = 10 × 3 = {BOX}") + fr(f"3 × 5 × 2 = 15 × 2 = {BOX}"), a="30 and 30. The order does not change the product.",
+             work=fr(f"2 × 5 = 10, then 10 × 3 = {BOX}") + fr(f"3 × 5 = 15, then 15 × 2 = {BOX}"), a="30 and 30. The order does not change the product.",
              notes="Write 2 × 5 × 3. 'First 2 × 5 = 10. Then 10 × 3 = 30.' Swap the cards: 3 × 5 × 2. '3 × 5 = 15. 15 × 2 = 30.' "
                    "ASK: 'Same product?' (Yes.) SAY: 'The factors are the same, so the product is the same.'"),
         dict(prompt="Find the easiest pair first. Work out 2 × 9 × 5.",
@@ -66,10 +66,10 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the multiplications for the arrays.", svg=arr_groups(2, 2, 5, label=True),
              work=fr(f"2 × 5 = {BOX}") + fr(f"{BOX} × 2 = {BOX}"), a="2 × 5 = 10. 10 × 2 = 20."),
-        dict(stars=1, prompt="", work=big("2 × 3 × 6 ="), calc=True, a="36 (2 × 3 = 6, 6 × 6 = 36)"),
+        dict(stars=1, prompt="Work out.", work=big("2 × 3 × 6 ="), calc=True, a="36 (2 × 3 = 6, 6 × 6 = 36)"),
         dict(stars=1, prompt="Complete. Work out 2 × 5 × 7.",
              work=fr(f"2 × 5 = {BOX}") + fr(f"{BOX} × 7 = {BOX}"), a="2 × 5 = 10. 10 × 7 = 70."),
-        dict(stars=2, prompt="", work=big("3 × 6 × 10 ="), calc=True, a="180 (3 × 6 = 18, 18 × 10 = 180)"),
+        dict(stars=2, prompt="Work out.", work=big("3 × 6 × 10 ="), calc=True, a="180 (3 × 6 = 18, 18 × 10 = 180)"),
         dict(stars=2, prompt="True or false? 7 × 8 = 7 × 4 × 2", svg=eq(["7 × 8", "=", "7 × 4 × 2"], fs=34),
              work=choices(["True", "False"]) + fr(f"4 × 2 = {BOX}"), a="True. 4 × 2 = 8."),
         dict(stars=2, prompt="Use the cards 3, 5 and 6. Write 2 different multiplications.", svg=svg.stack(cards([3, 5, 6]), E3(None), E3(None), gap=16), work="",
@@ -371,3 +371,7 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 4, "each": 14, "total": 56}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

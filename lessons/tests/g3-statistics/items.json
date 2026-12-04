@@ -116,6 +116,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "1 circle = 2 children. How many children?",
        "form_prompt": "1 circle = 2 children. How many children? ___ children",
        "form": "as on paper",
@@ -152,6 +154,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
@@ -189,6 +193,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more hours of sun on Wednesday than on Friday?",
        "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
        "form": "as on paper",
@@ -225,6 +231,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many hours of sun on Monday and Tuesday in all?",
        "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
        "form": "as on paper",
@@ -270,6 +278,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose apples?",
        "form_prompt": "How many children chose apples? ___ children",
        "form": "as on paper",
@@ -306,6 +316,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children walk to school?",
        "form_prompt": "How many children walk to school? ___ children",
        "form": "as on paper",
@@ -342,6 +354,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose banana?",
        "form_prompt": "How many children chose banana? ___ children",
        "form": "as on paper",
@@ -378,6 +392,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more children chose banana than apple?",
        "form_prompt": "How many more children chose banana than apple? ___ more children",
        "form": "as on paper",
@@ -504,6 +520,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "1 circle = 2 children. How many children?",
        "form_prompt": "1 circle = 2 children. How many children? ___ children",
        "form": "as on paper",
@@ -540,6 +558,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
@@ -577,6 +597,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more hours of sun on Wednesday than on Friday?",
        "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
        "form": "as on paper",
@@ -613,6 +635,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many hours of sun on Monday and Tuesday in all?",
        "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
        "form": "as on paper",
@@ -658,6 +682,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose apples?",
        "form_prompt": "How many children chose apples? ___ children",
        "form": "as on paper",
@@ -694,6 +720,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children walk to school?",
        "form_prompt": "How many children walk to school? ___ children",
        "form": "as on paper",
@@ -730,6 +758,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose banana?",
        "form_prompt": "How many children chose banana? ___ children",
        "form": "as on paper",
@@ -766,6 +796,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more children chose banana than apple?",
        "form_prompt": "How many more children chose banana than apple? ___ more children",
        "form": "as on paper",
@@ -871,6 +903,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "1 circle = 2 children. How many children?",
        "form_prompt": "1 circle = 2 children. How many children? ___ children",
        "form": "as on paper",
@@ -907,6 +941,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
@@ -944,6 +980,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose apples?",
        "form_prompt": "How many children chose apples? ___ children",
        "form": "as on paper",
@@ -989,6 +1027,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children walk to school?",
        "form_prompt": "How many children walk to school? ___ children",
        "form": "as on paper",
@@ -1025,8 +1065,10 @@
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "What does 1 circle stand for? Circle.",
-       "form_prompt": "What does 1 circle stand for? Circle.",
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Red has 30 cars. What does 1 circle stand for? Circle.",
+       "form_prompt": "Red has 30 cars. What does 1 circle stand for? Circle.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1043,8 +1085,8 @@
        "paper_answer": "c) 10 cars",
        "answer_full": "c) 10 cars",
        "points": 1,
-       "help": "Say: \"What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Red has 30 cars. What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Red has 30 cars. What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "a) 1 car b) 5 cars c) 10 cars",
        "scoring": "auto",
@@ -1056,7 +1098,7 @@
         "url": "/lessons/g3-interpret-charts/",
         "week": "W27",
         "problem": "You Do 3",
-        "helper": "picgraph"
+        "helper": "replace"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1067,6 +1109,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many books did Sara read?",
        "form_prompt": "How many books did Sara read? ___ books",
        "form": "as on paper",

@@ -131,6 +131,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. 5 weeks = ___ days",
        "form": "as on paper",
@@ -167,6 +169,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 4 minutes to seconds.",
        "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
        "form": "as on paper",
@@ -203,6 +207,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -242,6 +248,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 8:10 a.m. on the 24-hour clock.",
        "form_prompt": "Write 8:10 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -280,6 +288,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 15:00 as a 12-hour time.",
        "form_prompt": "Write 15:00 as a 12-hour time. ___ p.m.",
        "form": "as on paper",
@@ -325,6 +335,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the days.",
        "form_prompt": "Write the days.",
        "form": "as on paper",
@@ -362,6 +374,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Circle the longer time.",
        "form_prompt": "Circle the longer time.",
        "form": "as on paper",
@@ -401,6 +415,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -440,6 +456,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 7:10 a.m. on the 24-hour clock.",
        "form_prompt": "Write 7:10 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -478,6 +496,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 07:20 as a 12-hour time.",
        "form_prompt": "Write 07:20 as a 12-hour time. ___ a.m.",
        "form": "as on paper",
@@ -622,6 +642,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. 5 weeks = ___ days",
        "form": "as on paper",
@@ -658,6 +680,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the days.",
        "form_prompt": "Write the days.",
        "form": "as on paper",
@@ -695,6 +719,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 4 minutes to seconds.",
        "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
        "form": "as on paper",
@@ -731,6 +757,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Circle the longer time.",
        "form_prompt": "Circle the longer time.",
        "form": "as on paper",
@@ -770,6 +798,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -809,6 +839,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -847,6 +879,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 8:10 a.m. on the 24-hour clock.",
        "form_prompt": "Write 8:10 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -885,6 +919,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 7:30 a.m. on the 24-hour clock.",
        "form_prompt": "Write 7:30 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -932,6 +968,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -969,6 +1007,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete the table.",
        "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1005,6 +1045,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 2 minutes to seconds.",
        "form_prompt": "Convert 2 minutes to seconds. 2 minutes = ___ seconds",
        "form": "as on paper",
@@ -1041,6 +1083,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 3 days to hours.",
        "form_prompt": "Convert 3 days to hours. 3 days = ___ hours",
        "form": "as on paper",
@@ -1077,6 +1121,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1116,6 +1162,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -1154,6 +1202,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 7:10 a.m. on the 24-hour clock.",
        "form_prompt": "Write 7:10 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -1192,6 +1242,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write 8:30 a.m. on the 24-hour clock.",
        "form_prompt": "Write 8:30 a.m. on the 24-hour clock.",
        "form": "as on paper",
@@ -1329,6 +1381,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. 5 weeks = ___ days",
        "form": "as on paper",
@@ -1365,6 +1419,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the days.",
        "form_prompt": "Write the days.",
        "form": "as on paper",
@@ -1402,6 +1458,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 4 minutes to seconds.",
        "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
        "form": "as on paper",
@@ -1438,6 +1496,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Circle the longer time.",
        "form_prompt": "Circle the longer time.",
        "form": "as on paper",
@@ -1477,6 +1537,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1516,6 +1578,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -1563,6 +1627,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1600,6 +1666,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Complete the table.",
        "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1636,6 +1704,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 2 minutes to seconds.",
        "form_prompt": "Convert 2 minutes to seconds. 2 minutes = ___ seconds",
        "form": "as on paper",
@@ -1672,6 +1742,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Convert 3 days to hours.",
        "form_prompt": "Convert 3 days to hours. 3 days = ___ hours",
        "form": "as on paper",
@@ -1708,6 +1780,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1747,6 +1821,8 @@
        "ccss": [
         "3.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",

@@ -156,7 +156,7 @@ def PVD(dh):
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication", "fluency"),
     Wm(wq("What fraction is shaded?", cbar(8, [3], w=240, h=46), "{B}"), "3/8", "3 of 8 equal parts are shaded. What fraction is shaded?", "Fractions", "last week"),
-    Wm(wq("A square has sides of 6&nbsp;cm. Find the perimeter.", None, "{B} cm"), "24 cm", "A square has sides of 6&nbsp;cm. Find the perimeter.",
+    Wm(wq("A square has sides of 6&nbsp;cm. Find the perimeter.", None, "{B} cm"), "24 cm", "A square has sides of 6 cm. Find the perimeter.",
        "Perimeter", "last month"),
     Wm(big("Round 4,362 to the nearest 100. {B}"), "4,400", "Round 4,362 to the nearest 100.", "Place value", "last term"),
 ]

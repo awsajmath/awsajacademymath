@@ -77,7 +77,7 @@ L = dict(
         dict(stars=1, prompt="Write the decimal for each part.", svg=dgrid(45, s=120),
              work=frame(f'Shaded: {BOX} &nbsp; Not shaded: {BOX}'), a="0.45 and 0.55"),
         dict(stars=1, prompt="Complete.", work=frame(f'75 + {BOX} = 100') + frame(f'0.75 + {BOX} = 1'), a="25 · 0.25"),
-        dict(stars=1, prompt="Complete.", work=frame(f'40/100 + {BOX}/100 = 1'), a="60/100"),
+        dict(stars=1, prompt="Complete.", work=frame(f'40/100 + {BOX}/100 = 1'), a="60"),
         dict(stars=2, prompt="Complete.", work=frame(f'{BOX} + 0.19 = 1') + frame(f'{BOX} + 0.01 = 1'), a="0.81 · 0.99"),
         dict(stars=2, wide=True, prompt="Each bead is 1 hundredth. Complete.", svg=beads(52, r=7, unit="bead"),
              work=frame(f'{BOX} + {BOX} = 1'), a="0.52 + 0.48 = 1"),
@@ -89,7 +89,7 @@ L = dict(
              work=frame(f'0.25 + 0.25 + {BOX} = 1'), a="0.5 (or 0.50)"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frame(f'0.34 + {BOX} = 1 &nbsp;&nbsp; {BOX}/100 + {BOX}/100 = 1'),
+        dict(wide=True, prompt="Complete.", work=frame(f'0.34 + {BOX} = 1') + frame(f'{BOX}/100 + {BOX}/100 = 1'),
              a="0.66 · 34/100 + 66/100 = 1"),
         dict(wide=True, prompt="Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?", calc=False,
              work=choices(["Yes", "No"]) + frame(f'0.8 + {BOX} = 1'), a="No. 0.8 = 80 hundredths. 0.8 + 0.2 = 1."),
@@ -414,3 +414,7 @@ set_support_tools(L, {
         ({"k": "decimalgrid", "shaded": 80, "grid": 100}, {"k": "numberline", "from": 0.8, "to": 0.9, "decimals": 2, "labels": "ends", "marks": [{"at": 0.8, "show": "?", "answer": "0.80"}]}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

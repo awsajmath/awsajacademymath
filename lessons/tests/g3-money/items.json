@@ -178,9 +178,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "=",
+       "answer": "55",
        "accept": [
-        "="
+        "55"
        ],
        "paper_answer": "=",
        "answer_full": "= (both QR 10 and 55 dh)",

@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Count the sides. Write the name.", svg=pshape("octagon", 70, ticks=True), work=frs("{B} sides", "It is an {B}."), a="8 sides. octagon."),
         dict(prompt="Tiny says: “All the sides are equal, so it is regular.” Circle True or False.", svg=pshape("cross", 80, ticks=True), work=TF,
              a="False. The sides are equal but the angles are not (some point in, some point out)."),
-        dict(prompt="Circle all the regular polygons.", svg=shape_grid(["square", "rectangle", "triangle", "rhombus", "hexagon", "pent_irr"], per=6, s=70, cw=190, ticks=False),
+        dict(prompt="Circle all the regular polygons.", svg=shape_grid(["square", "rectangle", [(0.8, 0), (1.6, 1.386), (0, 1.386)], "rhombus", "hexagon", "pent_irr"], per=6, s=70, cw=190, ticks=False),
              wide=True, work="", a="A, C and E (square, equal triangle, regular hexagon)"),
         dict(prompt="A regular hexagon has sides of 4 cm. Find the perimeter.", svg=pshape("hexagon", 119, ticks=True, labels=[4] + [None] * 5, fs=46),
              work=True, a="6 × 4 = 24 cm"),
