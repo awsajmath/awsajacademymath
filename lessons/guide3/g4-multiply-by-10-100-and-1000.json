@@ -1,0 +1,203 @@
+{
+ "slug": "g4-multiply-by-10-100-and-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply by 10, 100 and 1,000: every digit moves 1, 2 or 3 places to the left.",
+    "mistake": "Moves the digits only 2 places for × 1,000: says 38 × 1,000 = 3,800."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4,562 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 48 · 2: 4,506 · 3: 5,000 · 4: QR 17",
+    "mistake": "Writes 4,000: rounds down when the hundreds digit is 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 4,562 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 48 · 2: 4,506 · 3: 5,000 · 4: QR 17",
+    "mistake": "Writes 4,000: rounds down when the hundreds digit is 5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 3,470?",
+   "look_for": {
+    "right": "A: 60 · B: 10 · C: 400 (4 hundreds)",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 4 in 3,470?",
+   "look_for": {
+    "right": "A: 60 · B: 10 · C: 400 (4 hundreds)",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What happens when we multiply by 100?",
+   "look_for": {
+    "right": "Every digit moves 2 places to the left.",
+    "mistake": "Moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Times 100 is 2 places to the left.",
+   "ask": "What is 34 × 100?",
+   "look_for": {
+    "right": "3,400",
+    "mistake": "Writes 340: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Times 10 is 1 place to the left.",
+   "ask": "What is 37 × 10?",
+   "look_for": {
+    "right": "370",
+    "mistake": "Writes 3,700: moves the digits 2 places."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Every digit moves 1 place to the left.",
+   "ask": "What is 145 × 10?",
+   "look_for": {
+    "right": "1,450",
+    "mistake": "Writes 14,500: moves the digits 2 places."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Times 1,000 is 3 places to the left.",
+   "ask": "What is 6 × 1,000?",
+   "look_for": {
+    "right": "6,000",
+    "mistake": "Writes 600: moves the digit only 2 places."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Times 1,000 is 3 places, not 2.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
+    "mistake": "Agrees with Tiny: moves the digits only 2 places."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The digits moved 2 places to the left.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "100: the digits moved 2 places",
+    "mistake": "Writes 10: counts only 1 place."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
+    "mistake": "Moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
+    "mistake": "Moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 45 × 100?",
+   "look_for": {
+    "right": "1: 4,500 · 2: 8,000: the 8 moves 3 places left, from the ones to the thousands; 0s fill the hundreds, tens and ones",
+    "mistake": "Writes 450: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Times 1,000 is 3 places, not 2.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
+    "mistake": "Agrees with Tiny: moves the digits only 2 places."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The digits moved 2 places to the left.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "100: the digits moved 2 places",
+    "mistake": "Writes 10: counts only 1 place."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the zeros in 10, 100 and 1,000.",
+   "ask": "What are 7 × 10, 7 × 100 and 7 × 1,000?",
+   "look_for": {
+    "right": "70, 700 and 7,000",
+    "mistake": "Writes 7,000 for 7 × 100."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Times 100 is 2 places.",
+   "ask": "What is 62 × 100?",
+   "look_for": {
+    "right": "6,200",
+    "mistake": "Writes 620: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work it out first.",
+   "ask": "Is 58 × 100 equal to 5,800?",
+   "look_for": {
+    "right": "True: every digit moves 2 places to the left",
+    "mistake": "Says False: thinks times 100 adds only one 0."
+   }
+  },
+  {
+   "n": 21,
+   "say": "More than one is right.",
+   "ask": "Which ones equal 6,500?",
+   "look_for": {
+    "right": "65 × 100 and 650 × 10",
+    "mistake": "Circles 65 × 1,000: counts 2 places, not 3."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Times as tall means multiply.",
+   "ask": "How tall is the tree?",
+   "look_for": {
+    "right": "1,500 cm (15 × 100)",
+    "mistake": "Writes 115: adds 100."
+   }
+  }
+ ]
+}

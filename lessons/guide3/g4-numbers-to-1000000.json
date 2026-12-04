@@ -1,0 +1,212 @@
+{
+ "slug": "g4-numbers-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to read and show numbers to 1,000,000 and say the value of each digit.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to read and show numbers to 1,000,000 and say the value of each digit.",
+    "mistake": "Leaves out the 0 placeholder: writes 43,210 for 403,210."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the area of a 4 by 3 rectangle?",
+   "look_for": {
+    "right": "1: 8 · 2: 60 · 3: 12 · 4: 6",
+    "mistake": "Writes 14: adds the sides."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the area of a 4 by 3 rectangle?",
+   "look_for": {
+    "right": "1: 8 · 2: 60 · 3: 12 · 4: 6",
+    "mistake": "Writes 14: adds the sides."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What place comes after ten thousands?",
+   "look_for": {
+    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
+    "mistake": "Says millions: skips a place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What place comes after ten thousands?",
+   "look_for": {
+    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
+    "mistake": "Says millions: skips a place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we read a 6-digit number?",
+   "look_for": {
+    "right": "Read the thousands group, say thousand, then read the ones group.",
+    "mistake": "Reads the digits one by one."
+   }
+  },
+  {
+   "n": 7,
+   "say": "An empty place still needs a 0.",
+   "ask": "What number is shown?",
+   "look_for": {
+    "right": "406,320",
+    "mistake": "Writes 46,320: leaves out the 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We add to the ten thousands only.",
+   "ask": "What is the number now?",
+   "look_for": {
+    "right": "436,320",
+    "mistake": "Writes 409,320: adds to the wrong place."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The comma goes between the 2 groups.",
+   "ask": "What number is shown?",
+   "look_for": {
+    "right": "325,140",
+    "mistake": "Writes 32,5140: puts the comma in the wrong place."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The ten thousands place is empty, so write 0.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False: 403,210. The ten thousands place is empty, so write 0.",
+    "mistake": "Circles True: leaves out the 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the 7 and say its place.",
+   "ask": "What is the value of the 7 in each number?",
+   "look_for": {
+    "right": "70,000; 7,000; 70",
+    "mistake": "Writes 7 every time."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count 4 places from the right.",
+   "ask": "Which number has an 8 in the thousands?",
+   "look_for": {
+    "right": "328,704",
+    "mistake": "Circles 834,492: that 8 is in the hundred thousands."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The 2 is in the ten thousands.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "20,000",
+    "mistake": "Writes 2,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the value of the 4 in 245,812?",
+   "look_for": {
+    "right": "1: 40,000 · 2: 300,042",
+    "mistake": "Writes 4,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the place first.",
+   "ask": "What is the value of the 4 in 124,306?",
+   "look_for": {
+    "right": "c) 4,000",
+    "mistake": "Circles d) 40,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 18,
+   "say": "6 boxes, 6 digits.",
+   "ask": "What goes in each box?",
+   "look_for": {
+    "right": "6 9 0 0 1 8",
+    "mistake": "Leaves the empty places blank."
+   }
+  },
+  {
+   "n": 19,
+   "say": "There may be more than 1.",
+   "ask": "Which numbers have a 5 in the hundred thousands?",
+   "look_for": {
+    "right": "512,064 and 500,300",
+    "mistake": "Circles 50,300: it has only 5 digits."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look at the biggest place.",
+   "ask": "Which sign goes between 99,999 and 100,000?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: thinks more 9s is bigger."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Only 1 place changes.",
+   "ask": "What is the number now?",
+   "look_for": {
+    "right": "504,521",
+    "mistake": "Writes 304,721: adds to the wrong place."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Compare values, not digits.",
+   "ask": "Is the 8 worth more than the 7?",
+   "look_for": {
+    "right": "False. The 8 is worth 8,000. The 7 is worth 70,000.",
+    "mistake": "Says True because 8 is more than 7."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use a place word.",
+   "ask": "Why is every 6-digit number greater than 99,999?",
+   "look_for": {
+    "right": "hundred thousand. 100,000 is 1 more than 99,999, so a number with hundred thousands is greater.",
+    "mistake": "Says more digits is bigger, with no place word."
+   }
+  }
+ ]
+}
