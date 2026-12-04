@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Ron and Eva use different common multiples.",
-   "ask": "Is 26/24 equal to 13/12?",
+   "ask": "Are their answers equal?",
    "look_for": {
-    "right": "13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12 . Yes, equal. 12 is the smallest common multiple.",
-    "mistake": "Thinking 26/24 is bigger because the numbers are bigger."
+    "right": "Yes. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12.",
+    "mistake": "Thinking a different denominator gives a different answer."
    }
   },
   {

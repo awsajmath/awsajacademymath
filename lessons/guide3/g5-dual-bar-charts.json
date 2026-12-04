@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Each line is worth 2.",
-   "ask": "Where does the bar for 7 end?",
+   "ask": "Where does the bar for 9 end?",
    "look_for": {
     "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
-    "mistake": "Drawing the bar for 7 at the 7th line."
+    "mistake": "Drawing the bar for 9 at the 9th line."
    }
   }
  ]

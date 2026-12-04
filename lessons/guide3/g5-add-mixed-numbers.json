@@ -148,9 +148,9 @@
   {
    "n": 17,
    "say": "Change both parts to tenths.",
-   "ask": "What is 6/10 + 5/10?",
+   "ask": "What is 4 3/5 + 1 1/2?",
    "look_for": {
-    "right": "11/10, so the answer is 6 1/10.",
+    "right": "6 1/10",
     "mistake": "Writing 5 11/10 and stopping."
    }
   },

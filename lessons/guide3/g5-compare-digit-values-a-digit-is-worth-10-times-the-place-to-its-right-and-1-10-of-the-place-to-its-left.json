@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Find the value of each 7.",
-   "ask": "What is A compared to B?",
+   "ask": "How many times as much is 7,000 as 700?",
    "look_for": {
     "right": "7,000 · 700 · 10 (7,000 is 10 times 700)",
-    "mistake": "Saying 7,000 is 7 times 700."
+    "mistake": "Saying 7,000 is 100 times 700."
    }
   },
   {

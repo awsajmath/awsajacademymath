@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "1 is a factor of every number.",
+   "say": "1 times any number is that number.",
    "ask": "Is 1 a common factor of every pair?",
    "look_for": {
     "right": "Yes. 1 is a factor of every number (1 × n = n).",
-    "mistake": "Saying no."
+    "mistake": "Saying no, 1 does not count."
    }
   },
   {

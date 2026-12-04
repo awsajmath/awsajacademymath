@@ -151,7 +151,7 @@
    "ask": "Is the first sentence true?",
    "look_for": {
     "right": "False (see A and B) · True",
-    "mistake": "Saying true because the numbers are the same."
+    "mistake": "Saying true for both sentences."
    }
   },
   {

@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "The angles add to 180°.",
+   "say": "The angles in a triangle add to 180°.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
-    "mistake": "Saying true."
+    "mistake": "Agreeing that 100° and 90° can fit."
    }
   },
   {

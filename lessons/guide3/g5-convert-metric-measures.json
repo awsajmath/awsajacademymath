@@ -139,19 +139,19 @@
   {
    "n": 16,
    "say": "Change to the same unit first.",
-   "ask": "Is 101 cm more than 1 m?",
+   "ask": "Is 15 cm more or less than 1.5 m?",
    "look_for": {
     "right": "15 cm < 150 cm. 5,100 mL = 5,100 mL. 101 cm > 100 cm.",
-    "mistake": "Writing < because 1 m sounds bigger."
+    "mistake": "Writing > because 15 > 1.5."
    }
   },
   {
    "n": 17,
-   "say": "Meters to kilometers is small to big, so divide.",
+   "say": "Meters to kilometers is small to big.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km).",
-    "mistake": "Agreeing to multiply."
+    "mistake": "Agreeing to multiply by 1,000."
    }
   },
   {

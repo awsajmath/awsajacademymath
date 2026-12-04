@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Multiply both by 100.",
-   "ask": "How many coins make QR 3?",
+   "ask": "What is 300 ÷ 25?",
    "look_for": {
     "right": "12 coins",
-    "mistake": "Writing 0.75 coins."
+    "mistake": "Writing 0.75 by multiplying."
    }
   },
   {

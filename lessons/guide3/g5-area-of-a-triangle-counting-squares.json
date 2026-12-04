@@ -205,7 +205,7 @@
    "ask": "Is Eva right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
-    "mistake": "Saying no because the squares are not all whole."
+    "mistake": "Saying no because she did not count exactly."
    }
   }
  ]

@@ -133,7 +133,7 @@
    "ask": "What is 1/4 ÷ 2?",
    "look_for": {
     "right": "1/8",
-    "mistake": "Writing 1/2."
+    "mistake": "Writing 2/4 or 1/2."
    }
   },
   {

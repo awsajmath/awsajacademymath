@@ -147,8 +147,8 @@
   },
   {
    "n": 17,
-   "say": "22 ÷ 4 is 5 with 2 left over.",
-   "ask": "What is 2/4 simplified?",
+   "say": "22 ÷ 4 is 5 with 2 left.",
+   "ask": "How many dates does each child get?",
    "look_for": {
     "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
     "mistake": "Writing 5 r 2 and stopping."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "The numerator is divided by the denominator.",
-   "ask": "What is 3/5 as a division?",
+   "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Agreeing with 5 ÷ 3."
    }
   },
   {
