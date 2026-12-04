@@ -1,0 +1,171 @@
+diff -ru a/lessons/_kit/defs/g1_count_on_to_120.py b/lessons/_kit/defs/g1_count_on_to_120.py
+--- a/lessons/_kit/defs/g1_count_on_to_120.py	2026-11-24 17:54:39.455958130 +0000
++++ b/lessons/_kit/defs/g1_count_on_to_120.py	2026-11-24 17:54:39.738681105 +0000
+@@ -110,7 +110,7 @@
+         steps=["Touch 97, 98, 99.", "Say the number after 99.", "Write 100."],
+         tools=[{"k": "numbertrack", "from": 97, "to": 100, "hide": [100], "marker": 97}, {"k": "hundred", "end": 100, "window": [91, 100], "hide": [100]}],
+         point="Count on to 100.", say="“97, 98, 99 ...”", ell="Stretch “one hun-dred”.", tier2="Point on a hundred square.",
+-        watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practise 50 to 100 first."),
++        watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practice 50 to 100 first."),
+     _gd(intro="We find the number after 59.",
+         steps=["Find 59.", "Count on 1: a new ten.", "Say: “After 59 comes 60.”"],
+         tools=[{"k": "numbertrack", "from": 57, "to": 60, "hide": [60], "marker": 57}, {"k": "hundred", "end": 100, "window": [51, 60], "hide": [60]}],
+diff -ru a/lessons/_kit/defs/g3_understand_improper_fractions.py b/lessons/_kit/defs/g3_understand_improper_fractions.py
+--- a/lessons/_kit/defs/g3_understand_improper_fractions.py	2026-11-24 17:54:39.487184808 +0000
++++ b/lessons/_kit/defs/g3_understand_improper_fractions.py	2026-11-24 17:54:39.810329652 +0000
+@@ -110,7 +110,7 @@
+ <h4>If stuck</h4><p>Thirds only. Forced choice: “improper or not?” before “how do you know?”</p>""",
+     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
+ <h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
+-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognises improper, including n/n.</li></ul>
++    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognizes improper, including n/n.</li></ul>
+ <h4>Show call</h4><p>“1 &lt; ___ &lt; 2: which of 4/3, 7/3, 5/3 fit?” (4/3 and 5/3.) “How do you know?”</p>""",
+     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+ <h4>Sentence stems</h4><p>“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” “It is improper because the top is the same as or greater than the bottom.”</p><h4>Support</h4><p>Fraction strips and a 0 to 3 number line.</p>""",
+@@ -252,7 +252,7 @@
+     _gd(intro="We find the improper fractions.",
+         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Circle each improper fraction."],
+         tools=[{"k": "fractionbar", "den": 5, "shaded": 5, "bars": 1, "label": "5/5"}, {"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2, "label": "7/4"}],
+-        point="Recognise improper, including n/n.", ell="Frame: “It is improper because ___.”",
++        point="Recognize improper, including n/n.", ell="Frame: “It is improper because ___.”",
+         tier2="Forced choice per card.", watch="Missing 5/5. Response: “Same as counts.”",
+         reveals="Knows the full rule: same as or greater than."),
+ ]): p["guide"] = g
+diff -ru a/lessons/_kit/defs/g5_solve_multi_step_problems.py b/lessons/_kit/defs/g5_solve_multi_step_problems.py
+--- a/lessons/_kit/defs/g5_solve_multi_step_problems.py	2026-11-24 17:54:39.504070532 +0000
++++ b/lessons/_kit/defs/g5_solve_multi_step_problems.py	2026-11-24 17:54:39.858734446 +0000
+@@ -154,13 +154,13 @@
+         point="Match the words to the operation: “each box holds” → ×.", say="“4 boxes, 6 in each. Add, take away, times or share?”", ell="Act it out with 4 cups and counters.",
+         tier2="Forced choice: “+ or ×?” Then build 4 cups of 6.",
+         watch="Choosing + (6 + 4). Say: “Is it 6 and 4 more, or 4 groups of 6?”"),
+-    _gd(intro="We change metres to centimeters.",
++    _gd(intro="We change meters to centimeters.",
+         steps=["Say: 1 m = 100 cm.", "4 m is 4 × 100 cm.", "Write 400 cm."],
+         tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?", "unit": "cm", "answer": 400}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": [0, 100]}],
+         point="Convert units before combining: 1 m = 100 cm.", say="“4 m is how many cm?”",
+-        ell="Pre-teach “m” = metre and “cm” = centimetre. Frame: “1 metre is 100 centimetres.”",
++        ell="Pre-teach “m” = meter and “cm” = centimeter. Frame: “1 meter is 100 centimeters.”",
+         tier2="Count in 100s on fingers: 100, 200, 300, 400.",
+-        watch="Writing 40. Say: “How many cm in 1 metre? So in 4?”", stuck="Show a metre stick: 100 cm. 4 of them."),
++        watch="Writing 40. Say: “How many cm in 1 meter? So in 4?”", stuck="Show a meter stick: 100 cm. 4 of them."),
+ ]): p["guide"] = g
+ L["learn_guide"] = _gd(point="Solve a multi-step problem one step at a time, using each answer in the next step.",
+                        ell="Pre-teach 3 words only: step, altogether, left / spare. Underline the facts and the question before explaining.",
+@@ -171,7 +171,7 @@
+         steps=["Read it twice. Underline the facts and the question.", "Step 1: boxes of apples: 300 ÷ 25 = 12.", "Step 2: boxes of oranges: 600 ÷ 24 = 25.", "Step 3: altogether: 12 + 25 = 37 boxes."],
+         tools=[{"k": "barmodel", "mode": "group", "total": 300, "each": 25, "groups": "?", "unit": "kg", "answer": 12, "label": "Step 1: apples"}, {"k": "barmodel", "mode": "group", "total": 600, "each": 24, "groups": "?", "unit": "kg", "answer": 25, "label": "Step 2: oranges"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 25], "unit": "boxes", "answer": 37, "label": "Step 3: altogether"}],
+         point="Two ÷ steps, then +: boxes of apples, boxes of oranges, then altogether.", say="“What can we work out first?”", student="“First I can work out the boxes of apples: 300 ÷ 25 = 12.”",
+-        ell="Underline each fact in a different colour: apples, oranges, the question.", tier2="Use 25 × 4 = 100 to get 300 ÷ 25 = 12.", watch="Adding 300 + 600 first and dividing by 49. Say: “Apple boxes and orange boxes are different sizes. Work them out one at a time.”"),
++        ell="Underline each fact in a different color: apples, oranges, the question.", tier2="Use 25 × 4 = 100 to get 300 ÷ 25 = 12.", watch="Adding 300 + 600 first and dividing by 49. Say: “Apple boxes and orange boxes are different sizes. Work them out one at a time.”"),
+     _gd(intro="A school books coaches and minibuses. How many seats are spare?",
+         steps=["Step 1: coach seats: 55 × 6 = 330.", "Step 2: minibus seats: 17 × 8 = 136.", "Step 3: all seats: 330 + 136 = 466.", "Step 4: spare seats: 466 − 431 = 35.", "Check the question: spare seats. 35."],
+         tools=[{"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "unit": "seats", "answer": 330, "label": "Step 1: coach seats"}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 17, "total": "?", "unit": "seats", "answer": 136, "label": "Step 2: minibus seats"}, {"k": "barmodel", "mode": "partwhole", "whole": 466, "parts": [431, "?"], "unit": "seats", "answer": 35, "label": "Step 4: spare seats"}],
+@@ -186,7 +186,7 @@
+         tools=[{"k": "grid", "cols": 8, "rows": 5, "label": "1 tile: 5 cm wide, 40 cm²"}, {"k": "barmodel", "mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm"}],
+         point="Find a hidden fact first (one tile is 40 ÷ 5 = 8 cm long), and make the units match (4 m = 400 cm).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the number of tiles.”",
+         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
+-        tier2="Point to the ? cm on the tile picture. Metre stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Make the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
++        tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Make the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
+     _gd(intro="Ron and Mo save every week. How much altogether in 13 weeks?",
+         steps=["Step 1: altogether each week: 3 + 4 = $7.", "Step 2: 13 weeks: 7 × 13 = $91.", "Check the question: how much altogether? $91."],
+         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "$", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "unit": "$", "answer": 91, "label": "Step 2: 13 weeks"}],
+diff -ru a/lessons/_kit/lessons.py b/lessons/_kit/lessons.py
+--- a/lessons/_kit/lessons.py	2026-11-24 17:54:39.524067245 +0000
++++ b/lessons/_kit/lessons.py	2026-11-24 17:54:46.492282176 +0000
+@@ -51,7 +51,8 @@
+ G1 = dict(
+     id="G1_Recognise_tens_and_ones", warm_h=26, check_h=44, tools=["rod", "cube", "tenframe", "counters", "hundred"],
+     grade="Grade 1",
+-    title="Recognise tens and ones",
++    title="Recognize tens and ones",
++    slug="g1-recognise-tens-and-ones",  # keep live URL after US spelling title change
+     ican="I can count tens and ones and write the number.",
+     ccss="1.NBT.B.2",
+     wrm="WRM Year 2 · Autumn Block 1 · Step 3",
+@@ -248,9 +249,9 @@
+ # Written from each step's Guide D teaching guide (Curriculum Hub). Plain HTML: <h4>, <ul>, <p>, <div class="dnm">.
+ G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+ G1["guide"] = {
+-    "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labelled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
+-<div class="dnm"><b>Do not miss:</b> a box, pack or rod labelled “10” is worth 10. Do not count it as one.</div>
+-<h4>Key model</h4><p>Base-10 rods and cubes; boxes or packs labelled 10 with loose ones.</p>
++    "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labeled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
++<div class="dnm"><b>Do not miss:</b> a box, pack or rod labeled “10” is worth 10. Do not count it as one.</div>
++<h4>Key model</h4><p>Base-10 rods and cubes; boxes or packs labeled 10 with loose ones.</p>
+ <h4>Avoid</h4><p>Place value counters and the T | O chart. They come in Step 4.</p>""",
+     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, length, shapes.</p>""",
+     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is one ten: “How many? How do you know it is ten?”</li><li>Count in tens: “Count the tens with me.” Touch each rod.</li><li>Match a rod to 10 and a cube to 1: “Point to a ten. Point to a one.”</li></ul>
+@@ -260,11 +261,11 @@
+ <h4>Routine</h4><p>See it, touch it, say it, write it: group the tens, then count the ones. Rehearse: choral, partner, then on your own.</p>""",
+     "I Do": """<h4>Teaching points</h4><ul><li>Count tens first (10, 20, 30…), then count on the ones.</li><li>4 rods and 7 cubes: “4 tens 7 ones = 47.”</li><li>Write the tens digit first, then the ones digit: 47, not 74.</li></ul>
+ <h4>Watch for</h4><ul><li>Writing the digits reversed (74 for 47): “Tens digit first. How many tens? Write that.”</li><li>Saying 20 for two tens: “How many tens? Just 2.”</li></ul>""",
+-    "We Do": """<h4>Boxes and packs labelled 10</h4><p>“The box says 10. Ten in here, we do not open it.” Count 10, 20, 30, then the loose ones.</p>
++    "We Do": """<h4>Boxes and packs labeled 10</h4><p>“The box says 10. Ten in here, we do not open it.” Count 10, 20, 30, then the loose ones.</p>
+ <h4>Watch for</h4><ul><li><b>Counts each box as 1:</b> “The label says 10. That is ten inside. Count in tens.”</li><li><b>Counts every object one by one:</b> “Each box is a ten. 10, 20, 30… then the ones.”</li></ul>
+-<h4>If stuck</h4><p>Open a real box labelled 10 once to prove it holds ten, close it, then count in tens. Cover the ones and count the tens first.</p>""",
++<h4>If stuck</h4><p>Open a real box labeled 10 once to prove it holds ten, close it, then count in tens. Cover the ones and count the tens first.</p>""",
+     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods and cubes on the tables.</p>
+-<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels, the Tiny question and Jo's candles (★★★) until unitising is secure.</p>""",
++<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels, the Tiny question and Jo's candles (★★★) until unitizing is secure.</p>""",
+     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 packs of 10 and 5 loose ones: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: wrong, it is 86. Shows: value, not object count.</li></ul>
+ <h4>Show call</h4><p>5 boxes of 10 and 3 loose ones: “How many? Did you count in tens or in ones?” (53)</p>""",
+     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+@@ -289,7 +290,7 @@
+ <h4>Watch for</h4><ul><li><b>Uneven steps in a track:</b> find the step size first, then count on in equal jumps.</li><li><b>Circles 13 or 23 because they have a 3:</b> “Is it in the 3 times table? 3 × what?”</li></ul>
+ <h4>If stuck</h4><p>Use a smaller table (2s or 5s) first. Forced choice: “Is 20 in the 5 times table, yes or no?” before “How do you know?”</p>""",
+     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and hundred square on the tables.</p>
+-<h4>Skip if overloaded</h4><p>Protect: list and recognise multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
++<h4>Skip if overloaded</h4><p>Protect: list and recognize multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
+ <h4>Avoid</h4><p>Do not accept “it ends in 5” as a test for multiples of 5 without checking: 20 and 110 are multiples of 5 with no digit 5.</p>""",
+     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First five multiples of 6: 6, 12, 18, 24, 30. Shows: skip counts and lists.</li><li>Is 57 a multiple of 6? No: multiples of 6 are even, 57 is odd. Shows: tests with a reason.</li></ul>
+ <h4>Show call</h4><p>7, 17, 37, 77: “Which are multiples of 7? How do you know?” (7 and 77: a 7 in the number is not a test.)</p>""",
+@@ -346,9 +347,9 @@
+     _gd(point="Find the tens (rods) before the ones (cubes).", say="“Where can you see a ten?” Students point to a rod.", student="“There are 4 tens and 8 ones. The number is 48.”",
+         ell="Students point and say “ten” for each rod and “one” for each cube.",
+         tier2="Students lay real rods and cubes on top of the picture.", watch="Saying 40 for four tens in the sentence: “How many tens? Just 4.”"),
+-    _gd(point="Unitise: a box labelled 10 is worth 10. We do not open it.", say="“The box says 10. Ten pencils inside. We count 10, 20, 30, then 31… 36.”", ell="Teach “represent”: “The box represents ten, it stands for ten.”",
++    _gd(point="Unitize: a box labeled 10 is worth 10. We do not open it.", say="“The box says 10. Ten pencils inside. We count 10, 20, 30, then 31… 36.”", ell="Teach “represent”: “The box represents ten, it stands for ten.”",
+         tier2="Replace each box with a rod on the table, then count rods and cubes.",
+-        watch="Counting each box as 1 (the big error in this lesson). Response: “The label says 10. That is ten inside.”", stuck="Open a real box labelled 10 once to prove it holds ten, close it, then count in tens."),
++        watch="Counting each box as 1 (the big error in this lesson). Response: “The label says 10. That is ten inside.”", stuck="Open a real box labeled 10 once to prove it holds ten, close it, then count in tens."),
+     _gd(point="Count in tens, not in ones.", say="“Do we count each candle? Or count in tens?” Cold call one student for the stem.",
+         ell="Frame: “There are ___ boxes of ten and ___ more candles.” Partners rehearse, then one student says it.",
+         tier2="Forced choice first: “Is it 5 or 52?” then “How do you know?”", watch="Losing count of the boxes: touch each box as you say the ten."),
+diff -ru a/lessons/_kit/render_html.py b/lessons/_kit/render_html.py
+--- a/lessons/_kit/render_html.py	2026-11-24 17:54:39.544127655 +0000
++++ b/lessons/_kit/render_html.py	2026-11-24 17:54:39.921653070 +0000
+@@ -1,5 +1,5 @@
+ """Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
+-Same slides as the pptx, plus built-in writing, highlighting and maths tools."""
++Same slides as the pptx, plus built-in writing, highlighting and math tools."""
+ import os, re, sys, json, base64, html as H
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ from lessons import LESSONS, FRESH
+@@ -133,7 +133,7 @@
+     S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
+                    "Check every student's first ★ problem within 2 minutes."))
+     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
+-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a coloured pen."))
++    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a colored pen."))
+     ex = ""
+     for i, p in enumerate(L["exit"]):
+         v = visual(p, "evis") if p.get("img") else ""
+diff -ru a/lessons/_kit/render_slides.py b/lessons/_kit/render_slides.py
+--- a/lessons/_kit/render_slides.py	2026-11-24 17:54:39.564100870 +0000
++++ b/lessons/_kit/render_slides.py	2026-11-24 17:54:39.928999399 +0000
+@@ -147,13 +147,13 @@
+         badge(s, S, 0.5, y + 0.05, i + 1)
+         text(s, 1.15, y, 6.2, gap, "★" * p["stars"] + "  " + plain(p["prompt"]), 18, False, anchor=MSO_ANCHOR.MIDDLE)
+         text(s, 7.4, y, 5.5, gap, p["a"], 22, True, ANS, anchor=MSO_ANCHOR.MIDDLE)
+-    notes(s, "Students mark their own You Do work with a coloured pen. Circle any they got wrong and fix them.")
++    notes(s, "Students mark their own You Do work with a colored pen. Circle any they got wrong and fix them.")
+ 
+ FRAME = {"G1_Recognise_tens_and_ones": "There are ___ tens and ___ ones.\nThe number is ___.",
+          "G4_Multiples": "___ is a multiple of ___ because ___ × ___ = ___."}
+ 
+ def problem_slide(prs, S, L, label, n, p, stars=0):
+-    """Problem centred on the slide with open space all around for the teacher to write."""
++    """Problem centered on the slide with open space all around for the teacher to write."""
+     s = prs.slides.add_slide(prs.slide_layouts[6])
+     header(s, S, label, L["title"])
+     st = ("★" * stars + "  ") if stars else ""

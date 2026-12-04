@@ -358,7 +358,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the longer rod.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top rod (the yellow rod)', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'yellow rod', 'len': 5, 'color': 'yellow'}, {'name': 'other rod', 'len': 3, 'color': 'green'}], 'unit': 'cubes'}),
-        dict(mode='point', prompt='Point to the 2 rods that are the same length.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top rod and the bottom rod (both purple)', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'top rod', 'len': 4, 'color': 'purple'}, {'name': 'middle rod', 'len': 3, 'color': 'green'}, {'name': 'bottom rod', 'len': 4, 'color': 'purple'}], 'unit': 'cubes'}),
+        dict(mode='point', prompt='Point to the 2 rods that are the same length.', choices=['top', 'middle', 'bottom'], answer='top', answers=['top', 'bottom'], at=['top', 'bottom'], correct_when='Points to the top rod and the bottom rod (both purple)', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'top rod', 'len': 4, 'color': 'purple'}, {'name': 'middle rod', 'len': 3, 'color': 'green'}, {'name': 'bottom rod', 'len': 4, 'color': 'purple'}], 'unit': 'cubes'}),
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “4 small rods measure the same as 1 purple rod.”', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'purple rod', 'len': 4, 'color': 'purple'}, {'name': '4 small rods', 'len': 4, 'color': 'yellow'}], 'unit': 'cubes', 'units': True}),

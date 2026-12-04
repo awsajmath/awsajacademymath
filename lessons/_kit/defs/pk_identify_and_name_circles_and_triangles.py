@@ -314,7 +314,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to a circle in the mouse.', correct_when='Points to the ears and the nose are circles (and the eyes)', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to a triangle in the mouse.', correct_when='Points to the face is a triangle (point down)', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 180}], 'show': ['sides', 'vertices']}),
-        dict(mode='point', prompt='Point to the circle in the sun.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the middle of the sun is a circle; the rays are triangles', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle'], 'show': ['sides', 'vertices']}),
+        dict(mode='point', prompt='Point to the circle in the sun.', correct_when='Points to the middle of the sun is a circle; the rays are triangles', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to a triangle.', correct_when='Points to a triangle: “I can feel 3 corners.”', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle'], 'show': ['sides', 'vertices']}),
     ],
     "youdo": [

@@ -1,0 +1,10 @@
+G1 | W20 | none | - | Tell the time to 5 minutes | wrm B9 S5 | ccss  | kind support_block
+G2 | W20 | none | - | Subtract money (US: dollars & cents) | wrm B9 S4 | ccss 2.MD.C.8 | kind standard
+G2 | W20 | none | - | Tell the time to 5 minutes | wrm B10 S2 | ccss 2.MD.C.7 | kind standard
+G2 | W20 | none | - | Sharing and grouping | wrm B3 S5 | ccss  | kind support_block
+G3 | W20 | none | - | Area as multiplication | wrm None | ccss 3.MD.C.7,3.MD.C.7.A,3.MD.C.7.B | kind ccss_build
+G3 | W20 | none | - | Distributive and additive area | wrm None | ccss 3.MD.C.7,3.MD.C.7.C,3.MD.C.7.D | kind ccss_build
+G3 | W20 | none | - | Perimeter on a grid | wrm B6 S3 | ccss 3.MD.D.8 | kind standard
+G3 | W20 | none | - | Hundredths as fractions | wrm B8 S7 | ccss  | kind support_block
+G3 | W20 | none | - | Halves and quarters as decimals | wrm B9 S8 | ccss  | kind support_block
+G4 | W20 | none | - | Equivalent fractions, decimals and percentages | wrm B7 S15 | ccss 4.NF.C.5,4.NF.C.6,6.RP.A.3 | kind standard

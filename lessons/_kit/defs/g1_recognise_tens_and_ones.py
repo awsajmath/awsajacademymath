@@ -344,7 +344,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10 (one ten)', tool={'k': 'tenframe', 'count': 10}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 40 and 50 (or holds up the cards): 40, 50', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 40 and 50 (or holds up the cards): 40, 50', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
         dict(mode='point', prompt='Point to the ten.', correct_when='Points to the rod', tool={'k': 'bundles', 'tens': 1, 'ones': 0}),
     ],
     "ido": [

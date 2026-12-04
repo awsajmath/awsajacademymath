@@ -290,7 +290,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 13 − 5 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'tenframe', 'count': 10, 'count2': 3}),
         dict(mode='point', prompt='Point to the shape with 3 quarters shaded.', at=1, correct_when='Points to A', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 70 and 80 (or holds up the cards): 70, 80', tool={'k': 'numberline', 'from': 0, 'to': 80, 'step': 10, 'jumps': [[60, 70, '+10'], [70, 80, '+10']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 70 and 80 (or holds up the cards): 70, 80', tool={'k': 'numberline', 'from': 0, 'to': 80, 'step': 10, 'jumps': [[60, 70, '+10'], [70, 80, '+10']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 40 + 10 with your number cards.', choices=[49, 50, 51], answer=50, correct_when='Shows 50 (the number cards): 50', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
     ],
     "prereq": [

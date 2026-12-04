@@ -1,0 +1,10 @@
+G5 | W13 | old | G5_Form_ordered_pairs | Form ordered pairs from corresponding terms | wrm None | ccss 5.OA.B.3 | kind ccss_build
+G5 | W13 | old | G5_Generate_two_sequences | Generate two sequences using two different rules | wrm None | ccss 5.OA.B.3 | kind ccss_build
+K | W14 | none | - | Subtraction - find a part | wrm B2 S12 | ccss K.OA.A.1 | kind standard
+K | W14 | none | - | Sort objects | wrm B1 S1 | ccss  | kind support_block
+K | W14 | none | - | Sort 3D shapes | wrm B3 S2 | ccss  | kind support_block
+K | W14 | none | - | Count in 2s | wrm B9 S1 | ccss  | kind support_block
+G1 | W14 | old | G1_Add_two_2digit_not_across_10 | Add two 2-digit numbers (not across a 10) | wrm B2 S15 | ccss  | kind support_block
+G1 | W14 | none | - | Recognise 2D and 3D shapes | wrm B3 S1 | ccss 1.G.A.1 | kind intervention
+G1 | W14 | none | - | Make patterns with 2D and 3D shapes | wrm B3 S12 | ccss K.G.A.2 | kind priority
+G1 | W14 | none | - | Count edges on 3D shapes | wrm B3 S9 | ccss 1.G.A.1,2.G.A.1 | kind standard

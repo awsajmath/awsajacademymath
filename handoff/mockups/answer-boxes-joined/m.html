@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font-family:"Andika","Century Gothic",sans-serif;margin:24px;background:#fff;color:#111;width:1150px}
+h2{font-size:22px;margin:18px 0 6px} p.n{margin:0 0 8px;color:#555;font-size:15px}
+.row{display:flex;gap:18px;margin-bottom:10px}
+.card{border:2px solid #1f4e8c;border-radius:4px;padding:12px 16px;width:250px;height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.q{font-size:30px;text-align:center}
+.ans{display:flex;justify-content:center}
+.c0 .ans{gap:6px} .c0 .d{border:2px solid #333;width:56px;height:62px;border-radius:3px}
+.c1 .ans{border:2.5px solid #222;border-radius:5px;width:max-content;margin:0 auto}
+.c1 .d{width:56px;height:62px} .c1 .d+.d{border-left:1.5px solid #222}
+.c2 .ans{border:2.5px solid #222;border-radius:5px;width:max-content;margin:0 auto}
+.c2 .d{width:56px;height:62px} .c2 .d+.d{border-left:2px dashed #888}
+.c3 .ans{border-bottom:3px solid #222;width:max-content;margin:0 auto;border-left:3px solid #222;border-right:3px solid #222;height:62px}
+.c3 .d{width:56px;height:62px;position:relative} .c3 .d+.d::before{content:"";position:absolute;left:0;bottom:0;height:24px;border-left:2px solid #222}
+.key .d{color:#c00;font-size:42px;text-align:center;line-height:62px}
+</style></head><body>
+<script>
+const P=[["60 + 30 =",["9","0"]],["Find 10 more than 352.",["3","6","2"]],["4,000 + 600 + 7 =",["4","6","0","7"]]];
+const S=[["c0","Now: separate boxes (for comparison)","Each digit in its own box with a gap."],
+["c1","Option 1: one box, solid dividers","One number, one box. Thin lines split the digits; thick outer border."],
+["c2","Option 2: one box, dashed dividers","Same joined box; light dashed lines so it reads as one number but digits still have their own spot."],
+["c3","Option 3: open-top comb","An open-top tray with short ticks between digits (like a writing comb). Least boxy; digits sit on one baseline."]];
+for(const[c,t,n]of S){document.write(`<h2>${t}</h2><p class=n>${n}</p><div class=row>`);
+for(const[q,a]of P)document.write(`<div class="card ${c}"><div class=q style="font-size:${q.length>12?22:30}px">${q}</div><div class=ans>${a.map(()=>'<div class=d></div>').join('')}</div></div>`);
+document.write(`<div class="card ${c} key"><div class=q style="font-size:22px">Key: 10 more than 352</div><div class=ans>${["3","6","2"].map(x=>'<div class=d>'+x+'</div>').join('')}</div></div></div>`)}
+</script></body></html>

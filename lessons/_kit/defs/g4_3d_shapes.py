@@ -1,8 +1,8 @@
 """Grade 4 · 3D shapes (1.G.A.1).
 Sources: WRM Y5 Summer Block 1 (Shape) Step 10 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). A 3D shape is described by its faces, edges and vertices; count them all,
-including the ones you cannot see (hidden edges dashed). Pictures redrawn: clean solids (cube, cuboid, square-based and
-triangular-based pyramids, triangular prism, cylinder, cone, sphere) with hidden edges dashed, a properties table.
+including the ones you cannot see (hidden edges dashed). Pictures redrawn: clean solids (cube, rectangular prism, square-based and
+triangular pyramids, triangular prism, cylinder, cone, sphere) with hidden edges dashed, a properties table.
 Test formats added: 3-option multiple choice, circle all that apply, true or false with "Explain why".
 Year build yb53 (24 Nov)."""
 from defs._yb53 import (gd, N, attach, finish_warm, guide, big, fr, pick, wq, Wm, calc, TF, choices, keep_amounts,
@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the faces, edges and vertices of the square-based pyramid.", svg=solid("pyramid", size=130), work=FEV, a="5, 8, 5",
              notes="Faces: 1 square and 4 triangles: 5. Edges: 4 round the base and 4 up to the top: 8. Vertices: 4 on the base and 1 on top: 5."),
-        dict(prompt="Count the faces, edges and vertices of the cuboid. Count the hidden ones too.", svg=solid("cuboid", size=140), work=FEV, a="6, 12, 8",
+        dict(prompt="Count the faces, edges and vertices of the rectangular prism. Count the hidden ones too.", svg=solid("cuboid", size=140), work=FEV, a="6, 12, 8",
              notes="Like a cube: 6 faces (3 we see, 3 hidden), 12 edges, 8 vertices. The faces are rectangles."),
         dict(prompt="Look at the sphere. How many edges? How many vertices?", svg=solid("sphere", size=110), work=fr("edges: {S}") + fr("vertices: {S}"), a="0, 0",
              notes="A sphere has 1 curved surface. No faces meet, so no edges and no vertices."),
@@ -59,8 +59,8 @@ L = dict(
              notes="A cone has 1 circle. A sphere has none. 2 circles and a curved surface: cylinder."),
     ],
     youdo=[
-        dict(stars=1, prompt="Name the shape.", svg=solid("cuboid", size=130), work=fr("It is a {B}"), a="cuboid"),
-        dict(stars=1, prompt="Count the faces, edges and vertices of the triangular-based pyramid.", svg=solid("tetra", size=130), work=FEV, a="4, 6, 4"),
+        dict(stars=1, prompt="Name the shape.", svg=solid("cuboid", size=130), work=fr("It is a {B}"), a="rectangular prism"),
+        dict(stars=1, prompt="Count the faces, edges and vertices of the triangular pyramid.", svg=solid("tetra", size=130), work=FEV, a="4, 6, 4"),
         dict(stars=1, prompt="How many faces does a cube have? Circle the answer.", work=mc(["4", "6", "8"]), a="b) 6"),
         dict(stars=2, prompt="Complete the table.", svg=table(["shape", "faces", "edges", "vertices"], [["cube", "6", "?", "8"], ["prism", "5", "9", "?"]], cw=[150, 110, 110, 130], fs=28),
              work=fr("cube edges: {S}") + fr("prism vertices: {S}"), a="12; 6"),
@@ -73,7 +73,7 @@ L = dict(
              work=fr("Mo is wrong because") + lines(1), a="Mo missed the 3 edges joining the triangles: it has 9 edges."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete. A cuboid has", work=fr("{S} faces, {S} edges and {S} vertices."), a="6, 12, 8"),
+        dict(wide=True, prompt="Complete. A rectangular prism has", work=fr("{S} faces, {S} edges and {S} vertices."), a="6, 12, 8"),
         dict(wide=True, prompt="True or false? All 3D shapes have at least 1 vertex.", work=TF, a="False. A sphere has none."),
     ],
 )
@@ -104,9 +104,9 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep real solids on the tables. Read each question aloud.",
     skip="Protect: count faces, edges and vertices of a cube and a prism. Leave the ★★★ mystery and explain items until counting is secure.",
     exits=["6, 12, 8: counts hidden parts.", "False: reasons about curved surfaces."],
-    show="Show a cuboid counted as 3 faces, 9 edges, 7 vertices. “What was missed?” (The hidden ones: 6, 12, 8.)",
+    show="Show a rectangular prism counted as 3 faces, 9 edges, 7 vertices. “What was missed?” (The hidden ones: 6, 12, 8.)",
     stems="“This shape has ___ faces, ___ edges and ___ vertices.” “I can't see ___, but it is there.”",
-    support="Real solids (cube, cuboid, pyramids, prism, cylinder, cone, sphere), stickers, wipe-clean pens.",
+    support="Real solids (cube, rectangular prism, pyramids, prism, cylinder, cone, sphere), stickers, wipe-clean pens.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: face, edge, vertex.",
                       point="Faces are flat surfaces, edges are lines where 2 faces meet, vertices are corners where edges meet. We count the hidden ones too.",
@@ -137,7 +137,7 @@ attach(L, {
     "wedo": [
         N("In this problem we count a pyramid.", "1 square base and 4 triangles meeting at the top.", ["Faces: 1 + 4 = 5.", "Edges: 4 + 4 = 8.", "Vertices: 4 + 1 = 5."],
           "Frame: “It has ___ vertices.”", "Use a real pyramid.", "Forgetting the top vertex. Response: “Press the top.”", tools=[S3("square pyramid")]),
-        N("In this problem we count hidden faces.", "We see 3 faces; 3 more are hidden. A cuboid counts like a cube.", ["Faces: 6.", "Edges: 12.", "Vertices: 8."],
+        N("In this problem we count hidden faces.", "We see 3 faces; 3 more are hidden. A rectangular prism counts like a cube.", ["Faces: 6.", "Edges: 12.", "Vertices: 8."],
           "Frame: “I can't see ___, but it is there.”", "Turn a real box over.", "Writing 3, 9, 7. Response: “Turn it: what is behind?”", tools=[S3("cuboid")]),
         N("In this problem we look at a sphere.", "A sphere has 1 curved surface and no faces meet, so 0 edges and 0 vertices.", ["Edges: 0.", "Vertices: 0."],
           "Frame: “A sphere has no edges.”", "Roll a ball; feel for edges.", "Writing 1. Response: “Is there a line or a corner?”", tools=[S3("sphere")]),
@@ -145,9 +145,9 @@ attach(L, {
           "Read each choice aloud.", "Hold each solid and count circles.", "Circling cone. Response: “How many circles does a cone have?”", tools=[S3("cone", "cylinder", "sphere")]),
     ],
     "youdo": [
-        N("In this problem we name a shape.", "6 rectangle faces: a cuboid.", ["Look at the faces.", "Rectangles.", "Cuboid."], "Frame: “It is a cuboid.”", "Hold a box.",
+        N("In this problem we name a shape.", "6 rectangle faces: a rectangular prism.", ["Look at the faces.", "Rectangles.", "Rectangular prism."], "Frame: “It is a rectangular prism.”", "Hold a box.",
           "Saying rectangle. Response: “It is solid.”", tell="“Look at the faces.”", tools=[S3("cuboid")]),
-        N("In this problem we count a triangular-based pyramid.", "4 triangle faces.", ["Faces: 4.", "Edges: 3 + 3 = 6.", "Vertices: 3 + 1 = 4."],
+        N("In this problem we count a triangular pyramid.", "4 triangle faces.", ["Faces: 4.", "Edges: 3 + 3 = 6.", "Vertices: 3 + 1 = 4."],
           "Frame: “It has ___ faces.”", "Use a real one.", "Writing 3 faces. Response: “What is underneath?”", tell="“Count the base too.”", tools=[S3("triangular pyramid")]),
         N("In this problem we choose the answer.", "A cube has 6 faces.", ["Top, bottom: 2.", "Around: 4.", "Circle b) 6."], "Read each choice aloud.", "Use a cube and stickers.",
           "Circling 8 (vertices). Response: “Faces, not corners.”", tell="“Faces: flat surfaces.”", tools=[S3("cube")]),
@@ -165,7 +165,7 @@ attach(L, {
           "Agreeing with Mo. Response: “Count the long edges too.”", tell="“Count every edge.”", reveals="Checks counting. Skip if overloaded.", tools=[S3("triangular prism")]),
     ],
     "exit": [
-        N("In this problem we count a cuboid.", "6, 12, 8.", ["Hidden parts count."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we count a rectangular prism.", "6, 12, 8.", ["Hidden parts count."], "Read the question aloud.", "Read aloud.",
           "Writing 3, 9, 7. Note it; do not correct now.", reveals="Counts hidden parts."),
         N("In this problem we check a statement.", "False.", ["A sphere has none."], "Read the question aloud.", "Read aloud.",
           "Circling true. Note it for tomorrow.", reveals="Reasons about curved surfaces."),
@@ -227,9 +227,9 @@ _add_support(L, {
         _sup(["Hold a square-based pyramid.", "Stickers on faces: 1 square and 4 triangles: 5.", "Edges: 4 round the base, 4 up: 8. Vertices: 4 on the base, 1 on top: 5."],
              ["Trace the base edges in one color, the slant edges in another.", "Dot each vertex. Count: 5."],
              "“Do not forget the vertex at the top.”", [F3("square pyramid")]),
-        _sup(["Hold a box (cuboid). Turn it over.", "Put a sticker on each face: 6.", "Count edges 4 + 4 + 4 = 12. Vertices 4 + 4 = 8."],
+        _sup(["Hold a box (rectangular prism). Turn it over.", "Put a sticker on each face: 6.", "Count edges 4 + 4 + 4 = 12. Vertices 4 + 4 = 8."],
              ["Look at the dashed lines: the hidden edges.", "Count the 3 faces we see and the 3 hidden: 6."],
-             "“A cuboid counts like a cube: 6, 12, 8.”", [F3("cuboid")]),
+             "“A rectangular prism counts like a cube: 6, 12, 8.”", [F3("cuboid")]),
         _sup(["Hold a ball. Run a finger all over it.", "Is there a line where 2 faces meet? No: 0 edges.", "Is there a corner? No: 0 vertices."],
              ["Look at the sphere picture.", "No straight lines, no corners."],
              "“A sphere has 1 curved surface. No edges, no vertices.”", [F3("sphere")]),
@@ -238,10 +238,10 @@ _add_support(L, {
              "“Count the flat circle faces.”", [{"k": "shapes3d", "shapes": ["cone", "cylinder", "sphere"], "show": ["faces2d"]}]),
     ],
     "youdo": [
-        _sup(["Hold a cereal box.", "Touch each face: all rectangles.", "Say: “It is a cuboid.”"],
-             ["Trace one face: a rectangle.", "Rectangle faces: cuboid."],
-             "“A cuboid has rectangle faces.”", [{"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}]),
-        _sup(["Hold a triangular-based pyramid.", "Stickers: 4 triangle faces.", "Edges: 3 on the base, 3 up: 6. Vertices: 3 on the base, 1 on top: 4."],
+        _sup(["Hold a cereal box.", "Touch each face: all rectangles.", "Say: “It is a rectangular prism.”"],
+             ["Trace one face: a rectangle.", "Rectangle faces: rectangular prism."],
+             "“A rectangular prism has rectangle faces.”", [{"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}]),
+        _sup(["Hold a triangular pyramid.", "Stickers: 4 triangle faces.", "Edges: 3 on the base, 3 up: 6. Vertices: 3 on the base, 1 on top: 4."],
              ["Dot each vertex in the picture.", "Trace each edge. Count: 4, 6, 4."],
              "“Count the base too.”", [F3("triangular pyramid")]),
         _sup(["Hold a cube. Put a sticker on each face.", "Count the stickers: 6."],

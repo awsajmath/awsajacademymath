@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font-family:"Lexend","Inter",system-ui,sans-serif;background:#faf8f3;margin:0;padding:24px 40px;width:1286px;color:#1b1714}
+h2{font-size:22px;margin:26px 0 4px} .n{color:#555;margin:0 0 10px;font-size:15px}
+.row{background:#fff;border:1px solid #e2ddd3;border-radius:14px;padding:14px 18px;display:flex;align-items:center;gap:16px;margin-bottom:8px;position:relative}
+.t{flex:1}.t b{font-size:18px;font-weight:600}.t small{display:block;color:#666;font-size:13px;margin-top:3px}
+.btn{border:1.5px solid #d5cfc4;background:#fff;border-radius:10px;padding:9px 14px;font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.btn.k{background:#1b1714;color:#fff;border-color:#1b1714}
+.seg{display:inline-flex;border:1.5px solid #d5cfc4;border-radius:12px;overflow:hidden}
+.seg span{padding:10px 14px;font-size:15px;font-weight:500;border-right:1.5px solid #d5cfc4;display:flex;gap:6px;align-items:center}
+.seg span:last-child{border-right:0}.seg .on{background:#1b1714;color:#fff}
+.pop{position:absolute;right:250px;top:62px;background:#fff;border:1.5px solid #1b1714;border-radius:12px;padding:8px;display:flex;gap:6px;box-shadow:0 8px 24px #0002;z-index:3}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.part{border:1.5px solid #e2ddd3;border-radius:12px;padding:10px}
+.part h4{margin:0 0 8px;font-size:15px;display:flex;gap:6px;align-items:center}.part h4 i{font-style:normal;color:#888;font-size:12px;margin-left:auto}
+.part .b{display:flex;gap:5px}.part .b span{flex:1;text-align:center;border:1.5px solid #d5cfc4;border-radius:8px;padding:7px 0;font-size:13px;font-weight:500}
+.part.les .b span:nth-child(2){background:#1b1714;color:#fff;border-color:#1b1714}
+.menu{position:absolute;right:18px;top:66px;width:420px;background:#fff;border:1.5px solid #1b1714;border-radius:12px;box-shadow:0 8px 24px #0002;padding:6px;z-index:3}
+.menu div{display:flex;align-items:center;gap:8px;padding:8px 8px;border-bottom:1px solid #eee}.menu div:last-child{border:0}
+.menu div b{flex:1;font-weight:600;font-size:15px}.menu div span{border:1.5px solid #d5cfc4;border-radius:8px;padding:5px 10px;font-size:13px}
+.num{width:22px;height:22px;border-radius:50%;background:#eee;font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+.cap{font-size:13px;color:#8a5a00;background:#fff4dc;border-radius:8px;padding:6px 10px;margin:4px 0 0}
+</style></head><body>
+<h2>Option A: part switch on the row</h2>
+<p class=n>The row keeps its look. A 4-part switch replaces Sheet and Slides; tap a part, then pick PDF, Slides or Print. Lesson is selected by default.</p>
+<div class=row><div class=t><b>Compare numbers to 1,000</b><small>Unit: Place value · W05 · Lesson 6 of 11</small></div>
+<div class=seg><span>☀️ Warm-up</span><span class=on>📘 Lesson</span><span>✅ Exit ticket</span><span>🏠 Homework</span></div><span class=btn>👥 Group</span></div>
+<div class=row style="margin-bottom:70px"><div class=t><b>Compare numbers to 1,000</b><small>Tapped "Warm-up": its three choices open</small></div>
+<div class=seg><span class=on>☀️ Warm-up</span><span>📘 Lesson</span><span>✅ Exit ticket</span><span>🏠 Homework</span></div><span class=btn>👥 Group</span>
+<div class=pop><span class=btn>📄 PDF</span><span class="btn k">▶ Slides</span><span class=btn>🖨 Print</span></div></div>
+
+<h2>Option B: four parts always open</h2>
+<p class=n>Each lesson row shows all four parts in order, each with PDF, Slides and Print. Nothing hidden; one tap to anything. Taller rows.</p>
+<div class=row style="display:block"><div style="display:flex;align-items:center"><div class=t><b>Compare numbers to 1,000</b><small>Unit: Place value · W05 · Lesson 6 of 11</small></div><span class=btn>👥 Group</span></div>
+<div class=grid>
+<div class=part><h4><span class=num>1</span>☀️ Warm-up<i>5 min</i></h4><div class=b><span>PDF</span><span>Slides</span><span>Print</span></div></div>
+<div class="part les"><h4><span class=num>2</span>📘 Lesson<i>35 min</i></h4><div class=b><span>PDF</span><span>Slides</span><span>Print</span></div></div>
+<div class=part><h4><span class=num>3</span>✅ Exit ticket<i>5 min</i></h4><div class=b><span>PDF</span><span>Slides</span><span>Print</span></div></div>
+<div class=part><h4><span class=num>4</span>🏠 Homework<i>Core · Support</i></h4><div class=b><span>PDF</span><span>Slides</span><span>Print</span></div></div>
+</div></div>
+
+<h2>Option C: today's row plus a "Parts" menu</h2>
+<p class=n>The row stays almost as it is now (Slides opens the lesson, starting at the Warm-up). A "Parts" button opens all four parts, each with PDF, Slides and Print.</p>
+<div class=row style="margin-bottom:290px"><div class=t><b>Compare numbers to 1,000</b><small>Unit: Place value · W05 · Lesson 6 of 11</small></div>
+<span class="btn k">▶ Slides</span><span class=btn>🖨 Print</span><span class=btn>☰ Parts ▾</span><span class=btn>👥 Group</span>
+<div class=menu>
+<div><span class=num>1</span><b>☀️ Warm-up</b><span>PDF</span><span>Slides</span><span>Print</span></div>
+<div><span class=num>2</span><b>📘 Lesson</b><span>PDF</span><span>Slides</span><span>Print</span></div>
+<div><span class=num>3</span><b>✅ Exit ticket</b><span>PDF</span><span>Slides</span><span>Print</span></div>
+<div><span class=num>4</span><b>🏠 Homework</b><span>PDF</span><span>Slides</span><span>Print</span></div>
+</div></div>
+<p class=cap>In all three: in the player, a strip "Warm-up › Lesson › Exit ticket › Homework" shows where you are; up and down arrows move between parts; Print prints the part you are on. Icons here are placeholders for the site's Lucide icons.</p>
+</body></html>

@@ -1,0 +1,237 @@
+"""G2 · Multiply by 4.
+Sources: WRM Y3 Autumn Block 3 Step 9 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: equal groups of 4 in boxes and on
+plates, arrays, towers of cubes, number lines with jumps of 4, bar models of 4s and a "double, double" chain.
+Money is in dollars (the school uses US money)."""
+import svg
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._g2_mult import (cols_array, groups, array, jumps, bar, chain, label, roomy, pw, vis, frame, add_frame, sentence,
+                           BLUE, RED, GRN, YEL)
+
+
+def mult():
+    return frame(f'{BOX} × {BOX} = {BOX}')
+
+
+def dd(n, blank=True):
+    """n, doubled, doubled again."""
+    return chain([n, None, None] if blank else [n, 2 * n, 4 * n], ["double", "double"])
+
+
+L = dict(
+    id="G2_Multiply_by_4", warm_h=30, check_h=48,
+    tools=["counters", "numberline", "cube", "multchart"],
+    grade="Grade 2",
+    title="Multiply by 4",
+    ican="I can multiply by 4 using equal groups of 4 and doubling.",
+    ccss="2.OA.C.4, 3.OA.A.1, 3.OA.C.7",
+    wrm="WRM Year 3 · Autumn Block 3 · Step 9",
+    warm_domains=["Number", "Subtract", "Shapes", "Length"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">10 more than 87 = {SBOX}</p>', a="97", slide="10 more than 87 = ___"),
+             high=dict(q=f'<p class="big">100 less than 532 = {SBOX}</p>', a="432", slide="100 less than 532 = ___")),
+        dict(low=dict(q=f'<p class="big">69 − 24 = {SBOX}</p>', a="45", slide="69 − 24 = ___"),
+             high=dict(q=f'<p class="big">80 − 26 = {SBOX}</p>', a="54", slide="80 − 26 = ___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} vertices.', a="6", slide="A hexagon has ___ vertices."),
+             high=dict(q=f'A cuboid has {SBOX} vertices.', a="8", slide="A cuboid has ___ vertices.")),
+        dict(low=dict(q=f'A pen is 14 {SBOX} long. cm or m?', a="cm", slide="A pen is 14 ___ long. cm or m?"),
+             high=dict(q=f'A tree is 6 {SBOX} tall. cm or m?', a="m", slide="A tree is 6 ___ tall. cm or m?")),
+    ],
+    prereq=[
+        dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
+        dict(q=f'<p class="big">Double 6 = {SBOX}</p>', a="12", slide="Double 6 = ___"),
+        dict(q=f'How many groups of 4?<div class="vis">{groups(3, 4, r=8)}</div><p class="big">{SBOX} groups</p>', a="3", slide="How many groups of 4?"),
+    ],
+    intro=dict(
+        vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("double", "2 times as many")],
+        svg=svg.stack(groups(3, 4, r=12), jumps(4, 3, unit=96), gap=14),
+        rule="3 equal groups of 4. 4 + 4 + 4 = 12. 3 × 4 = 12. To multiply by 4: double, then double again.",
+        stem="___ groups of 4 = ___ × 4 = ___.",
+    ),
+    ido=[
+        dict(prompt="How many counters?", svg=roomy(groups(8, 4, r=10, per_row=4, shape="box", color=RED)),
+             work=sentence(4), a="8 groups of 4. 8 × 4 = 32",
+             notes="DO: Touch each box. ASK: 'How many boxes? How many in each box?' SAY: 'There are 8 equal groups of 4.' Count in 4s: 4, 8, 12 … 32. SAY: '8 lots of 4. 8 × 4 = 32.' ASK: 'Is the answer 8?' (No, 8 is the number of groups.)"),
+        dict(prompt="Double, then double again: 7 × 4.", svg=roomy(dd(7, blank=False)),
+             work=frame(f'7 × 2 = {BOX}') + frame(f'7 × 4 = {BOX}'), a="7 × 2 = 14, so 7 × 4 = 28",
+             notes="SAY: '4 is double 2. So to multiply by 4, double, then double again.' Point: 'Double 7 is 14. That is 7 × 2. Double 14 is 28. That is 7 × 4.' ASK: 'Why double twice?' (2 × 2 = 4)."),
+    ],
+    wedo=[
+        dict(prompt="Count in 4s on the number line.", wide=True, svg=jumps(4, 5, blanks={3, 4, 5}, unit=80),
+             work=frame(f'5 × 4 = {BOX}'), a="12, 16, 20. 5 × 4 = 20",
+             notes="Jump together with your finger: '+4, +4.' Students write each number. ASK: 'How many jumps of 4 to get to 20?' (5, so 5 × 4 = 20.)"),
+        dict(prompt="Write two multiplication sentences for the array.", svg=array(4, 5, r=11, gap=30, color=BLUE),
+             work=mult() + mult(), a="4 × 5 = 20, 5 × 4 = 20",
+             notes="Point along the rows: '4 rows of 5: 4 × 5.' Then down the columns: '5 columns of 4: 5 × 4.' ASK: 'Same counters? Same total?' (Yes, 20.)"),
+        dict(prompt="Dora makes $4 for each car she washes. She washes 9 cars. How much does she make?", svg=roomy(bar(4, 9, None, w=330)),
+             work=frame(f'9 × 4 = {BOX}') + frame(f'Dora makes ${BOX}'), a="9 × 4 = 36. Dora makes $36",
+             notes="ASK: 'How many parts? How much in each part?' Count in 4s along the bar together. Partners say: '9 lots of 4 is 36.'"),
+        dict(prompt="Pencils come in sets of 4. There are 29 children. The teacher has 8 sets. Are there enough pencils?",
+             svg=label(groups(8, 4, r=9, per_row=8, shape="box", color=YEL), "8 sets of 4 pencils", 22),
+             work=frame(f'8 × 4 = {BOX}') + yes_no(), a="8 × 4 = 32. Yes, 32 is more than 29",
+             notes="ASK: 'What do we need to find?' (how many pencils). Double, double: 8, 16, 32. ASK: 'Is 32 more than 29?' Cold call for the stem."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete.", svg=groups(5, 4, r=10, color=GRN, shape="box"),
+             work=frame(f'There are {BOX} bags.') + frame(f'There are {BOX} in each bag.') + frame(f'There are {BOX} in total.'), a="5 · 4 · 20"),
+        dict(stars=1, prompt="Complete.", svg=groups(2, 4, r=12, color=YEL), work=frame(f'{BOX} × 4 = {BOX}'), a="2 × 4 = 8"),
+        dict(stars=1, prompt="4 towers of 3 cubes. How many cubes?", svg=roomy(label(cols_array(3, 4, r=13, gap=36, color=GRN), "4 towers of 3", 22)),
+             work=frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'4 × 3 = {BOX}'), a="12 · 12"),
+        dict(stars=2, prompt="Fill in the missing number.", svg=bar(4, 7, None, w=330), work=mult(), a="7 × 4 = 28"),
+        dict(stars=2, prompt="Double, then double again.", svg=dd(9), work=frame(f'9 × 4 = {BOX}'), a="18, 36. 9 × 4 = 36"),
+        dict(stars=2, prompt="Count in 4s. Fill in the number line.", svg=jumps(4, 6, blanks={2, 4, 5, 6}, unit=56),
+             work=frame(f'6 × 4 = {BOX}'), a="8, 16, 20, 24. 6 × 4 = 24"),
+        dict(stars=3, prompt="Ron says: to multiply by 4, double the number, then double again. Is Ron correct? Try it with 5 × 4.",
+             work=yes_no() + frame(f'5 → {BOX} → {BOX}') + frame(f'5 × 4 = {BOX}'), a="Yes. 5 → 10 → 20, and 5 × 4 = 20"),
+        dict(stars=3, prompt="A bottle holds 4 litres of juice. Mrs Wilson needs 30 litres. She has 7 bottles. Does she have enough?",
+             work=frame(f'7 × 4 = {BOX}') + yes_no(), a="7 × 4 = 28. No, 28 is less than 30"),
+    ],
+    exit=[
+        dict(wide=True, prompt="An array has 4 rows of 5. Write two × facts.",
+             work=vis(array(4, 5, r=11, gap=30)) + mult() + mult(), a="4 × 5 = 20, 5 × 4 = 20"),
+        dict(wide=True, prompt="Double it twice to find 6 × 4.",
+             work=vis(dd(6)) + frame(f'6 × 4 = {BOX}'), a="6 → 12 → 24. 6 × 4 = 24"),
+    ],
+)
+
+# ---------- Guide D (Y3 Aut B3 Step 9), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 9 · Multiply by 4"
+L["guide_url"] = "https://drive.google.com/file/d/16Hprw8fztKGyk2Yo_BaChbVzC2Ceo5rr/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Multiplying by 4 means equal groups of 4: equal groups, repeated addition, then the × fact, and × 4 is “double, then double again”: “___ groups of 4 = ___ × 4 = ___.”</p>
+<div class="dnm"><b>Do not miss:</b> the answer is the total, not the number of groups. × 4 = double, double (7 → 14 → 28).</div>
+<h4>Key model</h4><p>Equal groups of 4, an array, a number line with jumps of 4, a bar model of 4s.</p>
+<h4>Avoid</h4><p>Drilling the whole 4 times-table for recall (that is a later step).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, shapes, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Double 6.</li><li>Count groups of 4.</li></ul>
+<div class="dnm"><b>Gate:</b> if counting in 4s is not reliable, run the TA pre-teach first (count in 4s; 5 rows of 4; 3 rows of 4).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>double</b> = 2 times as many</li></ul>
+<h4>Teacher words</h4><ul><li>“How many groups? How many in each group?”</li><li>“Write the repeated addition, then the × fact.”</li><li>“Double it, then double again. What do you get?”</li></ul>
+<h4>Routine</h4><p>Count it in 4s, say the stem, write the × fact, check by doubling twice. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count on in 4s (groups, dice, number line).</li><li>Write equal groups as repeated addition.</li><li>Write it as ___ × 4; read the array both ways.</li><li>Double, then double again.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writes the number of groups as the answer:</b> “8 groups, but how many altogether?”</li><li><b>Doubles once only</b> (7 × 4 = 14): “That is 7 × 2. Double again.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A points to the groups, partner B says the × fact; swap.</p>
+<h4>Watch for</h4><ul><li><b>Miscounts in 4s:</b> “Point to each jump of 4.”</li><li><b>Word problems:</b> “How many groups? How many in each?” before calculating.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Is 8 × 4 28 or 32?” Then double, double to check.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: equal groups of 4, repeated addition and the × fact, with the array and number line. Leave the ★★★ Ron and juice problems until the core link is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li><li>6 → 12 → 24, so 6 × 4 = 24. Shows: applies the double, double strategy.</li></ul>
+<h4>Show call</h4><p>“7 × 4: show me double, double.” (7 → 14 → 28.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ groups of 4 = ___ × 4 = ___.” “Double ___ is ___. Double again is ___.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 40 number line on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, base ten, a box and a ruler on the table.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on in 4s.", say="“4, 8, 12… keep going.”",
+        ell="Point to each number as students say it together. Frame: “After 12 comes ___.”",
+        tier2="Count along a number line in 4s, or whisper 1, 2, 3 and say the 4s loudly.",
+        watch="Uneven steps such as 14. Response: “Start at 12. Count on 4 more on your fingers: 13, 14, 15, 16.”",
+        stuck="Gate: if counting in 4s is not reliable, run the TA pre-teach first."),
+    _gd(point="Double a number.", say="“Double 6? 6 and 6 more.”",
+        ell="Pre-teach “double” with two hands showing the same number. Frame: “Double 6 is ___.”",
+        tier2="Build 6 and 6 more on two ten frames and count the total.",
+        watch="Double 6 = 8 (adding 2). Response: “Double means the same number again. 6 and 6.”"),
+    _gd(point="Count the groups, not the counters.", say="“How many groups? How many in each?”",
+        ell="Point to each plate: “one group of 4, two groups of 4…” Frame: “There are ___ groups.”",
+        tier2="Students circle each group with a finger and tally one mark per group.",
+        watch="Answering 12 (the total). Response: “That is how many counters. How many groups?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Equal groups of 4, repeated addition and × 4 are the same idea. × 4 is double, then double again.",
+                       ell="Pre-teach 3 words only: equal groups, repeated addition, double. Say each word, students repeat, point to the picture.",
+                       student="“___ groups of 4 = ___ × 4 = ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: build groups of 4 with counters and mark the jumps on the number line before writing.")
+for p, g in zip(L["ido"], [
+    _gd(point="Equal groups of 4 to a × fact.", say="“How many groups? How many in each group?”", student="“There are 8 equal groups of 4. 8 × 4 = 32.”",
+        ell="Point to each box and count in 4s. Students echo “8 groups of 4” twice, choral then partner.",
+        tier2="Cover all but the first box, then uncover one box at a time as the class counts on in 4s.",
+        watch="Writing 8 (the number of groups) as the answer. Response: “8 is the groups. How many counters altogether?”"),
+    _gd(point="× 4 is double, then double again.", say="“Double it, then double again. What do you get?”", student="“Double 7 is 14. Double 14 is 28. 7 × 4 = 28.”",
+        ell="Gesture “double” with two hands each time you say it. Frame: “Double ___ is ___.”",
+        tier2="Keep the chain on the board all lesson. Build 7 and 7 with cubes, then push two of those together.",
+        watch="Doubling once only (14). Response: “That is 7 × 2. Double again.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Each jump is 4; count the jumps.", say="“How many jumps of 4 to get to 20?”",
+        ell="Say “jump” with a hop of the hand. Frame: “5 jumps of 4 is ___.”",
+        tier2="Hop a finger along the line and say each number aloud before writing it.",
+        watch="Writing 13 after 12 (counting in 1s). Response: “Each jump is 4. 12 and 4 more is…?”"),
+    _gd(point="Read an array both ways.", say="“Rows or columns? Same total?”", student="“4 × 5 = 20 and 5 × 4 = 20.”",
+        ell="Pre-teach “row” (sweep your arm across) and “column” (sweep down). Partners say both facts.",
+        tier2="Cover all but one row with paper, count it, then reveal the next row.",
+        watch="Writing 4 × 4 or 5 × 5. Response: “Count the rows. Now count in one row. Use both numbers.”"),
+    _gd(point="Bar model: 9 parts of $4.", say="“How many parts? How much in each part?”", student="“9 lots of 4 is 36.”",
+        ell="Point to “each” and “cars” in the question. Frame: “Each car is $4. 9 cars is ___.”",
+        tier2="Count in 4s along the bar, touching each part. Give a 4s number line to check.",
+        watch="Adding 9 + 4 = 13. Response: “There are 9 parts and each part is 4. Count in 4s 9 times.”"),
+    _gd(point="Use × 4 to solve a problem, then compare.", say="“What do we need to find first?”", student="“8 × 4 = 32. 32 is more than 29, so yes.”",
+        ell="Pre-teach “enough”: “enough means every child gets one.” Frame: “___ is more than 29, so ___.”",
+        tier2="Smaller numbers first: “3 sets of 4 for 10 children?” Then do 8 sets.",
+        watch="Stopping at 32 and not answering yes or no. Response: “Now compare. Is 32 more or less than 29?”",
+        stuck="Forced choice: “Is 8 × 4 28 or 32?” then double, double."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Groups of 4: bags, in each, total.",
+        steps="1. Count the bags. 2. Count in one bag. 3. Count in 4s: “4, 8, 12, 16, 20.”",
+        tell="“Look for three different numbers: the bags, the number in each bag, and the total.”",
+        ell="Point to “bags”, “in each”, “total” in the sentences. Students read each sentence aloud with a partner.",
+        tier2="Build 5 groups of 4 with counters and fill one sentence at a time.",
+        watch="Mixing up the bags and the total. Response: “How many bags can you touch? Write that first.”"),
+    _gd(point="Two groups of 4.",
+        steps="1. Count the groups. 2. Count in one group. 3. Write “groups × 4 = total”.",
+        tell="“The first box is how many groups. The last box is how many altogether.”",
+        ell="Frame: “2 groups of 4 is ___.” Say it, then write it.",
+        tier2="Give 8 counters on 2 plates. Touch and count.",
+        watch="Writing 4 × 4. Response: “How many groups can you see? Is it 4 or 2?”"),
+    _gd(point="Towers of cubes: repeated addition and ×.",
+        steps="1. Count the towers. 2. Count cubes in one tower. 3. Add 3 for each tower. 4. Write 4 × 3.",
+        tell="“Write one 3 for each tower. Touch the tower as you write.”",
+        ell="Pre-teach “tower” by building one. Frame: “4 towers of 3 is ___.”",
+        tier2="Build 4 towers of 3 cubes and tick each tower as they write a 3.",
+        watch="3 + 3 + 3 + 3 = 9 (missing a 3). Response: “Count your 3s. Are there 4 of them?”"),
+    _gd(point="★★ Bar model: 7 parts of 4.",
+        steps="1. Count the parts. 2. Read the number in each part. 3. Count in 4s: “parts × 4 = total.”",
+        tell="“Count the parts first. Every part is worth 4.”",
+        ell="Point to “part” and “total” on the bar. Frame: “7 parts of 4 is ___.”",
+        tier2="Give a 4s number line and touch one part for each jump. Double, double as a check (7, 14, 28).",
+        watch="Writing 11 (7 + 4). Response: “That is adding. How many 4s are there?”",
+        reveals="Whether the student sees the number of parts and the size of each part."),
+    _gd(point="★★ Double, double: 9 → 18 → 36.",
+        steps="1. Double 9. 2. Double the answer. 3. Write 9 × 4 = the last number.",
+        tell="“There are two doubles. Do not stop after the first one.”",
+        ell="Students say each arrow: “Double 9 is ___. Double ___ is ___.”",
+        tier2="Build 9 and 9 with cubes or ten frames, then 18 and 18. Allow partitioning: double 10, double 8.",
+        watch="Stopping at 18. Response: “18 is 9 × 2. Double again for × 4.”",
+        reveals="The doubling strategy is secure."),
+    _gd(point="★★ Number line in 4s to 24.",
+        steps="1. Start at 0. 2. Add 4 for each jump. 3. Fill each box. 4. Count the jumps: “6 jumps of 4.”",
+        tell="“Every jump is the same size: 4. Check the numbers you are given.”",
+        ell="Students count aloud: “0, 4, 8…” Frame: “6 jumps of 4 is ___.”",
+        tier2="Give a 4s hundred square or counting strip. Fill one box at a time with a finger hop.",
+        watch="Steps of 2 or 3. Response: “Check: 4 to 12 is two jumps. What goes in between?”"),
+    _gd(point="★★★ Test Ron's rule with 5 × 4.", student="“Ron is right. 5, 10, 20, and 5 × 4 = 20.”",
+        steps="1. Double 5. 2. Double again. 3. Check 5 × 4 by counting in 4s. 4. Are they the same?",
+        tell="“Test the rule. Do it, then check with another way.”",
+        ell="Pre-teach “correct” = right. Frame: “Ron is correct because ___.”",
+        tier2="Forced choice first: “Is 5 × 4 10 or 20?” Then build 5 groups of 4 to check.",
+        watch="Saying yes without trying it. Response: “Show me. Double 5. Now double again.”",
+        reveals="Whether the student can test a rule with an example."),
+    _gd(point="★★★ Use × 4, then compare with 30.", student="“7 × 4 = 28. 28 is less than 30, so no.”",
+        steps="1. Find the total: 7 × 4. 2. Compare with 30. 3. Answer yes or no.",
+        tell="“Two steps: find how much juice, then check if it is enough.”",
+        ell="Pre-teach “enough” and “litres”. Frame: “28 is less than 30, so ___.”",
+        tier2="Double, double with 7 (14, 28). Use a number line to compare 28 and 30.",
+        watch="Saying yes because 28 is close to 30. Response: “Is 28 more or less than 30?”",
+        reveals="Problem solving with × 4. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Two × facts for 4 rows of 5.",
+        ell="Read the prompt aloud and point to rows. Frame: “4 rows of 5 is ___.”",
+        tier2="Allow a ruler or card to cover rows while counting.",
+        watch="Writing the same fact twice. Response: “Swap the numbers. Rows first, then columns.”",
+        reveals="Links the array to × 4 both ways."),
+    _gd(point="6 × 4 by doubling twice.",
+        ell="Point to each arrow and say “double”. Frame: “Double 6 is ___.”",
+        tier2="Allow cubes to build double 6 and double 12.",
+        watch="Writing 12 for 6 × 4. Response: “12 is 6 × 2. Double again.”",
+        reveals="Applies the double, double strategy. Students who write 12 doubled once only."),
+]): p["guide"] = g
