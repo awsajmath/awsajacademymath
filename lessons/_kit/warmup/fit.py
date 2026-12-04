@@ -19,7 +19,9 @@ before a paper spills onto a second page. What it follows from paper.js:
   * a card: number and prompt (Andika 700 15 pt, PK4 and K 17 pt, line-height 1.2, wrapped at ordinary spaces at the
     card's width with the font's own advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock
     45 mm, its labels at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones
-    too), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes);
+    too until 7f699cee1, the outer ones now), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times
+    that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes); a quick
+    fact with a picture (count dots, Support ten frames) is an ordinary card, so its block is not the facts grid;
   * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
     adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
@@ -63,7 +65,8 @@ CAL = dict(
     text=1.0,                                   # text widths x this (kerning, rounding)
     margin=-3.0,                                # added to every paper's need (the 1,684 measured G1 to G3 papers: -3)
     stretch=1, minc=1,                          # grid rows stretch (paper.js measures a card at its row's height); widest-line spans
-    dense=0, young_font=1,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
+    dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
+    young_font=1, nest=0,                       # PK4 and K fonts (0: as G1 to G5); picture choices counted with nested SVGs (1)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -294,7 +297,8 @@ class Card:
             if is_clock(body):
                 self.ans.append(('clk', len(svgs))); return
             ars = [(_svg_info(s) or {'ar': 1})['ar'] for s in svgs]
-            ar = max(ars); n = sum(s.count('<svg') for s in svgs)     # paper.js counts every <svg> in the choices, nested ones too
+            # paper.js counts the choices' outer <svg>s (from 7f699cee1; before, nested ones too: CAL nest 1)
+            ar = max(ars); n = sum(s.count('<svg') for s in svgs) if CAL['nest'] else len(svgs)
             kind = 'stack' if ar > 4 else 'p2' if n >= 4 and ar <= 1.6 else 'side'
             self.ans.append(('pcx', {'n': n, 'nc': len(svgs), 'ar': ar, 'kind': kind}))
         else:
