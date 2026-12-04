@@ -25,7 +25,7 @@
    "ask": "What is 248,615 to the nearest 10,000?",
    "look_for": {
     "right": "1: 72 · 2: 24 · 3: 2,456 · 4: 250,000",
-    "mistake": "Writing 240,000."
+    "mistake": "Writes 240,000 for 4: rounds down, though the 8 thousands means round up."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3 + 4 × 2?",
    "look_for": {
     "right": "5: 11 · 6: 14 · 7: 9",
-    "mistake": "Writing 14 by adding first."
+    "mistake": "Writes 14 for 5: adds 3 + 4 before multiplying."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 12 − 6 ÷ 2?",
    "look_for": {
     "right": "5: 11 · 6: 14 · 7: 9",
-    "mistake": "Writing 3 by subtracting first."
+    "mistake": "Writes 3 for 7: subtracts 12 − 6 before dividing."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 10 − 4?",
    "look_for": {
     "right": "2 × [3 + 6] · 2 × 9 · 18",
-    "mistake": "Doing 2 × 3 first."
+    "mistake": "Writes 12: does 2 × 3 + 6 left to right."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is ( 6 + 4 )?",
    "look_for": {
     "right": "( ) = 10 · [ ] = 30 · Answer 25",
-    "mistake": "Doing 4 × 3 first."
+    "mistake": "Writes 13: does 4 × 3 before 6 + 4."
    }
   },
   {
@@ -88,12 +88,12 @@
    "ask": "What is 2 × 5?",
    "look_for": {
     "right": "( ) = 5 · [ ] = 10 · Answer 4",
-    "mistake": "Doing 40 ÷ 2 first."
+    "mistake": "Writes 100: does 40 ÷ 2 first, then × 5."
    }
   },
   {
    "n": 11,
-   "say": "Parentheses change the order.",
+   "say": "Work out each side, then compare.",
    "ask": "Are the two answers equal?",
    "look_for": {
     "right": "16 and 4. ≠ (not equal)",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Tiny worked left to right.",
+   "say": "Work from the inside out, then check Tiny's answer.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. ( ) = 2 · [ ] = 4 · Answer 12. Tiny did 3 × 2 + 2 (left to right).",
-    "mistake": "Agreeing with 8."
+    "mistake": "Says yes: works 3 × 2 + 2 left to right like Tiny."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is ( 8 + 2 ) × 3?",
    "look_for": {
     "right": "1: ( ) = 10 · [ ] = 30 · Answer 26 · 2: ( ) = 3 · [ ] = 6 · { } = 4 · Answer 9",
-    "mistake": "Doing 2 × 3 first."
+    "mistake": "Writes 10 for 1: does 2 × 3 before 8 + 2."
    }
   }
  ]
