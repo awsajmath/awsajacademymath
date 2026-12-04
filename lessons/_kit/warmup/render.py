@@ -358,7 +358,7 @@ def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
     elif t == 'circle':
         if all(str(o).lstrip().startswith('<svg') for o in a['options']):
             comp = composite(a['options'], a['right'], key, box_aspect, stack=True if a.get('stack') else None)
-            body = q + f'<div class="comp">{fit_svg(comp, maxw, h_px)}</div>'
+            body = q + pic + f'<div class="comp">{fit_svg(comp, maxw, h_px * (.7 if pic else 1))}</div>'   # keep the item's own picture
         else:
             cells = ''
             for i, o in enumerate(a['options']):
