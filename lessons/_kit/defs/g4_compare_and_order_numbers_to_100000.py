@@ -54,7 +54,7 @@ L = dict(
              notes="TTh the same. Th: 1 and 0. 81,227 is greater, even though 80,999 has more 9s."),
         dict(wide=True, prompt="Order from greatest to smallest.", work=choices(["11,022", "5,109", "99", "5,122"]) + fr(O4), a="11,022, 5,122, 5,109, 99",
              notes="Descending: greatest first. 11,022 has 5 digits. 5,122 and 5,109: tens 2 and 0."),
-        dict(wide=True, prompt="Jack says: “9,345 is greater than 34,975 because 9 is greater than 3.” Circle True or False. Explain.", work=TF + fr("because") + lines(1),
+        dict(wide=True, prompt="Hamad says: “9,345 is greater than 34,975 because 9 is greater than 3.” Circle True or False. Explain.", work=TF + fr("because") + lines(1),
              a="False. 34,975 has 5 digits, 9,345 has 4. 34,975 is greater.",
              notes="Line them up: 34,975 has 3 ten thousands, 9,345 has 0. Compare columns, not first digits."),
         dict(wide=True, prompt="Which is greater? Circle it.", svg=nl(30000, 40000, 10, labels="ends", arrows=(30500, 38890), arrow_labels=("A", "B")),
@@ -101,7 +101,7 @@ L["guide"] = guide(
     stuck="Write both numbers in a chart, one under the other. Shade each equal column, then stop at the first different one.",
     indep="Check every child's first ★ problem within 2 minutes. Charts on tables. Say the stem before writing the symbol.",
     skip="Protect: line up, compare from the left, write &lt; &gt; =, order. Leave the missing digit (★★★) until secure.",
-    exits=["418,532 &gt; 418,352: the hundreds decide (test format).", "908, 972, 9,000, 90,000: orders by place value."],
+    exits=["418,532 &gt; 418,352: the hundreds decide (assessment format).", "908, 972, 9,000, 90,000: orders by place value."],
     show="Show 81,227 and 80,999 lined up. “Which is greater? Which column is different first?” (Th: 1 and 0.)",
     stems="“The first column that is different is ___.” “___ is greater than ___ because ___.” “The digits are equal, so I look at the next column.”",
     support="Place value charts, number cards, number lines, place value counters.",
@@ -119,7 +119,7 @@ attach(L, {
           "Frame: “3,562 is greater than 3,526.”", "Place value chart.", "Writing &lt;. Response: “Open side to the greater number.”", tools=[PV(3562, C4)]),
         N("In this problem we find the greatest.", "Thousands: 4, 7, 3. 7,345 has the most.", ["Compare the thousands.", "Circle 7,345."], "Frame: “7,345 is the greatest.”",
           "Place value chart.", "Circling 3,562. Response: “Thousands first.”", tools=[PV(7345, C4)],
-          stuck="Gate: if ordering to 10,000 is not secure, run the TA pre-teach with counters."),
+          stuck="Gate: if ordering to 10,000 is not secure, run the instructional assistant pre-teach with counters."),
         N("In this problem we find a digit's value.", "The 5 is in the thousands: 5,000.", ["Find the column of the 5.", "Write 5,000."], "Frame: “The 5 is worth 5,000.”",
           "Place value chart.", "Writing 5 or 500. Response: “Which column?”", tools=[PV(45302)]),
     ],
@@ -142,9 +142,9 @@ attach(L, {
         N("In this problem we order greatest first.", "11,022 has 5 digits: greatest. 5,122 then 5,109 (tens 2 and 0). 99 is last.",
           ["11,022 first.", "5,122 before 5,109.", "99 last."], "Frame: “Descending means greatest first.”", "Number cards in a chart.",
           "Writing smallest first. Response: “Descending: greatest first.”", tools=[PV(11022)]),
-        N("In this problem we check Jack.", "Line them up: 9,345 has 0 ten thousands; 34,975 has 3. Jack compared the first digits, not the columns.",
-          ["Line up the ones.", "TTh: 0 and 3.", "Circle False.", "Explain."], "Frame: “Jack is wrong because ___.”", "Build both in a chart.",
-          "Agreeing with Jack. Response: “How many digits in each number?”", tools=[PV(34975)]),
+        N("In this problem we check Hamad.", "Line them up: 9,345 has 0 ten thousands; 34,975 has 3. Hamad compared the first digits, not the columns.",
+          ["Line up the ones.", "TTh: 0 and 3.", "Circle False.", "Explain."], "Frame: “Hamad is wrong because ___.”", "Build both in a chart.",
+          "Agreeing with Hamad. Response: “How many digits in each number?”", tools=[PV(34975)]),
         N("In this problem we use a number line.", "Numbers get greater to the right. B is further right: 38,890.", ["Find A and B.", "Which is further right?", "Circle b)."],
           "Frame: “B is greater because it is further right.”", "Point along the line.", "Circling A. Response: “Which way do numbers get greater?”",
           tools=[NL(30000, 40000, 1000)]),
@@ -153,10 +153,10 @@ attach(L, {
         N("In this problem the tens decide.", "TTh, Th, H the same. Tens: 1 &lt; 2.", ["Line up.", "Find the first different column: T.", "Write &lt;."],
           "Frame: “45,312 is less than 45,321.”", "Place value chart.", "Comparing the ones. Response: “Start at the left.”", tell="“Start at the greatest column.”",
           tools=[PV(45312)]),
-        N("In this problem the hundreds decide. This is a test question.", "TTh, Th the same. H: 1 &lt; 2.", ["TTh: 9, 9.", "Th: 6, 6.", "H: 1 &lt; 2. Write &lt;."],
+        N("In this problem the hundreds decide. This is an assessment question.", "TTh, Th the same. H: 1 &lt; 2.", ["TTh: 9, 9.", "Th: 6, 6.", "H: 1 &lt; 2. Write &lt;."],
           "Frame: “96,121 is less than 96,211.”", "Place value chart.", "Writing &gt;. Response: “Open side to the greater number.”", tell="“Move right while digits are the same.”",
           tools=[PV(96121)]),
-        N("In this problem we compare 6-digit numbers. This is a test question.", "HTh the same; TTh the same; Th: 6 &gt; 5.", ["Line up 6 columns.", "Th: 6 and 5.", "Write &gt;."],
+        N("In this problem we compare 6-digit numbers. This is an assessment question.", "HTh the same; TTh the same; Th: 6 &gt; 5.", ["Line up 6 columns.", "Th: 6 and 5.", "Write &gt;."],
           "Frame: “726,189 is greater than 725,189.”", "6-column chart.", "Writing =. Response: “Check every column.”", tell="“Check each column from the left.”",
           tools=[PV(726189, COLS6)]),
         N("In this problem we order 4 numbers.", "★★ 6,241 has 4 digits: smallest. 62,401 &lt; 62,410 &lt; 64,210.", ["Smallest: 6,241.", "62,401 and 62,410: tens 0 and 1.", "64,210 last."],
@@ -176,7 +176,7 @@ attach(L, {
           reveals="Explains a comparison. Skip if overloaded.", tools=[PV(32011)]),
     ],
     "exit": [
-        N("In this problem we compare 6-digit numbers. This is a test question.", "Line up the columns: HTh, TTh and Th are the same, so they cannot decide; the hundreds decide: 5 &gt; 3.", ["Line up the columns.", "Move right while the digits are the same.", "H: 5 and 3. Write &gt;."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we compare 6-digit numbers. This is an assessment question.", "Line up the columns: HTh, TTh and Th are the same, so they cannot decide; the hundreds decide: 5 &gt; 3.", ["Line up the columns.", "Move right while the digits are the same.", "H: 5 and 3. Write &gt;."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing &lt; or =. Note it.", reveals="Compares from the highest column.", tools=[PV(418532, COLS6)]),
         N("In this problem we order 4 numbers.", "More digits means a greater number, so 3-digit numbers come first: 908, 972, 9,000, 90,000.", ["Count the digits.", "Order."], "Read the question aloud.", "Read aloud.", "Ordering by first digit. Note it.",
           reveals="Orders using column comparison.", tools=[PV(9000)]),
@@ -344,3 +344,36 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the equal columns are checked and the tens found; students write the sign
+add_problem(L, "wedo", dict(wide=True, prompt="Compare. Write &lt;, &gt; or =.", svg=pvchart([53418, 53472], cols=COLS5, hot="T"),
+                            work=fr("TTh, Th and H are the same. Tens: 1 and 7. 1 ten is less.") + CMP("53,418", "53,472"), a="&lt;",
+                            notes="Partly worked: the equal columns are checked and the tens decide. Students write the sign."),
+            dict(intro="In this problem we finish the last step.", point="TTh, Th and H are the same, so they cannot decide. The tens decide: 1 ten is less than 7 tens, so 53,418 &lt; 53,472.",
+                 steps=["Read the line: TTh, Th and H are the same.", "Tens: 1 and 7. 1 ten is less.", "Students write &lt; in the box."],
+                 say="“The first column that is different is the tens. 1 ten or 7 tens: which is less? Write the sign.”", student="“53,418 is less than 53,472.”",
+                 ell="Frame: “___ is less than ___.”", tier2="Cover the chart. Uncover one column at a time from the left.",
+                 watch="Writing &gt; (looks at the ones: 8 and 2). Response: “Start at the greatest column. Which column is different first?”",
+                 stuck="Reteach the prerequisite: compare 4-digit numbers from the left: 3,418 and 3,472 in a Th H T O chart.", tools=[PV(53418)]),
+            _cmp("53,418", "53,472", 10),
+            best=[PV(53418), {"k": "numberline", "from": 53400, "to": 53480, "step": 10, "labels": "all"}],
+            tools=(PV(53418), NL(53400, 53480, 10)), at=0)
+_L = "Reteach the prerequisite: line up the ones. Write both numbers in a chart, one under the other, ones under ones."
+_F = "Reteach the prerequisite: compare 4-digit numbers from the left. Build 3,562 and 3,526 with counters and match each column."
+_O = "Reteach the prerequisite: compare 2 numbers first. Put 2 cards in a chart; then add the next card."
+fill_teacher(L, {
+    "prereq": [("“Thousands the same? Hundreds the same? Look at the tens.”", "Reteach the prerequisite: compare 2-digit numbers by the tens first: 62 and 26 with rods."),
+               ("“Look at the thousands first. Which has the most?”", None),
+               ("“Which column is the 5 in?”", "Reteach the prerequisite: the column names. Point from the right: ones, tens, hundreds, thousands.")],
+    "ido": [(None, _F), ("“How many digits? Line up the ones.”", _L), ("“Which number has the fewest digits? It is the smallest.”", _O)],
+    "wedo": [(None, None), ("“Which column is different first?”", _F), ("“Descending: greatest first. Which number has the most digits?”", _O),
+             ("“Is Hamad right? Line up the ones. How many digits?”", _L), ("“Which way do numbers get greater?”", "Reteach the prerequisite: on a number line, numbers get greater to the right. Walk along a floor line.")],
+    "youdo": [(None, _F), (None, _F), (None, _L), (None, _O), (None, "Reteach the prerequisite: add thousands. 4,000 + 10,000 with counters: 1 ten thousand and 4 thousands."),
+              (None, _F), (None, "Reteach the prerequisite: the first different column decides. Try each digit in a chart."), (None, _F)],
+    "exit": [("“Read it yourself. Start at the greatest column.”", _L), ("“Read it yourself. Count the digits first.”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write <, > or =" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

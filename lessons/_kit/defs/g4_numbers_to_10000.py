@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Complete.", svg=pwl("2,607", ["2,000", None, "7"]), work=fr("2,607 = 2,000 + {B} + 7"), a="600"),
         dict(prompt="Find 2,950 + 100.", svg=pvc(2950, C4, mode="digits", ring=1), work=fr("2,950 + 100 = {B}"),
              a="3,050: 10 hundreds make 1 thousand."),
-        dict(prompt="Sam says: “6,510 − 10 = 650.” Circle True or False.", work=TF + fr("6,510 − 10 = {B}"),
+        dict(prompt="Yousef says: “6,510 − 10 = 650.” Circle True or False.", work=TF + fr("6,510 − 10 = {B}"),
              a="False. The tens place is empty, so write 0: 6,500."),
     ],
     youdo=[
@@ -65,7 +65,7 @@ L = dict(
              a="295, 8,216 and 1,207 (2,095 has 2 thousands)."),
         dict(stars=2, prompt="Complete.", work=fr("5,094 = {B} + 90 + 4"), a="5,000"),
         dict(stars=2, prompt="Find 6,904 + 100.", work=fr("6,904 + 100 = {B}"), a="7,004"),
-        dict(stars=3, prompt="A library has 4,250 books. It gets 100 more books. Then it gives away 1,000 books. How many books are there now?",
+        dict(stars=3, prompt="A library has 4,250 books. It gets 100 more books. It gives away 1,000 books. How many books are left?",
              work=frs(f"Step 1: {bx(5)} books", f"Step 2: {bx(5)} books"), a="4,350; 3,350 books", multistep=True),
         dict(stars=3, prompt="Explain why 3,050 has a 0 in the hundreds place.", work=fr("The 0 shows there are no {B}.") + lines(1),
              a="There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000)."),
@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="The column method for + 10 or + 100 (use place value); “+ 100 only changes the hundreds”.",
     strands=["multiply (fluency)", "time (last term)", "perimeter (last term)", "fractions (last term)"],
     checks=["253 from a chart.", "The 4 in 348 is 40.", "100 + 60 + 5 = 165."],
-    gate="if students cannot read a 3-digit number from a chart, build numbers with counters first (TA pre-teach: 2,327).",
+    gate="if students cannot read a 3-digit number from a chart, build numbers with counters first (instructional assistant pre-teach: 2,327).",
     vocab=[("digit", "one symbol 0 to 9"), ("value", "what a digit is worth in its place"), ("placeholder", "a 0 that holds an empty place")],
     words=["“What number is shown? How do you know?”", "“What is the value of this digit? Which place is it in?”", "“We add 100. Which place changes?”"],
     routine="Read it, put it on the chart, change one place, say which place changed, read it again.",
@@ -97,7 +97,7 @@ L["guide"] = guide(
            "The value of the 7 in 3 numbers.", "Partition 2,607.", "2,950 + 100 crosses into the thousands."],
     ido_watch=["<b>Writes 371 for 3,711 − 10:</b> “Which place is empty? Write 0 there.”", "<b>Says “7” for the value:</b> “Which place? So it is worth ___.”"],
     talk="Partner A changes the chart, partner B says which place changed and reads the new number.",
-    wedo_watch=["<b>Writes 2,1050:</b> “10 hundreds make 1 thousand. Exchange.”", "<b>Agrees with Sam:</b> “Build 6,500. Are the 0s needed?”"],
+    wedo_watch=["<b>Writes 2,1050:</b> “10 hundreds make 1 thousand. Exchange.”", "<b>Agrees with Yousef:</b> “Build 6,500. Are the 0s needed?”"],
     stuck="Build the number with counters. Move 1 counter in or out. Read the chart again.",
     indep="Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.",
     skip="Protect: read, value of a digit, + or − 10, 100, 1,000. Leave the library story and the Explain until the chart is secure.",
@@ -143,8 +143,8 @@ attach(L, {
         N("In this problem we cross a 9.", "9 hundreds + 1 hundred = 10 hundreds = 1 thousand. So the thousands change too: 3,050.",
           ["Add 1 hundred: 10 hundreds.", "Exchange 10 hundreds for 1 thousand.", "Read: 3,050."], "Frame: “10 hundreds make 1 ___.”",
           "Counters: exchange 10 for 1.", "Writing 2,1050 or 2,050. Response: “10 hundreds make 1 thousand.”", tools=[PVT(2950, C4)]),
-        N("In this problem we check Sam's answer.", "650 is only 6 hundreds. 6,510 − 10 keeps 6 thousands and 5 hundreds; the empty tens need 0: 6,500.",
-          ["Build 6,510.", "Take 1 ten.", "Read: 6,500.", "Circle False."], "Frame: “Sam forgot the ___.”",
+        N("In this problem we check Yousef's answer.", "650 is only 6 hundreds. 6,510 − 10 keeps 6 thousands and 5 hundreds; the empty tens need 0: 6,500.",
+          ["Build 6,510.", "Take 1 ten.", "Read: 6,500.", "Circle False."], "Frame: “Yousef forgot the ___.”",
           "Counters on a chart.", "Circling True. Response: “Is 650 close to 6,510?”", tools=[PVT(6510, C4)]),
     ],
     "youdo": [
@@ -167,7 +167,7 @@ attach(L, {
           "Frame: “10 hundreds make ___.”", "Counters: exchange.", "Writing 6,1004 or 6,004. Response: “What do 10 hundreds make?”", tell="“Watch the 9.”",
           tools=[PVT(6904, C4)]),
         N("In this problem the library gets books, then gives books.", "4,250 + 100 = 4,350; 4,350 − 1,000 = 3,350 books.",
-          ["Add 100: 4,350.", "Take 1,000: 3,350.", "Write the answer."], "Pre-teach “gives away”. Frame: “There are ___ books now.”",
+          ["Add 100: 4,350.", "Take 1,000: 3,350.", "Write the answer."], "Pre-teach “gives away”. Frame: “___ books are left.”",
           "Chart: add 1 hundred, take 1 thousand.", "Stopping at 4,350. Response: “What happens next?”", tell="“2 steps: add, then take away.”",
           reveals="Place value in a 2-step story. Skip if overloaded.", tools=[PVT(4250, C4)]),
         N("In this problem we explain the 0.", "3,050 = 3,000 + 50: no hundreds. Without the 0 we read 350, so the 3 would be worth 300, not 3,000.",
@@ -238,7 +238,7 @@ _sup(L, {
           [PVT(2950, C4), {"k": "numberline", "from": 2900, "to": 3100, "step": 50, "labels": [2900, 3000, 3100], "marks": [2950, 3050], "jumps": [[2950, 3050, "+ 100"]]}]),
         S(["Build 6,510 with counters.", "Take away 1 ten counter.", "Read the chart: 6,500. Compare with 650."],
           ["Draw 6,510 and 6,500 in 2 charts.", "Ring the empty tens: it needs a 0."],
-          "“Sam lost the thousands. 6,500 still has 6 thousands.”", [PVT(6510, C4), {"k": "compare", "a": 6500, "b": 650}]),
+          "“Yousef lost the thousands. 6,500 still has 6 thousands.”", [PVT(6510, C4), {"k": "compare", "a": 6500, "b": 650}]),
     ],
     "youdo": [
         S(["Put 2, 4, 1 and 6 counters in the Th, H, T, O columns.", "Count each column. Write the digits."],
@@ -380,3 +380,56 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _read(n, say=None):
+    """a "What number is shown?" support card (plain dict for add_problem)"""
+    d = [int(c) for c in f"{n:04d}"]
+    return dict(concrete=[f"Put {d[0]}, {d[1]}, {d[2]} and {d[3]} counters in the Th, H, T, O columns.", "Count each column. Write the digits."],
+                visual=[f"Write {d[0] * 1000:,} + {d[1] * 100} + {d[2] * 10} + {d[3]}.", f"Write {n:,} with the comma after the thousands."],
+                say=say or "“How many in each place? That is the digit.”", tools=[PVT(n, C4)])
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): each place is counted; students write the number
+add_problem(L, "wedo", dict(prompt="What number is shown?", svg=pvc(3215, C4), work=fr("3 thousands, 2 hundreds, 1 ten, 5 ones is " + bx("3,215") + "."), a="3,215",
+                            notes="Partly worked: each place is counted. Students write the number with the comma."),
+            dict(intro="In this problem we finish the last step.", point="Each place is counted: 3 thousands, 2 hundreds, 1 ten, 5 ones. Students write 3,215, with the comma after the thousands.",
+                 steps=["Read the line: 3 thousands, 2 hundreds, 1 ten, 5 ones.", "Write the digits in order: 3, 2, 1, 5.", "Put the comma after the thousands: 3,215."],
+                 say="“Each place is counted. Write the number. Where does the comma go?”", student="“The number is 3,215.”",
+                 ell="Frame: “There are 3 thousands, 2 hundreds, 1 ten and 5 ones. The number is ___.”", tier2="Counters on a chart: count each column again.",
+                 watch="Writing 3215 or 32,15. Response: “The comma goes after the thousands.”",
+                 stuck="Reteach the prerequisite: read a 3-digit number from counters. Build 215 on a H T O chart.", tools=[PVT(3215, C4)]),
+            _read(3215, "“3 thousands, 2 hundreds, 1 ten, 5 ones: 3,215.”"),
+            best=[PVT(3215, C4), {"k": "base10", "a": 3215, "op": "show"}], tools=(PVT(3215, C4), PVT(3215, C4)), at=0)
+# decision 7: 3 ★ problems of one type in a row (What number is shown?): 2,416 and new 3,508 and 1,762; then + 1,000 / + 10 and the value of the 6
+for _n, _at in ((3508, 1), (1762, 2)):
+    _ds = f"{_n:,}"; _d = [int(c) for c in f"{_n:04d}"]
+    add_problem(L, "youdo", dict(stars=1, prompt="What number is shown?", svg=pvc(_n, C4), work=fr(bx(_ds)), a=_ds),
+                dict(intro="In this problem we read a number from counters.", point=f"{_d[0]} thousands, {_d[1]} hundreds, {_d[2]} tens, {_d[3]} ones: {_ds}."
+                     + (" No tens: write 0." if _d[2] == 0 else ""),
+                     steps=["Count each place.", "Write the number." + (" Write 0 for the empty tens." if _d[2] == 0 else ""), "Put the comma."],
+                     ell="Frame: “There are ___ thousands ...”", tier2="Point and count.",
+                     watch=("Writing 358. Response: “The tens are empty. Write 0.”" if _d[2] == 0 else f"Writing {_n} with no comma. Response: “Comma after the thousands.”"),
+                     tell="“Count each place. Then write.”",
+                     stuck="Reteach the prerequisite: read a 3-digit number from counters. Build 253 on a H T O chart.", tools=[PVT(_n, C4)]),
+                _read(_n), best=[PVT(_n, C4), {"k": "base10", "a": _n, "op": "show"}], tools=(PVT(_n, C4), PVT(_n, C4)), at=_at)
+_R = "Reteach the prerequisite: read a 3-digit number from counters. Build 253 on a H T O chart and count each column."
+_V = "Reteach the prerequisite: the value of a digit in a 3-digit number. In 348, the 4 is 4 rods: 40."
+_X = "Reteach the prerequisite: 10 in one place make 1 in the next. Swap 10 hundred counters for 1 thousand counter."
+_C = "Reteach the prerequisite: add 1, 10 or 100 to a 3-digit number. Add 1 counter to one column and read the number."
+fill_teacher(L, {
+    "prereq": [("“How many hundreds? Tens? Ones?”", None), ("“Which place is the 4 in?”", "Reteach the prerequisite: the place names. Point from the right: ones, tens, hundreds."),
+               ("“Put each part in its own place.”", "Reteach the prerequisite: 100, 60 and 5 with base 10: 1 flat, 6 rods, 5 cubes.")],
+    "ido": [(None, _R), ("“Which place changes? Is a place empty?”", _C)],
+    "wedo": [(None, None), ("“Find the 7. Which place is it in?”", _V), ("“The 6 is in which place? What is it worth?”", _V),
+             ("“9 hundreds and 1 more hundred. What do we exchange?”", _X), ("“Is Yousef right? Build 6,510 and take 1 ten.”", "Reteach the prerequisite: the 0 placeholder. Build 3,701 with no tens counters.")],
+    "youdo": [(None, _R), (None, None), (None, None), (None, _C), (None, _V), (None, _V), (None, _V), (None, _X),
+              (None, "Reteach the prerequisite: 1 step first. Add 100 to 4,250 on the chart. Then take 1,000."),
+              (None, "Reteach the prerequisite: the 0 placeholder. Cover the 0 in 3,050 and read 350.")],
+    "exit": [("“Read it yourself. Which place is the 7 in?”", _V), ("“Read it yourself. Which place changes?”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What number is shown?" problems

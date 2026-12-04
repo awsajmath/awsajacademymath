@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Draw an arrow at 550,000.", svg=W(nl(0, 1000000, 10, labels="ends")), work="", a="Arrow halfway between 500,000 and 600,000"),
         dict(stars=2, wide=True, prompt="Estimate the number at the arrow. Circle it.", svg=nl(200000, 300000, 10, labels="ends", arrows=(281000,)),
              work=mc(["220,000", "250,000", "280,000"]), a="c) 280,000"),
-        dict(stars=3, wide=True, prompt="Ali says: “The midpoint of 1,000 and 2,000 is 1,005.” Circle True or False. Explain.", work=TF + fr("The midpoint is {B}."),
+        dict(stars=3, wide=True, prompt="Noor says: “The midpoint of 1,000 and 2,000 is 1,005.” Circle True or False. Explain.", work=TF + fr("The midpoint is {B}."),
              a="False. 1,500"),
         dict(stars=3, wide=True, prompt="The line has 5 intervals. Each interval is worth 20,000. Find the end point.", svg=nl(0, 100000, 5, labels={0}, boxes=(5,)),
              work="", a="100,000"),
@@ -97,7 +97,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Agrees with Tiny:</b> “Count the spaces with your finger: 5.”", "<b>Midpoint 400,500:</b> “Half of 100,000 is ___?”"],
     stuck="Use a 0 to 100 line counting in 10s first, then come back to the big line.",
     indep="Check every child's first ★ problem within 2 minutes. Read each line's end points aloud. Write the interval value before reading the arrow.",
-    skip="Protect: find the interval, count up, read and label. Leave estimating and ★★★ (Ali, missing end) until reading marks is secure.",
+    skip="Protect: find the interval, count up, read and label. Leave estimating and ★★★ (Noor, missing end) until reading marks is secure.",
     exits=["0 to 80,000 in 4 intervals: 20,000 each.", "50,000 to 60,000: the arrow is at 53,000."],
     show="Show Tiny's line (0 to 1,000,000, 5 intervals, arrow on the 3rd mark). “Tiny says 750,000. What did Tiny count wrong?” (600,000.)",
     stems="“The difference is ___.” “There are ___ equal intervals.” “The number line counts up in ___.” “The midpoint is ___, so the arrow is about ___.”",
@@ -161,7 +161,7 @@ attach(L, {
           "Frame: “The arrow is about ___.”", "Label every mark.", "Circling 250,000 (midpoint). Response: “Is it near the middle?”",
           tell="“Find the nearest mark.”", tools=[NL(200000, 300000, 10000)]),
         N("In this problem we check a midpoint.", "★★★ The difference is 1,000. Half is 500. 1,000 + 500 = 1,500, not 1,005.", ["Difference: 1,000.", "Half: 500.", "1,500.", "Circle False."],
-          "Frame: “Ali is wrong because ___.”", "Number line 1,000 to 2,000.", "Writing 1,050. Response: “Half of 1,000?”", tell="“Halve the difference.”",
+          "Frame: “Noor is wrong because ___.”", "Number line 1,000 to 2,000.", "Writing 1,050. Response: “Half of 1,000?”", tell="“Halve the difference.”",
           reveals="Finds a midpoint. Skip if overloaded.", tools=[NL(1000, 2000, 100)]),
         N("In this problem we find the end point.", "★★★ 5 intervals of 20,000: 5 × 20,000 = 100,000.", ["Count the spaces: 5.", "5 × 20,000.", "Write 100,000."],
           "Frame: “5 intervals of 20,000 make ___.”", "Count up in 20,000s along the line.", "Writing 120,000 (6 marks). Response: “Count the spaces.”",
@@ -331,3 +331,48 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the interval is found; students count up and write the number at the arrow
+add_problem(L, "wedo", dict(wide=True, prompt="Write the number at the arrow.", svg=nl(0, 500000, 10, labels="ends", arrows=(300000,)),
+                            work=fr("500,000 ÷ 10 = 50,000. Each interval is worth 50,000.") + fr(ARR), a="300,000",
+                            notes="Partly worked: the interval is found (50,000). Students count up 6 intervals and write 300,000."),
+            dict(intro="In this problem we finish the last step.", point="The first step is done: 500,000 ÷ 10 = 50,000, so each interval is 50,000. Count up 6 intervals: 300,000.",
+                 steps=["Read the line: each interval is worth 50,000.", "Count up the spaces to the arrow: 50,000, 100,000 ... 300,000.", "Students write 300,000."],
+                 say="“Each interval is worth 50,000. Count up to the arrow with me.”", student="“The arrow points to 300,000.”",
+                 ell="Frame: “The arrow points to ___.”", tier2="Touch each space with a finger and count in 50,000s.",
+                 watch="Writing 6 or 60,000 (counts the spaces only). Response: “Each space is 50,000. 6 spaces is?”",
+                 stuck="Reteach the prerequisite: count in 50s: 50, 100, 150 ... 300 on a 0 to 500 line. Then in 50,000s.", tools=[NL(0, 500000, 50000)]),
+            RD(0, 500000, 10, 300000),
+            best=[NL(0, 500000, 50000), {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "300000"}],
+            tools=(NL(0, 500000, 50000), NL(0, 500000, 50000)), at=0)
+# decision 7: 3 ★ problems of one type in a row (write the number at the arrow): 70,000, 400,000 and a new 360,000; "Label the marks" follows
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(300000, 400000, 10, labels="ends", arrows=(360000,)),
+                             work=frs(EACH, ARR), a="10,000; 360,000"),
+            dict(intro="In this problem we read an arrow.", point="Difference 100,000. 100,000 ÷ 10 = 10,000. 6 intervals from 300,000: 360,000.",
+                 steps=["Difference: 100,000.", "Each interval: 10,000.", "Count up 6: 360,000."], ell="Frame: “It counts up in 10,000s.”", tier2="Count spaces with a finger.",
+                 watch="Writing 306,000. Response: “What is each interval worth?”", tell="“The line starts at 300,000. Count up from there.”",
+                 stuck="Reteach the prerequisite: 100,000 ÷ 10 = 10,000. Then count in 10,000s from 300,000.", tools=[NL(300000, 400000, 10000)]),
+            RD(300000, 400000, 10, 360000),
+            best=[NL(300000, 400000, 10000), {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "360000"}],
+            tools=(NL(300000, 400000, 10000), NL(300000, 400000, 10000)), at=2)
+_I = "Reteach the prerequisite: count the spaces, not the marks. Use a 0 to 100 line in 10s: 10 spaces, 11 marks."
+_D = "Reteach the prerequisite: divide by 10. 100,000 ÷ 10 = 10,000: each digit moves 1 place right in a place value chart."
+_C = "Reteach the prerequisite: count up in equal steps from a start that is not 0: 200,000, 220,000, 240,000."
+_M = "Reteach the prerequisite: halve a number. Half of 10 is 5; half of 100,000 is 50,000. Fold a paper strip."
+fill_teacher(L, {
+    "prereq": [("“÷ 10: each digit moves 1 place to the right.”", None),
+               ("“Half of 10 is 5. Half of 10 thousand is?”", "Reteach the prerequisite: half of 10 is 5. Share 10 cubes into 2 groups."),
+               ("“1,000,000 ÷ 10: move each digit 1 place right.”", _D)],
+    "ido": [(None, _I), ("“What is the start? What is the end? Find the difference.”", _C), ("“How many spaces? 5. Divide by 5.”", _I)],
+    "wedo": [(None, None), ("“How many spaces? Divide 1,000 by 4.”", "Reteach the prerequisite: 1,000 ÷ 4 = 250. Share 4 groups of 250 to make 1,000."),
+             ("“Where is the midpoint? Is the arrow near it?”", _M), ("“Is Tiny right? Count the spaces with your finger.”", _I),
+             ("“What is half of the difference?”", _M)],
+    "youdo": [(None, _D), (None, _D), (None, None), (None, _C), (None, _I), (None, _M), (None, _C), (None, _M),
+              (None, "Reteach the prerequisite: multiply by a multiple of 10,000. 5 × 2 = 10, so 5 × 20,000 = 100,000.")],
+    "exit": [("“Read it yourself. Count the spaces.”", _I), ("“Read it yourself. Find one interval first.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the number at the arrow" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

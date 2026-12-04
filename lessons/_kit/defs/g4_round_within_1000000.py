@@ -33,7 +33,7 @@ L = dict(
     prereq=[
         dict(q=wq("Round 23,000 to the nearest 10,000.", RL(20000, 30000, 23000, 1000), "{B}"), a="20,000", slide="Round 23,000 to the nearest 10,000."),
         dict(q=wq("Count in 100,000s.", None, "300,000, 400,000, {B}"), a="500,000", slide="300,000, 400,000, ___"),
-        dict(q=wq("Find halfway between 20,000 and 30,000.", None, "{B}"), a="25,000", slide="Find halfway between 20,000 and 30,000."),
+        dict(q=wq("What is halfway between 20,000 and 30,000?", None, "{B}"), a="25,000", slide="What is halfway between 20,000 and 30,000?"),
     ],
     intro=dict(
         vocab=[("round", "find the nearest multiple"), ("nearest", "closest to"), ("halfway", "the middle point: 750,000")],
@@ -54,8 +54,8 @@ L = dict(
         dict(wide=True, prompt="Round 547,639.", work=frs("Nearest hundred: {B}", "Nearest thousand: {B}", "Nearest ten thousand: {B}", "Nearest hundred thousand: {B}"),
              a="547,600; 548,000; 550,000; 500,000"),
         dict(prompt="Round 82,519 to the nearest 1,000. Circle the answer.", work=mc(["82,000", "83,000", "82,500", "80,000"]), a="b) 83,000"),
-        dict(prompt="Tiles come in boxes of 10. Ali needs 84 tiles. Tiny says: “He needs 8 boxes.” Circle True or False.", work=TF,
-             a="False. 8 boxes is only 80 tiles. He needs 9 boxes."),
+        dict(prompt="A box has 10 tiles. Amir needs 84 tiles. Tiny says: “Amir needs 8 boxes.” Circle True or False.", work=TF,
+             a="False. 8 boxes is only 80 tiles. Amir needs 9 boxes."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Round 230,000 to the nearest 100,000.", svg=RL(200000, 300000, 230000, 10000), work=fr("230,000 rounds to {B}."), a="200,000"),
@@ -68,7 +68,7 @@ L = dict(
              a="True; False (800,000)"),
         dict(stars=3, prompt="A number rounds to 600,000 to the nearest 100,000. Write the smallest and greatest whole numbers it can be.",
              work=frs("Smallest: {B}", "Greatest: {B}"), a="550,000; 649,999", multistep=True),
-        dict(stars=3, prompt="Eggs come in boxes of 12. A cafe needs 100 eggs. Find how many boxes it needs.", work=frs("8 × 12 = {B}", "9 × 12 = {B}", "{B} boxes"),
+        dict(stars=3, prompt="A box has 12 eggs. A cafe needs 100 eggs. How many boxes does the cafe need?", work=frs("8 × 12 = {B}", "9 × 12 = {B}", "{B} boxes"),
              a="96; 108; 9 boxes (8 boxes is only 96 eggs).", multistep=True),
     ],
     exit=[
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we choose.", "82,519: hundreds 5, so 83,000.", ["Look at the hundreds."], "Frame: “82,519 rounds to 83,000.”", "Number line 82,000 to 83,000.",
           "Circling 82,500. Response: “Rounded to 1,000 ends in 000.”", tools=[NL_T(82000, 83000, 100)]),
         N("In this problem we round in context.", "8 boxes = 80 tiles, too few; 9 boxes. False.", ["8 × 10 = 80.", "Not enough.", "Circle False."],
-          "Frame: “He needs 9 boxes because ___.”", "Bundles of 10.", "Circling True. Response: “Are 80 tiles enough?”", tools=[{"k": "bundles", "tens": 8, "ones": 4}]),
+          "Frame: “Amir needs 9 boxes because ___.”", "Bundles of 10.", "Circling True. Response: “Are 80 tiles enough?”", tools=[{"k": "bundles", "tens": 8, "ones": 4}]),
     ],
     "youdo": [
         N("In this problem we round on a line.", "230,000 is before 250,000: 200,000.", ["Ends.", "Halfway.", "Decide."], "Frame: “230,000 rounds to 200,000.”", "Number line.",
@@ -148,8 +148,8 @@ attach(L, {
           "Writing 400,000 for 450,000. Response: “Halfway rounds to the next.”", tell="“TTh digit.”", tools=[PV6(450000)]),
         N("In this problem we round to 4 places.", "432,400; 432,000; 430,000; 400,000.", ["One place at a time."], "Frame: “To the nearest ___, look at ___.”",
           "Place value table.", "Writing 433,000. Response: “4 hundreds: before halfway.”", tell="“Cover the columns.”", tools=[PV6(432442)]),
-        N("In this problem we choose.", "275,600 is between 250,000 and 350,000.", ["Test each."], "Frame: “___ rounds to 300,000.”", "Number line.",
-          "Circling 350,000. Response: “Halfway rounds up to 400,000.”", tell="“Test each one.”", tools=[NL_T(200000, 400000, 50000)]),
+        N("In this problem we choose.", "275,600 is between 250,000 and 350,000.", ["Check each."], "Frame: “___ rounds to 300,000.”", "Number line.",
+          "Circling 350,000. Response: “Halfway rounds up to 400,000.”", tell="“Check each one.”", tools=[NL_T(200000, 400000, 50000)]),
         N("In this problem we check statements.", "True; 849,999 rounds to 800,000 (TTh 4). False.", ["Check each."], "Frame: “It is false because ___.”",
           "Place value table.", "Circling True (the 9s). Response: “Which digit decides?”", tell="“Only the next column decides.”", tools=[PV6(849999)]),
         N("In this problem we find the range.", "Halfway 550,000 rounds up; 649,999 is the last before 650,000.", ["Halfways: 550,000 and 650,000."],
@@ -369,3 +369,53 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+
+
+def _rw_sup(val, to, ans):
+    """the support card RW gives a problem, as an add_problem support dict"""
+    lo = val // to * to; hi = lo + to; mid = lo + to // 2
+    return dict(concrete=[f"Make {val:,} with place value counters on a chart.", f"Cover the columns to the right of the {NAMES[to]}s. The {NEXT[to]} digit decides.",
+                          f"Lay a strip from {lo:,} to {hi:,}, halfway {mid:,}. Put a counter on {val:,}: {ans}."],
+                visual=[f"Draw a number line from {lo:,} to {hi:,}. Mark halfway: {mid:,}.", f"Mark {val:,}. Write the closer multiple: {ans}."],
+                say=f"“{val:,} is between {lo:,} and {hi:,}. Halfway is {mid:,}. The {NEXT[to]} digit tells us which side of halfway.”", tools=[LINE(val, to), PV6(val)])
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the 2 multiples and halfway are written; students write the rounded number
+add_problem(L, "wedo", dict(wide=True, prompt="Round 620,000 to the nearest 100,000.", svg=RL(600000, 700000, 620000, 10000),
+                            work=fr("Between 600,000 and 700,000. Halfway is 650,000. 620,000 rounds to {B}."), a="600,000",
+                            notes="Partly worked: the 2 multiples and halfway are written. Students decide which is closer and write the rounded number."),
+            dict(intro="In this problem we finish the last step.", point="The 2 multiples (600,000 and 700,000) and halfway (650,000) are done. 620,000 is before halfway, so it rounds to 600,000.",
+                 steps=["Read the done part: 600,000 and 700,000, halfway 650,000.", "Find 620,000 on the line: before halfway.", "Students write 600,000."],
+                 say="“The multiples and halfway are done. Is 620,000 before or after halfway?”", student="“620,000 is closer to 600,000 than 700,000, so it rounds to 600,000.”",
+                 ell="Frame: “620,000 is closer to ___.”", tier2="Count the ten thousand jumps: 2 to 600,000, 8 to 700,000.",
+                 watch="Writing 700,000 or 620,000. Response: “Before or after halfway? Round to a multiple of 100,000.”",
+                 stuck="Reteach the prerequisite: round to the nearest 10,000 on a line: 23,000 is between 20,000 and 30,000, before 25,000.", tools=[LINE(620000, 100000)]),
+            _rw_sup(620000, 100000, "600,000"),
+            best=[LINE(620000, 100000), PV6(620000), {"k": "arrowcards", "n": 620000, "split": True}], tools=(PV6(620000), LINE(620000, 100000)), at=0)
+# decision 7: 3 ★ problems of one type in a row (round on a number line to the nearest 100,000, the I Do 1 type): 230,000 and 2 new
+for _i, (_v, _ans) in enumerate([(480000, 500000), (815000, 800000)], 1):
+    _lo = _v // 100000 * 100000
+    add_problem(L, "youdo", dict(stars=1, wide=True, prompt=f"Round {_v:,} to the nearest 100,000.", svg=RL(_lo, _lo + 100000, _v, 10000), work=fr(f"{_v:,} rounds to {{B}}."), a=f"{_ans:,}"),
+                dict(intro="In this problem we round on a line.", point=f"★ Halfway is {_lo + 50000:,}. {_v:,} is {'past' if _ans > _lo else 'before'} it: {_ans:,}.",
+                     steps=["Ends.", "Halfway.", "Decide."], tell="“Find halfway.”", ell=f"Frame: “{_v:,} rounds to {_ans:,}.”", tier2="Number line.",
+                     watch=f"Writing {(_lo if _ans > _lo else _lo + 100000):,}. Response: “Past halfway?”",
+                     stuck="Reteach the prerequisite: halfway. Fold the strip between the 2 multiples in half: the fold is halfway.", tools=[LINE(_v, 100000)]),
+                _rw_sup(_v, 100000, f"{_ans:,}"),
+                best=[LINE(_v, 100000), PV6(_v), {"k": "arrowcards", "n": _v, "split": True}], tools=(PV6(_v), LINE(_v, 100000)), at=_i)
+_H = "Reteach the prerequisite: halfway. Fold the strip between the 2 multiples in half: the fold is halfway."
+_C = "Reteach the prerequisite: the digit to the right. Put the number on a place value chart, cover the columns after the place and look at the next digit."
+_X = "Reteach the prerequisite: multiply by 10 or 12 with equal groups, then compare with the number needed."
+fill_teacher(L, {
+    "prereq": [("“Which 2 ten thousands is it between? Where is halfway?”", None), ("“Count in 100,000s with me.”", "Reteach the prerequisite: count in 100,000s with hundred thousand counters."),
+               ("“Fold the strip. Where is the middle?”", "Reteach the prerequisite: halfway between 2 and 3 is 2 and a half. Fold a strip in half.")],
+    "ido": [(None, _H), ("“Nearest 100,000: which column decides?”", _C)],
+    "wedo": [(None, None), ("“Which 2 multiples? Where is halfway?”", _H), ("“One place at a time. Which digit decides?”", _C),
+             ("“Look at the hundreds digit. Rounded to 1,000 ends in 000.”", _C), ("“Are 80 tiles enough?”", _X)],
+    "youdo": [(None, _H), (None, None), (None, None), (None, _C), (None, _C), (None, _C), (None, _C), (None, _H), (None, _H), (None, _X)],
+    "exit": [("“Read it yourself. Which column decides each time?”", _C), ("“Read it yourself. Look at the hundreds digit.”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "round on a number line" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits
