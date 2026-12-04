@@ -267,7 +267,7 @@ function checkProblem(p, what) {
   // no answer in the student page text
   const text = R.studentText(p);
   const toks = (text.match(/\d[\d,.]*\d|\d/g) || []).map((x) => x.replace(/,/g, ''));
-  if (p.type === 'order') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
+  if (p.type === 'order' || p.leak === 'joined') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
   else if (p.type !== 'compare') ok(!s.answer.some((a) => toks.includes(a.replace(/,/g, ''))), what + ': answer not on the student page');
   else ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
   // steps: short, numbered, the last one gives the answer

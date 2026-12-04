@@ -205,6 +205,8 @@ function frameHTML(p, key, cm, avail) {
     return '<div class="frame">' + esc(left) + answerHTML(p, key, cm, room) + '</div>';
   }
   if (p.type === 'order') return '<div class="frame" style="gap:.9em;font-size:calc(' + (p.frame.length > 22 ? 18 : 26) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map((x) => '<span>' + esc(x) + '</span>').join('') + '</div>';
+  // a group answer (sort): the numbers big and centered, wrapping onto 2 or 3 rows
+  if (p.leak === 'joined') return '<div class="frame" style="gap:.5em 1.1em;flex-wrap:wrap;white-space:normal;font-size:calc(' + (p.frame.length > 40 ? 18 : 24) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map((x) => '<span>' + esc(x) + '</span>').join('') + '</div>';
   return '<div class="frame">' + esc(p.frame) + '</div>';
 }
 function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(p.type) >= 0; }
