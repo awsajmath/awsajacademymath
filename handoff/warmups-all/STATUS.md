@@ -42,6 +42,7 @@ Stopped at the coordinator's request (usage limit) after Grade 2. Nothing merged
 - **Merge origin/main:** main was merged in at f786fe467. A final merge is still to do.
 
 ## Next
+0. assessment-player is on main now. Merge origin/main first: paper_player_test then fails 3 (109/3), all on the shared clock and the homework answer strip in the re-landed g2-compare-numbers-to-1000 papers. Fix the papers, or update the test fixture if the new paper is right, until the test passes 112/0.
 1. Phase 2, per bank: every lesson of every grade. Send each agent its Phase 2 (they keep their worktree branches `warmups-<bank>`).
 2. Move the two times-table lessons filed under measure to muldiv in `catalog.py`.
 3. Run the full audit with 30 papers per strand, then write `DRAWING_AUDIT.md`.
