@@ -418,7 +418,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'tenframe', 'count': 7}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 13, 15 and 18 (or holds up the cards): 13, 15, 18', tool={'k': 'numbertrack', 'from': 11, 'to': 19, 'hide': [13, 15, 18]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 13, 15 and 18 (or holds up the cards): 13, 15, 18', tool={'k': 'numbertrack', 'from': 11, 'to': 19, 'hide': [13, 15, 18]}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='numeral ___, word ___', correct_when='Says 6, six (or holds up the cards): 6, six', tool={'k': 'dotcards', 'n': 6}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 + ___ = ...', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': '10 + 8 = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 10, 8 and 18 (or holds up the cards): 10 + 8 = 18', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 8}),
     ],
@@ -440,6 +440,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 + ___ = ...', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '10 + 1 = ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says 10, 1 and 11 (or holds up the cards): 10 + 1 = 11', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 1}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'fifteen = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'eighteen = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 15 and 18 (or holds up the cards): 15; 18', tool={'k': 'bundles', 'tens': 1, 'ones': 5}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'fifteen = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'eighteen = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 15 and 18 (or holds up the cards): 15; 18', tool={'k': 'bundles', 'tens': 1, 'ones': 5}),
     ],
 })

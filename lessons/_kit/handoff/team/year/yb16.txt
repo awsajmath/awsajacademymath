@@ -1,0 +1,10 @@
+G2 | W14 | none | - | Measure in metres and centimetres | wrm B5 S1 | ccss 2.MD.A.1,2.MD.A.2,4.MD.A.1 | kind standard
+G2 | W14 | none | - | Measure in millimetres | wrm B5 S2 | ccss 2.MD.A.1 | kind standard
+G2 | W14 | none | - | Metres, centimetres and millimetres | wrm B5 S4 | ccss 2.MD.A.1,4.MD.A.1 | kind standard
+G2 | W14 | none | - | Equivalent fractions as bar models | wrm B6 S10 | ccss  | kind support_block
+G2 | W14 | none | - | Equivalent fractions on a number line | wrm B6 S9 | ccss  | kind support_block
+G3 | W14 | old | G3_Add_two_or_more_fractions | Add two or more fractions | wrm B7 S11 | ccss 4.NF.B.3 | kind standard
+G3 | W14 | old | G3_Equivalent_fraction_families | Equivalent fraction families | wrm B7 S10 | ccss  | kind support_block
+G3 | W14 | none | - | Add up to two 4-digit numbers - no exchange | wrm B2 S2 | ccss 3.NBT.A.2,4.NBT.B.4 | kind intervention
+G3 | W14 | none | - | Add and subtract 1s, 10s, 100s and 1,000s | wrm B2 S1 | ccss 3.NBT.A.2 | kind standard
+G3 | W14 | none | - | Round to the nearest 1,000 | wrm B1 S16 | ccss 3.NBT.A.1,4.NBT.A.3 | kind standard

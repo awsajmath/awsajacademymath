@@ -3,7 +3,8 @@
 // At 1366x768 and 1920x1080:
 //  - top bar: readable (no text under 14 px, no caps pills), My Teaching first after the logo, 7 grade chips >= 44 px, one
 //    "Whole school" menu with the 5 pages, A- / A+ >= 44 px
-//  - home, Grade level pathway: 7 big grade tiles; a lesson is 2 taps away (tile -> Open, the Open button on screen)
+//  - home, Grade level pathway: 7 big grade tiles; a lesson is 2 taps away (tile -> Slides on the grade page; since the week by week
+//    lesson list (Tim, 4 Dec, option 2b) the first Slides button sits below the domain header and the at-a-glance strip)
 //  - home, Intervention pathway: the switch ("Grade level pathway" | "Intervention pathway"), the strand assessment banner, the 7 final
 //    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, draft note), each lesson link a real
 //    lesson folder; the pathway and the strand are remembered after a reload
@@ -106,10 +107,11 @@ async function site(b, W, H) {
   // 2 taps: the Grade 5 tile, then Open on a lesson (on screen, no scrolling)
   await p.click('#maTiles [data-tile=G5]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
   const open1 = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-open-lesson]'); if (!a) return null; const r = a.getBoundingClientRect(); return { href: a.getAttribute('href'), b: r.bottom, h: r.height, w: r.width }; });
-  ok(!!open1 && open1.b <= innerHeightOf(H) && open1.h >= 44, `${L}: tap 2 is an Open button on screen ${JSON.stringify(open1)}`);
+  ok(!!open1 && open1.h >= 44, `${L}: tap 2 is a Slides button on the grade page ${JSON.stringify(open1)}`);
   if (open1) ok(fs.existsSync(path.join(ROOT, open1.href.split('#')[0], 'index.html')), `${L}: Open goes to a real lesson (${open1.href})`);
-  const panes = await p.evaluate(() => { const u = document.querySelector('#maUnits > div:first-child').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { side: u.right <= l.left + 1 && Math.abs(u.top - l.top) < 40, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
-  ok(panes.side && panes.units >= 3, `${L}: units and lessons side by side ${JSON.stringify(panes)}`);
+  // week by week (option 2b): the domain buttons sit in a row above the lesson list
+  const panes = await p.evaluate(() => { const u = document.querySelector('#maUnits > nav').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { above: u.bottom <= l.top + 1, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
+  ok(panes.above && panes.units >= 3, `${L}: domain buttons above the lesson list ${JSON.stringify(panes)}`);
   await inv(p, `${L} grade 5`);
   await shot(p, `site-grade5-lessons-${W}`);
   // another unit: its lessons follow; remembered

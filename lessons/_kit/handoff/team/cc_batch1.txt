@@ -1,0 +1,8 @@
+K "Add and subtract within 5 written vertically (column form)" (W15)
+K "Sort into categories, count each group and find the total" (W21)
+K "Build and draw shapes" (W29)
+K "Compose shapes from smaller shapes" (W29)
+G1 "Solve one-step word problems within 20 using bar models" (W03)
+G1 "Compose and recompose shapes" (W15)
+G2 "Read and write numbers to 1,000 in words, numerals and expanded form" (W02)
+G2 "Measure and estimate in inches and feet" (W17)

@@ -1,0 +1,10 @@
+G2 | W22 | none | - | Units of time | wrm B10 S11 | ccss 2.MD.C.7 | kind standard
+G2 | W22 | none | - | Parallel and perpendicular | wrm B11 S6 | ccss 2.G.A.1,4.G.A.1 | kind standard
+G2 | W22 | none | - | Add and subtract mass | wrm B7 S6 | ccss 3.MD.A.2 | kind standard
+G3 | W22 | none | - | Measure and estimate mass and liquid volume (g, kg, ml, l) | wrm None | ccss 3.MD.A.2 | kind ccss_build
+G3 | W22 | none | - | Compare amounts of money | wrm B10 S3 | ccss 2.MD.C.8 | kind standard
+G3 | W22 | none | - | Perimeter of polygons | wrm B6 S9 | ccss 3.MD.D.8 | kind standard
+G3 | W22 | none | - | Pounds, tens, ones and pence (US: dollars & cents) | wrm B10 S1 | ccss 2.MD.C.8 | kind standard
+G3 | W22 | none | - | Compare decimals | wrm B9 S5 | ccss  | kind support_block
+G3 | W22 | none | - | Order decimals | wrm B9 S6 | ccss  | kind support_block
+G4 | W22 | none | - | Classify angles | wrm B10 S2 | ccss 4.G.A.1 | kind standard

@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "G2_Inverse_operations",
+  "grade": "Grade 2",
+  "title": "Inverse operations",
+  "ccss": "2.NBT.B.7, 3.NBT.A.2",
+  "wrm": "WRM Year 3 · Autumn Block 2 · Step 21",
+  "ican": "I can use the inverse to check addition and subtraction.",
+  "prereq": "[{'q': 'Find the whole. [picture] ', 'a': '53', 'slide': 'The parts are 50 and 3. What is the whole?', 'guide': ' Teaching point Parts make the whole. Teacher words “50 and 3. What is the whole?” ELL access Frame: “The whole is ___.” Tier 2 access Build 5 tens and 3 ones. Watch for Writing 8 (5 + 3). Response: “50 is 5 tens. 50 and 3 is 53.” If stuck Gate: if parts and wholes are not secure, run the TA pre-teach first. '}, {'q': ' 5 + 8 = 13 13 − 8 = ', 'a': '5', 'slide': '5 + 8 = 13, so 13 − 8 = ___', 'guide': ' Teaching point One fact gives a related fact. Teacher words “5 + 8 = 13. So 13 − 8 = ?” ELL access Frame: “13 take away 8 is ___.” Tier 2 access 13 counters: 5 red, 8 blue. Take the blue away. Watch for Writing 21 (adding). Response: “It is take away. Start at 13.” '}, {'q': ' 45 + 10 = 55 55 − 10 = ', 'a': '45', 'slide': '45 + 10 = 55, so 55 − 10 = ___', 'guide': ' Teaching point − 10 undoes + 10. Teacher words “We added 10. Now take 10 away.” ELL access Frame: “We are back at ___.” Tier 2 access Hop on a hundred square: down 1 row, up 1 row. Watch for Writing 65. Response: “Take away 10. Go back.” '}]",
+  "files": [
+   "defs/g2_inverse_operations.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Multiply",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "10 more than 34 =",
+     "a": "44",
+     "slide": "10 more than 34 = ___"
+    },
+    "high": {
+     "q": "100 more than 456 =",
+     "a": "556",
+     "slide": "100 more than 456 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "30 + 40 =",
+     "a": "70",
+     "slide": "30 + 40 = ___"
+    },
+    "high": {
+     "q": "35 + 65 =",
+     "a": "100",
+     "slide": "35 + 65 = ___"
+    }
+   },
+   {
+    "domain": "Multiply",
+    "low": {
+     "q": "5 × 10 =",
+     "a": "50",
+     "slide": "5 × 10 = ___"
+    },
+    "high": {
+     "q": "16 × 10 =",
+     "a": "160",
+     "slide": "16 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "4 dimes = ¢",
+     "a": "40¢",
+     "slide": "4 dimes = ___¢"
+    },
+    "high": {
+     "q": "$1 = ¢",
+     "a": "100¢",
+     "slide": "$1 = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G2_Make_decisions",
+  "grade": "Grade 2",
+  "title": "Make decisions",
+  "ccss": "2.NBT.B.5, 2.NBT.B.7",
+  "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
+  "ican": "I can choose to add or subtract and pick a quick way.",
+  "prereq": "[{'q': '“How many altogether?” add / subtract ', 'a': 'add', 'slide': 'How many altogether? Add or subtract?', 'guide': ' Teaching point Altogether means add. Teacher words “Altogether means all of it.” ELL access Gesture: two hands come together for “altogether”. Tier 2 access Push two piles of counters together. Watch for Circling subtract. Response: “Altogether: put them together.” '}, {'q': '“What is the difference?” add / subtract ', 'a': 'subtract', 'slide': 'What is the difference? Add or subtract?', 'guide': ' Teaching point Difference means subtract. Teacher words “How far apart are they?” ELL access Gesture: two hands apart for “difference”. Tier 2 access Two towers of cubes: how many more in the tall one? Watch for Circling add. Response: “Difference: compare, take away.” '}, {'q': ' 52 + = 60 ', 'a': '8', 'slide': '52 + ___ = 60', 'guide': ' Teaching point Find a missing part to the next ten. Teacher words “52 and what make 60?” ELL access Frame: “52 and ___ make 60.” Tier 2 access Count on from 52 on a number line. Watch for Writing 18 (from 2 + 8 = 10 confusion). Response: “Count on: 53, 54 … 60.” If stuck Gate: if calculations are not accurate, run the TA pre-teach first. '}]",
+  "files": [
+   "defs/g2_make_decisions.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Bonds",
+   "Multiply",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "10 less than 57 =",
+     "a": "47",
+     "slide": "10 less than 57 = ___"
+    },
+    "high": {
+     "q": "100 less than 742 =",
+     "a": "642",
+     "slide": "100 less than 742 = ___"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "40 + = 100",
+     "a": "60",
+     "slide": "40 + ___ = 100"
+    },
+    "high": {
+     "q": "65 + = 100",
+     "a": "35",
+     "slide": "65 + ___ = 100"
+    }
+   },
+   {
+    "domain": "Multiply",
+    "low": {
+     "q": "3 × 10 =",
+     "a": "30",
+     "slide": "3 × 10 = ___"
+    },
+    "high": {
+     "q": "× 10 = 250",
+     "a": "25",
+     "slide": "___ × 10 = 250"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "50¢ + 25¢ = ¢",
+     "a": "75¢",
+     "slide": "50¢ + 25¢ = ___¢"
+    },
+    "high": {
+     "q": "$1 − 40¢ = ¢",
+     "a": "60¢",
+     "slide": "$1 − 40¢ = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G2_Add_up_to_four_two_digit_numbers",
+  "grade": "Grade 2",
+  "title": "Add up to four two-digit numbers",
+  "ccss": "2.NBT.B.6",
+  "wrm": "Custom CCSS lesson · #16",
+  "ican": "I can add up to four 2-digit numbers: tens, then ones.",
+  "prereq": "[{'q': ' 7 + 3 = ', 'a': '10', 'slide': '7 + 3 = ___', 'guide': ' Teaching point Bond to 10. Teacher words “7 and 3 make?” ELL access Frame: “7 and 3 make ___.” Tier 2 access Ten frame: 7 red, 3 yellow. Watch for Counting on and getting 11. Response: “Fill the ten frame and count.” If stuck Gate: if bonds to 10 are not secure, practise with cubes first (EE.2.NBT.6). '}, {'q': ' 40 + 30 + 20 = ', 'a': '90', 'slide': '40 + 30 + 20 = ___', 'guide': ' Teaching point Add tens. Teacher words “4 tens, 3 tens, 2 tens.” ELL access Frame: “___ tens is ___.” Tier 2 access Rods: 4, 3 and 2. Watch for Writing 9. Response: “9 tens: 90.” '}, {'q': ' [picture] tens ones ', 'a': '2 tens 3 ones', 'slide': 'How many tens and ones in 23?', 'guide': ' Teaching point Tens and ones in 23. Teacher words “Count the rods, then the cubes.” ELL access Frame: “23 is ___ tens and ___ ones.” Tier 2 access Build 23 with rods and cubes. Watch for Writing 3 tens 2 ones. Response: “The rods are tens. How many rods?” '}]",
+  "files": [
+   "defs/g2_add_up_to_four_two_digit_numbers.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Bonds",
+   "Multiply",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "36 = tens ones",
+     "a": "3 tens 6 ones",
+     "slide": "36 = ___ tens ___ ones"
+    },
+    "high": {
+     "q": "58 = 50 +",
+     "a": "8",
+     "slide": "58 = 50 + ___"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "6 + = 10",
+     "a": "4",
+     "slide": "6 + ___ = 10"
+    },
+    "high": {
+     "q": "3 + 5 + 7 =",
+     "a": "15",
+     "slide": "3 + 5 + 7 = ___"
+    }
+   },
+   {
+    "domain": "Multiply",
+    "low": {
+     "q": "2 × 10 =",
+     "a": "20",
+     "slide": "2 × 10 = ___"
+    },
+    "high": {
+     "q": "14 × 10 =",
+     "a": "140",
+     "slide": "14 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "How much? [picture] ¢",
+     "a": "16¢",
+     "slide": "A dime, a nickel and a penny. How much?"
+    },
+    "high": {
+     "q": "How much? [picture] ¢",
+     "a": "60¢",
+     "slide": "2 quarters and a dime. How much?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G2_Apply_number_bonds_within_10",
+  "grade": "Grade 2",
+  "title": "Apply number bonds within 10",
+  "ccss": "2.OA.B.2",
+  "wrm": "WRM Year 3 · Autumn Block 2 · Step 1",
+  "ican": "I can use a number bond I know to add and subtract tens and hundreds.",
+  "prereq": "[{'q': ' 7 + = 10 ', 'a': '3', 'slide': '7 + ___ = 10', 'guide': ' Teaching point Recall a bond to 10. Teacher words “What goes with 7 to make 10?” ELL access Frame: “7 and ___ make 10.” Tier 2 access Fill a ten frame with 7 counters; count the gaps. Watch for Counting on from 7 with fingers and getting 4. Response: “Count the empty boxes on the ten frame.” If stuck Gate: if bonds to 10 are not recalled, run the TA pre-teach first. '}, {'q': 'Fill in the part. [picture] ', 'a': '3', 'slide': 'The whole is 8. One part is 5. What is the other part?', 'guide': ' Teaching point Find a missing part. Teacher words “The whole is 8. One part is 5. What is the other part?” ELL access Point: “whole” at the top, “part” at the bottom. Frame: “The other part is ___.” Tier 2 access Give 8 counters: put 5 in one circle, the rest in the other. Watch for Writing 13 (adding). Response: “The parts make the whole. 5 and what make 8?” '}, {'q': ' [picture] 4 tens = ', 'a': '40', 'slide': '4 tens = ___', 'guide': ' Teaching point Tens counters: 4 tens is 40. Teacher words “Count in tens.” ELL access Frame: “4 tens is ___.” Tier 2 access Touch each counter: 10, 20, 30, 40. Watch for Writing 4. Response: “Each counter is 10.” '}]",
+  "files": [
+   "defs/g2_apply_number_bonds_within_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Count",
+   "Shapes",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "5 tens and 2 ones =",
+     "a": "52",
+     "slide": "5 tens and 2 ones = ___"
+    },
+    "high": {
+     "q": "400 + 30 + 6 =",
+     "a": "436",
+     "slide": "400 + 30 + 6 = ___"
+    }
+   },
+   {
+    "domain": "Count",
+    "low": {
+     "q": "Count in 10s. 20, 30, 40,",
+     "a": "50",
+     "slide": "Count in 10s: 20, 30, 40, ___"
+    },
+    "high": {
+     "q": "Count in 100s. 300, 400, 500,",
+     "a": "600",
+     "slide": "Count in 100s: 300, 400, 500, ___"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "A triangle has sides.",
+     "a": "3",
+     "slide": "A triangle has ___ sides."
+    },
+    "high": {
+     "q": "A rectangle has corners.",
+     "a": "4",
+     "slide": "A rectangle has ___ corners."
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "3 dimes = ¢",
+     "a": "30¢",
+     "slide": "3 dimes = ___¢"
+    },
+    "high": {
+     "q": "2 quarters = ¢",
+     "a": "50¢",
+     "slide": "2 quarters = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G2_Multiples_of_10",
+  "grade": "Grade 2",
+  "title": "Multiples of 10",
+  "ccss": "2.NBT.A.2, 3.NBT.A.3",
+  "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
+  "ican": "I can find multiples of 10 and multiply by 10.",
+  "prereq": "[{'q': 'Count in 10s. [picture] ', 'a': '30, 50', 'slide': 'Count in 10s: 10, 20, ___, 40, ___', 'guide': ' Teaching point Count in 10s. Teacher words “10, 20, keep going.” ELL access Clap and count together. Frame: “After 20 comes ___.” Tier 2 access Count along a hundred square column with a finger. Watch for Writing 21 after 20 (counting in ones). Response: “We jump 10 each time: 20, 30.” '}, {'q': ' [picture] 1 ten = ones ', 'a': '10', 'slide': '1 ten = ___ ones', 'guide': ' Teaching point A ten is worth 10 ones. Teacher words “How many ones in one ten?” ELL access Long hand for “ten”, one finger for “one”. Frame: “1 ten = 10 ones.” Tier 2 access Lay 10 cubes next to a rod. Count the cubes. Watch for Writing 1. Response: “Count the cubes in the rod.” '}, {'q': ' [picture] 7 tens = ', 'a': '70', 'slide': '7 tens = ___', 'guide': ' Teaching point Count tens counters: 7 tens is 70. Teacher words “Count in tens: 10, 20, 30 …” ELL access Frame: “7 tens is ___.” Point to each counter. Tier 2 access Touch each counter as you say the ten. Watch for Writing 7. Response: “Each counter is 10. Count in tens.” If stuck Gate: if counting in 10s is not secure, run the TA pre-teach (3 ones vs 3 tens) first. '}]",
+  "files": [
+   "defs/g2_multiples_of_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "3 tens and 4 ones =",
+     "a": "34",
+     "slide": "3 tens and 4 ones = ___"
+    },
+    "high": {
+     "q": "600 + 70 + 2 =",
+     "a": "672",
+     "slide": "600 + 70 + 2 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 4 =",
+     "a": "10",
+     "slide": "6 + 4 = ___"
+    },
+    "high": {
+     "q": "46 + 30 =",
+     "a": "76",
+     "slide": "46 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "9 − 5 =",
+     "a": "4",
+     "slide": "9 − 5 = ___"
+    },
+    "high": {
+     "q": "85 − 40 =",
+     "a": "45",
+     "slide": "85 − 40 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "How much? [picture] ¢",
+     "a": "12¢",
+     "slide": "A dime and 2 pennies. How much?"
+    },
+    "high": {
+     "q": "How much? [picture] ¢",
+     "a": "40¢",
+     "slide": "A quarter, a dime and a nickel. How much?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G2_Multiples_of_2",
+  "grade": "Grade 2",
+  "title": "Multiples of 2",
+  "ccss": "2.OA.C.3, 2.OA.C.4",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 3",
+  "ican": "I can find multiples of 2 and tell if a number is even.",
+  "prereq": "[{'q': ' 2 + 2 + 2 = ', 'a': '6', 'slide': '2 + 2 + 2 = ___', 'guide': ' Teaching point Repeated addition of 2. Teacher words “2 + 2 + 2? Count in 2s.” ELL access Read the sum aloud together: “2 plus 2 plus 2.” Frame: “Three 2s is ___.” Tier 2 access Use pairs of counters and touch each pair. Watch for 2 + 2 + 2 = 4 (adding two 2s). Response: “How many 2s can you see? Touch each one.” '}, {'q': 'Count in 2s. 24, 26, 28, ', 'a': '30', 'slide': 'Count in 2s: 24, 26, 28, ___', 'guide': ' Teaching point Count on in 2s from 24. Teacher words “24, 26, 28… keep going.” ELL access Point to each number as the class says it. Frame: “After 28 comes ___.” Tier 2 access Count along a number line in 2s. Watch for 29 (adding 1). Response: “Each step is 2. 28 and 2 more is…?” If stuck Gate: if counting in 2s is not secure, use the TA pre-teach (counting stick in 2s) first. '}, {'q': 'How many groups of 2? [picture] groups ', 'a': '4', 'slide': 'How many groups of 2?', 'guide': ' Teaching point Count groups of 2. Teacher words “How many groups of 2?” ELL access Point to each plate: “one group of 2…” Frame: “There are ___ groups.” Tier 2 access Students touch each plate and tally one mark per plate. Watch for Answering 8 (the total). Response: “That is the counters. How many plates?” '}]",
+  "files": [
+   "defs/g2_multiples_of_2.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Double",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 50, 60, 70,",
+     "a": "80",
+     "slide": "Count in 10s: 50, 60, 70, ___"
+    },
+    "high": {
+     "q": "Count back in 10s. 100, 90, 80,",
+     "a": "70",
+     "slide": "Count back in 10s: 100, 90, 80, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 5 =",
+     "a": "10",
+     "slide": "5 + 5 = ___"
+    },
+    "high": {
+     "q": "16 + 4 =",
+     "a": "20",
+     "slide": "16 + 4 = ___"
+    }
+   },
+   {
+    "domain": "Double",
+    "low": {
+     "q": "Double 4 =",
+     "a": "8",
+     "slide": "Double 4 = ___"
+    },
+    "high": {
+     "q": "Double 9 =",
+     "a": "18",
+     "slide": "Double 9 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "2 m = cm",
+     "a": "200",
+     "slide": "2 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G2_Multiplication_equal_groups",
+  "grade": "Grade 2",
+  "title": "Multiplication - equal groups",
+  "ccss": "2.OA.C.4, 3.OA.A.1",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 1",
+  "ican": "I can make and describe equal groups.",
+  "prereq": "[{'q': 'How many in this group? [picture] ', 'a': '6', 'slide': 'How many counters in the group?', 'guide': ' Teaching point Count one group reliably. Teacher words “Touch each one and count.” ELL access Count aloud together, pointing. Frame: “There are ___ in the group.” Tier 2 access Give 6 real counters on a plate. Move each one as it is counted. Watch for Counting a counter twice or skipping one. Response: “Touch and move each one. Count again.” If stuck Gate: if counting one by one is not secure, run the TA pre-teach before the lesson. '}, {'q': 'Are the groups equal? [picture] equal not equal ', 'a': 'not equal (3, 3 and 2)', 'slide': 'Are the groups equal or not equal?', 'guide': ' Teaching point Equal means the same number in every group. Teacher words “Count each plate. Are they all the same?” ELL access Teach “equal” with two hands level, “not equal” with one hand up. Frame: “They are not equal because ___.” Tier 2 access Forced choice: “Equal or not equal?” Then count each plate. Watch for Saying equal because there are 3 plates. Response: “Count what is ON each plate: 3, 3, 2.” '}, {'q': 'Equal means … the same different ', 'a': 'the same', 'slide': 'Equal means the same or different?', 'guide': ' Teaching point The word equal means the same. Teacher words “Equal means the same.” ELL access Choral: “Equal means the same.” Point to two equal towers of cubes. Tier 2 access Show 2 towers of 4 cubes, then 4 and 2. “Which pair is equal?” Watch for Choosing “different”. Response: show two equal towers: “Same height, same number. Equal.” '}]",
+  "files": [
+   "defs/g2_multiplication_equal_groups.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "4 tens and 6 ones =",
+     "a": "46",
+     "slide": "4 tens and 6 ones = ___"
+    },
+    "high": {
+     "q": "300 + 50 + 2 =",
+     "a": "352",
+     "slide": "300 + 50 + 2 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 5 + 5 =",
+     "a": "15",
+     "slide": "5 + 5 + 5 = ___"
+    },
+    "high": {
+     "q": "34 + 20 =",
+     "a": "54",
+     "slide": "34 + 20 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "10 − 4 =",
+     "a": "6",
+     "slide": "10 − 4 = ___"
+    },
+    "high": {
+     "q": "65 − 30 =",
+     "a": "35",
+     "slide": "65 − 30 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "How much? [picture] ¢",
+     "a": "7¢",
+     "slide": "A nickel and 2 pennies. How much?"
+    },
+    "high": {
+     "q": "How much? [picture] ¢",
+     "a": "26¢",
+     "slide": "2 dimes, a nickel and a penny. How much?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G2_One_step_word_problems_bar_models",
+  "grade": "Grade 2",
+  "title": "Solve one-step word problems using bar models",
+  "ccss": "2.OA.A.1",
+  "wrm": "Custom CCSS lesson · #17",
+  "ican": "I can draw a bar model to solve a word problem.",
+  "prereq": "[{'q': 'Find the part. [picture] ? = ', 'a': '4', 'slide': 'The whole is 10. One part is 6. What is the other part?', 'guide': ' Teaching point Find a missing part to 10. Teacher words “6 and what make 10?” ELL access Frame: “The other part is ___.” Tier 2 access Ten frame with 6 counters; count the gaps. Watch for Writing 16 (adding). Response: “The parts make 10. Is 16 smaller than 10?” If stuck Gate: if parts and wholes to 10 are not secure, use objects within 20 first. '}, {'q': '“How many altogether?” add / subtract ', 'a': 'add', 'slide': 'How many altogether? Add or subtract?', 'guide': ' Teaching point Altogether means the whole: add. Teacher words “Altogether means all of it.” ELL access Gesture: hands come together. Tier 2 access Push two piles of cubes together. Watch for Circling subtract. Response: “Put them together: add.” '}, {'q': ' 35 + 20 = ', 'a': '55', 'slide': '35 + 20 = ___', 'guide': ' Teaching point Add tens: the ones stay. Teacher words “35 and 2 more tens.” ELL access Frame: “35 + 20 = ___.” Tier 2 access Base 10: add 2 rods. Watch for Writing 37. Response: “20 is 2 tens, not 2 ones.” '}]",
+  "files": [
+   "defs/g2_one_step_bar_models.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "40 + 7 =",
+     "a": "47",
+     "slide": "40 + 7 = ___"
+    },
+    "high": {
+     "q": "300 + 60 + 9 =",
+     "a": "369",
+     "slide": "300 + 60 + 9 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "23 + 10 =",
+     "a": "33",
+     "slide": "23 + 10 = ___"
+    },
+    "high": {
+     "q": "36 + 27 =",
+     "a": "63",
+     "slide": "36 + 27 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "48 − 10 =",
+     "a": "38",
+     "slide": "48 − 10 = ___"
+    },
+    "high": {
+     "q": "62 − 25 =",
+     "a": "37",
+     "slide": "62 − 25 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "5 dimes = ¢",
+     "a": "50¢",
+     "slide": "5 dimes = ___¢"
+    },
+    "high": {
+     "q": "3 quarters = ¢",
+     "a": "75¢",
+     "slide": "3 quarters = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G2_Two_step_word_problems",
+  "grade": "Grade 2",
+  "title": "Solve two-step word problems identifying both operations",
+  "ccss": "2.OA.A.1",
+  "wrm": "Custom CCSS lesson · #18",
+  "ican": "I can solve a word problem in two steps and name each operation.",
+  "prereq": "[{'q': ' [picture] ? = ', 'a': '65', 'slide': 'The parts are 40 and 25. What is the whole?', 'guide': ' Teaching point Find the whole from two parts. Teacher words “The whole is missing. Add.” ELL access Frame: “The whole is ___.” Tier 2 access Base 10: 4 tens and 2 tens 5 ones. Watch for Writing 15 (subtracting). Response: “The ? is on top: add.” If stuck Gate: if one-step bars are not secure, teach lesson #17 first. '}, {'q': '“How many are left?” add / subtract ', 'a': 'subtract', 'slide': 'How many are left? Add or subtract?', 'guide': ' Teaching point Left means subtract. Teacher words “Left: what stays after some go.” ELL access Gesture: wave goodbye for “left”. Tier 2 access Take counters away and count what stays. Watch for Circling add. Response: “Some went away. Fewer now.” '}, {'q': ' 70 − 30 = ', 'a': '40', 'slide': '70 − 30 = ___', 'guide': ' Teaching point Subtract tens. Teacher words “7 tens take away 3 tens.” ELL access Frame: “70 − 30 = ___.” Tier 2 access Take 3 rods from 7. Watch for Writing 4. Response: “4 tens: 40.” '}]",
+  "files": [
+   "defs/g2_two_step_word_problems.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "10 more than 46 =",
+     "a": "56",
+     "slide": "10 more than 46 = ___"
+    },
+    "high": {
+     "q": "10 less than 403 =",
+     "a": "393",
+     "slide": "10 less than 403 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "32 + 25 =",
+     "a": "57",
+     "slide": "32 + 25 = ___"
+    },
+    "high": {
+     "q": "48 + 36 =",
+     "a": "84",
+     "slide": "48 + 36 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "67 − 24 =",
+     "a": "43",
+     "slide": "67 − 24 = ___"
+    },
+    "high": {
+     "q": "80 − 47 =",
+     "a": "33",
+     "slide": "80 − 47 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "25¢ + 10¢ = ¢",
+     "a": "35¢",
+     "slide": "25¢ + 10¢ = ___¢"
+    },
+    "high": {
+     "q": "$1 − 35¢ = ¢",
+     "a": "65¢",
+     "slide": "$1 − 35¢ = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G2_Use_arrays",
+  "grade": "Grade 2",
+  "title": "Use arrays",
+  "ccss": "2.OA.C.4",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 2",
+  "ican": "I can read an array in rows and in columns.",
+  "prereq": "[{'q': ' [picture] 4 lots of 2 = ', 'a': '8', 'slide': '4 lots of 2 = ___', 'guide': ' Teaching point “Lots of” means equal groups. Teacher words “4 lots of 2. Count in 2s.” ELL access Frame: “4 lots of 2 is ___.” Point to each group as you say it. Tier 2 access Count in 2s on fingers: 2, 4, 6, 8. Watch for Answering 6 (4 + 2). Response: “4 groups, 2 in each. Count them all.” If stuck Gate: if equal groups are not secure, go back to making equal groups with counters. '}, {'q': ' 5 + 5 + 5 = ', 'a': '15', 'slide': '5 + 5 + 5 = ___', 'guide': ' Teaching point Repeated addition of the same number. Teacher words “5 + 5 + 5. Count in 5s.” ELL access Read it chorally: “5 plus 5 plus 5.” Frame: “Three 5s is ___.” Tier 2 access Count in 5s on a hand: 5, 10, 15. Watch for Answering 10 (adding two 5s). Response: “Touch each 5. How many 5s?” '}, {'q': 'Is it a row or a column? [picture] row column ', 'a': 'row (it goes across)', 'slide': 'Is it a row or a column?', 'guide': ' Teaching point A row goes across; a column goes down. Teacher words “Sweep your hand. Across or down?” ELL access Gesture: arm across for “row”, arm down for “column”. Chorus each word. Tier 2 access Forced choice with the gesture: “Across is a row. Is this across?” Watch for Calling it a column. Response: “It goes across, like a row of chairs.” '}]",
+  "files": [
+   "defs/g2_use_arrays.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "1 more than 59 =",
+     "a": "60",
+     "slide": "1 more than 59 = ___"
+    },
+    "high": {
+     "q": "10 more than 295 =",
+     "a": "305",
+     "slide": "10 more than 295 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "4 + 4 + 4 =",
+     "a": "12",
+     "slide": "4 + 4 + 4 = ___"
+    },
+    "high": {
+     "q": "48 + 6 =",
+     "a": "54",
+     "slide": "48 + 6 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "15 − 5 =",
+     "a": "10",
+     "slide": "15 − 5 = ___"
+    },
+    "high": {
+     "q": "72 − 8 =",
+     "a": "64",
+     "slide": "72 − 8 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "How much? [picture] ¢",
+     "a": "21¢",
+     "slide": "2 dimes and a penny. How much?"
+    },
+    "high": {
+     "q": "How much? [picture] ¢",
+     "a": "40¢",
+     "slide": "A quarter, a dime and a nickel. How much?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G2_Multiples_of_5_and_10",
+  "grade": "Grade 2",
+  "title": "Multiples of 5 and 10",
+  "ccss": "2.NBT.A.2, 2.OA.C.4",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
+  "ican": "I can find multiples of 5 and 10 and explain how I know.",
+  "prereq": "[{'q': 'Count in 5s. 30, 35, 40, ', 'a': '45', 'slide': 'Count in 5s: 30, 35, 40, ___', 'guide': ' Teaching point Count on in 5s. Teacher words “30, 35, 40… keep going.” ELL access Point to each number as the class says it. Frame: “After 40 comes ___.” Tier 2 access Count along a number line in 5s, or hold up one hand per 5. Watch for Adding 1 (41) instead of 5. Response: “Each step is 5. 40 and 5 more is…?” If stuck Gate: if counting in 5s and 10s is not fluent, run the TA pre-teach: number line in 5s, then in 10s. '}, {'q': 'Count in 10s. 30, 40, 50, ', 'a': '60', 'slide': 'Count in 10s: 30, 40, 50, ___', 'guide': ' Teaching point Count on in 10s. Teacher words “30, 40, 50… keep going.” ELL access Students say the count together, then a partner says it alone. Frame: “After 50 comes ___.” Tier 2 access Count on a hundred square, one row down each time. Watch for 51 (adding 1). Response: “Count in 10s. Go one row down on the hundred square.” '}, {'q': 'What is the ones digit in 45? 4 5 ', 'a': '5', 'slide': 'What is the ones digit in 45? 4 or 5?', 'guide': ' Teaching point The ones digit is the last digit. Teacher words “Point to the ones digit in 45.” ELL access Say “ones” and point to the last digit; students repeat. Tier 2 access Show 45 on a place value chart with tens and ones columns. Watch for Choosing 4 (the tens). Response: “The ones digit is the last one, on the right.” '}]",
+  "files": [
+   "defs/g2_multiples_of_5_and_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 2s. 8, 10, 12,",
+     "a": "14",
+     "slide": "Count in 2s: 8, 10, 12, ___"
+    },
+    "high": {
+     "q": "Count in 100s. 300, 400, 500,",
+     "a": "600",
+     "slide": "Count in 100s: 300, 400, 500, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 7 =",
+     "a": "13",
+     "slide": "6 + 7 = ___"
+    },
+    "high": {
+     "q": "45 + 30 =",
+     "a": "75",
+     "slide": "45 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 6 =",
+     "a": "12",
+     "slide": "2 × 6 = ___"
+    },
+    "high": {
+     "q": "Double 7 =",
+     "a": "14",
+     "slide": "Double 7 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G2_Multiply_by_3",
+  "grade": "Grade 2",
+  "title": "Multiply by 3",
+  "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 6",
+  "ican": "I can multiply by 3 using equal groups of 3.",
+  "prereq": "[{'q': 'Count in 3s. 3, 6, 9, ', 'a': '12', 'slide': 'Count in 3s: 3, 6, 9, ___', 'guide': ' Teaching point Count on in 3s. Teacher words “3, 6, 9… keep going.” ELL access Point to each number as the class says it together. Frame: “After 9 comes ___.” Tier 2 access Jump along a number line in 3s with a finger. Watch for Counting the start number: 3, 4, 5. Response: “Start at 3. Jump 3 more: 6.” If stuck Gate: if counting in 3s is not secure, run the TA pre-teach (count on and back in 3s on the number line). '}, {'q': 'How many groups? [picture] groups of 3 ', 'a': '4', 'slide': 'How many groups of 3?', 'guide': ' Teaching point Count the groups, not the counters. Teacher words “How many groups? How many in each?” ELL access Point to each plate: “one group, two groups…” Frame: “There are ___ groups of 3.” Tier 2 access Students put a finger on each plate and tally one mark per plate. Watch for Answering 12 (the total). Response: “That is the counters. How many plates?” '}, {'q': ' 3 + 3 + 3 = ', 'a': '9', 'slide': '3 + 3 + 3 = ___', 'guide': ' Teaching point Repeated addition of 3. Teacher words “3 + 3 + 3? Count in 3s.” ELL access Read the sum aloud together: “3 plus 3 plus 3.” Frame: “Three 3s is ___.” Tier 2 access Build 3 towers of 3 cubes and count all. Watch for 3 + 3 + 3 = 6 (adding only two 3s). Response: “How many 3s can you see? Touch each one.” '}]",
+  "files": [
+   "defs/g2_multiply_by_3.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 5s. 10, 15, 20,",
+     "a": "25",
+     "slide": "Count in 5s: 10, 15, 20, ___"
+    },
+    "high": {
+     "q": "Count back in 10s. 90, 80, 70,",
+     "a": "60",
+     "slide": "Count back in 10s: 90, 80, 70, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "8 + 5 =",
+     "a": "13",
+     "slide": "8 + 5 = ___"
+    },
+    "high": {
+     "q": "26 + 7 =",
+     "a": "33",
+     "slide": "26 + 7 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 4 =",
+     "a": "20",
+     "slide": "5 × 4 = ___"
+    },
+    "high": {
+     "q": "10 × 7 =",
+     "a": "70",
+     "slide": "10 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "1 hour = minutes",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G2_Multiply_by_4",
+  "grade": "Grade 2",
+  "title": "Multiply by 4",
+  "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 9",
+  "ican": "I can multiply by 4 using equal groups of 4 and doubling.",
+  "prereq": "[{'q': 'Count in 4s. 4, 8, 12, ', 'a': '16', 'slide': 'Count in 4s: 4, 8, 12, ___', 'guide': ' Teaching point Count on in 4s. Teacher words “4, 8, 12… keep going.” ELL access Point to each number as students say it together. Frame: “After 12 comes ___.” Tier 2 access Count along a number line in 4s, or whisper 1, 2, 3 and say the 4s loudly. Watch for Uneven steps such as 14. Response: “Start at 12. Count on 4 more on your fingers: 13, 14, 15, 16.” If stuck Gate: if counting in 4s is not reliable, run the TA pre-teach first. '}, {'q': ' Double 6 = ', 'a': '12', 'slide': 'Double 6 = ___', 'guide': ' Teaching point Double a number. Teacher words “Double 6? 6 and 6 more.” ELL access Pre-teach “double” with two hands showing the same number. Frame: “Double 6 is ___.” Tier 2 access Build 6 and 6 more on two ten frames and count the total. Watch for Double 6 = 8 (adding 2). Response: “Double means the same number again. 6 and 6.” '}, {'q': 'How many groups of 4? [picture] groups ', 'a': '3', 'slide': 'How many groups of 4?', 'guide': ' Teaching point Count the groups, not the counters. Teacher words “How many groups? How many in each?” ELL access Point to each plate: “one group of 4, two groups of 4…” Frame: “There are ___ groups.” Tier 2 access Students circle each group with a finger and tally one mark per group. Watch for Answering 12 (the total). Response: “That is how many counters. How many groups?” '}]",
+  "files": [
+   "defs/g2_multiply_by_4.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 2s. 14, 16, 18,",
+     "a": "20",
+     "slide": "Count in 2s: 14, 16, 18, ___"
+    },
+    "high": {
+     "q": "Count in 3s. 15, 18, 21,",
+     "a": "24",
+     "slide": "Count in 3s: 15, 18, 21, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 7 =",
+     "a": "14",
+     "slide": "7 + 7 = ___"
+    },
+    "high": {
+     "q": "34 + 20 =",
+     "a": "54",
+     "slide": "34 + 20 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 3 =",
+     "a": "9",
+     "slide": "3 × 3 = ___"
+    },
+    "high": {
+     "q": "6 × 3 =",
+     "a": "18",
+     "slide": "6 × 3 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "10¢ + 5¢ = ¢",
+     "a": "15¢",
+     "slide": "10¢ + 5¢ = ___¢"
+    },
+    "high": {
+     "q": "25¢ + 25¢ = ¢",
+     "a": "50¢",
+     "slide": "25¢ + 25¢ = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G2_The_3_times_table",
+  "grade": "Grade 2",
+  "title": "The 3 times-table",
+  "ccss": "2.OA.C.4, 3.OA.C.7",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 8",
+  "ican": "I can count in 3s and use the 3 times-table to multiply and divide.",
+  "prereq": "[{'q': 'Count in 3s. 12, 15, 18, ', 'a': '21', 'slide': 'Count in 3s: 12, 15, 18, ___', 'guide': ' Teaching point Count on in 3s from 12. Teacher words “12, 15, 18… keep going.” ELL access Point to each number as the class says it. Frame: “After 18 comes ___.” Tier 2 access Count along a 3s track with a finger. Watch for 19 (adding 1). Response: “18 and 3 more. Count on 3 fingers: 19, 20, 21.” If stuck Gate: if counting in 3s is not secure, run the TA pre-teach (3s track, towers of 3) first. '}, {'q': ' 5 × 3 = ', 'a': '15', 'slide': '5 × 3 = ___', 'guide': ' Teaching point Recall 5 × 3. Teacher words “5 groups of 3? How do you know?” ELL access Read “5 times 3” as “5 groups of 3”. Frame: “5 groups of 3 is ___.” Tier 2 access Count in 3s on fingers: 3, 6, 9, 12, 15. Watch for Writing 8 (5 + 3). Response: “Times means groups. 5 groups of 3. Count in 3s.” '}, {'q': 'How many groups of 3? [picture] × 3 ', 'a': '4', 'slide': 'How many groups of 3?', 'guide': ' Teaching point Count the groups of 3. Teacher words “How many groups? How many in each?” ELL access Point to each plate: “one group of 3, two groups…” Frame: “There are ___ groups.” Tier 2 access Students touch each plate and tally one mark per plate. Watch for Answering 12 (the total). Response: “That is the counters. How many plates?” '}]",
+  "files": [
+   "defs/g2_the_3_times_table.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Time"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 20, 30, 40,",
+     "a": "50",
+     "slide": "Count in 10s: 20, 30, 40, ___"
+    },
+    "high": {
+     "q": "Count in 5s. 55, 60, 65,",
+     "a": "70",
+     "slide": "Count in 5s: 55, 60, 65, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "9 + 4 =",
+     "a": "13",
+     "slide": "9 + 4 = ___"
+    },
+    "high": {
+     "q": "38 + 5 =",
+     "a": "43",
+     "slide": "38 + 5 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 2 =",
+     "a": "8",
+     "slide": "4 × 2 = ___"
+    },
+    "high": {
+     "q": "7 × 5 =",
+     "a": "35",
+     "slide": "7 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Time",
+    "low": {
+     "q": "Circle the shorter time. 1 minute 1 hour",
+     "a": "1 minute",
+     "slide": "Which is shorter: 1 minute or 1 hour?"
+    },
+    "high": {
+     "q": "half an hour = minutes",
+     "a": "30",
+     "slide": "Half an hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G2_Doubling_and_halving",
+  "grade": "Grade 2",
+  "title": "Doubling and halving",
+  "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
+  "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
+  "ican": "I can double a number (× 2) and halve a number (÷ 2).",
+  "prereq": "[{'q': ' 8 ÷ 2 = ', 'a': '4', 'slide': '8 ÷ 2 = ___', 'guide': ' Teaching point Recall a ÷ 2 fact. Teacher words “8 ÷ 2? How do you know?” ELL access Read “÷ 2” as “shared into 2”. Frame: “8 shared into 2 is ___.” Tier 2 access Count in 2s on fingers or along a 2s number track, or deal 8 counters into 2 cups. Watch for Writing 6 (8 take away 2). Response: “Share 8 into 2 equal groups. How many in one?” If stuck Gate: if × 2 and ÷ 2 facts are not secure, rehearse on a 2s track and run the TA pre-teach first. '}, {'q': ' 6 + 6 = ', 'a': '12', 'slide': '6 + 6 = ___', 'guide': ' Teaching point Add a number to itself. Teacher words “6 + 6? How do you know?” ELL access Show 6 fingers and 6 fingers: “6 and 6 more.” Frame: “6 and 6 is ___.” Tier 2 access Build both numbers on ten frames and count all. Watch for 6 + 6 = 8 (adding 2). Response: “Add 6, not 2. Show me 6 and 6 more.” '}, {'q': 'Are the 2 parts equal ? [picture] Yes No ', 'a': 'No (4 and 3)', 'slide': 'Are the 2 parts equal? 4 counters and 3 counters.', 'guide': ' Teaching point Equal means the same number in each part. Teacher words “Are the two parts equal? How do you know?” ELL access Point to each part and say “equal” or “not equal”. Gesture equal with two flat level hands. Tier 2 access Line up the two groups one to one so the extra counter stands out. Watch for Saying yes because there are 2 parts. Response: “Count each part. Are they the same?” '}]",
+  "files": [
+   "defs/g2_doubling_and_halving.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 30, 40, 50,",
+     "a": "60",
+     "slide": "Count in 10s: 30, 40, 50, ___"
+    },
+    "high": {
+     "q": "Count in 5s. 35, 40, 45,",
+     "a": "50",
+     "slide": "Count in 5s: 35, 40, 45, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 3 =",
+     "a": "10",
+     "slide": "7 + 3 = ___"
+    },
+    "high": {
+     "q": "13 + 5 =",
+     "a": "18",
+     "slide": "13 + 5 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 10 =",
+     "a": "30",
+     "slide": "3 × 10 = ___"
+    },
+    "high": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "10¢ + 5¢ = ¢",
+     "a": "15¢",
+     "slide": "10¢ + 5¢ = ___¢"
+    },
+    "high": {
+     "q": "20¢ + 50¢ = ¢",
+     "a": "70¢",
+     "slide": "20¢ + 50¢ = ___¢"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G2_Odd_and_even_numbers",
+  "grade": "Grade 2",
+  "title": "Odd and even numbers",
+  "ccss": "2.OA.C.3",
+  "wrm": "Custom CCSS lesson · #27",
+  "ican": "I can tell if a number is odd or even. I can write an even number as a double.",
+  "prereq": "[{'q': 'Count in 2s. 2, 4, 6, ', 'a': '8', 'slide': 'Count in 2s: 2, 4, 6, ___', 'guide': ' Teaching point Count on in 2s from 2. Teacher words “2, 4, 6… what comes next?” ELL access Point to each number as the class says it. Frame: “After 6 comes ___.” Tier 2 access Say the numbers quietly and the 2s loudly: 1, 2 , 3, 4 . Or tap a number track. Watch for Counting in 1s (writing 7). Response: “Each step is 2. 6 and 2 more is…?” If stuck Gate: if counting in 2s is not secure, pair cubes and count the pairs in 2s before the lesson. '}, {'q': ' 5 + 5 = ', 'a': '10', 'slide': '5 + 5 = ___', 'guide': \" Teaching point Know a double: 5 + 5. Teacher words “5 and 5 more. How many?” ELL access Show two open hands: “5 and 5.” Frame: “5 and 5 is ___.” Tier 2 access Show 5 fingers on each hand. Watch for Writing 9 or 11 (counting on wrong). Response: “Count all my fingers with me.” If stuck Doubles are the doubles facts of today's lesson. If not secure, model with cubes. \"}, {'q': 'Are the 2 groups equal ? [picture] Yes No ', 'a': 'Yes (3 and 3)', 'slide': 'Are the 2 groups equal? 3 counters and 3 counters.', 'guide': ' Teaching point See if 2 groups are equal. Teacher words “Count each group. Are they the same?” ELL access Teach “equal” = the same. Students point to each group and say the number. Tier 2 access EE.2.OA.3: match the counters one to one with a finger across the two boxes. Watch for Answering from the box size, not the counters. Response: “Count the counters in each box.” '}]",
+  "files": [
+   "defs/g2_odd_and_even_numbers.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is 1 more ? 39 →",
+     "a": "40",
+     "slide": "1 more than 39 is ___"
+    },
+    "high": {
+     "q": "What is 10 more ? 57 →",
+     "a": "67",
+     "slide": "10 more than 57 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 3 =",
+     "a": "9",
+     "slide": "6 + 3 = ___"
+    },
+    "high": {
+     "q": "25 + 20 =",
+     "a": "45",
+     "slide": "25 + 20 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 2 =",
+     "a": "10",
+     "slide": "5 × 2 = ___"
+    },
+    "high": {
+     "q": "3 × 4 =",
+     "a": "12",
+     "slide": "3 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "A door is about… 2 cm 2 m",
+     "a": "2 m",
+     "slide": "A door is about 2 cm or 2 m tall?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G2_Reasoning_about_multiplication",
+  "grade": "Grade 2",
+  "title": "Reasoning about multiplication",
+  "ccss": "2.OA.C.4, 3.OA.B.5",
+  "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
+  "ican": "I can compare multiplications and divisions with or =.",
+  "prereq": "[{'q': 'What does 5 × 4 mean? 5 lots of 4 5 + 4 ', 'a': '5 lots of 4', 'slide': 'What does 5 × 4 mean? 5 lots of 4, or 5 + 4?', 'guide': ' Teaching point Read × as “lots of”. Teacher words “What does 5 × 4 mean?” ELL access Chorus: “5 lots of 4.” Point to 5 groups of 4 cubes. Tier 2 access Show 5 cups with 4 cubes in each next to the two choices. Watch for Choosing 5 + 4. Response: “Times means lots of. 5 lots of 4.” If stuck Gate: if “lots of” is not secure, run the TA pre-teach: 15 cubes as 5 groups of 3, then 3 groups of 5. '}, {'q': 'Which shows this array? [picture] 2 × 5 2 × 4 ', 'a': '2 × 5', 'slide': '2 rows of 5. Which shows this array: 2 × 5 or 2 × 4?', 'guide': ' Teaching point Match an array to a multiplication. Teacher words “How many rows? How many in each row?” ELL access Pre-teach “row” with an arm sweep across. Frame: “2 rows of ___.” Tier 2 access Build the array with counters first. Watch for Choosing 2 × 4 by miscounting a row. Response: “Touch each counter in one row.” '}, {'q': ' 4 × 5 = ', 'a': '20', 'slide': '4 × 5 = ___', 'guide': ' Teaching point Recall a fact from the 4s or 5s. Teacher words “4 × 5? How do you know?” ELL access Read it as “4 lots of 5”. Frame: “4 lots of 5 is ___.” Tier 2 access Skip count in 5s on fingers. Watch for Writing 9 (4 + 5). Response: “4 lots of 5. Count in 5s 4 times.” '}]",
+  "files": [
+   "defs/g2_reasoning_about_multiplication.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 3s. 3, 6, 9,",
+     "a": "12",
+     "slide": "Count in 3s: 3, 6, 9, ___"
+    },
+    "high": {
+     "q": "Count in 4s. 12, 16, 20,",
+     "a": "24",
+     "slide": "Count in 4s: 12, 16, 20, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "9 + 6 =",
+     "a": "15",
+     "slide": "9 + 6 = ___"
+    },
+    "high": {
+     "q": "37 + 20 =",
+     "a": "57",
+     "slide": "37 + 20 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 4 =",
+     "a": "8",
+     "slide": "2 × 4 = ___"
+    },
+    "high": {
+     "q": "8 × 3 =",
+     "a": "24",
+     "slide": "8 × 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "1 kg = g",
+     "a": "1000",
+     "slide": "1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G2_The_4_times_table",
+  "grade": "Grade 2",
+  "title": "The 4 times-table",
+  "ccss": "2.OA.C.4, 3.OA.C.7",
+  "wrm": "WRM Year 3 · Autumn Block 3 · Step 11",
+  "ican": "I can count in 4s and use the 4 times-table.",
+  "prereq": "[{'q': 'Count in 4s. 4, 8, 12, ', 'a': '16', 'slide': 'Count in 4s: 4, 8, 12, ___', 'guide': ' Teaching point Count on in 4s from 4. Teacher words “4, 8, 12… keep going.” ELL access Point to each number as the class says it. Frame: “After 12 comes ___.” Tier 2 access Count along a number track, or say the numbers quietly and the 4s loudly: 1, 2, 3, 4 . Watch for Adding 2 or 3 instead of 4 (uneven steps). Response: “12 and 4 more. Count on 4 fingers.” If stuck Gate: if counting in 4s is not secure, run the TA pre-teach: build towers of 4 cubes and count the towers in 4s. '}, {'q': ' 6 × 2 = ', 'a': '12', 'slide': '6 × 2 = ___', 'guide': ' Teaching point Recall a 2 times-table fact. Teacher words “6 × 2? How do you know?” ELL access Read “6 times 2” as “6 groups of 2”. Frame: “6 groups of 2 is ___.” Tier 2 access Count in 2s on fingers: 2, 4, 6, 8, 10, 12. Watch for Writing 8 (6 + 2). Response: “Times means groups. 6 groups of 2. Count in 2s.” If stuck Gate: the 4s build on the 2s. If the 2s are not secure, practise the 2s first. '}, {'q': 'How many? [picture] ', 'a': '12', 'slide': '3 rows of 4 counters. How many?', 'guide': ' Teaching point Read an array: rows times the number in each row. Teacher words “How many rows? How many in each row?” ELL access Point: “row” (across), then count. Students point and repeat. Tier 2 access Cover all but one row with paper; reveal one row at a time and count on in 4s. Watch for Counting every counter one by one. Response: “Each row is 4. Count the rows in 4s: 4, 8, 12.” '}]",
+  "files": [
+   "defs/g2_the_4_times_table.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 2s. 6, 8, 10,",
+     "a": "12",
+     "slide": "Count in 2s: 6, 8, 10, ___"
+    },
+    "high": {
+     "q": "Count in 50s. 50, 100, 150,",
+     "a": "200",
+     "slide": "Count in 50s: 50, 100, 150, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "8 + 4 =",
+     "a": "12",
+     "slide": "8 + 4 = ___"
+    },
+    "high": {
+     "q": "46 + 30 =",
+     "a": "76",
+     "slide": "46 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 5 =",
+     "a": "15",
+     "slide": "3 × 5 = ___"
+    },
+    "high": {
+     "q": "3 × 7 =",
+     "a": "21",
+     "slide": "3 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "100 cm = m",
+     "a": "1",
+     "slide": "100 cm = ___ m"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G2_Estimate_on_a_number_line_to_1000",
+  "grade": "Grade 2",
+  "title": "Estimate on a number line to 1,000",
+  "ccss": "2.MD.B.6, 2.NBT.A.1",
+  "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
+  "ican": "I can find halfway and estimate where numbers go on a number line to 1,000.",
+  "prereq": "[{'q': ' Half of 10 = ', 'a': '5', 'slide': 'Half of 10 = ___', 'guide': ' Teaching point Halve a small number. Teacher words “Half of 10? Share 10 into 2 equal groups.” ELL access Frame: “Half of 10 is ___.” Tier 2 access Split 10 cubes into two equal towers. Watch for Answering 2 or 20. Response: “Half means 2 equal parts. How many in each?” '}, {'q': ' 100 ÷ 2 = ', 'a': '50', 'slide': '100 ÷ 2 = ___', 'guide': ' Teaching point Halve 100: the midpoint of 0 and 100. Teacher words “100 ÷ 2? 50 and 50 make 100.” ELL access Gesture: two hands making two equal halves. Tier 2 access Fold a 0 to 100 paper strip in half and read the middle. Watch for Answering 98 (subtracting 2). Response: “÷ 2 means split into 2 equal parts.” '}, {'q': ' 1,000 ÷ 2 = ', 'a': '500', 'slide': '1,000 ÷ 2 = ___', 'guide': ' Teaching point Halve 1,000: the midpoint of 0 and 1,000. Teacher words “If half of 10 is 5 and half of 100 is 50, half of 1,000 is…?” ELL access Choral: “5, 50, 500.” Tier 2 access Show 10 flats; split them into two piles of 5 flats. Watch for Answering 50. Response: “1,000 is ten 100s. Half is five 100s.” If stuck Gate: if halving is not secure, estimating is not accessible. Secure halfway of 0 and 1,000 first. '}]",
+  "files": [
+   "defs/g2_estimate_number_line_to_1000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 100s. 300, 400, 500,",
+     "a": "600",
+     "slide": "Count in 100s: 300, 400, 500, ___"
+    },
+    "high": {
+     "q": "6 hundreds, 4 tens, 2 ones.",
+     "a": "642",
+     "slide": "6 hundreds, 4 tens, 2 ones = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "50 + 50 =",
+     "a": "100",
+     "slide": "50 + 50 = ___"
+    },
+    "high": {
+     "q": "350 + 100 =",
+     "a": "450",
+     "slide": "350 + 100 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 10 =",
+     "a": "50",
+     "slide": "5 × 10 = ___"
+    },
+    "high": {
+     "q": "4 × 8 =",
+     "a": "32",
+     "slide": "4 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "1 kg = g",
+     "a": "1,000",
+     "slide": "1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G2_Number_line_to_100",
+  "grade": "Grade 2",
+  "title": "Number line to 100",
+  "ccss": "2.MD.B.6, 2.NBT.A.1",
+  "wrm": "WRM Year 3 · Autumn Block 1 · Step 3",
+  "ican": "I can find what each interval is worth and read numbers on a number line to 100.",
+  "prereq": "[{'q': 'Count in 10s. 40, 50, 60, ', 'a': '70', 'slide': 'Count in 10s: 40, 50, 60, ___', 'guide': ' Teaching point Count on in 10s. Teacher words “40, 50, 60… what comes next?” ELL access Choral count in 10s with a hand jump for each ten. Tier 2 access Count along 10 rods, touching each one. Watch for Saying 61 (counting in 1s). Response: “Jump a whole ten: 60, 70.” If stuck Gate: if counting in 10s is not secure, run the TA pre-teach with the counting stick. '}, {'q': ' 100 ÷ 10 = ', 'a': '10', 'slide': '100 ÷ 10 = ___', 'guide': ' Teaching point Divide 100 into 10 equal parts. Teacher words “10 groups of 10 make 100. So 100 ÷ 10 is…?” ELL access Frame: “100 shared into 10 is ___.” Tier 2 access Show 10 rods making 100; share them into 10 piles. Watch for Answering 90 (subtracting). Response: “÷ means share into equal groups.” '}, {'q': 'How many intervals (spaces)? [picture] ', 'a': '4', 'slide': 'How many intervals (spaces) from 0 to 20?', 'guide': ' Teaching point Count intervals (spaces), not marks. Teacher words “Point to each space. How many spaces?” ELL access Teach: “interval = space”. Students point and say “space” for each one. Tier 2 access Shade each space in a different colour, then count the colours. Watch for Counting 5 marks instead of 4 spaces. Response: “Count the spaces, not the lines.” '}]",
+  "files": [
+   "defs/g2_number_line_to_100.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "4 tens and 6 ones =",
+     "a": "46",
+     "slide": "4 tens and 6 ones = ___"
+    },
+    "high": {
+     "q": "63 = 50 +",
+     "a": "13",
+     "slide": "63 = 50 + ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "30 + 20 =",
+     "a": "50",
+     "slide": "30 + 20 = ___"
+    },
+    "high": {
+     "q": "45 + 30 =",
+     "a": "75",
+     "slide": "45 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 5 =",
+     "a": "10",
+     "slide": "2 × 5 = ___"
+    },
+    "high": {
+     "q": "4 × 6 =",
+     "a": "24",
+     "slide": "4 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G2_Add_and_subtract_on_a_number_line",
+  "grade": "Grade 2",
+  "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+  "ccss": "2.MD.B.6, 2.NBT.B.5",
+  "wrm": "Custom CCSS lesson · #28",
+  "ican": "I can add and subtract on a number line with jumps of tens and ones.",
+  "prereq": "[{'q': 'Count on in 10s. 24, 34, 44, ', 'a': '54', 'slide': 'Count on in 10s: 24, 34, 44, ___', 'guide': ' Teaching point Count on in 10s from a number that is not a ten. Teacher words “24, 34, 44… what comes next? What stays the same?” ELL access Choral count with a hand jump for each ten. Tier 2 access Finger on 24 on the hundred square; move down one row each time. Watch for Saying 45 (adding 1). Response: “The ones digit stays 4. Only the tens change.” If stuck Gate: if this is not secure, practise on the hundred square before any number line work. '}, {'q': ' 23 = tens and ones ', 'a': '2 tens and 3 ones', 'slide': '23 = ___ tens and ___ ones', 'guide': ' Teaching point Split a 2-digit number into tens and ones. Teacher words “23: how many tens? How many ones?” ELL access Frame: “23 is ___ tens and ___ ones.” Tier 2 access Build 23 with 2 rods and 3 cubes. Watch for Writing 20 tens and 3 ones. Response: “Count the rods: just 2 tens.” '}, {'q': 'One jump of +1. [picture] 37 + 1 = ', 'a': '38', 'slide': 'One jump of +1 from 37. 37 + 1 = ___', 'guide': ' Teaching point One jump of +1 lands on the next number. Teacher words “Start at the dot. One small jump. Where do you land?” ELL access Teach “jump” with a hand hop. Tier 2 access Hop a finger from 37 to 38. Watch for Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.” '}]",
+  "files": [
+   "defs/g2_add_subtract_number_line.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "10 more than 46 =",
+     "a": "56",
+     "slide": "10 more than 46 = ___"
+    },
+    "high": {
+     "q": "10 less than 83 =",
+     "a": "73",
+     "slide": "10 less than 83 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 2 =",
+     "a": "9",
+     "slide": "7 + 2 = ___"
+    },
+    "high": {
+     "q": "25 + 4 =",
+     "a": "29",
+     "slide": "25 + 4 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 10 =",
+     "a": "30",
+     "slide": "3 × 10 = ___"
+    },
+    "high": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 10 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 10 cm or 1 m?"
+    },
+    "high": {
+     "q": "Halfway between 300 and 400.",
+     "a": "350",
+     "slide": "Halfway between 300 and 400 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W14"
+ }
+]

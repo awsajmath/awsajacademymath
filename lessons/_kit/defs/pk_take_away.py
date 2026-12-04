@@ -316,7 +316,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to how many are left.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to X on 1 apple; 3 are left (on the left)', tool={'k': 'tenframe', 'count': 4}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 (in the middle)', tool={'k': 'tenframe', 'count': 5}),
         dict(mode='point', prompt='Point to how many are left.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to X on 2 buns; 7 are left (on the left)', tool={'k': 'tenframe', 'count': 9}),
-        dict(mode='point', prompt='Point to how many are left.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to X on 4 fish; 6 are left (in the middle)', tool={'k': 'tenframe', 'count': 10}),
+        dict(mode='point', prompt='Point to how many are left.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to X on 4 fish; 6 are left (in the middle)', tool={'k': 'tenframe', 'count': 10}),
     ],
     "exit": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4 are left', tool={'k': 'tenframe', 'count': 7}),

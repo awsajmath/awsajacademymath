@@ -1,0 +1,6821 @@
+{
+ "started": "2026-11-27T17:56:34.044Z",
+ "base": "http://127.0.0.1:8790",
+ "shots": "fail+one",
+ "video": true,
+ "passes": [
+  {
+   "journey": "j01",
+   "pass": "p1-slides-first",
+   "lesson": "g2-hundreds",
+   "config": "laptop-1366x768",
+   "narrative": "Lesson plan: Grade 2, ELL-heavy class. Goal: students see that 10 tens make 1 hundred and count in hundreds (100, 200 ... 1,000).\nWho needs support: 4 ELL students who count 100 as \"ten-ten\"; 2 SPED students who need to touch the bundles before the chart.\nThe teacher models with sticks (bundles tool, hundreds bucket), bridges to the place value chart, then the number line in 100s.\nScripted pass: the bundles → bucket → chart → number line bridge.",
+   "steps": [
+    {
+     "i": 1,
+     "intent": "Start: guide at the side. Read the student line: \"In this lesson we will count in 100s\".",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 1 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 1 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "23 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Guide \"Guide D · Lesson snapshot\": 0 Say, 0 steps, 21 words. Say: —"
+     ],
+     "vt": 2,
+     "part": "Title",
+     "actMs": 1001,
+     "readyMs": 123,
+     "ms": 1825,
+     "perf": {
+      "cls": 0.093,
+      "shifts": 4,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 3
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      },
+      "focus": "slide 1",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 0,
+      "sec": "Title",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 2,
+     "intent": "Warm-up: pick box 1, read its note (warm-ups review older skills).",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 34,173,505,389)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 651 ms (5 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: In this box we count the sides of a pentagon.",
+      "Guide \"Guide D · Warm-up · slide 2\": 0 Say, 2 steps, 69 words (must scroll to read it all). Say: In this box we count the sides of a pentagon."
+     ],
+     "vt": 3.8,
+     "part": "Title",
+     "actMs": 4230,
+     "readyMs": 403,
+     "ms": 5334,
+     "perf": {
+      "cls": 0.001,
+      "shifts": 1,
+      "longMs": 651,
+      "longN": 5,
+      "slowFrames": 14
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 0,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 3,
+     "intent": "Box 4 is a bar model word problem: open its best tool to show part-whole.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 12,232,534,472)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "barmodel window outside the screen 554,8,1018,226"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "barmodel: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "barmodel: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "barmodel: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened barmodel in window p-barmodel"
+     ],
+     "vt": 9.3,
+     "part": "Warm-up",
+     "actMs": 2877,
+     "readyMs": 200,
+     "ms": 3778,
+     "perf": {
+      "cls": 0.001,
+      "shifts": 1,
+      "longMs": 135,
+      "longN": 2,
+      "slowFrames": 8
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": [
+       "barmodel(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 3,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     },
+     "shot": "shots/j01_p1-slides-first_laptop-1366x768_03.jpg"
+    },
+    {
+     "i": 4,
+     "intent": "Close it; write 17 in box 4 with the pen (black).",
+     "action": "",
+     "taps": 4,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 521,401,992,618)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 1810 ms (18 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step warm box 4 (slides slide 2) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"17\" with mouse at 70%,60% of slide1:p3"
+     ],
+     "vt": 13.4,
+     "part": "Warm-up",
+     "actMs": 6767,
+     "readyMs": 780,
+     "ms": 8248,
+     "perf": {
+      "cls": 0.005,
+      "shifts": 1,
+      "longMs": 1810,
+      "longN": 18,
+      "slowFrames": 32
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 3,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 5,
+     "intent": "I Do: I want students to see 10 tens make 100. Read the Say line.",
+     "action": "",
+     "taps": 13,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 1539 ms (21 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: This is one hundred. How much are 5 of them?",
+      "Guide \"Guide D · I Do · slide 7\": 1 Say, 3 steps, 130 words (must scroll to read it all). Say: “This is one hundred. How much are 5 of them?”"
+     ],
+     "vt": 22,
+     "part": "Warm-up",
+     "actMs": 11542,
+     "readyMs": 144,
+     "ms": 12387,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 1539,
+      "longN": 21,
+      "slowFrames": 38
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 6,
+     "intent": "Find the I Do problem whose guide offers the bundles (10 tens) and open it from the guide.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,332"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened bundles in window p-bundles"
+     ],
+     "vt": 34.4,
+     "part": "I Do",
+     "actMs": 2324,
+     "readyMs": 125,
+     "ms": 3151,
+     "perf": {
+      "cls": 0.021,
+      "shifts": 4,
+      "longMs": 247,
+      "longN": 2,
+      "slowFrames": 4
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 7,
+     "intent": "\"Make a hundred\": 10 tens go into the bucket. Students see the bucket say 100.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: Ten tens make one hundred."
+     ],
+     "vt": 37.6,
+     "part": "I Do",
+     "actMs": 2768,
+     "readyMs": 127,
+     "ms": 3598,
+     "perf": {
+      "cls": 0.002,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 2
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 8,
+     "intent": "Smooth-tool check: is \"Make a hundred\" visible without scrolling or opening settings?",
+     "action": "",
+     "taps": 0,
+     "checks": [
+      {
+       "id": "tool-control-reachable",
+       "ok": true,
+       "level": "warn",
+       "msg": "\"Make a hundred\" visible"
+      },
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 41.2,
+     "part": "I Do",
+     "actMs": 910,
+     "readyMs": 121,
+     "ms": 1732,
+     "perf": {
+      "cls": 0.002,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 0
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 9,
+     "intent": "Dock the bundles in the side column, so I can write on the slide.",
+     "action": "",
+     "taps": 0,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "already docked (Auto layout at this width)"
+     ],
+     "vt": 43,
+     "part": "I Do",
+     "actMs": 906,
+     "readyMs": 115,
+     "ms": 1722,
+     "perf": {
+      "cls": 0.002,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 1
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 10,
+     "intent": "Write \"100\" on the slide in blue, beside the model.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {\"#penpal\":6}"
+      },
+      {
+       "id": "problem-under-pen-palette",
+       "ok": false,
+       "level": "warn",
+       "msg": "the pen palette covers 17% of slide 8"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step I Do 100 (slides slide 8) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "moved the pen to a free spot (50%,60%): the planned spot was under a tool or the guide",
+      "wrote \"100\" with mouse at 50%,60% of slide7"
+     ],
+     "vt": 44.7,
+     "part": "I Do",
+     "actMs": 5551,
+     "readyMs": 121,
+     "ms": 6373,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 3
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 11,
+     "intent": "Bridge to the chart: open the place value chart from the Tools menu.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart window outside the screen 554,373,1018,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "pvchart: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step I Do 100 (slides slide 8) is gone or moved"
+      }
+     ],
+     "notes": [
+      "opened pvchart in window p-pvchart"
+     ],
+     "vt": 51.1,
+     "part": "I Do",
+     "actMs": 1920,
+     "readyMs": 122,
+     "ms": 2743,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 75,
+      "longN": 1,
+      "slowFrames": 1
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)",
+       "pvchart(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 2,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 12,
+     "intent": "Switch to the student sheet: students write 100 in their box.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,60,1018,373"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart window outside the screen 560,381,1012,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "pvchart: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Students find the I Do box on their sheet."
+     ],
+     "vt": 53.8,
+     "part": "I Do",
+     "actMs": 4780,
+     "readyMs": 213,
+     "ms": 5748,
+     "perf": {
+      "cls": 0.003,
+      "shifts": 3,
+      "longMs": 66,
+      "longN": 1,
+      "slowFrames": 5
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "sheet ",
+      "panels": [
+       "bundles(docked)",
+       "pvchart(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "sheet",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 2,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 13,
+     "intent": "On the sheet, ☰ Contents → I Do 1 and write 100 with the stylus.",
+     "action": "",
+     "taps": 5,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "sheet ido-0 not fully on screen (100% visible, rect 12,197,534,507)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "sheet ido-0 0% covered by {\"#penpal\":6}"
+      },
+      {
+       "id": "problem-under-pen-palette",
+       "ok": false,
+       "level": "warn",
+       "msg": "the pen palette covers 17% of sheet ido-0"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart window outside the screen 554,373,1018,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "pvchart: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 979 ms (9 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step sheet 100 (sheet page 2) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"100\" with pen at 70%,60% of sheet:ido-0"
+     ],
+     "vt": 59.6,
+     "part": "Student sheet",
+     "actMs": 8817,
+     "readyMs": 319,
+     "ms": 9837,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 979,
+      "longN": 9,
+      "slowFrames": 40
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.6046149669713148,
+       "hole": {
+        "w": 522,
+        "h": 310.79098724097366,
+        "x": 12,
+        "y": 196.60450637951317
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "sheet ido-0",
+      "panels": [
+       "bundles(docked)",
+       "pvchart(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "sheet",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 2,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.6046149669713148,
+       "hole": {
+        "w": 522,
+        "h": 310.79098724097366,
+        "x": 12,
+        "y": 196.60450637951317
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 14,
+     "intent": "Back to the slides: my \"10 tens = 100\" ink must still be on the I Do slide, the bundles still in the bucket.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles window outside the screen 554,8,1018,321"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "bundles: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "bundles: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart window outside the screen 554,373,1018,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "pvchart: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "pvchart: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step I Do 100 (slides slide 8) is gone or moved"
+      }
+     ],
+     "notes": [
+      "Hundreds, tens and ones: tap a bundle to break it 🔍 ⧉ ⇆ 💬 ▾ ✕ Tens Ones Hundreds 100 1 hundred Hundreds: ? Tens: ? One"
+     ],
+     "vt": 69.9,
+     "part": "Student sheet",
+     "actMs": 2860,
+     "readyMs": 146,
+     "ms": 3707,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 60,
+      "longN": 1,
+      "slowFrames": 23
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "bundles(docked)",
+       "pvchart(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 2,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 15,
+     "intent": "Next slide (I Do 2). Close all tools first.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 9 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 9 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: Count the tens. Is it 10 tens?",
+      "Guide \"Guide D · We Do · slide 9\": 1 Say, 3 steps, 120 words. Say: “Count the tens. Is it 10 tens?”"
+     ],
+     "vt": 73.7,
+     "part": "I Do",
+     "actMs": 3411,
+     "readyMs": 230,
+     "ms": 4342,
+     "perf": {
+      "cls": 0.008,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 2
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 9",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 8,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 16,
+     "intent": "We Do: count in 100s on a number line (from the guide; Tools menu if the guide has none).",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "tool-values",
+       "ok": true,
+       "level": "fail",
+       "msg": "numberline: 1000, 0 shown"
+      },
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 10 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 10 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "numberline window outside the screen 554,8,1018,124"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "numberline: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "numberline: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "numberline: ✕ is 14px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "32 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 385 ms (1 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: Count the tens. Is it 10 tens?",
+      "Guide \"Guide D · We Do · slide 9\": 1 Say, 3 steps, 120 words. Say: “Count the tens. Is it 10 tens?”",
+      "opened numberline in window p-nl"
+     ],
+     "vt": 78,
+     "part": "We Do",
+     "actMs": 4097,
+     "readyMs": 138,
+     "ms": 4939,
+     "perf": {
+      "cls": 0.003,
+      "shifts": 5,
+      "longMs": 385,
+      "longN": 1,
+      "slowFrames": 1
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 10",
+      "panels": [
+       "numberline(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 9,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 17,
+     "intent": "The number line window: make it wider (⇲) so 0 to 1,000 fits.",
+     "action": "",
+     "taps": 0,
+     "checks": [],
+     "notes": [],
+     "vt": 83,
+     "part": "We Do",
+     "skip": "no visible resize handle (docked tools have none)",
+     "actMs": 922,
+     "readyMs": 126,
+     "ms": 1752,
+     "perf": {
+      "cls": 0.003,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 1
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 9,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 18,
+     "intent": "A+ so the back row sees the jumps.",
+     "action": "",
+     "taps": 0,
+     "checks": [],
+     "notes": [],
+     "vt": 84.7,
+     "part": "We Do",
+     "skip": "A+ is not shown on this tool (docked tools hide A+ / A−)",
+     "actMs": 910,
+     "readyMs": 114,
+     "ms": 1727,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 3
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 9,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 19,
+     "intent": "Pointer; close the tools.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 10 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 10 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 86.5,
+     "part": "We Do",
+     "actMs": 1176,
+     "readyMs": 121,
+     "ms": 1997,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 2
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 10",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 9,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 20,
+     "intent": "You Do: I show problem 1 big (pop-up) for the class.",
+     "action": "",
+     "taps": 4,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 68,157,958,641)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 88.5,
+     "part": "We Do",
+     "actMs": 2107,
+     "readyMs": 295,
+     "ms": 3103,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 162,
+      "longN": 2,
+      "slowFrames": 9
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 21,
+     "intent": "Write on the pop-up to start them off.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 68,157,958,641)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 13 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"✓\" with mouse at 70%,60% of popup"
+     ],
+     "vt": 91.7,
+     "part": "You Do",
+     "actMs": 4665,
+     "readyMs": 308,
+     "ms": 5673,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 271,
+      "longN": 2,
+      "slowFrames": 24
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 22,
+     "intent": "A SPED student still calls 300 \"three\": open the support card to re-teach with bundles.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 68,157,958,641)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 13 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "support card opened"
+     ],
+     "vt": 97.8,
+     "part": "You Do",
+     "actMs": 3313,
+     "readyMs": 263,
+     "ms": 4277,
+     "perf": {
+      "cls": 0.007,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 20
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 23,
+     "intent": "Open its concrete tool to re-teach with objects.",
+     "action": "",
+     "taps": 0,
+     "checks": [],
+     "notes": [],
+     "vt": 102.3,
+     "part": "You Do",
+     "skip": "no concrete tool on the support card",
+     "actMs": 1248,
+     "readyMs": 261,
+     "ms": 2211,
+     "perf": {
+      "cls": 0.005,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 8
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 24,
+     "intent": "Then its visual tool to bridge to the picture.",
+     "action": "",
+     "taps": 0,
+     "checks": [],
+     "notes": [],
+     "vt": 104.7,
+     "part": "You Do",
+     "skip": "no visual tool on the support card",
+     "actMs": 965,
+     "readyMs": 181,
+     "ms": 1892,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 2
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 25,
+     "intent": "Close the tools and the pop-up.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 34,233,992,288)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 106.6,
+     "part": "You Do",
+     "actMs": 1763,
+     "readyMs": 158,
+     "ms": 2625,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 12
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 26,
+     "intent": "Exit ticket: students answer on their own; I read the guide for what to look for.",
+     "action": "",
+     "taps": 5,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 15 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 15 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: In this problem we find the tens in 100 and in 600.",
+      "Guide \"Guide D · Exit · slide 15\": 0 Say, 2 steps, 103 words. Say: In this problem we find the tens in 100 and in 600."
+     ],
+     "vt": 109.4,
+     "part": "You Do",
+     "actMs": 6674,
+     "readyMs": 185,
+     "ms": 7575,
+     "perf": {
+      "cls": 0.008,
+      "shifts": 1,
+      "longMs": 73,
+      "longN": 1,
+      "slowFrames": 18
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 15",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 14,
+      "sec": "Exit",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 27,
+     "intent": "Print the lesson sheet for tomorrow (Print ▸ Lesson only ▸ Open in new tab), then come back to the lesson.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 15 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 15 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "print \"lesson\" opened a tab: 4 pages, 1782 chars, ready after 0.6 s"
+     ],
+     "vt": 117,
+     "part": "Exit ticket",
+     "actMs": 43982,
+     "readyMs": 130,
+     "ms": 44813,
+     "perf": {
+      "cls": 0.002,
+      "shifts": 1,
+      "longMs": 128,
+      "longN": 1,
+      "slowFrames": 29
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 15",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 14,
+      "sec": "Exit",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 28,
+     "intent": "Extra Practice for early finishers.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 16 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 16 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 161.9,
+     "part": "Exit ticket",
+     "actMs": 984,
+     "readyMs": 129,
+     "ms": 1812,
+     "perf": {
+      "cls": 0.008,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 6
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 16",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 15,
+      "sec": "You Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "ido-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    }
+   ],
+   "started": 1795802194045,
+   "lessonTitle": "Hundreds",
+   "features": {
+    "magicInk": false,
+    "magicAnswer": false,
+    "dock": true,
+    "nav": true,
+    "penpal": true,
+    "bestRow": false,
+    "support": true,
+    "tools": 71
+   },
+   "ms": 164771,
+   "taps": 65,
+   "ok": true,
+   "feedbackSent": 0,
+   "video": "videos/g2-hundreds_p1-slides-first_laptop-1366x768.mp4",
+   "chapters": "videos/g2-hundreds_p1-slides-first_laptop-1366x768.chapters.json",
+   "vtt": "videos/g2-hundreds_p1-slides-first_laptop-1366x768.vtt"
+  },
+  {
+   "journey": "j02",
+   "pass": "p1-slides-first",
+   "lesson": "k-part-whole-model",
+   "config": "laptop-1366x768",
+   "narrative": "Lesson plan: Kindergarten, 5-year-olds, mostly ELL; 3 students with SPED plans who need objects in their hands first.\nGoal: students see that the whole (5 animals) is made of two parts (3 dogs and 2 cats) and say \"3 and 2 make 5\".\nThe teacher counts real objects, then counters on the part-whole mat, then the drawn model, using the guide's ★ Best tools in rank order.\nScripted pass: best tools in rank order 1 → 2 → 3, and the support card concrete → visual bridge.",
+   "steps": [
+    {
+     "i": 1,
+     "intent": "Start: guide at the side; say the student line.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 1 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 1 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "23 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Guide \"Guide D · Lesson snapshot\": 0 Say, 0 steps, 18 words (must scroll to read it all). Say: —"
+     ],
+     "vt": 1,
+     "part": "Title",
+     "actMs": 976,
+     "readyMs": 123,
+     "ms": 1800,
+     "perf": {
+      "cls": 0.092,
+      "shifts": 3,
+      "longMs": 53,
+      "longN": 1,
+      "slowFrames": 2
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      },
+      "focus": "slide 1",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 0,
+      "sec": "Title",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 2,
+     "intent": "Warm-up box 1: count the objects. I read its note first (K: one short instruction at a time).",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 34,173,505,389)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "24 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: In this box we count the stars.",
+      "Guide \"Guide D · Warm-up · slide 2\": 0 Say, 3 steps, 99 words (must scroll to read it all). Say: In this box we count the stars."
+     ],
+     "vt": 2.8,
+     "part": "Title",
+     "actMs": 3195,
+     "readyMs": 448,
+     "ms": 4342,
+     "perf": {
+      "cls": 0.006,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 17
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 0,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 3,
+     "intent": "A student miscounts: open best tool 1 (counters) to count together, touching each one.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": false,
+       "level": "fail",
+       "msg": "page scrolls sideways by 245px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 12,232,534,472)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects window outside the screen 554,8,1018,332"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 593 ms (5 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened objects in window p-objects"
+     ],
+     "vt": 7.4,
+     "part": "Warm-up",
+     "actMs": 2923,
+     "readyMs": 360,
+     "ms": 3993,
+     "perf": {
+      "cls": 0.017,
+      "shifts": 2,
+      "longMs": 593,
+      "longN": 5,
+      "slowFrames": 21
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": [
+       "objects(docked)"
+      ]
+     },
+     "ok": false,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 0,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     },
+     "shot": "shots/j02_p1-slides-first_laptop-1366x768_03.jpg"
+    },
+    {
+     "i": 4,
+     "intent": "Close; write the number in box 1 (black, finger).",
+     "action": "",
+     "taps": 4,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 34,173,505,389)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {\"#penpal\":6}"
+      },
+      {
+       "id": "problem-under-pen-palette",
+       "ok": false,
+       "level": "warn",
+       "msg": "the pen palette covers 17% of picked problem"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "24 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 2563 ms (24 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step K warm 1 (slides slide 2) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"✓\" with touch at 70%,60% of slide1:p0"
+     ],
+     "vt": 12.1,
+     "part": "Warm-up",
+     "actMs": 9349,
+     "readyMs": 401,
+     "ms": 10458,
+     "perf": {
+      "cls": 0.005,
+      "shifts": 1,
+      "longMs": 2563,
+      "longN": 24,
+      "slowFrames": 59
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 1,
+      "sec": "Warm-up",
+      "pick": 0,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     },
+     "shot": "shots/j02_p1-slides-first_laptop-1366x768_04.jpg"
+    },
+    {
+     "i": 5,
+     "intent": "I Do 1: I want them to see 5 animals split into 3 dogs and 2 cats. I read the Say line aloud.",
+     "action": "",
+     "taps": 13,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "25 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 2346 ms (23 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: All 5 animals are the whole. The dogs are a part. The cats are a part.",
+      "Guide \"Guide D · I Do · slide 7\": 1 Say, 4 steps, 197 words (must scroll to read it all). Say: “All 5 animals are the whole. The dogs are a part. The cats are a part.”"
+     ],
+     "vt": 23.2,
+     "part": "Warm-up",
+     "actMs": 13325,
+     "readyMs": 116,
+     "ms": 14143,
+     "perf": {
+      "cls": 0.005,
+      "shifts": 1,
+      "longMs": 2346,
+      "longN": 23,
+      "slowFrames": 47
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 2.0831395106681017,
+       "hole": {
+        "w": 522,
+        "h": 240.4878017769574,
+        "x": 12,
+        "y": 231.75609911152128
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 6,
+     "intent": "Best tool 1: the lesson's own model (the part-whole picture on the slide).",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 554,8,1018,354"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "33 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened partwhole in window p-partwhole"
+     ],
+     "vt": 37.4,
+     "part": "I Do",
+     "actMs": 1585,
+     "readyMs": 150,
+     "ms": 2435,
+     "perf": {
+      "cls": 0.002,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 5
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": [
+       "partwhole(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 7,
+     "intent": "Best tool 2: the bridge one step more concrete (picture counters). Two tools now: where do they go?",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 12,203,542,501)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 562,8,1018,348"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects window outside the screen 564,356,1015,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: ✕ is 15px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "39 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 370 ms (1 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened objects in window p-objects"
+     ],
+     "vt": 39.9,
+     "part": "I Do",
+     "actMs": 1727,
+     "readyMs": 127,
+     "ms": 2562,
+     "perf": {
+      "cls": 0.01,
+      "shifts": 1,
+      "longMs": 370,
+      "longN": 1,
+      "slowFrames": 3
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9614861650835889,
+       "hole": {
+        "w": 530,
+        "h": 298.1250293422292,
+        "x": 12,
+        "y": 202.9374853288854
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": [
+       "partwhole(docked)",
+       "objects(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 2,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9614861650835889,
+       "hole": {
+        "w": 530,
+        "h": 298.1250293422292,
+        "x": 12,
+        "y": 202.9374853288854
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 8,
+     "intent": "Best tool 3: a different view of the same idea.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 12,159,697,545)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 44% (stage 0.44 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 717,8,1018,232"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 12px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects window outside the screen 719,240,1016,464"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: ✕ is 10px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards window outside the screen 756,472,979,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "dotcards: ✕ is 11px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "45 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened dotcards in window p-dotcards"
+     ],
+     "vt": 42.4,
+     "part": "I Do",
+     "actMs": 1503,
+     "readyMs": 143,
+     "ms": 2347,
+     "perf": {
+      "cls": 0.006,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 2
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": [
+       "partwhole(docked)",
+       "objects(docked)",
+       "dotcards(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 3,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 9,
+     "intent": "Too many windows for K: dock them so the problem stays big.",
+     "action": "",
+     "taps": 0,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 12,159,697,545)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 44% (stage 0.44 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 717,8,1018,232"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 12px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects window outside the screen 719,240,1016,464"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: ✕ is 10px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards window outside the screen 756,472,979,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "dotcards: ✕ is 11px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "45 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "already docked (Auto layout at this width)"
+     ],
+     "vt": 44.8,
+     "part": "I Do",
+     "actMs": 907,
+     "readyMs": 135,
+     "ms": 1751,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 0
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": [
+       "partwhole(docked)",
+       "objects(docked)",
+       "dotcards(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 3,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 10,
+     "intent": "Write 3+2=5 under the model as I say \"3 and 2 make 5\".",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 not fully on screen (100% visible, rect 12,159,697,545)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 7 0% covered by {\"#penpal\":6}"
+      },
+      {
+       "id": "problem-under-pen-palette",
+       "ok": false,
+       "level": "warn",
+       "msg": "the pen palette covers 17% of slide 7"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 44% (stage 0.44 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 717,8,1018,232"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 12px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects window outside the screen 719,240,1016,464"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "objects: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-fits",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: must scroll inside the tool to see all of it"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "objects: ✕ is 10px (< 44)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards window outside the screen 756,472,979,696"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "dotcards: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "dotcards: ✕ is 11px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "45 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 311 ms (4 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step K I Do (slides slide 7) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"3+2=5\" with mouse at 50%,85% of slide6"
+     ],
+     "vt": 46.6,
+     "part": "I Do",
+     "actMs": 11515,
+     "readyMs": 143,
+     "ms": 12359,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 311,
+      "longN": 4,
+      "slowFrames": 19
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 7",
+      "panels": [
+       "partwhole(docked)",
+       "objects(docked)",
+       "dotcards(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 6,
+      "sec": "I Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 3,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9710044214588877,
+       "hole": {
+        "w": 685,
+        "h": 385.3125,
+        "x": 12,
+        "y": 159.34375
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 11,
+     "intent": "Close all tools; We Do.",
+     "action": "",
+     "taps": 5,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 490 ms (3 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Teacher says: How many altogether?",
+      "Guide \"Guide D · We Do · slide 8\": 1 Say, 0 steps, 154 words (must scroll to read it all). Say: “How many altogether?”"
+     ],
+     "vt": 59,
+     "part": "I Do",
+     "actMs": 4928,
+     "readyMs": 125,
+     "ms": 5757,
+     "perf": {
+      "cls": 0.001,
+      "shifts": 1,
+      "longMs": 490,
+      "longN": 3,
+      "slowFrames": 9
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 12,
+     "intent": "Open the support card (a child is stuck).",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "support card opened"
+     ],
+     "vt": 64.8,
+     "part": "We Do",
+     "actMs": 1035,
+     "readyMs": 132,
+     "ms": 1868,
+     "perf": {
+      "cls": 0.003,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 0
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 13,
+     "intent": "✋ Concrete tool from the card.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "24 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "concrete tool partmat is planned (coming soon)"
+     ],
+     "vt": 66.6,
+     "part": "We Do",
+     "actMs": 1203,
+     "readyMs": 124,
+     "ms": 2028,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 3
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 14,
+     "intent": "👁 Visual tool from the card (bridge to the drawing).",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 12,205,534,499)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 554,8,1018,354"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "opened partwhole in window p-partwhole"
+     ],
+     "vt": 68.7,
+     "part": "We Do",
+     "actMs": 1610,
+     "readyMs": 155,
+     "ms": 2518,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 7
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": [
+       "partwhole(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 15,
+     "intent": "Students try it on their sheet: switch view with the tools still open.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 554,60,1018,406"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "29 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 612 ms (2 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Students draw the parts on their sheet."
+     ],
+     "vt": 71.2,
+     "part": "We Do",
+     "actMs": 5084,
+     "readyMs": 367,
+     "ms": 6154,
+     "perf": {
+      "cls": 0.001,
+      "shifts": 1,
+      "longMs": 612,
+      "longN": 2,
+      "slowFrames": 19
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "sheet ",
+      "panels": [
+       "partwhole(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "sheet",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": null,
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 16,
+     "intent": "On the sheet: write the parts in the We Do box (stylus).",
+     "action": "",
+     "taps": 5,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "sheet wedo-0 not fully on screen (100% visible, rect 58,12,488,692)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "sheet wedo-0 0% covered by {\"#penpal\":4}"
+      },
+      {
+       "id": "problem-under-pen-palette",
+       "ok": false,
+       "level": "warn",
+       "msg": "the pen palette covers 11% of sheet wedo-0"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 554,8,1018,354"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "27 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 BUTTON:38x40"
+      },
+      {
+       "id": "smooth-long-tasks",
+       "ok": false,
+       "level": "warn",
+       "msg": "main thread blocked 1520 ms (11 long tasks)"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step K sheet (sheet page 3) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"3\" with pen at 70%,60% of sheet:wedo-0"
+     ],
+     "vt": 77.5,
+     "part": "Student sheet",
+     "actMs": 8423,
+     "readyMs": 799,
+     "ms": 9922,
+     "perf": {
+      "cls": 0.001,
+      "shifts": 1,
+      "longMs": 1520,
+      "longN": 11,
+      "slowFrames": 61
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 1.0135780329319701,
+       "hole": {
+        "w": 430.59645527167714,
+        "h": 680,
+        "x": 57.70177236416143,
+        "y": 12
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "sheet wedo-0",
+      "panels": [
+       "partwhole(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "sheet",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 1.0135780329319701,
+       "hole": {
+        "w": 430.59645527167714,
+        "h": 680,
+        "x": 57.70177236416143,
+        "y": 12
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 17,
+     "intent": "Back to the slides; close the tools.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 8 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 88.4,
+     "part": "Student sheet",
+     "actMs": 4927,
+     "readyMs": 143,
+     "ms": 5821,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 37
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 8",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 7,
+      "sec": "We Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 18,
+     "intent": "You Do: I show problem 1 big (pop-up) for the class.",
+     "action": "",
+     "taps": 4,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 19,157,1007,580)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 94.3,
+     "part": "We Do",
+     "actMs": 2074,
+     "readyMs": 428,
+     "ms": 3204,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 74,
+      "longN": 1,
+      "slowFrames": 12
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 19,
+     "intent": "Write on the pop-up to start them off.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 19,157,1007,580)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "31 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-all:103x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 11 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "colour swatches are not on the bar at this width: used the pen palette",
+      "wrote \"✓\" with mouse at 70%,60% of popup"
+     ],
+     "vt": 97.5,
+     "part": "You Do",
+     "actMs": 3691,
+     "readyMs": 366,
+     "ms": 4759,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 14
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 20,
+     "intent": "Amir can't say the parts: open the support card.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 19,157,1007,580)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "30 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 11 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "support card opened"
+     ],
+     "vt": 102.8,
+     "part": "You Do",
+     "actMs": 3034,
+     "readyMs": 525,
+     "ms": 4263,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 33
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 21,
+     "intent": "✋ Concrete tool: counters on the mat, so he moves them himself.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 19,157,1007,580)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "26 controls under 44px: ypp:100x38 ypf:98x38 ypx:102x38 on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 11 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "concrete tool partmat is planned (coming soon)"
+     ],
+     "vt": 107.6,
+     "part": "You Do",
+     "actMs": 4259,
+     "readyMs": 219,
+     "ms": 5181,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 31
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9608481624853835,
+       "hole": {
+        "w": 522,
+        "h": 293.6249706772411,
+        "x": 12,
+        "y": 205.18751466137945
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 22,
+     "intent": "Then its visual tool to bridge to the picture.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up not fully on screen (100% visible, rect 15,237,531,458)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "You Do pop-up 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": false,
+       "level": "warn",
+       "msg": "slide drawn at 34% (stage 0.34 x fit 1)"
+      },
+      {
+       "id": "tool-in-view",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole window outside the screen 554,8,1018,354"
+      },
+      {
+       "id": "tool-close-reachable",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: ✕ not reachable (covered or off screen)"
+      },
+      {
+       "id": "tool-no-inner-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "partwhole: content wider than its window (0 scrollers, 0 clipped)"
+      },
+      {
+       "id": "tool-close-size",
+       "ok": false,
+       "level": "warn",
+       "msg": "partwhole: ✕ is 18px (< 44)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "30 controls under 44px: ypp:52x20 ypf:51x20 ypx:53x20 on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      },
+      {
+       "id": "ink-anchored",
+       "ok": true,
+       "level": "fail",
+       "msg": "ink written at step You Do pop-up (slides slide 11 pop-up) is gone or moved"
+      }
+     ],
+     "notes": [
+      "opened partwhole in window p-partwhole"
+     ],
+     "vt": 113.3,
+     "part": "You Do",
+     "actMs": 3253,
+     "readyMs": 366,
+     "ms": 4319,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 69,
+      "longN": 1,
+      "slowFrames": 17
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "You Do pop-up",
+      "panels": [
+       "partwhole(docked)"
+      ]
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": true,
+      "sheetQ": "wedo-0",
+      "panels": 1,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": true,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 23,
+     "intent": "Close the tools and the pop-up.",
+     "action": "",
+     "taps": 2,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem not fully on screen (100% visible, rect 34,233,992,288)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "picked problem 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "23 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 117.7,
+     "part": "You Do",
+     "actMs": 2560,
+     "readyMs": 626,
+     "ms": 3888,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 21
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "picked problem",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 10,
+      "sec": "You Do",
+      "pick": 10,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 24,
+     "intent": "Exit ticket: students answer on their own; I read the guide for what to look for.",
+     "action": "",
+     "taps": 6,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 13 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 13 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "24 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "Guide \"Guide D · Exit · slide 13\": 0 Say, 0 steps, 154 words. Say: —"
+     ],
+     "vt": 122.1,
+     "part": "You Do",
+     "actMs": 5169,
+     "readyMs": 208,
+     "ms": 6077,
+     "perf": {
+      "cls": 0.008,
+      "shifts": 1,
+      "longMs": 193,
+      "longN": 1,
+      "slowFrames": 29
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 13",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "Exit",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 25,
+     "intent": "Print the lesson sheet for tomorrow (Print ▸ Lesson only ▸ Open in new tab), then come back to the lesson.",
+     "action": "",
+     "taps": 3,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 13 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 13 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "24 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40 #pkBig:34x40 #modeSlides:78x40 #modeSheet:138x40 on:38x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [
+      "print \"lesson\" opened a tab: 3 pages, 1437 chars, ready after 0.5 s"
+     ],
+     "vt": 128.2,
+     "part": "Exit ticket",
+     "actMs": 47578,
+     "readyMs": 121,
+     "ms": 48402,
+     "perf": {
+      "cls": 0,
+      "shifts": 0,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 26
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 13",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 12,
+      "sec": "Exit",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    },
+    {
+     "i": 26,
+     "intent": "Extra Practice for early finishers.",
+     "action": "",
+     "taps": 1,
+     "checks": [
+      {
+       "id": "no-hscroll",
+       "ok": true,
+       "level": "fail",
+       "msg": "page scrolls sideways by 0px"
+      },
+      {
+       "id": "one-guide",
+       "ok": true,
+       "level": "fail",
+       "msg": "guides visible: #guide.open (one expected)"
+      },
+      {
+       "id": "problem-visible",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 14 not fully on screen (100% visible, rect 3,91,1023,665)"
+      },
+      {
+       "id": "problem-not-covered",
+       "ok": true,
+       "level": "fail",
+       "msg": "slide 14 0% covered by {}"
+      },
+      {
+       "id": "problem-readable",
+       "ok": true,
+       "level": "warn",
+       "msg": "slide drawn at 64% (stage 0.64 x fit 1)"
+      },
+      {
+       "id": "touch-targets",
+       "ok": false,
+       "level": "warn",
+       "msg": "28 controls under 44px: on:30x28 BUTTON:30x28 #guideX:29x26 tws-chip:123x32 tws-chip:62x32 tws-chip:76x32 tws-chip:73x32 #fs:38x40 #prev:38x40 #next:38x40 #pkUp:34x40 #pkDn:34x40"
+      },
+      {
+       "id": "no-console-errors",
+       "ok": true,
+       "level": "fail",
+       "msg": ""
+      }
+     ],
+     "notes": [],
+     "vt": 176.6,
+     "part": "Exit ticket",
+     "actMs": 1153,
+     "readyMs": 127,
+     "ms": 1995,
+     "perf": {
+      "cls": 0.008,
+      "shifts": 1,
+      "longMs": 0,
+      "longN": 0,
+      "slowFrames": 5
+     },
+     "state": {
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      },
+      "focus": "slide 14",
+      "panels": []
+     },
+     "ok": true,
+     "view": {
+      "mode": "slides",
+      "slide": 13,
+      "sec": "You Do",
+      "pick": -1,
+      "pop": false,
+      "sheetQ": "wedo-0",
+      "panels": 0,
+      "guide": true,
+      "dock": {
+       "layout": "auto",
+       "docked": true,
+       "side": "r",
+       "zoom": true,
+       "zoomed": false,
+       "z": 0.9829649783051041,
+       "hole": {
+        "w": 522,
+        "h": 288.3683211993935,
+        "x": 12,
+        "y": 207.81583940030325
+       },
+       "top": false,
+       "hook": true
+      }
+     }
+    }
+   ],
+   "started": 1795802402947,
+   "lessonTitle": "Part-whole model",
+   "features": {
+    "magicInk": false,
+    "magicAnswer": false,
+    "dock": true,
+    "nav": true,
+    "penpal": true,
+    "bestRow": true,
+    "support": true,
+    "tools": 71
+   },
+   "ms": 178756,
+   "taps": 67,
+   "ok": false,
+   "feedbackSent": 0,
+   "video": "videos/k-part-whole-model_p1-slides-first_laptop-1366x768.mp4",
+   "chapters": "videos/k-part-whole-model_p1-slides-first_laptop-1366x768.chapters.json",
+   "vtt": "videos/k-part-whole-model_p1-slides-first_laptop-1366x768.vtt"
+  }
+ ],
+ "finished": "2026-11-27T18:04:01.938Z"
+}

@@ -1,0 +1,10 @@
+G4 | W28 | none | - | Lengths and angles in shapes | wrm B10 S8 | ccss 4.G.A.2,4.MD.C.7 | kind priority
+G4 | W28 | none | - | Estimate angles | wrm B10 S3 | ccss 4.MD.C.6 | kind standard
+G4 | W28 | none | - | Two-way tables | wrm B9 S4 | ccss 4.OA.A.3 | kind standard
+G4 | W28 | none | - | Calculate angles on a straight line | wrm B10 S7 | ccss  | kind support_block
+G5 | W28 | none | - | Angles in a triangle - special cases | wrm B12 S5 | ccss 4.G.A.2,4.MD.C.7 | kind standard
+G5 | W28 | none | - | Draw shapes accurately | wrm B12 S10 | ccss 4.G.A.1,4.MD.C.6 | kind standard
+G5 | W28 | none | - | Line graphs | wrm B11 S1 | ccss 5.G.A.2 | kind standard
+G1 | W29 | none | - | Make equal groups | wrm B5 S2 | ccss 3.OA.A.1 | kind standard
+G5 | W29 | none | - | Read and plot points in four quadrants | wrm B13 S2 | ccss 5.G.A.1 | kind standard
+G5 | W29 | none | - | Solve problems with coordinates | wrm B13 S3 | ccss 5.G.A.2 | kind standard

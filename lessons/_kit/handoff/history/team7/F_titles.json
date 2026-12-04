@@ -1,0 +1,686 @@
+{
+"G1_Recognise_tens_and_ones": [
+"Grade 1",
+"Recognize tens and ones"
+],
+"G4_Multiples": [
+"Grade 4",
+"Multiples"
+],
+"G1_10_more_10_less": [
+"Grade 1",
+"10 more, 10 less"
+],
+"G1_10s_and_1s_on_the_number_line_to_100": [
+"Grade 1",
+"10s and 1s on the number line to 100"
+],
+"G1_Add_across_a_10": [
+"Grade 1",
+"Add across a 10"
+],
+"G1_Add_and_subtract_10s": [
+"Grade 1",
+"Add and subtract 10s"
+],
+"G1_Add_to_the_next_10": [
+"Grade 1",
+"Add to the next 10"
+],
+"G1_Add_two_2digit_across_10": [
+"Grade 1",
+"Add two 2-digit numbers (across a 10)"
+],
+"G1_Add_two_2digit_not_across_10": [
+"Grade 1",
+"Add two 2-digit numbers (not across a 10)"
+],
+"G1_Bonds_to_100_tens": [
+"Grade 1",
+"Bonds to 100 (tens)"
+],
+"G1_Compare_numbers": [
+"Grade 1",
+"Compare numbers"
+],
+"G1_Compare_objects": [
+"Grade 1",
+"Compare objects"
+],
+"G1_Count_faces_on_3D_shapes": [
+"Grade 1",
+"Count faces on 3D shapes"
+],
+"G1_Count_in_2s_5s_and_10s": [
+"Grade 1",
+"Count in 2s, 5s and 10s"
+],
+"G1_Count_in_3s": [
+"Grade 1",
+"Count in 3s"
+],
+"G1_Count_on_to_120": [
+"Grade 1",
+"Count on to 120"
+],
+"G1_Count_sides_on_2D_shapes": [
+"Grade 1",
+"Count sides on 2D shapes"
+],
+"G1_Count_vertices_on_2D_shapes": [
+"Grade 1",
+"Count vertices on 2D shapes"
+],
+"G1_Draw_2D_shapes": [
+"Grade 1",
+"Draw 2D shapes"
+],
+"G1_Estimate_numbers_on_a_number_line": [
+"Grade 1",
+"Estimate numbers on a number line"
+],
+"G1_Lines_of_symmetry_on_shapes": [
+"Grade 1",
+"Lines of symmetry on shapes"
+],
+"G1_Mixed_addition_and_subtraction": [
+"Grade 1",
+"Mixed addition and subtraction"
+],
+"G1_Order_objects_and_numbers": [
+"Grade 1",
+"Order objects and numbers"
+],
+"G1_Sort_2D_shapes": [
+"Grade 1",
+"Sort 2D shapes"
+],
+"G1_Subtract_1digit_from_2digit_across_10": [
+"Grade 1",
+"Subtract a 1-digit number from a 2-digit number (across a 10)"
+],
+"G1_Subtract_from_a_10": [
+"Grade 1",
+"Subtract from a 10"
+],
+"G1_Subtract_two_2digit_across_10": [
+"Grade 1",
+"Subtract two 2-digit numbers (across a 10)"
+],
+"G1_Subtract_two_2digit_not_across_10": [
+"Grade 1",
+"Subtract two 2-digit numbers (not across a 10)"
+],
+"G2_Add_2digit_and_3digit_numbers": [
+"Grade 2",
+"Add 2-digit and 3-digit numbers"
+],
+"G2_Add_and_subtract_on_a_number_line": [
+"Grade 2",
+"Add and subtract within 100 on a number line (jumps of tens and ones)"
+],
+"G2_Add_two_numbers_across_a_100": [
+"Grade 2",
+"Add two numbers (across a 100)"
+],
+"G2_Add_up_to_four_two_digit_numbers": [
+"Grade 2",
+"Add up to four two-digit numbers"
+],
+"G2_Apply_number_bonds_within_10": [
+"Grade 2",
+"Apply number bonds within 10"
+],
+"G2_Complements_to_100": [
+"Grade 2",
+"Complements to 100"
+],
+"G2_Doubling_and_halving": [
+"Grade 2",
+"Doubling and halving"
+],
+"G2_Estimate_answers": [
+"Grade 2",
+"Estimate answers"
+],
+"G2_Estimate_on_a_number_line_to_1000": [
+"Grade 2",
+"Estimate on a number line to 1,000"
+],
+"G2_Inverse_operations": [
+"Grade 2",
+"Inverse operations"
+],
+"G2_Make_decisions": [
+"Grade 2",
+"Make decisions"
+],
+"G2_Multiples_of_10": [
+"Grade 2",
+"Multiples of 10"
+],
+"G2_Multiples_of_2": [
+"Grade 2",
+"Multiples of 2"
+],
+"G2_Multiples_of_5_and_10": [
+"Grade 2",
+"Multiples of 5 and 10"
+],
+"G2_Multiplication_equal_groups": [
+"Grade 2",
+"Multiplication - equal groups"
+],
+"G2_Multiply_by_3": [
+"Grade 2",
+"Multiply by 3"
+],
+"G2_Multiply_by_4": [
+"Grade 2",
+"Multiply by 4"
+],
+"G2_Number_line_to_100": [
+"Grade 2",
+"Number line to 100"
+],
+"G2_Odd_and_even_numbers": [
+"Grade 2",
+"Odd and even numbers"
+],
+"G2_One_step_word_problems_bar_models": [
+"Grade 2",
+"Solve one-step word problems using bar models"
+],
+"G2_Reasoning_about_multiplication": [
+"Grade 2",
+"Reasoning about multiplication"
+],
+"G2_Subtract_2digit_from_3digit": [
+"Grade 2",
+"Subtract a 2-digit number from a 3-digit number"
+],
+"G2_Subtract_two_numbers_across_a_10": [
+"Grade 2",
+"Subtract two numbers (across a 10)"
+],
+"G2_Subtract_two_numbers_across_a_100": [
+"Grade 2",
+"Subtract two numbers (across a 100)"
+],
+"G2_The_3_times_table": [
+"Grade 2",
+"The 3 times-table"
+],
+"G2_The_4_times_table": [
+"Grade 2",
+"The 4 times-table"
+],
+"G2_Two_step_word_problems": [
+"Grade 2",
+"Solve two-step word problems identifying both operations"
+],
+"G2_Use_arrays": [
+"Grade 2",
+"Use arrays"
+],
+"G3_Add_fractions_and_mixed_numbers": [
+"Grade 3",
+"Add fractions and mixed numbers"
+],
+"G3_Add_two_or_more_fractions": [
+"Grade 3",
+"Add two or more fractions"
+],
+"G3_Compare_and_order_mixed_numbers": [
+"Grade 3",
+"Compare and order mixed numbers"
+],
+"G3_Compare_and_order_non_unit_fractions": [
+"Grade 3",
+"Compare and order non-unit fractions"
+],
+"G3_Convert_mixed_numbers_to_improper_fractions": [
+"Grade 3",
+"Convert mixed numbers to improper fractions"
+],
+"G3_Count_beyond_1": [
+"Grade 3",
+"Count beyond 1"
+],
+"G3_Efficient_multiplication": [
+"Grade 3",
+"Efficient multiplication"
+],
+"G3_Equivalent_fraction_families": [
+"Grade 3",
+"Equivalent fraction families"
+],
+"G3_Equivalent_fractions_on_a_number_line": [
+"Grade 3",
+"Equivalent fractions on a number line"
+],
+"G3_Estimate_on_a_number_line_to_10000": [
+"Grade 3",
+"Estimate on a number line to 10,000"
+],
+"G3_Find_1_10_100_1000_more_or_less": [
+"Grade 3",
+"Find 1, 10, 100, 1,000 more or less"
+],
+"G3_Fractions_on_a_number_line": [
+"Grade 3",
+"Fractions on a number line"
+],
+"G3_Number_line_to_1000": [
+"Grade 3",
+"Number line to 1,000"
+],
+"G3_Number_line_to_10000": [
+"Grade 3",
+"Number line to 10,000"
+],
+"G3_Number_lines_with_mixed_numbers": [
+"Grade 3",
+"Number lines with mixed numbers"
+],
+"G3_Partition_a_mixed_number": [
+"Grade 3",
+"Partition a mixed number"
+],
+"G3_Partition_numbers_to_1000": [
+"Grade 3",
+"Partition numbers to 1,000"
+],
+"G3_Partition_shapes_into_equal_areas": [
+"Grade 3",
+"Partition shapes into equal areas"
+],
+"G3_Represent_numbers_to_1000": [
+"Grade 3",
+"Represent numbers to 1,000"
+],
+"G3_Represent_numbers_to_10000": [
+"Grade 3",
+"Represent numbers to 10,000"
+],
+"G3_Roman_numerals": [
+"Grade 3",
+"Roman numerals"
+],
+"G3_Round_to_the_nearest_10": [
+"Grade 3",
+"Round to the nearest 10"
+],
+"G3_Round_to_the_nearest_100": [
+"Grade 3",
+"Round to the nearest 100"
+],
+"G3_Round_to_nearest_10_100_or_1000": [
+"Grade 3",
+"Round to the nearest 10, 100 or 1,000"
+],
+"G3_Subtract_from_mixed_numbers": [
+"Grade 3",
+"Subtract from mixed numbers"
+],
+"G3_Subtract_from_whole_amounts": [
+"Grade 3",
+"Subtract from whole amounts"
+],
+"G3_Subtract_two_fractions": [
+"Grade 3",
+"Subtract two fractions"
+],
+"G3_Thousands": [
+"Grade 3",
+"Thousands"
+],
+"G3_Understand_improper_fractions": [
+"Grade 3",
+"Understand improper fractions"
+],
+"G3_Understand_the_numerators_of_non_unit_fractions": [
+"Grade 3",
+"Understand the numerators of non-unit fractions"
+],
+"G3_Understand_the_whole": [
+"Grade 3",
+"Understand the whole"
+],
+"G4_Add_subtract_fractions_same_denominator": [
+"Grade 4",
+"Add and subtract fractions with the same denominator"
+],
+"G4_Common_factors": [
+"Grade 4",
+"Common factors"
+],
+"G4_Common_multiples": [
+"Grade 4",
+"Common multiples"
+],
+"G4_Compare_fractions_less_than_1": [
+"Grade 4",
+"Compare fractions less than 1"
+],
+"G4_Compare_and_order_fractions_greater_than_1": [
+"Grade 4",
+"Compare and order fractions greater than 1"
+],
+"G4_Convert_improper_fractions_to_mixed_numbers": [
+"Grade 4",
+"Convert improper fractions to mixed numbers"
+],
+"G4_Convert_mixed_numbers_to_improper_fractions": [
+"Grade 4",
+"Convert mixed numbers to improper fractions"
+],
+"G4_Decompose_a_fraction": [
+"Grade 4",
+"Decompose a fraction into a sum of fractions (equations and drawings)"
+],
+"G4_Divide_4digit_by_1digit": [
+"Grade 4",
+"Divide a 4-digit number by a 1-digit number"
+],
+"G4_Divide_and_interpret_the_remainder": [
+"Grade 4",
+"Multi-step word problems: divide and interpret the remainder"
+],
+"G4_Divide_with_remainders": [
+"Grade 4",
+"Divide with remainders"
+],
+"G4_Efficient_division": [
+"Grade 4",
+"Efficient division"
+],
+"G4_Equivalent_to_a_non_unit_fraction": [
+"Grade 4",
+"Find fractions equivalent to a non-unit fraction"
+],
+"G4_Equivalent_to_a_unit_fraction": [
+"Grade 4",
+"Find fractions equivalent to a unit fraction"
+],
+"G4_Extend_growing_shape_patterns": [
+"Grade 4",
+"Extend growing shape patterns"
+],
+"G4_Factors": [
+"Grade 4",
+"Factors"
+],
+"G4_Find_emergent_features": [
+"Grade 4",
+"Find emergent features (e.g., units digit cycle)"
+],
+"G4_Find_missing_numbers": [
+"Grade 4",
+"Find missing numbers"
+],
+"G4_Follow_a_given_rule_to_extend_a_number_pattern": [
+"Grade 4",
+"Follow a given rule to extend a number pattern"
+],
+"G4_Multiples_of_10_100_and_1000": [
+"Grade 4",
+"Multiples of 10, 100 and 1,000"
+],
+"G4_Multiplicative_comparison_times_as_many": [
+"Grade 4",
+"Multiplicative comparison: times as many"
+],
+"G4_Multiplicative_comparison_word_problems": [
+"Grade 4",
+"Multiplicative comparison word problems: how many times as many? (unknown multiplier)"
+],
+"G4_Multiply_2digit_by_2digit": [
+"Grade 4",
+"Multiply a 2-digit number by a 2-digit number"
+],
+"G4_Order_fractions_less_than_1": [
+"Grade 4",
+"Order fractions less than 1"
+],
+"G4_Prime_numbers": [
+"Grade 4",
+"Prime numbers"
+],
+"G4_Recognise_equivalent_fractions": [
+"Grade 4",
+"Recognize equivalent fractions"
+],
+"G4_Short_division": [
+"Grade 4",
+"Short division"
+],
+"G4_Solve_problems_mult_and_div": [
+"Grade 4",
+"Solve problems with multiplication and division"
+],
+"G4_Solve_problems_with_multiplication": [
+"Grade 4",
+"Solve problems with multiplication"
+],
+"G5_1_step_function_machines": [
+"Grade 5",
+"1-step function machines"
+],
+"G5_2_step_function_machines": [
+"Grade 5",
+"2-step function machines"
+],
+"G5_Add_and_subtract_decimals": [
+"Grade 5",
+"Add and subtract decimals"
+],
+"G5_Common_factors": [
+"Grade 5",
+"Common factors"
+],
+"G5_Common_multiples": [
+"Grade 5",
+"Common multiples"
+],
+"G5_Divide_by_10_100_and_1000": [
+"Grade 5",
+"Divide by 10, 100 and 1,000"
+],
+"G5_Divide_by_a_decimal": [
+"Grade 5",
+"Divide by a decimal"
+],
+"G5_Divide_decimals_by_integers": [
+"Grade 5",
+"Divide decimals by integers"
+],
+"G5_Evaluate_expressions_with_brackets": [
+"Grade 5",
+"Evaluate expressions with parentheses, brackets and braces"
+],
+"G5_Factors": [
+"Grade 5",
+"Factors"
+],
+"G5_Form_expressions": [
+"Grade 5",
+"Form expressions"
+],
+"G5_Form_ordered_pairs": [
+"Grade 5",
+"Form ordered pairs from corresponding terms"
+],
+"G5_Generate_two_sequences": [
+"Grade 5",
+"Generate two sequences using two different rules"
+],
+"G5_Mental_calculations_and_estimation": [
+"Grade 5",
+"Mental calculations and estimation"
+],
+"G5_Multiply_and_divide_decimals_in_context": [
+"Grade 5",
+"Multiply and divide decimals in context"
+],
+"G5_Multiply_by_10_100_and_1000": [
+"Grade 5",
+"Multiply by 10, 100 and 1,000"
+],
+"G5_Multiply_decimals_by_decimals": [
+"Grade 5",
+"Multiply decimals by decimals"
+],
+"G5_Multiply_decimals_by_integers": [
+"Grade 5",
+"Multiply decimals by integers"
+],
+"G5_Order_of_operations": [
+"Grade 5",
+"Order of operations"
+],
+"G5_Powers_of_10_with_exponents": [
+"Grade 5",
+"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern"
+],
+"G5_Primes_to_100": [
+"Grade 5",
+"Primes to 100"
+],
+"G5_Rules_of_divisibility": [
+"Grade 5",
+"Rules of divisibility"
+],
+"G5_Solve_multi_step_problems": [
+"Grade 5",
+"Solve multi-step problems"
+],
+"G5_The_first_quadrant": [
+"Grade 5",
+"The first quadrant"
+],
+"G5_Write_and_interpret_numerical_expressions": [
+"Grade 5",
+"Write and interpret numerical expressions (words to expressions, expressions to words)"
+],
+"K_1_more_1_less": [
+"Kindergarten",
+"1 more, 1 less"
+],
+"K_20_30_40_and_50": [
+"Kindergarten",
+"20, 30, 40 and 50"
+],
+"K_Addition_add_more": [
+"Kindergarten",
+"Addition - add more"
+],
+"K_Addition_add_together": [
+"Kindergarten",
+"Addition - add together"
+],
+"K_Addition_problems": [
+"Kindergarten",
+"Addition problems"
+],
+"K_Compare_numbers_to_20": [
+"Kindergarten",
+"Compare numbers to 20"
+],
+"K_Count_from_20_to_50": [
+"Kindergarten",
+"Count from 20 to 50"
+],
+"K_Count_from_50_to_100": [
+"Kindergarten",
+"Count from 50 to 100"
+],
+"K_Count_in_10s": [
+"Kindergarten",
+"Count in 10s"
+],
+"K_Estimate_on_a_number_line_to_50": [
+"Kindergarten",
+"Estimate on a number line to 50"
+],
+"K_Fact_families_addition_facts": [
+"Kindergarten",
+"Fact families - addition facts"
+],
+"K_Fact_families_the_eight_facts": [
+"Kindergarten",
+"Fact families - the eight facts"
+],
+"K_Find_a_part": [
+"Kindergarten",
+"Find a part"
+],
+"K_Introduce_parts_and_wholes": [
+"Kindergarten",
+"Introduce parts and wholes"
+],
+"K_Number_bonds_to_10": [
+"Kindergarten",
+"Number bonds to 10"
+],
+"K_Number_bonds_within_10": [
+"Kindergarten",
+"Number bonds within 10"
+],
+"K_Order_numbers_to_20": [
+"Kindergarten",
+"Order numbers to 20"
+],
+"K_Part_whole_model": [
+"Kindergarten",
+"Part-whole model"
+],
+"K_Systematic_number_bonds_within_10": [
+"Kindergarten",
+"Systematic number bonds within 10"
+],
+"K_Tens_to_100": [
+"Kindergarten",
+"Tens to 100"
+],
+"K_The_number_line_to_100": [
+"Kindergarten",
+"The number line to 100"
+],
+"K_The_number_line_to_50": [
+"Kindergarten",
+"The number line to 50"
+],
+"K_Write_number_sentences": [
+"Kindergarten",
+"Write number sentences"
+],
+"PK_1_less": [
+"PK4",
+"1 less"
+],
+"PK_1_more": [
+"PK4",
+"1 more"
+],
+"PK_Describe_position": [
+"PK4",
+"Describe position"
+],
+"PK_Find_4_and_5": [
+"PK4",
+"Find 4 and 5"
+],
+"PK_Represent_4_and_5": [
+"PK4",
+"Represent 4 and 5"
+],
+"PK_Shapes_in_the_environment": [
+"PK4",
+"Shapes in the environment"
+],
+"PK_Subitise_4_and_5": [
+"PK4",
+"Subitize 4 and 5"
+]
+}

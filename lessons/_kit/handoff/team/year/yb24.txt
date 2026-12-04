@@ -1,0 +1,10 @@
+G2 | W08 | old | G2_Subtract_2digit_from_3digit | Subtract a 2-digit number from a 3-digit number | wrm B2 S18 | ccss 2.NBT.B.7 | kind standard
+G2 | W08 | none | - | Compare and order non-unit fractions | wrm B6 S5 | ccss 3.NF.A.1,3.NF.A.3.D | kind standard
+G2 | W08 | none | - | Compare and order unit fractions | wrm B6 S2 | ccss  | kind support_block
+G2 | W08 | none | - | Partition the whole | wrm B8 S3 | ccss  | kind support_block
+G3 | W08 | old | G3_Number_lines_with_mixed_numbers | Number lines with mixed numbers | wrm B7 S4 | ccss 3.NF.A.2 | kind standard
+G3 | W08 | old | G3_Partition_a_mixed_number | Partition a mixed number | wrm B7 S3 | ccss 3.NF.A.1,4.NF.B.3 | kind standard
+G3 | W08 | none | - | Add two 4-digit numbers - more than one exchange | wrm B2 S4 | ccss  | kind support_block
+G3 | W08 | none | - | Add two 4-digit numbers - one exchange | wrm B2 S3 | ccss  | kind support_block
+G3 | W08 | none | - | Subtract two 4-digit numbers - one exchange | wrm B2 S6 | ccss  | kind support_block
+G3 | W08 | none | - | Tenths as decimals | wrm B8 S2 | ccss  | kind support_block
