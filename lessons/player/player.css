@@ -499,6 +499,17 @@ body.fill .fillcell{position:relative}
 body.fill .fillcell > .fillarea{left:16px;right:16px;top:64px;bottom:16px}
 body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:0;text-align:center}
 body.fill .fillcell .fillin .etxt{margin:0 0 12px}body.fill .fillcell .fillin .atxt{margin:0}
-body.fill .fillcell .fillin .aval{position:static;margin-top:12px}
 body.fill .fillcell .fillin .wtxt{margin:0}
 body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}
+body.fill .fillin > *{box-sizing:border-box}
+body.fill section.filllist .fillarea{justify-content:flex-start}
+body.fill .filllist .fillin{display:flex;flex-direction:column}
+body.fill .filllist .fillin .lead{flex:none;font-size:46px;margin:0 0 10px}
+body.fill .filllist .fillin .ylist{flex:1;display:flex;flex-direction:column;min-height:0}
+body.fill .filllist .fillin .ylist li{flex:1 1 auto;height:auto;min-height:0;font-size:50px;line-height:1.15;gap:26px}
+body.fill .filllist .fillin .ylist .st{font-size:44px;width:140px}
+body.fill .filllist .fillin .ylist .badge{width:62px;height:62px;font-size:30px}
+body.fill .filllist .fillin .ylist.ans li{font-size:48px;margin-top:0}body.fill .filllist .fillin .ylist.ans .a{font-size:52px;width:460px}
+body.fill .fillin .chips{width:680px;gap:26px}body.fill .fillin .chip{font-size:40px}
+body.fill .fillin .chip .arw{font-size:36px}body.fill .fillin .chip .arw span{font-size:42px}body.fill .fillin .chip .arw i{font-size:30px}
+body.fill .fillcell .aval{font-size:60px}

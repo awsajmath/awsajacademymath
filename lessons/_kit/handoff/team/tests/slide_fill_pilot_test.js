@@ -6,7 +6,7 @@
 //  - nothing is cut off or covered: the content (text, pictures, answer boxes) is inside the slide (0..1600 x 0..900), below
 //    the bar, and on grid slides inside its own box; the prompt-only work box is inside the slide
 //  - the switch: without fill=1 no slide has a .fillarea (the live site is unchanged)
-// --shots=<dir>: before / after screenshots (1366 x 768, guide closed) of chosen slides of the pilot lessons.
+// --shots=<dir>: before / after screenshots (1366 x 768, guide closed): every G2 Compare numbers to 1,000 slide, 2 per other lesson.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -43,7 +43,7 @@ async function open(p, L, n, fill) {
   await p.evaluate(() => document.fonts && document.fonts.ready);
   await p.waitForTimeout(150);
 }
-async function guideShut(p) { if (await p.evaluate(() => document.body.classList.contains('guideopen'))) { await p.keyboard.press('g'); await p.waitForTimeout(250); } }
+async function guideShut(p) { if (await p.evaluate(() => document.body.classList.contains('guideopen'))) { await p.keyboard.press('g'); await p.waitForTimeout(700); } }
 
 // runs in the page: the slide that is on now, every way it could be cut off or covered
 function check() {
@@ -69,7 +69,9 @@ function check() {
     const cell = i.el.closest('.fillcell');
     if (cell) { const c = R(cell.getBoundingClientRect()); if (i.r.x0 < c.x0 - E || i.r.x1 > c.x1 + E || i.r.y0 < c.y0 - E || i.r.y1 > c.y1 + E) probs.push(`out of its box: "${i.t}"`); }
   });
-  const w = sec.querySelector('.fillwork'); if (w) { const r = R(w.getBoundingClientRect()); if (r.y1 > 900 + E || r.y0 < (bb ? bb.y1 : 0) || r.h < 0) probs.push('work box off the slide'); }
+  const w = sec.querySelector('.fillwork'); if (w) { const r = R(w.getBoundingClientRect()); if (r.y1 > 900 + E || r.y0 < (bb ? bb.y1 : 0) || r.y1 - r.y0 < 0) probs.push('work space off the slide');
+    if (w.classList.contains('fillgrid') && (r.x1 - r.x0 < 700 || r.y1 - r.y0 < 200)) probs.push(`grid paper too small (${Math.round(r.x1 - r.x0)} x ${Math.round(r.y1 - r.y0)})`);
+    if (w.classList.contains('fillgrid') && Math.abs(((r.x1 - r.x0) - 4) % 56) > 2 && Math.abs(((r.x1 - r.x0) - 4) % 56 - 56) > 2) probs.push('grid paper not whole squares'); }
   // overlap between the problem and the badge
   const pb = sec.querySelector(':scope > .badge.pb');
   if (pb) { const b = R(pb.getBoundingClientRect()); ink.forEach(i => { if (i.r.x0 < b.x1 && i.r.x1 > b.x0 && i.r.y0 < b.y1 && i.r.y1 > b.y0) probs.push(`covers the badge: "${i.t}"`); }); }
@@ -89,9 +91,10 @@ async function run() {
         const bt = (s.querySelector('.bar span') || {}).textContent || '';
         return (/extra/i.test(bt) ? 'Extra' : s.dataset.sec + (/answers/i.test(bt) ? ' answers' : '')) + (s.querySelector('.prompt') && !s.querySelector('.pvis, .frame, .bignum') ? ' prompt-only' : '');
       }));
-      // all slides of G2 Compare numbers to 1,000; for the others: warm-up, check, the first I Do, every prompt-only, You Do, exit, the first Extra
+      // all slides of G2 Compare numbers to 1,000; for the others 2: the You Do list and an Extra Practice (a prompt-only one first)
+      const firstOf = xs => { for (const x of xs) { const i = kinds.findIndex(k => k === x); if (i > 0) return i + 1; } return 0; };
       const pick = L === 'g2-compare-numbers-to-1000' ? kinds.map((_, i) => i + 1).slice(1) :
-        [...new Set(['Warm-up', 'Check', 'I Do', 'You Do', 'Exit', 'Extra'].map(x => kinds.findIndex(k => k === x || k === x + ' prompt-only') + 1).concat(kinds.map((x, i) => /prompt-only/.test(x) ? i + 1 : 0)).filter(x => x > 1))].sort((a, c) => a - c).slice(0, 9);
+        [firstOf(['You Do']), firstOf(['Extra prompt-only', 'I Do prompt-only', 'We Do prompt-only', 'Extra', 'Exit'])].filter(Boolean);
       for (const s of pick) for (const f of [false, true]) {
         await open(p, L, s, f); await guideShut(p);
         await p.screenshot({ path: path.join(SHOTS, `${L}-s${String(s).padStart(2, '0')}-${f ? 'after' : 'before'}.png`) });

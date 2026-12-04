@@ -237,13 +237,15 @@
     }
   }
   /* ---------- fill PILOT (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): OFF unless the page is opened with ?fill=1
-     (or #fill=1, or body.fill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x) and is
+     (or #fill=1, or body.fill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x for an instruction, 2.5x for a problem line, 3x for a picture) and is
      centered, the mirror of the shrink-to-fit below; on grid slides (warm-up, check, exit) each problem grows and is centered
      in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over its work space (grid paper for numbers, blank for drawing; no label).
      It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as before. */
   const FILL = /[?&#]fill=1\b/.test(location.search + location.hash) || document.body.classList.contains('fill');
   if (FILL) document.body.classList.add('fill');
-  const FILL_MAX = 2, FILL_MIN = 0.35;
+  // growth caps: an instruction ("Write <, > or =.") 2x, a problem line ("153 ☐ 160") 2.5x, a picture 3x (a very sparse slide)
+  const FILL_MAX = 3, FILL_LINE = 2.5, FILL_TEXT = 2, FILL_MIN = 0.35;
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -272,20 +274,42 @@
     kids[0].before(area); kids.forEach(n => inn.appendChild(n));
     return area;
   }
-  // scale .fillin so its content fills the area (k <= max), centered by the area's flex; then shrink until nothing sticks out
-  function fillScale(area, max, hShare) {
+  // each block (instruction, problem line, picture) grows on its own, up to the area's width and its cap; when the blocks
+  // do not fit the height together, every block's growth is pulled back by the same share (binary search); still too tall
+  // at their own size: everything shrinks (never below 0.35x). Nothing ends up past the area.
+  function fillBlocks(area, hShare) {
     const inn = area.querySelector(':scope > .fillin');
-    inn.style.zoom = ''; inn.style.width = '';
+    const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
     const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
-    const b = inkBox(inn); if (!b || !W || !H) return;
-    let k = Math.max(FILL_MIN, Math.min(max, W / b.w, H / Math.max(b.h, slideRect(inn).h)));
-    const set = () => { inn.style.zoom = k; inn.style.width = (W / k) + 'px'; };
+    if (!W || !H || !kids.length) return;
+    const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
+      const cap = e.matches(FILL_INSTR) ? FILL_TEXT : e.matches(FILL_PIC) ? FILL_MAX : FILL_LINE;
+      return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
+    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
+    const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
+      return Math.max(r.h / H, i.h / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
+    set(1, 1); if (over() <= 1.005) return;
+    set(0, 1);
+    if (over() <= 1.005) {
+      let lo = 0, hi = 1;
+      for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
+      set(lo, 1); return;
+    }
+    let f = 1;
+    for (let n = 0; n < 8 && f > FILL_MIN; n++) { const o = over(); if (o <= 1.005) break; f = Math.max(FILL_MIN, f * Math.min(0.97, 1 / o)); set(0, f); }
+  }
+  // the You Do list (and its answers): the rows share the full height, text about 50 px; shrink only if it cannot fit
+  function fillList(area) {
+    const inn = area.querySelector(':scope > .fillin'), A = slideRect(area);
+    let k = 1;
+    const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
     set();
-    for (let n = 0; n < 8 && k > FILL_MIN; n++) {   // nothing past the area: the box, the ink, a wide picture
-      const r = slideRect(inn), i = inkBox(inn) || r;
-      const over = Math.max(r.h / H, (Math.max(i.x + i.w, r.x + r.w) - Math.min(i.x, r.x)) / W, i.h / H, inn.scrollWidth > inn.clientWidth + 2 ? 1.05 : 0);
-      if (over <= 1.005) break;
-      k = Math.max(FILL_MIN, k * Math.min(0.97, 1 / over)); set();
+    for (let n = 0; n < 10 && k > FILL_MIN; n++) {
+      // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
+      const all = inkBox(inn), rows = [...inn.querySelectorAll('.ylist > li')];
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4; });
+      if (!tall) break; k *= 0.93; set();
     }
   }
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
@@ -297,7 +321,17 @@
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
       const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
-      cells.forEach(c => { c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, template, style, script'); if (a) fillScale(a, FILL_MAX); });
+      cells.forEach(c => {
+        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script'); if (!a) return;
+        const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
+        a.style.top = a.style.bottom = '';
+        fillBlocks(a);                                       // centered in the whole box, like the warm-up
+        if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
+          const i = inkBox(a), r = slideRect(av);
+          if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
+            a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillBlocks(a); }
+        }
+      });
       return;
     }
     const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge');
@@ -308,12 +342,19 @@
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
     const inn = area.querySelector(':scope > .fillin');
     const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
+    sec.classList.toggle('filllist', !!inn.querySelector(':scope > .ylist'));
+    if (sec.classList.contains('filllist')) return fillList(area);
     if (onlyPrompt) {               // prompt large, the work space under it (grid paper or blank)
       sec.classList.add('fillprompt');
       if (!area.querySelector('.fillwork')) { const w = document.createElement('div');
         w.className = 'fillwork' + (workGrid(inn.textContent) ? ' fillgrid' : ''); area.appendChild(w); }
-      fillScale(area, FILL_MAX, 0.26);
-    } else fillScale(area, FILL_MAX);
+      fillBlocks(area, 0.26);
+      const w = area.querySelector('.fillwork');            // grid paper: whole squares only
+      if (w.classList.contains('fillgrid')) {
+        Object.assign(w.style, { flex: '', height: '', width: '', alignSelf: '' }); const r = slideRect(w), SQ = 56;
+        Object.assign(w.style, { flex: 'none', height: (Math.floor((r.h - 4) / SQ) * SQ + 4) + 'px', width: (Math.floor((r.w - 4) / SQ) * SQ + 4) + 'px', alignSelf: 'center' });
+      }
+    } else fillBlocks(area);
   }
   function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
     sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
