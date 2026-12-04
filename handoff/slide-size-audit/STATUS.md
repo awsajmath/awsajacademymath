@@ -20,6 +20,7 @@ Branch: slide-size-audit. REPORT ONLY: no lesson or renderer was changed.
 - NOT DONE: the 2 example screenshots per kind (list ready in `handoff/slide-size-audit/content_shots.json`; `--shots` mode now has `raw` = as the slide opens). Starting the local web server was refused by this session's permission check, so no screenshots could be taken. Run: `python3 -m http.server 8977` then `node lessons/_kit/handoff/team/tests/slide_fill_audit.js 8977 --shots=handoff/slide-size-audit/examples --list=handoff/slide-size-audit/content_shots.json`, then rerun slide_content_audit.py to link them.
 
 ## Slide fill: ON by default (Tim approved round 2, relayed by the coordinator, 4 Dec; off with ?fill=0 or #...&fill=0). Not yet written in SPED_ELL_DECISIONS.md on main.
+- Checked with the default on: 7 pilot lessons 537 passed, 0 failed; plus 3 more per grade (28 lessons, every slide, 1366 and 1920) 2,216 passed, 0 failed after a fix for stacked fractions hanging past the area (g5-divide-a-whole-number-by-a-unit-fraction slide 13). menus_test: the coordinator runs it before merging.
 
 ## Fill pilot (Tim chose the scale-up, SPED_ELL_DECISIONS "Slide size fix", 4 Dec)
 - Built in `lessons/player/player.js` (fillSlide, fillScale, inkBox; called from fitSlide) and `lessons/player/player.css` (body.fill rules). OFF unless the lesson is opened with `?fill=1` or `#...&fill=1` (or body.fill): the live site is unchanged.
