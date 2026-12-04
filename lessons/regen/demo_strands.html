@@ -42,10 +42,11 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .pic{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 0}
 .pic svg{width:100%;height:100%}
 .ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
-.pic.focus{flex-direction:column;font-weight:700}
+.pic.focus{flex-direction:column;font-weight:700;flex:1 0 auto}
 .src{font-size:11.5px;color:#666;border-top:1px dashed #bbb;margin-top:8px;padding-top:4px;line-height:1.3}
 .src b{color:#333}
 .keynote{font-size:12px;color:var(--red);text-align:center;margin-top:3px}
+.keynote.keyans{font-size:14px;font-weight:700;margin-top:6px}
 /* joined digit box (DESIGN_RULES 1): thick outer border, dashed dividers */
 .jb{display:inline-flex;border:2.5px solid #222;border-radius:4px;background:#fff;flex:none}
 .jb .dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--red);font-family:Andika}
@@ -89,6 +90,8 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .page .stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}
 .page .prompt{font-size:17px}.page .story{font-size:14px}.page .frame{font-size:20px;margin:1mm 0}.page .frame.words{font-size:16px}
 .page .ans{font-size:19px}
+.page .keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
+.page .pic{padding:2px 0}
 .page .secband{grid-column:1/3;font-family:Lexend;font-weight:700;font-size:13px;color:#333;border-bottom:1.5px solid #999;padding:1mm 0}
 .page .foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
 .printbar{position:absolute;right:16px;bottom:14px;display:flex;gap:8px}
@@ -102,6 +105,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .fr .bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
 .mixed{display:inline-flex;align-items:center;gap:.25em}
 .frame .ftext{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-size:.8em;vertical-align:middle}
+.frame .fcm{display:inline-block;transform:translateY(.42em)}
 .frame .ftext i{font-style:normal;border-top:2.5px solid #222;padding-top:2px;align-self:stretch;text-align:center}
 .strand{font-size:12px;color:#fff;background:#6A3FA0;border-radius:8px;padding:1px 8px;margin-left:6px}
 </style>
@@ -175,7 +179,8 @@ function answerHTML(p, key, scale, avail) {
   return p.boxes.map((b, i) => boxHTML(b, p.answerParts[i], cm, key)).join('<span class="plus">' + esc(join) + '</span>');
 }
 // a fraction written a/b in the frame text is drawn stacked
-function textHTML(s) { return s ? '<span class="tx">' + esc(s).replace(/(\d+)\/(\d+)/g, '<span class="ftext"><span>$1</span><i>$2</i></span>') + '</span>' : ''; }
+// (a comma right after a stacked fraction sits low, by the denominator, so it does not read as an apostrophe)
+function textHTML(s) { return s ? '<span class="tx">' + esc(s).replace(/(\d+)\/(\d+)(,?)/g, (m, a, b, c) => '<span class="ftext"><span>' + a + '</span><i>' + b + '</i></span>' + (c ? '<span class="fcm">,</span>' : '')) + '</span>' : ''; }
 function frameHTML(p, key, cm, avail) {
   if (!p.frame) return '';
   const holes = p.frame.split('[]').length - 1;
@@ -199,6 +204,7 @@ function problemHTML(p, opts) {
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
     (inFrame(p) ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }
 // Options: def.demo = [{label, params, values, src}] (the lesson's own problems); else one option per grade.
@@ -218,7 +224,7 @@ function renderTypes() {
   $('#main').innerHTML = '<div class="row4">' + cards.map(([lv, p]) => {
     return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
       (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +
-      '<div class="body">' + problemHTML(p, { key: st.key, scale: 0.85, avail: 290 }) +
+      '<div class="body">' + problemHTML(p, { key: st.key, answerLine: true, scale: 0.85, avail: 290 }) +
       '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src || '') : '<b>Answer:</b> ' + esc(answerText(p)) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
   }).join('') + '</div>';
 }
@@ -267,6 +273,24 @@ function render() {
   } catch (e) { $('#main').innerHTML = '<p>' + esc(e.message) + '</p>'; }
   fitPictures();
   fitLines();
+  fitCells();
+}
+// A practice-page cell is a fixed share of the A4 page: when its problem is too tall
+// (a list of stacked fractions, a wrapped answer row), shrink the answer row (boxes together, never one box alone) until it fits.
+// The key uses the same boxes as the student page (DESIGN_RULES 1), so problem n gets the same size on both pages.
+function fitCells() {
+  const pages = [...document.querySelectorAll('.page')].map((pg) => [...pg.querySelectorAll('.pc2')]);
+  const rowOf = (c) => c.querySelector('.ans') || (c.querySelector('.frame .jb') && c.querySelector('.frame .jb').closest('.frame'));
+  const fit = (c) => {
+    const a = rowOf(c); if (!a) return 1;
+    let z = +a.style.zoom || 1;
+    for (let i = 0; c.scrollHeight > c.clientHeight + 1 && i < 8; i++) { z *= 0.9; a.style.zoom = z.toFixed(3); }
+    return z;
+  };
+  (pages[0] || []).forEach((c, i) => {
+    const twins = pages.map((cells) => cells[i]).filter(Boolean), z = Math.min(...twins.map(fit));
+    twins.forEach((t) => { const a = rowOf(t); if (a) a.style.zoom = z.toFixed(3); });
+  });
 }
 // Every equation line and answer row stays on one line inside its card (DESIGN_RULES 1 and 3):
 // shrink the whole line (text and boxes together) until it fits; only below 70% may the
@@ -282,7 +306,11 @@ function fitLines() {
     const need = R - L;
     if (need <= avail) return;
     let z = avail / need;
-    if (z < 0.7 && el.classList.contains('ans')) { el.style.flexWrap = 'wrap'; z = 0.7; }
+    // below 70%, a row of answer boxes (or a frame holding boxes) wraps between its parts, never inside a box
+    if (z < 0.7 && (el.classList.contains('ans') || el.querySelector('.jb'))) {
+      el.style.flexWrap = 'wrap'; el.style.rowGap = '10px';
+      z = Math.min(1, avail / Math.max(...kids.map((k) => k.offsetWidth)), Math.max(0.7, z));
+    }
     el.style.zoom = z.toFixed(3);
   });
 }
