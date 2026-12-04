@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's learn 3 words: altogether, in total and now.", "ask": "What does “altogether” mean?", "look_for": {"right": "Altogether means all of them put together.", "mistake": "Only reading the numbers."}},
   {"n": 7, "say": "Let's add.", "ask": "How many altogether?", "look_for": {"right": "2 + 4 = 6. 6 stickers altogether", "mistake": "Only reading the numbers."}},
   {"n": 8, "say": "Let's add on a number line.", "ask": "How many in total?", "look_for": {"right": "4 + 3 = 7. 7 cookies in total", "mistake": "Counts the start number as a jump (lands on 6)."}},
-  {"n": 9, "say": "Let's add.", "ask": "How many cats in total?", "look_for": {"right": "3 + 2 = 5. 5 cats in total", "mistake": "Colors 3 and 2 in the same color, then losing the parts."}},
+  {"n": 9, "say": "Let's add.", "ask": "How many cats in total?", "look_for": {"right": "3 + 2 = 5. 5 cats in total", "mistake": "Colors 3 and 2 in the same color, then loses the parts."}},
   {"n": 10, "say": "Let's add in 2 steps.", "ask": "How many in total?", "look_for": {"right": "2 + 3 = 5. Then 5 + 4 = 9. 9 candies", "mistake": "Stops at the first sum (5)."}},
   {"n": 11, "say": "Let's use a bond to 10.", "ask": "How many pens altogether?", "look_for": {"right": "7 + 3 = 10", "mistake": "Counts all 10 pens one by one."}},
   {"n": 12, "say": "Let's find how many more Kim needs.", "ask": "How many more?", "look_for": {"right": "5 + 2 = 7. 7 + 2 = 9. Kim needs 2 more stickers", "mistake": "Answers 9 (the target) or 7 (what Kim has)."}},

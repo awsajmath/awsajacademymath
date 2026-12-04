@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's learn 3 words: count out, group and left.", "ask": "What does “count out” mean?", "look_for": {"right": "Count out means take that many.", "mistake": "Some children count every cube."}},
   {"n": 7, "say": "Let's count only the red cubes.", "ask": "How many red cubes are there?", "look_for": {"right": "4", "mistake": "Counts all 7 cubes."}},
   {"n": 8, "say": "Let's circle 3 cars.", "ask": "Which is 3 cars?", "look_for": {"right": "3 cars circled; 3", "mistake": "Circles only the 3rd car."}},
-  {"n": 9, "say": "Count only the red cubes.", "ask": "How many red cubes are there?", "look_for": {"right": "5", "mistake": "Counts a yellow cube, or starting again at 1."}},
+  {"n": 9, "say": "Count only the red cubes.", "ask": "How many red cubes are there?", "look_for": {"right": "5", "mistake": "Counts a yellow cube, or starts again at 1."}},
   {"n": 10, "say": "Let's count only the yellow cubes.", "ask": "How many yellow cubes are there?", "look_for": {"right": "5", "mistake": "Writes 9 (all cubes)."}},
   {"n": 11, "say": "Let's circle 3 apples and count the rest.", "ask": "How many apples are not circled?", "look_for": {"right": "3 circled; 5 not circled", "mistake": "Writes 8 or 3."}},
   {"n": 12, "say": "Tiny circles 1 frog.", "ask": "Is Tiny right?", "look_for": {"right": "False. Circle a group of 5 frogs.", "mistake": "Agrees with Tiny."}},

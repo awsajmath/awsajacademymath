@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What number is missing?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 17 · 4: 40", "mistake": "Writes 7."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the greater number: 17, 13?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 17 · 4: 40", "mistake": "Circles 13."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many fingers on 1 hand?", "look_for": {"right": "A: 5 · B: 30 · C: 10", "mistake": "Writes 4 (missing the thumb)."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many dots in the ten frame?", "look_for": {"right": "A: 5 · B: 30 · C: 10", "mistake": "Counts 1 by 1 and losing count."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many dots in the ten frame?", "look_for": {"right": "A: 5 · B: 30 · C: 10", "mistake": "Counts 1 by 1 and loses count."}},
   {"n": 6, "say": "Let's count in 5s.", "ask": "What does “count in 5s” mean?", "look_for": {"right": "Count in 5s means say 5, 10, 15, 20.", "mistake": "Students who count every finger."}},
   {"n": 7, "say": "Let's count hands in 5s.", "ask": "How many fingers in 5s are there?", "look_for": {"right": "10, 15", "mistake": "Says 6 for the second hand."}},
   {"n": 8, "say": "Let's count ten frame rows.", "ask": "How many counters in 5s are there?", "look_for": {"right": "15", "mistake": "Counts 1 by 1."}},

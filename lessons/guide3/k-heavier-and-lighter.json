@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's learn 3 words: heavier, lighter, balance scale.", "ask": "What does “heavier” mean?", "look_for": {"right": "Heavier means has more mass: goes down.", "mistake": "Students who think the higher side is heavier."}},
   {"n": 7, "say": "The apple side went down.", "ask": "Which one is the heavier one?", "look_for": {"right": "the apple", "mistake": "Circles the candies."}},
   {"n": 8, "say": "The pencil side went up.", "ask": "Which one is the lighter one?", "look_for": {"right": "the pencil", "mistake": "Circles the book."}},
-  {"n": 9, "say": "The scale is level.", "ask": "Is it the or same?", "look_for": {"right": "the same", "mistake": "Says “empty”."}},
+  {"n": 9, "say": "The scale is level.", "ask": "Is it not, the or same?", "look_for": {"right": "the same", "mistake": "Says “empty”."}},
   {"n": 10, "say": "The melon side went down.", "ask": "Which one is the heavier one?", "look_for": {"right": "the melon", "mistake": "Circles the can."}},
   {"n": 11, "say": "Tiny thinks bigger is heavier.", "ask": "Is Tiny right?", "look_for": {"right": "False. The can side went down: the can is heavier.", "mistake": "Thinks the balloon is heavier."}},
   {"n": 12, "say": "Tiny thinks higher is heavier.", "ask": "Is Tiny right?", "look_for": {"right": "False. The ball is higher, so it is lighter.", "mistake": "Thinks the ball is heavier."}},

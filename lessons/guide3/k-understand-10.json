@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's learn 3 words: ten frame, full, ten.", "ask": "What does “ten frame” mean?", "look_for": {"right": "Ten frame means a frame with 10 spaces.", "mistake": "Students who call the full frame “10 tens”."}},
   {"n": 7, "say": "Let's look at a full ten frame.", "ask": "Is the ten frame full?", "look_for": {"right": "yes. There are 10.", "mistake": "Counts again from 1."}},
   {"n": 8, "say": "4 red and 6 yellow fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 6 (only yellow)."}},
-  {"n": 9, "say": "The counters are not in a frame.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Misses one or counting one twice."}},
+  {"n": 9, "say": "The counters are not in a frame.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Misses one or counts one twice."}},
   {"n": 10, "say": "Let's do the last step together.", "ask": "How many counters in all?", "look_for": {"right": "10", "mistake": "Writes 7 or 3 (counts 1 color)."}},
   {"n": 11, "say": "1 space is empty.", "ask": "Is the ten frame full?", "look_for": {"right": "no. 1 more makes 10.", "mistake": "Says 10."}},
   {"n": 12, "say": "5 and 5 fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 5."}},

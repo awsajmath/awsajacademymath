@@ -19,7 +19,7 @@
   {"n": 17, "say": "Let's fill a number line from 10 to 20.", "ask": "What numbers are missing?", "look_for": {"right": "11, 14, 18", "mistake": "Writes 41 for 14."}},
   {"n": 18, "say": "Let's fill a number line from 25 to 32.", "ask": "What numbers are missing?", "look_for": {"right": "25, 26, 27 · 31, 32", "mistake": "Writes 24 in the first box."}},
   {"n": 19, "say": "Let's find the number at the arrow.", "ask": "What number is at the arrow?", "look_for": {"right": "26", "mistake": "Writes 25 or 27."}},
-  {"n": 20, "say": "Let's write the numbers at the arrows.", "ask": "What is the numbers at the arrows?", "look_for": {"right": "10, 40", "mistake": "Writes 1 and 4."}},
+  {"n": 20, "say": "Let's write the numbers at the arrows.", "ask": "What are the numbers at the arrows?", "look_for": {"right": "10, 40", "mistake": "Writes 1 and 4."}},
   {"n": 21, "say": "Let's find Salma's number.", "ask": "What can Salma's number be?", "look_for": {"right": "44 or 45", "mistake": "Writes 43 or 46."}},
   {"n": 22, "say": "Let's fill a number line in 10s.", "ask": "What does it go up in?", "look_for": {"right": "20, 30. It goes up in 10s.", "mistake": "Writes 1s."}},
   {"n": 23, "say": "Let's find Omar's number.", "ask": "What is Omar's number?", "look_for": {"right": "37", "mistake": "Writes 36 or 38."}},

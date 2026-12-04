@@ -14,10 +14,10 @@
   {"n": 12, "say": "Both parts are 5.", "ask": "What goes in the boxes?", "look_for": {"right": "5 + 5 = 10 and 10 = 5 + 5. Only 2 facts", "mistake": "Writes 4 facts for 5 + 5."}},
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "What is 2 + 4?", "look_for": {"right": "1: 2 + 4 = 6 · 2: 2 + 1 = 3 and 1 + 2 = 3", "mistake": "Writes 2 (the other part) in the box."}},
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 + 4 = 6 · 2: 2 + 1 = 3 and 1 + 2 = 3", "mistake": "Writes 2 (the other part) in the box."}},
-  {"n": 15, "say": "Show me what you learned today.", "ask": "What is 2 facts?", "look_for": {"right": "7 = 6 + 1 and 7 = 1 + 6", "mistake": "Writes 6 = 7 + 1, or the same fact twice."}},
+  {"n": 15, "say": "Show me what you learned today.", "ask": "What are 2 facts?", "look_for": {"right": "7 = 6 + 1 and 7 = 1 + 6", "mistake": "Writes 6 = 7 + 1, or the same fact twice."}},
   {"n": 16, "say": "Let's check Tiny: 4 = 9 + 5.", "ask": "Is Tiny right?", "look_for": {"right": "No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)", "mistake": "Agrees because all the numbers are there."}},
   {"n": 17, "say": "Both parts are 5.", "ask": "What goes in the boxes?", "look_for": {"right": "5 + 5 = 10 and 10 = 5 + 5. Only 2 facts", "mistake": "Writes 4 facts for 5 + 5."}},
-  {"n": 18, "say": "Let's write the other 2 facts for 3.", "ask": "What is 2 more facts?", "look_for": {"right": "3 = 2 + 1 and 3 = 1 + 2", "mistake": "Writes 2 = 3 + 1."}},
+  {"n": 18, "say": "Let's write the other 2 facts for 3.", "ask": "What are 2 more facts?", "look_for": {"right": "3 = 2 + 1 and 3 = 1 + 2", "mistake": "Writes 2 = 3 + 1."}},
   {"n": 19, "say": "Let's use 3 cards: 6, 9 and 3.", "ask": "What goes in the boxes?", "look_for": {"right": "9 = 6 + 3 (or 9 = 3 + 6)", "mistake": "Writes 3 = 6 + 9."}},
   {"n": 20, "say": "Let's check 3 = 5 + 2.", "ask": "Is 3 = 5 + 2 right?", "look_for": {"right": "No. 5 is the whole. 5 = 3 + 2", "mistake": "Says Yes because the numbers are the same."}}
  ]}

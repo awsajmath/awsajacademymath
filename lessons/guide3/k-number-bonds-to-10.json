@@ -6,8 +6,8 @@
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many in the ten frame?", "look_for": {"right": "A: 10 · B: 5 · C: 2", "mistake": "Counts a square twice."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What is the other part?", "look_for": {"right": "A: 10 · B: 5 · C: 2", "mistake": "Writes 14 (adding 8 and 6)."}},
   {"n": 6, "say": "Let's learn 3 words: part.", "ask": "What does “part” mean?", "look_for": {"right": "Part means some of it.", "mistake": "Calls 6 the whole."}},
-  {"n": 7, "say": "Let's count the 2 colors in a tower of 10.", "ask": "What is the bond?", "look_for": {"right": "4 and 6 make 10. 4 + 6 = 10", "mistake": "Counts the whole tower and saying only 10."}},
-  {"n": 8, "say": "Let's write 2 facts for one ten frame.", "ask": "What is 2 facts?", "look_for": {"right": "7 + 3 = 10 and 3 + 7 = 10", "mistake": "Thinks 3 + 7 is a new bond."}},
+  {"n": 7, "say": "Let's count the 2 colors in a tower of 10.", "ask": "What is the bond?", "look_for": {"right": "4 and 6 make 10. 4 + 6 = 10", "mistake": "Counts the whole tower and says only 10."}},
+  {"n": 8, "say": "Let's write 2 facts for one ten frame.", "ask": "What are 2 facts?", "look_for": {"right": "7 + 3 = 10 and 3 + 7 = 10", "mistake": "Thinks 3 + 7 is a new bond."}},
   {"n": 9, "say": "Let's find the bond to 10 on a ten frame.", "ask": "What is the bond to 10?", "look_for": {"right": "1 + 9 = 10", "mistake": "Counts 9 yellow as 8."}},
   {"n": 10, "say": "Let's find the missing part of 10.", "ask": "How many more to make 10?", "look_for": {"right": "8. 2 + 8 = 10", "mistake": "Writes 10 as the part."}},
   {"n": 11, "say": "Let's check 10 red and 0 yellow.", "ask": "Is it a bond to 10?", "look_for": {"right": "Yes. 10 + 0 = 10", "mistake": "Says no because there is no yellow."}},
@@ -23,5 +23,5 @@
   {"n": 21, "say": "Let's check this sentence.", "ask": "True or false?", "look_for": {"right": "True. 8 + 2 = 10, the frame is full", "mistake": "Circles False."}},
   {"n": 22, "say": "Let's find the empty swings.", "ask": "How many swings are empty?", "look_for": {"right": "5 swings. 5 + 5 = 10", "mistake": "Answers 10 or 15."}},
   {"n": 23, "say": "Let's check 10 red and 0 yellow.", "ask": "Is it a bond to 10?", "look_for": {"right": "Yes. 10 + 0 = 10", "mistake": "Says no because there is no yellow."}},
-  {"n": 24, "say": "Let's make 2 bonds to 10 of our own.", "ask": "Which one is 2 ways to make 10?", "look_for": {"right": "Any 2 bonds, for example 3 + 7 = 10 and 5 + 5 = 10", "mistake": "Leaves an empty square, or making the same bond twice."}}
+  {"n": 24, "say": "Let's make 2 bonds to 10 of our own.", "ask": "Which one is 2 ways to make 10?", "look_for": {"right": "Any 2 bonds, for example 3 + 7 = 10 and 5 + 5 = 10", "mistake": "Leaves an empty square, or makes the same bond twice."}}
  ]}

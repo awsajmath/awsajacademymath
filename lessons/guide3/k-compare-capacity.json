@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's compare by counting cups.", "ask": "Which has the greater capacity?", "look_for": {"right": "A", "mistake": "Counts only one container."}},
   {"n": 8, "say": "The tall one holds less.", "ask": "Which has the greater capacity?", "look_for": {"right": "B", "mistake": "Circles A."}},
   {"n": 9, "say": "Let's circle the greater capacity.", "ask": "Which container has the greater capacity?", "look_for": {"right": "B", "mistake": "Circles A."}},
-  {"n": 10, "say": "Let's write a sign.", "ask": "Which sign: <, > or =?", "look_for": {"right": "&lt;", "mistake": "Writes >."}},
+  {"n": 10, "say": "Let's write a sign.", "ask": "Which sign: <, > or =?", "look_for": {"right": "<", "mistake": "Writes >."}},
   {"n": 11, "say": "Let's circle the smaller capacity.", "ask": "Which container has the smaller capacity?", "look_for": {"right": "A", "mistake": "Circles B."}},
   {"n": 12, "say": "The units are different.", "ask": "Can we compare?", "look_for": {"right": "No. They did not use the same unit.", "mistake": "Circles Yes."}},
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Which container has the greater capacity?", "look_for": {"right": "1: B · 2: =", "mistake": "Circles A."}},
@@ -18,9 +18,9 @@
   {"n": 16, "say": "The units are different.", "ask": "Can we compare?", "look_for": {"right": "No. They did not use the same unit.", "mistake": "Circles Yes."}},
   {"n": 17, "say": "Let's circle the greater capacity.", "ask": "Which container has the greater capacity?", "look_for": {"right": "A", "mistake": "Circles B."}},
   {"n": 18, "say": "Let's circle the smaller capacity.", "ask": "Which container has the smaller capacity?", "look_for": {"right": "B", "mistake": "Circles A because it is tall."}},
-  {"n": 19, "say": "Let's write a sign.", "ask": "Which sign: <, > or =?", "look_for": {"right": "&lt;", "mistake": "Writes >."}},
+  {"n": 19, "say": "Let's write a sign.", "ask": "Which sign: <, > or =?", "look_for": {"right": "<", "mistake": "Writes >."}},
   {"n": 20, "say": "There are 3 containers.", "ask": "Which container has the greatest capacity?", "look_for": {"right": "B", "mistake": "Circles C."}},
   {"n": 21, "say": "Let's draw cups.", "ask": "Can you draw the cups for B?", "look_for": {"right": "4 cups under B", "mistake": "Draws 5."}},
   {"n": 22, "say": "Let's check a statement.", "ask": "Is it true or false?", "look_for": {"right": "False. B is shorter but holds 5 cups.", "mistake": "Circles True."}},
-  {"n": 23, "say": "Let's write a sign.", "ask": "What goes in the box?", "look_for": {"right": "&gt;", "mistake": "Writes <."}}
+  {"n": 23, "say": "Let's write a sign.", "ask": "What goes in the box?", "look_for": {"right": ">", "mistake": "Writes <."}}
  ]}

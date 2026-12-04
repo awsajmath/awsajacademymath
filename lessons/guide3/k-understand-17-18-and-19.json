@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's write 18.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Writes 108."}},
   {"n": 9, "say": "Complete the sentence.", "ask": "What goes in the box?", "look_for": {"right": "9", "mistake": "Writes 1 (counts the empty space)."}},
   {"n": 10, "say": "Let's write a teen number as 10 + ones.", "ask": "What goes in the boxes?", "look_for": {"right": "10 + 7 = 17", "mistake": "Writes 10 + 7 = 107."}},
-  {"n": 11, "say": "Let's count beads on a bead string.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Counts all from 1 and losing count."}},
+  {"n": 11, "say": "Let's count beads on a bead string.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Counts all from 1 and loses count."}},
   {"n": 12, "say": "Let's choose the number for the ten frames.", "ask": "Which one is the number?", "look_for": {"right": "c) 19", "mistake": "Circles 17."}},
   {"n": 13, "say": "Let's check Tiny's numbers.", "ask": "What is the missing number?", "look_for": {"right": "18", "mistake": "Writes 20."}},
   {"n": 14, "say": "Turn to your page and start at 1 star.", "ask": "What goes in the box?", "look_for": {"right": "1: 8 · 2: 9", "mistake": "Writes 18."}},

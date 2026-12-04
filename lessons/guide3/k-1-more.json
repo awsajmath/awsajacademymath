@@ -16,7 +16,7 @@
   {"n": 14, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "4", "mistake": "Writes 6."}},
   {"n": 15, "say": "Turn to your page and start at 1 star.", "ask": "What is 1 more than 3?", "look_for": {"right": "1: 4 · 2: 8", "mistake": "Writes 3."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 8", "mistake": "Writes 3."}},
-  {"n": 17, "say": "Show me what you learned today.", "ask": "What is 1 more than 6?", "look_for": {"right": "7", "mistake": "Writes 6 or drawing 2."}},
+  {"n": 17, "say": "Show me what you learned today.", "ask": "What is 1 more than 6?", "look_for": {"right": "7", "mistake": "Writes 6 or draws 2."}},
   {"n": 18, "say": "Let's add 1 more cube.", "ask": "What is 1 more than 5?", "look_for": {"right": "6", "mistake": "Writes 5."}},
   {"n": 19, "say": "Let's draw 1 more counter.", "ask": "What is 1 more than 3?", "look_for": {"right": "Draw 1 counter. 4", "mistake": "Draws more than 1."}},
   {"n": 20, "say": "Let's circle 1 more than 1.", "ask": "Which is 1 more than 1?", "look_for": {"right": "Circle 2.", "mistake": "Circles 1."}},

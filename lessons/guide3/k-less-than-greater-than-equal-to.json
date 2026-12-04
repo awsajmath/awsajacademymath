@@ -1,6 +1,6 @@
 {"slug": "k-less-than-greater-than-equal-to",
  "slides": [
-  {"n": 1, "say": "Today we will say less than.", "ask": "What will we learn today?", "look_for": {"right": "I can say and write less than (<), greater than (>) and equal to (=).", "mistake": "Mixes up &lt; and &gt;."}},
+  {"n": 1, "say": "Today we will say less than.", "ask": "What will we learn today?", "look_for": {"right": "I can say and write less than (<), greater than (>) and equal to (=).", "mistake": "Mixes up < and >."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars are there?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 20 · 4: 3", "mistake": "Counts a star twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 20 · 4: 3", "mistake": "Writes 16."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "Which tower has more cubes?", "look_for": {"right": "A: the 1st tower (5 cubes) · B: 6 · C: 4", "mistake": "Circles the short tower."}},

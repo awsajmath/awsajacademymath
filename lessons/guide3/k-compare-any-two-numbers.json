@@ -1,11 +1,11 @@
 {"slug": "k-compare-any-two-numbers",
  "slides": [
-  {"n": 1, "say": "Today we will compare any 2 numbers.", "ask": "What will we learn today?", "look_for": {"right": "I can compare 2 numbers.", "mistake": "Says 79 &gt; 80 because 9 &gt; 0."}},
+  {"n": 1, "say": "Today we will compare any 2 numbers.", "ask": "What will we learn today?", "look_for": {"right": "I can compare 2 numbers.", "mistake": "Says 79 > 80 because 9 > 0."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 7 · 2: 59 · 3: the triangle (on the right) · 4: 7", "mistake": "Counts an apple twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 7 · 2: 59 · 3: the triangle (on the right) · 4: 7", "mistake": "Circles the square."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "Which is greater, 34 or 36?", "look_for": {"right": "A: 36 · B: 50 · C: 8 > 3", "mistake": "Circles 34."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which sign: <, > or =?", "look_for": {"right": "A: 36 · B: 50 · C: 8 > 3", "mistake": "Writes <."}},
-  {"n": 6, "say": "Let's learn 3 words: greater than, less than and tens.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more: &gt;.", "mistake": "Some children compare the ones first."}},
+  {"n": 6, "say": "Let's learn 3 words: greater than, less than and tens.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more: >.", "mistake": "Some children compare the ones first."}},
   {"n": 7, "say": "Let's compare tens.", "ask": "Which sign: <, > or =?", "look_for": {"right": "40 < 70", "mistake": "Writes > (looks at the first number)."}},
   {"n": 8, "say": "Let's compare bundles.", "ask": "Which sign: <, > or =?", "look_for": {"right": "55 > 44", "mistake": "Counts every straw one by one."}},
   {"n": 9, "say": "Let's watch out for traps.", "ask": "Which sign: <, > or =?", "look_for": {"right": "79 < 80 · 100 > 93", "mistake": "Says 79 > 80 because 9 > 0."}},

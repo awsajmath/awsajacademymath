@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "A: 6 · B: 9 · C: 4", "mistake": "Writes 5."}},
   {"n": 6, "say": "Let's learn 3 words: numeral, word and zero.", "ask": "What does “numeral” mean?", "look_for": {"right": "Numeral means a number symbol: 5.", "mistake": "Some children read the word by its length."}},
   {"n": 7, "say": "Let's match numerals to words.", "ask": "Which ones match?", "look_for": {"right": "3: three · 1: one · 5: five", "mistake": "Matches by position (top to top)."}},
-  {"n": 8, "say": "Let's count, then circle the word.", "ask": "Is it five or six?", "look_for": {"right": "four", "mistake": "Circles five."}},
+  {"n": 8, "say": "Let's count, then circle the word.", "ask": "Is it four, five or six?", "look_for": {"right": "four", "mistake": "Circles five."}},
   {"n": 9, "say": "Match the numerals to the words.", "ask": "Which ones match?", "look_for": {"right": "7: seven · 4: four · 9: nine", "mistake": "Joins 9 to seven."}},
   {"n": 10, "say": "Let's match 3 more.", "ask": "Which ones match?", "look_for": {"right": "2: two · 8: eight · 6: six", "mistake": "Mixes six and eight."}},
   {"n": 11, "say": "Let's write the numeral.", "ask": "What is the numeral for each word?", "look_for": {"right": "7 · 0", "mistake": "Leaves zero blank."}},
@@ -21,8 +21,8 @@
   {"n": 19, "say": "Let's draw two.", "ask": "Can you draw two counters?", "look_for": {"right": "2 counters", "mistake": "Draws 3."}},
   {"n": 20, "say": "Let's circle four cubes.", "ask": "Which is four cubes?", "look_for": {"right": "Any 4 cubes circled.", "mistake": "Circles all 7."}},
   {"n": 21, "say": "Let's match numerals to words.", "ask": "Which ones match?", "look_for": {"right": "4: four · 9: nine · 0: zero", "mistake": "Matches zero to 10."}},
-  {"n": 22, "say": "Let's count cubes and circle the word.", "ask": "Is it eight or three?", "look_for": {"right": "eight", "mistake": "Circles six."}},
-  {"n": 23, "say": "Let's find the word for 7.", "ask": "Is it seven or ten?", "look_for": {"right": "seven", "mistake": "Circles six (both start with s)."}},
+  {"n": 22, "say": "Let's count cubes and circle the word.", "ask": "Is it six, eight or three?", "look_for": {"right": "eight", "mistake": "Circles six."}},
+  {"n": 23, "say": "Let's find the word for 7.", "ask": "Is it six, seven or ten?", "look_for": {"right": "seven", "mistake": "Circles six (both start with s)."}},
   {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False.", "mistake": "Thinks seven is bigger than ten."}},
-  {"n": 25, "say": "Let's order words.", "ask": "What is the numerals in order?", "look_for": {"right": "1, 2, 3", "mistake": "Writes 3, 1, 2 (copying the order)."}}
+  {"n": 25, "say": "Let's order words.", "ask": "What are the numerals in order?", "look_for": {"right": "1, 2, 3", "mistake": "Writes 3, 1, 2 (copying the order)."}}
  ]}

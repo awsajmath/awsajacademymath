@@ -1,6 +1,6 @@
 {"slug": "k-subtraction-counting-back",
  "slides": [
-  {"n": 1, "say": "Today we will subtract by counting back.", "ask": "What will we learn today?", "look_for": {"right": "I can subtract by counting back on a number line.", "mistake": "Counting the start."}},
+  {"n": 1, "say": "Today we will subtract by counting back.", "ask": "What will we learn today?", "look_for": {"right": "I can subtract by counting back on a number line.", "mistake": "Counts the start."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 9 · 2: 10 · 3: the triangle (2nd shape) · 4: 60", "mistake": "Counts a dot twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 9 · 2: 10 · 3: the triangle (2nd shape) · 4: 60", "mistake": "Circles the square."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 6 · B: 4 · C: 5", "mistake": "Writes 8."}},

@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: the triangle (2nd shape) · 3: 8 · 4: the top line", "mistake": "Counts a star twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "5, 6, 7, ___ : 8 or 9?", "look_for": {"right": "1: 6 · 2: the triangle (2nd shape) · 3: 8 · 4: the top line", "mistake": "Circles 9 (skipped 8)."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many counters are there?", "look_for": {"right": "A: 6 · B: 3 · C: 7", "mistake": "Counts a counter twice."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "What is The whole?", "look_for": {"right": "A: 6 · B: 3 · C: 7", "mistake": "Writes 4 or 3."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is the whole?", "look_for": {"right": "A: 6 · B: 3 · C: 7", "mistake": "Writes 4 or 3."}},
   {"n": 6, "say": "Let's learn the new words.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Confuses which circle is the whole."}},
   {"n": 7, "say": "Let's sort 5 animals into 2 parts.", "ask": "What goes in the boxes?", "look_for": {"right": "5 is the whole. 3 is a part. 2 is a part.", "mistake": "Puts a number in the wrong circle."}},
   {"n": 8, "say": "Let's draw the whole: 2 and 4.", "ask": "What is the whole in the circle?", "look_for": {"right": "2 is a part. 4 is a part. The whole is 6.", "mistake": "Draws 4 in the whole."}},
@@ -15,5 +15,5 @@
   {"n": 13, "say": "Show me what you learned today.", "ask": "What is the whole?", "look_for": {"right": "3 is a part. 5 is a part. The whole is 8.", "mistake": "Writes 3 or 5 as the whole."}},
   {"n": 14, "say": "Let's find the whole at the bottom.", "ask": "What goes in the box?", "look_for": {"right": "7 is a part. 1 is a part. The whole is 8.", "mistake": "Calls 7 the whole because it is on top."}},
   {"n": 15, "say": "Let's check Tiny's model.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Agrees with Tiny."}},
-  {"n": 16, "say": "Let's find a missing part.", "ask": "What is The other part?", "look_for": {"right": "4", "mistake": "Writes 8 (added 6 and 2)."}}
+  {"n": 16, "say": "Let's find a missing part.", "ask": "What is the other part?", "look_for": {"right": "4", "mistake": "Writes 8 (added 6 and 2)."}}
  ]}

@@ -19,7 +19,7 @@
   {"n": 17, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "3, 4, 5, 6", "mistake": "Writes 0, 1 (restarting)."}},
   {"n": 18, "say": "Let's complete a track from 7.", "ask": "What numbers are missing?", "look_for": {"right": "8, 9, 10", "mistake": "Writes 11."}},
   {"n": 19, "say": "Let's complete a track from 3.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 7", "mistake": "Writes 0, 1, 2 (restarting)."}},
-  {"n": 20, "say": "Let's add 1 counter.", "ask": "What is the number after 4?", "look_for": {"right": "5", "mistake": "Counts from 1 and writing 4."}},
+  {"n": 20, "say": "Let's add 1 counter.", "ask": "What is the number after 4?", "look_for": {"right": "5", "mistake": "Counts from 1 and writes 4."}},
   {"n": 21, "say": "Let's complete a long track.", "ask": "What numbers are missing?", "look_for": {"right": "5, 6, 7, 8, 9, 10", "mistake": "Skips a number."}},
   {"n": 22, "say": "Let's count on 5.", "ask": "Where do you end?", "look_for": {"right": "7", "mistake": "Ends at 6."}},
   {"n": 23, "say": "Let's count on from a word.", "ask": "What are the numbers?", "look_for": {"right": "4, 5, 6", "mistake": "Writes 1, 2, 3."}},

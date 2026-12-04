@@ -20,7 +20,7 @@
   {"n": 18, "say": "The bar is 16 in 4 parts.", "ask": "What is A quarter of 16?", "look_for": {"right": "4", "mistake": "Writes 16."}},
   {"n": 19, "say": "Let's circle a quarter.", "ask": "What is A quarter of 8?", "look_for": {"right": "Circle 1 plate (2 apples). 2.", "mistake": "Circles all."}},
   {"n": 20, "say": "Let's know a quarter.", "ask": "How many altogether are there?", "look_for": {"right": "8", "mistake": "Writes 2."}},
-  {"n": 21, "say": "Let's halve 12, then halve again.", "ask": "What is Half of 12?", "look_for": {"right": "6. 3.", "mistake": "Writes 6 for a quarter."}},
+  {"n": 21, "say": "Let's halve 12, then halve again.", "ask": "What is half of 12?", "look_for": {"right": "6. 3.", "mistake": "Writes 6 for a quarter."}},
   {"n": 22, "say": "A quarter is 5.", "ask": "How many altogether are there?", "look_for": {"right": "20", "mistake": "Writes 5."}},
   {"n": 23, "say": "The bar is 20 in 4 equal parts.", "ask": "What is A quarter of 20?", "look_for": {"right": "5", "mistake": "Writes 20."}},
   {"n": 24, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. A quarter of 8 is 2. 4 is half of 8.", "mistake": "Thinks A quarter of 8 is 4."}}

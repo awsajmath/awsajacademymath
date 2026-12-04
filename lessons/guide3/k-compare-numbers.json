@@ -1,11 +1,11 @@
 {"slug": "k-compare-numbers",
  "slides": [
-  {"n": 1, "say": "Today we will compare 2 numbers.", "ask": "What will we learn today?", "look_for": {"right": "I can compare 2 numbers: greater than, less than or equal to.", "mistake": "&lt; and &gt; swapped."}},
+  {"n": 1, "say": "Today we will compare 2 numbers.", "ask": "What will we learn today?", "look_for": {"right": "I can compare 2 numbers: greater than, less than or equal to.", "mistake": "< and > swapped."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 7 · 2: the circle (in the middle) · 3: 5 · 4: 13", "mistake": "Counts a ball twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "How many frogs now?", "look_for": {"right": "1: 7 · 2: the circle (in the middle) · 3: 5 · 4: 13", "mistake": "Writes 4."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many cubes in the tower are there?", "look_for": {"right": "A: 6 · B: the 2nd tower (7 cubes) · C: <", "mistake": "Counts a cube twice."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which is the sign for less than: <, > or =?", "look_for": {"right": "A: 6 · B: the 2nd tower (7 cubes) · C: <", "mistake": "Circles >."}},
-  {"n": 6, "say": "Let's learn 3 words: greater than, less than, equal to.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more.", "mistake": "&lt; and &gt; swapped."}},
+  {"n": 6, "say": "Let's learn 3 words: greater than, less than, equal to.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more.", "mistake": "< and > swapped."}},
   {"n": 7, "say": "Let's compare 4 cubes and 7 cubes.", "ask": "Which sign: <, > or =?", "look_for": {"right": "4 is less than 7. 4 < 7", "mistake": "Draws >."}},
   {"n": 8, "say": "Let's compare five and two.", "ask": "Which sign: <, > or =?", "look_for": {"right": "five is greater than two. 5 > 2", "mistake": "Compares the word lengths."}},
   {"n": 9, "say": "The towers are the same.", "ask": "Which sign: <, > or =?", "look_for": {"right": "3 is equal to 3. 3 = 3", "mistake": "Writes < or > every time."}},

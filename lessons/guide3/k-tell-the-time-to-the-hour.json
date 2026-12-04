@@ -16,7 +16,7 @@
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: minute hand to 12, hour hand to 1", "mistake": "Writes 12."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "1: 2 · 2: 12", "mistake": "Writes 12."}},
   {"n": 16, "say": "Let's read 6 o’clock.", "ask": "What time is it?", "look_for": {"right": "6", "mistake": "Writes 12 or 0."}},
-  {"n": 17, "say": "Let's choose 11 o’clock or 12 o’clock.", "ask": "Which one is the time?", "look_for": {"right": "11 o’clock", "mistake": "Circles 12 o’clock."}},
+  {"n": 17, "say": "Let's choose 11 o’clock or 12 o’clock.", "ask": "What time is it?", "look_for": {"right": "11 o’clock", "mistake": "Circles 12 o’clock."}},
   {"n": 18, "say": "The clocks go 1, 2, 3 o’clock.", "ask": "What time comes next?", "look_for": {"right": "4", "mistake": "Writes 3."}},
   {"n": 19, "say": "Let's choose a lunch time.", "ask": "Which clock has the better time?", "look_for": {"right": "B (12 o’clock)", "mistake": "Circles A."}},
   {"n": 20, "say": "Tiny says it is 12 o’clock.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is 4 o’clock.", "mistake": "Thinks it is 12 o’clock."}},

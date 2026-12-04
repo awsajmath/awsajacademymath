@@ -1,9 +1,9 @@
 {"slug": "k-near-doubles",
  "slides": [
-  {"n": 1, "say": "Today we will use a double.", "ask": "What will we learn today?", "look_for": {"right": "I can use a double to add a near double.", "mistake": "Counting all from 1."}},
+  {"n": 1, "say": "Today we will use a double.", "ask": "What will we learn today?", "look_for": {"right": "I can use a double to add a near double.", "mistake": "Counts all from 1."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 8 · 2: the circle (1st shape) · 3: 90 · 4: 51", "mistake": "Counts one twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What comes after 89?", "look_for": {"right": "1: 8 · 2: the circle (1st shape) · 3: 90 · 4: 51", "mistake": "Writes 810."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "What is Double 4?", "look_for": {"right": "A: 8 · B: 7 · C: 8", "mistake": "Writes 44."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What is double 4?", "look_for": {"right": "A: 8 · B: 7 · C: 8", "mistake": "Writes 44."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What is 1 less than 9?", "look_for": {"right": "A: 8 · B: 7 · C: 8", "mistake": "Writes 10."}},
   {"n": 6, "say": "Let's learn 3 words: double, 1 more, near double.", "ask": "What does “double” mean?", "look_for": {"right": "Double means 2 groups the same, added.", "mistake": "Students who count all from 1."}},
   {"n": 7, "say": "Let's find 3 + 4.", "ask": "What goes in the boxes?", "look_for": {"right": "3 + 3 = 6. 1 more: 3 + 4 = 7.", "mistake": "Writes 6 (forgot the 1 more)."}},

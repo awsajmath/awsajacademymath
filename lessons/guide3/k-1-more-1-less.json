@@ -1,7 +1,7 @@
 {"slug": "k-1-more-1-less",
  "slides": [
   {"n": 1, "say": "Today we will find 1 more and 1 less.", "ask": "What will we learn today?", "look_for": {"right": "Find 1 more and 1 less than a number to 50.", "mistake": "Adds a ten (1 more than 43 is 53)."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cars are there?", "look_for": {"right": "1: 6 · 2: a triangle · 3: 9 · 4: 14", "mistake": "Touches a car twice or skipping one."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cars are there?", "look_for": {"right": "1: 6 · 2: a triangle · 3: 9 · 4: 14", "mistake": "Touches a car twice or skips one."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the greater number: 6 or 9?", "look_for": {"right": "1: 6 · 2: a triangle · 3: 9 · 4: 14", "mistake": "Circles 6."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is 1 more than 12?", "look_for": {"right": "A: 13 · B: 3 (3 tens and 4 ones) · C: 30", "mistake": "Counts all from 1 again."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What comes after 29?", "look_for": {"right": "A: 13 · B: 3 (3 tens and 4 ones) · C: 30", "mistake": "Says 20 or 210."}},
