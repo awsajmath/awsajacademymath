@@ -2159,4 +2159,7 @@
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }
+  // the teacher screen, layout A "Coach panel" (coach.js, Tim 4 Dec): A+ with the simple toolbar, part bar row, pacing timer
+  if (PLAYER_DIR && APLUS && !window.AwsajCoach) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'coach.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'coach.js'; document.body.appendChild(sc); }
 })();

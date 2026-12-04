@@ -39,6 +39,17 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    Test `simplify_partbar_test.js`. Screenshots `06-partbar-<pk4|g3>-<aplus|classic>-<before|after>.png` (after = with a
    sample parts.json: Homework 15 slides, Assessment today).
 
+5. **Teacher screen, layout A "Coach panel" (Tim's choice) + pacing timer**: `lessons/player/coach.js` + `coach.css`, on the
+   A+ layout with the simple toolbar. Top bar Back, title (centered), Print; the part bar in its own row under it; slide left,
+   Guide panel right. Resizable: drag the panel's edge, the slide refits (A+ deck edge). Collapsible: the Guide folds to a
+   rail (one tap back), the toolbar folds to a "Buttons" handle (one tap back). No Contents, breadcrumb or toolbar counter.
+   Pacing timer at the foot of the Guide panel: this part ("We Do 5:48 of 10 min", a bar) and the lesson ("Lesson 24:10 of
+   45 min"), gently On time / N min ahead / N min behind (after the first minute), Pause, Plan (parts on/off and minutes,
+   defaults per grade: PK4 25 min, K 30, G1-G2 40, G3-G5 45; Defaults; Restart the clock), folds to one line.
+   Remembered: plan, folds, toolbar (localStorage awsajPlayer:coach); the clock per lesson for the day. `aplus.js`: HDR/BAR
+   became adjustable (`AwsajAplus.frame(hdr, bar)`), nothing else changed there.
+   Test `simplify_coach_test.js` (97 passed). Screenshots `10-coach-<pk4|g3>-<1366|1920>-<open|wider|folded|plan>.png`.
+
 ## Left
 2. Guide (item 2) with Tim's supports design C (tools at the top, SAY / ASK / LOOK FOR, No writing access switch,
    one line per group from Class setup, More fold): in progress.

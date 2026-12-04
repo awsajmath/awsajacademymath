@@ -21,11 +21,12 @@
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
   const FOLD = { 'Check': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };
   const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
+  // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
   const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
   const siteRoot = new URL('../../', location.href);
 
-  let P, el, decks = null, warmPaper = null;
+  let P, el, decks = null, warmPaper = null, exitPaper = null;
   // the lesson's slides, part by part (the title and Extra Practice have no dot)
   function plan() {
     const out = PARTS.map(n => ({ name: n, idx: [], col: COL[n] }));
@@ -50,8 +51,9 @@
         const back = 'lessons/' + slug + '/';
         const url = p => { const src = p.url || (p.levels && (p.levels.core || p.levels.support || Object.values(p.levels)[0])); if (!src) return '';
           return p.url ? new URL(p.url, siteRoot).href : new URL('lessons/paper/?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(back), siteRoot).href; };
-        decks = parts.filter(p => p && p.key && p.key !== 'warmup').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
+        decks = parts.filter(p => p && p.key && p.key !== 'warmup' && p.key !== 'exit').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
         const w = parts.find(p => p && p.key === 'warmup'); warmPaper = w ? url(w) : null;
+        const x = parts.find(p => p && p.key === 'exit'); exitPaper = x ? url(x) : null;
         L.partsNav = [{ key: 'lesson', name: 'Lesson', url: back, current: true }].concat(decks.map(d => Object.assign({ current: false }, d)));
       });
   }
@@ -68,6 +70,7 @@
         '</div><div class="pb-dots">' +
         p.idx.map(i => `<button type="button" class="pb-dot${i < c ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"></button>`).join('') +
         (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
+        (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
         '</div></div>';
     });
     h += '</div><div class="pb-pills">';
