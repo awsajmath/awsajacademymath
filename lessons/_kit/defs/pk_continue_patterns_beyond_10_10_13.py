@@ -85,8 +85,8 @@ L = dict(
              a="3 counters in the empty frame: 10 and 3 is 13"),
     ],
     exit=[
-        dict(wide=True, prompt="Say what comes after 10. Count on: 11, 12, ___.", svg=ntrack(9, 13, s=96, hide=(11, 13)), work="",
-             a="11 comes after 10; 11, 12, 13"),
+        dict(wide=True, prompt="Count on: 10, 11, 12, ___. Say what comes next.", svg=ntrack(10, 13, s=96, hide=(13,)), work="",
+             a="13: 10, 11, 12, 13"),
     ],
 )
 
@@ -116,7 +116,7 @@ L["guide"] = gdict(
     wedo_watch=("Confuses after and before", "“After means the next one. Point that way.”"),
     youdo="Read each prompt aloud. A number track 1 to 13 and counters on the tables. Children point and say before they circle.",
     skip="Protect: what comes after 10 and the next number. Leave the missing number (★★) and drawing 13 (★★★) until after and next are secure.",
-    exit_items=["Child says: “11 comes after 10.”", "Child counts on: “11, 12, 13.”"],
+    exit_items=["Child counts on: “10, 11, 12, 13.”", "Child says: “13 comes after 12.”"],
     showcall="Point to 12 on the track. “What comes after 12? How do you know?” (13: I counted on 1)",
     stems=["“___ comes after ___.”", "“___ is the next number.”", "“I can see 1 ten and ___.”"],
     support="Build a cube train and point along it as you count on 11, 12, 13.",
@@ -205,12 +205,12 @@ attach(L,
             reveals="Sees 11, 12, 13 as a ten and 1, 2, 3. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we say what comes after 10 and count on.",
-            steps=["Point to 10.", "Say: “11 comes after 10.”", "Count on: 11, 12, 13."],
-            tools=[NT(9, 13, hide=[11, 13])],
-            point="Say the number after 10 and keep counting on: each number is 1 more.", reveals="Says 11 after 10 and counts on to 13. Note who restarts at 1.",
+        _gd(intro="In this problem we count on from 10 and say what comes next.",
+            steps=["Point to 10.", "Count on: 10, 11, 12.", "Say: “13 comes after 12.”"],
+            tools=[NT(10, 13, hide=[13])],
+            point="Count on from 10: each number is 1 more. After 12 comes 13.", reveals="Counts on from 10 and says 13. Note who restarts at 1.",
             ell="Frame: “___ comes after ___.”", tier2="Allow pointing on the track.",
-            watch="Saying 12 after 10. Note it; do not correct during the exit ticket."),
+            watch="Saying 14 or 12. Note it; do not correct during the exit ticket."),
     ],
 )
 
@@ -265,7 +265,7 @@ _add26(L, {
               _S(["Fill one ten frame with 10 counters.", "Put 3 counters in the next frame.", "Say “10” and count on: 11, 12, 13."],
                  ["Draw 3 counters in the empty frame.", "10 and 3 is 13."], "“10 and 3 is 13.”", [TF(13), {"k": "bundles", "tens": 1, "ones": 3}])],
     "exit": [_S(["Walk along a floor number track from 9.", "Say each number as you step: 10, 11, 12, 13."], ["Point to 10 on the track.", "Step on: 11, 12, 13."],
-                "“11 comes after 10. 11, 12, 13.”", [NT(9, 13, marker=10, hide=[11, 13]), TF(13)])],
+                "“10, 11, 12, 13. 13 comes after 12.”", [NT(10, 13, marker=12, hide=[13]), TF(13)])],
 })
 
 L["warm4_guides"] = [
@@ -325,7 +325,7 @@ set_best(L, {
         [_TT(3), b.CT(10, 3), b.RK(13)],
     ],
     "exit": [
-        [b.NT(9, 13, marker=10, hide=[11, 13]), b.NC(9, 13, hide=[11, 13]), _TT(3)],
+        [b.NT(10, 13, marker=12, hide=[13]), b.NC(10, 13, hide=[13]), _TT(3)],
     ],
 })
 set_support_tools(L, {
@@ -336,7 +336,7 @@ set_support_tools(L, {
     "wedo": [(b.CT(10, 3), b.NT(9, 13, marker=12, hide=[13])), ([_TT(1), _TT(3)], [_TT(1), _TT(3)]), (b.DI(2), b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]])),
              (b.NC(9, 13, hide=[12]), b.NT(9, 13, hide=[12]))],
     "youdo": [(b.CT(10, 2), b.NT(9, 12, marker=11, hide=[12])), (b.CT(10, 3), b.NT(10, 13, marker=12, hide=[13])), (b.NC(9, 13, hide=[11]), b.NT(9, 13, hide=[11])), (_TT(3), _TT(3))],
-    "exit": [(b.NT(9, 13, marker=10, hide=[11, 13]), b.NT(9, 13, marker=10, hide=[11, 13]))],
+    "exit": [(b.NT(10, 13, marker=12, hide=[13]), b.NT(10, 13, marker=12, hide=[13]))],
 })
 
 
@@ -362,15 +362,15 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[12, 13, 14], answer=13, correct_when='Points to or taps 13: 13. “13 is the next number.”', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 12, 'hide': [13]}),
         dict(mode='say', prompt='What do you notice?', frame='It is ___.', correct_when='Says it (or points while the adult says it): 11, 12, 13: a full ten and 1 more each time', tool={'k': 'tenframe', 'count': 10, 'count2': 1, 'frames': 2}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to from 10, roll 2: 11, 12. Land on 12', tool={'k': 'numbertrack', 'from': 1, 'to': 13, 'marker': 10, 'jumps': [[10, 11, ''], [11, 12, '']]}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 12 is missing: 10, 11, 12, 13', tool={'k': 'numcards', 'from': 9, 'to': 13, 'hide': [12]}),
+        dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[11, 12, 14], answer=12, correct_when='Points to or taps 12: 12 is missing: 10, 11, 12, 13', tool={'k': 'numcards', 'from': 9, 'to': 13, 'hide': [12]}),
     ],
     "youdo": [
-        dict(mode='tap', card='number', prompt='Point to the number that comes after 11.', choices=[11, 12, 13], answer=12, correct_when='Points to or taps 12: 12', tool={'k': 'numbertrack', 'from': 9, 'to': 12, 'marker': 11, 'hide': [12]}),
-        dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[12, 13, 14], answer=13, correct_when='Points to or taps 13: 13', tool={'k': 'numbertrack', 'from': 10, 'to': 13, 'marker': 12, 'hide': [13]}),
-        dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[10, 11, 12], answer=11, correct_when='Points to or taps 11: 11', tool={'k': 'numcards', 'from': 9, 'to': 13, 'hide': [11]}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number that comes after 11.', choices=[11, 12, 13], answer=12, correct_when='Points to or taps 12: 12', tool={'k': 'numbertrack', 'from': 9, 'to': 12, 'marker': 11, 'hide': [12]}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number that comes after 12.', choices=[12, 13, 14], answer=13, correct_when='Shows 13 (the 13 card): 13', tool={'k': 'numbertrack', 'from': 10, 'to': 13, 'marker': 12, 'hide': [13]}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number that comes after 10.', choices=[10, 11, 12], answer=11, correct_when='Shows 11 (the 11 card): 11', tool={'k': 'numcards', 'from': 9, 'to': 13, 'hide': [11]}),
         dict(mode='build', prompt='Put the counters for 13.', correct_when='Builds it: 3 counters in the empty frame: 10 and 3 is 13', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[10, 11, 12], answer=11, correct_when='Shows 11 (the 11 card): 11 comes after 10; 11, 12, 13', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 10, 'hide': [11, 13]}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number that comes after 12.', choices=[12, 13, 14], answer=13, correct_when='Shows 13 (the 13 card): 10, 11, 12, 13', tool={'k': 'numbertrack', 'from': 10, 'to': 13, 'marker': 12, 'hide': [13]}),
     ],
 })
