@@ -2,7 +2,7 @@
 Sources: WRM Y1 Summer Block 6 (Time) Step 5 teaching slides, worksheet, answers, TA pre-teach and its Guide D teaching
 guide (Curriculum Hub). Kindergarten support-block lesson. A clock is a 1 to 12 number line bent into a circle; the short
 hand is the hour hand and points to the hour; at o'clock the long minute hand points to 12. Read, match and draw o'clock
-times; earlier and later. No half past yet. Pictures are our own big clocks (short black hour hand, long blue minute
+times; earlier and later. No half past yet. Pictures are our own big clocks (short blue hour hand, long red minute
 hand). Year build yb43 (24 Nov)."""
 import svg
 from defs._k_w09 import trk
@@ -17,6 +17,9 @@ def one(kind, s=120):
 OC = fr("It is {B} o’clock.")
 DRAWH = "Draw the hands."
 
+# picture fixes (4 Dec, Tim): every clock is the ONE shared clock (clock.py), at least 3.5 cm on paper
+from defs._k_picfix import kclk as clk, kblank as blank, kclocks as clocks  # noqa: E402
+
 WARM4 = [
     Wm(wq("Count the cars.", nc(group("car", 7, s=58, per=4)), "{B}"), "7", "Count the cars.", "Counting", "fluency"),
     Wm(wq("Count the sides.", one("square"), "{B}"), "4", "How many sides does a square have?", "Shape", "last term"),
@@ -24,27 +27,6 @@ WARM4 = [
     calc("5 + 5 =", "10", "Addition", "last month"),
 ]
 
-# picture fixes (4 Dec, Tim: every clock at least 3.5 cm on paper): clocks are drawn at the large picture size
-from defs._k_picfix import bigpic as _bigpic  # noqa: E402
-_clk0 = clk
-
-
-def clk(*a, **k):
-    return _bigpic(_clk0(*a, **k))
-
-
-_blank0 = blank
-
-
-def blank(*a, **k):
-    return _bigpic(_blank0(*a, **k))
-
-
-_clocks0 = clocks
-
-
-def clocks(*a, **k):
-    return _bigpic(_clocks0(*a, **k))
 
 L = dict(
     id="K_Tell_the_time_to_the_hour", warm_h=30, check_h=48,
@@ -56,8 +38,8 @@ L = dict(
     wrm="WRM Year 1 · Summer Block 6 · Step 5",
     prereq=[
         dict(q=wq("What comes after 11?", trk([9, 10, 11, None], cell=64, h=60, fs=30)), a="12", slide="9, 10, 11, ___"),
-        dict(q=wq("Circle the long hand.", clk(3, 0, r=70, ticks=False)) + f'<p class="frame">{pick("blue hand", "black hand")}</p>', a="blue hand",
-             slide="Which hand is longer: the blue hand or the black hand?"),
+        dict(q=wq("Circle the long hand.", clk(3, 0, r=70, ticks=False)) + f'<p class="frame">{pick("red hand", "blue hand")}</p>', a="red hand",
+             slide="Which hand is longer: the red hand or the blue hand?"),
         dict(q='Circle what comes first in a day.' + f'<p class="frame">{pick("breakfast", "lunch")}</p>', a="breakfast",
              slide="Which comes first: breakfast or lunch?"),
     ],
@@ -113,7 +95,7 @@ L["guide"] = guide(
     model="A geared clock (turn the minute hand a full circle and the hour hand moves to the next number); a 1 to 12 number line bent into a circle.",
     avoid="Half past and minutes (next step). Drawing both hands the same length.",
     strands=["counting (fluency)", "shape (last term)", "place value (last week)", "addition (last month)"],
-    checks=["After 11 comes 12.", "The blue hand is the long hand.", "Breakfast comes before lunch."],
+    checks=["After 11 comes 12.", "The red hand is the long hand.", "Breakfast comes before lunch."],
     gate="if students cannot read a 1 to 12 number line, stay here. Play the instructional assistant pre-teach game (“What time is it, Mr Wolf?” on a 1 to 12 line), then show a clock face.",
     vocab=[("hour hand", "the short hand"), ("minute hand", "the long hand"), ("o’clock", "the minute hand points to 12")],
     words=["“Point to the short hand. That is the hour hand.”", "“The long hand is the minute hand. Where does it point?”",
@@ -147,8 +129,8 @@ attach(L, {
         N("In this problem we say the number after 11.", "After 11 comes 12: the top number on a clock.", ["Say 9, 10, 11.", "Say the next number.", "Write 12."],
           "Frame: “After 11 comes 12.”", "Point along a number track.", "Writing 21. Response: “Say twelve: 1, then 2.”", tools=[NT(1, 12)],
           stuck="Gate: if 1 to 12 in order is not secure, play the instructional assistant number line game first."),
-        N("In this problem we find the long hand.", "A clock has 2 hands: one is long, one is short.", ["Look at the 2 hands.", "Find the longer one.", "Circle blue hand."],
-          "Frame: “The blue hand is long.”", "Lay 2 pencils side by side to compare.", "Circling the thicker hand. Response: “Which goes further from the middle?”", tools=[CLK(3)]),
+        N("In this problem we find the long hand.", "A clock has 2 hands: one is long, one is short.", ["Look at the 2 hands.", "Find the longer one.", "Circle red hand."],
+          "Frame: “The red hand is long.”", "Lay 2 pencils side by side to compare.", "Circling the thicker hand. Response: “Which goes further from the middle?”", tools=[CLK(3)]),
         N("In this problem we say what comes first in a day.", "Breakfast comes before lunch: it is earlier.", ["Think of your day.", "Breakfast is first.", "Circle breakfast."],
           "Frame: “Breakfast comes first.”", "Show 2 pictures: breakfast, lunch.", "Circling lunch. Response: “What do you eat when you wake up?”"),
     ],
@@ -229,7 +211,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 def read(h):                         # read an o'clock time
     return _S([f"Use a big teaching clock. Set the long hand to 12 and the short hand to {h}.", "Put a finger on the short hand. Follow it to the number: " + str(h) + ".",
                "Put a finger on the long hand: it points to 12, so it is o’clock.", f"Say: “It is {h} o’clock.”"],
-              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand blue and ring the 12.", "Lay a 1 to 12 number track round the clock face: it is the same numbers."],
+              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand red and ring the 12.", "Lay a 1 to 12 number track round the clock face: it is the same numbers."],
               f"“The short hand tells the hour. The long hand on 12 means o’clock. So it is {h} o’clock.”", [CLK(h), {"k": "numbertrack", "from": 1, "to": 12, "marker": h}])
 
 
@@ -242,7 +224,7 @@ def draw(h):                         # draw the hands for h o'clock
 for p, s in zip(L["prereq"], [
     _S(["Lay number cards 1 to 12 in a line. Touch and say them.", "After 11 comes 12."], ["Number track 9 to 12: step 1 right from 11."], "“The numbers on a clock go 1 to 12. After 11 is 12.”",
        [{"k": "numbertrack", "from": 1, "to": 12, "marker": 11}]),
-    _S(["Lay 2 pencils, a long one and a short one, from the middle of a paper clock.", "Point to the long one."], ["Trace the long blue hand with a finger. Trace the short hand."],
+    _S(["Lay 2 pencils, a long one and a short one, from the middle of a paper clock.", "Point to the long one."], ["Trace the long red hand with a finger. Trace the short hand."],
        "“A clock has a long hand and a short hand. The long hand is the minute hand.”", [CLK(3)]),
     _S(["Act it out: eat breakfast, then walk to lunch.", "Put the breakfast card first."], ["Draw a sun rising next to breakfast."], "“We eat breakfast in the morning, before lunch.”",
        [{"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}]),
@@ -310,7 +292,7 @@ set_best(L, {
     ],
     "prereq": [
         [TR(11), {"k": "numcards", "from": 1, "to": 12, "hide": [12]}, CL(11)],
-        [CL(3), {"k": "unitmeasure", "mode": "length", "items": [{"name": "long hand", "len": 8, "color": "blue"}, {"name": "short hand", "len": 5, "color": "black"}]}],
+        [CL(3), {"k": "unitmeasure", "mode": "length", "items": [{"name": "long hand", "len": 8, "color": "red"}, {"name": "short hand", "len": 5, "color": "blue"}]}],
         [{"k": "seqcards", "set": "events", "cards": ["breakfast", "lunch"]}, {"k": "numcards", "from": 1, "to": 2}],
     ],
     "ido": [OC(3), DR(10)],
@@ -351,7 +333,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[11, 12, 13], answer=12, correct_when='Points to or taps 12: 12', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'marker': 11}),
-        dict(mode='point', prompt='Point to the long hand.', correct_when='Points to blue hand', tool={'k': 'clock', 'time': '3:00'}),
+        dict(mode='point', prompt='Point to the long hand.', correct_when='Points to red hand', tool={'k': 'clock', 'time': '3:00'}),
         dict(mode='hold_up', card='word', prompt='Show the breakfast card or the lunch card.', choices=['breakfast', 'lunch'], answer='breakfast', correct_when='Shows breakfast: breakfast', tool={'k': 'numcards', 'from': 1, 'to': 2}),
     ],
     "ido": [

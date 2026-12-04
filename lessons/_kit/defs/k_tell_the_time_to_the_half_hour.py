@@ -17,6 +17,9 @@ def one(kind, s=120):
 HP = fr("It is half past {B}.")
 BETW = fr("The hour hand is between {B} and {B}.")
 
+# picture fixes (4 Dec, Tim): every clock is the ONE shared clock (clock.py), at least 3.5 cm on paper
+from defs._k_picfix import kclk as clk, kblank as blank, kclocks as clocks  # noqa: E402
+
 WARM4 = [
     Wm(wq("Count the balls.", nc(group("ball", 8, s=56, per=4)), "{B}"), "8", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the turn.", turn("up", 0.5, s=150)) + f'<p class="frame">{pick("quarter turn", "half turn")}</p>', "half turn",
@@ -25,27 +28,6 @@ WARM4 = [
     calc("6 + 2 =", "8", "Addition", "last month"),
 ]
 
-# picture fixes (4 Dec, Tim: every clock at least 3.5 cm on paper): clocks are drawn at the large picture size
-from defs._k_picfix import bigpic as _bigpic  # noqa: E402
-_clk0 = clk
-
-
-def clk(*a, **k):
-    return _bigpic(_clk0(*a, **k))
-
-
-_blank0 = blank
-
-
-def blank(*a, **k):
-    return _bigpic(_blank0(*a, **k))
-
-
-_clocks0 = clocks
-
-
-def clocks(*a, **k):
-    return _bigpic(_clocks0(*a, **k))
 
 L = dict(
     id="K_Tell_the_time_to_the_half_hour", warm_h=30, check_h=48,
@@ -226,7 +208,7 @@ _SUP = {
     "prereq": [dict(concrete=["Set a pupil clock to 4 o’clock.", "Long hand on 12, short hand on 4.", "Read the short hand: 4."],
                     visual=["Point to the short hand. Follow it to the number: 4."], say="“Long hand on 12: o’clock. Short hand on 4: 4 o’clock.”", tools=[CLK(4)]),
                dict(concrete=["Lay a long pencil and a short pencil side by side.", "The long one is the minute hand.", "Point to the long hand on a pupil clock."],
-                    visual=["Trace the long hand in blue.", "Circle long."], say="“The minute hand is the long hand.”", tools=[CLK(3)]),
+                    visual=["Trace the long hand in red.", "Circle long."], say="“The minute hand is the long hand.”", tools=[CLK(3)]),
                dict(concrete=["Walk from 5 to 6 on a floor number line.", "Stop in the middle.", "You are halfway between 5 and 6."],
                     visual=["Point to 5 and 6 on the line.", "The arrow is in the middle: write 6."], say="“Halfway between 5 and 6.”",
                     tools=[{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}])],
@@ -293,7 +275,7 @@ set_best(L, {
     ],
     "prereq": [
         [CL(4, 0), {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [4]}],
-        [CL(3, 0), {"k": "unitmeasure", "mode": "length", "items": [{"name": "minute hand", "len": 8, "color": "blue"}, {"name": "hour hand", "len": 5, "color": "red"}]}],
+        [CL(3, 0), {"k": "unitmeasure", "mode": "length", "items": [{"name": "minute hand", "len": 8, "color": "red"}, {"name": "hour hand", "len": 5, "color": "blue"}]}],
         [{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}, {"k": "numbertrack", "from": 3, "to": 8, "marker": 5}],
     ],
     "ido": [HP(1), HP(7)],
