@@ -424,7 +424,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 in each group (6 and 6).', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['equal', 'unequal'], answer='equal', correct_when='Shows equal: Equal. 4 equal parts.', tool={'k': 'shapes2d', 'shape': 'square'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 equal parts.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 3}),
-        dict(mode='build', prompt='Fold a paper rectangle to split it into 2 equal parts.', correct_when='Builds it: One line down the middle, across the middle, or corner to corner.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
+        dict(mode='build', prompt='Fold a paper rectangle to split it into 2 equal parts.', correct_when='Builds it: One line down the middle, across the middle, or corner to corner.', tool={'k': 'shapes2d', 'shape': 'rectangle'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shapes with equal parts.', correct_when='Points to A and C', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
@@ -437,7 +437,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each group has 4. The groups are equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
     ],
     "exit": [
-        dict(mode='build', prompt='Fold a paper square to split it into 2 equal parts.', correct_when='Builds it: A line down the middle, across the middle or corner to corner.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
+        dict(mode='build', prompt='Fold a paper square to split it into 2 equal parts.', correct_when='Builds it: A line down the middle, across the middle or corner to corner.', tool={'k': 'shapes2d', 'shape': 'square'}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['equal', 'unequal'], answer='unequal', correct_when='Shows unequal: Unequal. The parts are different sizes.', tool={'k': 'shapes2d', 'shape': 'rectangle'}),
     ],
 })

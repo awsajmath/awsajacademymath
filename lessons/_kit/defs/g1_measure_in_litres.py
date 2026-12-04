@@ -67,7 +67,7 @@ L = dict(
         dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
         dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
              a="small · False"),
-        dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3, 6]),
+        dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3]),
              work=fr("The capacity is {B} L."), a="6 L"),
     ],
     youdo=[

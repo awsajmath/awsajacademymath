@@ -71,7 +71,7 @@ L = dict(
              a="half turn"),
         dict(stars=2, wide=True, prompt="Complete the sentence.", svg=tpat("tri", [0, 90, 180, 270]), work=fr("The triangle makes a {B} turn {B} each time."),
              a="quarter; clockwise"),
-        dict(stars=2, wide=True, prompt="Draw the next 2 shapes.", svg=tpat("flag", [0, 90, 180], blanks=2), a="flag turned to 270 (pointing left), then up again"),
+        dict(stars=2, wide=True, prompt="Draw the next 2 shapes.", svg=tpat("flag", [0, 90, 180], blanks=2), a="the flag turned a quarter turn more (pointing up, pole at the bottom), then the first flag again"),
         dict(stars=2, wide=True, prompt="Circle the turn that is the same as a three-quarter turn clockwise.", work=mc(["a half turn", "a quarter turn counterclockwise", "a full turn"]),
              a="b) a quarter turn counterclockwise"),
         dict(stars=3, wide=True, prompt="Tiny says: “The squares do not turn.” A square looks the same after a quarter turn. Circle True or False.",

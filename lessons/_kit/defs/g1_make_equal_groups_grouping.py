@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="15 counters. Circle groups of 3.", svg=loose(15, per=5, r=15), work=GR() + DIV(15, 3), a="5 groups; 15 ÷ 3 = 5"),
         dict(prompt="Circle groups of 5.", svg=loose(20, per=10, r=13), work=GR() + DIV(20, 5), a="4 groups; 20 ÷ 5 = 4"),
-        dict(prompt="Find 30 ÷ 5 on the number line.", svg=nl0(0, 30, 5, W_=380, fs=24, jumps=[(i, i + 5, "") for i in range(0, 30, 5)]),
+        dict(prompt="Find 30 ÷ 5 on the number line.", svg=nl0(0, 30, 5, W_=380, fs=24, write=True),
              work=fr("30 is made of {B} groups of 5.") + DIV(30, 5), a="6; 30 ÷ 5 = 6"),
         dict(prompt="Sam says: “40 counters only make equal groups of 4 and 10.” Is Sam right? Circle Yes or No. Explain why.", work=yes_no() + lines(1),
              a="No. 40 also makes groups of 2, 5, 8 and 20."),
@@ -59,7 +59,7 @@ L = dict(
         dict(stars=1, prompt="12 counters. Circle groups of 2.", svg=loose(12, per=6, r=15), work=GR(), a="6"),
         dict(stars=1, prompt="How many groups of 4?", svg=ring_groups(3, 4, r=18, per_row=2), work=DIV(12, 4), a="3"),
         dict(stars=1, prompt="18 counters. Circle groups of 3.", svg=loose(18, per=6, r=14), work=GR() + DIV(18, 3), a="6 groups; 18 ÷ 3 = 6"),
-        dict(stars=2, wide=True, prompt="Find 20 ÷ 2 on the number line.", svg=nl0(0, 20, 2, W_=520, fs=26, jumps=[(i, i + 2, "") for i in range(0, 20, 2)]),
+        dict(stars=2, wide=True, prompt="Find 20 ÷ 2 on the number line.", svg=nl0(0, 20, 2, W_=620, fs=26, write=True),
              work=DIV(20, 2), a="10"),
         dict(stars=2, prompt="24 pencils. 2 pencils in each pot. How many pots?", svg=loose(24, per=12, r=11), work=fr("There are {B} pots.") + DIV(24, 2),
              a="12 pots; 24 ÷ 2 = 12"),

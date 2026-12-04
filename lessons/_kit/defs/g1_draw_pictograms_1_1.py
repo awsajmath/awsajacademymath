@@ -4,6 +4,7 @@ its Guide D teaching guide (Curriculum Hub). A pictogram shows data with one sym
 (1 symbol = 1). Draw from a table, a tally chart or a picture; same symbol, same size, in a line; a row with no symbols
 is 0. Test formats added: multiple choice, explain why, how many in all (1.MD.C.4). Pictures are our own: pictograms with
 a key and empty rows to draw in. Year build yb52 (24 Nov)."""
+import svg
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, mixed,
                         balance, pictogram, symrow, CT, GRID, CMP)
@@ -50,8 +51,8 @@ L = dict(
         dict(prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["spotty", "stripy", "plain"], ("Sock", "Pictogram"), key="1 sock", given=[5, 4, 6]),
              a="spotty 5, stripy 4, plain 6 circles",
              notes="SAY: “The key shows 1 circle = 1 sock.” Spotty is 5: draw 5 circles in a line, same size. Then stripy 4, plain 6."),
-        dict(prompt="Count the animals. Complete the pictogram.", wide=True, svg=mixed([("cat", 4), ("dog", 6), ("bird", 3)], per=13, s=44, seed=6),
-             work=vis(blank(["cat", "dog", "bird"], ("Animal", "Number of animals"), key="1 animal", slots=7)), a="cat 4, dog 6, bird 3 circles",
+        dict(prompt="Count the animals. Complete the pictogram.", wide=True, svg=svg.stack(mixed([("cat", 4), ("dog", 6), ("bird", 3)], per=13, s=44, seed=6), blank(["cat", "dog", "bird"], ("Animal", "Number of animals"), key="1 animal", slots=7), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="cat 4, dog 6, bird 3 circles",
              notes="Count ONE kind at a time; cross each one off. Then draw 1 circle for each animal."),
     ],
     wedo=[
@@ -67,8 +68,8 @@ L = dict(
         dict(stars=1, prompt="4 children chose red. Draw the circles.", svg=pictogram(["red"], [None], key="1 child", head=("Color", "Number of children"), slots=6),
              a="4 circles"),
         dict(stars=1, prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["cat", "dog"], ("Pet", "Pictogram"), key="1 child", given=[3, 5]), a="cat 3, dog 5 circles"),
-        dict(stars=1, prompt="Count the shapes. Complete the pictogram.", wide=True, svg=mixed([("square", 5), ("triangle", 3)], per=8, s=46, seed=2),
-             work=vis(blank(["square", "triangle"], ("Shape", "Number of shapes"), key="1 shape", slots=6)), a="square 5, triangle 3 circles"),
+        dict(stars=1, prompt="Count the shapes. Complete the pictogram.", wide=True, svg=svg.stack(mixed([("square", 5), ("triangle", 3)], per=8, s=46, seed=2), blank(["square", "triangle"], ("Shape", "Number of shapes"), key="1 shape", slots=6), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="square 5, triangle 3 circles"),
         dict(stars=2, prompt="Complete the pictogram. Use the tally chart.", wide=True,
              svg=blank(["pencil", "eraser", "ruler"], ("Item", "Pictogram"), key="1 item", given=[("t", 4), ("t", 7), ("t", 6)], ghead="Tally"),
              a="pencil 4, eraser 7, ruler 6 circles"),

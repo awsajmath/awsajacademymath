@@ -36,7 +36,7 @@ L = dict(
         stem="The whole is split into ___ equal parts. One part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(multistep=False, prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=cbar(4, fill=[2, 2, 2, 2], whole=8),
+        dict(multistep=False, prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=svg.stack(svg.dots(8, per_row=8, r=11, gap=30), cbar(4, whole=8), gap=14),
              work=fr("1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
              notes="Point to the whole: 8. Count the boxes: 4 equal parts. Each box has 2. So 1/4 of 8 is 2."),
         dict(prompt="Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", svg=cbar(3, fill=[4, None, None], whole="?"),

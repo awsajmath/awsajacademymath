@@ -28,7 +28,7 @@ L = dict(
     ccss="1.MD.B.3 (readiness), 2.MD.C.7 (readiness)",
     wrm="WRM Year 2 · Summer Block 2 · Step 6",
     prereq=[
-        dict(q=wq("What time is it?", clock(6, 30, r=100), "half past {B}"), a="6", slide="What time does the clock show?"),
+        dict(q=wq("What time is it?", clock(6, 30, r=100), "half past {B}"), a="6", slide="What time does the clock show? It is half past ___."),
         dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
         dict(q=wq("Circle the longer time.", None, None) + choices(["1 minute", "1 hour"]), a="1 hour", slide="Which is longer: 1 minute or 1 hour?"),
     ],

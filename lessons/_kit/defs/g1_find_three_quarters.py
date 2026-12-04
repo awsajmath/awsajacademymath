@@ -6,6 +6,7 @@ quarter (1 group), then count 3 of the groups (1 quarter of 8 is 2, so 3 quarter
 of 40 = 40 − 10). 3 quarters of a number is greater than half of it. Fractions are always stacked. Pictures are our own
 (counters on 4 plates, arrays in 4 equal rows, bar models). Test formats: 4-option multiple choice, True / False,
 Explain why, a multi-step problem with a work grid. Year build yb69."""
+import svg
 from lessons import yes_no, lines
 from defs._yb36 import (choices, N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, wq, Wm, calc, W, TF, pick, cbar, array,
                         loose, plates, numbar, mc, QUARTER, HALF, SF)
@@ -35,7 +36,7 @@ L = dict(
     ccss="3.NF.A.1",
     wrm="WRM Year 2 · Summer Block 1 · Step 14",
     prereq=[
-        dict(q=wq("Share 8 into 4 equal groups.", plates([2, 2, 2, 2], ring=(0,), r=14)) + fr("1 quarter of 8 = {B}"), a="2",
+        dict(q=wq("Share 8 into 4 equal groups.", svg.stack(loose(8, per=8, r=14), plates([0] * 4, empty=True), gap=14)) + fr("1 quarter of 8 = {B}"), a="2",
              slide="Share 8 into 4 equal groups. How many in each group?"),
         dict(q=wq("How many quarters are shaded?", numbar(4, shade=(0, 1, 2), w=300, h=70)) + fr("{B} quarters"), a="3 quarters",
              slide="How many quarters are shaded?"),
@@ -64,8 +65,8 @@ L = dict(
         dict(prompt="Find three quarters of 8. Circle the answer.", svg=None, work=mc("3", "6", "2", "8"), a="b) 6"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find three quarters of 4.", svg=plates([1, 1, 1, 1], ring=(0, 1, 2), r=16), work=big(f"{TQ} of 4 = {{B}}"), a="3"),
-        dict(stars=1, prompt="Find three quarters of 8.", svg=plates([2, 2, 2, 2], ring=(0, 1, 2), r=14), work=big(f"{TQ} of 8 = {{B}}"), a="6"),
+        dict(stars=1, prompt="Find three quarters of 4.", svg=svg.stack(loose(4, per=4, r=16), plates([0] * 4, empty=True), gap=14), work=big(f"{TQ} of 4 = {{B}}"), a="3"),
+        dict(stars=1, prompt="Find three quarters of 8.", svg=svg.stack(loose(8, per=8, r=14), plates([0] * 4, empty=True), gap=14), work=big(f"{TQ} of 8 = {{B}}"), a="6"),
         dict(stars=1, prompt="Find three quarters of 12. Use the array.", svg=array(4, 3, split="rows", ring=(0, 3), r=14),
              work=big(f"{TQ} of 12 = {{B}}"), a="9"),
         dict(stars=2, prompt="Find three quarters of 24. Write the number in each part.", svg=W(numbar(4, whole=24, w=380)),

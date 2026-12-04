@@ -3,6 +3,7 @@ Sources: WRM Y2 Summer Block 3 (Statistics) Step 3 teaching slides, worksheet, a
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: block diagrams with a scale up the side (each block
 is 1), empty columns to shade from a table or a tally chart, big and uncluttered for SPED / ELL Grade 1 students.
 Test formats added: circle all, explain why, how many in all and how many more (1.MD.C.4). Year build yb36 (24 Nov)."""
+import svg
 from lessons import yes_no
 from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, blocks)
 
@@ -51,8 +52,8 @@ L = dict(
         dict(prompt="Find how many more like yellow than red.", svg=COL, work=big("{B} more"), a="11 − 5 = 6 more",
              notes="Count the gap from the top of red (5) up to the top of yellow (11): 6."),
         dict(prompt="Shade the block diagram. Use the table.",
-             svg=blocks(["football", "tennis", "running"], [None, None, None], top=10, cw=110, lab_fs=20),
-             work=vis(dtable(["Sport", "Children"], [["football", 8], ["tennis", 5], ["running", 2]], widths=[170, 150])),
+             svg=svg.side_by_side(dtable(["Sport", "Children"], [["football", 8], ["tennis", 5], ["running", 2]], widths=[170, 150]),
+                                  blocks(["football", "tennis", "running"], [None, None, None], top=10, cw=110, lab_fs=20), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              a="football 8, tennis 5, running 2 blocks", notes="SAY: “Find 8 on the scale first. Then shade up to it.”"),
     ],
     youdo=[
@@ -61,8 +62,8 @@ L = dict(
         dict(stars=1, prompt="Shade 4 blocks for red.", svg=blocks(["red"], [None], top=6, cw=110, bh=32, fs=24), a="4 blocks shaded"),
         dict(stars=2, prompt="Find how many more chose a dog than a cat.", svg=PET, work=big("{B} more"), a="8 − 6 = 2 more"),
         dict(stars=2, prompt="Shade the block diagram. Use the tally chart.",
-             svg=blocks(["scissors", "eraser", "pen"], [None, None, None], top=10, cw=110, lab_fs=20),
-             work=vis(dtable(["Item", "Tally"], [["scissors", ("t", 4)], ["eraser", ("t", 9)], ["pen", ("t", 6)]], widths=[160, 200])),
+             svg=svg.side_by_side(dtable(["Item", "Tally"], [["scissors", ("t", 4)], ["eraser", ("t", 9)], ["pen", ("t", 6)]], widths=[160, 200]),
+                                  blocks(["scissors", "eraser", "pen"], [None, None, None], top=10, cw=110, lab_fs=20), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              a="scissors 4, eraser 9, pen 6 blocks"),
         dict(stars=2, prompt="Circle all the pets chosen by more than 5 children.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="cat and dog"),
         dict(stars=3, prompt="Find how many children chose a cat, a dog or a bird. Write the number.", svg=PET, work=True, a="6 + 8 + 5 = 19 children"),

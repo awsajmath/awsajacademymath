@@ -45,7 +45,7 @@ L = dict(
     ido=[
         dict(prompt="Read the volume.", svg=B10(80), work=VOL, a="80 mL",
              notes="The lines go up in 10. The water is on the 80 line. The volume is 80 mL."),
-        dict(prompt="Read the volume.", svg=B10(45), work=VOL, a="45 mL",
+        dict(prompt="Read the volume.", svg=B5(45), work=VOL, a="45 mL",
              notes="The water is between 40 and 50. It is halfway. Halfway between 40 and 50 is 45 mL."),
         dict(prompt="Read the volume.", svg=B5(35), work=VOL, a="35 mL",
              notes="Now there is a line between each number. 2 jumps make 10, so each line is 5. 30, then 35."),

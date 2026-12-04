@@ -16,7 +16,7 @@ EITHER = fr("{B} minutes " + pick("past", "to") + " {B}")
 WARM4 = [
     Wm(big("5, 10, 15,") + big("{B}, {B}"), "20, 25", "5, 10, 15, ___, ___", "Counting", "fluency"),
     calc("30 + 20 =", "50", "Addition", "last month"),
-    Wm(wq("What time is it?", clk(3, 30, r=70), "half past {B}"), "half past 3", "What time is it? (half past 3)", "Time", "last week"),
+    Wm(wq("What time is it?", clk(3, 30, r=70), "half past {B}"), "half past 3", "What time is it? It is half past ___.", "Time", "last week"),
     Wm(wq("Color half of the shape.", rect_parts([1, 1], w=200, h=80, write=True)), "1 part of 2 colored", "Color half of the shape.",
        "Fractions", "last term"),
 ]
@@ -33,7 +33,7 @@ L = dict(
         dict(q=fr("30, 35, 40, {B}, {B}, {B}"), a="45, 50, 55", slide="Count in 5s: 30, 35, 40, ___, ___, ___"),
         dict(q=wq("Circle the minute hand.", clk(2, 15, r=80)) + fr(pick("long hand", "short hand")), a="long hand",
              slide="Circle the minute hand: the long hand or the short hand?"),
-        dict(q=wq("What time is it?", clk(4, 15, r=70), "quarter past {B}"), a="quarter past 4", slide="What time is it? (quarter past 4)"),
+        dict(q=wq("What time is it?", clk(4, 15, r=70), "quarter past {B}"), a="quarter past 4", slide="What time is it? It is quarter past ___."),
     ],
     intro=dict(
         vocab=[("minute hand", "the long hand"), ("minutes past", "after the hour"), ("minutes to", "before the next hour")],
