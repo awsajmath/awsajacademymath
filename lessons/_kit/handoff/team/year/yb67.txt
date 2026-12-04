@@ -1,0 +1,10 @@
+G5 | W33 | none | - | Formulae | wrm B7 S5 | ccss 5.OA.A.2,6.EE.A.2.C | kind standard
+G5 | W33 | none | - | Recipes | wrm B6 S10 | ccss 6.RP.A.3 | kind standard
+G5 | W33 | none | - | Substitution | wrm B7 S4 | ccss 6.EE.A.2.C | kind standard
+G1 | W34 | none | - | Four operations with mass | wrm B7 S4 | ccss 3.MD.A.2 | kind standard
+G1 | W34 | none | - | Measure in litres | wrm B7 S7 | ccss 3.MD.A.2 | kind standard
+G2 | W34 | none | - | Measure capacity and volume in millilitres | wrm B7 S7 | ccss  | kind support_block
+G3 | W34 | none | - | Tenths on a number line | wrm B8 S4 | ccss 3.NF.A.2,4.NF.C.6 | kind standard
+G4 | W34 | none | - | Add and subtract decimals across 1 | wrm B12 S3 | ccss 4.NBT.B.4,5.NBT.B.7 | kind intervention
+G4 | W34 | none | - | Use known facts to add and subtract decimals within 1 | wrm B12 S1 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard
+G5 | W34 | none | - | Solve 1-step equations | wrm B7 S7 | ccss 6.EE.B.7 | kind standard

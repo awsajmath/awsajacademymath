@@ -350,7 +350,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Point to the one that does not belong and tell me why.', frame='It is ___.', correct_when='Says it (or points while the adult says it): the red square (the only red one), the turned square (the only turned one), the rectangle ...', tool={'k': 'shapes2d', 'shapes': ['square', 'square', {'name': 'square', 'rotate': 45}, 'rectangle']}),
         dict(mode='point', prompt='Point to the shape.', correct_when='Points to the circle. “I chose a circle because it can roll.”', tool={'k': 'shapes2d', 'shapes': ['square', 'circle', 'triangle'], 'show': ['vertices']}),
         dict(mode='point', prompt='Point to the shape.', correct_when='Points to the triangle. “I chose a triangle because it fits the roof.”', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'square']}),
-        dict(mode='point', prompt='Point to the shapes to build the boat.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the red shape for the bottom and the triangle for the sail (not the circle)', tool={'k': 'shapes2d', 'shapes': ['trapezoid', 'triangle', 'circle']}),
+        dict(mode='point', prompt='Point to the shapes to build the boat.', choices=[1, 2, 3, 4], answer=2, answers=[2, 3], at=[2, 3], correct_when='Points to the red shape for the bottom and the triangle for the sail (not the circle)', tool={'k': 'shapes2d', 'shapes': ['trapezoid', 'triangle', 'circle']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shape that does not belong.', correct_when='Points to the blue circle (the only blue one)', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'circle', 'circle']}),

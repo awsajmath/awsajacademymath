@@ -295,7 +295,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[50, 60, 70], answer=60, correct_when='Points to or taps 60: 60', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 250, 300', tool={'k': 'numberline', 'from': 0, 'to': 300, 'step': 50, 'labels': 'all', 'marks': [250, 300]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 250, 300', tool={'k': 'numberline', 'from': 0, 'to': 300, 'step': 50, 'labels': 'all', 'marks': [250, 300]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 50 ÷ 5 on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'barmodel', 'mode': 'share', 'total': 50, 'groups': 5, 'each': 10}),
     ],
     "ido": [

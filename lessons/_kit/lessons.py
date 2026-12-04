@@ -460,7 +460,8 @@ def nopencil_check(e, where=''):
     """Check one No-pencil way entry (handoff/team/NOPENCIL.md) and return it cleaned. mode: point | tap | hold_up | build |
     sort | match | say; prompt: one short child-facing sentence; choices + answer (point / tap / hold_up; answer is one of the
     choices); card (hold_up / tap: number, fingers, yesno, samediff, morefewer, picture); at (point: where the answer is on the
-    picture: left, middle, right, top, bottom or its place 1, 2, 3 ... in the row); pairs (match: [[thing, its match], ...]);
+    picture: left, middle, right, top, bottom or its place 1, 2, 3 ... in the row; a list of places when 2 or more are
+    right, with answers the same list; a point with no choices and no at is teacher-observed, with no key); pairs (match: [[thing, its match], ...]);
     groups (sort: {group: [things]}); frame (say: a sentence frame with ___); correct_when: one line for the adult; tool:
     an optional built tool setup (tools_catalog.py), pre-loaded with the problem's numbers."""
     import re as _re, tools_catalog as _tc
@@ -486,6 +487,8 @@ def nopencil_check(e, where=''):
     if e.get('answers') is not None:                 # several right tiles, all to find (G1, 29 Nov)
         assert len(e['answers']) >= 2 and e.get('choices') and all(a in e['choices'] for a in e['answers']), f'{where}: no-pencil answers must be 2+ of the choices'
         e['answer'] = e['answers'][0]
+    if isinstance(e.get('at'), list):                # 2 or more right places on the picture (audit F3, Dec)
+        assert m == 'point' and e.get('answers') == e['at'], f'{where}: no-pencil at list needs mode point and answers = at'
     if m in ('point', 'tap', 'hold_up') and e.get('choices') is not None:
         assert e.get('answer') in e['choices'] or isinstance(e.get('answer'), int) and m == 'point', f'{where}: no-pencil answer {e.get("answer")!r} not in {e["choices"]}'
     if m in ('tap', 'hold_up'):

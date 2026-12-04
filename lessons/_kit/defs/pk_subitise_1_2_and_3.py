@@ -324,9 +324,9 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to a partner with the same number of dots.', correct_when='Points to 3 and 3 are partners; 2 and 2 are partners', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the plates with 2 dots.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first and third plates (2 dots)', tool={'k': 'dotcards', 'n': 2, 'layout': 'line'}),
+        dict(mode='point', prompt='Point to the plates with 2 dots.', choices=[1, 2, 3, 4], answer=1, answers=[1, 3], at=[1, 3], correct_when='Points to the first and third plates (2 dots)', tool={'k': 'dotcards', 'n': 2, 'layout': 'line'}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
-        dict(mode='point', prompt='Point to the plates with 3 dots.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first and third plates (3 dots)', tool={'k': 'dotcards', 'n': 3, 'layout': 'line'}),
+        dict(mode='point', prompt='Point to the plates with 3 dots.', choices=[1, 2, 3, 4], answer=1, answers=[1, 3], at=[1, 3], correct_when='Points to the first and third plates (3 dots)', tool={'k': 'dotcards', 'n': 3, 'layout': 'line'}),
         dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 dots drawn on the empty plate', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
     ],
     "exit": [

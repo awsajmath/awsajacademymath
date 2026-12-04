@@ -1,0 +1,140 @@
+Sheets whose page 1 (warm-up and check) would not fit on one page at the full new sizes (34):
+- G1_Count_in_2s_5s_and_10s (Grade 1)
+- G1_Count_in_3s (Grade 1)
+- G1_Count_sides_on_2D_shapes (Grade 1)
+- G2_Subtract_two_numbers_across_a_10 (Grade 2)
+- G3_Add_two_or_more_fractions (Grade 3)
+- G3_Count_beyond_1 (Grade 3)
+- G3_Fractions_on_a_number_line (Grade 3)
+- G3_Number_lines_with_mixed_numbers (Grade 3)
+- G3_Partition_a_mixed_number (Grade 3)
+- G3_Partition_shapes_into_equal_areas (Grade 3)
+- G3_Subtract_from_mixed_numbers (Grade 3)
+- G3_Subtract_from_whole_amounts (Grade 3)
+- G4_Add_subtract_fractions_same_denominator (Grade 4)
+- G3_Understand_the_whole (Grade 3)
+- G3_Understand_the_numerators_of_non_unit_fractions (Grade 3)
+- G4_Compare_and_order_fractions_greater_than_1 (Grade 4)
+- G4_Common_multiples (Grade 4)
+- G4_Convert_improper_fractions_to_mixed_numbers (Grade 4)
+- G4_Convert_mixed_numbers_to_improper_fractions (Grade 4)
+- G4_Decompose_a_fraction (Grade 4)
+- G4_Efficient_division (Grade 4)
+- G4_Multiplicative_comparison_times_as_many (Grade 4)
+- G4_Order_fractions_less_than_1 (Grade 4)
+- G4_Multiplicative_comparison_word_problems (Grade 4)
+- G4_Solve_problems_with_multiplication (Grade 4)
+- G5_Add_and_subtract_decimals (Grade 5)
+- G5_Common_multiples (Grade 5)
+- G5_Form_expressions (Grade 5)
+- G5_Multiply_decimals_by_integers (Grade 5)
+- G5_Order_of_operations (Grade 5)
+- G5_Solve_multi_step_problems (Grade 5)
+- G5_Write_and_interpret_numerical_expressions (Grade 5)
+- K_20_30_40_and_50 (Kindergarten pages)
+- K_Compare_numbers_to_20 (Kindergarten pages)
+
+All sheets where page 1 eases the writing spaces to fit (103): t1 = 8% smaller, t2 = 16%, t3 = 24%; every other page keeps full size:
+- G1_10_more_10_less (Grade 1 ): t1
+- G1_10s_and_1s_on_the_number_line_to_100 (Grade 1 ): t1
+- G1_Add_across_a_10 (Grade 1 ): t1
+- G1_Add_and_subtract_10s (Grade 1 ): t1
+- G1_Add_to_the_next_10 (Grade 1 ): t1 t2
+- G1_Add_two_2digit_across_10 (Grade 1 ): t1
+- G1_Add_two_2digit_not_across_10 (Grade 1 ): t1 t2
+- G1_Bonds_to_100_tens (Grade 1 ): t1
+- G1_Compare_numbers (Grade 1 ): t1
+- G1_Compare_objects (Grade 1 ): t1 t2
+- G1_Count_faces_on_3D_shapes (Grade 1 ): t1
+- G1_Count_in_2s_5s_and_10s (Grade 1 ): t1 t2
+- G1_Count_in_3s (Grade 1 ): t1 t2
+- G1_Count_sides_on_2D_shapes (Grade 1 ): t1 t2
+- G1_Count_vertices_on_2D_shapes (Grade 1 ): t1 t2
+- G1_Estimate_numbers_on_a_number_line (Grade 1 ): t1 t2
+- G1_Lines_of_symmetry_on_shapes (Grade 1 ): t1 t2
+- G1_Mixed_addition_and_subtraction (Grade 1 ): t1
+- G1_Order_objects_and_numbers (Grade 1 ): t1 t2
+- G1_Recognise_tens_and_ones (Grade 1 ): t1 t2
+- G1_Sort_2D_shapes (Grade 1 ): t1 t2
+- G1_Subtract_1digit_from_2digit_across_10 (Grade 1 ): t1
+- G1_Subtract_two_2digit_not_across_10 (Grade 1 ): t1
+- G2_Doubling_and_halving (Grade 2 ): t1
+- G2_Multiples_of_2 (Grade 2 ): t1
+- G2_Multiplication_equal_groups (Grade 2 ): t1
+- G2_Multiply_by_3 (Grade 2 ): t1
+- G2_Multiply_by_4 (Grade 2 ): t1
+- G2_Odd_and_even_numbers (Grade 2 ): t1
+- G2_Reasoning_about_multiplication (Grade 2 ): t1
+- G2_Subtract_two_numbers_across_a_10 (Grade 2 ): t1 t2
+- G2_The_4_times_table (Grade 2 ): t1
+- G2_Use_arrays (Grade 2 ): t1
+- G3_Add_fractions_and_mixed_numbers (Grade 3 ): t1
+- G3_Add_two_or_more_fractions (Grade 3 ): t1 t2
+- G3_Compare_and_order_mixed_numbers (Grade 3 ): t1 t2
+- G3_Compare_and_order_non_unit_fractions (Grade 3 ): t1
+- G3_Convert_mixed_numbers_to_improper_fractions (Grade 3 ): t1 t2
+- G3_Count_beyond_1 (Grade 3 ): t1 t2 t3
+- G3_Efficient_multiplication (Grade 3 ): t1
+- G3_Equivalent_fraction_families (Grade 3 ): t1 t2
+- G3_Equivalent_fractions_on_a_number_line (Grade 3 ): t1
+- G3_Fractions_on_a_number_line (Grade 3 ): t1 t2
+- G3_Number_line_to_1000 (Grade 3 ): t1 t2
+- G3_Number_line_to_10000 (Grade 3 ): t1
+- G3_Number_lines_with_mixed_numbers (Grade 3 ): t1 t2
+- G3_Partition_a_mixed_number (Grade 3 ): t1 t2
+- G3_Partition_shapes_into_equal_areas (Grade 3 ): t1 t2 t3
+- G3_Subtract_from_mixed_numbers (Grade 3 ): t1 t2
+- G3_Subtract_from_whole_amounts (Grade 3 ): t1 t2
+- G3_Subtract_two_fractions (Grade 3 ): t1
+- G3_Understand_improper_fractions (Grade 3 ): t1
+- G3_Understand_the_numerators_of_non_unit_fractions (Grade 3 ): t1 t2
+- G3_Understand_the_whole (Grade 3 ): t1 t2
+- G4_Add_subtract_fractions_same_denominator (Grade 4 ): t1 t2
+- G4_Common_multiples (Grade 4 ): t1 t2
+- G4_Compare_and_order_fractions_greater_than_1 (Grade 4 ): t1 t2
+- G4_Convert_improper_fractions_to_mixed_numbers (Grade 4 ): t1 t2 t3
+- G4_Convert_mixed_numbers_to_improper_fractions (Grade 4 ): t1 t2
+- G4_Decompose_a_fraction (Grade 4 ): t1 t2
+- G4_Divide_4digit_by_1digit (Grade 4 ): t1
+- G4_Divide_and_interpret_the_remainder (Grade 4 ): t1 t2
+- G4_Efficient_division (Grade 4 ): t1 t2
+- G4_Equivalent_to_a_non_unit_fraction (Grade 4 ): t1
+- G4_Equivalent_to_a_unit_fraction (Grade 4 ): t1
+- G4_Factors (Grade 4 ): t1
+- G4_Find_emergent_features (Grade 4 ): t1
+- G4_Find_missing_numbers (Grade 4 ): t1
+- G4_Multiplicative_comparison_times_as_many (Grade 4 ): t1 t2
+- G4_Multiplicative_comparison_word_problems (Grade 4 ): t1 t2 t3
+- G4_Multiply_2digit_by_2digit (Grade 4 ): t1
+- G4_Order_fractions_less_than_1 (Grade 4 ): t1 t2
+- G4_Prime_numbers (Grade 4 ): t1
+- G4_Recognise_equivalent_fractions (Grade 4 ): t1 t2
+- G4_Solve_problems_mult_and_div (Grade 4 ): t1
+- G4_Solve_problems_with_multiplication (Grade 4 ): t1
+- G5_1_step_function_machines (Grade 5 ): t1
+- G5_2_step_function_machines (Grade 5 ): t1 t2
+- G5_Add_and_subtract_decimals (Grade 5 ): t1 t2 t3
+- G5_Common_factors (Grade 5 ): t1
+- G5_Common_multiples (Grade 5 ): t1 t2
+- G5_Divide_by_10_100_and_1000 (Grade 5 ): t1
+- G5_Divide_decimals_by_integers (Grade 5 ): t1
+- G5_Factors (Grade 5 ): t1
+- G5_Form_expressions (Grade 5 ): t1 t2
+- G5_Form_ordered_pairs (Grade 5 ): t1
+- G5_Generate_two_sequences (Grade 5 ): t1
+- G5_Mental_calculations_and_estimation (Grade 5 ): t1
+- G5_Multiply_decimals_by_integers (Grade 5 ): t1 t2
+- G5_Order_of_operations (Grade 5 ): t1 t2
+- G5_Powers_of_10_with_exponents (Grade 5 ): t1
+- G5_Primes_to_100 (Grade 5 ): t1
+- G5_Rules_of_divisibility (Grade 5 ): t1 t2
+- G5_Solve_multi_step_problems (Grade 5 ): t1 t2
+- G5_The_first_quadrant (Grade 5 ): t1
+- G5_Write_and_interpret_numerical_expressions (Grade 5 ): t1 t2
+- K_20_30_40_and_50 (Kindergarten ): t1 t2
+- K_Compare_numbers_to_20 (Kindergarten ): t1 t2
+- K_Count_from_20_to_50 (Kindergarten ): t1
+- K_Estimate_on_a_number_line_to_50 (Kindergarten ): t1 t2
+- K_Fact_families_the_eight_facts (Kindergarten ): t1
+- K_Find_a_part (Kindergarten ): t1
+- K_The_number_line_to_50 (Kindergarten ): t1 t2

@@ -1,0 +1,10 @@
+G4 | W07 | none | - | Multiply and divide decimals - missing values | wrm B12 S12 | ccss  | kind support_block
+G5 | W07 | old | G5_Powers_of_10_with_exponents | Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern | wrm None | ccss 5.NBT.A.2 | kind ccss_build
+G5 | W07 | old | G5_Add_and_subtract_decimals | Add and subtract decimals | wrm B8 S4 | ccss 5.NBT.B.7 | kind standard
+G5 | W07 | old | G5_Divide_by_10_100_and_1000 | Divide by 10, 100 and 1,000 | wrm B8 S6 | ccss 5.NBT.A.2,5.NBT.B.7 | kind standard
+G5 | W07 | old | G5_Multiply_by_10_100_and_1000 | Multiply by 10, 100 and 1,000 | wrm B8 S5 | ccss 5.NBT.A.2 | kind standard
+K | W08 | old | K_Count_in_10s | Count in 10s | wrm B9 S2 | ccss K.CC.A.1,2.NBT.A.2 | kind standard
+K | W08 | old | K_The_number_line_to_50 | The number line to 50 | wrm B6 S6 | ccss K.CC.A.2,1.NBT.A.1 | kind standard
+K | W08 | old | K_Part_whole_model | Part-whole model | wrm B2 S2 | ccss  | kind support_block
+K | W08 | none | - | Count in coins (US: dollars & cents) | wrm B13 S4 | ccss  | kind support_block
+K | W08 | none | - | Recognise coins (US: dollars & cents) | wrm B13 S2 | ccss  | kind support_block

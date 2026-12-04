@@ -1,0 +1,410 @@
+=== g4_add_subtract_fractions_same_denominator.py
+5:import svg
+6:from lessons import SBOX, lines, choices, _gd
+7:from defs.g4_recognise_equivalent_fractions import bar
+8:from defs._g4_fractions_b import xeq, fbars, R, cards2, bubble, row, col, C1, C2, C3, C4
+    warm_domains=["Units", "Mixed numbers", "Compare", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">5 apples + 2 apples = {SBOX} apples</p>', a="7 apples", slide="5 apples + 2 apples = ___ apples"),
+             high=dict(q=f'<p class="big">5 thirds + 2 thirds = {SBOX} thirds</p>', a="7 thirds", slide="5 thirds + 2 thirds = ___ thirds")),
+        dict(low=dict(q=f'{xeq([(7, 5), "=", ("m", None, None, 5)], fs=26)}', a="1 2/5", slide="7/5 as a mixed number"),
+             high=dict(q=f'{xeq([(13, 8), "=", ("m", None, None, 8)], fs=26)}', a="1 5/8", slide="13/8 as a mixed number")),
+        dict(low=dict(q=f'{xeq([(7, 4), O, (5, 4)], fs=26)}', a="7/4 > 5/4", slide="Write <, > or =: 7/4 ○ 5/4"),
+             high=dict(q=f'{xeq([("m", 2, 1, 3), O, ("m", 2, 2, 9)], fs=26)}', a="2 1/3 > 2 2/9 (3/9 > 2/9)", slide="Write <, > or =: 2 1/3 ○ 2 2/9")),
+        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
+             high=dict(q=f'<p class="big">1,000 − 365 = {SBOX}</p>', a="635", slide="1,000 − 365 = ___")),
+    ],
+    prereq=[
+127:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: units, mixed numbers, compare, subtract.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. “5 thirds + 2 thirds” is like “5 apples + 2 apples”.")
+=== g4_compare_fractions_less_than_1.py
+5:import svg
+6:from lessons import SBOX, lines, choices, _gd
+7:from defs.g4_recognise_equivalent_fractions import bar
+8:from defs._g4_fractions_b import bubble, xeq, fbars, R, nline, says, row, col, C1, C2, C3, C4
+    warm_domains=["Fractions", "Times", "Mixed numbers", "Compare"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(5, 2, w=200, h=40, label="box")}', a="2/5", slide="What fraction is shaded?"),
+             high=dict(q=f'Complete. {xeq([(1, 3), "=", (None, 12)], fs=26)}', a="4/12", slide="1/3 = ___/12")),
+        dict(low=dict(q=f'<p class="big">7 × 3 = {SBOX}</p>', a="21", slide="7 × 3 = ___"),
+             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
+        dict(low=dict(q=f'Write as a mixed number. {xeq([(5, 4), "=", ("m", None, None, 4)], fs=26)}', a="1 1/4", slide="5/4 as a mixed number"),
+             high=dict(q=f'Write as a mixed number. {xeq([(17, 5), "=", ("m", None, None, 5)], fs=26)}', a="3 2/5", slide="17/5 as a mixed number")),
+        dict(low=dict(q='<p class="big">47 ◯ 74</p>', a="47 < 74", slide="Write <, > or =: 47 ○ 74"),
+             high=dict(q='<p class="big">3,082 ◯ 3,208</p>', a="3,082 < 3,208", slide="Write <, > or =: 3,082 ○ 3,208")),
+    ],
+    prereq=[
+122:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, mixed numbers, compare.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_compare_order_fractions_greater_than_1.py
+5:import svg
+6:from lessons import SBOX, lines, choices, _gd
+7:from defs._g4_fractions_b import xeq, fbars, R, cards2, order_row, bubble, row, col, C1, C2, C3, C4
+    warm_domains=["Times", "Add", "Mixed numbers", "Compare"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 3 = {SBOX}</p>', a="18", slide="6 × 3 = ___"),
+             high=dict(q=f'<p class="big">16 × 2 = {SBOX}</p>', a="32", slide="16 × 2 = ___")),
+        dict(low=dict(q=f'<p class="big">36 + 47 = {SBOX}</p>', a="83", slide="36 + 47 = ___"),
+             high=dict(q=f'<p class="big">458 + 276 = {SBOX}</p>', a="734", slide="458 + 276 = ___")),
+        dict(low=dict(q=f'{xeq([("m", 1, 2, 5), "=", (None, 5)], fs=26)}', a="7/5", slide="1 2/5 = ___/5"),
+             high=dict(q=f'{xeq([("m", 3, 1, 4), "=", (None, 4)], fs=26)}', a="13/4", slide="3 1/4 = ___/4")),
+        dict(low=dict(q=f'Write &lt;, &gt; or =. {xeq([(2, 7), O, (5, 7)], fs=26)}', a="2/7 < 5/7", slide="Write <, > or =: 2/7 ○ 5/7"),
+             high=dict(q=f'Write &lt;, &gt; or =. {xeq([(2, 3), O, (3, 5)], fs=26)}', a="2/3 > 3/5 (10/15 > 9/15)", slide="Write <, > or =: 2/3 ○ 3/5")),
+    ],
+    prereq=[
+122:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, mixed numbers, compare.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_convert_improper_to_mixed.py
+6:import svg
+7:from lessons import SBOX, lines, choices, yes_no, _gd
+8:from defs._g4_fractions import eqm, pies, barsm, says, bottles, row, col
+    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {barsm(5, 3, w=200, h=36)}<p class="frame">{SBOX} / {SBOX}</p>', a="3/5", slide="What fraction is shaded?"),
+             high=dict(q=f'Complete. {eqm([(2, 3), "=", (None, 12)], fs=28)}', a="8", slide="2/3 = ___/12")),
+        dict(low=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___"),
+             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">30 ÷ 5 = {SBOX}</p>', a="6", slide="30 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
+             high=dict(q=f'<p class="big">148 + 76 = {SBOX}</p>', a="224", slide="148 + 76 = ___")),
+    ],
+    prereq=[
+122:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+=== g4_convert_mixed_to_improper.py
+6:import svg
+7:from lessons import SBOX, lines, choices, yes_no, _gd
+8:from defs._g4_fractions import eqm, pies, barsm, says, row, col
+    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {pies(8, 3, r=30)}<p class="frame">{SBOX} / {SBOX}</p>', a="3/8", slide="What fraction is shaded?"),
+             high=dict(q=f'Write as a mixed number. {eqm([(11, 4), "=", M(None, None, 4)], fs=28)}', a="2 3/4", slide="11/4 = ___ ___/4")),
+        dict(low=dict(q=f'<p class="big">3 × 8 = {SBOX}</p>', a="24", slide="3 × 8 = ___"),
+             high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
+        dict(low=dict(q=f'<p class="big">42 ÷ 6 = {SBOX}</p>', a="7", slide="42 ÷ 6 = ___"),
+             high=dict(q=f'<p class="big">45 ÷ 4 = {SBOX} r {SBOX}</p>', a="11 r 1", slide="45 ÷ 4 = ___ r ___")),
+        dict(low=dict(q=f'<p class="big">57 + 28 = {SBOX}</p>', a="85", slide="57 + 28 = ___"),
+             high=dict(q=f'<p class="big">236 + 185 = {SBOX}</p>', a="421", slide="236 + 185 = ___")),
+    ],
+    prereq=[
+130:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+=== g4_decompose_a_fraction.py
+9:import svg
+10:from lessons import BOX, SBOX, lines, choices, _gd
+11:from defs.g4_recognise_equivalent_fractions import bar
+12:from defs._g4_fractions_b import xeq, fbars, R, nline, bubble, row, col, C1, C2, C3, C4, C5
+    warm_domains=["Fractions", "Add", "Wholes", "Bonds"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(8, 3, w=200, h=40, label="box")}', a="3/8", slide="What fraction is shaded?"),
+             high=dict(q=f'What fraction is shaded? {bar(6, 5, w=200, h=40, label="box")}', a="5/6", slide="What fraction is shaded?")),
+        dict(low=dict(q=f'<p class="big">3 + 2 + 1 = {SBOX}</p>', a="6", slide="3 + 2 + 1 = ___"),
+             high=dict(q=f'<p class="big">245 + 128 = {SBOX}</p>', a="373", slide="245 + 128 = ___")),
+        dict(low=dict(q=f'1 whole = how many eighths? {xeq(["1", "=", (None, 8)], fs=26)}', a="8/8", slide="1 whole = ___/8"),
+             high=dict(q=f'Write as a mixed number. {xeq([(11, 4), "=", ("m", None, None, 4)], fs=26)}', a="2 3/4", slide="11/4 as a mixed number")),
+        dict(low=dict(q=f'<p class="big">7 = 3 + {SBOX}</p>', a="4", slide="7 = 3 + ___"),
+             high=dict(q=f'<p class="big">12 = 5 + {SBOX} + 4</p>', a="3", slide="12 = 5 + ___ + 4")),
+    ],
+    prereq=[
+140:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, wholes, number bonds.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow counters for the number bonds.")
+=== g4_divide_interpret_remainder.py
+5:import svg
+6:from lessons import SBOX, lines, choices, yes_no, _gd
+7:from defs._g4_fractions import eqm, says, col, row
+8:from defs._g4_problems import S, DEC, bar_model, groups, decisions, decisions2, one_card, BLUE, LORANGE
+    warm_domains=["Times", "Divide", "Remainders", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">7 × 6 = {SBOX}</p>', a="42", slide="7 × 6 = ___"),
+             high=dict(q=f'<p class="big">9 × 8 = {SBOX}</p>', a="72", slide="9 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">45 ÷ 5 = {SBOX}</p>', a="9", slide="45 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">84 ÷ 7 = {SBOX}</p>', a="12", slide="84 ÷ 7 = ___")),
+        dict(low=dict(q=f'<p class="frame">17 ÷ 5 = {SBOX} r {SBOX}</p>', a="3 r 2", slide="17 ÷ 5 = ___ r ___"),
+             high=dict(q=f'<p class="frame">50 ÷ 6 = {SBOX} r {SBOX}</p>', a="8 r 2", slide="50 ÷ 6 = ___ r ___")),
+        dict(low=dict(q=f'<p class="big">100 − 36 = {SBOX}</p>', a="64", slide="100 − 36 = ___"),
+             high=dict(q=f'<p class="big">403 − 158 = {SBOX}</p>', a="245", slide="403 − 158 = ___")),
+    ],
+    prereq=[
+123:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, remainders, subtract.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow counters and a times table square.")
+=== g4_equivalent_non_unit_fraction.py
+5:import svg
+6:from lessons import SBOX, lines, choices, yes_no, _gd
+7:from defs.g4_recognise_equivalent_fractions import bar, wall, arrows, cards
+8:from defs._g4_fractions import eqm, says, row, col, split_bars, fline
+    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(4, 3, w=200, h=40, label="box")}', a="3/4", slide="What fraction is shaded?"),
+             high=dict(q=f'Complete. {eqm([(1, 3), "=", (None, 12)], fs=28)}', a="4", slide="1/3 = ___/12")),
+        dict(low=dict(q=f'<p class="big">7 × 4 = {SBOX}</p>', a="28", slide="7 × 4 = ___"),
+             high=dict(q=f'<p class="big">9 × 7 = {SBOX}</p>', a="63", slide="9 × 7 = ___")),
+        dict(low=dict(q=f'<p class="big">40 ÷ 5 = {SBOX}</p>', a="8", slide="40 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+        dict(low=dict(q=f'<p class="big">58 + 27 = {SBOX}</p>', a="85", slide="58 + 27 = ___"),
+             high=dict(q=f'<p class="big">486 + 237 = {SBOX}</p>', a="723", slide="486 + 237 = ___")),
+    ],
+    prereq=[
+106:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_equivalent_unit_fraction.py
+5:import svg
+6:from lessons import SBOX, lines, choices, yes_no, _gd
+7:from defs.g4_recognise_equivalent_fractions import bar, bars, wall, arrows, cards
+8:from defs._g4_fractions import eqm, says, row, col, split_bars, fline
+    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(3, 1, w=200, h=40, label="box")}', a="1/3", slide="What fraction is shaded?"),
+             high=dict(q=f'What fraction is shaded? {bar(8, 3, w=220, h=40, label="box")}', a="3/8", slide="What fraction is shaded?")),
+        dict(low=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___"),
+             high=dict(q=f'<p class="big">6 × 8 = {SBOX}</p>', a="48", slide="6 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">12 ÷ 3 = {SBOX}</p>', a="4", slide="12 ÷ 3 = ___"),
+             high=dict(q=f'<p class="big">56 ÷ 7 = {SBOX}</p>', a="8", slide="56 ÷ 7 = ___")),
+        dict(low=dict(q=f'<p class="big">47 + 36 = {SBOX}</p>', a="83", slide="47 + 36 = ___"),
+             high=dict(q=f'<p class="big">365 + 478 = {SBOX}</p>', a="843", slide="365 + 478 = ___")),
+    ],
+    prereq=[
+103:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_extend_growing_shape_patterns.py
+6:from lessons import BOX, SBOX, choices, yes_no, _gd
+7:from defs._g4_problems import S
+8:from defs._w09_g3g4 import steps_row, step_table, strack, fig, SHAPES, row, col
+    warm_domains=["Times", "Add and subtract", "Patterns", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
+             high=dict(q=f'<p class="big">11 × 8 = {SBOX}</p>', a="88", slide="11 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">64 + 29 = {SBOX}</p>', a="93", slide="64 + 29 = ___"),
+             high=dict(q=f'<p class="big">2,005 − 1,998 = {SBOX}</p>', a="7", slide="2,005 − 1,998 = ___")),
+        dict(low=dict(q=f'Start at 4. Add 3. {strack(["4", "7", "10", None], rule="+ 3", cw=54, ch=50, fs=24, gap=10)}', a="13", slide="Start at 4. Add 3: 4, 7, 10, ___"),
+             high=dict(q=f'Start at 3. Multiply by 2. {strack(["3", "6", "12", None], rule="× 2", cw=54, ch=50, fs=24, gap=10)}', a="24", slide="Start at 3. × 2: 3, 6, 12, ___")),
+        dict(low=dict(q=f'<p class="big">75¢ + 75¢ = $ {SBOX}</p>', a="$1.50", slide="75¢ + 75¢ = $___"),
+             high=dict(q=f'<p class="big">3 × $1.25 = {SBOX}</p>', a="$3.75", slide="3 × $1.25 = ___")),
+    ],
+    prereq=[
+94:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, patterns, money.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+=== g4_find_emergent_features.py
+6:from lessons import BOX, SBOX, choices, yes_no, _gd
+7:from defs._g4_problems import S
+8:from defs._w09_g3g4 import strack, row, col
+    warm_domains=["Times", "Add and subtract", "Odd and even", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">9 × 4 = {SBOX}</p>', a="36", slide="9 × 4 = ___"),
+             high=dict(q=f'<p class="big">12 × 6 = {SBOX}</p>', a="72", slide="12 × 6 = ___")),
+        dict(low=dict(q=f'<p class="big">38 + 45 = {SBOX}</p>', a="83", slide="38 + 45 = ___"),
+             high=dict(q=f'<p class="big">703 − 258 = {SBOX}</p>', a="445", slide="703 − 258 = ___")),
+        dict(low=dict(q=f'Is 47 odd or even?{choices(["Odd", "Even"])}', a="Odd (ends in 7)", slide="Is 47 odd or even?"),
+             high=dict(q=f'odd + odd = ?{choices(["Odd", "Even"])}', a="Even (for example 3 + 5 = 8)", slide="Odd + odd = odd or even?")),
+        dict(low=dict(q=f'<p class="big">$3.40 + $2.35 = {SBOX}</p>', a="$5.75", slide="$3.40 + $2.35 = ___"),
+             high=dict(q=f'<p class="big">$5.00 − $1.85 = {SBOX}</p>', a="$3.15", slide="$5.00 − $1.85 = ___")),
+    ],
+    prereq=[
+109:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, odd and even, money.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow counters to pair for odd and even.")
+=== g4_find_missing_numbers.py
+6:from lessons import SBOX, yes_no, choices, lines, _gd
+7:from defs._g4_problems import S, bar_model
+8:from defs._w10_g4g5 import comp_bars, diff_line
+    warm_domains=["Add", "Subtract", "Times", "Place value"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
+             high=dict(q=f'<p class="big">3,465 + 2,748 = {SBOX}</p>', a="6,213", slide="3,465 + 2,748 = ___")),
+        dict(low=dict(q=f'<p class="big">92 − 45 = {SBOX}</p>', a="47", slide="92 − 45 = ___"),
+             high=dict(q=f'<p class="big">5,204 − 1,638 = {SBOX}</p>', a="3,566", slide="5,204 − 1,638 = ___")),
+        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
+             high=dict(q=f'<p class="big">12 × 9 = {SBOX}</p>', a="108", slide="12 × 9 = ___")),
+        dict(low=dict(q=f'<p class="frame">10 more than 1,995 = {SBOX}</p>', a="2,005", slide="10 more than 1,995 = ___"),
+             high=dict(q=f'<p class="frame">1,000 less than 12,640 = {SBOX}</p>', a="11,640", slide="1,000 less than 12,640 = ___")),
+    ],
+    prereq=[
+100:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add, subtract, times, place value.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a number line or place value chart.")
+=== g4_follow_rule_extend_number_pattern.py
+6:from lessons import BOX, SBOX, choices, yes_no, _gd
+7:from defs._g4_problems import S
+8:from defs._w09_g3g4 import strack, hopline, row, col
+    warm_domains=["Times", "Add and subtract", "Multiples", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___"),
+             high=dict(q=f'<p class="big">7 × 9 = {SBOX}</p>', a="63", slide="7 × 9 = ___")),
+        dict(low=dict(q=f'<p class="big">56 + 27 = {SBOX}</p>', a="83", slide="56 + 27 = ___"),
+             high=dict(q=f'<p class="big">1,000 − 365 = {SBOX}</p>', a="635", slide="1,000 − 365 = ___")),
+        dict(low=dict(q=f'The next multiple of 4 after 24.<p class="big">{SBOX}</p>', a="28", slide="The next multiple of 4 after 24 is ___"),
+             high=dict(q=f'Is 72 a multiple of 8?{yes_no()}', a="Yes: 8 × 9 = 72", slide="Is 72 a multiple of 8?")),
+        dict(low=dict(q=f'<p class="big">$1.75 + 25¢ = {SBOX}</p>', a="$2.00", slide="$1.75 + 25¢ = ___"),
+             high=dict(q=f'5 quarters.<p class="big">$ {SBOX}</p>', a="$1.25", slide="5 quarters = $___")),
+    ],
+    prereq=[
+92:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, multiples, money.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+=== g4_multiples_of_10_100_1000.py
+5:from lessons import BOX, SBOX, choices, yes_no, _gd
+6:from defs._g4_problems import S
+7:from defs._w09_g3g4 import chain, caption, row, col
+8:from defs._w10_g2g3 import match
+    warm_domains=["Times", "Factors", "Place value", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 100 = {SBOX}</p>', a="600", slide="6 × 100 = ___"),
+             high=dict(q=f'<p class="big">51 × 100 = {SBOX}</p>', a="5,100", slide="51 × 100 = ___")),
+        dict(low=dict(q=f'Is 100 a factor of 500?{yes_no()}', a="Yes: 100 × 5 = 500", slide="Is 100 a factor of 500?"),
+             high=dict(q=f'List the factors of 20.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4, 5, 10, 20", slide="List the factors of 20.")),
+        dict(low=dict(q=f'<p class="big">45 × 10 = {SBOX}</p>', a="450", slide="45 × 10 = ___"),
+             high=dict(q=f'7,000 is {SBOX} times the size of 70.', a="100", slide="7,000 is ___ times the size of 70")),
+        dict(low=dict(q=f'3 ten-dollar bills.<p class="big">$ {SBOX}</p>', a="$30", slide="3 ten-dollar bills = $___"),
+             high=dict(q=f'4 twenty-dollar bills.<p class="big">$ {SBOX}</p>', a="$80", slide="4 twenty-dollar bills = $___")),
+    ],
+    prereq=[
+91:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, place value, money.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have play bills for the money row.")
+=== g4_multiplicative_comparison_times_as_many.py
+4:import svg
+5:from lessons import SBOX, lines, choices, yes_no, _gd
+6:from defs._g4_fractions import row, col
+7:from defs._g4_problems import S, groups, BLUE, LORANGE
+8:from defs._w10_g4g5 import cmp_bars, times_bars, LGREEN
+    warm_domains=["Times", "Add", "Place value", "Divide"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
+             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
+             high=dict(q=f'<p class="big">2,458 + 1,375 = {SBOX}</p>', a="3,833", slide="2,458 + 1,375 = ___")),
+        dict(low=dict(q=f'<p class="frame">470 = {SBOX} hundreds {SBOX} tens</p>', a="4 hundreds 7 tens", slide="470 = ___ hundreds ___ tens"),
+             high=dict(q=f'<p class="frame">6,305 = 6,000 + {SBOX} + 5</p>', a="300", slide="6,305 = 6,000 + ___ + 5")),
+        dict(low=dict(q=f'<p class="big">18 ÷ 3 = {SBOX}</p>', a="6", slide="18 ÷ 3 = ___"),
+             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+    ],
+    prereq=[
+122:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, place value, divide.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square and base 10 blocks.")
+=== g4_multiplicative_comparison_word_problems.py
+5:from lessons import SBOX, lines, yes_no, _gd
+6:from defs._g4_problems import S, BLUE, LORANGE
+7:from defs._w10_g4g5 import cmp_bars, PINK
+    warm_domains=["Times", "Divide", "Compare", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___"),
+             high=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___")),
+        dict(low=dict(q=f'<p class="big">20 ÷ 4 = {SBOX}</p>', a="5", slide="20 ÷ 4 = ___"),
+             high=dict(q=f'<p class="big">54 ÷ 9 = {SBOX}</p>', a="6", slide="54 ÷ 9 = ___")),
+        dict(low=dict(q=f'<p class="frame">10 is {SBOX} times as many as 5.</p>', a="2", slide="10 is ___ times as many as 5."),
+             high=dict(q=f'<p class="frame">{SBOX} is 6 times as many as 7.</p>', a="42", slide="___ is 6 times as many as 7.")),
+        dict(low=dict(q=f'<p class="big">50 − 18 = {SBOX}</p>', a="32", slide="50 − 18 = ___"),
+             high=dict(q=f'<p class="big">700 − 245 = {SBOX}</p>', a="455", slide="700 − 245 = ___")),
+    ],
+    prereq=[
+135:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, compare, subtract.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_order_fractions_less_than_1.py
+5:import svg
+6:from lessons import BOX, SBOX, choices, _gd
+7:from defs.g4_recognise_equivalent_fractions import bar
+8:from defs._g4_fractions_b import xeq, fbars, R, nline, cards2, order_row, bubble, row, col, C1, C2, C3, C4
+    warm_domains=["Compare", "Times", "Equivalent", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'Write &lt;, &gt; or =. {xeq([(3, 8), O, (5, 8)], fs=26)}', a="3/8 < 5/8", slide="Write <, > or =: 3/8 ○ 5/8"),
+             high=dict(q=f'Write &lt;, &gt; or =. {xeq([(3, 5), O, (7, 10)], fs=26)}', a="3/5 < 7/10 (6/10 < 7/10)", slide="Write <, > or =: 3/5 ○ 7/10")),
+        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
+             high=dict(q=f'<p class="big">12 × 5 = {SBOX}</p>', a="60", slide="12 × 5 = ___")),
+        dict(low=dict(q=f'Complete. {xeq([(1, 2), "=", (None, 8)], fs=26)}', a="4/8", slide="1/2 = ___/8"),
+             high=dict(q=f'Complete. {xeq([(3, 4), "=", (None, 20)], fs=26)}', a="15/20", slide="3/4 = ___/20")),
+        dict(low=dict(q=f'<p class="big">63 − 28 = {SBOX}</p>', a="35", slide="63 − 28 = ___"),
+             high=dict(q=f'<p class="big">504 − 267 = {SBOX}</p>', a="237", slide="504 − 267 = ___")),
+    ],
+    prereq=[
+133:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: compare, times, equivalent fractions, subtract.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_prime_numbers.py
+5:from lessons import BOX, SBOX, choices, yes_no, _gd
+6:from defs._g4_problems import S
+7:from defs._w10_g4g5 import grid100, arrays
+8:from defs._w09_g3g4 import table, row, col
+9:from defs._g4_fractions_b import cards2
+17:    import svg as _s
+18:    from defs._w09_g3g4 import _t
+    warm_domains=["Times", "Factors", "Add", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">7 × 6 = {SBOX}</p>', a="42", slide="7 × 6 = ___"),
+             high=dict(q=f'<p class="big">12 × 4 = {SBOX}</p>', a="48", slide="12 × 4 = ___")),
+        dict(low=dict(q=f'Is 3 a factor of 12?{yes_no()}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
+             high=dict(q=f'List the factors of 18.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 3, 6, 9, 18", slide="List the factors of 18.")),
+        dict(low=dict(q=f'<p class="big">345 + 128 = {SBOX}</p>', a="473", slide="345 + 128 = ___"),
+             high=dict(q=f'<p class="big">4,672 + 2,859 = {SBOX}</p>', a="7,531", slide="4,672 + 2,859 = ___")),
+        dict(low=dict(q=f'<p class="big">$2.50 + $1.25 = {SBOX}</p>', a="$3.75", slide="$2.50 + $1.25 = ___"),
+             high=dict(q=f'<p class="big">$10.00 − $3.65 = {SBOX}</p>', a="$6.35", slide="$10.00 − $3.65 = ___")),
+    ],
+    prereq=[
+107:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, add, money.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a multiplication chart.")
+=== g4_recognise_equivalent_fractions.py
+5:import svg
+6:from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+177:    import re
+    warm_domains=["Fractions", "Times", "Factors", "Divide"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(4, 1, w=200, h=40, label="box")}', a="1/4", slide="What fraction is shaded?"),
+             high=dict(q=f'What fraction is shaded? {bar(5, 3, w=200, h=40, label="box")}', a="3/5", slide="What fraction is shaded?")),
+        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+             high=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___")),
+        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
+             high=dict(q=f'List all the factors of 12.{lines(1)}', a="1, 2, 3, 4, 6, 12", slide="List all the factors of 12.")),
+        dict(low=dict(q=f'<p class="big">20 ÷ 5 = {SBOX}</p>', a="4", slide="20 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">36 ÷ 9 = {SBOX}</p>', a="4", slide="36 ÷ 9 = ___")),
+    ],
+    prereq=[
+289:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, factors, divide.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+=== g4_solve_problems_mult_div.py
+5:import svg
+6:from lessons import SBOX, lines, choices, _gd
+7:from defs._g4_fractions import eqm, says, col, row
+8:from defs._g4_problems import S, DEC, bar_model, groups, steps, BLUE, LORANGE
+    warm_domains=["Times", "Divide", "Multiply", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
+             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
+        dict(low=dict(q=f'<p class="big">35 ÷ 5 = {SBOX}</p>', a="7", slide="35 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
+        dict(low=dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___"),
+             high=dict(q=f'<p class="big">214 × 4 = {SBOX}</p>', a="856", slide="214 × 4 = ___")),
+        dict(low=dict(q=f'<p class="big">90 − 37 = {SBOX}</p>', a="53", slide="90 − 37 = ___"),
+             high=dict(q=f'<p class="big">500 − 263 = {SBOX}</p>', a="237", slide="500 − 263 = ___")),
+    ],
+    prereq=[
+126:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, multiply, subtract.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+=== g4_solve_problems_multiplication.py
+6:import svg
+7:from lessons import SBOX, lines, choices, yes_no, _gd
+8:from defs._g4_fractions import eqm, says, row, col
+9:from defs._g4_problems import S, bar_model, adjust_bar, BLUE, LORANGE
+    warm_domains=["Times", "Factors", "× 10 and 100", "Add"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
+             high=dict(q=f'<p class="big">12 × 4 = {SBOX}</p>', a="48", slide="12 × 4 = ___")),
+        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
+             high=dict(q=f'Write the factor pairs of 18.{lines(1)}', a="1 × 18, 2 × 9, 3 × 6", slide="Write the factor pairs of 18.")),
+        dict(low=dict(q=f'<p class="big">35 × 10 = {SBOX}</p>', a="350", slide="35 × 10 = ___"),
+             high=dict(q=f'<p class="big">51 × 100 = {SBOX}</p>', a="5,100", slide="51 × 100 = ___")),
+        dict(low=dict(q=f'<p class="big">456 + 237 = {SBOX}</p>', a="693", slide="456 + 237 = ___"),
+             high=dict(q=f'<p class="big">1,470 + 299 = {SBOX}</p>', a="1,769", slide="1,470 + 299 = ___")),
+    ],
+    prereq=[
+112:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, × 10 and 100, add.</p>""",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")

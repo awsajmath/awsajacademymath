@@ -1,0 +1,10 @@
+G4 | W15 | none | - | Subtract from a mixed number | wrm B4 S15 | ccss 4.NF.B.3 | kind standard
+G4 | W15 | none | - | Subtract from a mixed number - breaking the whole | wrm B4 S16 | ccss 4.NF.B.3 | kind standard
+G4 | W15 | none | - | Subtract two mixed numbers | wrm B4 S17 | ccss 4.NF.B.3 | kind standard
+G5 | W15 | none | - | Add and subtract any two fractions | wrm B3 S6 | ccss 5.NF.A.1 | kind standard
+G5 | W15 | none | - | Add mixed numbers | wrm B3 S7 | ccss 5.NF.A.1 | kind standard
+G5 | W15 | none | - | Subtract mixed numbers | wrm B3 S8 | ccss 5.NF.A.1 | kind standard
+K | W16 | none | - | Near doubles | wrm B5 S5 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+K | W16 | none | - | Subtraction - counting back | wrm B5 S7 | ccss K.OA.A.1,1.OA.C.5 | kind standard
+K | W16 | none | - | Find a quarter of an object or a shape | wrm B10 S6 | ccss  | kind support_block
+G1 | W16 | none | - | Recognise a half | wrm B8 S3 | ccss 1.G.A.3 | kind standard

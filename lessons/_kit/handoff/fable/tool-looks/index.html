@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool looks</title>
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  body { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .top { display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--win); }
+  .top h1 { margin: 0; font-size: 19px; white-space: nowrap; }
+  .top h1 small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+  .pick { display: flex; gap: 6px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+  .pick button { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px 0 8px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); font-size: 15px; color: var(--ink); }
+  .pick button b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--win); font-size: 20px; border: 1px solid var(--line); }
+  .pick button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+  .pick button[aria-pressed="true"] b { color: var(--accent); }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 0; }
+  .view { min-width: 0; min-height: 0; position: relative; }
+  .view iframe { border: 0; width: 100%; height: 100%; display: block; background: var(--bg); }
+  .now { height: 100%; overflow: auto; padding: 24px; display: grid; place-items: center; }
+  .now figure { margin: 0; max-width: 900px; }
+  .now img { width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow); display: block; }
+  .now figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; }
+  aside { border-left: 1px solid var(--line); background: var(--win); overflow-y: auto; padding: 18px 20px 28px; font-size: 15px; }
+  aside h2 { margin: 0 0 4px; font-size: 24px; }
+  aside .idea { margin: 0 0 14px; color: var(--muted); }
+  aside h3 { margin: 18px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  aside ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; }
+  aside li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+  aside li::before { content: "•"; color: var(--muted); text-align: center; }
+  .fix li::before { content: "✓"; color: var(--good); font-weight: 700; }
+  .pro li::before { content: "+"; color: var(--good); font-weight: 700; }
+  .con li::before { content: "−"; color: var(--bad); font-weight: 700; }
+  .fix b { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+  .thumb { margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--win2); }
+  .thumb img { width: 100%; display: block; }
+  .thumb p { margin: 0; padding: 8px 10px; font-size: 13px; color: var(--muted); }
+  .try { background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; }
+  .pick button.rec { border: 2px solid var(--good); }
+  .pick button.rec i { font-style: normal; font-size: 12px; font-weight: 700; color: #fff; background: var(--good); border-radius: 8px; padding: 2px 6px; }
+  .chosen { margin: 0 0 12px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--good) 14%, transparent); border-left: 4px solid var(--good); }
+  .chosen q { font-style: italic; }
+  @media (max-width: 1500px) { .main { grid-template-columns: minmax(0, 1fr) 320px; } .pick button span { display: none; } .pick button { padding: 0 8px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Tool looks<small>Pick the look for every tool window</small></h1>
+  <nav class="pick" aria-label="Option">
+    <button data-o="wy" class="rec" title="Chosen by Tim, 27 Nov"><b>WY</b><span>Touch + Context</span><i>Chosen</i></button>
+    <button data-o="w"><b>W</b><span>Direct touch</span></button>
+    <button data-o="x"><b>X</b><span>Side rail</span></button>
+    <button data-o="y"><b>Y</b><span>Context actions</span></button>
+    <button data-o="z"><b>Z</b><span>Steps and readout</span></button>
+    <button data-o="now"><b>⌂</b><span>Today</span></button>
+  </nav>
+  <button class="pg-theme" data-theme-btn></button>
+</header>
+<div class="main">
+  <section class="view" id="view"></section>
+  <aside id="info" aria-live="polite"></aside>
+</div>
+<script src="shared/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  const COMPLAINTS = ['"Change numbers" folded away at the bottom', '11 pill buttons in two rows: busy and messy'];
+  const O = {
+    wy: { name: 'Touch + Context', chosen: true, idea: 'The mix Tim chose: act directly on the picture (drag, circle, paint) AND tap any part for a small bubble with 2 to 4 actions for exactly that thing. Every bubble action names its gesture, so the bubble teaches the fast way. Values sit in the header as fields; one 👁 shows the answers. Help is built in: ?, Show me and first-time tips.',
+      fix: [['Nothing folded away', 'Every value is a field in the header: "?" until shown, tap to change with a big keypad.'], ['No pill walls', 'Gestures on the picture + a 2-4 action bubble where you tap; +/− only in the column headings.'], ['Step-by-step help in every tool', '? opens 5-7 illustrated steps with Next/Back; Show me plays the gesture with a ghost finger; first-time tips, one at a time.'], ['Recolour and draw on the tool', 'Colour any rod, tenth, jump or number (bubble or 🪄); ✎ draws on the tool and the ink moves and scales with it.']],
+      pro: ['Fast path (gestures) and discoverable path (bubble) always do the same thing', 'Calm screen: the picture gets most of the window', 'One template for all 71 tool keys (see TOOL_DESIGN.md)', 'Help, tips and hints come from per-tool data, one shared component'],
+      con: ['Two ways to do things must stay in sync in every tool (the template enforces it)', 'A bubble can cover part of the picture (it opens above the finger, never on the readout)', 'Coach marks must stay few (3 per tool) or they nag'],
+      try: ['Bundles: tap a ten, Colour red, then Break: 10 red ones', 'Bundles: draw a ring round 4 ones, Colour them', 'Grid: ✎ → Colour parts, drag 3 tenths red and 4 blue (0.3 + 0.4)', 'Number line: drag from 500 to 800, tap a jump, Colour', 'Any tool: ? → Show me'] },
+    w: { name: 'Direct touch', idea: 'The picture is the control. Tap a bundle to break it, circle 10 sticks to bundle them, drag a ten into the bucket. The only buttons are + and − inside each column heading.',
+      fix: [['Tap any number to change it', 'A big keypad opens right on the number. Nothing is folded away.'], ['No action buttons at all', 'The 11 pills become gestures on the picture plus +/− in the column headings.']],
+      pro: ['Most hands-on: it behaves like real sticks and a real bucket', 'Fewest things on screen; the picture gets almost the whole window', 'Same moves in every tool: tap, drag, circle', 'Numbers are edited where they are shown'],
+      con: ['Gestures must be taught (a one-line hint stays on screen)', 'Circling and dragging need a steady hand with the board pen', 'Harder for a substitute teacher to discover'],
+      try: ['Bundles: tap a ten, circle 10 ones, drag a ten onto the bucket', 'Grid: drag across the grid to paint', 'Number line: drag from 500 to 800, tap the faint jump'] },
+    x: { name: 'Side rail', idea: 'The picture fills the window. One rail of big labelled buttons, grouped Place · Make/Break · Add/Take · Show. The start numbers sit in a calm strip under the title, always visible.',
+      fix: [['Start numbers in a strip under the title', '"Start with [2] hundreds [6] tens [10] ones": always visible, tap to change.'], ['11 pills become 5 buttons', 'Pick the place (100 · 10 · 1) once; Make, Break, Add and Take follow it.']],
+      pro: ['Most predictable: every action is always in the same place', 'Every button has a word as well as an icon (good for ELL)', 'Easy for students and substitutes to find', 'The picture is never covered'],
+      con: ['The rail takes about 200 px of width', 'Still feels like a control panel', 'The start numbers are visible to the class (can give away a count)'],
+      try: ['Bundles: switch the place to 100, press Break a hundred', 'Grid: switch 0.1 → 0.01 to see 0.7 = 0.70', 'Number line: Jump +100, Next jump, Undo'] },
+    y: { name: 'Context actions', idea: 'Nothing but the picture until you tap it. Tap a column, bundle, strip, number or jump and a small bubble shows what you can do right there. The values live in the header; one big eye shows the answer.',
+      fix: [['The values are the header', 'Tap a ? to show it, tap the number to change it. No settings area at all.'], ['No pills on screen', 'At most 3 or 4 actions appear, next to the finger, only for the thing you tapped.']],
+      pro: ['Calmest screen of the four', 'Actions appear where students are already looking', 'Grows to any tool without adding rows of buttons'],
+      con: ['Hidden until tapped: students must know to tap', 'A bubble can cover part of the picture', 'Two taps for every action'],
+      try: ['Bundles: tap the ones, press Make a ten', 'Grid: tap a strip, Cut into hundredths', 'Number line: tap 900, Jump here; tap a jump, Hide the size'] },
+    z: { name: 'Steps and readout', idea: 'Pick a mode first (Explore · Make · Break), then tap the picture or the one big button. The readout is a real place value chart: tap a ? to show the digit, tap the digit to change it.',
+      fix: [['Change a number by tapping its digit', 'The chart is the settings: a 0 to 9 picker opens on the digit.'], ['One primary button', 'The 11 pills become one big button whose job follows the mode.']],
+      pro: ['Gives the lesson steps (explore, then make, then break)', 'The chart links the picture to the digits every time', 'One big button is easy to hit on the board'],
+      con: ['One extra step: switch the mode first', 'A tap means different things in different modes', 'The chart and button use more height at the bottom'],
+      try: ['Bundles: Make mode, press Make a ten twice', 'Grid: Split mode, then the digits show hundredths', 'Number line: Next jump, then Jump mode and tap 900'] },
+  };
+  const view = document.getElementById('view'), info = document.getElementById('info');
+  const li = a => a.map(x => `<li><span>${TL.esc(x)}</span></li>`).join('');
+  function show(o) {
+    document.querySelectorAll('[data-o]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.o === o)));
+    try { history.replaceState(null, '', '#' + o); } catch (e) { /* file: */ }
+    if (o === 'now') {
+      view.innerHTML = '<div class="now"><figure><img src="current.jpg" alt="Today\'s hundreds, tens and ones tool: a dark title bar, the picture, a ? readout row, two rows of 11 pill buttons and a folded Change numbers section"><figcaption>Today, captured from lessons/player (Hundreds, tens and ones at 2 hundreds, 6 tens, 10 ones).</figcaption></figure></div>';
+      info.innerHTML = `<h2>Today</h2><p class="idea">What Tim wants gone, and what else the screenshot shows.</p><h3>Tim's complaints</h3><ul class="con">${li(COMPLAINTS)}</ul>` +
+        `<h3>Also seen</h3><ul>${li(['The ? readout is a separate row far from the picture', 'Seven small icons crowd the dark title bar', 'Make/Break and +/− are mixed together in one wall', 'The picture gets less than half of the window'])}</ul>` +
+        `<h3>Every option keeps</h3><ul class="fix">${li(['The same three tools with the same pictures', 'Title, feedback, A−/A+, dock and close in one style', '"?" answers that are revealed by a tap or an eye toggle', 'Touch targets of 56 px or more; light and dark theme'])}</ul>`;
+      return;
+    }
+    const d = O[o];
+    const ch = d.chosen ? `<p class="chosen"><b>Tim, 27 Nov:</b> <q>I really like the direct touch and the context actions maybe a mix of both. We will definitely need step by step how to use or help popups too.</q> Spec: TOOL_DESIGN.md; audit of every tool: TOOL_AUDIT.md.</p>` : '';
+    view.innerHTML = `<iframe title="Option ${o.toUpperCase()}: ${d.name}" src="${o}.html?embed=1&theme=${TL.theme.get()}"></iframe>`;
+    info.innerHTML = `<h2>${o.toUpperCase()} · ${TL.esc(d.name)}</h2>${ch}<p class="idea">${TL.esc(d.idea)}</p>` +
+      `<h3>Fixes Tim's complaints</h3><ul class="fix">${d.fix.map(([a, b]) => `<li><span>${TL.esc(a)}<b>${TL.esc(b)}</b></span></li>`).join('')}</ul>` +
+      `<h3>Good</h3><ul class="pro">${li(d.pro)}</ul><h3>Watch out</h3><ul class="con">${li(d.con)}</ul>` +
+      `<h3>Try this</h3><ul class="try">${li(d.try)}</ul>` +
+      `<div class="thumb"><img src="current.jpg" alt="Today's tool for comparison"><p>Today, for comparison</p></div>`;
+  }
+  document.querySelector('.pick').addEventListener('click', e => { const b = e.target.closest('[data-o]'); if (b) show(b.dataset.o); });
+  const tb = document.querySelector('[data-theme-btn]');
+  TL.theme.set(TL.theme.get());
+  tb.onclick = () => { TL.theme.toggle(); const f = view.querySelector('iframe'); if (f) f.contentWindow.postMessage({ tlTheme: TL.theme.get() }, '*'); };
+  const h = location.hash.slice(1);
+  show(O[h] || h === 'now' ? h : 'wy');
+  document.body.classList.add('ready');
+})();
+</script>
+</body>
+</html>

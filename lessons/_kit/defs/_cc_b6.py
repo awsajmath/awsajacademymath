@@ -332,7 +332,8 @@ def quad(kind, marks=True, fill="#cfe3f5", rot=0, scale=1.0, label=None, tag=Non
     P = [(((x - cx) * math.cos(t) - (y - cy) * math.sin(t)) * scale, ((x - cx) * math.sin(t) + (y - cy) * math.cos(t)) * scale) for x, y in pts]
     minx, miny = min(p[0] for p in P), min(p[1] for p in P)
     pad = 20
-    P = [(x - minx + pad, y - miny + pad) for x, y in P]
+    off = 16 if tag else 0                         # a letter tag sits clear of the shape (assessment fix 7)
+    P = [(x - minx + pad + off, y - miny + pad + off) for x, y in P]
     W = max(p[0] for p in P) + pad
     H = max(p[1] for p in P) + pad
     d = " ".join(f"{x:.1f},{y:.1f}" for x, y in P)

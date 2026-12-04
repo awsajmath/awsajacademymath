@@ -1,0 +1,10 @@
+G1 | W17 | none | - | Find a half | wrm B8 S4 | ccss 1.G.A.3 | kind standard
+G1 | W17 | none | - | Find a quarter | wrm B8 S6 | ccss 1.G.A.3 | kind standard
+G1 | W17 | none | - | Recognise a quarter | wrm B8 S5 | ccss 1.G.A.3 | kind standard
+G1 | W17 | none | - | Block diagrams | wrm B10 S3 | ccss  | kind support_block
+G1 | W17 | none | - | Make tally charts | wrm B10 S1 | ccss  | kind support_block
+G1 | W17 | none | - | Tables | wrm B10 S2 | ccss  | kind support_block
+G2 | W17 | none | - | Pounds and pence (US: dollars & cents) | wrm B9 S1 | ccss  | kind support_block
+G2 | W17 | none | - | Scaling | wrm B4 S10 | ccss  | kind support_block
+G2 | W17 | none | - | Unit fractions of a set of objects | wrm B8 S4 | ccss  | kind support_block
+G3 | W17 | none | - | Solve addition and subtraction word problems within 1,000 using bar models | wrm None | ccss 3.NBT.A.2,3.OA.D.8 | kind ccss_build

@@ -37,6 +37,8 @@ html[data-tk-theme="dark"] .wy {
 .wyt .jg-lvl { stroke: var(--w3-water-edge); stroke-width: 4; pointer-events: none; }
 .wyt .jg-tick { stroke: var(--w3-edge); pointer-events: none; }
 /* angle */
+/* every label at least 16 px at normal size, growing with A+ (tool audit: small text) */
+.wyt[data-tool="angle"] .wy-tb, .wyt[data-tool="angle"] .wy-f, html.aplus .wyt[data-tool="angle"].narrow .wy-f { font-size: calc(16px * var(--z, 1)); }
 .wyt .an-pro { fill: var(--w3-pro); stroke: var(--w3-pro-edge); stroke-width: 3; pointer-events: none; }
 .wyt .an-tick { stroke: var(--w3-pro-edge); pointer-events: none; }
 .wyt .an-out { fill: var(--w3-pro-edge); font-weight: 700; pointer-events: none; } .wyt .an-in { fill: var(--w3-pro-in); font-weight: 400; pointer-events: none; }
