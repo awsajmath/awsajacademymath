@@ -510,7 +510,7 @@ def sources(kind, P):
 def _fact_item(n, f, slug, kind):
     e, form = f['expr'], f.get('form', '')
     if form.startswith('div'):
-        a, b = e; prompt = f'{a} ÷ {b} ='
+        a, b = e; prompt = f'{a:,} ÷ {b:,} ='
         display = {'div-sign': 'sign', 'div-bar': 'fraction-bar', 'div-bracket': 'long-division-bracket'}[form]
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
