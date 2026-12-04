@@ -97,12 +97,12 @@
    "ask": "What is the rule and the next term?",
    "look_for": {
     "right": "subtract 0.3; 1.5",
-    "mistake": "Adds 0.3 instead of subtracting."
+    "mistake": "Writes 2.1: adds 0.3 instead of subtracting."
    }
   },
   {
    "n": 12,
-   "say": "Find the step: 12 hundredths each time.",
+   "say": "Find the step between two terms in hundredths.",
    "ask": "What is the rule and the next term?",
    "look_for": {
     "right": "add 0.12; 10.56",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
-    "mistake": "Does not exchange 10 tenths for 1 one."
+    "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
-    "mistake": "Does not exchange 10 tenths for 1 one."
+    "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "What is the next term?",
    "look_for": {
     "right": "5.2",
-    "mistake": "Adds instead of subtracting."
+    "mistake": "Writes 5.4: adds 0.1 instead of subtracting."
    }
   },
   {
    "n": 18,
-   "say": "9 tenths and 2 tenths make 11 tenths, which is 1 one and 1 tenth.",
+   "say": "Add the step, and exchange 10 tenths for 1 one.",
    "ask": "What is the next term?",
    "look_for": {
     "right": "5.1",

@@ -16,7 +16,7 @@
    "ask": "What is 538 + 274?",
    "look_for": {
     "right": "1: 54 · 2: 12 and 21 · 3: 812 · 4: 4:05",
-    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+    "mistake": "Writes 712: does not exchange 10 tens for 1 hundred."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 538 + 274?",
    "look_for": {
     "right": "1: 54 · 2: 12 and 21 · 3: 812 · 4: 4:05",
-    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+    "mistake": "Writes 712: does not exchange 10 tens for 1 hundred."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which shop made the most money?",
    "look_for": {
     "right": "A: 16,000. B: 15,000. C: 17,000. Shop C.",
-    "mistake": "Rounds 11,613 to 11,000."
+    "mistake": "Rounds 11,613 down to 11,000: looks only at the thousands digit."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is your estimate for 6,789 + 2,870?",
    "look_for": {
     "right": "1: 10,000. Yes. · 2: 9,000. No.",
-    "mistake": "Rounds both down: writes 9,000 for box 1."
+    "mistake": "Rounds both down: gets 6,000 + 2,000 = 8,000 and says No for box 1."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which shop made the most money?",
    "look_for": {
     "right": "A: 16,000. B: 15,000. C: 17,000. Shop C.",
-    "mistake": "Rounds 11,613 to 11,000."
+    "mistake": "Rounds 11,613 down to 11,000: looks only at the thousands digit."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the estimate?",
    "look_for": {
     "right": "8,000 − 3,000 = 5,000",
-    "mistake": "Rounds 2,950 down to 2,000."
+    "mistake": "Writes 6,000: rounds 2,950 down to 2,000."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Is the answer reasonable?",
    "look_for": {
     "right": "5,867; estimate 6,000: reasonable.",
-    "mistake": "Rounds 3,519 to 3,000."
+    "mistake": "Estimates 5,000: rounds 3,519 down to 3,000."
    }
   },
   {

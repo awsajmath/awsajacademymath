@@ -52,7 +52,7 @@
    "ask": "How many quarts are in 1 gallon?",
    "look_for": {
     "right": "4 quarts.",
-    "mistake": "Says 2: mixes up the facts."
+    "mistake": "Says 2: mixes it up with pints in a quart."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "3 gallons = 12 quarts; 4 gallons = 16 quarts",
-    "mistake": "Writes 7 and 8: adds 4 instead of multiplying."
+    "mistake": "Writes 7 and 8: adds 3 + 4 and 4 + 4 instead of multiplying by 4."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "3 pints = 6 cups; 5 pints = 10 cups",
-    "mistake": "Writes 5 and 7: adds 2 instead of multiplying."
+    "mistake": "Writes 5 and 7: adds 3 + 2 and 5 + 2 instead of multiplying by 2."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "A quart is bigger than a pint.",
+   "say": "Look at how many pints fill 1 quart.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 3 quarts = 6 pints.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 2 pints · 2: 8 cups · 3: 2 quarts = 4 pints; 4 quarts = 8 pints · 4: 5 × 4 = 20; 20 quarts · 5: 4 cups · 6: 8 pints",
-    "mistake": "Divides instead of multiplying when going from a big unit to a small unit."
+    "mistake": "Writes 2 cups for 4 pints: divides by 2 instead of multiplying."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 2 pints · 2: 8 cups · 3: 2 quarts = 4 pints; 4 quarts = 8 pints · 4: 5 × 4 = 20; 20 quarts · 5: 4 cups · 6: 8 pints",
-    "mistake": "Divides instead of multiplying when going from a big unit to a small unit."
+    "mistake": "Writes 2 cups for 4 pints: divides by 2 instead of multiplying."
    }
   },
   {

@@ -123,8 +123,8 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is 1 third of 9?",
    "look_for": {
-    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6. 1 third is greater.",
-    "mistake": "Writes 25 for problem 2: subtracts 5."
+    "right": "3",
+    "mistake": "Writes 27: multiplies 9 by 3, not divides."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 1 fifth of 30?",
    "look_for": {
     "right": "6",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 25: takes 5 away, not divides by 5."
    }
   },
   {

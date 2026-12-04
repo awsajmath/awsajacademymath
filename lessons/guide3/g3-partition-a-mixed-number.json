@@ -16,8 +16,8 @@
   {"n": 14, "say": "Now do the problems on page 4.", "ask": "How many full bars?", "look_for": {"right": "1: 3 1/6 · 2: 1/2 and 1 · 3: 7 and 2/9 · 4: 2 7/9 · 5: Both, 2 + 4 4/7 = 6 4/7 too", "mistake": "Picks only Jack: does not add Sam's parts back together."}},
   {"n": 15, "say": "Let's check your answers.", "ask": "Why are Jack and Sam both right?", "look_for": {"right": "1: 3 1/6 · 2: 1/2 and 1 · 3: 7 and 2/9 · 4: 2 7/9 · 5: Both, 2 + 4 4/7 = 6 4/7 too", "mistake": "Writes 1/6 for problem 1: forgets the full bars."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is the fraction part of 4 2/3?", "look_for": {"right": "4 and 2/3", "mistake": "Writes 4 and 2: drops the denominator."}},
-  {"n": 17, "say": "Find the missing part in each model.", "ask": "Where is the 3/4?", "look_for": {"right": "1 3/4 and 3 1/3", "mistake": "Writes 1: forgets the fraction part."}},
+  {"n": 17, "say": "Find the missing part in each model.", "ask": "What goes with 3 to make 4 3/4?", "look_for": {"right": "1 3/4 and 3 1/3", "mistake": "Writes 1: forgets the fraction part."}},
   {"n": 18, "say": "Add the parts of each one to check.", "ask": "What is 1 + 3 5/8?", "look_for": {"right": "3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8", "mistake": "Circles 1 + 3 5/8: that makes 4 5/8."}},
-  {"n": 19, "say": "Split 2 5/8 in three ways.", "ask": "Do your parts add to 2 5/8?", "look_for": {"right": "2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8", "mistake": "Writes parts that do not add back to 2 5/8."}},
+  {"n": 19, "say": "Split 2 5/8 in three ways.", "ask": "Do your parts add to 2 5/8?", "look_for": {"right": "2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8", "mistake": "Writes 1 + 1 4/8: the parts make 2 4/8, not 2 5/8."}},
   {"n": 20, "say": "Find the wholes left and keep the fraction.", "ask": "How many wholes are left?", "look_for": {"right": "1 4/5", "mistake": "Writes 4/5 or 1: drops one part."}}
  ]}

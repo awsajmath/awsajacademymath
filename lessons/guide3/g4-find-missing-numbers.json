@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "47 went down 5, so 74 goes up 5.",
+   "say": "Look at how 47 changes, then change 74 the opposite way.",
    "ask": "What is 47 + 74 = 42 + □?",
    "look_for": {
     "right": "79",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "98 went up 2, so 72 goes down 2.",
+   "say": "Look at how 98 changes, then change 72 the opposite way.",
    "ask": "What is 98 + 72 = 100 + □?",
    "look_for": {
     "right": "70",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "99 went up 1, so 563 goes up 1 too.",
+   "say": "Look at how 99 changes, then change 563 the same way.",
    "ask": "What is 563 − 99 = □ − 100?",
    "look_for": {
     "right": "564",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 46 · 2: 788 · 3: False. For the same difference, both go up 1: 5,239 − 200.",
-    "mistake": "Moves the numbers the wrong way."
+    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 46 · 2: 788 · 3: False. For the same difference, both go up 1: 5,239 − 200.",
-    "mistake": "Moves the numbers the wrong way."
+    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "99 went up 1, so 563 goes up 1 too.",
+   "say": "Look at how 99 changes, then change 563 the same way.",
    "ask": "What is 563 − 99 = □ − 100?",
    "look_for": {
     "right": "564",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "53 went down 3, so 28 goes up 3.",
+   "say": "Look at how 53 changes, then change 28 the opposite way.",
    "ask": "What is 53 + 28 = 50 + □?",
    "look_for": {
     "right": "31",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "2,342 went up 200, so 676 goes up 200.",
+   "say": "Look at how 2,342 changes, then change 676 the same way.",
    "ask": "What is 2,342 − 676 = 2,542 − □?",
    "look_for": {
     "right": "876",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "23 went up 2, so 48 goes down 2.",
+   "say": "Look at how 23 changes, then change 48 the opposite way.",
    "ask": "What is △?",
    "look_for": {
     "right": "△ = 46. 23 went up 2, so 48 goes down 2.",

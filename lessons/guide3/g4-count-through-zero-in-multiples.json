@@ -79,7 +79,7 @@
    "ask": "What are the next 3 numbers?",
    "look_for": {
     "right": "−3, −8, −13",
-    "mistake": "Writes −5 first: thinks the count must land on 0 and 5."
+    "mistake": "Writes −5 first: jumps to a multiple of 5, not 5 less than 2."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The numbers get smaller, so the count goes backwards.",
+   "say": "Look at how the numbers change each time.",
    "ask": "What are the next 3 numbers?",
    "look_for": {
     "right": "−28, −30, −32; backwards (decreasing)",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Check each jump: plus 3 each time.",
+   "say": "Find the jump between each pair of numbers, also through 0.",
    "ask": "Does the count go forwards in 3s?",
    "look_for": {
     "right": "True: +3 each time, through 0.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 0, −2, −4, −6 · 2: 6, 0, −6 · 3: −3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
-    "mistake": "Copies the positive numbers instead of keeping the same jump."
+    "mistake": "Writes 6, 0, 6 for problem 2: counts up again after 0."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 0, −2, −4, −6 · 2: 6, 0, −6 · 3: −3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
-    "mistake": "Copies the positive numbers instead of keeping the same jump."
+    "mistake": "Writes 6, 0, 6 for problem 2: counts up again after 0."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Counting on, the numbers go up.",
+   "say": "When we count on, the numbers go up.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "−8, −4, 4",
@@ -178,7 +178,7 @@
    "ask": "Which numbers do you say?",
    "look_for": {
     "right": "10, −5, −10",
-    "mistake": "Circles −3 or 1: they are not in the count."
+    "mistake": "Circles only 10: stops the count at 0."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What are the next 2 numbers?",
    "look_for": {
     "right": "−3, −8. 2 takes him to 0, then 3 more takes him to −3.",
-    "mistake": "Writes −5: thinks the count must land on −5."
+    "mistake": "Writes −5, −10: jumps to multiples of 5, not 5 less than 2."
    }
   }
  ]

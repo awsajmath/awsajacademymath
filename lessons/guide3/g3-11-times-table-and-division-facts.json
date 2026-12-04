@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's add 10 × 5 and 1 × 5.", "ask": "What is 50 + 5?", "look_for": {"right": "55", "mistake": "Writes 50: forgets to add 1 lot of 5."}},
   {"n": 10, "say": "Split 11 into 10 and 1 to find 11 × 12.", "ask": "What is 120 + 12?", "look_for": {"right": "120; 12; 132", "mistake": "Writes 1212: puts the 2 parts side by side."}},
   {"n": 11, "say": "Let's count in 11s to divide.", "ask": "How many 11s make 88?", "look_for": {"right": "8; 6", "mistake": "Writes 11: copies the divisor."}},
-  {"n": 12, "say": "Tiny says the 11s always have 2 digits the same.", "ask": "Does 110 have 2 same digits?", "look_for": {"right": "False. 110 and 121 do not repeat the digits.", "mistake": "Says True: only checks 11 to 99."}},
+  {"n": 12, "say": "Tiny says the 11s always have 2 digits the same.", "ask": "Are all the digits in 110 the same?", "look_for": {"right": "False. 110 and 121 do not repeat the digits.", "mistake": "Says True: only checks 11 to 99."}},
   {"n": 13, "say": "Now do the problems on page 4.", "ask": "What is 30 + 3?", "look_for": {"right": "1: 30; 3; 33 · 2: 7; 44 · 3: 42 players", "mistake": "Writes 15 for ___ ÷ 11 = 4: adds 11 and 4."}},
   {"n": 14, "say": "Let's check your answers.", "ask": "Why do we take 2 from 44?", "look_for": {"right": "1: 30; 3; 33 · 2: 7; 44 · 3: 42 players", "mistake": "Stops at 44 players: forgets that 2 are hurt."}},
   {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 90 + 9?", "look_for": {"right": "1: 90; 99 · 2: 5; 4", "mistake": "Writes 90 for 11 × 9: forgets 1 lot of 9."}},

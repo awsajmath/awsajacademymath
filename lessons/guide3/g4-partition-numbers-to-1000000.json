@@ -52,7 +52,7 @@
    "ask": "How do we partition a number?",
    "look_for": {
     "right": "Write the value of each digit and join them with +.",
-    "mistake": "Writes the digits, not their values."
+    "mistake": "Writes 2 + 1 + 6 + 7 for 21,067: writes the digits, not their values."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How do you partition 21,067?",
    "look_for": {
     "right": "20,000 + 1,000 + 60 + 7",
-    "mistake": "Writes 2 + 1 + 6 + 7."
+    "mistake": "Writes 2 + 1 + 6 + 7: writes the digits, not their values."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The 5 is in the tens, so it is worth 50.",
+   "say": "Look at the tens and the ones columns.",
    "ask": "What are the last 2 parts?",
    "look_for": {
     "right": "30,000 + 7,000 + 200 + 50 + 4",
@@ -97,7 +97,7 @@
    "ask": "What is 134,923 in expanded form?",
    "look_for": {
     "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
-    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3."
+    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: writes the digits, not their values."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
-    "mistake": "Writes the digits, not their values."
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
-    "mistake": "Writes the digits, not their values."
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 134,923 in expanded form?",
    "look_for": {
     "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
-    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3."
+    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: writes the digits, not their values."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "170,000",
-    "mistake": "Writes 70,000: the parts do not add to 674,000."
+    "mistake": "Writes 70,000: sees the 7 and forgets that 600,000 − 500,000 leaves 100,000."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is 408,056 in expanded form?",
    "look_for": {
     "right": "400,000 + 8,000 + 50 + 6",
-    "mistake": "Writes 40,000 for the 4."
+    "mistake": "Writes 40,000 for the 4: counts the columns wrong."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "Which is equal to 63,205?",
    "look_for": {
     "right": "a) 60,000 + 3,000 + 200 + 5",
-    "mistake": "Circles c): the 6 is worth 60,000."
+    "mistake": "Circles c): thinks the 6 in 63,205 is worth 6,000, not 60,000."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "What is 26,045 in words?",
    "look_for": {
     "right": "twenty-six thousand, forty-five",
-    "mistake": "Writes zero hundred."
+    "mistake": "Writes twenty-six thousand, zero hundred forty-five: says the 0 out loud."
    }
   },
   {

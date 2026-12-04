@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "8 × 8 = 64, then multiply by 8 again.",
+   "say": "Find 8 × 8 first, then multiply that answer by 8 again.",
    "ask": "What is 8³?",
    "look_for": {
     "right": "64; 512",
@@ -93,8 +93,8 @@
   },
   {
    "n": 11,
-   "say": "The small 3 means three 5s multiplied.",
-   "ask": "What is 5³?",
+   "say": "Think about what the small 3 in 5³ tells us to do.",
+   "ask": "Is Tiny right that 5³ = 15?",
    "look_for": {
     "right": "False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125.",
     "mistake": "Agrees with Tiny: writes 15."
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The small 3 means three 2s multiplied.",
+   "say": "Think about what the small 3 in 2³ tells us to do.",
    "ask": "Which is the same as 2³?",
    "look_for": {
     "right": "c) 2 × 2 × 2",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "9 cubes; 27 cubes",
-    "mistake": "Multiplies by 3: thinks 5³ = 15."
+    "mistake": "Writes 9 cubes for all 3 layers: counts only the top layer."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 1³?",
    "look_for": {
     "right": "1 (1 is a cube number)",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 3: multiplies 1 × 3."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 5³ in 2 steps?",
    "look_for": {
     "right": "25; 125",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 15: multiplies 5 × 3."
    }
   },
   {
@@ -151,25 +151,25 @@
    "ask": "What is 6³ in 2 steps?",
    "look_for": {
     "right": "36; 216",
-    "mistake": "Writing 36 × 36."
+    "mistake": "Writes 1,296: multiplies 36 × 36, not 36 × 6."
    }
   },
   {
    "n": 18,
    "say": "Make a list of cube numbers first.",
-   "ask": "What is your answer?",
+   "ask": "Which numbers are cube numbers?",
    "look_for": {
     "right": "a) 8 and c) 27",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles 9 and 36: mixes up square numbers and cube numbers."
    }
   },
   {
    "n": 19,
    "say": "Check both numbers.",
-   "ask": "What is your answer?",
+   "ask": "Is Kim right?",
    "look_for": {
     "right": "False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27.",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles True: thinks 3³ means 3 × 3."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What number cubed is 1,000?",
    "look_for": {
     "right": "10 (10 × 10 × 10 = 1,000)",
-    "mistake": "Writes 100: but 100 × 100 × 100 is too big."
+    "mistake": "Writes 333: divides 1,000 by 3."
    }
   }
  ]

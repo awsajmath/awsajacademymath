@@ -16,7 +16,7 @@
    "ask": "What is 34 × 6?",
    "look_for": {
     "right": "1: 42 · 2: 8 · 3: 204 · 4: 0.7",
-    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+    "mistake": "Writes 184 for 34 × 6: forgets the exchanged 2 tens."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 34 × 6?",
    "look_for": {
     "right": "1: 42 · 2: 8 · 3: 204 · 4: 0.7",
-    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+    "mistake": "Writes 184 for 34 × 6: forgets the exchanged 2 tens."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Halfway rounds up.",
+   "say": "Find where 3.75 is on the number line.",
    "ask": "What is 3.75 to 1 decimal place?",
    "look_for": {
     "right": "3.8",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "1 decimal place keeps a tenths digit.",
+   "say": "Let's look at what 1 decimal place means.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 34.0",

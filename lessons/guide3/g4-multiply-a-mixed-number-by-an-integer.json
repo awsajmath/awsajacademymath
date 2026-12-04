@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 4 4/6 · 2: 9 3/5 m · 3: No. 9/5 = 1 4/5, so 7 4/5.",
-    "mistake": "Multiplies only the whole part, or leaves the fraction part more than 1."
+    "mistake": "3: circles Yes: does not see that 9/5 is more than 1."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 4 4/6 · 2: 9 3/5 m · 3: No. 9/5 = 1 4/5, so 7 4/5.",
-    "mistake": "Multiplies only the whole part, or leaves the fraction part more than 1."
+    "mistake": "3: circles Yes: does not see that 9/5 is more than 1."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Use a times table fact: 3 times 3 makes 9.",
+   "say": "Work on the whole part first, then check the fraction part.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "3 (3 × 3 = 9, 1/4 × 3 = 3/4)",

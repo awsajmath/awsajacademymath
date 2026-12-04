@@ -112,19 +112,19 @@
   {
    "n": 13,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "Do you multiply or divide for kg to g?",
+   "ask": "How many centimeters are in 1 m?",
    "look_for": {
-    "right": "1: 2,000 m. 700 cm. · 2: 2,500 g. 500 mL. 125 cm. · 3: 1,300 kg. 1,300,000 g.",
-    "mistake": "Writes 0.005 g for 5 kg: divides instead of multiplying."
+    "right": "2,000 m and 700 cm",
+    "mistake": "Writes 70 cm for 7 m: multiplies by 10, not 100."
    }
   },
   {
    "n": 14,
    "say": "The digits move; the point stays.",
-   "ask": "What is your answer?",
+   "ask": "How many grams are in 2.5 kg?",
    "look_for": {
-    "right": "1: 2,000 m. 700 cm. · 2: 2,500 g. 500 mL. 125 cm. · 3: 1,300 kg. 1,300,000 g.",
-    "mistake": "Writing 2.500 g."
+    "right": "2,500 g, 500 mL and 125 cm",
+    "mistake": "Writes 2.500 g: does not move the digits."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Small to big, divide.",
-   "ask": "What is 6,000 g in kg?",
+   "say": "Big unit to small unit: multiply by 1,000.",
+   "ask": "How many grams is 5 kg?",
    "look_for": {
-    "right": "6 kg. 8 cm.",
-    "mistake": "Writes 600 kg: divides by 10, not 1,000."
+    "right": "5,000 g and 3,000 mL",
+    "mistake": "Writes 500 g: multiplies by 100, not 1,000."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Small unit to big unit: divide.",
    "ask": "How many kilograms is 6,000 g?",
    "look_for": {
-    "right": "6,000 g = 6 kg; 80 mm = 8 cm.",
+    "right": "6 kg and 8 cm",
     "mistake": "Writing 6,000,000 kg."
    }
   },
