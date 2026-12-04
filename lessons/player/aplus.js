@@ -1237,6 +1237,7 @@
       return `<button class="ap-tb${t ? '' : ' planned'}" type="button" data-tool='${esc(JSON.stringify(cfg))}' title="${esc(t ? 'Open ' + nm + ' with this problem' : nm + ': coming soon')}" ${t ? '' : 'disabled'}>` +
         (rank ? `<span class="rk">${rank}</span>` : '') + `<span class="ti">${ic(toolIc(cfg.k, nm))}</span><span class="tn"><b>${esc(nm)}</b><small>${t ? (Object.keys(cfg).some(x => x !== 'k' && x !== 'label') ? 'from the problem' : '') : 'coming soon'}</small></span>${extra}</button>`;
     }
+    A.bestList = () => bestList();       // the problem's best tools, in order (tk.js: a new problem switches the open tool, Next tool)
     function renderBest() {
       const l = bestList().filter(c => TOOLS[c.k]).slice(0, 2);
       $('#apBest').innerHTML = l.map((c, i) => toolBtn(c, i + 1)).join('');

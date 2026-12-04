@@ -437,15 +437,18 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar.wy-short .wy-bl .wy-b .ws, .wy-bar.wy-short .wy-bl .wy-eye .ws { display: inline; }
 .wy-bar.wy-short .wy-bl .wy-b:not(:has(.ws)) .wl { display: inline; }
 .wy-bar.wy-short .wy-b { padding: 0 12px; }
-.wy-bar.wy-short2 .wy-bl .wy-b .ic, .wy-bar.wy-short2 .wy-bl .wy-eye svg { display: none; }
+/* an icon with its word on every button (Tim, 4 Dec: high-quality symbols, the player bar's Lucide set): smaller, never hidden */
+.wy-bar.wy-short2 .wy-bl .wy-b .ic, .wy-bar.wy-short2 .wy-bl .wy-eye svg { width: 22px; height: 22px; }
+.wy-bar.wy-short2 .wy-b { padding: 0 9px; gap: 6px; }
 .wy-bar.wy-short2 .wy-gearb .wl { display: none; }
 .wy-bar.wy-short3 > .wyfb .wyfbw { display: none; }
+.wy-bar.wy-short3b .wy-bl .wy-b .ic, .wy-bar.wy-short3b .wy-bl .wy-eye svg { display: none; }   /* last before a second row */
 /* still too wide (a narrow tab): the bar takes two rows (a tab has height to spare) */
 .wy-bar.wy-short4 { flex-wrap: wrap; }
 /* a narrow bar: hidden Answer / Steps give their room back (they hold their place only where there is room) */
 @container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; }
   /* the bar in the column beside the picture (A+): the left buttons keep one row, without icons */
-  .wyt.wy-side .wy-bl { flex: 1 1 100%; } .wyt.wy-side .wy-b .ic { display: none; } .wyt.wy-side .wy-b.wy-gearb .ic, .wyt.wy-side .wy-bar > .wyfb .ic { display: block; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
+  .wyt.wy-side .wy-bl { flex: 1 1 100%; } .wyt.wy-side .wy-b .ic { width: 22px; height: 22px; } .wyt.wy-side .wy-b { padding: 0 9px; gap: 6px; } .wyt.wy-side .wy-b.wy-gearb .ic, .wyt.wy-side .wy-bar > .wyfb .ic { display: block; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
 
 /* the gear's panel: over the tool, above the bar, big buttons in groups, a big Close */
 .wy-gear { position: absolute; left: 0; right: 0; top: 0; z-index: 8; display: flex; align-items: flex-end; justify-content: center; padding: 12px;
@@ -512,3 +515,11 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wyt.wy-side > .wy-top { padding-top: 4px; padding-bottom: 4px; }
 .wyt.wy-side > .wy-bar { padding: 6px 8px; gap: 8px; }
 .wyt.wy-side .wy-bl { gap: 8px; }
+
+/* Show steps: the part this step is about (Tim, 4 Dec), a thick accent outline and glow; HTML parts get an outline */
+.wyt svg .wy-shi { stroke: var(--accent) !important; stroke-width: 6px !important; filter: drop-shadow(0 0 6px var(--accent)); paint-order: stroke; }
+.wyt svg g.wy-shi > * { stroke: var(--accent); stroke-width: 5px; }
+.wyt svg text.wy-shi { stroke-width: 3px !important; }
+.wyt :not(svg *).wy-shi { outline: 5px solid var(--accent); outline-offset: 3px; border-radius: 10px; box-shadow: 0 0 12px var(--accent); }
+@media (prefers-reduced-motion: no-preference) { .wyt .wy-shi { animation: wyshi .45s ease-out; } }
+@keyframes wyshi { from { opacity: .55; } to { opacity: 1; } }
