@@ -319,6 +319,157 @@ const solve = {
     for (let i = 0; i < w.length; i++) if (w[i] !== '0') parts.push(String(+w[i] * 10 ** (w.length - 1 - i)));
     for (let i = 0; i < f.length; i++) if (f[i] !== '0') parts.push(dfmt(+f[i], i + 1));
     return { answer: parts, score: [f.length, /0/.test(w + f) ? 1 : 0, w.length] };
+  },
+  fractions_dec_digit(p, H) {
+    const placeOf = (num, i) => { const w = num.split('.')[0]; return i < w.length ? w.length - 1 - i : -(i - w.length + 1); };
+    const valueOf = (d, pl) => (pl >= 0 ? (d * 10 ** pl).toLocaleString('en-US') : dfmt(d, -pl));
+    let m = /^What is the value of the (\d) in ([\d,.]+)\?$/.exec(p.prompt), num, ans, score;
+    if (m) {
+      num = m[2].replace(/,/g, ''); const d = +m[1], digs = num.replace('.', '');
+      H.ok(digs.split(String(d)).length === 2 && p.frame === 'The ' + d + ' is worth []', 'fractions_dec_digit: the digit is there once');
+      const pl = placeOf(num, digs.indexOf(String(d)));
+      H.ok(pl !== 0, 'fractions_dec_digit: not the ones digit (its value is the digit)');
+      ans = valueOf(d, pl); score = [dparse(num)[1], p.picture ? 0 : 1];
+    } else {
+      m = /^Compare the two (\d)s in ([\d,.]+)\.$/.exec(p.prompt); num = m[2].replace(/,/g, '');
+      const d = +m[1], digs = num.replace('.', ''), idx = [...digs].map((c, i) => (+c === d ? i : -1)).filter((i) => i >= 0);
+      H.ok(idx.length === 2, 'fractions_dec_digit: the digit is there twice');
+      const p1 = placeOf(num, idx[0]), p2 = placeOf(num, idx[1]), f = /^([\d,.]+) = \[\] × ([\d,.]+)$/.exec(p.frame);
+      H.ok(f[1] === valueOf(d, p1) && f[2] === valueOf(d, p2), 'fractions_dec_digit: the frame uses the two values');
+      ans = (10 ** (p1 - p2)).toLocaleString('en-US'); score = [p1 - p2, p.picture ? 0 : 1];
+    }
+    if (p.picture) {
+      const read = ['H', 'T', 'O', 't', 'h', 'th'].filter((k) => H.part(p.picture, 'col' + k)).map((k) => texts(H.part(p.picture, 'col' + k)).filter((t) => t.t !== k).map((t) => t.t).join(''));
+      H.ok(read.join('') === num.replace('.', ''), 'fractions_dec_digit: the chart shows the number');
+    }
+    return { answer: [ans], score };
+  },
+  fractions_dec_units(p, H) {
+    const UV = { one: 1000, tenth: 100, tenths: 100, hundredth: 10, hundredths: 10, thousandths: 1 };
+    let m = /^(1|10|100) (one|tenths?|hundredths) = \[\] (one|tenths?|hundredths)$/.exec(p.frame);
+    if (m) {
+      const left = +m[1] * UV[m[2]], ans = left / UV[m[3]];
+      const b = readBar(H, p.picture, 'bar0'), g = readGrid(H, p.picture, 'grid0');
+      H.ok(b ? b.d === 10 && b.blue * 100 === left : g.d === 100 && g.blue * 10 === left, 'fractions_dec_units: the picture shows the amount');
+      return { answer: [String(ans)], score: [0] };
+    }
+    let U, dp, unit;
+    m = /^(\d+) tenths? = \[\] hundredths$/.exec(p.frame);
+    if (m) { U = +m[1]; dp = 1; unit = 'hundredths'; }
+    else { m = /^([\d.]+) = \[\] (tenths|hundredths|thousandths)$/.exec(p.frame); [U, dp] = dparse(m[1]); unit = m[2]; }
+    const ut = { tenths: 1, hundredths: 2, thousandths: 3 }[unit], n = U * 10 ** (ut - dp);
+    H.ok(ut >= dp, 'fractions_dec_units: a whole number of ' + unit);
+    if (p.picture) {
+      const b = readBar(H, p.picture, 'bar0'), g = readGrid(H, p.picture, 'grid0');
+      H.ok(b ? b.d === 10 && b.blue === n && ut === 1 : g.d === 100 && g.blue === n && ut === 2, 'fractions_dec_units: the picture shows the number');
+    }
+    return { answer: [n.toLocaleString('en-US')], score: [ut, p.picture ? 0 : 1, U >= 10 ** dp ? 1 : 0, dp] };
+  },
+  fractions_dec_missing(p) {
+    const big = (s) => { const [u, dp] = dparse(s); return u * 10 ** (6 - dp); };
+    let m = /^([\d,.]+) ([×÷]) \[\] = ([\d,.]+)$/.exec(p.frame);
+    if (m) {
+      const a = big(m[1]), b = big(m[3]); let pw = 0;
+      for (let k = 1; k <= 3; k++) if (m[2] === '×' ? a * 10 ** k === b : b * 10 ** k === a) pw = k;
+      if (!pw) throw new Error('fractions_dec_missing: no power of 10');
+      return { answer: [(10 ** pw).toLocaleString('en-US')], score: [0, pw] };
+    }
+    m = /^\[\] ([×÷]) (10|100|1,000) = ([\d,.]+)$/.exec(p.frame);
+    const pw = { 10: 1, 100: 2, '1,000': 3 }[m[2]], c = big(m[3]);
+    const start = m[1] === '×' ? c / 10 ** pw : c * 10 ** pw;
+    if (!Number.isInteger(start)) throw new Error('fractions_dec_missing: more than 6 decimal places');
+    return { answer: [commaFmt(dtrim(dfmt(start, 6)))], score: [1, pw] };
+  },
+  fractions_dec_sequence(p, H) {
+    const items = p.frame.split(/,\s+/), known = items.map((s) => (s === '[]' ? null : dparse(s))), dp = Math.max(...known.filter(Boolean).map((x) => x[1]));
+    const val = known.map((x) => (x ? x[0] * 10 ** (dp - x[1]) : null));
+    let step = null;
+    for (let i = 0; i + 1 < val.length && step === null; i++) if (val[i] !== null && val[i + 1] !== null) step = val[i + 1] - val[i];
+    if (step === null) step = (val[2] - val[0]) / 2;
+    const full = val.map((v, i) => val[0] + step * i);
+    H.ok(val.every((v, i) => v === null || v === full[i]), 'fractions_dec_sequence: the terms follow one rule');
+    const blanks = items.map((s, i) => (s === '[]' ? i : -1)).filter((i) => i >= 0), mid = blanks[0] < items.length - blanks.length ? 1 : 0;
+    H.ok(p.prompt === (mid ? 'Find the missing terms.' : blanks.length === 2 ? 'Find the next 2 terms.' : 'Find the next term.'), 'fractions_dec_sequence: prompt');
+    const D = 10 ** dp, cross = Math.floor(full[0] / D) !== Math.floor(full[full.length - 1] / D) ? 1 : 0;
+    return { answer: blanks.map((i) => dtrim(dfmt(full[i], dp))), score: [dp, mid, blanks.length, step < 0 ? 1 : 0, cross] };
+  },
+  fractions_decompose(p, H) {
+    let m = /^(\d+) (\d+)\/(\d+) = \[\]\/(\d+) \+ (\d+)\/(\d+)$/.exec(p.frame);
+    if (m) { H.ok(m[2] === m[5] && m[3] === m[4] && m[4] === m[6], 'fractions_decompose: the same fraction part'); return { answer: [String(+m[1] * +m[3])], score: [1, 2, 1] }; }
+    m = /^(\d+) (\d+)\/(\d+) = (\d+) \+ \[\]\/(\d+)$/.exec(p.frame);
+    if (m) return { answer: [String((+m[1] - +m[4]) * +m[3] + +m[2])], score: [2, 2, 1] };
+    m = /^(\d+)\/(\d+) = (.+)$/.exec(p.frame);
+    const N = +m[1], d = +m[2], terms = m[3].split(' + '), parts = terms.map((t) => /^(\d+|\[\])\/(\d+)$/.exec(t));
+    H.ok(parts.every((x) => +x[2] === d), 'fractions_decompose: one denominator');
+    const ans = N - parts.filter((x) => x[1] !== '[]').reduce((s, x) => s + +x[1], 0);
+    H.ok(ans >= 1, 'fractions_decompose: the missing part is at least 1');
+    if (p.picture) {
+      const b = readBar(H, p.picture, 'bar0'), a0 = parts[0][1] === '[]' ? ans : +parts[0][1];
+      H.ok(b.d === d && b.blue === a0 && b.blue + b.orange === N, 'fractions_decompose: the bar shows both parts');
+    }
+    return { answer: [String(ans)], score: [0, terms.length, p.picture ? 0 : 1] };
+  },
+  fractions_make_whole(p, H) {
+    const DEN = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7, eighth: 8, eighths: 8 };
+    let m = /^\[\] (\w+) = one whole$/.exec(p.frame);
+    if (m) { const b = readBar(H, p.picture, 'bar0'); H.ok(b.d === DEN[m[1]] && b.blue === b.d, 'fractions_make_whole: all the parts are shaded'); return { answer: [String(b.d)], score: [0, 0] }; }
+    m = /^(\d+) (\w+) \+ \[\] more = one whole$/.exec(p.frame);
+    if (m) {
+      const d = DEN[m[2]], k = +m[1], b = readBar(H, p.picture, 'bar0');
+      H.ok((k === 1) === !/s$/.test(m[2]) && b.d === d && b.blue === k, 'fractions_make_whole: the bar shows the part');
+      return { answer: [String(d - k)], score: [1, 0] };
+    }
+    const side = p.frame.replace(/^1 = /, '').replace(/ = 1$/, ''), parts = side.split(' + ').map((t) => /^(\d+|\[\])\/(\d+)$/.exec(t)), d = +parts[0][2];
+    H.ok(parts.every((x) => +x[2] === d) && side !== p.frame, 'fractions_make_whole: one denominator, makes 1');
+    const ans = d - parts.filter((x) => x[1] !== '[]').reduce((s, x) => s + +x[1], 0);
+    H.ok(ans >= 1, 'fractions_make_whole: the missing part is at least 1');
+    if (p.picture) { const b = readBar(H, p.picture, 'bar0'); H.ok(b.d === d && b.blue === +parts[0][1], 'fractions_make_whole: the bar shows the part'); }
+    return { answer: [String(ans)], score: [2, p.picture ? 0 : 1, d === 100 ? 1 : 0, parts.length] };
+  },
+  fractions_dec_partwhole(p, H) {
+    const sides = p.frame.split(' = '), sumSide = /\+/.test(sides[0]) ? 0 : 1, W = sides[1 - sumSide], terms = sides[sumSide].split(' + ');
+    const u = (s) => { const [x, dp] = dparse(s); return x * 10 ** (2 - dp); };
+    const U = u(W), ansU = U - terms.filter((t) => t !== '[]').reduce((s, t) => s + u(t), 0);
+    H.ok(ansU > 0, 'fractions_dec_partwhole: the missing part is more than 0');
+    const vals = terms.map((t) => (t === '[]' ? ansU : u(t)));
+    let pic = 2;
+    if (p.picture) {
+      pic = 1;
+      H.ok(texts(H.part(p.picture, 'whole'))[0].t === W, 'fractions_dec_partwhole: the model shows the whole');
+      terms.forEach((t, i) => H.ok(texts(H.part(p.picture, 'part' + i))[0].t === (t === '[]' ? '?' : t), 'fractions_dec_partwhole: the model shows each part'));
+      const g = readGrid(H, p.picture, 'grid0');
+      if (g) { pic = 0; H.ok(g.d === 100 && g.blue === vals[0] && g.blue + g.orange === U, 'fractions_dec_partwhole: the hundred square shows both parts'); }
+    }
+    const std = terms.length === 2 && vals.some((x) => x % 10 === 0 && x < 100) && vals.some((x) => x < 10) ? 0 : 1;
+    return { answer: [dtrim(dfmt(ansU, 2))], score: [terms.length, pic, std] };
+  },
+  fractions_as_division(p, H) {
+    let m = /^(\d+)\/(\d+) = \[\] ÷ \[\]$/.exec(p.frame);
+    if (m) return { answer: [m[1], m[2]], score: [1, 1] };
+    m = /^(\d+)\/(\d+) = (\d+) ÷ (\d+) = \[\]$/.exec(p.frame);
+    if (m) {
+      H.ok(m[1] === m[3] && m[2] === m[4], 'fractions_as_division: the same numbers');
+      const n = +m[1], d = +m[2]; let dp = 0; while ((n * 10 ** dp) % d) dp++;
+      return { answer: [dtrim(dfmt(n * 10 ** dp / d, dp))], score: [3, 1] };
+    }
+    m = /^(\d+) ÷ (\d+) = \[\]$/.exec(p.frame);
+    const a = +m[1], b = +m[2];
+    if (a > b) { H.ok(/mixed number/.test(p.prompt), 'fractions_as_division: asks for a mixed number'); return { answer: fracAnswer(a, b, true), score: [2, 1] }; }
+    if (p.picture) { const ps = readPies(H, p.picture); H.ok(ps.length === a && ps.every((x) => x.d === b && x.blue === 1), 'fractions_as_division: one part of each whole is shaded'); }
+    H.ok(gcd(a, b) === 1, 'fractions_as_division: simplest form');
+    return { answer: [String(a), String(b)], score: [0, p.picture ? 0 : 1] };
+  },
+  fractions_dec_div_dec(p, H) {
+    const m = /^([\d.]+) ÷ ([\d.]+) = \[\]$/.exec(p.frame), a = dparse(m[1]), b = dparse(m[2]), dp = Math.max(a[1], b[1]);
+    const A = a[0] * 10 ** (dp - a[1]), B = b[0] * 10 ** (dp - b[1]), q = A / B;
+    H.ok(Number.isInteger(q), 'fractions_dec_div_dec: a whole number answer');
+    if (p.picture) {
+      const bs = readBars(H, p.picture), cols = [];
+      bs.forEach((x, i) => { H.ok(x.d === 10, 'fractions_dec_div_dec: each whole is 10 tenths'); rects(H.part(p.picture, 'bar' + i)).forEach((r) => cols.push(r.fill)); });
+      const runs = []; cols.forEach((c, i) => { if (i === 0 || c !== cols[i - 1]) runs.push(1); else runs[runs.length - 1]++; });
+      H.ok(bs.length * 10 === A && dp === 1 && runs.every((n) => n === B) && runs.length === q, 'fractions_dec_div_dec: the groups of tenths match');
+    }
+    return { answer: [String(q)], score: [b[1] === 2 ? 2 : a[1] === 0 ? 0 : 1, p.picture ? 0 : 1] };
   }
 };
 
@@ -348,6 +499,7 @@ const params = {
   fractions_dec_muldiv: [{ op: '×' }, { op: '÷' }],
   fractions_dec_convert: [{ dir: 'todec' }, { dir: 'tofrac' }, { dir: 'todec', form: 'words' }],
   fractions_dec_shaded: [{}, { as: 'fraction' }],
+  fractions_dec_digit: [{}, { ask: 'times', grades: ['G5'] }],
   fractions_dec_shift: [{ op: '÷', power: 1 }, { op: '÷', power: 2 }, { op: '÷', power: 3 }, { op: '×', power: 1 }, { op: '×', power: 2 }, { op: '×', power: 3 },
     { op: '×', power: 2, exp: true, grades: ['G5'] }, { op: '÷', power: 3, exp: true, grades: ['G5'] }]
 };

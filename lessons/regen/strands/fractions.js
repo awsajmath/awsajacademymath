@@ -1156,6 +1156,450 @@
     }
   });
 
+  // ================================================================ 29. value of a digit in a decimal (and compare two equal digits)
+  var PLACE_NAME = { 2: 'hundreds', 1: 'tens', 0: 'ones', '-1': 'tenths', '-2': 'hundredths', '-3': 'thousandths' };
+  var CHART_COLS = { 2: { k: 'H', c: K.PV_COLOR[2] }, 1: COLS[1], 0: COLS[0], '-1': COLS['-1'], '-2': COLS['-2'], '-3': COLS['-3'] };
+  // the digits of a number in a place value chart: one column per place, the digit written big in it
+  function digitChart(numStr) {
+    var digs = K.placeDigits(numStr), places = Object.keys(digs).map(Number).sort(function (a, b) { return b - a; }), cw = 96, s = '';
+    places.forEach(function (pl, i) {
+      var x = i * cw, col = CHART_COLS[pl];
+      s += '<g data-part="col' + col.k + '"><rect x="' + x + '" y="0" width="' + cw + '" height="34" fill="' + col.c + '" stroke="#555" stroke-width="1.5"/>' +
+        '<text x="' + (x + cw / 2) + '" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="' + FONT + '">' + col.k + '</text>' +
+        '<rect x="' + x + '" y="34" width="' + cw + '" height="86" fill="#fff" stroke="#555" stroke-width="1.5"/>' + txt(x + cw / 2, 96, digs[pl], 52) + '</g>';
+      if (pl === 0) s += '<circle cx="' + (x + cw) + '" cy="108" r="8" fill="#111"/>';
+    });
+    return svgWrap(places.length * cw + 2, 122, '<g transform="translate(1,1)">' + s + '</g>', 'place value chart');
+  }
+  function digitValue(d, pl) { return pl >= 0 ? K.fmt(d * Math.pow(10, pl)) : dstr(d, -pl); }
+  reg('fractions_dec_digit', {
+    label: 'The value of a digit in a decimal', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
+    tiers: function (P) {
+      if (P.ask === 'times') return [{ gap: 1, pic: 1, simple: 1 }, { gap: 1, pic: 0, simple: 1 }, { gap: 2, pic: 0 }, { gap: 3, pic: 0 }];
+      return [{ dp: 1, pic: 1, simple: 1 }, { dp: 2, pic: 1, simple: 1 }, { dp: 2, pic: 0 }, { dp: 3, pic: 0 }];
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 2000; tries++) {
+        var digs = {}, hi, lo, pl, d;
+        if (P.ask === 'times') {
+          var p2 = ri(r, t.gap === 3 ? -3 : -2, Math.min(1, 2 - t.gap)), p1 = p2 + t.gap;
+          d = ri(r, 1, 9); hi = Math.max(p1, 0); lo = Math.min(p2, -1);
+          for (pl = hi; pl >= lo; pl--) digs[pl] = pl === p1 || pl === p2 ? d : ri(r, pl === hi || pl === lo ? 1 : 0, 9);
+          var others = Object.keys(digs).filter(function (k) { return +k !== p1 && +k !== p2; });
+          if (others.some(function (k) { return digs[k] === d; })) continue;
+          if (hi > 0 && digs[hi] === 0) continue;
+          return { num: numOf(digs), d: d, p1: p1, p2: p2, pic: t.pic };
+        }
+        hi = t.dp === 3 ? ri(r, 0, 1) : t.dp === 2 ? ri(r, 0, 1) : 0; lo = -t.dp;
+        for (pl = hi; pl >= lo; pl--) digs[pl] = ri(r, (pl === hi && hi > 0) || pl === lo ? 1 : 0, 9);
+        var cand = Object.keys(digs).map(Number).filter(function (k) { return k !== 0 && digs[k] > 0 && Object.keys(digs).filter(function (j) { return digs[j] === digs[k]; }).length === 1; });
+        if (t.dp < 3) cand = cand.filter(function (k) { return k < 0; });
+        if (!cand.length) continue;
+        if (Object.keys(digs).filter(function (k) { return digs[k] > 0; }).length < 2) continue;
+        pl = pick(r, cand);
+        return { num: numOf(digs), d: digs[pl], pl: pl, pic: t.pic };
+      }
+      throw new Error('dec_digit');
+    },
+    build: function (v, P) {
+      if (v.p1 != null) {
+        var big = digitValue(v.d, v.p1), small = digitValue(v.d, v.p2), g = v.p1 - v.p2, ans = K.fmt(Math.pow(10, g));
+        return out({
+          prompt: 'Compare the two ' + v.d + 's in ' + v.num + '.', frame: big + ' = [] × ' + small, picture: v.pic ? digitChart(v.num) : '',
+          steps: [{ text: 'Find the value of each ' + v.d + '.', change: big + ' and ' + small, say: 'One ' + v.d + ' is in the ' + PLACE_NAME[v.p1] + '. One is in the ' + PLACE_NAME[v.p2] + '.' },
+            { text: 'Count the places between them.', change: g + ' place' + (g > 1 ? 's' : ''), say: 'Each place to the left is 10 times greater.' },
+            { text: 'Write how many times greater.', change: big + ' = ' + ans + ' × ' + small, say: big + ' is ' + ans + ' times ' + small + '.' }],
+          mistake: (g === 1 ? '100' : K.fmt(Math.pow(10, g - 1))) + ' = counted the places wrong.'
+        }, ansNum(ans), { ask: 'times' });
+      }
+      var val = digitValue(v.d, v.pl);
+      return out({
+        prompt: 'What is the value of the ' + v.d + ' in ' + v.num + '?', frame: 'The ' + v.d + ' is worth []', picture: v.pic ? digitChart(v.num) : '',
+        steps: [{ text: 'Find the ' + v.d + ' in ' + v.num + '.', change: 'the ' + v.d, say: 'Point to the ' + v.d + '.' },
+          { text: 'Say its place.', change: PLACE_NAME[v.pl], say: 'The ' + v.d + ' is in the ' + PLACE_NAME[v.pl] + ' place.' },
+          { text: 'Write its value.', change: v.d + ' ' + PLACE_NAME[v.pl] + ' = ' + val, say: 'The ' + v.d + ' is worth ' + val + '.' }],
+        mistake: v.pl === -1 ? dstr(v.d, 2) + ' = the wrong place.' : v.d + ' = wrote the digit, not its value.'
+      }, ansNum(val), { ask: 'value' });
+    }
+  });
+  function numOf(digs) {
+    var ks = Object.keys(digs).map(Number).sort(function (a, b) { return b - a; }), w = '', f = '';
+    ks.forEach(function (k) { if (k >= 0) w += digs[k]; else f += digs[k]; });
+    return K.fmt(Number(w || '0')) + (f ? '.' + f : '');
+  }
+
+  // ================================================================ 30. decimals in tenths, hundredths, thousandths
+  var UNITS = { 1: 'tenths', 2: 'hundredths', 3: 'thousandths' };
+  var EXCH = [{ a: '1 one', u: 'tenths', ans: 10, pic: 'bar' }, { a: '1 tenth', u: 'hundredths', ans: 10, pic: 'grid10' }, { a: '1 one', u: 'hundredths', ans: 100, pic: 'grid100' },
+    { a: '10 tenths', u: 'one', ans: 1, pic: 'bar' }, { a: '10 hundredths', u: 'tenth', ans: 1, pic: 'grid10' }, { a: '100 hundredths', u: 'one', ans: 1, pic: 'grid100' }];
+  reg('fractions_dec_units', {
+    label: 'Decimals in tenths, hundredths and thousandths', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 4 },
+    tiers: function () {
+      return [{ ex: 1, simple: 1 }, { u: 1, dp: 1, w: 0, pic: 1, simple: 1 }, { u: 1, dp: 1, w: 1, pic: 0, simple: 1 }, { u: 2, dp: 1, w: 0, pic: 1, simple: 1 },
+        { u: 2, dp: 2, w: 0, pic: 0 }, { u: 3, dp: 2, w: 0, pic: 0 }];
+    },
+    pick: function (r, t) {
+      if (t.ex) return { ex: ri(r, 0, EXCH.length - 1) };
+      for (var tries = 0; tries < 500; tries++) {
+        var dp = t.u === 3 ? ri(r, 1, 3) : t.dp, D = Math.pow(10, dp), f = ri(r, 1, D - 1), w = t.w ? ri(r, 1, 9) : (t.u >= 2 && !t.pic && r() < 0.3 ? 1 : 0);
+        if (f % 10 === 0 && dp > 1) continue;
+        return { U: w * D + f, dp: dp, u: t.u, pic: t.pic, words: t.u === 2 && t.dp === 1 && f > 1 && r() < 0.5 };
+      }
+      throw new Error('dec_units');
+    },
+    build: function (v) {
+      if (v.ex != null) {
+        var e = EXCH[v.ex], pic = e.pic === 'bar' ? svgWrap(528, 128, barG('bar0', 4, 4, 520, 120, 10, fillsK(10, 10)), 'tenths bar')
+          : svgWrap(236, 236, gridG('grid0', 4, 4, 10, 10, 22.8, e.pic === 'grid10' ? 10 : 100), 'hundred square');
+        return out({
+          prompt: 'Complete.', frame: e.a + ' = [] ' + e.u, picture: pic,
+          steps: [{ text: 'Look at the picture.', change: e.pic === 'bar' ? '1 whole, 10 parts' : e.pic === 'grid10' ? '1 column = 1 tenth' : '1 whole square', say: 'Each small part is one ' + (e.pic === 'bar' ? 'tenth' : 'hundredth') + '.' },
+            { text: 'Count the parts.', change: e.a + ' = ' + e.ans + ' ' + e.u, say: e.a + ' is ' + e.ans + ' ' + e.u + '.' }],
+          mistake: e.ans === 1 ? '10 = copied the number.' : (e.ans === 10 ? '100' : '10') + ' = mixed up tenths and hundredths.'
+        }, ansNum(e.ans), { ex: 1 });
+      }
+      var num = trim0(dstr(v.U, v.dp)), n = v.U * Math.pow(10, v.u - v.dp), unit = UNITS[v.u], ans = K.fmt(n);
+      var left = v.words ? (v.U === 1 ? '1 tenth' : v.U + ' tenths') : num, steps = [];
+      steps.push({ text: 'Know the exchange.', change: { 1: '1 one = 10 tenths', 2: '1 tenth = 10 hundredths', 3: '1 hundredth = 10 thousandths' }[v.u], say: 'Each place is worth 10 of the place on its right.' });
+      if (v.dp < v.u) steps.push({ text: 'Fill the empty places with 0.', change: v.words ? v.U + ' tenths = ' + dstr(v.U, 1) : dstr(v.U * Math.pow(10, v.u - v.dp), v.u), say: 'Zeros fill the places up to the ' + unit + '.' });
+      steps.push({ text: 'Read the digits as ' + unit + '.', change: left + ' = ' + ans + ' ' + unit, say: left + ' is ' + ans + ' ' + unit + '.' });
+      var pic = '';
+      if (v.pic) pic = v.u === 1 ? svgWrap(528, 128, barG('bar0', 4, 4, 520, 120, 10, fillsK(10, v.U)), 'tenths bar') : svgWrap(236, 236, gridG('grid0', 4, 4, 10, 10, 22.8, n), 'hundred square');
+      return out({
+        prompt: v.words ? 'Write ' + left + ' as ' + unit + '.' : 'Write ' + num + ' in ' + unit + '.', frame: left + ' = [] ' + unit, picture: pic, steps: steps,
+        mistake: v.dp < v.u ? K.fmt(v.U) + ' = forgot the zeros in the empty places.' : (v.U >= Math.pow(10, v.dp) ? K.fmt(v.U % Math.pow(10, v.dp)) + ' = left out the ones.' : (Math.floor(v.U / 10) > 0 ? K.fmt(Math.floor(v.U / 10)) + ' = counted only the tenths.' : K.fmt(v.U * 10) + ' = one place too many.'))
+      }, ansNum(ans), { u: v.u });
+    }
+  });
+
+  // ================================================================ 31. missing numbers: × and ÷ by 10, 100, 1,000 with decimals
+  reg('fractions_dec_missing', {
+    label: 'Missing numbers: × and ÷ by 10, 100, 1,000', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 2 },
+    tiers: function () {
+      return [{ forms: ['factor'], ps: [1], simple: 1 }, { forms: ['factor', 'divisor'], ps: [2], simple: 1 }, { forms: ['factor', 'divisor'], ps: [3] },
+        { forms: ['startdiv', 'startmul'], ps: [1], simple: 1 }, { forms: ['startdiv', 'startmul'], ps: [2, 3] }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 2000; tries++) {
+        var form = pick(r, t.forms), p = pick(r, t.ps), D = ri(r, 1, 3), digits = K.randD(r, D);
+        if (digits % 10 === 0) continue;
+        var a = trim0(dstr(digits, ri(r, form === 'factor' || form === 'startdiv' ? 1 : 0, Math.min(2, D))));
+        // factor, divisor: b is the result; startdiv, startmul: a is the given result and b the start number (the inverse)
+        var mul = /mul|factor/.test(form), b = shiftStr(a, (form === 'factor' || form === 'divisor') === mul ? p : -p);
+        if (dpOf(a) > 3 || dpOf(b) > 3 || units(a, 3) >= 1e8 || units(b, 3) >= 1e8) continue;
+        return { form: form, p: p, a: a, b: b };
+      }
+      throw new Error('dec_missing');
+    },
+    build: function (v) {
+      var f = K.fmt(Math.pow(10, v.p)), A = K.fmtDec(v.a), B = K.fmtDec(v.b), mul = /mul|factor/.test(v.form), op = mul ? '×' : '÷', frame, ans, steps;
+      var dir = mul ? 'left' : 'right', pl = v.p + ' place' + (v.p > 1 ? 's' : '');
+      if (v.form === 'factor' || v.form === 'divisor') {
+        frame = A + ' ' + op + ' [] = ' + B; ans = f;
+        steps = [{ text: 'Compare the digits.', change: A + ' and ' + B, say: 'The digits are the same. They moved.' },
+          { text: 'Count the places the digits move.', change: pl + ' to the ' + dir, say: 'Each place is one ' + op + ' 10.' },
+          { text: 'Write the missing number.', change: A + ' ' + op + ' ' + f + ' = ' + B, say: v.p + (v.p > 1 ? ' places is ' : ' place is ') + op + ' ' + f + '.' }];
+      } else {
+        // [] op f = a: the start number is found by the inverse
+        frame = '[] ' + op + ' ' + f + ' = ' + A; ans = B;
+        steps = [{ text: 'Undo ' + op + ' ' + f + ' with ' + (mul ? '÷' : '×') + ' ' + f + '.', change: A + ' ' + (mul ? '÷' : '×') + ' ' + f, say: 'Work backward from the answer.' },
+          { text: 'Move the digits ' + pl + ' to the ' + (mul ? 'right.' : 'left.'), change: pl, say: 'The inverse moves the digits the other way.' },
+          { text: 'Write the start number.', change: B + ' ' + op + ' ' + f + ' = ' + A, say: 'The start number is ' + B + '.' }];
+      }
+      var wrong = v.form === 'factor' || v.form === 'divisor' ? (v.p === 1 ? '100' : K.fmt(Math.pow(10, v.p - 1))) + ' = counted the places wrong.' : K.fmtDec(shiftStr(v.a, mul ? v.p : -v.p)) + ' = moved the wrong way.';
+      return out({ prompt: v.form === 'factor' || v.form === 'divisor' ? 'Find the missing number.' : 'Find the start number.', frame: frame, steps: steps, mistake: wrong },
+        ansNum(ans), { form: v.form });
+    }
+  });
+
+  // ================================================================ 32. decimal sequences
+  reg('fractions_dec_sequence', {
+    label: 'Decimal sequences', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 3 },
+    tiers: function () {
+      return [{ dp: 1, s: [1, 1], sub: 0, cross: 0, n: 1, simple: 1 }, { dp: 1, s: [2, 5], sub: 0, cross: 1, n: 1, simple: 1 }, { dp: 1, s: [1, 9], sub: 1, n: 1 },
+        { dp: 1, s: [1, 9], sub: 2, n: 2, simple: 1 }, { dp: 1, s: [2, 6], sub: 0, n: 2, mid: 1 }, { dp: 2, s: [1, 9], sub: 2, n: 2 }];
+    },
+    pick: function (r, t) {
+      var D = Math.pow(10, t.dp);
+      for (var tries = 0; tries < 3000; tries++) {
+        var S = ri(r, t.s[0], t.s[1]), sub = t.sub === 2 ? r() < 0.5 : !!t.sub, len = t.mid ? 5 : 3 + t.n, U0 = ri(r, 1, (t.simple && t.n === 1 ? 10 : 20) * D), list = [];
+        for (var i = 0; i < len; i++) list.push(U0 + (sub ? -S : S) * i);
+        if (list.some(function (u) { return u <= 0 || u % D === 0 || (t.dp > 1 && u % 10 === 0); })) continue;
+        var fl = list.map(function (u) { return Math.floor(u / D); }), crosses = fl[0] !== fl[len - 1];
+        if (t.cross === 0 && crosses) continue;
+        if (t.cross === 1 && Math.floor(list[len - 2] / D) === Math.floor(list[len - 1] / D)) continue;
+        return { list: list, dp: t.dp, S: S, sub: sub, blanks: t.mid ? [1, 3] : t.n === 2 ? [len - 2, len - 1] : [len - 1] };
+      }
+      throw new Error('dec_sequence');
+    },
+    build: function (v) {
+      var D = Math.pow(10, v.dp), str = function (u) { return trim0(dstr(u, v.dp)); }, st = str(v.S), sign = v.sub ? '−' : '+';
+      var terms = v.list.map(function (u, i) { return v.blanks.indexOf(i) >= 0 ? '[]' : str(u); }), ans = v.blanks.map(function (i) { return str(v.list[i]); });
+      var steps = [{ text: 'Find the rule.', change: (v.sub ? 'subtract ' : 'add ') + st, say: 'What changes each time? We ' + (v.sub ? 'subtract ' : 'add ') + st + '.' }];
+      v.blanks.forEach(function (i, j) {
+        steps.push({ text: j === 0 ? (v.blanks[0] === 1 ? 'Use the rule on the first term.' : 'Use the rule on the last term.') : (v.blanks[0] === 1 ? 'Use the rule again after the gap.' : 'Use the rule again.'),
+          change: str(v.list[i - 1]) + ' ' + sign + ' ' + st + ' = ' + str(v.list[i]), say: str(v.list[i - 1]) + ' ' + (v.sub ? 'minus ' : 'plus ') + st + ' is ' + str(v.list[i]) + '.' });
+      });
+      var last = v.list[v.blanks[0] - 1], f = last % D + v.S, wrong;
+      if (!v.sub && f >= D) wrong = Math.floor(last / D) + '.' + f + ' = did not exchange to the next place.';
+      else wrong = str(v.sub ? last + v.S : last - v.S) + ' = used the rule the wrong way.';
+      return {
+        prompt: v.blanks[0] === 1 ? 'Find the missing terms.' : v.blanks.length === 2 ? 'Find the next 2 terms.' : 'Find the next term.', frame: terms.join(',  '),
+        ans: ans, join: ', ', steps: steps, mistake: wrong, meta: { format: 'number', join: ',', answerText: ans.join(', ') }
+      };
+    }
+  });
+
+  // ================================================================ 33. decompose a fraction (a sum)
+  reg('fractions_decompose', {
+    label: 'Decompose a fraction', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 2 },
+    tiers: function () { return [{ mix: 0, n: 2, pic: 1, simple: 1 }, { mix: 0, n: 2, pic: 0, simple: 1 }, { mix: 0, n: 3, pic: 0 }, { mix: 1, n: 2, pic: 0 }, { mix: 2, n: 2, pic: 0 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 1000; tries++) {
+        var d = ri(r, t.pic ? 4 : 5, t.pic ? 8 : 12);
+        if (t.mix) { var W = ri(r, t.mix === 2 ? 2 : 1, t.mix === 2 ? 5 : 3), n = ri(r, 1, d - 1); if (t.mix === 1 && d > 8) continue; return { d: d, W: W, n: n, mix: t.mix }; }
+        var N = ri(r, t.n + 1, d - 1), parts = [], left = N;
+        for (var i = 0; i < t.n - 1; i++) { var k = ri(r, 1, left - (t.n - 1 - i)); parts.push(k); left -= k; }
+        parts.push(left);
+        if (parts.some(function (k) { return k < 1; })) continue;
+        return { d: d, N: N, parts: parts, miss: t.pic ? 1 : ri(r, 0, t.n - 1), pic: t.pic, mix: 0 };
+      }
+      throw new Error('decompose');
+    },
+    build: function (v) {
+      var d = v.d, steps, frame, ans, mist, pic = '';
+      if (v.mix === 1) {
+        var M1 = M(v.W, v.n, d); ans = v.W * d; frame = M1 + ' = []/' + d + ' + ' + F(v.n, d);
+        steps = [{ text: '1 whole is ' + F(d, d) + '.', change: '1 = ' + F(d, d), say: d + ' ' + denWord(d) + ' make 1 whole.' },
+          { text: 'Change the wholes to ' + denWord(d) + '.', change: v.W + ' × ' + d + ' = ' + ans, say: v.W + ' wholes are ' + ans + ' ' + denWord(d) + '.' },
+          { text: 'Write the sum.', change: M1 + ' = ' + F(ans, d) + ' + ' + F(v.n, d), say: M1 + ' is ' + F(ans, d) + ' plus ' + F(v.n, d) + '.' }];
+        mist = v.W + ' = wrote the wholes, not the ' + denWord(d) + '.';
+      } else if (v.mix === 2) {
+        var M2 = M(v.W, v.n, d); ans = d + v.n; frame = M2 + ' = ' + (v.W - 1) + ' + []/' + d;
+        steps = [{ text: 'Keep ' + (v.W - 1) + ' wholes. Break 1 whole.', change: '1 = ' + F(d, d), say: 'One whole is ' + d + ' ' + denWord(d) + '.' },
+          { text: 'Add the ' + denWord(d) + '.', change: d + ' + ' + v.n + ' = ' + ans, say: d + ' ' + denWord(d) + ' and ' + v.n + ' more.' },
+          { text: 'Write the sum.', change: M2 + ' = ' + (v.W - 1) + ' + ' + F(ans, d), say: M2 + ' is ' + (v.W - 1) + ' plus ' + F(ans, d) + '.' }];
+        mist = v.n + ' = forgot to break a whole.';
+      } else {
+        ans = v.parts[v.miss];
+        var known = v.N - ans, terms = v.parts.map(function (k, i) { return i === v.miss ? '[]/' + d : F(k, d); });
+        frame = F(v.N, d) + ' = ' + terms.join(' + ');
+        steps = [{ text: 'The denominators stay the same.', change: 'all in ' + denWord(d), say: 'We add ' + denWord(d) + '. Only the numerators change.' },
+          { text: 'Find the missing numerator.', change: v.N + ' − ' + known + ' = ' + ans, say: v.N + ' ' + denWord(d) + ' take away ' + known + ' is ' + ans + '.' },
+          { text: 'Write the sum.', change: F(v.N, d) + ' = ' + v.parts.map(function (k) { return F(k, d); }).join(' + '), say: 'The parts add to ' + F(v.N, d) + '.' }];
+        mist = (v.N + known) + ' = added, not found the missing part.';
+        if (v.pic) { var fills = fillsK(d, v.parts[0]); for (var i = v.parts[0]; i < v.N; i++) fills[i] = ORNG; pic = svgWrap(488, 148, barG('bar0', 4, 4, 480, 140, d, fills), 'fraction bar'); }
+      }
+      return out({ prompt: v.pic ? 'Use the bar. Complete the sum.' : 'Complete the sum.', frame: frame, picture: pic, steps: steps, mistake: mist },
+        { ans: [String(ans)], format: 'number', leak: 'joined', text: F(ans, d) }, { mix: v.mix });
+    }
+  });
+
+  // ================================================================ 34. make 1 whole with fractions
+  function unitWords(k, d) { var w = denWord(d); return k === 1 ? { 2: 'half', 3: 'third', 4: 'quarter' }[d] || w.replace(/s$/, '') : w; }
+  reg('fractions_make_whole', {
+    label: 'Make 1 whole with fractions', grades: ['G2', 'G3', 'G4'], defaults: { G2: 1, G3: 2, G4: 3 },
+    tiers: function () {
+      return [{ kind: 'all', pic: 1, simple: 1 }, { kind: 'words', pic: 1, simple: 1 }, { kind: 'frac', pic: 1, n: 2, simple: 1 }, { kind: 'frac', pic: 0, n: 2 }, { kind: 'frac', pic: 0, n: 3 }, { kind: 'frac', pic: 0, n: 2, hund: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 1000; tries++) {
+        if (t.kind === 'all') return { kind: 'all', d: ri(r, 2, 8) };
+        if (t.kind === 'words') { var dw = ri(r, 2, 6); return { kind: 'words', d: dw, k: ri(r, 1, dw - 1) }; }
+        var d = t.hund ? 100 : ri(r, t.pic ? 3 : 5, t.pic ? 8 : 12), parts = [], left = d;
+        for (var i = 0; i < t.n - 1; i++) { var k = ri(r, 1, left - (t.n - 1 - i)); parts.push(k); left -= k; }
+        parts.push(left);
+        if (t.hund && (parts[0] % 10 === 0 && r() < 0.5)) continue;
+        return { kind: 'frac', d: d, parts: parts, miss: t.pic ? 1 : ri(r, 0, t.n - 1), pic: t.pic, front: !t.pic && r() < 0.5 };
+      }
+      throw new Error('make_whole');
+    },
+    build: function (v) {
+      var d = v.d;
+      if (v.kind === 'all') {
+        return out({
+          prompt: 'All the parts are shaded. Complete.', frame: '[] ' + denWord(d) + ' = one whole', picture: bars(d, d, 1, 480, 140),
+          steps: [{ text: 'Count the equal parts.', change: d + ' parts', say: 'The whole has ' + d + ' equal parts: ' + denWord(d) + '.' },
+            { text: 'All the parts make 1 whole.', change: d + ' ' + denWord(d) + ' = 1 whole', say: d + ' ' + denWord(d) + ' make 1 whole.' }],
+          mistake: (d - 1) + ' = counted the lines, not the parts.'
+        }, ansNum(d), { kind: 'all' });
+      }
+      if (v.kind === 'words') {
+        var a = d - v.k;
+        return out({
+          prompt: 'Complete to make one whole.', frame: v.k + ' ' + unitWords(v.k, d) + ' + [] more = one whole', picture: bars(d, v.k, 1, 480, 140),
+          steps: [{ text: '1 whole has ' + d + ' ' + denWord(d) + '.', change: d + ' ' + denWord(d), say: 'Count all the parts.' },
+            { text: 'Count the parts that are not shaded.', change: d + ' − ' + v.k + ' = ' + a, say: a + ' more ' + unitWords(a, d) + ' make 1 whole.' }],
+          mistake: d + ' = wrote all the parts.'
+        }, ansNum(a), { kind: 'words' });
+      }
+      var ans = v.parts[v.miss], known = d - ans, terms = v.parts.map(function (k, i) { return i === v.miss ? '[]/' + d : F(k, d); }).join(' + ');
+      var full = v.parts.map(function (k) { return F(k, d); }).join(' + '), pic = '';
+      if (v.pic) pic = bars(d, v.parts[0], 1, 480, 140);
+      var wrong;
+      if (d === 100) { var t = Math.floor(known / 10), o = known % 10, m = String(10 - t) + (o ? String(10 - o) : '0'); wrong = +m !== ans ? +m + ' = made 10 in every place.' : known + ' = copied the part.'; }
+      else wrong = (d + known) + ' = added the numbers, not found the missing part.';
+      return out({
+        prompt: v.pic ? 'Use the bar. Complete to make 1.' : 'Complete to make 1.', frame: v.front ? '1 = ' + terms : terms + ' = 1', picture: pic,
+        steps: [{ text: '1 whole is ' + F(d, d) + '.', change: '1 = ' + F(d, d), say: d + ' ' + denWord(d) + ' make 1 whole.' },
+          { text: 'Find the missing part.', change: d + ' − ' + known + ' = ' + ans, say: 'We need ' + ans + ' more ' + denWord(d) + '.' },
+          { text: 'Write the fraction.', change: full + ' = 1', say: full + ' make 1 whole.' }],
+        mistake: wrong
+      }, { ans: [String(ans)], format: 'number', leak: 'joined', text: F(ans, d) }, { kind: 'frac' });
+    }
+  });
+
+  // ================================================================ 35. decimal part-whole models (partition flexibly)
+  function pwModel(whole, parts) {
+    // the whole in a circle on top, the parts in circles under it, joined by lines; '?' marks the missing number
+    var n = parts.length, W = n === 2 ? 380 : 480, r = 62, top = 4 + r, by = 2 * r + 110, s = '';
+    var xs = parts.map(function (p, i) { return n === 2 ? (i ? W - r - 10 : r + 10) : r + 6 + i * (W - 2 * r - 12) / 2; });
+    xs.forEach(function (x) { s += '<line x1="' + W / 2 + '" y1="' + (top + r) + '" x2="' + f2(x) + '" y2="' + (by - r) + '" stroke="' + INK + '" stroke-width="3"/>'; });
+    function circ(name, cx, cy, val) {
+      return '<g data-part="' + name + '"><circle cx="' + f2(cx) + '" cy="' + cy + '" r="' + r + '" fill="' + (val === '?' ? '#fff' : '#eef6fc') + '" stroke="' + INK + '" stroke-width="3"/>' +
+        (val === '?' ? txt(cx, cy + 14, '?', 42) : decTxt(cx, cy + 13, val, String(val).length > 4 ? 30 : 36)) + '</g>';
+    }
+    s += circ('whole', W / 2, top, whole);
+    xs.forEach(function (x, i) { s += circ('part' + i, x, by, parts[i]); });
+    return '<g data-part="pw">' + s + '</g>';
+  }
+  reg('fractions_dec_partwhole', {
+    label: 'Decimal part-whole models', grades: ['G3', 'G4'], defaults: { G3: 2, G4: 3 },
+    tiers: function () { return [{ n: 2, flex: 0, pic: 'grid', simple: 1 }, { n: 2, flex: 1, pic: 'grid', simple: 1 }, { n: 2, flex: 1, pic: 'pw', simple: 1 }, { n: 2, flex: 1, pic: '' }, { n: 3, flex: 1, pic: '' }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 1000; tries++) {
+        var w = t.n === 3 ? ri(r, 1, 9) : 0, a = ri(r, t.flex ? 2 : 1, 9), b = ri(r, 1, 9), parts;
+        if (!t.flex) parts = [a * 10, b];
+        else { var t1 = ri(r, t.n === 3 ? 0 : 1, a - 1); parts = t.n === 3 ? [w * 100 + t1 * 10, (a - t1) * 10, b] : [t1 * 10, (a - t1) * 10 + b]; }
+        var miss = t.pic === 'grid' ? 1 : ri(r, 0, t.n - 1);
+        return { U: w * 100 + a * 10 + b, parts: parts, miss: miss, pic: t.pic, front: !t.pic && r() < 0.5 };
+      }
+      throw new Error('dec_partwhole');
+    },
+    build: function (v) {
+      var str = function (u) { return trim0(dstr(u, 2)); }, W = str(v.U), ansU = v.parts[v.miss], ans = str(ansU), known = v.U - ansU;
+      var shown = v.parts.map(function (u, i) { return i === v.miss ? '[]' : str(u); }), sum = shown.join(' + ');
+      var pic = '';
+      if (v.pic) {
+        var pw = pwModel(W, v.parts.map(function (u, i) { return i === v.miss ? '?' : str(u); }));
+        if (v.pic === 'grid') {
+          var g = '<g data-part="grid0">';
+          for (var j = 0; j < 10; j++) for (var i = 0; i < 10; i++) { var idx = j * 10 + i; g += '<rect x="' + f2(76 + j * 22.8) + '" y="' + f2(314 + i * 22.8) + '" width="22.8" height="22.8" fill="' + (idx < v.parts[0] ? BLUE : idx < v.U ? ORNG : '#fff') + '" stroke="' + INK + '" stroke-width="1"/>'; }
+          g += '<rect x="76" y="314" width="228" height="228" fill="none" stroke="' + INK + '" stroke-width="2.5"/></g>';
+          pic = svgWrap(380, 546, pw + g, 'part-whole model and hundred square');
+        } else pic = svgWrap(v.parts.length === 2 ? 380 : 480, 300, pw, 'part-whole model');
+      }
+      var wrong;
+      if (/\.[1-9]\d$/.test(ans)) wrong = trim0(ans.slice(0, -1)) + ' = forgot the hundredths.';
+      else if (/^0\.0\d$/.test(ans)) wrong = '0.' + ans.slice(-1) + ' = the wrong place.';
+      else if (/^0\.\d$/.test(ans)) wrong = '0.0' + ans.slice(-1) + ' = the wrong place.';
+      else wrong = str(v.U + known) + ' = added, not subtracted.';
+      return out({
+        prompt: v.pic ? 'Complete the part-whole model.' : 'Find the missing number.', frame: v.front ? sum + ' = ' + W : W + ' = ' + sum, picture: pic,
+        steps: [{ text: 'Think in hundredths.', change: W + ' = ' + v.U + ' hundredths', say: 'The whole is ' + W + '. The parts add up to the whole.' },
+          { text: 'Take away the known part' + (v.parts.length > 2 ? 's.' : '.'), change: v.U + ' − ' + known + ' = ' + ansU + ' hundredths', say: 'Whole take away the part gives the other part.' },
+          { text: 'Write the missing part.', change: W + ' = ' + v.parts.map(str).join(' + '), say: 'The missing part is ' + ans + '.' }],
+        mistake: wrong
+      }, ansNum(ans), { n: v.parts.length });
+    }
+  });
+
+  // ================================================================ 36. fractions as division (G5)
+  function piesEach(d, n, r) {
+    var s = '', gap = 26, cols = n <= 2 ? n : 2, rows = Math.ceil(n / cols);
+    for (var i = 0; i < n; i++) s += pieG('pie' + i, 4 + r + (i % cols) * (2 * r + gap), 4 + r + Math.floor(i / cols) * (2 * r + gap), r, d, 1);
+    return svgWrap(8 + cols * 2 * r + (cols - 1) * gap, 8 + rows * 2 * r + (rows - 1) * gap, s, 'fraction circles');
+  }
+  reg('fractions_as_division', {
+    label: 'Fractions as division', grades: ['G5'], defaults: { G5: 2 },
+    tiers: function () { return [{ form: 'share', pic: 1, simple: 1 }, { form: 'share', pic: 0, simple: 1 }, { form: 'todiv', simple: 1 }, { form: 'big' }, { form: 'dec' }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 1000; tries++) {
+        var a, b;
+        if (t.form === 'dec') { b = pick(r, [2, 4, 5, 8, 20, 25]); a = ri(r, 1, b - 1); }
+        else if (t.form === 'big') { b = ri(r, 2, 9); a = ri(r, b + 1, 6 * b); if (a % b === 0) continue; }
+        else { b = ri(r, 3, t.pic ? 6 : 12); a = ri(r, t.pic ? 2 : 1, Math.min(b - 1, t.pic ? 4 : 11)); }
+        if (gcd(a, b) !== 1) continue;
+        return { form: t.form, a: a, b: b, pic: t.pic, ctx: ri(r, 1, 1e9) };
+      }
+      throw new Error('as_division');
+    },
+    build: function (v, P) {
+      var a = v.a, b = v.b, x = a + ' ÷ ' + b;
+      if (v.form === 'todiv') {
+        return out({
+          prompt: 'Write ' + F(a, b) + ' as a division.', frame: F(a, b) + ' = [] ÷ []',
+          steps: [{ text: 'The fraction bar means divide.', change: 'bar means ÷', say: 'A fraction is a division.' },
+            { text: 'Numerator ÷ denominator.', change: F(a, b) + ' = ' + x, say: F(a, b) + ' is ' + a + ' divided by ' + b + '.' }],
+          mistake: b + ' ÷ ' + a + ' = the numbers swapped.'
+        }, { ans: [String(a), String(b)], format: 'number', leak: 'joined', text: x }, { form: 'todiv', join: '÷' });
+      }
+      if (v.form === 'big') {
+        var w = Math.floor(a / b), rr = a % b, mx = M(w, rr, b);
+        return out({
+          prompt: 'Find ' + x + '. Write the answer as a mixed number.', frame: x + ' = []',
+          steps: [{ text: 'Divide.', change: x + ' = ' + w + ' r ' + rr, say: b + ' goes into ' + a + ' ' + w + ' times. ' + rr + ' is left.' },
+            { text: 'Share the remainder too.', change: rr + ' ÷ ' + b + ' = ' + F(rr, b), say: 'The ' + rr + ' left over is shared into ' + b + ' parts.' },
+            { text: 'Write the mixed number.', change: x + ' = ' + mx, say: x + ' is ' + mx + '.' }],
+          mistake: w + ' = left out the remainder.'
+        }, ansMixed(w, rr, b), { form: 'big' });
+      }
+      if (v.form === 'dec') {
+        var dp = b === 2 || b === 5 ? 1 : b === 8 ? 3 : 2, dec = trim0(dstr(a * Math.pow(10, dp) / b, dp));
+        return out({
+          prompt: 'Use short division. Find the decimal.', frame: F(a, b) + ' = ' + x + ' = []',
+          steps: [{ text: 'Write it as a division.', change: F(a, b) + ' = ' + x, say: 'Numerator divided by denominator.' },
+            { text: 'Exchange the ones for tenths. Keep dividing.', change: a + '.000 ÷ ' + b, say: b + ' does not go into ' + a + '. Write 0 and a decimal point.' },
+            { text: 'Write the decimal.', change: F(a, b) + ' = ' + dec, say: F(a, b) + ' is ' + dec + '.' }],
+          mistake: '0.' + a + b + ' = wrote the numbers after the point.'
+        }, ansNum(dec), { form: 'dec' });
+      }
+      var r0 = mulberry(v.ctx || 1);
+      return out({
+        prompt: 'Find ' + x + '. Write a fraction.', frame: x + ' = []', picture: v.pic ? piesEach(b, a, a > 2 ? 78 : 90) : '',
+        story: story(P, r0, '{name} shares ' + a + (a === 1 ? ' pizza' : ' pizzas') + ' between ' + b + ' children.'),
+        steps: [{ text: 'Cut each whole into ' + b + ' equal parts.', change: denWord(b), say: 'There are ' + b + ' people, so cut each whole into ' + denWord(b) + '.' },
+          { text: 'Each person gets 1 part of each whole.', change: a + ' × ' + F(1, b), say: 'One part from each of the ' + a + ' wholes.' },
+          { text: 'Write the fraction.', change: x + ' = ' + F(a, b), say: x + ' is ' + F(a, b) + '.' }],
+        mistake: F(b, a) + ' = divided the wrong way.'
+      }, ansFrac(a, b), { form: 'share' });
+    }
+  });
+
+  // ================================================================ 37. divide by a decimal (G5)
+  function groupBars(w, k) {
+    // w wholes of 10 tenths; the tenths are colored in groups of k (blue, orange, blue ...)
+    var s = '', bh = w === 1 ? 120 : 90;
+    for (var b = 0; b < w; b++) {
+      var fills = []; for (var i = 0; i < 10; i++) fills.push(Math.floor((b * 10 + i) / k) % 2 ? ORNG : BLUE);
+      s += barG('bar' + b, 4, 4 + b * (bh + 16), 520, bh, 10, fills);
+    }
+    return svgWrap(528, w * (bh + 16) - 8, s, 'tenths bars in groups');
+  }
+  reg('fractions_dec_div_dec', {
+    label: 'Divide by a decimal', grades: ['G5'], defaults: { G5: 2 },
+    tiers: function () { return [{ kind: 0, pic: 1, simple: 1 }, { kind: 0, pic: 0, simple: 1 }, { kind: 1, pic: 0 }, { kind: 2, pic: 0 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 2000; tries++) {
+        var k = ri(r, 2, 9), A, dp = t.kind === 2 ? 2 : 1, q;
+        if (t.kind === 0) { var w = ri(r, 1, t.pic ? 2 : 9); A = 10 * w; if (A % k) continue; q = A / k; if (t.pic && q > 10) continue; }
+        else { q = ri(r, 2, 12); A = q * k; if (A % 10 === 0 || A < 11 || A > 99) continue; }
+        return { A: A, k: k, dp: dp, pic: t.pic, kind: t.kind };
+      }
+      throw new Error('dec_div_dec');
+    },
+    build: function (v) {
+      var a = trim0(dstr(v.A, v.dp)), b = dstr(v.k, v.dp), q = v.A / v.k, unit = v.dp === 1 ? 'tenths' : 'hundredths', x = a + ' ÷ ' + b;
+      return out({
+        prompt: v.kind === 0 ? 'How many ' + b + 's are in ' + a + '?' : 'Find ' + x + '.', frame: x + ' = []', picture: v.pic ? groupBars(v.A / 10, v.k) : '',
+        steps: [{ text: 'Think in ' + unit + '.', change: a + ' = ' + v.A + ' ' + unit + ', ' + b + ' = ' + v.k + ' ' + unit, say: 'Make both numbers ' + unit + '. Then they are whole numbers.' },
+          { text: 'Divide the ' + unit + '.', change: v.A + ' ÷ ' + v.k + ' = ' + q, say: 'How many groups of ' + v.k + ' in ' + v.A + '?' },
+          { text: 'Write the answer.', change: x + ' = ' + q, say: 'There are ' + q + ' lots of ' + b + ' in ' + a + '.' }],
+        mistake: trim0(dstr(q, v.dp)) + ' = divided by ' + v.k + ', not by ' + b + '.'
+      }, ansNum(String(q)), { kind: v.kind });
+    }
+  });
+
   // ------------------------------------------------------------ the lesson's own problems for the demo
   var demo = function (type, list) { DEFS[type].demo = list; };
   demo('fractions_shaded', [{ label: 'G3, write the fraction shaded', params: { grade: 'G3', tier: 7 }, values: { d: 6, k: 5, shape: 'bar' }, src: 'G3 Understand the numerators of non-unit fractions · We Do (like)' }]);
@@ -1174,6 +1618,29 @@
   demo('fractions_dec_compare', [{ label: 'G3, 3.42 and 3.27', params: { grade: 'G3', tier: 1 }, values: { x: '3.42', y: '3.27' }, src: 'G3 Compare decimals · I Do 2 (exact)' }]);
   demo('fractions_dec_addsub', [{ label: 'G4, 0.85 + 0.26', params: { grade: 'G4', op: '+', tier: 3 }, values: { x: '0.85', y: '0.26', op: '+' }, src: 'G4 Add decimals with the same number of decimal places · I Do 2 (exact)' }]);
   demo('fractions_dec_shift', [{ label: 'G3, 32 ÷ 100', params: { grade: 'G3', op: '÷', power: 2, tier: 1 }, values: { a: '32', ans: '0.32' }, src: 'G3 Divide a 1 or 2-digit number by 100 · I Do 2 (exact)' }]);
+  demo('fractions_dec_digit', [{ label: 'G3, the 3 in 6.31', params: { grade: 'G3', tier: 1 }, values: { num: '6.31', d: 3, pl: -1, pic: 1 }, src: 'G3 Partition decimals · You Do 3 (exact)' },
+    { label: 'G4, the 7 in 3.07', params: { grade: 'G4', tier: 2 }, values: { num: '3.07', d: 7, pl: -2, pic: 0 }, src: 'G4 Decimals up to 2 decimal places · Exit ticket 2 (exact)' },
+    { label: 'G5, the two 4s in 0.44', params: { grade: 'G5', ask: 'times', tier: 1 }, values: { num: '0.44', d: 4, p1: -1, p2: -2, pic: 0 }, src: 'G5 Compare digit values · I Do 2 (exact)' }]);
+  demo('fractions_dec_units', [{ label: 'G3, 6.7 in tenths', params: { grade: 'G3', tier: 2 }, values: { U: 67, dp: 1, u: 1, pic: 0, words: false }, src: 'G3 Round to the nearest whole number · Warm-up 3 (exact)' },
+    { label: 'G3, 7 tenths as hundredths', params: { grade: 'G3', tier: 3 }, values: { U: 7, dp: 1, u: 2, pic: 0, words: true }, src: 'G3 Hundredths on a place value chart · We Do 4 (exact)' },
+    { label: 'G4, 0.7 in hundredths', params: { grade: 'G4', tier: 3 }, values: { U: 7, dp: 1, u: 2, pic: 0, words: false }, src: 'G4 Decimal sequences · Warm-up 3 (exact)' }]);
+  demo('fractions_dec_missing', [{ label: 'G4, 6.2 × ? = 620', params: { grade: 'G4', tier: 1 }, values: { form: 'factor', p: 2, a: '6.2', b: '620' }, src: 'G4 Multiply and divide decimals: missing values · I Do 1 (exact)' },
+    { label: 'G4, ? ÷ 100 = 0.594', params: { grade: 'G4', tier: 4 }, values: { form: 'startdiv', p: 2, a: '0.594', b: '59.4' }, src: 'G4 Multiply and divide decimals: missing values · We Do 3 (exact)' }]);
+  demo('fractions_dec_sequence', [{ label: 'G4, 2.7, 2.9, 3.1', params: { grade: 'G4', tier: 1 }, values: { list: [27, 29, 31, 33], dp: 1, S: 2, sub: false, blanks: [3] }, src: 'G4 Decimal sequences · I Do 1 (exact numbers)' },
+    { label: 'G4, 7.9, 7.6, 7.3', params: { grade: 'G4', tier: 3 }, values: { list: [79, 76, 73, 70, 67], dp: 1, S: 3, sub: true, blanks: [3, 4] }, src: 'G4 Decimal sequences · You Do (exact)' }]);
+  demo('fractions_decompose', [{ label: 'G4, 5/6 as a sum', params: { grade: 'G4', tier: 0 }, values: { d: 6, N: 5, parts: [2, 3], miss: 1, pic: 1, mix: 0 }, src: 'G4 Decompose a fraction · I Do 2 (like)' },
+    { label: 'G4, 2 1/8 in wholes and eighths', params: { grade: 'G4', tier: 3 }, values: { d: 8, W: 2, n: 1, mix: 1 }, src: 'G4 Decompose a fraction · I Do 3 (like)' }]);
+  demo('fractions_make_whole', [{ label: 'G2, 3 quarters and ? more', params: { grade: 'G2', tier: 1 }, values: { kind: 'words', d: 4, k: 3 }, src: 'G2 Understand the whole · You Do 4 (like)' },
+    { label: 'G3, 2/7 + ? = 1', params: { grade: 'G3', tier: 3 }, values: { kind: 'frac', d: 7, parts: [2, 5], miss: 1, pic: 0, front: false }, src: 'G3 Understand the whole · You Do 5 (exact)' },
+    { label: 'G3, 40/100 + ? = 1', params: { grade: 'G3', tier: 5 }, values: { kind: 'frac', d: 100, parts: [40, 60], miss: 1, pic: 0, front: false }, src: 'G3 Make a whole with hundredths · You Do 3 (exact)' }]);
+  demo('fractions_dec_partwhole', [{ label: 'G3, 0.65 = 0.6 + ?', params: { grade: 'G3', tier: 2 }, values: { U: 65, parts: [60, 5], miss: 1, pic: 'pw', front: false }, src: 'G3 Partition decimals · We Do (exact)' },
+    { label: 'G3, 0.91 = 0.7 + ?', params: { grade: 'G3', tier: 3 }, values: { U: 91, parts: [70, 21], miss: 1, pic: '', front: false }, src: 'G3 Flexibly partition decimals · Exit ticket (exact)' },
+    { label: 'G3, 1.53 = 1.1 + ? + 0.03', params: { grade: 'G3', tier: 4 }, values: { U: 153, parts: [110, 40, 3], miss: 1, pic: '', front: false }, src: 'G3 Flexibly partition decimals · You Do (exact)' }]);
+  demo('fractions_as_division', [{ label: 'G5, 3 pizzas between 4', params: { grade: 'G5', tier: 0 }, values: { form: 'share', a: 3, b: 4, pic: 1, ctx: 1 }, src: 'G5 Fractions as division · I Do 1 (exact)' },
+    { label: 'G5, 1/8 as a division', params: { grade: 'G5', tier: 2 }, values: { form: 'todiv', a: 1, b: 8 }, src: 'G5 Fractions as division · Exit ticket 1 (first part)' },
+    { label: 'G5, 3/8 by short division', params: { grade: 'G5', tier: 4 }, values: { form: 'dec', a: 3, b: 8 }, src: 'G5 Fractions as division · You Do 4 (exact)' }]);
+  demo('fractions_dec_div_dec', [{ label: 'G5, how many 0.2s in 1', params: { grade: 'G5', tier: 0 }, values: { A: 10, k: 2, dp: 1, pic: 1, kind: 0 }, src: 'G5 Divide by a decimal · I Do 1 (exact)' },
+    { label: 'G5, 1.2 ÷ 0.3', params: { grade: 'G5', tier: 2 }, values: { A: 12, k: 3, dp: 1, pic: 0, kind: 1 }, src: 'G5 Divide by a decimal · I Do 2 (exact)' }]);
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };

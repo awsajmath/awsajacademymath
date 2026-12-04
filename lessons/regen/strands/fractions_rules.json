@@ -1,7 +1,57 @@
 {
  "strand": "fractions-decimals-percentages",
- "not_yet": "True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|area|What is the same|different|Split each|two ways|2 ways|in two|Decompose|Find 2 ways|Use each card|Complete the table|family|wall|part-whole|Estimate|pattern|rule|another way|in \\d+ ways|Then check",
+ "not_yet": "True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|(?<!shaded )area|What is the same|different|Split each|two ways|(?<!\\d in )2 ways|in two|Decompose(?! \\d+ \\d+/\\d+ into)|Find 2 ways|Use each card|Complete the table|family|wall|Estimate|pattern|another way|(?<!\\d )in \\d+ ways|Then check",
  "rules": [
+  {
+   "type": "fractions_dec_digit",
+   "grades": "G3 G4 G5",
+   "pattern": "value of (the|each) \\d|is the \\d worth|the \\d is worth|Compare the (two \\d+s|\\d in the \\w+ place|2 in the)|value of each \\d"
+  },
+  {
+   "type": "fractions_dec_missing",
+   "grades": "G3 G4 G5",
+   "pattern": "\\d [×÷] = \\d(?![\\d.,]*/)|\\| ÷ (10|100|1,000) = |= ÷ (10|100|1,000)\\b|Find the start number|start number"
+  },
+  {
+   "type": "fractions_dec_div_dec",
+   "grades": "G5",
+   "pattern": "How many \\d*\\.\\d+s are in|\\d ÷ 0\\.\\d|Make the divisor a whole number"
+  },
+  {
+   "type": "fractions_as_division",
+   "grades": "G5",
+   "pattern": "as a division|Use short division\\. Find the decimal|Find \\d+ ÷ \\d+\\. Exchange|\\d \\d = ÷|Share \\d+ pizzas between"
+  },
+  {
+   "type": "fractions_dec_units",
+   "grades": "G3 G4 G5",
+   "pattern": "(^|\\| )[\\d.]+ = (tenths|hundredths|thousandths)\\b|(^|\\| )(Complete\\. )?\\d+ (ones?|tenths?|hundredths?|thousandths?) = (one|tenths?|hundredths?|whole)\\b|1 whole = (tenths|hundredths)|How many (tenths|hundredths|thousandths) (are in|make|in) |How many (ones|tenths) do \\d+ (tenths|hundredths) make|Write [\\d.]+ in (tenths|hundredths)|Write \\d+ tenths (and \\d+ hundredths )?as hundredths|number of (tenths|hundredths) in|[\\d.]+ is how many (tenths|hundredths)"
+  },
+  {
+   "type": "fractions_dec_partwhole",
+   "grades": "G3 G4",
+   "pattern": "Write the two parts|Partition \\d*\\.\\d+ in 2 ways|^Complete (the|each) part-whole model\\. \\|\\s*$"
+  },
+  {
+   "type": "fractions_dec_partwhole",
+   "grades": "G3",
+   "pattern": "^Find the missing numbers?\\. \\|\\s*$"
+  },
+  {
+   "type": "fractions_dec_sequence",
+   "grades": "G3 G4",
+   "pattern": "Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track"
+  },
+  {
+   "type": "fractions_decompose",
+   "grades": "G4",
+   "pattern": "as a sum|Complete the sum|Decompose \\d+ \\d+/\\d+ into|Use the hops\\. Find the missing part"
+  },
+  {
+   "type": "fractions_make_whole",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?!How many equal parts).*(\\d+/\\d+ \\+ ?= ?1\\b|\\+ ?/ ?\\d+ ?= ?1\\b|= 1 whole|and \\w+ make 1 whole|makes 1 whole|\\b1 = \\d+/\\d+ \\+)"
+  },
   {
    "type": "fractions_dec_shift",
    "pattern": "\\d ?(×|÷) ?(10|100|1,000)\\b(?!\\d)|10[¹²³]",
@@ -39,7 +89,7 @@
   },
   {
    "type": "fractions_dec_partition",
-   "pattern": "Partition \\d+\\.\\d|Write the number\\. Use a zero",
+   "pattern": "Partition \\d+\\.\\d|Write the number\\. Use a zero|Write [\\d.]+ in expanded form\\.",
    "grades": "G3 G4 G5"
   },
   {
@@ -114,7 +164,7 @@
   },
   {
    "type": "fractions_equiv",
-   "pattern": "equivalent fraction|Complete the equivalent|missing (numerators?|denominators?)|Multiply the numerator and the denominator",
+   "pattern": "equivalent fraction|Complete the equivalent|missing (numerators?|denominators?)|Multiply the numerator and the denominator|equivalent to \\d+/\\d+|Complete \\d+/\\d+ = \\?/\\d+|Find the fraction equal to",
    "grades": "G3 G4 G5"
   },
   {
