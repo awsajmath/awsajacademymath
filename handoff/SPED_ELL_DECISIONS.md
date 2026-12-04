@@ -239,3 +239,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Mixed skills in Quick facts (Tim, 4 Dec)
 - The Quick facts row and homework Facts mix this week's fluency facts with rotating mental number skills (+10, +100, bonds, rounding, x10 and so on), like Mr Barton's Plenty in 20. Design: handoff/warmups-all/MIXED_SKILLS.md.
+
+## Fluency is interleaved, not blocked (Tim, 4 Dec)
+- Keep the content and times-table plan, but do NOT do addition and subtraction first in any grade. From week 1, every Quick facts row and homework Facts section mixes operations (add and subtract facts, the grade's times tables, rotating mental skills), with new facts in small sets and older ones spaced back (interleaving and spaced retrieval). G4 and G5 still assume nothing and grow every operation in parallel to the full 12 x 12 (G5 also every division fact).
