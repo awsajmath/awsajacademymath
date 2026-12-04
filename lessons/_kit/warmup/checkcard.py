@@ -1,0 +1,172 @@
+"""The lesson's own Check becomes the warm-up's "today's prerequisite" card (Tim, decision 4) and the homework's
+prerequisite question. The Check questions are lesson HTML in the same vocabulary as the paper player's `work`
+(PAPER_ITEM_FORMAT.md): <div class="vis"><svg>, <p class="big"> / <p class="frame"> lines with <span class="box">,
+<p class="choices"><span class="ch">, <span class="pick">, <div class="wline">. So the card is: the prompt words, then the
+Check's work as it is, with the answer read from the Check's own answer `a`.
+
+check_item(slug, i) -> item (answer type 'work') or None when the Check question can't be keyed cleanly.
+"""
+import html as H
+import re
+
+from . import catalog as C
+
+NUM = r'-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d+(?:\.\d+)?'
+TOKEN = re.compile(rf'^(?:\$?(?:{NUM})(?:\s?(?:cm|m|mm|km|g|kg|ml|l|L|°C|¢|p))?|\d+/\d+|\d+ \d+/\d+|\d{{1,2}}:\d\d|[<>=])(?=$|[\s.;,(])')
+
+
+def plain(s):
+    s = re.sub(r'<svg\b.*?</svg>', ' ', str(s or ''), flags=re.S)
+    s = re.sub(r'<span class="fn">(.*?)</span>\s*<span class="fd">(.*?)</span>', r'\1/\2', s)
+    s = re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', s)
+    s = re.sub(r'</?[A-Za-z][^>]*>', ' ', s)
+    return re.sub(r'\s+', ' ', H.unescape(s)).strip()
+
+
+def norm(s):
+    s = plain(s).lower().replace('−', '-').replace('’', "'")
+    return re.sub(r'[\s.]+$', '', s).strip()
+
+
+def _split(q):
+    """(prompt words, the rest as the work HTML)."""
+    m = re.search(r'<(div|p|span|svg|br)\b', q)
+    head, rest = (q[:m.start()], q[m.start():]) if m else (q, '')
+    prompt = plain(head)
+    if not prompt and rest:                               # the words are inside the first line
+        m2 = re.match(r'\s*<p[^>]*>(.*?)</p>', rest, re.S)
+        if m2 and '<span class="box' not in m2.group(1) and '<svg' not in m2.group(1):
+            prompt, rest = plain(m2.group(1)), rest[m2.end():]
+    return prompt, rest
+
+
+def _answer_token(a):
+    a = plain(a)
+    m = TOKEN.match(a)
+    return m.group(0).strip() if m else None
+
+
+def _wrap_top_svgs(h):
+    """Put every TOP-LEVEL drawing that is not inside a picture box or a line into <div class="vis"> (nested svgs kept)."""
+    out, i, depth_div = '', 0, 0
+    while True:
+        j = h.find('<svg', i)
+        if j < 0: return out + h[i:]
+        k, depth = j, 0                                     # the matching </svg>, counting nested svgs
+        for m in re.finditer(r'<svg\b|</svg>', h[j:]):
+            depth += 1 if m.group(0) == '<svg' else -1
+            if depth == 0: k = j + m.end(); break
+        before = h[:j]
+        inside = before.count('<div class="vis">') > before.count('</div>') or before.rfind('<p') > before.rfind('</p>')
+        out += h[i:j] + (h[j:k] if inside else f'<div class="vis">{h[j:k]}</div>')
+        i = k
+
+
+def check_item(slug, i):
+    ck = C.lesson_checks(slug)
+    if i >= len(ck): return None
+    q, a, slide = ck[i]['q'], ck[i]['a'], ck[i]['slide']
+    prompt, work = _split(q)
+    nb = len(re.findall(r'<span class="box', q))
+    if not prompt and nb: prompt = 'Fill in the box.' if nb == 1 else 'Fill in the boxes.'
+    if not prompt: return None
+    work = re.sub(r'<span style="display:inline-block;border:[^"]*">', '<span class="pick">', work)
+    # a drawing that is not inside a picture box gets one (so it is sized like every other picture)
+    work = _wrap_top_svgs(work)
+    a_plain = plain(a)
+    nbox = len(re.findall(r'<span class="box', work))
+    chs = [plain(x) for x in re.findall(r'<span class="ch">(.*?)</span>', work, re.S)]
+    picks = [plain(x) for x in re.findall(r'<span class="pick">(.*?)</span>', work, re.S)]
+    tok = _answer_token(a)
+    box_answers, pick_answers, kind, answer = [], [], 'text', a_plain
+    if chs:
+        hit = [j for j, c in enumerate(chs) if norm(c) == norm(a_plain) or (tok and norm(c) == norm(tok))
+               or norm(a_plain).startswith(norm(c) + ' ') or norm(a_plain).startswith(norm(c) + ' (')]
+        if len(hit) != 1: return None
+        kind, answer = 'circle', chs[hit[0]]
+    elif picks:
+        hit = [j for j, c in enumerate(picks) if norm(c) and (norm(c) in norm(a_plain))]
+        if not hit: return None
+        pick_answers = hit; kind = 'text'
+    if not nbox and not chs and not picks and tok and re.fullmatch(NUM, tok) and '<svg' not in work:
+        # a bare sum ("12 ÷ 3 =") with no box in the lesson's own HTML: give it the answer box
+        work += '<p class="big"><span class="box"></span></p>'; nbox = 1
+    if nbox == 1:
+        if not tok: return None
+        box_answers = [tok]
+        if re.fullmatch(NUM, tok): kind = 'number'
+        answer = tok
+    elif nbox > 1:
+        frame = plain(work)
+        if frame.count('___') == nbox:
+            pat = r'\s*'.join(re.escape(x) for x in frame.split()).replace(re.escape('___'), r'(.+?)')
+            m = re.search(pat + r'(?=$|[.;,(]|\s)', a_plain)
+            if m: box_answers = [x.strip() for x in m.groups()]
+        if len(box_answers) != nbox:
+            parts = [x.strip() for x in re.split(r',\s|\band\b', a_plain.split('(')[0]) if x.strip()]
+            if len(parts) == nbox and all(TOKEN.match(x) for x in parts): box_answers = parts
+        if len(box_answers) != nbox: return None
+    if not chs and not picks and not nbox and '<svg' not in work and not tok: return None
+
+    def box(m, k=iter(range(nbox))):
+        j = next(k)
+        x = box_answers[j] if j < len(box_answers) else ''
+        n = len(re.sub(r'[,.]', '', x)) if re.fullmatch(NUM, x or '-') else 0
+        return f'<span class="box" data-n="{n}"></span>'
+    work = re.sub(r'<span class="box[^"]*"[^>]*></span>', box, work)
+    work = re.sub(r'\s(?:data-aw|data-an)="[^"]*"', '', work)
+    r = C.row(slug)
+    it = dict(skill='check', grade=r['grade'], level='', prompt=prompt, read_aloud=plain(slide) or prompt, picture='', focus=False,
+              answer=dict(type='work', work=work, value=answer, full=a_plain, kind=kind, choices=chs,
+                          box_answers=box_answers, pick_answers=pick_answers),
+              mistakes='', teacher=dict(say=plain(slide) or prompt, stuck=''), calc=dict(check=i, a=a_plain), bank='check')
+    return it
+
+
+def first_usable(slug, start=0):
+    ck = C.lesson_checks(slug)
+    for k in range(len(ck)):
+        j = (start + k) % len(ck)
+        it = check_item(slug, j)
+        if it: return it
+    return None
+
+
+if __name__ == '__main__':
+    import collections
+    c = collections.Counter()
+    for s in C.rows():
+        ck = C.lesson_checks(s)
+        ok = [check_item(s, i) for i in range(len(ck))]
+        c['lessons'] += 1; c['checks'] += len(ck); c['usable'] += sum(1 for x in ok if x)
+        c['lessons with one'] += any(ok)
+        for x in ok:
+            if x: c['kind ' + x['answer']['kind']] += 1
+    print(dict(c))
+
+
+def _is_clock(svg):
+    return 'aclock' not in svg and '<circle' in svg and all(re.search(rf'>\s*{n}\s*<', svg) for n in ('12', '3', '6', '9'))
+
+
+def shared_clocks(it, key=False):
+    """A lesson's own Check clock is redrawn as THE shared clock (Tim, 4 Dec: clock_svg only, 4.5 cm, hour hand blue and
+    short, minute hand red and long): when the work has exactly one clock and the answer is one time h:mm."""
+    w = it['answer']['work']
+    svgs = [m for m in re.finditer(r'<svg\b.*?</svg>', w, re.S) if _is_clock(m.group(0))]
+    full = (it['answer']['full'] or '').replace('’', "'")
+    times = re.findall(r'\b(\d{1,2}):(\d{2})\b', full)
+    if not times:                                       # "4 o'clock", "half past 2", "quarter past 9", "quarter to 4"
+        for pat, f in ((r"\b(\d{1,2}) o'clock", lambda n: (n, 0)), (r'\bhalf past (\d{1,2})\b', lambda n: (n, 30)),
+                       (r'\bquarter past (\d{1,2})\b', lambda n: (n, 15)), (r'\bquarter to (\d{1,2})\b', lambda n: ((n - 2) % 12 + 1, 45))):
+            times += [tuple(f'{x:02d}' if i else str(x) for i, x in enumerate(f(int(g)))) for g in re.findall(pat, full)]
+    if len(svgs) != 1 or len(set(times)) != 1 or w.count('<svg') != 1: return it
+    h, m = int(times[0][0]), int(times[0][1])
+    if not (0 <= h <= 24 and 0 <= m < 60): return it
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from clock import clock_svg
+    g = svgs[0]
+    it['answer']['work'] = w[:g.start()] + clock_svg(h % 12 or 12, m, key=key) + w[g.end():]
+    it['min_h_mm'] = max(it.get('min_h_mm') or 0, 45)
+    return it
