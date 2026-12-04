@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-create-sorting-rules",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-create-sorting-rules/warmup-core.json",
+    "support": "lessons/papers/pk-create-sorting-rules/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-create-sorting-rules/homework-core.json",
+    "support": "lessons/papers/pk-create-sorting-rules/homework-support.json"
+   }
+  }
+ ]
+}

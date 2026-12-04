@@ -117,7 +117,7 @@ L = dict(
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Sum B5 Step 5), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 5 · Visualise from different positions"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 5 · Visualize from different positions"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The same scene looks different from different places. Children say what they see: “I can see ___. If I move, now I can see ___.”</p>

@@ -1,0 +1,176 @@
+{
+ "slug": "g2-compare-and-order-unit-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare and order unit fractions.",
+   "ask": "Which is bigger, 1 half or 1 fourth?",
+   "look_for": {
+    "right": "1 half",
+    "mistake": "Saying 1 fourth because 4 is bigger."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 + 7?",
+   "look_for": {
+    "right": "1: 16 · 2: 75 dirhams · 3: 352 · 4: 35",
+    "mistake": "Writing 15: counting the 9 again."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 63 − 28?",
+   "look_for": {
+    "right": "1: 16 · 2: 75 dirhams · 3: 352 · 4: 35",
+    "mistake": "Writing 45: working out 8 − 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "A: 1/4 · B: 5 kg > 2 kg · C: 6",
+    "mistake": "Writing 1 over 3: counting the parts not shaded."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many equal parts is the bar split into?",
+   "look_for": {
+    "right": "A: 1/4 · B: 5 kg > 2 kg · C: 6",
+    "mistake": "Counting the lines and writing 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "More equal parts in the same whole make smaller parts.",
+   "ask": "Which is smaller, 1 sixth or 1 fifth?",
+   "look_for": {
+    "right": "1 sixth",
+    "mistake": "Saying the greater denominator is the greater fraction."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The whole is split into more parts, so each sixth is smaller.",
+   "ask": "Which is greater, 1 sixth or 1 fifth?",
+   "look_for": {
+    "right": "1/6 < 1/5",
+    "mistake": "Writing > because 6 is greater than 5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Thirds are bigger parts than fourths.",
+   "ask": "Which is greater, 1 fourth or 1 third?",
+   "look_for": {
+    "right": "1/4 < 1/3",
+    "mistake": "Saying the rule backwards."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at the bars and compare the shaded parts.",
+   "ask": "Which is greater, 1 seventh or 1 fifth?",
+   "look_for": {
+    "right": "1/7 < 1/5",
+    "mistake": "Writing >."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shade 1 part of each bar, then compare.",
+   "ask": "Which is greater, 1 half or 1 fourth?",
+   "look_for": {
+    "right": "1/2 > 1/4",
+    "mistake": "Shading the whole bar."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Eighths are smaller parts than thirds.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1/8 < 1/3: eighths are smaller parts than thirds.",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The smaller the denominator, the bigger the part.",
+   "ask": "Which fraction is the greatest?",
+   "look_for": {
+    "right": "1/2, 1/4, 1/6, 1/10",
+    "mistake": "Starting with 1 tenth."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which is greater, 1 third or 1 sixth?",
+   "look_for": {
+    "right": "1: 1/3 > 1/6 · 2: 1/9 < 1/4 · 3: 1/5 > 1/8 and 1/10 < 1/7 · 4: 1/11 · 5: 6 or 7",
+    "mistake": "Writing > for 1 ninth and 1 fourth because 9 is bigger."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is a missing denominator in problem 5?",
+   "look_for": {
+    "right": "1: 1/3 > 1/6 · 2: 1/9 < 1/4 · 3: 1/5 > 1/8 and 1/10 < 1/7 · 4: 1/11 · 5: 6 or 7",
+    "mistake": "Circling 1 twelfth as the greater fraction."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which is greater, 1 seventh or 1 eighth?",
+   "look_for": {
+    "right": "1/7 > 1/8 and 1/10 < 1/8",
+    "mistake": "Writing both signs the wrong way."
+   }
+  },
+  {
+   "n": 16,
+   "say": "The biggest denominator is the smallest fraction.",
+   "ask": "Which fraction is the smallest?",
+   "look_for": {
+    "right": "1/9, 1/7, 1/5, 1/2",
+    "mistake": "Writing 1 half first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Fractions less than 1 fourth have more parts than 4.",
+   "ask": "Which fractions are less than 1 fourth?",
+   "look_for": {
+    "right": "1/6 and 1/10",
+    "mistake": "Circling 1 third."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Tenths are smaller parts than sixths.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths.",
+    "mistake": "Saying 1 tenth is bigger because 10 is bigger."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The biggest denominator is the smallest fraction.",
+   "ask": "Which fraction is the smallest?",
+   "look_for": {
+    "right": "1/9, 1/7, 1/3, 1/2",
+    "mistake": "Ordering by the denominators: 1 half first."
+   }
+  }
+ ]
+}

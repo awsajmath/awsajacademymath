@@ -98,7 +98,7 @@ L["guide"] = guide(
     avoid="Degrees and the protractor (later). Judging by line length or by how the angle is turned.",
     strands=["multiply (fluency)", "angles (last week)", "add (last month)", "fractions (last term)"],
     checks=["A square corner is a right angle.", "8 > 5.", "43 is greater than 34."],
-    gate="if finding a right angle is not secure, go back to the last step. Run the TA pre-teach: test angles with the checker and sort them.",
+    gate="if finding a right angle is not secure, go back to the last step. Run the instructional assistant pre-teach: test angles with the checker and sort them.",
     vocab=[("acute angle", "smaller than a right angle"), ("obtuse angle", "greater than a right angle, less than a half turn"),
            ("right angle", "a quarter turn: a square corner")],
     words=["“Is it smaller or greater than a right angle?”", "“How do you know? Show me with the checker.”", "“Do longer lines make a bigger angle?”",

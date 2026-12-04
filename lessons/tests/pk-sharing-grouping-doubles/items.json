@@ -274,8 +274,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 sheep in each field. Count the fields you use.",
-       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number.",
+       "prompt": "Draw 2 sheep in each field. Circle how many fields you use.",
+       "form_prompt": "Draw 2 sheep in each field. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -283,11 +283,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3 fields",
-       "answer_full": "3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in each pot: 2 pots, 1 left over",
+       "paper_answer": "3",
+       "answer_full": "3 (3 groups of 2: 6 sheep in all)",
        "points": 1,
-       "help": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
+       "read_aloud": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -382,20 +382,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Show double 4. Count it.",
-       "form_prompt": "Show double 4. Count it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Draw 4 more counters. Circle how many.",
+       "form_prompt": "Draw 4 more counters. How many now? Type the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8",
        "accept": [
-        "1"
+        "8"
        ],
-       "paper_answer": "4 and 4 make 8: “Double 4 is 8.”",
-       "answer_full": "4 and 4 make 8: “Double 4 is 8.” (If time: “This is 6. Which number was doubled?” 3)",
+       "paper_answer": "8",
+       "answer_full": "8 (4 and 4: double 4 is 8)",
        "points": 1,
-       "help": "Say: \"Show double 4. Count it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show double 4. Count it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 4 more counters. Circle how many.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: \"This is 6. Which number was doubled?\" (3)",
+       "read_aloud": "Say: \"Draw 4 more counters. Circle how many.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: \"This is 6. Which number was doubled?\" (3)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -537,8 +537,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -549,8 +549,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -573,8 +573,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count each plate. Circle even or odd.",
-       "form_prompt": "Count each plate. Circle even or odd.",
+       "prompt": "Count all the counters. Circle even or odd.",
+       "form_prompt": "Count all the counters. Are they even or odd? Type even or odd.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -583,10 +583,10 @@
         "even"
        ],
        "paper_answer": "even",
-       "answer_full": "even (3 and 3, none left over)",
+       "answer_full": "even (6: 3 and 3, none left over)",
        "points": 1,
-       "help": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -971,8 +971,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 sheep in each field. Count the fields you use.",
-       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number.",
+       "prompt": "Draw 2 sheep in each field. Circle how many fields you use.",
+       "form_prompt": "Draw 2 sheep in each field. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -980,11 +980,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3 fields",
-       "answer_full": "3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in each pot: 2 pots, 1 left over",
+       "paper_answer": "3",
+       "answer_full": "3 (3 groups of 2: 6 sheep in all)",
        "points": 1,
-       "help": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
+       "read_aloud": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1234,8 +1234,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1246,8 +1246,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1492,8 +1492,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1504,8 +1504,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1609,8 +1609,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 3. 2. Color the one left over.",
-       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 3. Color the one left over.",
+       "form_prompt": "Circle groups of 3. Color the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1621,8 +1621,8 @@
        "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
        "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 3. Color the one left over.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 3. Color the one left over.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1645,8 +1645,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1657,8 +1657,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

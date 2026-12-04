@@ -99,7 +99,7 @@ L["guide"] = guide(
     stuck="Cover all but two columns of the chart. Give place value counters (1, 0.1, 0.01).",
     indep="Check every student's first ★ problem within 2 minutes. Charts and counters on the tables.",
     skip="Protect: the values in the chart and “10 times”. Leave the ★★★ explain problem for later.",
-    exits=["4 and 0.4, 4 is 10 times 0.4. Shows: decimal place values.", "3.48 has an 8 worth 1/10 of the 8 in 157.82. Shows: the 1/10 direction in the test format."],
+    exits=["4 and 0.4, 4 is 10 times 0.4. Shows: decimal place values.", "3.48 has an 8 worth 1/10 of the 8 in 157.82. Shows: the 1/10 direction in the assessment format."],
     show="“In 2.22, compare the 2 in the tenths place and the 2 in the hundredths place.” (0.2 is 10 times 0.02.)",
     stems="“The ___ in the ___ place is worth ___.” “___ is 10 times ___.” “___ is 1/10 of ___.”",
     support="A place value chart from thousands to hundredths, place value counters, and the × 10 strip.",
@@ -211,7 +211,7 @@ finish(L, {
         N("We find the number with an 8 worth 1/10 of the 8 in 157.82.", "The 8 in 157.82 is 8 tenths (0.8). 1 hundredth is 1/10 of 1 tenth, so 1/10 of 0.8 is 0.08: 1 place to the right.",
           ["Find the 8 in 157.82: tenths, 0.8.", "1/10 of 0.8 = 0.08: the hundredths place.", "Circle 3.48."],
           "Read the question and the two choices aloud once.", "Allow a place value chart.",
-          "Circling 8.34. Note: these students move left for 1/10.", reveals="Uses the 1/10 direction with decimals (test format)."),
+          "Circling 8.34. Note: these students move left for 1/10.", reveals="Uses the 1/10 direction with decimals (assessment format)."),
     ],
 })
 

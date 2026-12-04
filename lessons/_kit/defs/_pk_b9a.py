@@ -78,13 +78,14 @@ def counters(n, s=56, gap=14, col=RED, per=None):
     return svg._svg(8 + per * (s + gap) - gap, 8 + rows * (s + gap) - gap, body)
 
 
-def plate(n=0, s=48, pw=210, col=RED):
-    """one paper plate (seen from above) with n counters on it in a dice pattern (0 = empty, to draw on)."""
+def plate(n=0, s=48, pw=210, col=RED, sp=None):
+    """one paper plate (seen from above) with n counters on it in a dice pattern (0 = empty, to draw on).
+    sp = the dice-pattern spacing (default s * 0.62, where neighbours touch; pass a bigger sp to space them apart)."""
     ph = pw * 0.7
     b = (f'<ellipse cx="{4+pw/2}" cy="{4+ph/2}" rx="{pw/2}" ry="{ph/2}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
          f'<ellipse cx="{4+pw/2}" cy="{4+ph/2}" rx="{pw*0.38}" ry="{ph*0.36}" fill="none" stroke="#c9ccd1" stroke-width="2"/>')
     if n:
-        b += "".join(pkpic("counter", x, y, s, col) for x, y in dice_pts(n, 4 + pw / 2, 4 + ph / 2, s * 0.62))
+        b += "".join(pkpic("counter", x, y, s, col) for x, y in dice_pts(n, 4 + pw / 2, 4 + ph / 2, sp or s * 0.62))
     return svg._svg(pw + 8, ph + 8, b)
 
 

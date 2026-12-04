@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Half past and minutes (next step). Drawing both hands the same length.",
     strands=["counting (fluency)", "shape (last term)", "place value (last week)", "addition (last month)"],
     checks=["After 11 comes 12.", "The blue hand is the long hand.", "Breakfast comes before lunch."],
-    gate="if students cannot read a 1 to 12 number line, stay here. Play the TA pre-teach game (“What time is it, Mr Wolf?” on a 1 to 12 line), then show a clock face.",
+    gate="if students cannot read a 1 to 12 number line, stay here. Play the instructional assistant pre-teach game (“What time is it, Mr Wolf?” on a 1 to 12 line), then show a clock face.",
     vocab=[("hour hand", "the short hand"), ("minute hand", "the long hand"), ("o’clock", "the minute hand points to 12")],
     words=["“Point to the short hand. That is the hour hand.”", "“The long hand is the minute hand. Where does it point?”",
            "“When the long hand is on 12, we say o’clock.”", "“What number does the hour hand point to?”"],
@@ -124,7 +124,7 @@ attach(L, {
     "prereq": [
         N("In this problem we say the number after 11.", "After 11 comes 12: the top number on a clock.", ["Say 9, 10, 11.", "Say the next number.", "Write 12."],
           "Frame: “After 11 comes 12.”", "Point along a number track.", "Writing 21. Response: “Say twelve: 1, then 2.”", tools=[NT(1, 12)],
-          stuck="Gate: if 1 to 12 in order is not secure, play the TA number line game first."),
+          stuck="Gate: if 1 to 12 in order is not secure, play the instructional assistant number line game first."),
         N("In this problem we find the long hand.", "A clock has 2 hands: one is long, one is short.", ["Look at the 2 hands.", "Find the longer one.", "Circle blue hand."],
           "Frame: “The blue hand is long.”", "Lay 2 pencils side by side to compare.", "Circling the thicker hand. Response: “Which goes further from the middle?”", tools=[CLK(3)]),
         N("In this problem we say what comes first in a day.", "Breakfast comes before lunch: it is earlier.", ["Think of your day.", "Breakfast is first.", "Circle breakfast."],

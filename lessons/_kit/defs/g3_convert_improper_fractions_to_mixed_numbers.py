@@ -148,7 +148,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>A remainder that is too big:</b> “Can you make another whole? Regroup.”</li><li><b>Counting wholes but forgetting the parts left over:</b> “Any parts left over? Write them as the fraction.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is this 1 whole yet: yes or no?” Then smaller numerators (8 sixths).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, counters and a number line in fourths on the tables.</p>
-<h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 6), “circle all” (★★★ 8), a word problem with a working grid (★★★ 7).</p>
+<h4>Assessment formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 6), “circle all” (★★★ 8), a word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: group the parts into wholes, name the parts left over, write the mixed number. Leave the division method and ★★★ until the model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>11 fourths = 2 and 3 fourths. Shows: converts and keeps the denominator.</li><li>24 sixths = 4. Shows: no remainder means a whole number (24 ÷ 6 = 4).</li></ul>
 <h4>Show call</h4><p>Display “32 sixths = 4 and 8 sixths”. “Is this finished? What has gone wrong?” (8 sixths is more than 1 whole: 5 and 2 sixths.)</p>""",

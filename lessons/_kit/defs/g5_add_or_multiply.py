@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="The ratio symbol (:) and the word “ratio” (later steps). Treating a sequence rule as fixed after 2 terms.",
     rotate="multiply facts (fluency), simplifying fractions (last month), column addition (last month), rounding (last term)",
     checks=["30 is 6 times the size of 5.", "The inverse of × 4 is ÷ 4.", "4, 8, 12, 16."],
-    gate="if “times the size” is not secure, stay here: get from 5 to 30 by × 6 and by + 25 with cubes (TA pre-teach).",
+    gate="if “times the size” is not secure, stay here: get from 5 to 30 by × 6 and by + 25 with cubes (instructional assistant pre-teach).",
     vocab=[("times the size", "how many of one fit in the other"), ("inverse", "the operation that undoes it"), ("multiply", "make equal groups")],
     words=["“How can you link this pair by adding? By multiplying?”", "“What is the inverse of that step?”",
            "“Is this sequence adding or multiplying? Could it be both?”", "“On the double number line, what happens across? What happens down?”"],
@@ -106,7 +106,7 @@ L["guide"] = guide(
 
 for p, g in zip(L["prereq"], [
     dict(intro="In this problem we say times the size.", point="5 × 6 = 30, so 30 is 6 times the size of 5.", ell="Frame: “30 is ___ times the size of 5.”",
-         tier2="6 bars of 5 cubes.", watch="Circling 25 (the difference). Response: “How many 5s make 30?”", stuck="Gate: run the TA pre-teach (5 to 30 two ways).",
+         tier2="6 bars of 5 cubes.", watch="Circling 25 (the difference). Response: “How many 5s make 30?”", stuck="Gate: run the instructional assistant pre-teach (5 to 30 two ways).",
          tools=[EQB(6, 5), MC_T(5)]),
     dict(intro="In this problem we find an inverse.", point="÷ 4 undoes × 4.", ell="Frame: “The inverse of × 4 is ___.”",
          tier2="2 × 4 = 8, then 8 ÷ 4 = 2.", watch="Circling − 4. Response: “What undoes multiplying?”", tools=[MC_T(4)]),

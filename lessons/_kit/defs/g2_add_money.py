@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Adding riyals to dirhams (QR 3 + 20 dh = 23). Writing QR 9 and 100 dh as the answer. Decimal points (QR 3.20 is for Grade 3).",
     strands=["addition (fluency)", "place value (last month)", "money (last term)", "multiplication (last week)"],
     checks=["50 dh, 25 dh and 10 dh = 85 dh.", "50 dh + 30 dh = 80 dh.", "QR 4 + QR 3 = QR 7."],
-    gate="if a student cannot count a mix of notes and coins, stop: run the TA pre-teach (sort notes and coins, count the notes, then the coins).",
+    gate="if a student cannot count a mix of notes and coins, stop: run the instructional assistant pre-teach (sort notes and coins, count the notes, then the coins).",
     vocab=[("riyal", "QR: 100 dirhams"), ("dirham", "dh: the coins"), ("total", "all added together")],
     words=["“Partition each amount: riyals and dirhams.”", "“Add the riyals. Add the dirhams.”", "“Is it 100 dirhams or more? Exchange.”", "“What is the total?”"],
     routine="Partition, add the riyals, add the dirhams, exchange if 100 dh or more, say the total.",
@@ -122,7 +122,7 @@ attach(L, {
         N("In this problem we add dirhams.", "5 tens and 3 tens make 8 tens: 80 dh.", ["50 + 30.", "5 tens + 3 tens = 8 tens.", "80 dh."], "Frame: “50 dh + 30 dh = 80 dh.”",
           "Use 10 dh coins.", "Writing 53. Response: “Add the tens.”", tools=[C((), (50, 10, 10, 10))]),
         N("In this problem we add riyals.", "4 and 3 more is 7: QR 7.", ["Start at 4.", "Count on 3.", "QR 7."], "Frame: “QR 4 + QR 3 = QR 7.”",
-          "Count on with fingers.", "Writing 43. Response: “Add them.”", stuck="Gate: if counting money is not secure, run the TA pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
+          "Count on with fingers.", "Writing 43. Response: “Add them.”", stuck="Gate: if counting money is not secure, run the instructional assistant pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
     ],
     "ido": [
         N("In this problem Dana buys 2 books.", "Partition each price; add riyals, then dirhams.", ["Riyals: 2 + 2 = 4.", "Dirhams: 20 + 15 = 35.", "Total: QR 4 and 35 dh."],

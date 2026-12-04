@@ -1,0 +1,19 @@
+{"slug": "g1-subtract-from-a-10",
+ "slides": [
+  {"n": 1, "say": "Today we use a bond to 10 to take away from tens.", "ask": "If 10 − 4 = 6, what is 20 − 4?", "look_for": {"right": "16.", "mistake": "Writes 24, adding the ones."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 4 + 4?", "look_for": {"right": "1: 8 · 2: Tuesday · 3: 25 dirhams · 4: 53", "mistake": "Box 4: writes 413, putting 4 tens and 13 together."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 10 + 10 + 5?", "look_for": {"right": "1: 8 · 2: Tuesday · 3: 25 dirhams · 4: 53", "mistake": "Box 2: circles Sunday."}},
+  {"n": 4, "say": "Show me what you already know about 10.", "ask": "What goes with 4 to make 10?", "look_for": {"right": "A: 6 · B: 5 · C: 5", "mistake": "C: writes 50, not 5 tens."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "How many tens are in 50?", "look_for": {"right": "A: 6 · B: 5 · C: 5", "mistake": "B: writes 15, adding."}},
+  {"n": 6, "say": "Use the bond to 10, and there is 1 ten fewer.", "ask": "What is 30 − 4?", "look_for": {"right": "26.", "mistake": "Writes 34, adding the ones."}},
+  {"n": 7, "say": "Only one frame changes.", "ask": "What is 10 − 4?", "look_for": {"right": "If 10 − 4 = 6, then 20 − 4 = 16.", "mistake": "Writes 24, adding."}},
+  {"n": 8, "say": "Use 10 − 4 to help.", "ask": "What is 10 − 4?", "look_for": {"right": "If 10 − 4 = 6, then 80 − 4 = 76.", "mistake": "Writes 84, adding."}},
+  {"n": 9, "say": "Taking away makes it smaller.", "ask": "Can 20 − 7 be more than 20?", "look_for": {"right": "Tiny forgot the tens. Take away makes it smaller: 13 and 23.", "mistake": "Agrees with Tiny that 20 − 7 = 23."}},
+  {"n": 10, "say": "Find how many in all, then how many given away.", "ask": "What is 3 + 4?", "look_for": {"right": "3 + 4 = 7 given away. 60 − 7 = 53.", "mistake": "Writes 67, adding 7."}},
+  {"n": 11, "say": "Start at 1 star and go as far as you can.", "ask": "What is 10 − 6?", "look_for": {"right": "1: 18; 12 · 2: 39; 36 · 3: 10 − 6 = 4, so 70 − 6 = 64 · 4: Tiny did not take a ten. 50 − 4 = 46.", "mistake": "For 3 stars, agrees with Tiny that it is 56."}},
+  {"n": 12, "say": "Mark your own work with a colored pen.", "ask": "What is 10 − 2?", "look_for": {"right": "1: 18; 12 · 2: 39; 36 · 3: 10 − 6 = 4, so 70 − 6 = 64 · 4: Tiny did not take a ten. 50 − 4 = 46.", "mistake": "Writes 74 for 70 − 6."}},
+  {"n": 13, "say": "Show me what you learned today on your own.", "ask": "What is 10 − 6?", "look_for": {"right": "If 10 − 6 = 4, then 50 − 6 = 44.", "mistake": "Writes 56, adding."}},
+  {"n": 14, "say": "Find how many in all, then how many given away.", "ask": "What is 3 + 4?", "look_for": {"right": "3 + 4 = 7 given away. 60 − 7 = 53.", "mistake": "Writes 67, adding 7."}},
+  {"n": 15, "say": "First find how many pens, then take away.", "ask": "How many pens are in 5 boxes?", "look_for": {"right": "5 boxes = 50 pens · 50 − 6 = 44 pens left", "mistake": "Writes 1 for 5 boxes − 4, using boxes not pens."}},
+  {"n": 16, "say": "The answer must be smaller.", "ask": "What is 10 − 9?", "look_for": {"right": "30 − 9 = 39 is wrong: the answer must be smaller than 30. 30 − 9 = 21.", "mistake": "Says 40 − 9 = 31 is wrong."}}
+ ]}

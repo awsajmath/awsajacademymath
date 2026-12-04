@@ -555,25 +555,13 @@ def hand2(n, s=150, skin="#f2c9a0", flip=False):
     return svg._svg(W + 8 * u, H + 2, g)
 
 
-_AHAND = {}
-_AHAND_N = [0]
 _TONES = ("light", "brown", "dark")
 
 
 def ahand(n, s=140, tone="light", hand_side="R"):
-    """one counting hand from the approved set (handoff/mockups/hands/hands.js, files in assets/hands/), s tall:
-    1 index; 2 adds middle; 3 adds ring; 4 adds little (thumb folded); 5 open hand; 0 a fist (picture fixes, 4 Dec).
-    Each copy gets its own clip-path ids, so many hands can sit on one page."""
-    import os
-    key = (n, tone, hand_side)
-    if key not in _AHAND:
-        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "hands", f"hand_{n}_{tone}_{hand_side}.svg")
-        _AHAND[key] = open(p, encoding="utf-8").read().strip()
-    _AHAND_N[0] += 1
-    m = re.sub(r'\bhd(\d+)', lambda g: f'ah{_AHAND_N[0]}x{g.group(1)}', _AHAND[key])
-    w = s * 120 / 160
-    m = m.replace('<svg xmlns="http://www.w3.org/2000/svg" ', f'<svg xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="{w:.1f}" height="{s:.1f}" ', 1)
-    return svg._svg(w, s, m)
+    """one counting hand from the approved set, s tall: the shared defs/_hands.ahand (handoff/mockups/hands/hands.js)."""
+    from defs._hands import ahand as _ah
+    return _ah(n, s, tone, hand_side)
 
 
 def hands(n, s=140, tone=None):

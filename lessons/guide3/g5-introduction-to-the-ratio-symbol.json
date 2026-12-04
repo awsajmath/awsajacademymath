@@ -1,0 +1,167 @@
+{
+ "slug": "g5-introduction-to-the-ratio-symbol",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use the ratio symbol.",
+   "ask": "How do we read 3 : 2?",
+   "look_for": {
+    "right": "3 to 2.",
+    "mistake": "Reading it as 3 divided by 2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many meters are in 5 km?",
+   "look_for": {
+    "right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423",
+    "mistake": "Writing 500 m."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,826 + 3,597?",
+   "look_for": {
+    "right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423",
+    "mistake": "Forgetting to carry: 7,313."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "For every 1 yellow, how many red?",
+   "look_for": {
+    "right": "A: 2 · B: 2 · C: 3",
+    "mistake": "Counting all the red."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "8 is how many times as many as 4?",
+   "look_for": {
+    "right": "A: 2 · B: 2 · C: 3",
+    "mistake": "Saying 4 by subtracting."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The first amount named is written first.",
+   "ask": "What is red to yellow?",
+   "look_for": {
+    "right": "3 : 2",
+    "mistake": "Writing 2 : 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Red comes first, then yellow.",
+   "ask": "What is yellow to red?",
+   "look_for": {
+    "right": "3 : 2 and 2 : 3",
+    "mistake": "Writing both ratios the same way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Write the 3 amounts in order.",
+   "ask": "What is carrots to apples to bananas?",
+   "look_for": {
+    "right": "3 : 5 : 2",
+    "mistake": "Writing them in a different order."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count the circles, then the triangles.",
+   "ask": "What is circles to triangles?",
+   "look_for": {
+    "right": "4 : 5",
+    "mistake": "Writing 5 : 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each step adds 4 red and 5 blue.",
+   "ask": "What comes after 8 red?",
+   "look_for": {
+    "right": "10, 15",
+    "mistake": "Adding 4 to the blue line too."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The order of a ratio matters.",
+   "ask": "Is 2 : 3 the same as 3 : 2?",
+   "look_for": {
+    "right": "False. The first number is the first amount named; 2 : 3 and 3 : 2 compare different things.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Green comes first.",
+   "ask": "What is green to purple?",
+   "look_for": {
+    "right": "b) 2 : 6",
+    "mistake": "Choosing 6 : 2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is red to blue?",
+   "look_for": {
+    "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True",
+    "mistake": "Writing the ratio backwards."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is A to B to C?",
+   "look_for": {
+    "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True",
+    "mistake": "Writing the amounts in the wrong order."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is yellow to red?",
+   "look_for": {
+    "right": "1: 4 : 5 and 5 : 4 · 2: False. The order shows which amount comes first.",
+    "mistake": "Writing 4 : 5 for both."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Each step adds 3 boats and 4 cars.",
+   "ask": "How many cars go with 12 boats?",
+   "look_for": {
+    "right": "boats 9, 12 · cars 8, 16",
+    "mistake": "Writing 13 by adding 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Multiply both numbers by the same amount.",
+   "ask": "Which ratios are the same as 1 : 2?",
+   "look_for": {
+    "right": "a) 2 : 4 and c) 5 : 10",
+    "mistake": "Choosing 2 : 1."
+   }
+  },
+  {
+   "n": 18,
+   "say": "15 red pens is 5 groups of 3.",
+   "ask": "How many blue pens are there?",
+   "look_for": {
+    "right": "15 ÷ 3 = 5 groups. 5 × 5 = 25 blue pens.",
+    "mistake": "Writing 17 by adding 2."
+   }
+  }
+ ]
+}

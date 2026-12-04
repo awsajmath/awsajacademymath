@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-explore-sorting-techniques",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-explore-sorting-techniques/warmup-core.json",
+    "support": "lessons/papers/pk-explore-sorting-techniques/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-explore-sorting-techniques/homework-core.json",
+    "support": "lessons/papers/pk-explore-sorting-techniques/homework-support.json"
+   }
+  }
+ ]
+}

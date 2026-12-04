@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The × sign, “times” or “multiply” (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, compare, counting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s from 10.</li><li>2 more than 6.</li><li>A pair is 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say 2 more than a number, they cannot count in 2s. Stop and practice one jump of 2 on a 0 to 20 number line. Run the TA pre-teach: socks, gloves and cubes in pairs.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say 2 more than a number, they cannot count in 2s. Stop and practice one jump of 2 on a 0 to 20 number line. Run the instructional assistant pre-teach: socks, gloves and cubes in pairs.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pair</b> = 2 things that go together</li><li><b>count in 2s</b> = add 2 each time</li><li><b>in all</b> = the whole amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many are in each pair?”</li><li>“Let’s count in 2s. Add 2 each time.”</li><li>“What is 2 more? What is 2 less?”</li><li>“What do you notice about these numbers?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Chant 2, 4, 6, 8, 10: choral, partner, alone.</p>""",

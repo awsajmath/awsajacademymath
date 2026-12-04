@@ -122,7 +122,7 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A composite solid is 2 rectangular prisms put together: “Split it, find each volume, then add.”</p>
 <div class="dnm"><b>Do not miss:</b> volume is additive. The 2 prisms do not overlap, so the total is A + B. Each prism uses its own length, width and height.</div>
-<h4>Key model</h4><p>The solid in 2 colors: prism A blue, prism B yellow, each labelled with its own 3 lengths. Then the same solid in gray, where students find the split.</p>
+<h4>Key model</h4><p>The solid in 2 colors: prism A blue, prism B yellow, each labeled with its own 3 lengths. Then the same solid in gray, where students find the split.</p>
 <h4>Avoid</h4><p>Multiplying the 3 longest lengths of the whole solid (one big prism). Using a length of A for B.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, decimals, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count unit cubes: 12 cubes.</li><li>Volume of one prism: 4 × 3 × 2 = 24 cm³.</li><li>Multiply 3 numbers: 5 × 2 × 6 = 60.</li></ul>
@@ -130,7 +130,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>volume</b> = the space a solid takes up, in cubes (cm³)</li><li><b>rectangular prism</b> = a box shape with 6 rectangle faces</li><li><b>composite solid</b> = a solid made of 2 rectangular prisms</li></ul>
 <h4>Teacher words</h4><ul><li>“Where can we split it?”</li><li>“What are the length, width and height of prism A?”</li><li>“Add the 2 volumes.”</li></ul>
 <h4>Routine</h4><p>Split, label A and B, find A, find B, add. Say the stem: choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Cubes in 2 colors: count A, count B, add.</li><li>Labelled solid side by side: A = l × w × h, B = l × w × h, add.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Cubes in 2 colors: count A, count B, add.</li><li>Labeled solid side by side: A = l × w × h, B = l × w × h, add.</li></ol>
 <h4>Watch for</h4><ul><li><b>One big prism:</b> “Is the solid a full box? No. Split it first.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds prism A, partner B finds prism B, then they add together. Stem: “Prism A is ___ cm³. Prism B is ___ cm³. The total volume is ___ cm³.”</p>
 <h4>Watch for</h4><ul><li><b>Mixing lengths:</b> “Use the blue numbers for A and the yellow numbers for B.”</li></ul>""",

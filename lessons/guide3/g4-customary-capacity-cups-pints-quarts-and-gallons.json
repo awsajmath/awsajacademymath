@@ -1,0 +1,167 @@
+{
+ "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to change gallons, quarts and pints into smaller units.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to change gallons, quarts and pints into smaller units.",
+    "mistake": "Mixes up the units: thinks 1 quart = 1 pint."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is it a line, a line segment or a ray?",
+   "look_for": {
+    "right": "1: 49 · 2: ray · 3: 367 · 4: 0.6 > 0.45",
+    "mistake": "Says line segment: does not see the arrow at one end."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is it a line, a line segment or a ray?",
+   "look_for": {
+    "right": "1: 49 · 2: ray · 3: 367 · 4: 0.6 > 0.45",
+    "mistake": "Says line segment: does not see the arrow at one end."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which holds more: a gallon or a cup?",
+   "look_for": {
+    "right": "A: 20 · B: 60 minutes · C: gallon",
+    "mistake": "Says cup: mixes up the sizes of the units."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which holds more: a gallon or a cup?",
+   "look_for": {
+    "right": "A: 20 · B: 60 minutes · C: gallon",
+    "mistake": "Says cup: mixes up the sizes of the units."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many quarts are in 1 gallon?",
+   "look_for": {
+    "right": "4 quarts.",
+    "mistake": "Says 2: mixes up the facts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "4 quarts fill 1 gallon.",
+   "ask": "How many quarts are in 1 gallon?",
+   "look_for": {
+    "right": "4 quarts",
+    "mistake": "Says 2: mixes it up with pints in a quart."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each row is the gallons times 4.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "3 gallons = 12 quarts; 4 gallons = 16 quarts",
+    "mistake": "Writes 7 and 8: adds 4 instead of multiplying."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Big to small means multiply by 2.",
+   "ask": "How many pints are in 3 quarts?",
+   "look_for": {
+    "right": "6 pints",
+    "mistake": "Writes 3: thinks a quart and a pint are the same."
+   }
+  },
+  {
+   "n": 10,
+   "say": "2 cups fill 1 pint.",
+   "ask": "How many cups are in 1 pint?",
+   "look_for": {
+    "right": "2 cups",
+    "mistake": "Says 4: mixes it up with quarts in a gallon."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each row is the pints times 2.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "3 pints = 6 cups; 5 pints = 10 cups",
+    "mistake": "Writes 5 and 7: adds 2 instead of multiplying."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 gallon is 4 quarts, so multiply by 4.",
+   "ask": "How many quarts are in 2 gallons?",
+   "look_for": {
+    "right": "8 quarts",
+    "mistake": "Writes 6: adds 2 + 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "A quart is bigger than a pint.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3 quarts = 6 pints.",
+    "mistake": "Agrees with Tiny: thinks a quart and a pint are the same."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 2 pints · 2: 8 cups · 3: 2 quarts = 4 pints; 4 quarts = 8 pints · 4: 5 × 4 = 20; 20 quarts · 5: 4 cups · 6: 8 pints",
+    "mistake": "Divides instead of multiplying when going from a big unit to a small unit."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2 pints · 2: 8 cups · 3: 2 quarts = 4 pints; 4 quarts = 8 pints · 4: 5 × 4 = 20; 20 quarts · 5: 4 cups · 6: 8 pints",
+    "mistake": "Divides instead of multiplying when going from a big unit to a small unit."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many pints are in 6 quarts?",
+   "look_for": {
+    "right": "1: 12 pints · 2: 2 gallons = 8 quarts; 3 gallons = 12 quarts",
+    "mistake": "Writes 3: divides by 2 instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change to the same unit first, then compare.",
+   "ask": "Which is greater, 3 quarts or 10 pints?",
+   "look_for": {
+    "right": "3 quarts = 6 pints, so 10 pints is greater",
+    "mistake": "Circles 3 quarts: thinks the bigger unit always wins."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Make the units the same first.",
+   "ask": "How many pints are left?",
+   "look_for": {
+    "right": "6 pints; 6 − 2 = 4 pints",
+    "mistake": "Writes 1: subtracts 3 − 2."
+   }
+  }
+ ]
+}

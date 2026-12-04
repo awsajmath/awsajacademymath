@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="The formula length × width × height before layers make sense (next step). Counting only the faces you can see.",
     strands=["multiply (fluency)", "time (last week)", "fractions (last month)", "subtraction (last term)"],
     checks=["Count 6 cubes.", "4 rows of 3 squares: 12.", "12 × 3 = 36."],
-    gate="if counting cubes in a picture is not secure, build every shape with real cubes. Run the TA pre-teach: build 2 layers of 6 and count.",
+    gate="if counting cubes in a picture is not secure, build every shape with real cubes. Run the instructional assistant pre-teach: build 2 layers of 6 and count.",
     vocab=[("volume", "how many cubes fill a 3D shape"), ("cubic centimeter (cm³)", "1 cube, 1 cm on each edge"), ("layer", "1 flat level of cubes")],
     words=["“How many cubes are in 1 layer?”", "“How many layers are there?”", "“Are any cubes hidden? How do you know?”", "“Is there a quicker way than counting 1 by 1?”"],
     routine="Find 1 layer, count it (rows × cubes in a row), count the layers, multiply, add any extra cubes, write the unit.",

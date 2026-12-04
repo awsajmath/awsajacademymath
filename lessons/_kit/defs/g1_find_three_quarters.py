@@ -61,7 +61,7 @@ L = dict(
              a="No. 3 is 1 quarter of 12. 3 quarters is 3 + 3 + 3 = 9."),
         dict(prompt="Find three quarters of 20. Write the number in each part.", svg=W(numbar(4, whole=20, w=380)), work=big(f"{TQ} of 20 = {{B}}"),
              a="5 in each part. 15."),
-        dict(prompt="Find three quarters of 8. Circle the answer.", svg=None, work=mc("3", "6", "2", "8"), a="b) 6"),
+        dict(prompt="Find three quarters of 8. Circle the answer.", svg=None, work=mc("3", "6", "2", "8"), a="B. 6"),
     ],
     youdo=[
         dict(stars=1, prompt="Find three quarters of 4.", svg=plates([1, 1, 1, 1], ring=(0, 1, 2), r=16), work=big(f"{TQ} of 4 = {{B}}"), a="3"),
@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="Written division or number lines; use sharing into 4 equal groups.",
     strands=["addition (fluency)", "fractions (last month)", "place value (last month)", "subtraction (last term)"],
     checks=["Share 8 into 4 equal groups: 2 in each.", "3 of 4 equal parts shaded: 3 quarters.", "Groups of 3, 3, 2, 4 are not equal."],
-    gate="if finding 1 quarter is not secure, share 8, then 12, into 4 equal groups and name 1 quarter first (TA pre-teach).",
+    gate="if finding 1 quarter is not secure, share 8, then 12, into 4 equal groups and name 1 quarter first (instructional assistant pre-teach).",
     vocab=[("quarter", "one of 4 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of it")],
     words=["“How do you find 1 quarter? How can that help you find 3 quarters?”", "“How many equal groups do we need?”",
            "“How many groups do we count for 3 quarters?”", "“If you know 1 quarter, how do you find 3 quarters?”"],
@@ -150,7 +150,7 @@ attach(L, {
           tools=[EG(12, 4)]),
         N("In this problem we fill a bar model.", "20 in 4 equal parts: 5 in each. 3 parts: 15.", ["Share 20 into 4: 5.", "Write 5 in each part.", "Count 3 parts: 15."],
           "Frame: “3 quarters of 20 is 15.”", "Deal 20 counters into 4 parts.", "Writing 5. Response: “That is 1 part. Count 3.”", tools=[BM(20), EG(20, 4)]),
-        N("In this problem we pick the answer.", "1 quarter of 8 is 2; 3 quarters is 6.", ["Find 1 quarter: 2.", "Count 3 groups: 6.", "Circle b."],
+        N("In this problem we pick the answer.", "1 quarter of 8 is 2; 3 quarters is 6.", ["Find 1 quarter: 2.", "Count 3 groups: 6.", "Circle B."],
           "Read each choice aloud.", "Use counters.", "Picking 3. Response: “3 groups of 2.”", tools=[EG(8, 4)]),
     ],
     "youdo": [
@@ -361,7 +361,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'a quarter of 16 = ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'three quarters of 16 = ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 4 and 12 (or holds up the cards): 4. 12.', tool={'k': 'array', 'rows': 4, 'cols': 4}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 is 1 quarter of 12. 3 quarters is 3 + 3 + 3 = 9.', tool={'k': 'barmodel', 'mode': 'share', 'total': 12, 'groups': 4, 'each': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show the number on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 in each part. 15.', tool={'k': 'barmodel', 'mode': 'share', 'total': 20, 'groups': 4, 'each': 5}),
-        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[3, 6, 2, 8], answer=6, correct_when='Points to or taps 6: b) 6', tool={'k': 'barmodel', 'mode': 'share', 'total': 8, 'groups': 4, 'each': 2}),
+        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[3, 6, 2, 8], answer=6, correct_when='Points to or taps 6: B. 6', tool={'k': 'barmodel', 'mode': 'share', 'total': 8, 'groups': 4, 'each': 2}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'barmodel', 'mode': 'share', 'total': 4, 'groups': 4, 'each': 1}),

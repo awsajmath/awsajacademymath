@@ -530,6 +530,7 @@ def socks(n_pairs, odd=True, s=70):
 
 def _warms():
     from defs._pk_a import dice, hand, balance, container, line_of
+    from defs._hands import ahand
     from defs._pk_b3 import skycard
     # picture fixes (4 Dec): in the order of the words: the 3 parked cars in the parking box first, then the 2 cars
     # that come, with the arrow pointing into the box
@@ -542,9 +543,9 @@ def _warms():
         "dice5": (W4("Count the dots.", dice(5, 130), "5", "Count the dots.", "Number", "fluency"), "Touch each dot."),
         "dice6": (W4("Count the dots.", dice(6, 130), "6", "Count the dots.", "Number", "fluency"), "Touch each dot."),
         "dice3": (W4("Count the dots.", dice(3, 130), "3", "Count the dots.", "Number", "fluency"), "Touch each dot."),
-        "hand3": (W4("Count the fingers.", hand(3, 170), "3", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
-        "hand4": (W4("Count the fingers.", hand(4, 170), "4", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
-        "hand5": (W4("Count the fingers.", hand(5, 170), "5", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
+        "hand3": (W4("Count the fingers.", ahand(3, 170, tone="light"), "3", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
+        "hand4": (W4("Count the fingers.", ahand(4, 170, tone="brown"), "4", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
+        "hand5": (W4("Count the fingers.", ahand(5, 170, tone="dark"), "5", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
         "tf9": (W4("Count the counters.", tenframe(9, 56), "9", "Count the counters.", "Number", "fluency"), "Touch each counter."),
         "tf6": (W4("Count the counters.", tenframe(6, 56), "6", "Count the counters.", "Number", "fluency"), "Touch each counter."),
         "stars6": (W4("Count the stars.", crossed("star", 6, 0, s=70, gap=16, per=3), "6", "Count the stars.", "Number", "fluency"), "Touch each star."),
@@ -579,7 +580,7 @@ def _warms():
                    "Lay 2 real ribbons side by side, ends together."),
         "shorter": (W4("Circle the <b>shorter</b> ribbon.", stack(ribbon(270, GRN), ribbon(140, PUR), gap=40), "the purple ribbon (at the bottom)", "Circle the shorter ribbon.", "Length", "last term"),
                     "Lay 2 real ribbons side by side, ends together."),
-        "taller": (W4("Circle the <b>taller</b> tower.", side(tower(3, 44, BLU), tower(6, 44, RED), tower(4, 44, GRN), gap=60), "the red tower (in the middle)", "Circle the taller tower.", "Height", "last term"),
+        "taller": (W4("Circle the <b>taller</b> tower.", side(tower(3, 44, BLU), tower(6, 44, RED), gap=80), "the red tower (on the right)", "Circle the taller tower.", "Height", "last term"),
                    "Build the towers with real cubes."),
         "shorter_t": (W4("Circle the <b>shorter</b> tower.", side(tower(5, 44, ORG), tower(2, 44, PUR), tower(6, 44, BLU), gap=60), "the purple tower (in the middle)", "Circle the shorter tower.", "Height", "last term"),
                       "Build the towers with real cubes."),

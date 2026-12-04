@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Building both numbers in counters (Tiny gets the first number back). Any exchange (next lesson).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), time (last term), money (last month), fractions (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3-digit column subtraction, no exchange: 753 − 242.</li><li>Place value: the hundreds in 4,562.</li><li>Facts within 10: 8 − 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if 753 − 242 is not secure, run the TA pre-teach first (counters, then the column method).</div>""",
+<div class="dnm"><b>Gate:</b> if 753 − 242 is not secure, run the instructional assistant pre-teach first (counters, then the column method).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subtract</b> = take away the bottom number from the top number</li><li><b>column method</b> = line up the digits; start with the ones</li><li><b>difference</b> = the answer when we subtract</li></ul>
 <h4>Teacher words</h4><ul><li>“Which number do we make? Only the greater number.”</li><li>“Which place do we start with?” (The ones.)</li><li>“Do we have enough ones to subtract 2 ones?” (Yes, so no exchange.)</li><li>“Does the chart match the column answer?”</li></ul>
 <h4>Routine</h4><p>Line it up, subtract the ones, say the stem, write the digit, move one place left.</p>""",
@@ -130,7 +130,7 @@ _NOTES = {
              steps=["Ones: 3 − 2 = 1.", "Tens: 5 − 4 = 1.", "Hundreds: 7 − 2 = 5."],
              ell="Frame: “___ ones subtract ___ ones is equal to ___ ones.”", tier2="Make 753 with counters. Cross out 242.",
              watch="Taking the top from the bottom. Response: “Always top take away bottom.”", tools=[SUBT(753, 242)],
-             stuck="Gate: run the TA pre-teach with counters before 4-digit numbers."),
+             stuck="Gate: run the instructional assistant pre-teach with counters before 4-digit numbers."),
         dict(intro="In this problem we find the hundreds in 4,562.", point="4,562 is 4 thousands, 5 hundreds, 6 tens, 2 ones.",
              steps=["Say the places from the right: ones, tens, hundreds.", "The hundreds digit is 5.", "Circle 5."],
              ell="Point and name: “ones, tens, hundreds, thousands.”", tier2="Write 4,562 in a place value chart.",

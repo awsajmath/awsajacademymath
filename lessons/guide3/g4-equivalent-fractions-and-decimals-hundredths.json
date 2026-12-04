@@ -1,0 +1,203 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to write hundredths as a fraction and as a decimal.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to write hundredths as a fraction and as a decimal.",
+    "mistake": "Mixes up tenths and hundredths: writes 9/100 as 0.9."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is 7 a factor of 42?",
+   "look_for": {
+    "right": "1: 54 · 2: Yes (6 × 7 = 42) · 3: 4/5 · 4: 48 cm²",
+    "mistake": "Says no: does not know that 6 × 7 = 42."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is 7 a factor of 42?",
+   "look_for": {
+    "right": "1: 54 · 2: Yes (6 × 7 = 42) · 3: 4/5 · 4: 48 cm²",
+    "mistake": "Says no: does not know that 6 × 7 = 42."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
+   "look_for": {
+    "right": "A: 0.4 · B: 100 · C: 8",
+    "mistake": "Picks 0: reads the tenths digit."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
+   "look_for": {
+    "right": "A: 0.4 · B: 100 · C: 8",
+    "mistake": "Picks 0: reads the tenths digit."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we write 9 hundredths as a decimal?",
+   "look_for": {
+    "right": "0.09",
+    "mistake": "Writes 0.9: puts the 9 in the tenths."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the shaded squares: each one is 1 hundredth.",
+   "ask": "What fraction and decimal are shaded?",
+   "look_for": {
+    "right": "9/100 = 0.09",
+    "mistake": "Writes 0.9: thinks it is 9 tenths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the full columns first, then the single squares.",
+   "ask": "What fraction and decimal are shaded?",
+   "look_for": {
+    "right": "41/100 = 0.41 (4 tenths and 1 hundredth)",
+    "mistake": "Writes 4.1: reads 4 columns as 4 ones."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each full square is 1 whole.",
+   "ask": "What is 1 51/100 as a decimal?",
+   "look_for": {
+    "right": "1.51",
+    "mistake": "Writes 1.051 or 151."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the shaded squares.",
+   "ask": "What fraction and decimal are shaded?",
+   "look_for": {
+    "right": "27/100 = 0.27",
+    "mistake": "Writes 2.7: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 11,
+   "say": "7 squares out of 100 is 7 hundredths.",
+   "ask": "Which decimal shows 7 shaded squares?",
+   "look_for": {
+    "right": "0.07",
+    "mistake": "Picks 0.7: thinks it is 7 tenths."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the steps from 0 on the number line.",
+   "ask": "What decimal does the arrow point to?",
+   "look_for": {
+    "right": "0.35",
+    "mistake": "Reads the scale in tenths and writes 3.5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "40 hundredths fill 4 columns, which is 4 tenths.",
+   "ask": "Is 40/100 equal to 0.4?",
+   "look_for": {
+    "right": "True. 40 hundredths fill 4 columns: 4 tenths.",
+    "mistake": "Says False: thinks 0.4 is smaller than 0.40."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 63/100 = 0.63 · 2: 5/100 = 0.05 · 3: 39/100 and 4/100 · 4: True. False (0.06 = 6/100).",
+    "mistake": "Mixes up tenths and hundredths: writes 0.5 for 5/100."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 63/100 = 0.63 · 2: 5/100 = 0.05 · 3: 39/100 and 4/100 · 4: True. False (0.06 = 6/100).",
+    "mistake": "Mixes up tenths and hundredths: writes 0.5 for 5/100."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 3/100 as a decimal?",
+   "look_for": {
+    "right": "0.03 and 6/100",
+    "mistake": "Writes 0.3: puts the 3 in the tenths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "40 hundredths fill 4 columns, which is 4 tenths.",
+   "ask": "Is 40/100 equal to 0.4?",
+   "look_for": {
+    "right": "True. 40 hundredths fill 4 columns: 4 tenths.",
+    "mistake": "Says False: thinks 0.4 is smaller than 0.40."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the denominator: tenths or hundredths.",
+   "ask": "What are 52/100 and 7/10 as decimals?",
+   "look_for": {
+    "right": "0.52 and 0.7",
+    "mistake": "Writes 0.07 for 7/10: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each full square is 1 whole.",
+   "ask": "What is the decimal?",
+   "look_for": {
+    "right": "2.23",
+    "mistake": "Writes 0.223: does not count the wholes."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Hundredths need 2 places after the point.",
+   "ask": "Which decimal is 7/100?",
+   "look_for": {
+    "right": "b) 0.07",
+    "mistake": "Picks a) 0.7."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Put one digit in each place.",
+   "ask": "How many ones, tenths and hundredths are in 4.27?",
+   "look_for": {
+    "right": "4 ones, 2 tenths and 7 hundredths",
+    "mistake": "Writes 27 hundredths and no tenths."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Write 2 wholes, then 55 hundredths.",
+   "ask": "What is 2 55/100 as a decimal?",
+   "look_for": {
+    "right": "2.55",
+    "mistake": "Writes 255 or 2.055."
+   }
+  }
+ ]
+}

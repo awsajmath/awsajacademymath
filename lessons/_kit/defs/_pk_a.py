@@ -629,7 +629,15 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
         elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in
             body += it(bx + bw * 1.1, gy - bh * 0.22 - s / 2) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
         elif where == "front":
-            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.5, gy - s / 2 - 2)
+            # picture fixes (4 Dec): the box stands further back on a floor, and the item stands on the floor nearer to us,
+            # lower than the box and off to one side, so it is plainly in front of the box (not read as inside it)
+            fy = gy - s * 0.42                          # the box's base: further back
+            by = fy - bh
+            body = (f'<polygon points="2,{gy} {W-2},{gy} {W-12},{fy-4} 12,{fy-4}" fill="#eef0f3"/>'
+                    f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>')
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
+            ix = max(s / 2 + 4, bx + bw * 0.02)
+            body += f'<ellipse cx="{ix}" cy="{gy-3}" rx="{s*0.42}" ry="{s*0.08}" fill="#c9ccd1"/>' + it(ix, gy - s / 2 - 3)
         else:                                    # next to
             bx = 8
             body += _box_back(bx, by, bw, bh) + _box_front(bx, by, bw, bh) + it(W - s / 2 - 8, gy - s / 2 - 2)
@@ -771,6 +779,15 @@ def hand(n, s=150, col="#f2c9a0"):
     else:
         body += f'<ellipse cx="{W*0.74}" cy="{H*0.66}" rx="{W*0.09}" ry="{H*0.08}" fill="{col}" {K}/>'
     return svg._svg(W + 8, H + 4, body)
+
+
+def np_pic(s):
+    """any picture (an svg string) fitted into the 100 x 100 card the no-pencil board and cards.pdf draw
+    (set_nopencil pics={name: np_pic(...)}): so a "3 balls" card shows 3 balls, as on the slide."""
+    vb = re.search(r'viewBox="([^"]+)"', s).group(1)
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    return (f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">'
+            f'<svg x="3" y="3" width="94" height="94" viewBox="{vb}">{inner}</svg></svg>')
 
 
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):

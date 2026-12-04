@@ -100,7 +100,7 @@ L["guide"] = guide(
     avoid="Degrees and naming right / acute / obtuse angles (next steps). Mixing left and right with clockwise.",
     strands=["multiply (fluency)", "time (last month)", "subtract (last week)", "add (last term)"],
     checks=["Count in 5s: 30.", "Half of 8 is 4.", "4 quarters make 1 whole."],
-    gate="if halves and quarters of a whole are not secure, stay here. Run the TA pre-teach: stand up and make quarter and half turns together.",
+    gate="if halves and quarters of a whole are not secure, stay here. Run the instructional assistant pre-teach: stand up and make quarter and half turns together.",
     vocab=[("clockwise", "the way the hands of a clock turn"), ("counterclockwise", "the other way"), ("angle", "the amount of turn")],
     words=["“Which way did it turn: clockwise or counterclockwise?”", "“How far did it turn?”", "“Which way does it face now?”", "“How many quarter turns make a full turn?”"],
     routine="Find the start, follow the orange arrow, say the direction, count the quarter turns, say the sentence.",
@@ -132,7 +132,7 @@ attach(L, {
         N("In this problem we find half.", "Half is 1 of 2 equal parts: 8 split into 2 equal groups is 4 and 4.", ["Share 8 into 2 groups.", "Each group: 4."],
           "Frame: “Half of 8 is 4.”", "Share 8 counters.", "Writing 16 (double). Response: “Half is smaller.”", tools=[{"k": "counters", "n": 8}]),
         N("In this problem we count quarters.", "4 quarters make 1 whole: we will use quarter turns.", ["Count the parts: 4.", "Write 4."], "Frame: “4 quarters make 1 whole.”",
-          "Touch each quarter.", "Writing 1. Response: “Count the parts.”", stuck="Gate: if halves and quarters are not secure, run the TA pre-teach first.",
+          "Touch each quarter.", "Writing 1. Response: “Count the parts.”", stuck="Gate: if halves and quarters are not secure, run the instructional assistant pre-teach first.",
           tools=[{"k": "fractionbar", "den": 4, "shaded": 4}]),
     ],
     "ido": [

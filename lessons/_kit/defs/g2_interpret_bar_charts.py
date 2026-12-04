@@ -113,7 +113,7 @@ L["guide"] = guide(
     avoid="Drawing bar charts (next step). Counting the gridlines as 1s when the scale goes up in 2s or 10s.",
     strands=["multiply (fluency)", "data (last month)", "subtract (last week)", "add (last term)"],
     checks=["Count in 10s: 40.", "50 − 30 = 20.", "Read a tally: 7."],
-    gate="if counting in 2s and 10s is not secure, practice on a number line first. Run the TA pre-teach: read a bar chart with a scale in 1s.",
+    gate="if counting in 2s and 10s is not secure, practice on a number line first. Run the instructional assistant pre-teach: read a bar chart with a scale in 1s.",
     vocab=[("bar chart", "a chart that shows data with bars"), ("scale", "the numbers up the side: what each mark is worth"),
            ("how many more", "the difference: subtract")],
     words=["“What does the scale go up in?”", "“Where does the top of the bar reach?”", "“Which is the most? Which is the fewest?”", "“How many more? What do we do?”"],

@@ -398,7 +398,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[9, 10, 11], answer=10, correct_when='Points to or taps 10: 10', tool={'k': 'partwhole', 'whole': 10, 'parts': [2, 3, 5]}),
-        dict(mode='build', prompt='Put a counter on 6 red, 2 yellow, 2 blue.', correct_when='Builds it: 6 red, 2 yellow and 2 blue: 10 in all', tool={'k': 'tenframe', 'count': 10}),
+        dict(mode='build', prompt='Make 6 red, 2 yellow and 2 blue cubes.', correct_when='Builds it: 6 red, 2 yellow and 2 blue: 10 in all', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 0, 'color': 'red'}, {'kind': 'cube', 'n': 0, 'color': 'yellow'}, {'kind': 'cube', 'n': 0, 'color': 'blue'}]}),   # picture fixes (4 Dec): the ten frame tool has no blue; picture counters: a red, a yellow and a blue cube in the tray
         dict(mode='build', prompt='Put blue counters to make 10.', correct_when='Builds it: 4 blue counters drawn', tool={'k': 'tenframe', 'count': 1, 'count2': 5}),
         dict(mode='build', prompt='Put 10 counters.', correct_when='Builds it: any 3 parts that make 10, for example 3, 5 and 2', tool={'k': 'partmat', 'whole': 10, 'parts': [3, 5, 2], 'start': 'parts', 'kind': 'duck'}),
     ],

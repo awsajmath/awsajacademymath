@@ -25,8 +25,8 @@ L = dict(
     warm4=[
         dict(q=f'<p>How many dots? Circle the number.</p>{V(stack(dplate("2up", s=120), numcards([1, 2, 3], w=60, h=70, fs=48, gap=20), gap=18))}',
              a="2", slide="How many dots? Circle the number.", strand="Numbers to 3", when="last month"),
-        dict(q=f'<p>Circle the mistake.</p>{V(row(["cat", "dog", "cat", "dog", "dog", "cat"], s=70))}',
-             a="the second dog in a row (5th picture)", slide="Circle the mistake.", strand="Patterns", when="last month"),
+        dict(q=f'<p>Circle the mistake.</p>{V(row(["cat", "dog", "cat", "dog", "dog", "dog"], s=70))}',
+             a="the 5th picture (a dog; it should be a cat)", slide="Circle the mistake.", strand="Patterns", when="last month"),
     ],
     prereq=[
         dict(q=f'Circle the triangle.{V(boxshapes([("circle", None, 0), ("triangle", None, 0)], s=110))}', a="the triangle (right)", slide="Circle the triangle."),
@@ -340,7 +340,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Hold up the same number of fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'fingers', 'n': 3, 'hide': True}),
-        dict(mode='point', prompt='Point to the mistake.', answer=2, at=2, correct_when='Points to the second dog in a row (5th picture)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
+        dict(mode='point', prompt='Point to the mistake.', answer=5, at=5, correct_when='Points to the 5th picture (a dog; it should be a cat)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many dots.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2', tool={'k': 'dotcards', 'n': 2}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many chicks.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'countmat', 'n': 3, 'kind': 'counter', 'layout': 'line'}),
     ],

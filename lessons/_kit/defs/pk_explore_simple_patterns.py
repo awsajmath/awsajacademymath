@@ -57,11 +57,11 @@ L = dict(
     ),
     ido=[
         dict(prompt="What pattern do you see?", svg=swatch("spotty", 320, 220),
-             a="a spotty pattern",
-             notes="Show a spotty fabric or T-shirt. SAY: 'I see spots. Spot, spot, spot. Again and again. This is a spotty pattern.' All say: 'This is a spotty pattern.'"),
+             a="a spotted pattern",
+             notes="Show a spotted fabric or T-shirt. SAY: 'I see spots. Spot, spot, spot. Again and again. This is a spotted pattern.' All say: 'This is a spotted pattern.'"),
         dict(prompt="What pattern do you see?", svg=swatch("stripy", 320, 220),
-             a="a stripy pattern",
-             notes="Run a finger down each stripe: 'Stripe, stripe, stripe.' SAY: 'This is a stripy pattern.' All say it. Find stripes on clothes in the room."),
+             a="a striped pattern",
+             notes="Run a finger down each stripe: 'Stripe, stripe, stripe.' SAY: 'This is a striped pattern.' All say it. Find stripes on clothes in the room."),
     ],
     wedo=[
         dict(prompt="What pattern do you see?", svg=swatch("check", 320, 220),
@@ -73,15 +73,15 @@ L = dict(
         dict(prompt="Clap, jump, clap, jump. Copy the pattern.", svg=actions(["clap", "jump", "clap", "jump", "clap", "jump"], s=86),
              a="children copy: clap, jump, clap, jump",
              notes="Say and do: 'clap, jump, clap, jump.' Children join in. Then 'hands up, hands down'. SAY: 'We can do a pattern with actions too. I can hear a pattern.'"),
-        dict(prompt="Find a pattern in our classroom.", svg=shirts(["spotty", "stripy", "check", "star"], s=100),
+        dict(prompt="Find the T-shirts with a pattern. Then find a pattern in our classroom.", svg=shirts(["spotty", None, "stripy", "check", "star"], s=96, gap=18),
              a="any pattern named: “This is a ___ pattern.”",
              notes="Children look at clothes, rugs and walls. A child points to a pattern and names it with the stem. Others check: 'Does it happen again and again?'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the spotty T-shirt.", svg=_w(shirts([None, "spotty", "stripy"], s=110)),
-             a="the spotty T-shirt (middle)"),
+        dict(stars=1, prompt="Circle the spotted T-shirt.", svg=_w(shirts([None, "spotty", "stripy"], s=110)),
+             a="the spotted T-shirt (middle)"),
         dict(stars=1, prompt="Match the same patterns. Draw a line.", svg=match([swatch("stripy", 90, 70), swatch("spotty", 90, 70), swatch("star", 90, 70)], [swatch("star", 90, 70), swatch("stripy", 90, 70), swatch("spotty", 90, 70)], gap=50),
-             a="stripy to stripy, spotty to spotty, star to star"),
+             a="striped to striped, spotted to spotted, star to star"),
         dict(stars=2, prompt="Circle the check pattern.", svg=_w(side(*[frame(swatch(p, 120, 100), pad=6) for p in ("star", "check", "spotty")], gap=24)),
              a="the check pattern (middle)"),
         dict(stars=3, prompt="Complete the stripes.", svg=scarf(w=360, h=170, stripes_done=2),
@@ -89,7 +89,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Show a pattern. Say: “This is a ___ pattern.”", svg=shirts(["stripy", "spotty", "flower"], s=150), work="",
-             a="any shirt named: stripy, spotty or flower pattern"),
+             a="any shirt named: striped, spotted or flower pattern"),
     ],
 )
 L["warm4"] = [dict(L["warm"][0]["low"], strand="Capacity", when="last week"), dict(L["warm"][1]["high"], strand="Sorting", when="last month")]
@@ -101,25 +101,25 @@ L["guide_url"] = "https://drive.google.com/file/d/19DgydUApYqcyEuGN6CKyOtl8QGq8D
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A pattern shows the same thing again and again. Children find patterns and say: “This is a ___ pattern.”</p>
 <div class="dnm"><b>Do not miss:</b> ask “Does it happen again?” Patterns can be seen (stripes) and heard or done (clap, jump).</div>
-<h4>Key model</h4><p>Fabric and clothes: spotty, stripy, check, star, flower.</p>
+<h4>Key model</h4><p>Fabric and clothes: spotted, striped, check, star, flower.</p>
 <h4>Avoid</h4><p>Continuing a pattern or naming the repeating unit (next lesson).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: holds more (capacity, this week), red buttons (sorting, earlier). Read each prompt aloud.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape.</li><li>Copy an action: clap, jump.</li></ul>
 <div class="dnm"><b>Gate:</b> my turn, your turn with one jump and one clap before action patterns.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = the same thing again and again</li><li><b>spotty</b> = lots of spots</li><li><b>stripy</b> = lots of stripes</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = the same thing again and again</li><li><b>spotted</b> = lots of spots</li><li><b>striped</b> = lots of stripes</li></ul>
 <h4>Teacher words</h4><ul><li>“What pattern can you see?”</li><li>“What pattern can you hear?”</li><li>“What do you notice?”</li></ul>
 <h4>Routine</h4><p>Look, touch the repeats (spot, spot, spot), say the stem.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>A spotty fabric: spot, spot, spot.</li><li>A stripy fabric: stripe, stripe, stripe.</li><li>Say: “This is a ___ pattern.”</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>A spotted fabric: spot, spot, spot.</li><li>A striped fabric: stripe, stripe, stripe.</li><li>Say: “This is a ___ pattern.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Calls any picture a pattern:</b> “Does it happen again and again?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Check and star patterns, the clap and jump action pattern, find patterns in the classroom.</p>
 <h4>Watch for</h4><ul><li><b>Stops the action pattern after one go:</b> “Again! Clap, jump, clap, jump.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Fabric squares on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: find and name a spotty and a stripy pattern. Leave the ★★★ stripes until this is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: find and name a spotted and a striped pattern. Leave the ★★★ stripes until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes, talk and point)</h4><ul><li>Child points to a pattern and says: “This is a ___ pattern.”</li><li>If time: clap, tap, clap, tap. “Is it a pattern? Why?” (yes, it happens again)</li></ul>
-<h4>Show call</h4><p>Show a plain T-shirt and a stripy one. “Which has a pattern? How do you know?”</p>""",
+<h4>Show call</h4><p>Show a plain T-shirt and a striped one. “Which has a pattern? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“This is a ___ pattern.” “I can see a ___ pattern.” “I can hear a pattern.”</p><h4>Support</h4><p>Real fabric squares to touch and match.</p>
-<h4>Resources</h4><p>WRM Reception Autumn Block 2 Step 4 slides and adult-led ideas (pattern books, action patterns, In and Out the Dusty Bluebells, Bear Hunt). Materials: fabric squares and clothes with spotty, stripy, check, star and flower patterns; crayons.</p>""",
+<h4>Resources</h4><p>WRM Reception Autumn Block 2 Step 4 slides and adult-led ideas (pattern books, action patterns, In and Out the Dusty Bluebells, Bear Hunt). Materials: fabric squares and clothes with spotted, striped, check, star and flower patterns; crayons.</p>""",
 }
 L["warm_guide"] = _gd(intro="We start with capacity and sorting.", point="Warm-up is review: holds more (this week) and sort by color.",
                       ell="Say “holds more” and “red”, children repeat.", tier2="Show a real bucket and cup.",
@@ -133,51 +133,51 @@ for p, g in zip(L["prereq"], [
         watch="Doing a different action. Response: “Watch again. Clap. Jump. Same as me.”", stuck="Gate: my turn, your turn with one action at a time."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find and name patterns.", point="A pattern shows the same thing again and again.",
-                       ell="Pre-teach 3 words: pattern (point again and again), spotty (dot fingers), stripy (draw lines in the air).",
+                       ell="Pre-teach 3 words: pattern (point again and again), spotted (dot fingers), striped (draw lines in the air).",
                        student="“This is a ___ pattern.” Rehearse: choral, partner, on your own.",
                        tier2="Touch real fabric: spot, spot, spot.",
-                       watch="Saying “dots” and “lines” only. Response: “Yes. Dots again and again: a spotty pattern.”")
+                       watch="Saying “dots” and “lines” only. Response: “Yes. Dots again and again: a spotted pattern.”")
 for p, g in zip(L["ido"], [
-    _gd(intro="Look at this fabric. What do you see?", steps=["Touch the spots: spot, spot, spot.", "Say: “The spots happen again and again.”", "Say: “This is a spotty pattern.”"],
-        tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}], point="Spots again and again make a spotty pattern: the same thing repeats.", say="“What pattern can you see? What happens again and again?”", student="“This is a spotty pattern.”",
-        ell="Dot fingers in the air: spotty.", tier2="Touch real spotty fabric.", watch="Saying “black dots”. Response: “Yes. Spots again and again: spotty.”"),
-    _gd(intro="Look at this fabric. What do you see?", steps=["Run a finger down each stripe.", "Say: “stripe, stripe, stripe”.", "Say: “This is a stripy pattern.”"],
-        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Stripes"}], point="Stripes again and again make a stripy pattern.", say="“What do you notice? What happens again and again?”", student="“This is a stripy pattern.”",
-        ell="Draw lines in the air: stripy.", tier2="Touch real stripy fabric.", watch="Saying “lines”. Response: “Yes, lines again and again: stripes.”"),
+    _gd(intro="Look at this fabric. What do you see?", steps=["Touch the spots: spot, spot, spot.", "Say: “The spots happen again and again.”", "Say: “This is a spotted pattern.”"],
+        tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}], point="Spots again and again make a spotted pattern: the same thing repeats.", say="“What pattern can you see? What happens again and again?”", student="“This is a spotted pattern.”",
+        ell="Dot fingers in the air: spotted.", tier2="Touch real spotted fabric.", watch="Saying “black dots”. Response: “Yes. Spots again and again: spotted.”"),
+    _gd(intro="Look at this fabric. What do you see?", steps=["Run a finger down each stripe.", "Say: “stripe, stripe, stripe”.", "Say: “This is a striped pattern.”"],
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Stripes"}], point="Stripes again and again make a striped pattern.", say="“What do you notice? What happens again and again?”", student="“This is a striped pattern.”",
+        ell="Draw lines in the air: striped.", tier2="Touch real striped fabric.", watch="Saying “lines”. Response: “Yes, lines again and again: stripes.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Look at this fabric. What pattern?", steps=["Look: lines across and lines down.", "Say: “This is a check pattern.”"],
         tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Check"}], point="A check pattern has lines across and lines down, again and again.", say="“What pattern can you see? How is it different from stripes?”", student="“This is a check pattern.”",
-        ell="Teach “check” with a gesture: hands crossing.", tier2="Touch a check cloth.", watch="Calling it stripy. Response: “Stripes go one way. Here lines go across AND down: check.”"),
+        ell="Teach “check” with a gesture: hands crossing.", tier2="Touch a check cloth.", watch="Calling it striped. Response: “Stripes go one way. Here lines go across AND down: check.”"),
     _gd(intro="Look at this fabric. What pattern?", steps=["Point to the stars.", "Say: “stars again and again”.", "Say: “This is a star pattern.”"],
         tools=[{"k": "objects", "kind": "star", "n": 8, "color": "yellow", "label": "Stars"}], point="A picture can repeat too: stars again and again make a star pattern.", say="“What pattern do you see? How do you know it is a pattern?”", student="“This is a star pattern.”",
         ell="Frame: “This is a ___ pattern.”", tier2="Point to each star with the child.", watch="Naming one star only. Response: “One star? Or stars again and again? Again and again is a pattern.”"),
     _gd(intro="Listen and watch: clap, jump, clap, jump.", steps=["Say and do: clap, jump.", "Do it again.", "Children join in."],
-        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 1, "items": "colors", "label": "Clap, jump"}], point="Patterns can be done and heard too: clap, jump repeats again and again.", say="“What pattern can you hear? What repeats?”", student="“Clap, jump, clap, jump.”",
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 1, "items": "colors", "label": "AB, like clap, jump"}], point="Patterns can be done and heard too: clap, jump repeats again and again.", say="“What pattern can you hear? What repeats?”", student="“Clap, jump, clap, jump.”",
         ell="Say each action word as you do it.", tier2="Partner does it with the child.", watch="Clap, clap, jump. Response: “Watch: clap, jump. The same part again.”"),
     _gd(intro="Look around our classroom. Find a pattern.", steps=["Look at clothes, rugs, walls.", "Point to a pattern.", "Say the stem."],
         tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}, {"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Stripes"}, {"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Check"}, {"k": "objects", "kind": "star", "n": 8, "color": "yellow", "label": "Stars"}], point="Patterns are all around us: anything that repeats again and again.", say="“Where can you see a pattern? How do you know it is a pattern?”", student="“This is a ___ pattern.”",
-        ell="Frame: “I can see a ___ pattern.”", tier2="Give 2 choices: “Spotty or stripy?”", watch="Pointing to a plain wall. Response: “Does anything happen again and again on it?”"),
+        ell="Frame: “I can see a ___ pattern.”", tier2="Give 2 choices: “Spotted or striped?”", watch="Pointing to a plain wall. Response: “Does anything happen again and again on it?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="Look at the 3 T-shirts. Find the spotty one.", steps=["Look at each T-shirt.", "Find the spots.", "Circle the spotty T-shirt."],
-        tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}], point="★ The spotty T-shirt has spots again and again.", ell="Frame: “This is a spotty pattern.”", tier2="Touch real spotty fabric first.",
-        tell="“Spotty has spots.”", watch="Circling the stripy T-shirt. Response: “Spots or stripes? Which shirt has spots again and again?”"),
-    _gd(intro="Match the same patterns.", steps=["Touch the stripy square.", "Find the other stripy square.", "Draw a line.", "Do the next ones."],
+    _gd(intro="Look at the 3 T-shirts. Find the spotted one.", steps=["Look at each T-shirt.", "Find the spots.", "Circle the spotted T-shirt."],
+        tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}], point="★ The spotted T-shirt has spots again and again.", ell="Frame: “This is a spotted pattern.”", tier2="Touch real spotted fabric first.",
+        tell="“Spotted has spots.”", watch="Circling the striped T-shirt. Response: “Spots or stripes? Which shirt has spots again and again?”"),
+    _gd(intro="Match the same patterns.", steps=["Touch the striped square.", "Find the other striped square.", "Draw a line.", "Do the next ones."],
         tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Stripes"}, {"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}, {"k": "objects", "kind": "star", "n": 8, "color": "yellow", "label": "Stars"}], point="★ Match by the pattern: the same thing repeats on both.", ell="Name each pattern as you match.", tier2="Do the first line together.",
         tell="“Same pattern, same pattern.”", watch="Matching by color only. Response: “Same color is not same pattern. Spots? Stars?”"),
     _gd(intro="Look at the 3 squares. Find the check pattern.", steps=["Look at each square.", "Find lines across and down.", "Circle it."],
         tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Check"}], point="★★ A check pattern has lines across and down.", ell="Frame: “This is a check pattern.”", tier2="Show a real check cloth.",
-        tell="“Check has lines across and down.”", watch="Circling the spotty square. Response: “Lines across and down? Spots are dots.”"),
-    _gd(intro="The scarf has 2 stripes. Make it stripy.", steps=["Look at the 2 red stripes.", "Find the dashed stripes.", "Color each one red."],
-        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "colors", "label": "Stripes"}], point="★★★ Stripes go again and again, so every dashed stripe gets the same color.", ell="Frame: “This is a stripy pattern.”", tier2="Color one stripe together.",
+        tell="“Check has lines across and down.”", watch="Circling the spotted square. Response: “Lines across and down? Spots are dots.”"),
+    _gd(intro="The scarf has 2 stripes. Make it striped.", steps=["Look at the 2 red stripes.", "Find the dashed stripes.", "Color each one red."],
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "colors", "label": "Stripes"}], point="★★★ Stripes go again and again, so every dashed stripe gets the same color.", ell="Frame: “This is a striped pattern.”", tier2="Color one stripe together.",
         tell="“Color every dashed stripe.”", watch="Coloring the gaps. Response: “Color the dashed stripes only, so stripe and gap repeat.”",
         reveals="Makes a pattern that repeats. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Look at the T-shirts. Show a pattern.", steps=["Point to one T-shirt.", "Say: “This is a ___ pattern.”"],
         tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Stripes"}, {"k": "objects", "kind": "ball", "n": 8, "color": "red", "label": "Spots"}], point="Notice and name a pattern; say what repeats.", reveals="Names a pattern with the stem. Note who needs the word given.",
-        ell="Frame: “This is a ___ pattern.”", tier2="Give a choice: “Spotty or stripy?”",
+        ell="Frame: “This is a ___ pattern.”", tier2="Give a choice: “Spotted or striped?”",
         watch="No pattern word. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
@@ -216,15 +216,15 @@ _sup26(L, {
         ([{"k": "objects", "items": [{"kind": "star", "n": 1, "color": "yellow"}]}, {"k": "shapes2d", "shape": "circle"}],
          _S(["Hold a star shape and a circle shape.", "Feel the points on the star. Feel the round circle."], ["Point to each shape.", "Count the points on the star: 5. The circle has none."],
             "“The star has points. The circle is round.”", [{"k": "objects", "items": [{"kind": "star", "n": 1, "color": "yellow"}]}, {"k": "shapes2d", "shape": "circle", "show": ["sides"]}])),
-        ([{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 0, "items": "colors", "label": "Clap, jump"}],
+        ([{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 0, "items": "colors", "label": "AB, like clap, jump"}],
          _S(["Say “clap” and clap. Say “jump” and jump.", "The child does the same after you."], ["Point to the clap picture, then the jump picture.", "Do each one as you point."],
             "“First clap, then jump.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 1, "items": "colors"}])),
     ],
     "ido": [
-        _S(["Hold up spotty fabric.", "Touch each spot: spot, spot, spot.", "The spots go again and again."], ["Draw a square.", "Draw spots all over it."],
-           "“Spots again and again make a spotty pattern.”", [_SP]),
-        _S(["Hold up stripy fabric.", "Run a finger down each stripe: stripe, stripe, stripe."], ["Draw lines across a square, one under another.", "Color every other stripe."],
-           "“Stripes again and again make a stripy pattern.”", [_ST]),
+        _S(["Hold up spotted fabric.", "Touch each spot: spot, spot, spot.", "The spots go again and again."], ["Draw a square.", "Draw spots all over it."],
+           "“Spots again and again make a spotted pattern.”", [_SP]),
+        _S(["Hold up striped fabric.", "Run a finger down each stripe: stripe, stripe, stripe."], ["Draw lines across a square, one under another.", "Color every other stripe."],
+           "“Stripes again and again make a striped pattern.”", [_ST]),
     ],
     "wedo": [
         _S(["Hold up check fabric (a tea towel).", "Run a finger across a line, then down a line."], ["Draw lines across a square, then lines down.", "Color every other little square."],
@@ -232,22 +232,22 @@ _sup26(L, {
         _S(["Hold up star fabric or wrapping paper.", "Touch each star: star, star, star."], ["Draw a square.", "Draw stars all over it."],
            "“Stars again and again make a star pattern.”", [_STAR]),
         _S(["Clap, jump, clap, jump with the class.", "Say each word as you do it."], ["Point to each picture and do it.", "Say what comes next: clap."],
-           "“Clap, jump goes again and again: a pattern.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 1, "items": "colors", "label": "Clap, jump"}]),
+           "“Clap, jump goes again and again: a pattern.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 1, "items": "colors", "label": "AB, like clap, jump"}]),
         _S(["Walk round the room with a child.", "Touch a pattern on a rug, a shirt or the wall.", "Ask: “What goes again and again?”"], ["Point to each T-shirt and name its pattern.", "Find one like it in the room."],
            "“If it happens again and again, it is a pattern.”", [_SP, _ST, _STAR]),
     ],
     "youdo": [
-        _S(["Touch spotty fabric, then plain and stripy fabric."], ["Point to each T-shirt.", "Find the spots. Circle that T-shirt."],
-           "“Spots again and again: spotty.”", [_SP]),
-        _S(["Give out fabric squares: stripy, spotty, star.", "Put each one on the one that is the same."], ["Name the first pattern.", "Find the same one on the other side. Draw a line."],
+        _S(["Touch spotted fabric, then plain and striped fabric."], ["Point to each T-shirt.", "Find the spots. Circle that T-shirt."],
+           "“Spots again and again: spotted.”", [_SP]),
+        _S(["Give out fabric squares: striped, spotted, star.", "Put each one on the one that is the same."], ["Name the first pattern.", "Find the same one on the other side. Draw a line."],
            "“Same pattern, same thing again and again.”", [_ST, _SP, _STAR]),
-        _S(["Hold up check, star and spotty fabric.", "Find the one with lines across and down."], ["Run a finger along the lines on each square.", "Circle the one with lines across and down."],
+        _S(["Hold up check, star and spotted fabric.", "Find the one with lines across and down."], ["Run a finger along the lines on each square.", "Circle the one with lines across and down."],
            "“Lines across and down: check.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 4, "blanks": 0, "items": "colors", "label": "Check"}]),
         _S(["Lay red and white paper strips: red, white, red, white.", "Add the next strips the same way."], ["Point to each stripe and say its color.", "Color each dashed stripe red, like the others."],
            "“Stripes go again and again, so every dashed stripe is red.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "colors", "label": "Stripes"}]),
     ],
     "exit": [
-        _S(["Hold up stripy, spotty and flower fabric.", "The child picks one and touches what repeats."], ["Point to a T-shirt.", "Say what you see again and again."],
+        _S(["Hold up striped, spotted and flower fabric.", "The child picks one and touches what repeats."], ["Point to a T-shirt.", "Say what you see again and again."],
            "“This is a ___ pattern.”", [_ST, _SP, {"k": "objects", "kind": "flower", "n": 8, "color": "pink", "label": "Flowers"}]),
     ],
 })
@@ -320,25 +320,25 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the star.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the star (on the right)', tool={'k': 'objects', 'items': [{'kind': 'star', 'n': 1, 'color': 'yellow'}]}),
-        dict(mode='build', prompt='Copy me: clap, jump.', correct_when='Builds it: the child claps, then jumps', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 1, 'blanks': 0, 'items': 'colors', 'label': 'Clap, jump'}),
+        dict(mode='say', prompt='Copy me: clap, jump.', frame='I clap, then I ___.', correct_when='Does it (or says it while the adult does it): the child claps, then jumps'),
     ],
     "ido": [
-        dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a spotty pattern', tool={'k': 'objects', 'kind': 'ball', 'n': 8, 'color': 'red', 'label': 'Spots'}),
-        dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a stripy pattern', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
+        dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a spotted pattern', tool={'k': 'objects', 'kind': 'ball', 'n': 8, 'color': 'red', 'label': 'Spots'}),
+        dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a striped pattern', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
     ],
     "wedo": [
         dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a check pattern', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Check'}),
         dict(mode='say', prompt='What pattern do you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a star pattern', tool={'k': 'objects', 'kind': 'star', 'n': 8, 'color': 'yellow', 'label': 'Stars'}),
-        dict(mode='build', prompt='Clap, jump, clap, jump, then copy the pattern.', correct_when='Builds it: children copy: clap, jump, clap, jump', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 3, 'blanks': 1, 'items': 'colors', 'label': 'Clap, jump'}),
-        dict(mode='point', prompt='Point to a pattern in our classroom.', correct_when='Points to any pattern named: “This is a ___ pattern.”', tool={'k': 'objects', 'kind': 'ball', 'n': 8, 'color': 'red', 'label': 'Spots'}),
+        dict(mode='say', prompt='Clap, jump, clap, jump: copy the pattern.', frame='Clap, jump, clap, ___.', correct_when='Does it (or says it while the adult does it): children copy: clap, jump, clap, jump'),
+        dict(mode='point', prompt='Point to the T-shirts with a pattern.', choices=[1, 2, 3, 4, 5], at=[1, 3, 4, 5], answers=[1, 3, 4, 5], correct_when='Points to the spotty, stripy, check and star T-shirts (not the plain one); then names a pattern in the classroom: “This is a ___ pattern.”'),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the spotty T-shirt.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the spotty T-shirt (middle)', tool={'k': 'objects', 'kind': 'ball', 'n': 8, 'color': 'red', 'label': 'Spots'}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['stripy', 'stripy'], ['spotty', 'spotty'], ['star', 'star']], correct_when='Moves or points each one to its match: stripy to stripy; spotty to spotty; star to star', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
+        dict(mode='point', prompt='Point to the spotted T-shirt.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the spotted T-shirt (middle)', tool={'k': 'objects', 'kind': 'ball', 'n': 8, 'color': 'red', 'label': 'Spots'}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['stripy', 'stripy'], ['spotty', 'spotty'], ['star', 'star']], correct_when='Moves or points each one to its match: striped to striped; spotted to spotted; star to star', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
         dict(mode='point', prompt='Point to the check pattern.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the check pattern (middle)', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Check'}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to the dashed stripes colored in red', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 2, 'blanks': 2, 'items': 'colors', 'label': 'Stripes'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say: “This is a ___ pattern.”?', frame='This is a ___ pattern.', correct_when='Says it (or points while the adult says it): any shirt named: stripy, spotty or flower pattern', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
+        dict(mode='say', prompt='Say: “This is a ___ pattern.”?', frame='This is a ___ pattern.', correct_when='Says it (or points while the adult says it): any shirt named: striped, spotted or flower pattern', tool={'k': 'patternmaker', 'pattern': 'AB', 'repeats': 4, 'blanks': 0, 'items': 'colors', 'label': 'Stripes'}),
     ],
 })

@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Teaching rounding rules to learn by heart: use the number line. Changing a 2-digit number to 0.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, shapes, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add hundreds: 300 + 500 = 800.</li><li>599 is closer to 600.</li><li>Subtract hundreds: 700 − 200 = 500.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say which hundred a number is closer to, practice on a number line first. Every estimate uses it. TA pre-teach: 119 + 486 on two number lines.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say which hundred a number is closer to, practice on a number line first. Every estimate uses it. instructional assistant pre-teach: 119 + 486 on two number lines.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a number close to the answer</li><li><b>closer to</b> = nearer on the number line</li><li><b>about</b> = close to, not exact</li></ul>
 <h4>Teacher words</h4><ul><li>“Which hundred is it closer to?”</li><li>“What is your estimate?”</li><li>“Is your answer close to your estimate? Is it sensible?”</li></ul>
 <h4>Routine</h4><p>Find the close number for each, work out the estimate, work out the exact answer, compare the two.</p>""",
