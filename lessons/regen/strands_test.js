@@ -86,6 +86,8 @@ function checkProblem(mod, p, what) {
   p.answerParts.forEach((pt, i) => {
     const shown = String(s.answer[i] || ''), b = p.boxes[i];
     if (b.symbol) { ok(b.n === 1 && /^[<>=]$/.test(pt), what + ': symbol box'); return; }
+    // an optional empty box: a part of spaces only, blank in the key too (meta.emptyOk; e.g. a G5 factor-pair row not needed)
+    if (/^ +$/.test(pt)) { ok(!!(p.meta && p.meta.emptyOk) && b.n === pt.length && !b.commas.length && !b.point && shown === pt, what + ': an empty box only where the type allows it'); return; }
     ok(/^\d+$/.test(pt) && b.n === pt.length, what + ': box has one space per digit');
     ok((shown.match(/,/g) || []).length === b.commas.length, what + ': commas sit between the spaces');
     ok(!!b.point === shown.includes('.'), what + ': decimal circles only for a decimal');

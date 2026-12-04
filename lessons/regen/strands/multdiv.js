@@ -673,15 +673,31 @@
   };
 
   // ---- 13. all the factors of a number
+  // G3 and G4: one joined box per factor (Tim, 4 Dec: the count of boxes is a helpful check there).
+  // G5: factor pairs (Tim, 4 Dec), one row "[] × []" per pair. Every problem in a tier has the SAME
+  // number of rows (the most pairs any number in the tier has), so the rows do not tell how many pairs
+  // there are; rows not needed stay empty ("Some rows may be empty."). An empty row is a part made of a
+  // space: the engine draws it as one blank digit space and the key leaves it blank (meta.emptyOk).
+  var G5_PAIRS = [{ lo: 6, hi: 20, fmin: 3, fmax: 6, simple: 1 }, { lo: 21, hi: 50, fmin: 3, fmax: 8, simple: 1 },
+    { lo: 51, hi: 100, fmin: 3, fmax: 8, simple: 1 }, { lo: 51, hi: 100, fmin: 9, fmax: 12, simple: 1 }];
+  function pairsOf(n) { var out = []; for (var i = 1; i * i <= n; i++) if (n % i === 0) out.push([i, n / i]); return out; }
+  G5_PAIRS.forEach(function (t) {
+    t.rows = 0;
+    for (var x = t.lo; x <= t.hi; x++) { var c = factorsOf(x).length; if (c >= t.fmin && c <= t.fmax) t.rows = Math.max(t.rows, pairsOf(x).length); }
+  });
   D.multdiv_factors = {
-    label: 'Find all the factors', grades: ['G3', 'G4', 'G5'],
+    label: 'Find all the factors (G5: factor pairs)', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 1, G5: 2 },
-    tiers: function () { return [{ lo: 6, hi: 20, simple: 1 }, { lo: 21, hi: 50, simple: 1 }, { lo: 51, hi: 100, simple: 1 }]; },
-    pick: function (r, t) {
-      var n = inRange(r, t.lo, t.hi, function (x) { var f = factorsOf(x).length; return f >= 3 && f <= 8; });
-      return { n: n };
+    tiers: function (P) {
+      if (P && P.grade === 'G5') return G5_PAIRS.map(function (t) { return Object.assign({}, t); });
+      return [{ lo: 6, hi: 20, simple: 1 }, { lo: 21, hi: 50, simple: 1 }, { lo: 51, hi: 100, simple: 1 }];
     },
-    build: function (v) {
+    pick: function (r, t) {
+      var n = inRange(r, t.lo, t.hi, function (x) { var f = factorsOf(x).length; return f >= (t.fmin || 3) && f <= (t.fmax || 8); });
+      return t.rows ? { n: n, rows: t.rows } : { n: n };
+    },
+    build: function (v, P) {
+      if (P && P.grade === 'G5') return factorPairs(v);
       var f = factorsOf(v.n), pairs = [];
       for (var i = 0; i < f.length && f[i] * f[i] <= v.n; i++) pairs.push(f[i] + ' × ' + v.n / f[i]);
       var steps = [
@@ -695,6 +711,24 @@
       };
     }
   };
+  function factorPairs(v) {
+    var pr = pairsOf(v.n), fc = factorsOf(v.n).length, rows = v.rows;
+    if (!rows) G5_PAIRS.forEach(function (t) { if (!rows && v.n >= t.lo && v.n <= t.hi && fc >= t.fmin && fc <= t.fmax) rows = t.rows; });
+    rows = Math.max(rows || 0, pr.length);
+    var ans = [];
+    for (var i = 0; i < rows; i++) ans.push(i < pr.length ? String(pr[i][0]) : ' ', i < pr.length ? String(pr[i][1]) : ' ');
+    var text = pr.map(function (q) { return q[0] + ' × ' + q[1]; }), last = pr[pr.length - 1];
+    var steps = [
+      { text: 'Start with 1 × ' + v.n + '.', change: '1 × ' + v.n, say: '1 and the number itself are always a pair.' },
+      { text: 'Try 2, 3, 4 and so on, in order.', change: text.slice(1, 3).join(', ') || 'no more yet', say: 'Does it divide with none left over? Then write the pair.' },
+      { text: 'Stop when the pairs meet.', change: last[0] + ' × ' + last[1], say: 'When the next pair turns around, we have them all.' },
+      { text: 'Leave the other rows empty.', change: text.join(', ') + (rows > pr.length ? '; ' + (rows - pr.length) + ' empty' : '') + ' ', say: 'The factor pairs of ' + v.n + ' are ' + text.join(', ') + '.' }];
+    return {
+      prompt: 'Find all the factor pairs of ' + v.n + '. Some rows may be empty.', frame: '', picture: '', ans: ans, join: ', ', leak: 'joined', steps: steps,
+      mistake: 'Missing a pair (for example ' + text[text.length - 1] + '), or writing a pair twice.',
+      meta: { n: v.n, rows: rows, format: 'pairs', join: '×', emptyOk: true, answerText: text.join(', ') }
+    };
+  }
 
   // ---- 14. order of operations (G5)
   D.multdiv_orderops = {
@@ -815,6 +849,7 @@
   demo('multdiv_divide', 'G4, 756 ÷ 6', 'G4', 2, { n: 756, d: 6 }, 'Grade 4 · Short division · We Do 2');
   demo('multdiv_remainder', 'G4, 27 ÷ 4', 'G4', 0, { n: 27, d: 4, pic: true }, 'Grade 4 · Divide with remainders · You Do 1');
   demo('multdiv_factors', 'G4, factors of 45', 'G4', 1, { n: 45 }, 'Grade 4 · Factors · We Do 3');
+  demo('multdiv_factors', 'G5, factor pairs of 24', 'G5', 1, { n: 24 }, 'Grade 5 · Factors · I Do 3 (work in order, stop when the pairs meet)');
   demo('multdiv_orderops', 'G5, 4 + 3 × 5', 'G5', 0, { e: '4 + 3 × 5', s: [['3 × 5', 15], ['4 + 15', 19]], kind: 'mix2' }, 'Grade 5 · Order of operations · You Do 1');
   demo('multdiv_machine', 'G5, input 3, × 5, + 4', 'G5', 1, { input: 3, rules: [['×', 5], ['+', 4]], output: 19, back: false }, 'Grade 5 · 2-step function machines · Exit ticket 1');
 

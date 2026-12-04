@@ -153,8 +153,19 @@ const raw = {
     return { answer: [fmt(q), String(r)], score: [digits(d), digits(n), p.picture ? 0 : 1] };
   },
   multdiv_factors(p) {
+    const cls = (n) => (n <= 20 ? 0 : n <= 50 ? 1 : 2);
+    const m = /^Find all the factor pairs of (\d+)\. Some rows may be empty\.$/.exec(p.prompt);
+    if (m) { // G5: one row of 2 boxes per pair; the row count is what the student sees
+      const n = +m[1], rows = p.boxes.length / 2, f = factorsOf(n), pr = f.filter((x) => x * x <= n).map((x) => [x, n / x]);
+      check(p.grade === 'G5' && Number.isInteger(rows) && rows >= pr.length, 'multdiv_factors: G5 has a row for every factor pair');
+      const ans = [];
+      for (let i = 0; i < rows; i++) ans.push(i < pr.length ? String(pr[i][0]) : ' ', i < pr.length ? String(pr[i][1]) : ' ');
+      check(pr.every((q) => q[0] * q[1] === n && q[0] <= q[1]) && new Set(pr.map((q) => q[0])).size === pr.length, 'multdiv_factors: the pairs are exactly the factor pairs');
+      return { answer: ans, score: [rows, cls(n)] };
+    }
     const n = +/^Find all the factors of (\d+)\.$/.exec(p.prompt)[1];
-    return { answer: factorsOf(n).map(String), score: [n <= 20 ? 0 : n <= 50 ? 1 : 2] };
+    check(p.grade !== 'G5', 'multdiv_factors: G5 asks for factor pairs');
+    return { answer: factorsOf(n).map(String), score: [cls(n)] };
   },
   multdiv_orderops(p) {
     const e = /^(.*) = \[\]$/.exec(p.frame)[1], v = evaluate(e);
@@ -251,6 +262,21 @@ function checkProblem(p, what) {
   return s;
 }
 
+// G5 factor pairs: the row count is the same for every number in a tier (it does not tell how many pairs),
+// and it is never less than the most pairs a number in that tier has.
+function extraChecks(okf, RUNS) {
+  const tiers = R.tiers('multdiv_factors', { grade: 'G5' });
+  tiers.forEach((t, i) => {
+    const rows = new Set(); let most = 0;
+    for (let seed = 1; seed <= Math.max(200, RUNS * 4); seed++) {
+      const p = R.generate('multdiv_factors', { grade: 'G5', tier: i }, 'same', seed), n = +/pairs of (\d+)/.exec(p.prompt)[1];
+      rows.add(p.boxes.length / 2); most = Math.max(most, factorsOf(n).filter((x) => x * x <= n).length);
+    }
+    okf(rows.size === 1, 'multdiv_factors G5 tier ' + i + ': the same number of rows for every number');
+    okf([...rows][0] >= most, 'multdiv_factors G5 tier ' + i + ': enough rows for the most pairs');
+  });
+}
+
 // run every type, grade and parameter set
 function run(RUNS) {
   RUNS = RUNS || 60;
@@ -291,13 +317,14 @@ function run(RUNS) {
     pg.problems.forEach((p) => { problems++; checkProblem(p, what); });
     ok(JSON.stringify(R.practicePage(items, opts, 'v' + seed)) === JSON.stringify(pg), what + ': same code, same page');
   }
+  extraChecks(ok, RUNS);
   // speed
   const t1 = Date.now(); for (let i = 0; i < 200; i++) R.generate('multdiv_column', { grade: 'G5' }, 'harder', i);
   ok((Date.now() - t1) / 200 < 50, 'speed: under 50 ms a problem');
   return problems;
 }
 
-module.exports = { strand: 'multdiv', strandId: 'multiplication-division-operations', solve, params: PARAMS, pages, checkProblem, run, stats: () => ({ pass, fail, fails }) };
+module.exports = { strand: 'multdiv', strandId: 'multiplication-division-operations', solve, params: PARAMS, pages, checkProblem, run, extra: (H, RUNS) => extraChecks(H.ok, RUNS), stats: () => ({ pass, fail, fails }) };
 
 if (require.main === module) {
   const t0 = Date.now(), problems = run(+(process.argv[2] || 60));

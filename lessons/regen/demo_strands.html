@@ -169,6 +169,12 @@ function answerHTML(p, key, scale, avail) {
     if (avail) cm = Math.min(cm, avail / wide / 37.8);
     return f === 'fraction' ? fracHTML(p, 0, cm, key) : '<span class="mixed">' + boxHTML(p.boxes[0], p.answerParts[0], cm, key) + fracHTML(p, 1, cm, key) + '</span>';
   }
+  if (f === 'pairs') { // multdiv G5 factor pairs: one "[] × []" row per pair, top to bottom (2 columns past 3 rows); rows not needed stay blank
+    const rows = p.boxes.length / 2, cols = rows > 3 ? 2 : 1;
+    let h = '';
+    for (let i = 0; i < p.boxes.length; i += 2) h += '<span style="display:flex;align-items:center;gap:.25em">' + boxHTML(p.boxes[i], p.answerParts[i], cm, key) + '<span class="plus">×</span>' + boxHTML(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
+    return '<span style="display:inline-grid;grid-auto-flow:column;grid-template-rows:repeat(' + Math.ceil(rows / cols) + ',auto);gap:.3em 1.2em">' + h + '</span>';
+  }
   if (f === 'fractions') { // a list of fractions: meta.groups = [[numerator index, denominator index], ...]
     const groups = p.meta.groups || p.boxes.map((b, i) => [2 * i, 2 * i + 1]).slice(0, p.boxes.length / 2);
     return groups.map((g) => fracHTML(p, g[0], cm, key)).join('<span class="plus">,</span>');
@@ -198,6 +204,8 @@ function frameHTML(p, key, cm, avail) {
 function inFrame(p) { const h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
 function problemHTML(p, opts) {
   opts = opts || {};
+  // the key draws meta.keyPicture (a finished picture, answer parts in red) when the type gives one
+  if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
   const cm = opts.scale || 1, big = !p.picture;
   const fr = frameHTML(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
