@@ -72,7 +72,7 @@ L = dict(
         dict(stars=1, prompt="Draw the same again. Make double 2.", svg=_w(stack(F(grid_of("apple", 2, per=2, s=80, gap=24)), _empty(240, 130), gap=24)),
              a="2 apples drawn: double 2 is 4"),
         dict(stars=1, prompt="Make double 3. Draw 3 more.", svg=_w(tenframe(3, s=64)), a="3 counters drawn in the bottom row: 6"),
-        dict(stars=2, prompt="Put 4 in the pot. Circle what comes out.", svg=_w(stack(side(die(4, s=70), arrow(50, 30), magic_pot(130), gap=10),
+        dict(stars=2, prompt="Put 4 in the doubling pot. Circle what comes out.", svg=_w(stack(side(die(4, s=70), arrow(50, 30), magic_pot(130), gap=10),
                                                                                        numcards([6, 7, 8], w=56, h=62, fs=44, gap=18, write=False), gap=16)),
              a="8 (double 4 is 8)"),
         dict(stars=3, prompt="Make the wings the same. Draw the spots.", svg=_w(ladybug(3, 0, s=230)), a="3 spots drawn on the other wing: double 3 is 6"),
@@ -333,7 +333,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 strawberries. “Double 1 is 2.”', tool={'k': 'matchline', 'a': 1, 'b': 1, 'kind_a': 'strawberry', 'kind_b': 'strawberry'}),
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 dice of 4: 8 dots. “Double 4 is 8.”', tool={'k': 'dotcards', 'n': 8, 'layout': 'domino', 'parts': [4, 4]}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many come out.', choices=[7, 8, 9], answer=8, correct_when='Points to or taps 8: 2 dice of 4: 8 dots. “Double 4 is 8.”', tool={'k': 'dotcards', 'n': 8, 'layout': 'domino', 'parts': [4, 4]}),
     ],
     "wedo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[5, 6, 7], answer=6, correct_when='Points to or taps 6: 6 cubes: 3 and 3. “Double 3 is 6.”', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'cube', 'kind_b': 'cube'}),
@@ -347,6 +347,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make the wings the same.', correct_when='Builds it: 3 spots drawn on the other wing: double 3 is 6', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'spot', 'kind_b': 'spot'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 more in the bottom row: double 4 is 8; then makes double 3 with ...', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many in all.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (the 8 card): 4 more in the bottom row: double 4 is 8; then makes double 3 with ...', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
     ],
 })
