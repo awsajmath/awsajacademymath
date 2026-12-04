@@ -17,9 +17,9 @@
   {"n": 15, "say": "Let's check your translations.", "ask": "Why is Y to X 2 left and 3 down?", "look_for": {"right": "1: 4 squares right · 2: 4 squares left and 2 squares down · 3: X to Y: 2 right, 3 up; Y to X: 2 left, 3 down.", "mistake": "Writes 6 for box 1: gives the coordinate, not the jumps."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which way does the point move?", "look_for": {"right": "2 squares right", "mistake": "Writes 3: counts the lines, not the jumps."}},
   {"n": 17, "say": "Count the jumps from C to D.", "ask": "Is D higher or lower than C?", "look_for": {"right": "3 squares down", "mistake": "Says 3 squares up: reads the wrong way."}},
-  {"n": 18, "say": "Count across first, then up or down.", "ask": "How many squares right is F from E?", "look_for": {"right": "2 squares right and 3 squares up", "mistake": "Writes only one direction."}},
+  {"n": 18, "say": "Count across first, then up or down.", "ask": "How many squares right is F from E?", "look_for": {"right": "2 squares right and 3 squares up", "mistake": "Writes only 2 squares right: forgets the 3 squares up."}},
   {"n": 19, "say": "Use the same corner on both rectangles.", "ask": "Where does the corner at (5, 4) go?", "look_for": {"right": "4 squares left and 3 squares down", "mistake": "Counts from different corners on A and B."}},
-  {"n": 20, "say": "Check each sentence on the grid.", "ask": "From C, which way is A?", "look_for": {"right": "The first 3 are true; C to A is 3 left and 3 down.", "mistake": "Circles the last one: keeps right and up for the way back."}},
+  {"n": 20, "say": "Check each sentence on the grid.", "ask": "From C, which way is A?", "look_for": {"right": "The first 3 are true; C to A is 3 left and 3 down.", "mistake": "Circles the last one: changes up to down but keeps right."}},
   {"n": 21, "say": "M moves to (5, 3), and every corner moves the same way.", "ask": "How far right and up does M move?", "look_for": {"right": "3 squares right and 2 squares up; new vertices (5, 3), (7, 3), (6, 5)", "mistake": "Moves only M and leaves the other corners."}},
-  {"n": 22, "say": "Count across first, then up.", "ask": "How many squares up is Y from X?", "look_for": {"right": "2 squares right and 5 squares up", "mistake": "Writes only one direction."}}
+  {"n": 22, "say": "Count across first, then up.", "ask": "How many squares up is Y from X?", "look_for": {"right": "2 squares right and 5 squares up", "mistake": "Writes only 5 squares up: forgets the 2 squares right."}}
  ]}
