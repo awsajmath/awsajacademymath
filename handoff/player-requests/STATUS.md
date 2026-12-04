@@ -27,6 +27,15 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    when a lesson opens, so taps open pictures and problems big; when on, a tap colors instead. Fixed on the way: Magic
    color's tap handler did not know the new toolbar, so a second tap on the button could not turn it off (magic.js).
 
+8. **Regenerate buttons on the problem, slides and PDF** (`regenbtns.js`, `regenview.js`, `regen_matches.json` from
+   `build_regen_matches.py`): each lesson problem the Regenerate engine can make again has icon buttons in its corner:
+   Easier, Same (a new version: v1, v2 ...), Harder, Practice page (8 problems and a key, new tab, Print), Feedback.
+   Easier / Harder are left out where the engine says there is no easier / harder kind. A one-problem slide: a column
+   under the title bar in the side margin; a Check / Exit box or a You Do row: in its corner, the box's content keeps
+   clear; where even then they would touch the problem, one button opens the five. PDF view: on the sheet problem, or
+   one button named for the problem beside the page. 46 px buttons at any zoom; not printed; More > Problem buttons.
+   Test `regen_buttons_test.js`. Screenshots `7-regen-*.png`.
+
 ## Tests
 See the coordinator message (head commit) for the numbers.
 
