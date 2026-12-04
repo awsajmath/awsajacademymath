@@ -42,3 +42,10 @@ Bring them back with `git checkout e9f5036b^2 -- lessons/_kit/handoff/team/tests
 - Key answer notes cover the answer boxes or pictures.
 - Answers are in one wide box instead of digit boxes.
 - Choice boxes stack instead of sitting in a row.
+
+## Test run on main (037a07df; old suites run from e9f5036b^2)
+- menus 110/0, lessonlist 2480/0, toolfb 247/0.
+- **tools_w0: 12 failed; tools_w1a: 24 failed.** All are the same check: "💬 opens the tool feedback". The new tool feedback form fills its `tool` field with the tool's settings ("Settings: tens: 3 · ones: 12") instead of the tool name. Decide which is right:
+  - If the form should name the tool, it's a bug in the tool-feedback merge.
+  - If not, update the old suites to the new form.
+- The rest of the run is still going; results will be added here.

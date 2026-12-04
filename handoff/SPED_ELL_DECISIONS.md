@@ -31,7 +31,7 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 | 13 | One question per problem, white space, answer box always in the same place | **Audit and fix**, on sheets and assessments, together with the digit-box paper pilot. |
 | 14 | Pictures that carry the math | **Add a "helps solve" rule** to the picture audits **and to the tools**: every picture shows the math, none is decoration. **Also: Show solution / Show steps for every problem.** See below. |
 | 15 | Wrong answer choices that show the mistake | **Audit and fix** multiple-choice questions on assessments and quizzes. Each wrong choice is a common mistake, and the key names it. |
-| 16 | Read-aloud and point/say/write answers | **Both.** A play button on every problem (slides, on-screen sheets, Forms), using the existing read-aloud lines. On all assessments students may point, say or write, and the key notes this. |
+| 16 | Read-aloud and point/say/write answers | **Both.** A play button on every problem (slides, on-screen sheets, Forms), using the existing read-aloud lines. **The voice must be high quality (natural, clear, slow enough for beginning English learners); if it isn't, keep the play button off** (Tim). On all assessments students may point, say or write, and the key notes this. |
 
 ## Regenerate and Practice pages (Tim, from item 7)
 - **Regenerate** button on each problem: a new problem of the same type.
