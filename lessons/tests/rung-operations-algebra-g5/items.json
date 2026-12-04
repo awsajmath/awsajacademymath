@@ -1,0 +1,1039 @@
+{
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.operations-algebra.G5",
+ "name": "Operations and Algebra, Grade 5",
+ "grade": "G5",
+ "strand": "Operations and Algebra",
+ "slug": "rung-operations-algebra-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G5_Evaluate_expressions_with_brackets",
+     "title": "Evaluate expressions with parentheses, brackets and braces",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G5_Solve_multi_step_problems",
+     "title": "Solve multi-step problems",
+     "week": "W28",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G5_Order_of_operations",
+     "title": "Order of operations",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G5_Write_and_interpret_numerical_expressions",
+     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+     "week": "W29",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_1_step_function_machines",
+     "title": "1-step function machines",
+     "week": "W29",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Form_ordered_pairs",
+     "title": "Form ordered pairs from corresponding terms",
+     "week": "W30",
+     "codes": [
+      "5.OA.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G5_Generate_two_sequences",
+     "title": "Generate two sequences using two different rules",
+     "week": "W30",
+     "codes": [
+      "5.OA.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_2_step_function_machines",
+     "title": "2-step function machines",
+     "week": "W30",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Consolidation_of_arithmetic",
+     "title": "Consolidation of arithmetic",
+     "week": "W38",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Endofyear_investigation_projects",
+     "title": "End-of-year investigation projects",
+     "week": "W38",
+     "codes": [
+      "5.NBT.B.7",
+      "5.MD.B.2",
+      "5.MD.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Problem_solving_across_strands",
+     "title": "Problem solving across strands",
+     "week": "W38",
+     "codes": [
+      "5.MD.A.1",
+      "5.NBT.B.7",
+      "5.NF.B.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Reasoning_tasks",
+     "title": "Reasoning tasks",
+     "week": "W38",
+     "codes": [
+      "5.NBT.A.3.B",
+      "5.NF.B.5",
+      "5.G.B.3",
+      "4.OA.B.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 10,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Endofyear_investigation_projects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Generate_two_sequences as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Endofyear_investigation_projects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung",
+      "rule": "sampled",
+      "msg": "\"Evaluate expressions with parentheses, brackets and braces\" (G5_Evaluate_expressions_with_brackets, W28) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung",
+      "rule": "sampled",
+      "msg": "\"Solve multi-step problems\" (G5_Solve_multi_step_problems, W28) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung",
+      "rule": "sampled",
+      "msg": "\"Order of operations\" (G5_Order_of_operations, W28) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G5 Rung",
+      "rule": "sampled",
+      "msg": "\"Form ordered pairs from corresponding terms\" (G5_Form_ordered_pairs, W30) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "rung-operations-algebra-g5/rung-pre.pdf",
+     "key": "rung-operations-algebra-g5/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 7 and 5, then multiply by 3.",
+       "form_prompt": "Write an expression: add 7 and 5, then multiply by 3. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (7 + 5)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 7 and 5, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 7 and 5, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "5",
+        "9": "7"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the output.",
+       "form_prompt": "Find the output. 40 − 9 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "31",
+       "accept": [
+        "31"
+       ],
+       "paper_answer": "31",
+       "answer_full": "31",
+       "points": 1,
+       "help": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 9 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 9 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 − 9 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "50": "40",
+        "43": "31"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "0, 4, 8, 12",
+       "accept": [
+        "0, 4, 8, 12"
+       ],
+       "paper_answer": "0, 4, 8, 12",
+       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
+       "points": 1,
+       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "60 ÷ 6 = 10, 10 + 2 = 12",
+       "accept": [
+        "60 ÷ 6 = 10, 10 + 2 = 12"
+       ],
+       "paper_answer": "60 ÷ 6 = 10, 10 + 2 = 12",
+       "answer_full": "60 ÷ 6 = 10, 10 + 2 = 12. The input is 12.",
+       "points": 1,
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
+        "week": "W30",
+        "problem": "You Do 5",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "6",
+        "40": "60",
+        "13": "12"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Circle all the expressions with a value of 24.",
+       "form_prompt": "Circle all the expressions with a value of 24.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "30 − 3 × 2",
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)",
+        "2 + 4 × 4"
+       ],
+       "answer": "30 − 3 × 2 and (2 + 4) × 4 and 48 ÷ (4 − 2)",
+       "accept": [
+        "30 − 3 × 2",
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)"
+       ],
+       "paper_answer": "30 − 3 × 2 and (2 + 4) × 4 and 48 ÷ (4 − 2)",
+       "answer_full": "30 − 3 × 2 and (2 + 4) × 4 and 48 ÷ (4 − 2) (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
+       "points": 1,
+       "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"(2 + 4) × 4\", \"48 ÷ (4 − 2)\", \"2 + 4 × 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"(2 + 4) × 4\", \"48 ÷ (4 − 2)\", \"2 + 4 × 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A 30 − 3 × 2 B (2 + 4) × 4 C 48 ÷ (4 − 2) D 2 + 4 × 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Consolidation_of_arithmetic",
+        "title": "Consolidation of arithmetic",
+        "url": "/lessons/g5-consolidation-of-arithmetic/",
+        "week": "W38",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
+       "form_prompt": "A garden bed is 6 m long and 4 m wide. Find the area. ___ m²",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24 m²",
+       "answer_full": "24 m²",
+       "points": 1,
+       "help": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ m²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
+       "prompt": "5 tickets cost QR 9.50 each. Find the total cost.",
+       "form_prompt": "5 tickets cost QR 9.50 each. Find the total cost. QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "47",
+       "accept": [
+        "47"
+       ],
+       "paper_answer": "QR 47.50",
+       "answer_full": "QR 47.50",
+       "points": 1,
+       "help": "Say: \"5 tickets cost QR 9.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 tickets cost QR 9.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7.5": "9.5",
+        "22.5": "47.5"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
+       "prompt": "0.5 is greater than 0.48. Circle True or False.",
+       "form_prompt": "0.5 is greater than 0.48. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (0.50 > 0.48)",
+       "points": 1,
+       "help": "Say: \"0.5 is greater than 0.48. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"0.5 is greater than 0.48. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.58": "0.48",
+        "0.6": "0.5"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "rung-operations-algebra-g5/rung-post.pdf",
+     "key": "rung-operations-algebra-g5/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 7 and 4, then multiply by 3.",
+       "form_prompt": "Write an expression: add 7 and 4, then multiply by 3. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (7 + 4)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-1.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "9": "7"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the output.",
+       "form_prompt": "Find the output. 40 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "34",
+       "points": 1,
+       "help": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 − 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "50": "40",
+        "43": "34"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "15, 20",
+       "accept": [
+        "15, 20"
+       ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
+       "points": 1,
+       "help": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-3.png",
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "accept": [
+        "50 ÷ 5 = 10, 10 + 4 = 14"
+       ],
+       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
+       "points": 1,
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
+        "week": "W30",
+        "problem": "You Do 5",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "40": "50",
+        "13": "14"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Circle all the expressions with a value of 24.",
+       "form_prompt": "Circle all the expressions with a value of 24.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "2 + 4 × 4",
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)",
+        "30 − 3 × 2"
+       ],
+       "answer": "(2 + 4) × 4 and 48 ÷ (4 − 2) and 30 − 3 × 2",
+       "accept": [
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)",
+        "30 − 3 × 2"
+       ],
+       "paper_answer": "(2 + 4) × 4 and 48 ÷ (4 − 2) and 30 − 3 × 2",
+       "answer_full": "(2 + 4) × 4 and 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
+       "points": 1,
+       "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"(2 + 4) × 4\", \"48 ÷ (4 − 2)\", \"30 − 3 × 2\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"(2 + 4) × 4\", \"48 ÷ (4 − 2)\", \"30 − 3 × 2\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A 2 + 4 × 4 B (2 + 4) × 4 C 48 ÷ (4 − 2) D 30 − 3 × 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-5.png",
+       "source_lesson": {
+        "id": "G5_Consolidation_of_arithmetic",
+        "title": "Consolidation of arithmetic",
+        "url": "/lessons/g5-consolidation-of-arithmetic/",
+        "week": "W38",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "prompt": "Find the perimeter of the garden bed.",
+       "form_prompt": "Find the perimeter of the garden bed. ___ m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 m",
+       "answer_full": "20 m",
+       "points": 1,
+       "help": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
+       "prompt": "5 tickets cost QR 6.50 each. Find the total cost.",
+       "form_prompt": "5 tickets cost QR 6.50 each. Find the total cost. QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "QR 32.50",
+       "answer_full": "QR 32.50",
+       "points": 1,
+       "help": "Say: \"5 tickets cost QR 6.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 tickets cost QR 6.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-7.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7.5": "6.5",
+        "22.5": "32.5"
+       }
+      },
+      {
+       "id": "RUNG_operations-algebra_G5-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
+       "prompt": "0.8 is greater than 0.78. Circle True or False.",
+       "form_prompt": "0.8 is greater than 0.78. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (0.80 > 0.78)",
+       "points": 1,
+       "help": "Say: \"0.8 is greater than 0.78. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"0.8 is greater than 0.78. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-8.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.58": "0.78",
+        "0.6": "0.8"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "operations-algebra",
+ "rung": "G5",
+ "critical_steps": [
+  {
+   "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+   "title": "Evaluate expressions with parentheses, brackets and braces",
+   "ccss": "5.OA.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Evaluate_expressions_with_brackets"
+   ]
+  },
+  {
+   "step": "g5-solve-multi-step-problems",
+   "title": "Solve multi-step problems",
+   "ccss": "4.OA.A.3",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G5_Solve_multi_step_problems"
+   ]
+  },
+  {
+   "step": "g5-order-of-operations",
+   "title": "Order of operations",
+   "ccss": "5.OA.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Order_of_operations"
+   ]
+  },
+  {
+   "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+   "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+   "ccss": "5.OA.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Write_and_interpret_numerical_expressions"
+   ]
+  },
+  {
+   "step": "g5-1-step-function-machines",
+   "title": "1-step function machines",
+   "ccss": "5.OA.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_1_step_function_machines"
+   ]
+  },
+  {
+   "step": "g5-form-ordered-pairs-from-corresponding-terms",
+   "title": "Form ordered pairs from corresponding terms",
+   "ccss": "5.OA.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Form_ordered_pairs"
+   ]
+  },
+  {
+   "step": "g5-generate-two-sequences-using-two-different-rules",
+   "title": "Generate two sequences using two different rules",
+   "ccss": "5.OA.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Generate_two_sequences"
+   ]
+  },
+  {
+   "step": "g5-2-step-function-machines",
+   "title": "2-step function machines",
+   "ccss": "5.OA.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_2_step_function_machines"
+   ]
+  },
+  {
+   "step": "g5-consolidation-of-arithmetic",
+   "title": "Consolidation of arithmetic",
+   "ccss": "5.OA.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Consolidation_of_arithmetic"
+   ]
+  },
+  {
+   "step": "g5-end-of-year-investigation-projects",
+   "title": "End-of-year investigation projects",
+   "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Endofyear_investigation_projects"
+   ]
+  },
+  {
+   "step": "g5-problem-solving-across-strands",
+   "title": "Problem solving across strands",
+   "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Problem_solving_across_strands"
+   ]
+  },
+  {
+   "step": "g5-reasoning-tasks",
+   "title": "Reasoning tasks",
+   "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Reasoning_tasks"
+   ]
+  }
+ ],
+ "left_out": []
+}

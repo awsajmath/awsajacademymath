@@ -1,0 +1,467 @@
+{
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.operations-algebra.G2",
+ "name": "Operations and Algebra, Grade 2",
+ "grade": "G2",
+ "strand": "Operations and Algebra",
+ "slug": "rung-operations-algebra-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G2_One_step_word_problems_bar_models",
+     "title": "Solve one-step word problems using bar models",
+     "week": "W29",
+     "codes": [
+      "2.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "week": "W30",
+     "codes": [
+      "2.OA.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 9,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung post 3",
+      "rule": "language",
+      "msg": "prompt has 19 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Two_step_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Two_step_word_problems as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "rung-operations-algebra-g2/rung-pre.pdf",
+     "key": "rung-operations-algebra-g2/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "There are 34 cats and 25 dogs. How many animals altogether?",
+       "form_prompt": "There are 34 cats and 25 dogs. How many animals altogether? 34 + 25 = ? ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "59",
+       "accept": [
+        "59"
+       ],
+       "paper_answer": "34 + 25 = ?",
+       "answer_full": "34 + 25 = ? · ? = 59",
+       "points": 1,
+       "help": "Say: \"There are 34 cats and 25 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"34 + 25 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 34 cats and 25 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"34 + 25 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "34 + 25 = ? ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.",
+       "form_prompt": "There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?. True False ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "True: 56 is the whole, 31 is a part, so subtract",
+       "answer_full": "True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = ? · ? = 25",
+       "points": 1,
+       "help": "Say: \"There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.\" Point to the picture. Read the answer line: \"True False ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.\" Point to the picture. Read the answer line: \"True False ? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "35 · 25",
+       "points": 1,
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": "steps2"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
+       "points": 1,
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "rung-operations-algebra-g2/rung-post.pdf",
+     "key": "rung-operations-algebra-g2/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "23 boys and 14 girls are in a class. How many children? Fill in the bar.",
+       "form_prompt": "23 boys and 14 girls are in a class. How many children? Fill in the bar. (a) ___ + (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "23; 14; 37",
+       "accept": [
+        "23; 14; 37",
+        "23, 14, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37",
+       "points": 1,
+       "help": "Say: \"23 boys and 14 girls are in a class. How many children? Fill in the bar.\" Point to the picture. Read the answer line: \"blank + blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"23 boys and 14 girls are in a class. How many children? Fill in the bar.\" Point to the picture. Read the answer line: \"blank + blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "Max has 72 marbles. Max gives 35 away. How many are left? Circle the number sentence.",
+       "form_prompt": "Max has 72 marbles. Max gives 35 away. How many are left? Circle the number sentence.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "72 + 35 = ?",
+        "72 − 35 = ?",
+        "35 − 72 = ?"
+       ],
+       "answer": "72 − 35 = ?",
+       "accept": [
+        "72 − 35 = ?"
+       ],
+       "paper_answer": "72 − 35 = ?",
+       "answer_full": "72 − 35 = ? · ? = 37",
+       "points": 1,
+       "help": "Say: \"Max has 72 marbles. Max gives 35 away. How many are left? Circle the number sentence.\" Point to the picture. Read the choices: \"72 + 35 = ?\", \"72 − 35 = ?\", \"35 − 72 = ?\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Max has 72 marbles. Max gives 35 away. How many are left? Circle the number sentence.\" Point to the picture. Read the choices: \"72 + 35 = ?\", \"72 − 35 = ?\", \"35 − 72 = ?\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "72 + 35 = ? 72 − 35 = ? 35 − 72 = ? ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 5",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "53",
+       "accept": [
+        "53"
+       ],
+       "paper_answer": "53",
+       "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
+       "points": 1,
+       "help": "Say: \"46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
+       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "83",
+       "answer_full": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
+       "points": 1,
+       "help": "Say: \"Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "operations-algebra",
+ "rung": "G2",
+ "critical_steps": [
+  {
+   "step": "g2-solve-one-step-word-problems-using-bar-models",
+   "title": "Solve one-step word problems using bar models",
+   "ccss": "2.OA.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_One_step_word_problems_bar_models"
+   ]
+  },
+  {
+   "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+   "title": "Solve two-step word problems identifying both operations",
+   "ccss": "2.OA.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Two_step_word_problems"
+   ]
+  }
+ ],
+ "left_out": []
+}

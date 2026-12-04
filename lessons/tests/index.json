@@ -9236,15 +9236,149 @@
       "pages": 1
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "operations-algebra",
+    "strand_name": "Operations and Algebra",
+    "grade": "G2",
+    "items": "rung-operations-algebra-g2/items.json",
+    "critical_steps": [
+     "g2-solve-one-step-word-problems-using-bar-models",
+     "g2-solve-two-step-word-problems-identifying-both-operations"
+    ],
+    "lessons": [
+     "G2_One_step_word_problems_bar_models",
+     "G2_Two_step_word_problems"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-operations-algebra-g2/rung-pre.pdf",
+      "key": "rung-operations-algebra-g2/rung-pre-key.pdf",
+      "items": 4,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-operations-algebra-g2/rung-post.pdf",
+      "key": "rung-operations-algebra-g2/rung-post-key.pdf",
+      "items": 4,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "operations-algebra",
+    "strand_name": "Operations and Algebra",
+    "grade": "G3",
+    "items": "rung-operations-algebra-g3/items.json",
+    "critical_steps": [
+     "g3-patterns-on-the-multiplication-table",
+     "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "g3-two-step-word-problems-with-the-four-operations"
+    ],
+    "lessons": [
+     "G3_Patterns_on_the_multiplication_table",
+     "G3_Properties_of_multiplication",
+     "G3_Two_step_word_problems_with_the_four_operations"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-operations-algebra-g3/rung-pre.pdf",
+      "key": "rung-operations-algebra-g3/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-operations-algebra-g3/rung-post.pdf",
+      "key": "rung-operations-algebra-g3/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "operations-algebra",
+    "strand_name": "Operations and Algebra",
+    "grade": "G4",
+    "items": "rung-operations-algebra-g4/items.json",
+    "critical_steps": [
+     "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+    ],
+    "lessons": [
+     "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+     "G4_Divide_and_interpret_the_remainder"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-operations-algebra-g4/rung-pre.pdf",
+      "key": "rung-operations-algebra-g4/rung-pre-key.pdf",
+      "items": 4,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-operations-algebra-g4/rung-post.pdf",
+      "key": "rung-operations-algebra-g4/rung-post-key.pdf",
+      "items": 4,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "operations-algebra",
+    "strand_name": "Operations and Algebra",
+    "grade": "G5",
+    "items": "rung-operations-algebra-g5/items.json",
+    "critical_steps": [
+     "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+     "g5-solve-multi-step-problems",
+     "g5-order-of-operations",
+     "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+     "g5-1-step-function-machines",
+     "g5-form-ordered-pairs-from-corresponding-terms",
+     "g5-generate-two-sequences-using-two-different-rules",
+     "g5-2-step-function-machines",
+     "g5-consolidation-of-arithmetic",
+     "g5-end-of-year-investigation-projects",
+     "g5-problem-solving-across-strands",
+     "g5-reasoning-tasks"
+    ],
+    "lessons": [
+     "G5_Evaluate_expressions_with_brackets",
+     "G5_Solve_multi_step_problems",
+     "G5_Order_of_operations",
+     "G5_Write_and_interpret_numerical_expressions",
+     "G5_1_step_function_machines",
+     "G5_Form_ordered_pairs",
+     "G5_Generate_two_sequences",
+     "G5_2_step_function_machines",
+     "G5_Consolidation_of_arithmetic",
+     "G5_Endofyear_investigation_projects",
+     "G5_Problem_solving_across_strands",
+     "G5_Reasoning_tasks"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-operations-algebra-g5/rung-pre.pdf",
+      "key": "rung-operations-algebra-g5/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-operations-algebra-g5/rung-post.pdf",
+      "key": "rung-operations-algebra-g5/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
    }
   ],
   "no_test": [
    "Multiplication and Division G1",
-   "Operations and Algebra PK",
-   "Operations and Algebra G2",
-   "Operations and Algebra G3",
-   "Operations and Algebra G4",
-   "Operations and Algebra G5"
+   "Operations and Algebra PK"
   ]
  },
  "strand_tests": {

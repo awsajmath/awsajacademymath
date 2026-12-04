@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (1168)
+## Rephrased (1181)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -1170,12 +1170,25 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-k | rung-post 2 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
 | rung-multiplication-division-operations-pk | rung-pre 3 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
+| rung-operations-algebra-g2 | rung-pre 3 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 25 |
+| rung-operations-algebra-g2 | rung-pre 4 | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | 45 |
+| rung-operations-algebra-g2 | rung-post 1 | 23 boys and 14 girls are in a class. How many children? Fill in the bar. | 23 boys and 14 girls are in a class. How many children? Fill in the bar. (a) ___ + (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them. | 23; 14; 37 |
+| rung-operations-algebra-g2 | rung-post 3 | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | 53 |
+| rung-operations-algebra-g2 | rung-post 4 | Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? | Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | 83 |
+| rung-operations-algebra-g3 | rung-pre 5 | 5 bags of 4 oranges. 6 are eaten. Find how many are left. | 5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them. | 2; 0. 20; 14 |
+| rung-operations-algebra-g3 | rung-pre 6 | 16 boys and 12 girls make teams of 4. Find how many teams there are. | 16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 8. 28; 7 |
+| rung-operations-algebra-g3 | rung-post 4 | Find both products. | Find both products. 2 × 5 = (a) ___ 5 × 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 10 |
+| rung-operations-algebra-g3 | rung-post 6 | Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. | Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. 3 × 8 = (a) ___ 40 − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 24.; 24; 16 |
+| rung-operations-algebra-g4 | rung-pre 3 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
+| rung-operations-algebra-g4 | rung-pre 4 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them. | 17 ÷ 3 = 5 r 2 |
+| rung-operations-algebra-g4 | rung-post 3 | 4 children share 25 pencils. How many are left over? | 4 children share 25 pencils. How many are left over? 25 ÷ 4 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ left over Type the answers in order, with a ; between them. | 25 ÷ 4 = 6 r 1 |
+| rung-operations-algebra-g4 | rung-post 4 | 51 people come to a party. A table seats 6. How many tables are needed? | 51 people come to a party. A table seats 6. How many tables are needed? 51 ÷ 6 = (a) ___ Answer: (b) ___ tables Type the answers in order, with a ; between them. | 51 ÷ 6 = 8 r 3 |
 | rung-statistics-data-g2 | rung-post 3 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
 | rung-statistics-data-g4 | rung-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | rung-statistics-data-g4 | rung-pre 8 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
 | rung-statistics-data-g5 | rung-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1077)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1079)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -2251,6 +2264,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-pk | rung-pre 4 | Show 3 raisins on each cookie. Count the cookies. | 3 cookies |
 | rung-multiplication-division-operations-pk | rung-pre 5 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
 | rung-multiplication-division-operations-pk | rung-post 4 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
+| rung-operations-algebra-g3 | rung-pre 3 | Complete. | 45 |
+| rung-operations-algebra-g3 | rung-post 3 | Complete. | 75 |
 | rung-statistics-data-g1 | rung-pre 1 | Draw tally marks for 14. | 2 groups of 5 and 4 marks |
 | rung-statistics-data-g1 | rung-pre 5 | Complete the pictogram. Use the numbers. | blue 4, red 2 circles |
 | rung-statistics-data-g1 | rung-post 2 | Draw tally marks for 7. | 1 group of 5 and 2 marks |
