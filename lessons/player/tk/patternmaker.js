@@ -52,14 +52,25 @@
     },
     // what the model shows (tools_touch_test): the pattern unit when shown (the things are pictures, not numbers)
     shows(ctx) { return ctx.shown('u') ? [unitOf(ctx.s) || 'no repeat yet'] : []; },
-    // Show steps: say the pattern, fix the mistake, fill each box, then name the part that repeats
+    // Show steps (Tim, 4 Dec): one repeat of the pattern a step (the later ones together), lit, with how many repeats so
+    // far; the mistake lit and fixed; one ? box a step (2 a step when there are many), lit, with what goes there; the last
+    // step lights the part that repeats
     steps(ctx) {
-      const s = ctx.s, u = letters(s.pat), out = [], L = Math.max(2, u.length);
-      out.push({ say: 'Say it: ' + s.row.slice(0, Math.min(s.row.length, L * 2)).map(v => NAME(s, v)).join(', ') + ', ...', run: () => { } });
-      if (s.mis != null && s.row[s.mis] !== u[s.mis % u.length]) { const k = s.mis, w = u[k % u.length];
-        out.push({ say: `Thing ${k + 1} does not fit: it should be a ${NAME(s, w)}`, run: S => { S.row[k] = w; } }); }
-      s.bl.forEach((b, k) => { if (out.length < 9 && !ctx.shown('b' + k)) out.push({ say: `Box ${k + 1}: a ${NAME(s, b.w)}`, run: S => { S.rev['b' + k] = true; } }); });
-      out.push({ say: `The part that repeats: ${s.pat}`, run: S => { S.rev.u = true; } });
+      const s = ctx.s, u = letters(s.pat), out = [], L = u.length, reps = Math.floor(s.row.length / L), IT = i => `[data-it="${i}"] > rect.w3-hit`, BX = k => `[data-bl="${k}"] > rect.pm-box`;
+      const nm = is => { const t = is.map(i => NAME(s, s.row[i] === u[i % L] ? s.row[i] : u[i % L])).join(', '); return t[0].toUpperCase() + t.slice(1); };
+      const grp = [[0, 1]]; if (reps > 1) { if (reps <= 3) for (let r = 1; r < reps; r++) grp.push([r, r + 1]); else grp.push([1, 2], [2, reps]); }
+      grp.forEach(([r0, r1]) => {
+        const is = []; for (let i = r0 * L; i < r1 * L; i++) is.push(i);
+        out.push({ say: r0 === 0 ? `${nm(is)}. That is ${s.pat} once.` : r1 - r0 > 1 ? `${r1 - r0} more times. ${s.pat} ${r1} times so far.` : `${nm(is)}. ${s.pat} again: ${r1} times so far.`, hi: is.map(IT), run: null });
+      });
+      if (s.mis != null && s.row[s.mis] !== u[s.mis % L]) { const k = s.mis, w = u[k % L];
+        out.push({ say: `Thing ${k + 1} does not fit. It should be a ${NAME(s, w)}.`, hi: IT(k), run: S => { S.row[k] = w; } }); }
+      const open = s.bl.map((b, k) => k).filter(k => !ctx.shown('b' + k)), per = open.length > 4 ? 2 : 1;
+      for (let j = 0; j < open.length; j += per) {
+        const ks = open.slice(j, j + per);
+        out.push({ say: ks.map(k => `Box ${k + 1}: a ${NAME(s, s.bl[k].w)}`).join('. ') + '.', hi: ks.map(BX), run: S => ks.forEach(k => { S.rev['b' + k] = true; }) });
+      }
+      out.push({ say: `The part that repeats is ${s.pat}.`, hi: u.map((x, i) => IT(i)), run: S => { S.rev.u = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { pattern: s.pat, set: s.set, row: s.row.slice(), blanks: s.bl.map(b => b.g), want: s.bl.map(b => b.w), shown: s.bl.map((b, k) => ctx.shown('b' + k)), right: s.bl.filter(b => b.g === b.w).length, unit: unitOf(s), mistake: s.mis, coloured: Object.keys(s.col).length, ink: s.ink.length }; },

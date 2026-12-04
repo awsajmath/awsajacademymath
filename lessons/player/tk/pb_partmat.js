@@ -151,13 +151,19 @@
       else if (Array.isArray(cfg.parts)) { const i = cfg.parts.findIndex(q); if (i >= 0) { if (cfg.whole == null) cfg.whole = cfg.parts.reduce((t, x) => t + W1.num(x), 0); cfg.answer = cfg.parts[i]; cfg.parts = cfg.parts.map((x, j) => j === i ? '?' : x); } }
       return cfg;
     },
-    // Show steps: the whole, then each part moved out of it (the last shows every number)
+    // Show steps (Tim, 4 Dec): one circle a step, lit with its number box, its number and the running result (the whole,
+    // a part moved out and what is left, the other part); a hidden whole is built from the parts instead
     steps(ctx) {
-      const s = ctx.s;
+      const s = ctx.s, C = c => [`[data-c="${c}"]`, `[data-q="${c ? (c === 1 ? 'a' : 'b') : 'w'}"] rect`], A = fmt(s.a), B = fmt(s.b), Wh = fmt(s.w);
+      const mv = (S, t) => { S.pc.forEach(p => { if (p.t === t) p.loc = t; }); };
+      if (!s.rev.w) return [
+        { say: `${A} in one part.`, hi: C(1), run: S => { S.cup = null; mv(S, 1); S.rev.a = true; } },
+        { say: `${B} in the other part. ${A} + ${B} = ${Wh}.`, hi: C(2), run: S => { mv(S, 2); S.rev.b = true; } },
+        { say: `The whole is ${Wh}.`, hi: C(0), run: S => { S.rev.w = true; } }];
       return [
-        { say: `The whole is ${fmt(s.w)}`, run: S => { S.rev.w = true; } },
-        { say: `Move ${fmt(s.a)} into one part`, run: S => { S.cup = null; S.pc.forEach(p => { if (p.t === 1) p.loc = 1; }); S.rev.a = true; } },
-        { say: `${fmt(s.b)} ${s.b === 1 ? 'is' : 'are'} left for the other part: ${fmt(s.a)} + ${fmt(s.b)} = ${fmt(s.w)}`, run: S => { S.pc.forEach(p => { p.loc = p.t; }); S.rev.b = true; } },
+        { say: `The whole is ${Wh}.`, hi: C(0), run: S => { S.rev.w = true; } },
+        { say: `Move ${A} into one part. ${Wh} − ${A} = ${B} left.`, hi: C(1), run: S => { S.cup = null; mv(S, 1); S.rev.a = true; } },
+        { say: `${B} ${s.b === 1 ? 'is' : 'are'} in the other part. ${A} + ${B} = ${Wh}.`, hi: C(2), run: S => { S.pc.forEach(p => { p.loc = p.t; }); S.rev.b = true; } },
       ];
     },
     answer(ctx, on) {

@@ -72,13 +72,23 @@
       if (h.length) cfg.hide = h;
       return cfg;
     },
-    // Show steps: count each tower, then the total (and the difference of 2 towers)
+    // Show steps (Tim, 4 Dec): one tower a step (one tower: a few cubes a step), lit, with its count and the running total;
+    // 2 towers end with the difference (the taller tower's extra cubes lit)
     steps(ctx) {
-      const s = ctx.s, h = s.tw.map(t => t.length), T = h.length, out = [];
-      if (T === 1) { const l = []; for (let k = 1; k <= Math.min(h[0], 10); k++) l.push(k); return [{ say: h[0] ? `Count the cubes: ${l.join(', ')}${h[0] > 10 ? ' …' : ''}` : 'There are no cubes', run: S => { S.rev.n = true; } }]; }
-      out.push({ say: `Count each tower: ${h.slice(0, -1).join(', ')} and ${h[T - 1]}`, run: S => { S.tw.forEach((t, i) => { S.rev['t' + i] = true; }); } });
-      out.push({ say: `${h.join(' + ')} = ${cnt(s)} cubes in all`, run: S => { S.rev.n = true; } });
-      if (T === 2) { const [a, b] = h; out.push({ say: a === b ? 'The towers are the same height: the difference is 0' : `${Math.max(a, b)} − ${Math.min(a, b)} = ${Math.abs(a - b)}: tower ${a > b ? 1 : 2} has ${Math.abs(a - b)} more`, run: S => { S.rev.d = true; } }); }
+      const s = ctx.s, h = s.tw.map(t => t.length), T = h.length, out = [], cu = cs => cs.map(c => `[data-cube="${c.id}"] .cu-c`), pl = n => n === 1 ? 'cube' : 'cubes';
+      if (T === 1) {
+        const t = s.tw[0], per = Math.max(1, Math.ceil(t.length / 8));
+        if (!t.length) return [{ say: 'There are no cubes.', hi: '[data-tower="0"] rect', run: S => { S.rev.n = true; } }];
+        for (let j = 0; j < t.length; j += per) { const grp = t.slice(j, j + per), to = j + grp.length; out.push({ say: grp.length === 1 ? `${to}.` : `${grp.length} more. ${j} + ${grp.length} = ${to}.`, hi: cu(grp), run: null }); }
+        out.push({ say: `There are ${t.length} ${pl(t.length)}.`, hi: '[data-tower="0"] rect', run: S => { S.rev.n = true; } });
+        return out;
+      }
+      let tot = 0;
+      s.tw.forEach((t, i) => { const was = tot; tot += t.length; out.push({ say: i ? `Tower ${i + 1}: ${t.length}. ${was} + ${t.length} = ${tot}${i === T - 1 ? ' in all' : ''}.` : `Tower 1: ${t.length} ${pl(t.length)}.`, hi: cu(t).concat(`[data-tower="${i}"] rect`), run: S => { S.rev['t' + i] = true; if (i === T - 1) S.rev.n = true; } }); });
+      if (T === 2) {
+        const [a, b] = h, big = a >= b ? 0 : 1, d = Math.abs(a - b);
+        out.push({ say: d ? `${Math.max(a, b)} − ${Math.min(a, b)} = ${d}. Tower ${big + 1} has ${d} more.` : 'The towers are the same height. The difference is 0.', hi: d ? cu(s.tw[big].slice(Math.min(a, b))) : ['[data-tower="0"] rect', '[data-tower="1"] rect'], run: S => { S.rev.d = true; } });
+      }
       return out;
     },
     // the picked tower (ctx.sel.tower), or the only tower

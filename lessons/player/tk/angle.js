@@ -65,20 +65,33 @@
       if (h.length) cfg.hide = [].concat(cfg.hide || [], h);
       return cfg;
     },
-    // Show steps: measure the angle (or add / take away its parts), then say what kind of angle it is
+    // Show steps (Tim, 4 Dec): one part a step, lit, with its degrees and the running result (the whole, part a, 90° − 28° =
+    // 62° for part b); one angle: the protractor on the base arm, then the arm read; the kind last when it is asked
     steps(ctx) {
-      const s = ctx.s, L = [], hid = k => !ctx.shown(k), D = s.deg, sp = s.split;
+      const s = ctx.s, L = [], hid = k => !ctx.shown(k), D = s.deg, sp = s.split, SA = k => `[data-ang="${k}"] .an-sec`, R = k => `[data-ray="${k}"]`;
       if (sp != null) {
-        const B = D - sp;
-        if (hid('a') && hid('b')) { if (hid('d')) L.push({ say: `Measure the whole angle: ${D}°`, run: S => { S.pro = true; S.rev.d = true; } }); L.push({ say: `Measure part a: ${sp}°`, run: S => { S.pro = true; S.rev.a = true; } }); L.push({ say: `${D}° − ${sp}° = ${B}°`, run: S => { S.rev.b = true; } }); }
-        else if (hid('b')) { if (hid('d')) L.push({ say: `The whole angle is ${D}°`, run: S => { S.rev.d = true; } }); L.push({ say: `Part a is ${sp}°`, run: S => { S.rev.a = true; } }); L.push({ say: `${D}° − ${sp}° = ${B}°`, run: S => { S.rev.b = true; } }); }
-        else if (hid('a')) { if (hid('d')) L.push({ say: `The whole angle is ${D}°`, run: S => { S.rev.d = true; } }); L.push({ say: `Part b is ${B}°`, run: S => { S.rev.b = true; } }); L.push({ say: `${D}° − ${B}° = ${sp}°`, run: S => { S.rev.a = true; } }); }
-        else if (hid('d')) L.push({ say: `${sp}° + ${B}° = ${D}°`, run: S => { S.rev.d = true; } });
+        const B = D - sp, both = [SA('a'), SA('b')];
+        if (hid('a') && hid('b')) {
+          L.push({ say: `The whole angle is ${D}°.`, hi: both, run: S => { S.pro = true; S.rev.d = true; } });
+          L.push({ say: `Part a is ${sp}°. ${D}° − ${sp}° = ${B}° left.`, hi: SA('a'), run: S => { S.pro = true; S.rev.a = true; } });
+          L.push({ say: `Part b is ${B}°.`, hi: SA('b'), run: S => { S.rev.b = true; } });
+        } else if (hid('b') || hid('a')) {
+          const [kn, kq, vn, vq] = hid('b') ? ['a', 'b', sp, B] : ['b', 'a', B, sp];
+          L.push({ say: `The whole angle is ${D}°.`, hi: both, run: S => { S.rev.d = true; } });
+          L.push({ say: `Part ${kn} is ${vn}°. ${D}° − ${vn}° = ${vq}° left.`, hi: SA(kn), run: S => { S.rev[kn] = true; } });
+          L.push({ say: `Part ${kq} is ${vq}°.`, hi: SA(kq), run: S => { S.rev[kq] = true; } });
+        } else if (hid('d')) {
+          L.push({ say: `Part a is ${sp}°.`, hi: SA('a'), run: null });
+          L.push({ say: `Part b is ${B}°. ${sp}° + ${B}° = ${D}°.`, hi: SA('b'), run: S => { S.rev.d = true; } });
+          L.push({ say: `The whole angle is ${D}°.`, hi: both, run: S => { S.rev.d = true; } });
+        }
       } else if (hid('d')) {
-        L.push({ say: 'Put the protractor on: its 0 line on the base arm', run: S => { S.pro = true; S.base = 0; } });
-        L.push({ say: `Count from 0 to the arm: ${D}°`, run: S => { S.rev.d = true; } });
+        L.push({ say: 'Put the protractor on. Its 0 line goes on the base arm.', hi: R('base'), run: S => { S.pro = true; S.base = 0; } });
+        L.push({ say: `Count from 0 to the arm: ${D}°.`, hi: R('arm'), run: S => { S.rev.d = true; } });
+        L.push({ say: `The angle is ${D}°.`, hi: SA('d'), run: S => { S.rev.d = true; } });
       }
-      if (hid('t')) L.push({ say: KIND(D), run: S => { if (D <= 180) S.chk = true; S.rev.t = true; } });
+      if (hid('t')) L.push({ say: KIND(D) + '.', hi: sp != null ? [SA('a'), SA('b')] : SA('d'), run: S => { if (D <= 180) S.chk = true; S.rev.t = true; } });
+      if (!L.length) L.push({ say: `The angle is ${D}°.`, hi: sp != null ? [SA('a'), SA('b')] : SA('d'), run: null });
       return L;
     },
     summary: ctx => { const s = ctx.s; return { deg: s.deg, split: s.split, pro: s.pro, base: s.base, type: type(s.deg), check: s.chk, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -116,7 +129,7 @@
       };
       if (sp == null) g += lab(0, s.deg, s.pro ? 125 : s.deg < 40 ? 200 : 140, s.deg + '°', 'd'); else g += lab(0, sp, 62, sp + '°', 'a') + lab(sp, s.deg, 165, (s.deg - sp) + '°', 'b');
       const LB = (ctx._frz || this.box(s, ctx.room ? ctx.room() : null)).lb; ctx._lb = LB;
-      const ray = (a, k, cls) => { const [x, y] = this.pt(s, a, k === 'base' ? LB : RAY), c = s.col['r' + k]; return `<line class="an-ray ${cls}" x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"${c ? ` style="stroke:${c}"` : ''}/><g data-grip="${k}"><circle class="w3-hit" cx="${x}" cy="${y}" r="34"/><circle class="w3-grip${sel.grip === k ? ' hi' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22"/></g>`; };
+      const ray = (a, k, cls) => { const [x, y] = this.pt(s, a, k === 'base' ? LB : RAY), c = s.col['r' + k]; return `<line class="an-ray ${cls}" data-ray="${k}" x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"${c ? ` style="stroke:${c}"` : ''}/><g data-grip="${k}"><circle class="w3-hit" cx="${x}" cy="${y}" r="34"/><circle class="w3-grip${sel.grip === k ? ' hi' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22"/></g>`; };
       g += ray(0, 'base', '') + ray(s.deg, 'arm', '') + (sp != null ? ray(sp, 'split', 'sp') : '') + `<circle class="an-pin" cx="${CX}" cy="${CY}" r="9"/>`;
       // the view: just the quarter turns the angle (and the protractor) cover, so the angle draws as big as its room allows
       // (Tim, 4 Dec: the picture fills the tool area); kept still while an arm is dragged

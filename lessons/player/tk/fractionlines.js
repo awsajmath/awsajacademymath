@@ -99,19 +99,27 @@
       ];
     },
     hideLine(s, li) { for (let k = 0; k <= s.to * s.dens[li]; k++) { const id = li + '_' + k; if (k % s.dens[li] && !s.hid.includes(id)) s.hid.push(id); } },
-    // Show steps: find each "?" mark on its line (the guide line), then say its fraction; with no "?", which mark is greater
+    // Show steps (Tim, 4 Dec): for each "?" mark: the mark lit on its line, then its line's parts counted (one part a step,
+    // a few a step when there are many), lit, with the count so far; the last step gives the mark's fraction. With no
+    // "?": each mark lit with its fraction, then which is greater
     steps(ctx) {
-      const s = ctx.s, L2 = [];
+      const s = ctx.s, L2 = [], MK = i => `[data-mark="${i}"] .fl-mk`, hq = s.marks.filter((m, i) => this.hidM(ctx, i)).length;
       s.marks.forEach((m, i) => {
         if (!this.hidM(ctx, i)) return; const d = s.dens[m.li], v = val(s, m), o = this.others(s, v, m.li);
-        L2.push({ say: `Find mark ${LET(i)} on the ${word(d)} line`, run: S => { S.guide = v; } });
-        L2.push({ say: `Count the ${word(d)}: ${LET(i)} is ${ftxt(m.k, d)}${o.length ? ', the same as ' + o.join(' and ') : ''}`, run: S => { S.rev['m' + i] = true; } });
+        L2.push({ say: `Mark ${LET(i)} is on the ${word(d)} line.`, hi: MK(i), run: S => { S.guide = v; } });
+        const per = Math.max(1, Math.ceil(m.k / Math.max(2, Math.floor(8 / hq) - 2)));
+        for (let k = 0; k < m.k; k += per) {
+          const to = Math.min(m.k, k + per), segs = []; for (let j = k; j < to; j++) segs.push(`[data-seg="${m.li}_${j}"]`);
+          L2.push({ say: to - k > 1 ? `${to - k} more ${word(d)}. ${ftxt(k, d)} + ${ftxt(to - k, d)} = ${ftxt(to, d)}.` : k ? `1 more. ${ftxt(k, d)} + ${ftxt(1, d)} = ${ftxt(to, d)}.` : `1 ${word(d).replace(/s$/, '').replace(/ve$/, 'f')}: ${ftxt(1, d)}.`, hi: segs, run: S => { S.guide = v; } });
+        }
+        L2.push({ say: `Mark ${LET(i)} is ${ftxt(m.k, d)}${o.length ? ', the same as ' + o.join(' and ') : ''}.`, hi: [MK(i)].concat(s.marks.map((x, j) => j !== i && Math.abs(val(s, x) - v) < 1e-9 ? MK(j) : null).filter(Boolean)), run: S => { S.rev['m' + i] = true; } });
       });
       if (!L2.length && s.marks.length >= 2) {
+        s.marks.forEach((m, i) => L2.push({ say: `Mark ${LET(i)} is ${ftxt(m.k, s.dens[m.li])}.`, hi: MK(i), run: null }));
         const o = s.marks.map((m, i) => ({ i, v: val(s, m), t: ftxt(m.k, s.dens[m.li]) })).sort((a, b) => b.v - a.v);
-        L2.push({ say: Math.abs(o[0].v - o[1].v) < 1e-9 ? `${o[0].t} and ${o[1].t} are at the same place: they are equal` : `${o[0].t} is further right, so it is greater`, run: S => { S.guide = o[0].v; } });
+        L2.push({ say: Math.abs(o[0].v - o[1].v) < 1e-9 ? `${o[0].t} and ${o[1].t} are at the same place. They are equal.` : `${o[0].t} is further right, so it is greater.`, hi: MK(o[0].i), run: S => { S.guide = o[0].v; } });
       }
-      return L2.slice(0, 10);
+      return L2.length > 10 ? L2.slice(0, 9).concat(L2[L2.length - 1]) : L2;
     },
     summary: ctx => { const s = ctx.s; return { dens: s.dens.slice(), to: s.to, marks: s.marks.map(m => m.k + '/' + s.dens[m.li]), values: s.marks.map(m => Math.round(val(s, m) * 1e6) / 1e6), guide: s.guide, hidden: s.hid.slice(), labels: s.labels, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     lineY: (s, li) => TOP + li * RH,
@@ -125,7 +133,7 @@
         const y = this.lineY(s, li), n = s.to * d, sp = L / n, c = s.col['l' + li], fs = clamp(sp * 0.4, 15, 24), every = sp >= 30 ? 1 : d;
         g += `<text class="w3-mut" x="${X0 - 16}" y="${y - 8}" font-size="22" text-anchor="end" dominant-baseline="middle">${word(d)}</text>`;
         g += `<g data-line="${li}">`;
-        for (let k = 0; k < n; k++) g += `<rect class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 22}" width="${sp}" height="22"${c ? ` style="fill:${c}"` : ''}/>`;
+        for (let k = 0; k < n; k++) g += `<rect data-seg="${li}_${k}" class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 22}" width="${sp}" height="22"${c ? ` style="fill:${c}"` : ''}/>`;
         g += '</g>';
         for (let k = 0; k <= n; k++) {
           const x = px(s, k / d), id = li + '_' + k, whole = k % d === 0, q = s.hid.includes(id) || this.qTick(ctx, li, k) >= 0;

@@ -81,7 +81,7 @@
       const g = it.find(x => x.k === 'g'), e = it.find(x => x.k === 'e');
       let n = Math.round(num(g.v)); if (!fin(n) || n < 1) n = 4; n = Math.min(n, 60);
       R.t = [X, T, BW, bh]; extra.n = n;
-      if (g.q && !(s.rev.g || s.all)) { R.e0 = [X, y2, BW / n, bh]; R.rest = [X + BW / n, y2, BW - BW / n, bh]; }
+      if (g.q && !(s.rev.g || s.all || s.gsh)) { R.e0 = [X, y2, BW / n, bh]; R.rest = [X + BW / n, y2, BW - BW / n, bh]; }
       else for (let k = 0; k < n; k++) R['e' + k] = [X + k * BW / n, y2, BW / n, bh];
       extra.e = e; extra.by = y2 + bh + 12; H = extra.by + 88;
     }
@@ -151,16 +151,66 @@
         s.mode === 'partwhole' ? { t: 'btn', k: 'addp', label: 'Add a part', ic: 'plus', opt: true, dis: s.m.parts.length >= 12, why: 'Up to 12 parts', run: () => { s.m.parts.push(1); const w = num(s.m.whole); if (!isQ(s.m.whole) && fin(w) && !solve(s).slice(1).some(y => y.q)) s.m.whole = w + 1; s.rev['p' + (s.m.parts.length - 1)] = true; } } : null,
       ];
     },
-    // Show steps: how each "?" is worked out from the others
+    // Show steps (Tim, 4 Dec): one part a step, lit, with its value and the running result; the last step is the answer
     steps(ctx) {
-      const s = ctx.s, it = solve(s), V = k => txt(s, (it.find(x => x.k === k) || {}).v), out = [];
-      it.filter(x => x.q).forEach(x => {
-        let say = '';
-        if (s.mode === 'partwhole') { const ps = it.slice(1); say = x.k === 'w' ? `${ps.map(p => txt(s, p.v)).join(' + ')} = ${V('w')}` : `${V('w')} − ${ps.filter(p => p.k !== x.k).map(p => txt(s, p.v)).join(' − ')} = ${txt(s, x.v)}`; }
-        else if (s.mode === 'compare') { const a = num(V('b0')), b = num(V('b1')); say = x.k === 'd' ? `${txt(s, Math.max(a, b))} − ${txt(s, Math.min(a, b))} = ${V('d')}` : `${x.label} = ${txt(s, x.v)}`; }
-        else say = x.k === 't' ? `${V('g')} × ${V('e')} = ${V('t')}` : x.k === 'e' ? `${V('t')} ÷ ${V('g')} = ${V('e')}` : `${V('t')} ÷ ${V('e')} = ${V('g')}`;
-        out.push({ say, run: S => { S.rev[x.k] = true; } });
-      });
+      const s = ctx.s, it = solve(s), I = k => it.find(x => x.k === k) || {}, T = v => txt(s, v), N = k => len(I(k).v), out = [];
+      const P = k => k === 'g' ? '[data-p="g"]' : `[data-p="${k}"] > rect`, rv = k => S => { S.rev[k] = true; }, all = S => { it.forEach(x => { S.rev[x.k] = true; }); };
+      // a run of parts, added one at a time (at most 8 steps: the later ones go together)
+      const adds = ps => {
+        let tot = 0; const per = Math.max(1, Math.ceil(ps.length / 8));
+        for (let i = 0; i < ps.length; i += per) {
+          const grp = ps.slice(i, i + per), add = sum(grp.map(p => N(p.k))), was = tot; tot += add;
+          const val = grp.length > 1 ? `${grp.length} parts: ${T(add)}` : (grp[0].label && !/^Part \d/.test(grp[0].label) ? `${grp[0].label}: ${T(add)}` : T(add));
+          out.push({ say: i === 0 ? `${val}.` : `${val}. ${T(was)} + ${T(add)} = ${T(tot)}.`, hi: grp.map(p => P(p.k)), run: S => grp.forEach(p => { S.rev[p.k] = true; }) });
+        }
+        return tot;
+      };
+      if (s.mode === 'partwhole') {
+        const ps = it.slice(1), w = it[0];
+        if (w.q) {
+          const tot = adds(ps);
+          out.push({ say: `The whole is ${T(tot)}.`, hi: P('w'), run: all });
+        } else {
+          out.push({ say: `The whole is ${T(w.v)}.`, hi: P('w'), run: rv('w') });
+          let left = N('w');
+          ps.filter(p => !p.q).forEach(p => { const was = left; left -= N(p.k); out.push({ say: `${T(p.v)}. ${T(was)} − ${T(p.v)} = ${T(left)} left.`, hi: P(p.k), run: rv(p.k) }); });
+          const qs = ps.filter(p => p.q);
+          out.push({ say: qs.length === 1 ? `The missing part is ${T(qs[0].v)}.` : `The missing parts are ${qs.map(p => T(p.v)).join(' and ')}.`, hi: qs.map(p => P(p.k)), run: all });
+        }
+      } else if (s.mode === 'compare') {
+        const bs = it.filter(x => x.k[0] === 'b'), d = I('d');
+        bs.filter(b => !b.q).forEach(b => out.push({ say: `${b.label}: ${T(b.v)}.`, hi: P(b.k), run: rv(b.k) }));
+        if (d.k && !d.q) out.push({ say: `The difference is ${T(d.v)}.`, hi: P('d'), run: rv('d') });
+        if (d.k && d.q && bs.length >= 2) { const a = N('b0'), b = N('b1'); out.push({ say: `${T(Math.max(a, b))} − ${T(Math.min(a, b))} = ${T(d.v)}. The difference is ${T(d.v)}.`, hi: P('d'), run: all }); }
+        else {
+          const qb = bs.filter(b => b.q);
+          qb.forEach((b, j) => {
+            const on = N(b.k === 'b0' ? 'b1' : 'b0'), dn = len(d.v);
+            const say = d.k && fin(on) && fin(dn) ? `${T(on)} ${b.k === 'b0' ? '+' : '−'} ${T(dn)} = ${T(b.v)}. ${b.label} is ${T(b.v)}.` : `${b.label} is ${T(b.v)}.`;
+            out.push({ say, hi: P(b.k), run: j === qb.length - 1 ? all : rv(b.k) });
+          });
+          if (!qb.length && !out.length) out.push({ say: 'The bars, all shown.', hi: bs.map(b => P(b.k)), run: all });
+        }
+      } else {
+        const t = I('t'), g = I('g'), e = I('e'), n = Math.round(num(g.v)), en = num(e.v), tn = num(t.v);
+        const unit = s.mode === 'share' ? 'share' : 'group', pl = k => k === 1 ? unit : unit + 's';
+        const boxes = () => { const per = Math.max(1, Math.ceil(n / 8)); const r = []; for (let i = 0; i < n; i += per) r.push([...Array(Math.min(per, n - i)).keys()].map(j => i + j)); return r; };
+        if (t.q) {
+          let tot = 0;
+          if (!e.q) out.push({ say: `${T(e.v)} in each ${unit}.`, hi: P('e0'), run: S => { S.rev.e = true; } });
+          if (fin(n) && n > 0 && n <= 60) boxes().forEach(grp => { const was = tot; tot += grp.length * en; out.push({ say: grp.length > 1 ? `${grp.length} more ${pl(2)}. ${T(was)} + ${T(grp.length * en)} = ${T(tot)}.` : grp[0] === 0 ? `${unit[0].toUpperCase() + unit.slice(1)} 1: ${T(en)}.` : `${unit[0].toUpperCase() + unit.slice(1)} ${grp[0] + 1}: ${T(was)} + ${T(en)} = ${T(tot)}.`, hi: grp.map(j => P('e' + j)), run: S => { S.rev.e = true; S.rev.g = true; } }); });
+          out.push({ say: `${T(g.v)} × ${T(e.v)} = ${T(t.v)}. The total is ${T(t.v)}.`, hi: P('t'), run: all });
+        } else if (e.q) {
+          out.push({ say: `${T(t.v)} in all.`, hi: P('t'), run: rv('t') });
+          out.push({ say: `${T(g.v)} ${pl(n)}.`, hi: P('g'), run: rv('g') });
+          out.push({ say: `${T(t.v)} ÷ ${T(g.v)} = ${T(e.v)}. ${T(e.v)} in each ${unit}.`, hi: '[data-p^="e"] > rect', run: all });
+        } else {
+          out.push({ say: `${T(t.v)} in all.`, hi: P('t'), run: rv('t') });
+          let tot = 0;
+          if (fin(n) && n > 0 && n <= 60 && fin(en)) boxes().forEach(grp => { const was = tot; tot += grp.length * en; out.push({ say: grp.length > 1 ? `${grp.length} more ${pl(2)} of ${T(en)}. ${T(was)} + ${T(grp.length * en)} = ${T(tot)}.` : grp[0] === 0 ? `${unit[0].toUpperCase() + unit.slice(1)} 1: ${T(en)}.` : `${unit[0].toUpperCase() + unit.slice(1)} ${grp[0] + 1}: ${T(was)} + ${T(en)} = ${T(tot)}.`, hi: grp.map(j => P('e' + j)), run: S => { S.rev.e = true; S.gsh = true; } }); });
+          out.push({ say: `${T(t.v)} ÷ ${T(e.v)} = ${T(g.v)}. ${T(g.v)} ${pl(n)}.`, hi: P('g'), run: all });
+        }
+      }
       return out;
     },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, values: solve(s).map(x => [x.k, x.v]), unit: s.unit, coloured: Object.keys(s.col).length, ink: s.ink.length }; },

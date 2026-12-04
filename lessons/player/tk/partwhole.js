@@ -93,10 +93,22 @@
     shows(ctx) { const s = ctx.s, out = []; KEYS(s).forEach(k => { if (!this.hidden(ctx, k)) out.push(txt(s, this.val(s, k))); }); facts(s).forEach((f, i) => { if (ctx.shown('f' + i)) out.push(f); }); return out; },
     // a number that is the problem's answer (not one it gives) becomes a "?" (worked out from the others)
     hideAnswer(cfg, A) { const q = v => v != null && !isQ(v) && A.hit(num(v)); if (q(cfg.whole)) cfg.whole = '?'; if (Array.isArray(cfg.parts)) cfg.parts = cfg.parts.map(v => q(v) ? '?' : v); return cfg; },
-    // Show steps: how each "?" is worked out from the others
+    // Show steps (Tim, 4 Dec): one circle a step, lit, with its number and the running result; the last step is the answer
     steps(ctx) {
-      const s = ctx.s, S = solved(s), ps = S.parts.map(p => txt(s, p.v)), w = txt(s, S.whole.v);
-      return KEYS(s).filter(k => this.isQk(s, k)).map(k => ({ say: k === 'w' ? `${ps.join(' + ')} = ${w}` : `${w} − ${ps.filter((_, i) => 'p' + i !== k).join(' − ')} = ${txt(s, this.val(s, k))}`, run: X => { X.rev[k] = true; } }));
+      const s = ctx.s, S = solved(s), T = v => txt(s, v), N = k => num(this.val(s, k)), C = k => `[data-c="${k}"] > circle.pw-c`, out = [];
+      const ps = KEYS(s).slice(1), all = X => { KEYS(s).forEach(k => { X.rev[k] = true; }); };
+      if (this.isQk(s, 'w')) {
+        let tot = 0;
+        ps.forEach((k, i) => { const was = tot; tot += N(k); out.push({ say: i ? `${T(N(k))}. ${T(was)} + ${T(N(k))} = ${T(tot)}.` : `${T(N(k))}.`, hi: C(k), run: X => { X.rev[k] = true; } }); });
+        out.push({ say: `The whole is ${T(S.whole.v)}.`, hi: C('w'), run: all });
+      } else {
+        let left = N('w');
+        out.push({ say: `The whole is ${T(S.whole.v)}.`, hi: C('w'), run: X => { X.rev.w = true; } });
+        ps.filter(k => !this.isQk(s, k)).forEach(k => { const was = left; left -= N(k); out.push({ say: `${T(N(k))}. ${T(was)} − ${T(N(k))} = ${T(left)} left.`, hi: C(k), run: X => { X.rev[k] = true; } }); });
+        const qs = ps.filter(k => this.isQk(s, k));
+        out.push({ say: qs.length === 1 ? `The missing part is ${T(this.val(s, qs[0]))}.` : `The missing parts are ${qs.map(k => T(this.val(s, k))).join(' and ')}.`, hi: qs.map(C), run: all });
+      }
+      return out;
     },
     summary: ctx => { const s = ctx.s, S = solved(s); return { whole: S.whole.v, parts: S.parts.map(p => p.v), facts: s.facts, counters: s.ctr, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     hidden(ctx, k) { return (this.isQk(ctx.s, k) || ctx.s.hid[k]) && !ctx.shown(k); },

@@ -95,28 +95,29 @@
       else if (q(cfg.input)) { if (cfg.answer == null) cfg.answer = cfg.input; cfg.input = '?'; }
       return cfg;
     },
-    // Show steps: each machine in turn (backwards with the inverse when In is the "?"), then the "?"
+    // Show steps (Tim, 4 Dec): one box a step, lit: In, then each machine with the number so far (6 × 2 = 12), then Out;
+    // backwards (In the "?"): Out, each machine undone, the last one first, then In; a hidden rule: In, Out, then the rule
     steps(ctx) {
       const s = ctx.s, V = vals(s), ops = s.rules.map(r => W4.isQ(r) ? null : W4.parseRule(r));
+      const BX = k => `[data-box="${k}"] rect`, M = i => `[data-m="${i}"] .w4-mach`, showR = S => s.rules.forEach((r, i) => { S.rev['r' + i] = true; });
       const ri = V.rq.findIndex(Boolean);
       if (ri >= 0 || !ops.every(o => o && o.length)) {
-        return [{ say: `In ${V.inV}, out ${V.outV}. What does the machine do?`, run: S => { S.rev.in = true; S.rev.out = true; } },
-          { say: `The rule is ${V.rV.join(', then ')}`, run: S => { s.rules.forEach((r, i) => { S.rev['r' + i] = true; }); } }];
+        return [{ say: `In is ${V.inV}.`, hi: BX('in'), run: S => { S.rev.in = true; } },
+          { say: `Out is ${V.outV}. What does the machine do?`, hi: BX('out'), run: S => { S.rev.out = true; } },
+          { say: `The rule is ${V.rV.join(', then ')}.`, hi: s.rules.map((r, i) => M(i)), run: showR }];
       }
-      const showR = S => s.rules.forEach((r, i) => { S.rev['r' + i] = true; });
       const out = [], f = x => fmt(W4.r3(x));
       if (V.iq) {
         let v = N(V.outV); if (v == null) return [];
-        out.push({ say: `Out is ${V.outV}. Undo each machine, the last one first`, run: S => { S.rev.out = true; showR(S); } });
-        for (let i = ops.length - 1; i >= 0 && out.length < 9; i--) { const inv = W4.inverse(ops[i]), w = W4.applyRule(inv, v); out.push({ say: `${f(v)} ${W4.opTxt(inv)} = ${f(w)}`, run: () => { } }); v = w; }
-        out[out.length - 1].run = S => { S.rev.in = true; };
-        out.push({ say: `In is ${V.inV}`, run: S => { S.rev.in = true; } });
+        out.push({ say: `Out is ${V.outV}. Undo each machine, the last one first.`, hi: BX('out'), run: S => { S.rev.out = true; showR(S); } });
+        for (let i = ops.length - 1; i >= 0; i--) { const inv = W4.inverse(ops[i]), w = W4.applyRule(inv, v); out.push({ say: `Undo ${V.rV[i]}: ${f(v)} ${W4.opTxt(inv)} = ${f(w)}.`, hi: M(i), run: null }); v = w; }
+        out.push({ say: `In is ${V.inV}.`, hi: BX('in'), run: S => { S.rev.in = true; } });
         return out;
       }
       let v = N(V.inV); if (v == null) return [];
-      out.push({ say: `Put ${V.inV} in the machine`, run: S => { S.rev.in = true; showR(S); } });
-      ops.forEach(o => { const w = W4.applyRule(o, v); if (out.length < 9) out.push({ say: `${f(v)} ${W4.opTxt(o)} = ${f(w)}`, run: () => { } }); v = w; });
-      out.push({ say: `Out is ${V.outV}`, run: S => { S.rev.out = true; } });
+      out.push({ say: `Put ${V.inV} in.`, hi: BX('in'), run: S => { S.rev.in = true; showR(S); } });
+      ops.forEach((o, i) => { const w = W4.applyRule(o, v); out.push({ say: `${f(v)} ${W4.opTxt(o)} = ${f(w)}.`, hi: M(i), run: null }); v = w; });
+      out.push({ say: `Out is ${V.outV}.`, hi: BX('out'), run: S => { S.rev.out = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s, V = vals(s); return { input: V.inV, rules: V.rV, output: V.outV, shown: Object.keys(s.rev).filter(k => s.rev[k]).sort(), hidden: Object.keys(s.hr).map(Number), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
