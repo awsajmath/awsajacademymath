@@ -67,12 +67,8 @@ html[data-tk-theme="dark"] .wy {
 .wyt .cm-o .cm-glow { fill: var(--p1-lit); opacity: 0; }
 .wyt .cm-o.on .cm-glow { opacity: .9; }
 .wyt .cm-o.sel .cm-glow { opacity: 1; stroke: var(--accent); stroke-width: 4; }
-.wyt .cm-o.left .cm-glow { opacity: .6; fill: none; stroke: var(--q); stroke-width: 5; stroke-dasharray: 8 6; }
 .wyt .cm-o.wig { animation: p1wig .5s ease-in-out; transform-box: fill-box; transform-origin: center; }
 @keyframes p1wig { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
 .wyt .cm-badge circle { fill: var(--accent); stroke: var(--win); stroke-width: 3; } .wyt .cm-badge text { fill: var(--accent-ink); }
-.wyt .cm-hm { fill: var(--win); stroke: var(--accent); stroke-width: 4; cursor: pointer; }
-.wyt .cm-tf { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; }
-.wyt .cm-tfd { fill: #e53935; pointer-events: none; }
 .wyt .cm-tk { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; } .wyt .cm-tk.on { fill: var(--p1-lit); }
 .wyt .cm-cover { fill: #3d5a80; cursor: pointer; } .wyt .cm-cover-t { fill: #fff; font-weight: 700; pointer-events: none; }
