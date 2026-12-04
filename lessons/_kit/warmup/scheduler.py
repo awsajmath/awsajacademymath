@@ -140,23 +140,132 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     cards = cards[:3]
     if pc: cards.append(pc)
     W = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
-    # one page (the paper player's print layout, fit.paper_fit): swap a review card (never the Check) while the paper
-    # has under FIT.LEAN mm to spare, the neediest card first; a swap is kept only when the whole paper needs less
+    # one page (the paper player's print layout, fit.paper_fit): while the paper has under FIT.LEAN mm to spare, put the
+    # quick facts in another order (they pack in number order), swap a review card for a smaller one, an earlier-lesson card for another earlier lesson, the Check for the lesson's other
+    # Check, a mental fact for another of its skill; a swap is kept only when the whole paper needs less
     fr = _Fit('warm-up', W)
-    cm = lambda c: _card_mm(c, 'warm-up', g)
-    for _ in range(4):
-        if fr.t <= -FIT.LEAN: break
+    cm = lambda c, w=95: _card_mm(c, 'warm-up', g, w)
+    fx = rng('fit')
+
+    def review():
         rv = [i for i, c in enumerate(W['cards']) if c['part'] in ('before', 'earlier') and c['source_step'] is None]
-        done = False
         for i in sorted(rv, key=lambda i: -cm(W['cards'][i])):
-            alts = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, cm(W['cards'][i]) - .1, cm)
+            alts = _swap_review(W['cards'][i], g, level, fx, {c.get('domain') for c in W['cards']}, cm(W['cards'][i]) - .1, cm)
             for alt in alts:
                 alt['part'] = W['cards'][i]['part']
-                if fr.trial(W['cards'], i, alt): done = True; break
-            if done: break
-        if not done: break
+                if fr.trial(W['cards'], i, alt): return True
+        return False
+    _order_facts(W, fr)                       # the tightest facts grid, even on a paper with room to spare
+    _fit_loop(fr, [lambda: _order_facts(W, fr), review, lambda: _swap_steps(W, 'cards', fr, cm, 95), lambda: _swap_check(W, 'cards', fr, cm, 95, (0, 3, 4, 5)),
+                   lambda: _swap_mental(W, fr)])
     _finish(W, fr, FIT.warm_rows)
     return W
+
+
+def _fit_loop(fr, steps, rounds=16):
+    """Run the swaps in order, starting again from the first after each kept swap, while the paper has under
+    FIT.LEAN mm to spare."""
+    for _ in range(rounds):
+        if fr.t <= -FIT.LEAN: return
+        if not any(s() for s in steps): return
+
+
+def _swap_steps(X, key, fr, cm, w):
+    """A card on an earlier lesson (recent or earlier this year): another earlier lesson (the same strand first), two
+    variants of each, the smallest first. Never the lesson's own question or the Check."""
+    lst, slug = X[key], X['slug']
+    bank = C.row(slug)['bank']
+    for i, c0 in enumerate(lst):
+        if c0['part'] not in ('recent', 'earlier') or not c0.get('source_step'): continue
+        weeks = 4 if c0['part'] == 'earlier' and key == 'cards' else 0
+        pool = [s for s in C.before(slug, min_weeks=weeks) if s != c0['source_step'] and
+                all(s != x.get('source_step') for x in lst)][:16] if weeks else \
+            [s for s in C.before(slug) if s != c0['source_step'] and all(s != x.get('source_step') for x in lst)][:16]
+        pool.sort(key=lambda s: C.row(s)['bank'] != bank)
+        cur, alts = cm(c0, w), []
+        for s_ in pool:
+            for k in range(2):
+                c = step_item(s_, X['level'], random.Random(f'{slug}|fit|{s_}|{k}'), c0['part'])
+                if c and cm(c, w) < cur - .1: alts.append((cm(c, w), len(alts), c))
+        for _, _, c in sorted(alts)[:8]:
+            if fr.trial(lst, i, c): return True
+    return False
+
+
+def _swap_today(X, fr, cm, w):
+    """Today's question drawn again (another variant of the lesson's own question)."""
+    lst, slug = X['this_year'], X['slug']
+    for i, c0 in enumerate(lst):
+        if c0['part'] != 'today': continue
+        cur = cm(c0, w)
+        vs = [step_item(slug, X['level'], random.Random(f'{slug}|today|{X["level"]}|{k}'), 'today') for k in range(16)]
+        vs = [v for v in vs if v and cm(v, w) < cur - .5 and all((v['prompt'], str(v['answer'])) != (x['prompt'], str(x['answer'])) for x in lst)]
+        for c in sorted(vs, key=lambda v: cm(v, w))[:5]:
+            if fr.trial(lst, i, c): return True
+    return False
+
+
+def _swap_check(X, key, fr, cm, w, which):
+    """The lesson's other Check questions (still the Check: its prerequisite card)."""
+    lst, slug = X[key], X['slug']
+    for i in [i for i, c in enumerate(lst) if c['part'] == 'prereq']:
+        cur = cm(lst[i], w)
+        for j in which:
+            c = check_card(slug, X['level'], j, random.Random(f'{slug}|fitcheck|{j}'))
+            if c and c['part'] == 'prereq' and c['prompt'] != lst[i]['prompt'] and cm(c, w) < cur - .5 and \
+                    all(c['prompt'] != x['prompt'] for x in lst) and fr.trial(lst, i, c):
+                return True
+    return False
+
+
+def _swap_mental(X, fr):
+    """Another fact of the same mental skill, one that prints smaller first (the answer box at the end of the line, so
+    the fact keeps one column of the facts grid; then the shortest)."""
+    from . import mental as M
+    g, sup, slug = X['grade'], X['level'] == 'Support', X['slug']
+    ms = sorted([i for i, f in enumerate(X['facts']) if f.get('form') == 'mental'], key=lambda i: -len(str(X['facts'][i]['expr'])))
+    for i in ms:
+        f0 = X['facts'][i]
+        alts = [M.make(f0['skill'], g, random.Random(f'{slug}|short|{k}'), sup) for k in range(24)]
+        seen, uniq = {x['expr'] for x in X['facts']}, []
+        for a_ in alts:
+            if a_['expr'] not in seen: seen.add(a_['expr']); uniq.append(a_)
+        fill = lambda e: '□' in str(e) and not str(e).rstrip().endswith('□')
+        for b_ in sorted(uniq, key=lambda a_: (fill(a_['expr']), len(str(a_['expr']))))[:6]:
+            if not sup: b_['pic'] = None
+            for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'):
+                if k_ in f0: b_[k_] = f0[k_]
+            b_['key'] = ('m', b_['expr'])
+            if fr.trial(X['facts'], i, b_): return True
+    return False
+
+
+def _order_facts(X, fr):
+    """The quick facts in another order (the same facts, each with its answer and steps; numbered in the new order). The
+    facts grid places each card at or after the one before (paper.js .gf, from 5 Dec), so the reading order is the number
+    order; the order decides how the wide Fill in the box facts pack (fit.gf_orders)."""
+    from . import render as R
+    f0 = list(X['facts'])
+    cards = [FIT.Card(R._fact_item(k + 1, f, X['slug'], fr.kind), X['grade']) for k, f in enumerate(f0)]
+    for o in FIT.gf_orders(cards, X['grade'] in ('PK', 'K')):
+        X['facts'][:] = [f0[i] for i in o]
+        t = fr.measure()
+        if t < fr.t - .5: fr.t = t; return True
+    X['facts'][:] = f0
+    return False
+
+
+def _order_before(H, fr):
+    """The Before cards in another order (the same cards: rows of 2 pair them differently)."""
+    import itertools
+    b0 = list(H['before'])
+    for p in itertools.permutations(range(len(b0))):
+        if list(p) == list(range(len(b0))): continue
+        H['before'][:] = [b0[k] for k in p]
+        t = fr.measure()
+        if t < fr.t - .5: fr.t = t; return True
+    H['before'][:] = b0
+    return False
 
 
 def homework(slug, level, week=None):
@@ -244,56 +353,22 @@ def _finish(X, fr, rows):
 def fit_home(H, rng):
     """One page (Tim, 4 Dec): while the paper (fit.paper_fit, the paper player's print layout) has under FIT.LEAN mm to
     spare, swap a Before card for a smaller review card, the recent-lesson card for another earlier lesson, today's
-    question for another variant, the Check question for another, or a mental fact for a shorter one. A swap is kept
-    only when the whole paper needs less. H['over_mm'] records what is still over (0 = fits)."""
+    question for another variant, the Check question for another, or a mental fact for a shorter one, or put the facts
+    or the Before cards in another order. A swap is kept only when the whole paper needs less. H['over_mm'] records what is still over
+    (0 = fits)."""
     g, level, kind = H['grade'], H['level'], 'homework'
     fr = _Fit(kind, H)
     cm = lambda c, W=95: _card_mm(c, kind, g, W)
-    for _ in range(14):
-        if fr.t <= -FIT.LEAN: break
-        done = False
+
+    def review():
         for i in sorted(range(len(H['before'])), key=lambda i: -cm(H['before'][i])):
             for alt in _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
-                if fr.trial(H['before'], i, alt): done = True; break
-            if done: break
-        if done: continue
-        for i, c0 in enumerate(H['this_year']):                 # the recent-lesson card: another earlier lesson
-            if c0['part'] not in ('recent', 'earlier'): continue
-            cur = cm(c0, 62)
-            for s_ in C.before(H['slug'])[:12]:
-                c = step_item(s_, level, random.Random(f'{H["slug"]}|fit|{s_}'), c0['part'])
-                if c and cm(c, 62) < cur - .1 and fr.trial(H['this_year'], i, c): done = True; break
-            break
-        if not done:                                            # today's question drawn again (another variant)
-            for i, c0 in enumerate(H['this_year']):
-                if c0['part'] != 'today': continue
-                cur = cm(c0, 62)
-                vs = [step_item(H['slug'], level, random.Random(f'{H["slug"]}|today|{level}|{k}'), 'today') for k in range(12)]
-                for c in sorted([v for v in vs if cm(v, 62) < cur - .5], key=lambda v: cm(v, 62))[:4]:
-                    if fr.trial(H['this_year'], i, c): done = True; break
-        if not done:                                            # the lesson's other Check questions
-            for i in [i for i, c in enumerate(H['this_year']) if c['part'] == 'prereq']:
-                cur = cm(H['this_year'][i], 62)
-                for j in range(3):
-                    c = check_card(H['slug'], level, j, rng)
-                    if c and c['prompt'] != H['this_year'][i]['prompt'] and cm(c, 62) < cur - .5 and \
-                            all(c['prompt'] != x['prompt'] for x in H['this_year']) and fr.trial(H['this_year'], i, c):
-                        done = True; break
-        if not done:                                            # a shorter variant of a mental fact, the longest first
-            from . import mental as M
-            sup = level == 'Support'
-            ms = sorted([i for i, f in enumerate(H['facts']) if f.get('form') == 'mental'], key=lambda i: -len(str(H['facts'][i]['expr'])))
-            for i in ms:
-                f0 = H['facts'][i]
-                alts = [M.make(f0['skill'], g, random.Random(f'{H["slug"]}|short|{k}'), sup) for k in range(20)]
-                alts = [a_ for a_ in alts if a_['expr'] not in [x['expr'] for x in H['facts']]]
-                for b_ in sorted(alts, key=lambda a_: len(str(a_['expr'])))[:6]:
-                    if not sup: b_['pic'] = None
-                    for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'): b_[k_] = f0[k_]
-                    b_['key'] = ('m', b_['expr'])
-                    if fr.trial(H['facts'], i, b_): done = True; break
-                if done: break
-        if not done: break
+                if fr.trial(H['before'], i, alt): return True
+        return False
+    _order_facts(H, fr)
+    _fit_loop(fr, [lambda: _order_facts(H, fr), review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
+                   lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
+                   lambda: _swap_mental(H, fr)], rounds=20)
     _finish(H, fr, FIT.home_rows)
     return H
 

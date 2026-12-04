@@ -5,22 +5,35 @@ models that layout from the paper's JSON (render.paper_json, what the player rea
 before a paper spills onto a second page. What it follows from paper.js:
   * the page: 9/9/8 mm padding, the name line, the title line (its small line wraps), the footer; the body between them
     holds the section bars, the card grids and (homework, student paper) the upside-down answer strip, 2 mm apart;
-  * a card is a quick fact (data-fact 1) when it has no drawing or choices and a short answer line, or 2 when its prompt
-    is "Fill in the box." and its answer line is longer; a grid of 3 or more quick facts is the facts grid (.gf), 4 to a
-    row (3 in PK4 and K), a data-fact 2 card spanning 2 columns, packed densely;
+  * a card is a quick fact (data-fact 1) when it has no drawing or choices and a short answer line (and its prompt is
+    not "Fill in the box." or "Write <, > or =."), or 2 when it has one of those prompts and its answer line is longer; a
+    grid of 3 or more quick facts is the facts grid (.gf), 4 to a row or 3 (best() tries both; PK4 and K: 3), a data-fact
+    2 card spanning 2 columns, each card at or after the one before (from 5 Dec; it was packed densely, which could
+    read 1, 2, 3, 5 then 4, 6), so the scheduler orders the facts to pack well (gf_orders) and gf_order_errors checks
+    that every facts grid reads in number order;
   * every other grid is laid out 2 or 3 to a row (every mix is tried, as best() does), a card taking the full row when
     its drawings' minimum width does not fit a column, a card left alone at the end of a row taking the rest of it;
-  * a card: number and prompt (Andika 700 15 pt, line-height 1.2, wrapped at the card's width with the font's own
-    advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock 45 mm, its labels at 3.5 mm),
-    picture choices at 2.5 cm wide, words to circle at 27 pt, lettered choices, the joined digit box at the grade's
-    size, a fraction's stacked boxes (frac_boxes);
+  * a card's widest line (Card.min_width: the number and the prompt's longest unbreakable run, the widest answer box or
+    word) decides its span too: a quick fact wider than its column spans 2 (or the row), a review card the full row
+    (paper.js lay(), from 5 Dec: before that a 4-digit box in a quarter-width card printed past its border);
+  * a card: number and prompt (Andika 700 15 pt, PK4 and K 17 pt, line-height 1.2, wrapped at ordinary spaces at the
+    card's width with the font's own advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock
+    45 mm, its labels at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones
+    too until 7f699cee1, the outer ones now), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times
+    that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes); a quick
+    fact with a picture (count dots, Support ten frames) is an ordinary card, so its block is not the facts grid;
+  * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
+    adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
-    labels readable.
-Checked against the 576 Grade 3 papers measured in a browser at 8e0bcb13b (handoff/warmups-all/pagecount-g3-all.txt):
-one page or two agrees on 554 (96.2%), need minus room is off by 6.4 mm on average (the model 1.3 mm low). 13 papers the
-browser put 3 mm or more over are modeled as fitting (most choose 3 to a row for This year), so the scheduler leans over
-and keeps LEAN mm to spare. A single margin cannot fix those: 12 mm leaves 2 of them but drops agreement to 90.5%, 18 mm
-leaves none at 86.8%. Each CAL knob below was swept against that file; moving any off 0 (1 for the factors) cost agreement.
+    labels readable. A paper over one page reports its smallest need (best() keeps the mix that needs least).
+Checked against the 1,684 G1 to G3 papers measured in a browser at e2cc3a63a (handoff/warmups-all/pagecount-g1-all.txt,
+-g2-all.txt, -g3-all.txt), with the spans and flow as the player had them then (CAL minc 0, dense 1): one page or two agrees on 1,659
+(98.5%; before this round 1,530, 90.9%), need minus room is off by 1.5 mm on average (before: 11.2 mm). Of the 401
+papers the browser put within 10 mm of the page or over it, the model is under by 3 mm or more on 16, by 10 mm or more
+on 10, so the scheduler keeps LEAN mm to spare: at 5 mm, 3 of the 1,363 papers it would accept spilled (at 8 mm still 3).
+Then, unchanged, against the measured G4 and G5 papers (pagecount-g4-all.txt, -g5-all.txt): 1,126 of 1,140 agree (98.8%),
+off by 1.9 mm on average, 1 spilled paper predicted to fit; and the 476 K papers (pagecount-k-all.txt), once a card took
+the young fonts: 473 agree (99.4%; at the older fonts 452, 95.0%), off by 2.1 mm (5.8), none spilled that it calls fit.
 
 paper_fit(paper) -> {'need', 'room', 'over' (need - room, mm; over 0 = a second page), 'narrow', 'cols', 'fits'};
 over_mm(paper) and tightness(paper) for the scheduler. fit_fonts.json is written by fit_fonts.py from the player's fonts.
@@ -50,7 +63,10 @@ CAL = dict(
     sbar=11 * 1.25 * PT + 2,                    # a section bar
     gap=2,                                      # between the body's blocks, and between grid rows and columns
     text=1.0,                                   # text widths x this (kerning, rounding)
-    margin=0.0,                                 # added to every paper's need
+    margin=-3.0,                                # added to every paper's need (the 1,684 measured G1 to G3 papers: -3)
+    stretch=1, minc=1,                          # grid rows stretch (paper.js measures a card at its row's height); widest-line spans
+    dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
+    young_font=1, nest=0,                       # PK4 and K fonts (0: as G1 to G5); picture choices counted with nested SVGs (1)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -68,9 +84,17 @@ def lh(font, pt):
     return _LH[font] * pt * PT
 
 
+_WS = re.compile(r'[ \t\n\r\f]+')
+
+
+def words(s):
+    """s split where a line may break: at ordinary spaces only (a no-break space keeps "70 − 10 =" together)."""
+    return [w for w in _WS.split(s or '') if w]
+
+
 def nlines(s, width, font='andika-700', pt=15):
     """Lines s takes when wrapped at width mm (breaks at spaces; a word longer than a line takes a line of its own)."""
-    s = ' '.join((s or '').split())
+    s = ' '.join(words(s))
     if not s: return 1
     sp = tw(' ', font, pt)
     n, cur = 1, 0.0
@@ -202,7 +226,7 @@ def flow(items, width, gx, gy):
 
 
 def _text_item(s, font='andika-400', pt=17):
-    s = ' '.join(s.split())
+    s = ' '.join(words(s))
     return (tw(s, font, pt), lh(font, pt), s, font, pt) if s else None
 
 
@@ -213,6 +237,8 @@ class Card:
     def __init__(self, it, grade):
         self.g = grade
         self.dw = DIGIT_MM.get(grade, 12)
+        young = grade in ('PK', 'K') and CAL['young_font']   # paper.js --pf and --lf: 17 and 19 pt for PK4 and K, else 15 and 17
+        self.pf, self.lf = (17, 19) if young else (15, 17)
         self.prompt = plain(it.get('prompt'))
         self.figs = []            # [fig]
         self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
@@ -228,12 +254,12 @@ class Card:
             self._answer(it)
         self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
         fill = self.prompt in ('Fill in the box.', 'Write <, > or =.')
-        self.fact = 1 if self.plain and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
+        self.fact = 1 if self.plain and not fill and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
         w = 0
         for f in self.figs: w = max(w, fig_minw(f))
         for a in self.ans:
             if a[0] == 'pcx':
-                p = a[1]; n = p['n']
+                p = a[1]; n = p['nc']                 # paper.js minw: the choices themselves (.pp-chsvg)
                 w = max(w, 40 if p['kind'] == 'stack' else 2 * 20 + 3 if p['kind'] == 'p2' else n * 25 + (n - 1) * 3)
             elif a[0] == 'clk':
                 n = a[1]; w = max(w, n * 45 + (n - 1) + 3 - 6)
@@ -271,9 +297,10 @@ class Card:
             if is_clock(body):
                 self.ans.append(('clk', len(svgs))); return
             ars = [(_svg_info(s) or {'ar': 1})['ar'] for s in svgs]
-            ar = max(ars); n = len(svgs)
+            # paper.js counts the choices' outer <svg>s (from 7f699cee1; before, nested ones too: CAL nest 1)
+            ar = max(ars); n = sum(s.count('<svg') for s in svgs) if CAL['nest'] else len(svgs)
             kind = 'stack' if ar > 4 else 'p2' if n >= 4 and ar <= 1.6 else 'side'
-            self.ans.append(('pcx', {'n': n, 'ar': ar, 'kind': kind}))
+            self.ans.append(('pcx', {'n': n, 'nc': len(svgs), 'ar': ar, 'kind': kind}))
         else:
             self.ans.append(('circle', ch))
 
@@ -302,6 +329,13 @@ class Card:
                 elif k.tag == 'svg':
                     f = _svg_info(self._ser(k)) or {'ar': 1}; items.append(('isvg', f['ar']))
                 elif k.tag == 'p': items.append(('p', k.textc()))
+                elif 'sfrac' in c:                            # a lesson-data fraction (paper.js .sfrac, 5 Dec): top over bottom
+                    parts = []
+                    for part in [z for z in k.kids if z.tag is not None]:
+                        bs = [int(b.attrs.get('data-n') or 0) for b in part.find(lambda z: 'box' in z.cls())]
+                        cells += sum(max(n, 1) for n in bs)
+                        parts.append(('box', bs[0]) if bs else ('t', part.textc().strip()))
+                    items.append(('sfrac', parts))
                 else:
                     sub = [b for b in k.find(lambda z: 'box' in z.cls())]
                     if sub:                                   # boxes inside a span (sfrac): the print CSS does not stack them, so they sit side by side
@@ -342,18 +376,25 @@ class Card:
                 else: w, h = 3 * dw + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
                 out.append((w, h, None, None, None))
             elif k == 't':
-                t = _text_item(v)
+                t = _text_item(v, pt=self.lf)
                 if t: out.append(t)
             elif k == 'pick':
-                out.append((tw(v, 'andika-700', 17) + 5.2 + 3 * PX + 1.6, 17 * 1.5 * PT + 3 * PX, None, None, None))
+                out.append((tw(v, 'andika-700', self.lf) + 5.2 + 3 * PX + 1.6, self.lf * 1.5 * PT + 3 * PX, None, None, None))
             elif k == 'isvg':
                 out.append((12 * v, 12, None, None, None))
             elif k == 'vboxes':
                 bs = [self.box(n, dw, gf) for n in v]
                 out.append((sum(b[0] for b in bs) + 2 * PX * (len(bs) - 1), max(b[1] for b in bs) + .5, None, None, None))
+            elif k == 'sfrac':                         # stacked: each part a box or a line at line-height 1.05, a .5 mm bar
+                ws, hs = [], []
+                for pk, pv in v:
+                    if pk == 'box': w, h = self.box(pv, dw, gf)
+                    else: w, h = tw(pv, 'andika-400', self.lf), self.lf * 1.05 * PT
+                    ws.append(w + .24 * self.lf * PT); hs.append(h)
+                out.append((max(ws or [0]) + .16 * self.lf * PT, sum(hs) + .5, None, None, None))
             elif k == 'p':
-                t = _text_item(v)
-                out.append((10 ** 6, (t[1] if t else 0) + 2 * 17 * PT, None, None, None))
+                t = _text_item(v, pt=self.lf)
+                out.append((10 ** 6, (t[1] if t else 0) + 2 * self.lf * PT, None, None, None))
         return out
 
     def ans_h(self, a, inner, dw, gf=False, cw=None):
@@ -369,16 +410,16 @@ class Card:
             if fb[0]: h = max(h, self.box(fb[0], dw, gf)[1])
             return h + CAL['frac_add'], []
         if k == 'ol':
-            lhh = lh('andika-400', 17)
+            lhh = lh('andika-400', self.lf)
             tot = 0
             for c in a[1]:
                 if is_svg(c):
                     f = _svg_info(c) or {'ar': 1}; tot += max(7, min(30, min(30, inner - 10) / f['ar']))
-                elif 'data-fr' in str(c): tot += max(7, 2 * 17 * 1.05 * PT + .5)
-                else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', 17) * lhh)
+                elif 'data-fr' in str(c): tot += max(7, 2 * self.lf * 1.05 * PT + .5)
+                else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', self.lf) * lhh)
             return tot + .8 * (len(a[1]) + 1) + CAL['ol_add'] * len(a[1]), []
         if k in ('circle', 'chs'):
-            pt = 17 * 1.6; its = []
+            pt = self.lf * 1.6; its = []
             for c in a[1]:
                 if 'data-fr' in str(c):
                     m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
@@ -414,8 +455,8 @@ class Card:
         dw = self.dw
         if self.fact == 1:
             return self._fact1(inner, dw, False, 3, 1.2) + 5 + CAL['fact1_add'], [], False
-        L = nlines(self.prompt, inner - 10.5, 'andika-700', 15) if self.prompt else 1
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         rest, figs, narrow = 5 + ch + CAL['card_add'], [], False
         for f in self.figs:
             m, w, nw = fig_min(f, cw); rest += 1.2; figs.append((m + CAL['fig_add'], w + CAL['fig_add'])); narrow = narrow or nw
@@ -425,27 +466,54 @@ class Card:
         return rest, figs, narrow
 
     def _fact1(self, inner, dw, gf, cgap, rgap):
-        chw = 8 + 2.5 + tw(self.prompt)
+        chw = 8 + 2.5 + tw(self.prompt, 'andika-700', self.pf)
         its = []
         for a in self.ans:
             if a[0] == 'aline': its += self.aline_items(a[1], dw, gf)
-        minc = max([w if t is None else max(tw(x, f, p) for x in (t.split() or [''])) for w, h, t, f, p in its] or [0])
+            elif a[0] == 'frac':                       # a fraction fact: the whole number's box, then the stacked boxes
+                fb = a[1]
+                if fb[0]: its.append(self.box(fb[0], dw, gf) + (None, None, None))
+                (tw_, th), (bw_, bh) = self.box(fb[1], dw, gf), self.box(fb[2], dw, gf)
+                its.append((max(tw_, bw_) + 1.5, th + bh + 2 + .6 + CAL['frac_add'], None, None, None))
+        minc = max([w if t is None else max(tw(x, f, p) for x in (words(t) or [''])) for w, h, t, f, p in its] or [0])
         if chw + cgap + minc <= inner + .01:
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
             return max(8, ah)
-        L = nlines(self.prompt, inner - 10.5)
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf)
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
         return ch + rgap + ah
+
+    def min_width(self, gf=False, young=False):
+        """The card's narrowest outer width (mm) that holds its widest line: the number and the prompt's longest unbreakable
+        run (no-break spaces keep a sum together), the widest answer box or word, a choice's widest word. paper.js lay()
+        gives a card at least this width (2 quick-fact columns, or the full row)."""
+        dw = (20 if young else 12) if gf else self.dw
+        pad = 5 if gf else 4 if any(a[0] == 'clk' for a in self.ans) else 7
+        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for x in words(self.prompt)] or [0])
+        for a in self.ans:
+            if a[0] == 'aline':
+                for iw, _, t, f, p in self.aline_items(a[1], dw, gf):
+                    if iw < 10 ** 5: w = max(w, iw if t is None else max([tw(x, f, p) for x in words(t)] or [0]))
+            elif a[0] == 'frac':
+                fb = a[1]; bw = max(self.box(fb[1], dw, gf)[0], self.box(fb[2], dw, gf)[0]) + 1.5
+                w = max(w, bw + (self.box(fb[0], dw, gf)[0] + 2 if fb[0] else 0))
+            elif a[0] == 'ol':
+                for c in a[1]:
+                    if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in words(plain(c))] or [0]))
+            elif a[0] in ('circle', 'chs'):
+                for c in a[1]:
+                    if 'data-fr' not in str(c) and not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in words(plain(c))] or [0]) + 4)
+        return w + pad
 
     def _fact_h(self, W, young):
         inner = W - 5
         dw = 20 if young else 12
         if self.fact == 1:
             return self._fact1(inner, dw, True, 2, .8) + 3.4 + CAL['gf_add']
-        L = nlines(self.prompt, inner - 10.5) if self.prompt else 1
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         ah = 0
         for a in self.ans:
             ah += self.ans_h(a, inner, dw, gf=True)[0]
@@ -453,30 +521,87 @@ class Card:
 
 
 # ------------------------------------------------------------------------------------------------ the page
-def _gf_height(cards, young):
-    n = 3 if young else 4
+def gf_spans(cards, young, n):
+    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2; a fact
+    wider than its column(s) spans 2, or the row)."""
     col = (BODY_W - (n - 1) * CAL['gap']) / n
-    occ, rows = {}, {}
-
-    def free(r, c, s): return c + s <= n and all((r, c + j) not in occ for j in range(s))
+    out = []
     for cd in cards:
         s = min(2 if cd.fact == 2 else 1, n)
-        r = 0
-        while True:
-            c = next((c for c in range(n) if free(r, c, s)), None)
-            if c is not None: break
-            r += 1
-        for j in range(s): occ[(r, c + j)] = 1
+        if CAL["minc"]:
+            mw = cd.min_width(True, young)
+            if mw > s * col + (s - 1) * CAL["gap"] + .3: s = 2 if mw <= 2 * col + CAL["gap"] + .3 else n
+        out.append(s)
+    return out
+
+
+def gf_place(spans, n, dense=None):
+    """CSS grid auto-placement of cards with these spans, n to a row: [(row, col)] in card order. Sparse (the player's
+    .gf since 4 Dec): each card goes at or after the one before, so the reading order is the number order. Dense (the
+    player before, CAL dense=1): each card goes in the first gap it fits, which can read a later number first."""
+    dense = CAL['dense'] if dense is None else dense
+    occ, out, cur = set(), [], (0, 0)
+
+    def free(r, c, s): return c + s <= n and all((r, c + j) not in occ for j in range(s))
+    for s in spans:
+        r, c = (0, 0) if dense else cur
+        while not free(r, c, s):
+            c += 1
+            if c >= n: r, c = r + 1, 0
+        for j in range(s): occ.add((r, c + j))
+        out.append((r, c)); cur = (r, c + s)
+    return out
+
+
+def _gf_height(cards, young, n=None):
+    n = n or (3 if young else 4)
+    col = (BODY_W - (n - 1) * CAL['gap']) / n
+    rows = {}
+    spans = gf_spans(cards, young, n)
+    for cd, s, (r, _) in zip(cards, spans, gf_place(spans, n)):
         w = s * col + (s - 1) * CAL['gap']
         rows[r] = max(rows.get(r, 0), cd.height(w, gf=True, young=young)[0])
     hs = [rows[r] for r in sorted(rows)]
     return sum(hs) + CAL['gap'] * (len(hs) - 1)
 
 
+def gf_orders(cards, young):
+    """Other orders of the quick facts that may pack the facts grid tighter (lists of indexes into cards): the reading
+    order the old dense flow gave, 4 and 3 to a row, and the wide facts first or last."""
+    out, k = [], range(len(cards))
+    for n in ((3,) if young else (4, 3)):
+        sp = gf_spans(cards, young, n)
+        pl = gf_place(sp, n, dense=True)
+        out += [sorted(k, key=lambda i: pl[i]), sorted(k, key=lambda i: -sp[i]), sorted(k, key=lambda i: sp[i])]
+    seen, res = {tuple(k)}, []
+    for o in out:
+        if tuple(o) not in seen: seen.add(tuple(o)); res.append(o)
+    return res
+
+
+def gf_order_errors(P):
+    """Facts grids whose printed reading order (row by row, left to right) is not the number order, 4 and 3 to a row
+    (PK4 and K: 3): ['<section>, <n> to a row: <numbers in reading order>']. Empty when every grid reads in order."""
+    g = str((P.get('paper') or {}).get('grade') or '').upper()
+    young = g in ('PK', 'K')
+    errs = []
+    for s in P.get('sections') or []:
+        its = s.get('items') or []
+        cards = [Card(it, g) for it in its]
+        if not (len(cards) >= 3 and all(c.fact for c in cards)): continue
+        nums = [it.get('n') for it in its]
+        for n in ((3,) if young else (4, 3)):
+            pl = gf_place(gf_spans(cards, young, n), n)
+            seen = [nums[i] for i in sorted(range(len(its)), key=lambda i: pl[i])]
+            if seen != sorted(nums) or nums != list(range(nums[0], nums[0] + len(nums))):
+                errs.append(f"{s.get('title')}, {n} to a row: {seen}")
+    return errs
+
+
 def _grid_rows(cards, n):
     """A review grid n to a row: (its height with the drawings at 0, its rows [[(rest, [(min, full)])]], too narrow)."""
     col = (BODY_W - (n - 1) * CAL['gap']) / n
-    full = [cd.minw > col for cd in cards]
+    full = [cd.minw > col or (CAL["minc"] and cd.min_width() > col + .3) for cd in cards]
     rows, cur, run, narrow = [], [], 0, False
     for i, cd in enumerate(cards):
         if full[i]:
@@ -506,6 +631,9 @@ def _grid_height(cards, n):
 
 def _layout(used, rows, room):
     """paper.js lay(): the need with every drawing at its minimum, whether it fits, and t, how far the drawings grow."""
+    if CAL.get('stretch', 0):
+        rows = [[(max(r for r, _ in xs), fs) for _, fs in xs] for xs in rows]
+
     def figH(f, h, cap): return max(f[0], min(h, f[1], cap))
 
     def capOf(x, f, capped): return max(x[0] * (1 if capped else 2), f[0]) / len(x[1])
@@ -575,12 +703,12 @@ def paper_fit(P):
     note = 'The teacher reads every question aloud.' if (p.get('read_aloud_all') or young) else 'You may ask for any question to be read aloud.'
     small = ' · '.join(x for x in (p.get('subtitle') or '', p.get('unit') or '', 'Awsaj Academy') if x) + ' · ' + note
     room = CAL['room'] - CAL['small_line'] * nlines(small, BODY_W, 'lexend-400', 9)
-    blocks, grids = [], []
+    blocks, grids, gfs = [], [], []
     for s in secs:
         cards = [Card(it, g) for it in s.get('items') or []]
         if s.get('title'): blocks.append(CAL['sbar'])
         gf = len(cards) >= 3 and all(c.fact for c in cards)
-        if gf: blocks.append(_gf_height(cards, young))
+        if gf: blocks.append(None); gfs.append((len(blocks) - 1, cards))
         else: blocks.append(None); grids.append((len(blocks) - 1, cards))
     if p.get('kind') == 'homework':
         items = [it for s in secs for it in s.get('items') or []]
@@ -588,19 +716,21 @@ def paper_fit(P):
     nG = len(grids)
     combos = [[3 if (k >> i) & 1 else 2 for i in range(nG)] for k in range(1 << nG)] if 0 < nG <= 4 else [[2] * nG, [3] * nG]
     res = []
-    for cmb in combos:
+    # paper.js best(): the quick facts 4 to a row, then 3 (PK4 and K: 3 only), each with every mix of the review blocks
+    for fc, cmb in [(fc, c) for fc in ((3,) if young else (4, 3)) for c in combos]:
         bl, rows, narrow = list(blocks), [], False
+        for i, cards in gfs: bl[i] = _gf_height(cards, young, fc)
         for (i, cards), n in zip(grids, cmb):
             h0, rs, nw = _grid_rows(cards, n); bl[i] = h0; rows += rs; narrow = narrow or nw
         used = sum(bl) + CAL['gap'] * (len(bl) - 1) + CAL['margin']
         need, fits_, t = _layout(used, rows, room)
         res.append({'need': need, 'room': room, 'over': need - room, 'narrow': narrow, 'ok': fits_ and not narrow, 't': t,
-                    'cols': ''.join(map(str, cmb))})
-    # paper.js best(): the first mix, replaced by a mix that fits (where the first does not) or lets the drawings grow more
+                    'cols': ''.join(map(str, cmb)) + ('f3' if fc == 3 and not young and gfs else '')})
+    # paper.js best(): the first mix, replaced by a mix that fits (where the first does not) or lets the drawings grow
+    # more; while none fits, by a mix that needs at least 1 mm less (so a paper over one page reports its smallest need)
     r = res[0]
     for x in res[1:]:
-        if x['ok'] and (not r['ok'] or x['t'] > r['t'] + .02): r = x
-    # a paper that fits nowhere keeps the first mix (every block 2 to a row) and goes onto 2 pages
+        if (x['ok'] and (not r['ok'] or x['t'] > r['t'] + .02)) or (not x['ok'] and not r['ok'] and x['need'] < r['need'] - 1): r = x
     return dict(r, fits=r['ok'], combos=res)
 
 
@@ -610,9 +740,9 @@ def over_mm(P):
     return 0.0 if r['fits'] else round(max(r['over'], 0.1), 1)
 
 
-# The model is under the browser by more than 3 mm on about 2% of the measured papers (pagecount-g3-all.txt), so the
+# The model is under the browser by 3 mm or more on 16 of the 401 measured papers near or over the page, so the
 # scheduler leans over: it keeps swapping while a paper has less than LEAN mm to spare.
-LEAN = 8
+LEAN = 5
 
 
 def tightness(P):
