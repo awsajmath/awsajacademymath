@@ -51,6 +51,9 @@ async function open(b, base, slug, ap, vp, theme) {
   await pg.goto(`${base}/lessons/${slug}/index.html#slide=1`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });
   await pg.evaluate(() => { if (!document.getElementById('guide').classList.contains('open')) window.AwsajPlayer.guide(true); });
+  // the guide shows SAY, ASK, LOOK FOR first and folds the rest under More help (guide3.js): open it to check the whole note
+  await pg.waitForFunction(() => window.AwsajGuide3, null, { timeout: 5000 }).catch(() => { });
+  await pg.evaluate(() => { if (window.AwsajGuide3) window.AwsajGuide3.more(true); });
   await pg.waitForTimeout(300);
   return { ctx, pg };
 }
