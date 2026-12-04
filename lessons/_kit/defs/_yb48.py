@@ -355,6 +355,7 @@ def clock_turn(h_from, h_to, r=110, fs=26):
         a = math.radians(hh * 30)
         b += (f'<line x1="{c}" y1="{c}" x2="{c + r * .7 * math.sin(a):.1f}" y2="{c - r * .7 * math.cos(a):.1f}" stroke="{col}" '
               f'stroke-width="8" stroke-linecap="round"/>')
+    b = svg.lift_numbers(b)       # picture fixes (G4, Tim's clock rule): the hands never hide a number
     b += f'<circle cx="{c}" cy="{c}" r="7" fill="{INK}" data-cell="0"/>'
     return svgw(2 * c, 2 * c, b)
 

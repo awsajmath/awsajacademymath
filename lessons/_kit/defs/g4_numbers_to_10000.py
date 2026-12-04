@@ -15,7 +15,7 @@ C4 = ["Th", "H", "T", "O"]
 
 WARM4 = [
     calc("7 × 3 =", "21", "Multiply", "fluency"),
-    Wm(wq("Write the time.", svg.clock(3, 15), "{B}"), "3:15", "Write the time on the clock: ___", "Time", "last term"),
+    Wm(wq("Write the time.", svg.clock(3, 15, r=120).replace("<svg ", "<svg data-write=\"1\" ", 1), "{B}"), "3:15", "Write the time on the clock: ___", "Time", "last term"),   # picture fixes (G4): clock 3.5 cm+ on paper
     Wm(wq("Find the perimeter.", rect(6, 4), "{B} cm"), "20", "A rectangle is 6 cm by 4 cm. Perimeter = ___ cm", "Perimeter", "last term"),
     Wm(wq("What fraction is shaded?", rect_parts([1, 1, 1, 1], shaded=(0, 1, 2)), "{B}"), "3/4", "What fraction is shaded? ___",
        "Fractions", "last term"),
