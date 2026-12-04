@@ -1,5 +1,18 @@
 # paper-pilot: status
 
+## Coordinator round (4 Dec, late): merge fixes
+- Merged origin/main twice (lesson errors, then picture-fixes PK4). PK lessons and PK guide3 entries are main's
+  (this branch now has 0 differences from main in lessons/pk-* and lessons/guide3/pk-*).
+- lessons/tests/strand-measurement is main's (the earlier diff was the joined-box redraw, not only the font link).
+- guide3: Check answers listed by their new numbers (5, 6, 7 on from the warm-up) in 422 lessons, each file kept in
+  its own layout; check_guide3.py reads You Do answers from `<li class=...>` too (main has the same fix); 3 lessons
+  whose You Do is one problem per slide get one entry per slide (G2 hundreds, tens and ones; G3 round to the nearest
+  10; G5 round any integer). check_guide3: 935 lessons, 0 failures.
+- Strand assessments addition-subtraction and fractions-decimals-percentages re-rendered from the merged defs
+  (render_strand_test.py: 0 FAIL), fonts linked, joined boxes, PDFs re-printed.
+- Note: g5-round-any-integer You Do now has 1 problem (the other 2 moved to Extra Practice by the cpv builder).
+- Tests (port 8978): menus 110/0, paper_pilot 952/0, check_guide3 0 failures.
+
 ## Where it stands (4 Dec, evening; stopped at the coordinator's request, usage limit)
 **Done**
 - Joined digit boxes rolled out to **G3, G4, G5**: lessons (sheets, Extra Practice, slides) and assessments (unit, rung,
