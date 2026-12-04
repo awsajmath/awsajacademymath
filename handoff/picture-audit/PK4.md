@@ -15,10 +15,10 @@ Report only, 4 Dec 2026. Nothing in the site was changed. Branch `picture-audit-
 
 | Severity | Count |
 |---|---|
-| wrong | 12 |
-| misleading | 145 |
-| cosmetic | 154 |
-| all | 311 |
+| wrong | 14 |
+| misleading | 159 |
+| cosmetic | 173 |
+| all | 346 |
 
 ## Counts per assessment unit
 
@@ -117,10 +117,20 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | pk-explore-own-pattern-rules | 0 | 0 | 3 |
 | pk-explore-sharing | 0 | 1 | 3 |
 | pk-explore-simple-patterns | 0 | 3 | 2 |
+| pk-explore-sorting-techniques | 0 | 3 | 1 |
 | pk-find-0-to-5 | 0 | 3 | 1 |
+| pk-find-1-2-and-3 | 1 | 0 | 3 |
 | pk-find-2-d-shapes-within-3-d-shapes | 0 | 2 | 2 |
+| pk-find-2-d-shapes-within-3-d-shapes-summer | 0 | 0 | 3 |
 | pk-find-4-and-5 | 0 | 1 | 1 |
+| pk-find-6-7-and-8 | 0 | 2 | 0 |
 | pk-find-9-and-10 | 0 | 1 | 2 |
+| pk-give-instructions-to-build | 0 | 3 | 3 |
+| pk-grouping | 0 | 1 | 1 |
+| pk-how-many-did-i-add | 1 | 1 | 3 |
+| pk-identify-a-set | 0 | 0 | 3 |
+| pk-identify-and-name-shapes-with-4-sides | 0 | 3 | 2 |
+| pk-identify-units-of-repeating-patterns | 0 | 1 | 0 |
 
 ## Faults: Assessments and keys (lessons/tests)
 
@@ -429,19 +439,54 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-explore-simple-patterns/index.html | slides 12-17; np slide 11 | 3 | Pattern maker titled "Clap, jump" shows red/blue cubes, not clap and jump cards, and stays open over We Do 4, You Do, Exit and both Extra slides (may be a capture artifact) | Load clap/jump pictures in the tool and close it on slide change | misleading |
 | lessons/pk-explore-simple-patterns/index.html | np slide 16 (Extra 1) | 3 | Match pop-up uses a word card "stripy", a spotty T-shirt and a star, while the sheet matches stripe, dot and star swatches; one "stripy" target has no picture | Use the same three swatches as the sheet | cosmetic |
 | lessons/pk-explore-simple-patterns/sheet.html | sheet Check A vs slide 4 | 3 | Slide says "Circle the star. Then name the other shape." but the sheet says only "Circle the star." | Use the same wording on both | cosmetic |
+| lessons/pk-explore-sorting-techniques/extra.html | extra 2; slide 17 | 6 picture vs words | "Draw 1 more button in each hoop": the second hoop (blue 4-hole, yellow 2-hole) has no clear rule, so there is no clear right button to add. | Make each hoop share one rule (e.g. all red / all blue) and say it. | misleading |
+| lessons/pk-explore-sorting-techniques/index.html | slide 12 (We Do 4); np slide 12 | 6 picture vs words | "Line up if you are wearing a hat": three children with no hats and a loose party hat floating beside them; no child wears a hat, so the picture cannot be sorted. It is also a hands-on class task. | Draw some children with hats and some without (or drop the picture and keep it as a class activity). | misleading |
+| lessons/pk-explore-sorting-techniques/index.html | np slide 8 (I Do 2) | 3 details don't match | "Point to show your answer" for "Sorted another way" (a spoken rule: big/4 holes vs small/2 holes); pointing at a hoop is not an answer. | Use the "I sorted by ___" say-it frame as on slides 9-11. | misleading |
+| lessons/pk-explore-sorting-techniques/index.html | slide 3 (Warm-up answers 1) | 4 overlap | Answer text "= the green apple (in the middle)" is printed over the apple pictures. | Put answer text below the picture. | cosmetic |
 | lessons/pk-find-0-to-5/index.html | slide 10 (We Do 2); np slide 10 | 1 wrong/unclear count | Two buckets (2 bean bags, then 0) but the prompt says 'the bucket' (one); the pop-up offers only 1, 2, 3, so the key answer 0 for the empty bucket cannot be given | Say 'Count the bean bags in each bucket' and offer 0, 1, 2 (or two pop-up steps) | misleading |
 | lessons/pk-find-0-to-5/sheet.html | sheet Check B; slides 4, 5 | 1 wrong/unclear count | Hand shows 3 tall fingers plus a short 4th finger stub; answer is 3 but a child can count 4 | Use a clear 3-finger picture or dot card | misleading |
 | lessons/pk-find-0-to-5/sheet.html | sheet You Do 2; sheet Exit 1; slides 13, 14; slide 9 | 1 wrong/unclear count | Hand meant to show 2 has one tall finger, one short bent finger and knuckle bumps; reads as 1 or 2 (You Do 2 answer: 2 fingers to 2) | Use a clear 2-finger picture or a 2-dot card | misleading |
 | lessons/pk-find-0-to-5/sheet.html | sheet Warm-up 4; slides 2, 3 | 2 unfinished look | Balance: feather floats above the left pan, teddy beside the right pan; beam end not on hanger | Seat objects in the pans | cosmetic |
+| lessons/pk-find-1-2-and-3/cards.html | cards "3 balls", "2 fish", "3 cookies", "2 birds"; np slide 11 (We Do 3); np slide 15 (Extra 1) | 1 wrong or unclear count | Matching cards draw ONE object but are labeled "3 balls", "2 fish", "3 cookies", "2 birds". In a counting lesson the child sees 1 and must match to 3 or 2; picture count contradicts label and the slide/sheet cards. | Draw the real number of objects on each card (3 balls, 2 fish, 3 cookies, 2 birds), as on slides 11 and 15. | wrong |
+| lessons/pk-find-1-2-and-3/cards.html | cards page 2 | 2 picture looks unfinished | Second printed card page is blank except a cut line and footer. | Drop the empty page (fit footer on page 1). | cosmetic |
+| lessons/pk-find-1-2-and-3/index.html | slide 3 (Warm-up answers 3) | 4 cut off or overlapping | Green "= the set on the left (3 strawberries)" overprints the strawberry sets. | Move answer text below the pictures. | cosmetic |
+| lessons/pk-find-1-2-and-3/sheet.html | sheet Check B; slide 4 | 6 picture not matching words | "Count the cars. Show me on your fingers." printed on the paper check: a hands-on task with nothing to mark. | Add number cards 1/2/3 to circle, or say "Circle the number". | cosmetic |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/extra.html | extra 2; slide 17 | 6 picture vs words | "Draw the shape the box prints": the cuboid has rectangle faces and smaller near-square end faces, so the print depends on which face is pressed; on paper it is a hands-on printing task. | Say "Draw the shape the big side of the box prints" or show the face to print shaded. | cosmetic |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | np slides 7, 8 (I Do 1, 2) | 3 details don't match | Pop-up asks "What is it?" but shows the answer shape (cube, cuboid) and the frame already says "I know it is a cube / cuboid because...". | Hide the answer shape and use "It is a ___ because it has ___ faces." | cosmetic |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | slide 3 (Warm-up answers 4); slide 2 (Warm-up 2) | 4 overlap | Answer "= the purple ribbon (at the bottom)" is printed over the purple ribbon; topic label "Subtraction" overlaps "Count the". | Put answer below the picture; keep topic tag clear. | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/cards.html | card 1 (cube) | 3 | Card labeled "cube" shows a flat red square, not a cube | Draw a 3-D cube, or relabel the card "square" | misleading |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/index.html | slide 11 (We Do 3); np slide 11 | 1 | "Find the shape that made this print" (square): the cuboid is drawn with a nearly square end face, so it could also make a square print | Draw the cuboid longer with a clearly rectangular end, or accept both | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/index.html | np slide 17 (Extra 2) | 4 | 3-D shape tool opens over the slide with the cone print already shown ("Faces: 1 circle") and covers the drawing box, giving away the answer | Hide the face answer until revealed; keep the draw box visible | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/sheet.html | sheet Exit ticket; slide 15; np slide 15 | 4 | The circle print sits in the same row as the cube, cuboid and cone, so it looks like one of the choices to circle | Put the print above the row of 3-D shapes, as in You Do 1 | misleading |
 | lessons/pk-find-4-and-5/index.html | np slide 9 (We Do 1) | 3 details don't match | Pop-up drag cards are text only ('pencil pot', 'dice') while the slide shows pictures; prereaders cannot tell them apart | Show the dice and pencil-pot pictures on the drag cards | misleading |
 | lessons/pk-find-4-and-5/sheet.html | sheet Exit 1; slide 15 | 5 answer box | 'How many?' has no number choices or box; only the pop-up offers 4/5/6 | Add 4/5/6 number cards to circle, as in You Do 1 | cosmetic |
+| lessons/pk-find-6-7-and-8/index.html | np slide 17 (Extra 2); cards "fish" | 3 details that don't match | Match pop-up: "fish" card shows ONE fish (sheet card has 8 fish), while "fingers" and "dice" cards are text only with no picture. Child cannot count to match 8/7/6. | Show the same pictures as the sheet (8 fish, 5+2 fingers, 6-dot dice). | misleading |
+| lessons/pk-find-6-7-and-8/index.html | np slide 11 (We Do 3) | 3 details that don't match | Sort pop-up groups are the words "ten frame", "dice", "chicks" with no pictures; a PK child cannot read them. | Use the 3 pictures from the slide as the groups. | misleading |
 | lessons/pk-find-9-and-10/index.html | np slides 4, 16 (Check A, Extra 1) | 3 | Pop-ups show the sheet's number cards (6, 7, 8 / 8, 9, 10) and then a second row with different numbers (7, 8, 9 / 9, 10, 11) | Show one row matching the sheet | misleading |
 | lessons/pk-find-9-and-10/index.html | np slide 17 (Extra 2) | 4 | "Color 9 circles" opens a counter tool that already shows 9 red counters, covering the circles and giving the answer | Start the tool empty or hide it until reveal | cosmetic |
 | lessons/pk-find-9-and-10/index.html | slide 3 (Warm-up answers 2 and 3) | 4 | Green answers are written over the day/night pictures and the bottles | Put answers below the pictures | cosmetic |
+| lessons/pk-give-instructions-to-build/extra.html | extra 2; slides 9, 10; np slides 9, 10 | 2 unfinished look | A dark half-hidden shape sits behind the fence (in both farms), reads as a stray blob | Remove it or draw a clear sheep inside the fence | cosmetic |
+| lessons/pk-give-instructions-to-build/index.html | slides 7-12, 15-17 (on-board position tool); np slides 7-10, 15, 16 | 6 picture not matching words | On-board tool shows a teddy (or car) and a table while the task is farm positions (hay next to fence, cow under tree, sheep in fence, hen on hay); tool panels also stack on top of each other on slides 13-17 | Load farm pictures (tree, hay, fence, cow, hen) in the tool, or remove it from these slides | misleading |
+| lessons/pk-give-instructions-to-build/index.html | np slide 17 (Extra 2) | 6 picture not matching words | 'Point to what is different' but the tap zones are the two whole farms, so the child cannot point to the hen that moved | Make tap zones the hen/hay in each farm, or ask 'Where is the hen? On or in front of the hay?' | misleading |
+| lessons/pk-give-instructions-to-build/index.html | slide 5 (Check answers B) | 4 cut off/overlapping | Green answer text 'the tower on the right...' overlaps the tower pictures | Move answer below pictures | cosmetic |
+| lessons/pk-give-instructions-to-build/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | '1. Explain where the sheep goes. 2. Show the hen on the hay.' Two tasks crammed into one item; no target place for the sheep is given; 'show the hen on the hay' on paper has no draw/circle instruction | Split into two items: 'Draw the hen on top of the hay' and an oral 'Tell me: the sheep is next to the ___' | misleading |
+| lessons/pk-give-instructions-to-build/sheet.html | sheet Warm-up 4; slides 2, 3 | 4 cut off/overlapping | Apples spill over the plate rims and overlap each other on the 4-apple plate | Shrink apples or widen plates | cosmetic |
+| lessons/pk-grouping/sheet.html | sheet Exit 1; slide 15; np slide 15 | 1 wrong or unclear count | 9 raisins and 4 biscuits drawn; "Count the biscuits" has key 3 (biscuits with raisins), but a child counting the drawn biscuits says 4. Choices 2/3/4 include both. | Say "How many biscuits have 3 raisins?" or draw only 3 biscuits. | misleading |
+| lessons/pk-grouping/sheet.html | sheet Warm-up 4; slide 2; slide 3 | 2 picture looks unfinished | Balance: leaf above the raised pan, brick on the beam above the lowered pan (gap). | Rest the objects in the pans. | cosmetic |
+| lessons/pk-how-many-did-i-add/index.html | np slide 15 (Exit ticket) | 1 | Pop-up choices are 0, 1, 2 but the answer is 3 (4 red, make 7, so 3 yellow added); the right answer is not offered | Change the choices to 2, 3, 4 | wrong |
+| lessons/pk-how-many-did-i-add/index.html | np slide 16 (Extra 1) | 3 | Pop-up shows the sheet's 2, 5, 3 cards and then a second row 1, 2, 3 | Show one row of choices | misleading |
+| lessons/pk-how-many-did-i-add/index.html | slide 12 (We Do 4); np slide 12 | 6 | "Mr Gumpy's boat" but no boat is drawn, only people in two boxes labeled First and Now | Draw the people in a boat (first 3, now 5) | cosmetic |
+| lessons/pk-how-many-did-i-add/index.html | slide 11 (We Do 3) | 6 | "Hidden cubes: first 5. Now 8." but no cubes are hidden; both groups are fully shown | Show the 5 under a cup or cloth, or drop "Hidden" | cosmetic |
+| lessons/pk-how-many-did-i-add/index.html | slide 3 (Warm-up answers 3); slide 2 (Warm-up 3) | 4 | Answer "= 16 (10 and 6)" runs into the 10 card; tag "Numbers to 20" overlaps "the" | Space answer below cards; pad question text | cosmetic |
+| lessons/pk-identify-a-set/index.html | slide 3 (Warm-up answers 1); slide 5 (Check answers A) | 4 cut off/overlapping | Green answer text is printed over the balloon cards (slide 3) and over the bottom of the sandwich (slide 5) | Move answers below the pictures | cosmetic |
+| lessons/pk-identify-a-set/index.html | np slide 17 (Extra 2) | 4 cut off/overlapping | Pop-up tap zones are two tall columns that split the 'mine' model card down the middle | Keep the model card outside the tap zones | cosmetic |
+| lessons/pk-identify-a-set/sheet.html | sheet You Do 1, Exit 1; slides 7-10, 15, 16 | 2 unfinished look | Lunch box items (sandwich, car, apple, drink, pencil) sit on the top rim of the box instead of inside it | Draw the items partly inside the box (front wall overlapping them) | cosmetic |
+| lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slide 12 (We Do 4); np slide 12 | 6 | "Count the sticks. Make a square." shows one solid brown square frame with no separate sticks to count | Draw 4 separate sticks (with small gaps at the corners) | misleading |
+| lessons/pk-identify-and-name-shapes-with-4-sides/index.html | np slide 10 (We Do 2) | 3 | Sort pop-up shows "rectangle" and "turned square" as word-only cards while circle and triangle have pictures; pre-K children cannot read the words | Add the rectangle and turned-square pictures to the cards | misleading |
+| lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slides 13-17; np slide 17 | 4 | Geoboard "Make a square." and shape tool stay open over You Do, Exit and Extra; on Extra 2 the geoboard already shows two drawn rectangles (may be a capture artifact) | Close tools on slide change; start the geoboard empty | cosmetic |
+| lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slide 3 (Warm-up answers 4) | 4 | Answer "= the second picture (the ball is under the table)" is written over the table pictures | Put answer below the pictures | cosmetic |
+| lessons/pk-identify-and-name-shapes-with-4-sides/sheet.html | sheet Check A; slides 4, 5 | 6 | "Count the cubes" but the cubes are drawn as flat red squares, in a lesson about squares | Draw 3-D cubes, or say "Count the squares" | misleading |
+| lessons/pk-identify-units-of-repeating-patterns/index.html | slides 9, 11, 12 (We Do 1, 3, 4); np slides 9, 11 | 3 details don't match | On-board pattern maker shows apple, ball, star (slide 9, pattern is apple, banana, pear) and red, blue, blue cubes (slides 11-17, while its own banner says 'red, yellow, yellow' and the slide shows red, yellow, yellow) | Preset the tool to the slide's pattern: apple, banana, pear; red, yellow, yellow | misleading |
 
 ## Hand locations
 
@@ -475,6 +520,7 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-find-0-to-5 | sheet Exit 1; slide 14 | hand showing 2 fingers (distractor card) |
 | pk-find-0-to-5 | slide 9 (We Do 1) | closed fist (0) and hand showing 3 fingers, sort items |
 | pk-find-0-to-5 | slide 11 (We Do 3); np slide 11 | hand showing 3 fingers (with short 4th finger stub) |
+| pk-identify-units-of-repeating-patterns | slide 10 (We Do 2); np slide 10 | 4 clapping-hands cards in the clap, clap, jump pattern |
 | pk-compare-circles-and-triangles | sheet Warm-up 1; slide 2; slide 3 | hand showing 3 fingers (count the fingers) |
 | pk-compare-circles-and-triangles | np slide 8 (I Do 2); np slide 15 (Exit 1) | thumbs up / thumbs down yes-no choice cards |
 | pk-double-to-8-make-a-double | sheet Check A; slide 4; slide 5 | thumb up (green) and thumb down (red) drawn answer icons |
@@ -483,6 +529,16 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-explain-shape-arrangements | sheet Warm-up 1; slide 2; slide 3 | hand showing 4 fingers (count the fingers) |
 | pk-explore-sharing | sheet Warm-up 1; slide 2; slide 3 | hand showing 5 fingers (count the fingers) |
 | pk-explore-sharing | np slide 9 (We Do 1); np slide 10 (We Do 2); np slide 16 (Extra 1) | thumbs up / thumbs down yes-no choice cards |
+| pk-find-1-2-and-3 | sheet You Do 3; slide 12-13 (You Do 3) | hand showing 2 fingers (count the fingers) |
+| pk-find-1-2-and-3 | sheet Exit 1; slide 14; np slide 14 | hand showing 2 fingers (card in "cards that show 2") |
+| pk-find-1-2-and-3 | slide 6 (Let's learn) | hand showing 2 fingers |
+| pk-find-1-2-and-3 | slide 8 (I Do 2); np slide 8 | hand showing 2 fingers (card) |
+| pk-find-1-2-and-3 | slide 9 (We Do 1); np slide 9 | hand showing 3 fingers (card) |
+| pk-find-1-2-and-3 | slide 10 (We Do 2); np slide 10 | hand showing 1 finger (card) |
+| pk-find-6-7-and-8 | extra 2; slide 17 (Extra 2) | two hands showing 5 and 2 (7) |
+| pk-find-6-7-and-8 | slide 6 (Let's learn) | two hands showing 5 and 3 (8) |
+| pk-find-6-7-and-8 | slide 9 (We Do 1) | two hands showing 5 and 2 (count the fingers) |
+| pk-find-6-7-and-8 | np slide 8 (I Do 2) | thumbs up / thumbs down yes-no choice cards |
 | pk-compare-numbers-to-10 | sheet Warm-up 1; slide 2 (Warm-up 1); slide 3 (Warm-up answers 1) | drawn hand showing 5 fingers ("Count the fingers") |
 | pk-composition-of-1-2-and-3 | sheet Warm-up 1; slide 2 (Warm-up 1); slide 3 (Warm-up answers 1) | drawn hand showing 3 fingers ("Count the fingers"; thumb drawn as a loose circle) |
 | pk-copy-and-continue-simple-patterns | sheet Warm-up 1; slide 2 (Warm-up 1); slide 3 (Warm-up answers 1) | drawn hand showing 2 fingers ("Count the fingers") |
@@ -502,16 +558,18 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-find-9-and-10 | sheet Exit ticket; slide 15 | two drawn hands showing 5 and 3 (8) on a choice card |
 | pk-find-9-and-10 | slide 9 (We Do 1); np slide 9 | two drawn hands showing 5 and 3 (8) on a choice card |
 | pk-find-9-and-10 | slide 10 (We Do 2); np slide 10 | two drawn hands showing 5 and 5 (10) on a choice card |
+| pk-identify-and-name-shapes-with-4-sides | np slide 11 (We Do 3) | thumbs-up and thumbs-down hand pictures on the yes / no answer cards |
 | pk-add-more | slide 7 (I Do 1) | two drawn hands: one showing 5, one showing 2 (adding 2 more to 5) |
 | pk-compare-capacity | sheet Warm-up 1; slides 2-3 (Warm-up 1) | hand showing 2 fingers (count the fingers) |
 | pk-compare-size | sheet Warm-up 1; slides 2-3 (Warm-up 1) | hand showing 2 fingers (count the fingers) |
 | pk-create-sorting-rules | sheet Warm-up 4; slides 2-3 (Warm-up 4) | hand showing 4 fingers (count the fingers) |
 | pk-doubles-to-10-make-a-double | sheet Warm-up 1; slides 2-3 (Warm-up 1) | hand showing 4 fingers (count the fingers) |
 | pk-explore-even-and-odd | sheet Warm-up 4; slides 2-3 (Warm-up 4) | two hands each showing 4 fingers (double 4) |
+| pk-explore-sorting-techniques | sheet Warm-up 2; slides 2-3 (Warm-up 2) | hand showing 2 fingers (count the fingers) |
 
 ## Lessons checked
 
-63 of 110 lessons checked by eye.
+73 of 110 lessons checked by eye.
 
 | Lesson | Images viewed | Faults |
 |---|---|---|
@@ -574,10 +632,20 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-explore-own-pattern-rules | 15 | 3 |
 | pk-explore-sharing | 12 | 4 |
 | pk-explore-simple-patterns | 11 | 5 |
+| pk-explore-sorting-techniques | 13 | 4 |
 | pk-find-0-to-5 | 13 | 4 |
+| pk-find-1-2-and-3 | 12 | 4 |
 | pk-find-2-d-shapes-within-3-d-shapes | 11 | 4 |
+| pk-find-2-d-shapes-within-3-d-shapes-summer | 14 | 3 |
 | pk-find-4-and-5 | 15 | 2 |
+| pk-find-6-7-and-8 | 11 | 2 |
 | pk-find-9-and-10 | 11 | 3 |
+| pk-give-instructions-to-build | 15 | 6 |
+| pk-grouping | 11 | 2 |
+| pk-how-many-did-i-add | 11 | 5 |
+| pk-identify-a-set | 15 | 3 |
+| pk-identify-and-name-shapes-with-4-sides | 11 | 5 |
+| pk-identify-units-of-repeating-patterns | 15 | 1 |
 
 ## Appendix: key labels over pictures
 
