@@ -19,9 +19,11 @@
  *   multdiv_area      area model multiplication                              G3 to G4
  *   multdiv_divide    short division, then long division (no remainder)      G3 to G5
  *   multdiv_remainder division with a remainder                              G3 to G5
- *   multdiv_factors   find all the factors                                   G3 to G5
- *   multdiv_orderops  order of operations, with brackets                     G5
+ *   multdiv_factors   find all the factors (G5: factor pairs, fixed rows)     G3 to G5
+ *   multdiv_orderops  order of operations, with brackets (up to 3 layers)    G5
  *   multdiv_machine   function machines (1 and 2 steps, forward and back)    G4 to G5
+ *   multdiv_three     multiply three numbers (easiest pair first)            G3 to G4
+ *   multdiv_primefactors  a number as a product of primes (factor trees)     G5
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -740,7 +742,7 @@
   D.multdiv_orderops = {
     label: 'Order of operations', grades: ['G5'],
     defaults: { G5: 1 },
-    tiers: function () { return [{ kind: 'mix2', simple: 1 }, { kind: 'mix3', simple: 1 }, { kind: 'br2', simple: 1 }, { kind: 'br3', simple: 1 }]; },
+    tiers: function () { return [{ kind: 'mix2', simple: 1 }, { kind: 'mix3', simple: 1 }, { kind: 'br2', simple: 1 }, { kind: 'br3', simple: 1 }, { kind: 'br4', simple: 1 }]; },
     pick: function (r, t) {
       for (var tries = 0; tries < 400; tries++) {
         var a = ri(r, 2, 20), b = ri(r, 2, 9), c = ri(r, 2, 9), d = ri(r, 2, 9), e, s, steps;
@@ -752,6 +754,17 @@
         } else if (t.kind === 'br2') {
           if (r() < 0.5) { e = '(' + a + ' + ' + b + ') × ' + c; s = [[a + ' + ' + b, a + b], [(a + b) + ' × ' + c, (a + b) * c]]; }
           else { a = b + ri(r, 2, 9); e = '(' + a + ' − ' + b + ') × ' + c; s = [[a + ' − ' + b, a - b], [(a - b) + ' × ' + c, (a - b) * c]]; }
+        } else if (t.kind === 'br4') { // three layers: { [ ( ) ] }, as in the G5 lesson ({50 − [4 × (2 + 3)]} ÷ 3)
+          var u = ri(r, 1, 6), w = ri(r, 1, 6), k = ri(r, 2, 5), in2 = k * (u + w), q = ri(r, 2, 9), dv = ri(r, 2, 6);
+          if (r() < 0.5) {
+            var top = in2 + dv * q; if (top > 120) continue;
+            e = '{' + top + ' − [' + k + ' × (' + u + ' + ' + w + ')]} ÷ ' + dv;
+            s = [[u + ' + ' + w, u + w], [k + ' × ' + (u + w), in2], [top + ' − ' + in2, dv * q], [dv * q + ' ÷ ' + dv, q]];
+          } else {
+            var big = in2 * q, add = ri(r, 2, 9); if (big > 150) continue;
+            e = '{' + big + ' ÷ [' + k + ' × (' + u + ' + ' + w + ')]} + ' + add;
+            s = [[u + ' + ' + w, u + w], [k + ' × ' + (u + w), in2], [big + ' ÷ ' + in2, q], [q + ' + ' + add, q + add]];
+          }
         } else {
           var x = ri(r, 2, 9), y = ri(r, 1, 9), m = ri(r, 2, 5), z = ri(r, 1, 9), in1 = x + y, mid = in1 * m;
           if (mid - z <= 0) continue;
@@ -778,7 +791,7 @@
     }
   };
   function leftToRight(e) {
-    var t = e.replace(/[\[\]()]/g, '').split(' '), acc = Number(t[0]);
+    var t = e.replace(/[\[\]{}()]/g, '').split(' '), acc = Number(t[0]);
     for (var i = 1; i < t.length; i += 2) {
       var n = Number(t[i + 1]), o = t[i];
       acc = o === '+' ? acc + n : o === '−' ? acc - n : o === '×' ? acc * n : acc / n;
@@ -834,6 +847,91 @@
     }
   };
 
+  // ---- 16. multiply three numbers (G3 Multiply three numbers): find the easiest pair first
+  // tiers: a pair that makes 10 (2 and 5, with c arrays of a × b drawn), small products, bigger products, one factor is 10
+  function threeClass(f) {
+    if (f.indexOf(10) >= 0) return 3;
+    if (f.indexOf(2) >= 0 && f.indexOf(5) >= 0) return 0;
+    return f[0] * f[1] * f[2] <= 60 ? 1 : 2;
+  }
+  // c groups, each an a × b array of counters (one <g data-part="arr"> per group)
+  function threeArrays(a, b, c) {
+    var r = 9, gap = 24, pad = 10, gw = 2 * pad + 2 * r + (b - 1) * gap, gh = 2 * pad + 2 * r + (a - 1) * gap, sp = 16, per = 1, body = '';
+    // groups per row: the layout closest to a card's shape (a little taller than wide), so the picture fills its area
+    for (var k = 1, best = 1e9; k <= Math.min(c, 4); k++) {
+      var rr = Math.ceil(c / k), ratio = (k * gw + (k - 1) * sp) / (rr * gh + (rr - 1) * sp), cost = Math.abs(Math.log(ratio / 0.9));
+      if (cost < best - 1e-9) { best = cost; per = k; }
+    }
+    for (var g = 0; g < c; g++) {
+      var x0 = 4 + (g % per) * (gw + sp), y0 = 4 + Math.floor(g / per) * (gh + sp), part = '<rect x="' + x0 + '" y="' + y0 + '" width="' + gw + '" height="' + gh + '" rx="10" fill="' + C.plate + '" stroke="#222" stroke-width="2"/>';
+      for (var i = 0; i < a; i++) for (var j = 0; j < b; j++) part += ctr(x0 + pad + r + j * gap, y0 + pad + r + i * gap, r, C.dot);
+      body += '<g data-part="arr">' + part + '</g>';
+    }
+    var rows = Math.ceil(c / per);
+    return svgWrap(8 + per * gw + (per - 1) * sp, 8 + rows * gh + (rows - 1) * sp, body, c + ' groups of ' + a + ' rows of ' + b);
+  }
+  D.multdiv_three = {
+    label: 'Multiply three numbers', grades: ['G3', 'G4'],
+    defaults: { G3: 1, G4: 2 },
+    tiers: function () { return [{ c: 0, pic: true, simple: 1 }, { c: 1, pic: true, simple: 1 }, { c: 2, simple: 1 }, { c: 3, simple: 1 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 800; tries++) {
+        var f;
+        if (t.c === 0) f = shuffle(r, [2, 5, ri(r, 2, 9)]);
+        else if (t.c === 3) f = shuffle(r, [10, ri(r, 2, 9), ri(r, 2, 9)]);
+        else f = [ri(r, 2, 9), ri(r, 2, 9), ri(r, 2, 9)];
+        var prod = f[0] * f[1] * f[2];
+        if (threeClass(f) !== t.c || prod > 300) continue;
+        if (t.c === 1 && prod < 12) continue;
+        if (t.pic && (f[0] > 5 || f[1] > 6 || f[2] > 5)) continue; // a drawable picture: a rows × b columns, c groups
+        return { f: f, pic: !!t.pic };
+      }
+      throw new Error('multdiv_three');
+    },
+    build: function (v) {
+      var f = v.f, prod = f[0] * f[1] * f[2], first, rest;
+      if (f.indexOf(2) >= 0 && f.indexOf(5) >= 0 && f.indexOf(10) < 0) { first = [2, 5]; }
+      else if (f.indexOf(10) >= 0) { first = f.filter(function (x, i) { return i !== f.indexOf(10); }); }
+      else { first = f.slice().sort(function (x, y) { return x - y; }).slice(0, 2); }
+      rest = f.slice(); first.forEach(function (x) { rest.splice(rest.indexOf(x), 1); });
+      var pp = first[0] * first[1], expr = f.join(' × ');
+      var steps = [
+        { text: 'Find the easiest pair to multiply first.', change: first[0] + ' × ' + first[1], say: pp === 10 ? '2 × 5 makes 10. Ten is easy to multiply.' : 'We can multiply in any order.' },
+        { text: 'Multiply the pair.', change: first[0] + ' × ' + first[1] + ' = ' + pp, say: first[0] + ' times ' + first[1] + ' is ' + pp + '.' },
+        { text: 'Multiply by the last number.', change: pp + ' × ' + rest[0] + ' = ' + prod, say: pp + ' times ' + rest[0] + ' is ' + prod + '.' },
+        { text: 'Write the answer.', change: expr + ' = ' + prod, say: expr + ' is ' + prod + '.' }];
+      return {
+        prompt: v.pic ? 'Find ' + expr + '. Use the groups.' : 'Find ' + expr + '.', frame: expr + ' = []', picture: v.pic ? threeArrays(f[0], f[1], f[2]) : '',
+        ans: [String(prod)], steps: steps,
+        mistake: (f[0] + f[1] + f[2]) + ' = added the numbers, not multiplied.', meta: { f: f, pic: v.pic }
+      };
+    }
+  };
+
+  // ---- 17. prime factors (G5 Primes to 100: factor trees). Smallest first, one box per prime.
+  function primeFactors(n) { var out = [], d = 2; while (n > 1) { while (n % d === 0) { out.push(d); n /= d; } d++; } return out; }
+  D.multdiv_primefactors = {
+    label: 'Write a number as a product of primes', grades: ['G5'],
+    defaults: { G5: 1 },
+    tiers: function () { return [{ k: 2, hi: 50, simple: 1 }, { k: 3, hi: 100, simple: 1 }, { k: 4, hi: 200, simple: 1 }]; },
+    pick: function (r, t) {
+      var n = inRange(r, 6, t.hi, function (x) { var p = primeFactors(x); return p.length === t.k && p[p.length - 1] <= 23 && p[0] !== p[p.length - 1]; });
+      return { n: n };
+    },
+    build: function (v) {
+      var p = primeFactors(v.n), a = p[0], b = v.n / a;
+      var steps = [
+        { text: 'Split ' + v.n + ' into a factor pair.', change: v.n + ' = ' + a + ' × ' + b, say: 'Start with the smallest prime that divides it.' },
+        { text: 'Is each number prime? Split again if not.', change: b + (p.length > 2 ? ' = ' + p.slice(1).join(' × ') : ' is prime'), say: 'A prime has only 2 factors: 1 and itself.' },
+        { text: 'Write the primes, smallest first.', change: v.n + ' = ' + p.join(' × '), say: v.n + ' is ' + p.join(' times ') + '.' }];
+      return {
+        prompt: 'Write ' + v.n + ' as a product of prime numbers. Smallest first.', frame: v.n + ' = ' + p.map(function () { return '[]'; }).join(' × '),
+        picture: '', ans: p.map(String), join: ', ', leak: 'joined', steps: steps,
+        mistake: p.length > 2 ? v.n + ' = ' + a + ' × ' + b + ' = stopped before every number is prime.' : '1 × ' + v.n + ' = 1 is not a prime number.', meta: { n: v.n, join: '×', answerText: p.join(' × ') }
+      };
+    }
+  };
+
   // ------------------------------------------------------------ the lessons' own problems (Original, for the demo)
   function demo(type, label, grade, tier, values, src, extra) {
     (D[type].demo = D[type].demo || []).push({ label: label, params: Object.assign({ grade: grade, tier: tier }, extra || {}), values: values, src: src });
@@ -860,6 +958,12 @@
   demo('multdiv_factors', 'G5, factor pairs of 24', 'G5', 1, { n: 24 }, 'Grade 5 · Factors · I Do 3 (work in order, stop when the pairs meet)');
   demo('multdiv_orderops', 'G5, 4 + 3 × 5', 'G5', 0, { e: '4 + 3 × 5', s: [['3 × 5', 15], ['4 + 15', 19]], kind: 'mix2' }, 'Grade 5 · Order of operations · You Do 1');
   demo('multdiv_machine', 'G5, input 3, × 5, + 4', 'G5', 1, { input: 3, rules: [['×', 5], ['+', 4]], output: 19, back: false }, 'Grade 5 · 2-step function machines · Exit ticket 1');
+
+  demo('multdiv_orderops', 'G5, three layers', 'G5', 4, { e: '{50 − [4 × (2 + 3)]} ÷ 3', s: [['2 + 3', 5], ['4 × 5', 20], ['50 − 20', 30], ['30 ÷ 3', 10]], kind: 'br4' }, 'Grade 5 · Evaluate expressions with brackets · You Do 5');
+  demo('multdiv_three', 'G3, 2 × 5 × 7', 'G3', 0, { f: [2, 5, 7], pic: false }, 'Grade 3 · Multiply three numbers · You Do 3');
+  demo('multdiv_three', 'G3, 3 × 6 × 10', 'G3', 3, { f: [3, 6, 10], pic: false }, 'Grade 3 · Multiply three numbers · You Do 4');
+  demo('multdiv_primefactors', 'G5, 30', 'G5', 1, { n: 30 }, 'Grade 5 · Primes to 100 · Exit ticket 2 (factor tree)');
+  demo('multdiv_primefactors', 'G5, 24', 'G5', 2, { n: 24 }, 'Grade 5 · Primes to 100 · We Do 3 (factor tree)');
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
   var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };

@@ -32,11 +32,17 @@ const plates = (svg) => count(svg, new RegExp('<(circle|rect)[^>]*fill="' + PLAT
 function circlesAt(svg, col) {
   return [...String(svg).matchAll(new RegExp('<circle cx="([\\d.]+)" cy="([\\d.]+)"[^>]*fill="' + col + '"', 'g'))].map((m) => [+m[1], +m[2]]);
 }
+// the i-th <g data-part="NAME"> group of an SVG
+function partOf(svg, name, i) {
+  const s = String(svg); let at = -1;
+  for (let k = 0; k <= i; k++) { at = s.indexOf('<g data-part="' + name + '"', at + 1); if (at < 0) return ''; }
+  return s.slice(at, s.indexOf('</g>', at) + 4);
+}
 const factorsOf = (n) => { const f = []; for (let i = 1; i <= n; i++) if (n % i === 0) f.push(i); return f; };
 const aClass = (a) => (a <= 5 ? 0 : a <= 10 ? 1 : 2);
 // evaluate an expression with × ÷ + − and ( ) [ ] by a small recursive parser (no eval)
 function evaluate(expr) {
-  const tk = expr.replace(/\[/g, '(').replace(/\]/g, ')').match(/\d+|[()+−×÷]/g);
+  const tk = expr.replace(/[[{]/g, '(').replace(/[\]}]/g, ')').match(/\d+|[()+−×÷]/g);
   let i = 0;
   function factor() { const t = tk[i++]; if (t === '(') { const v = sum(); i++; return v; } return Number(t); }
   function prod() { let v = factor(); while (tk[i] === '×' || tk[i] === '÷') { const o = tk[i++], w = factor(); v = o === '×' ? v * w : v / w; } return v; }
@@ -187,10 +193,30 @@ const raw = {
     check(p.grade !== 'G5', 'multdiv_factors: G5 asks for factor pairs');
     return { answer: factorsOf(n).map(String), score: [cls(n)] };
   },
+  multdiv_three(p) {
+    const m = /^(\d+) × (\d+) × (\d+) = \[\]$/.exec(p.frame), f = [+m[1], +m[2], +m[3]];
+    check(p.prompt.indexOf('Find ' + f.join(' × ')) === 0, 'multdiv_three: the prompt shows the numbers');
+    if (p.picture) { // f[2] groups, each an f[0] × f[1] array
+      const gs = []; let i = 0, g;
+      while ((g = partOf(p.picture, 'arr', i++))) gs.push(g);
+      check(gs.length === f[2] && gs.every((x) => { const pts = circlesAt(x, DOT); return new Set(pts.map((q) => q[1])).size === f[0] && new Set(pts.map((q) => q[0])).size === f[1] && pts.length === f[0] * f[1]; }), 'multdiv_three: the picture shows the groups of arrays');
+    }
+    const cls = f.indexOf(10) >= 0 ? 3 : f.indexOf(2) >= 0 && f.indexOf(5) >= 0 ? 0 : f[0] * f[1] * f[2] <= 60 ? 1 : 2;
+    return { answer: [String(f[0] * f[1] * f[2])], score: [cls] };
+  },
+  multdiv_primefactors(p) {
+    const m = /^Write (\d+) as a product of prime numbers\. Smallest first\.$/.exec(p.prompt), n = +m[1];
+    const isPrime = (x) => x > 1 && factorsOf(x).length === 2, out = [];
+    let x = n;
+    for (let d = 2; x > 1; d++) while (x % d === 0) { out.push(d); x /= d; }
+    check(out.every(isPrime) && out.reduce((a, b) => a * b, 1) === n, 'multdiv_primefactors: the primes multiply to the number');
+    check(p.frame === n + ' = ' + out.map(() => '[]').join(' × '), 'multdiv_primefactors: one box per prime');
+    return { answer: out.map(String), score: [out.length] };
+  },
   multdiv_orderops(p) {
     const e = /^(.*) = \[\]$/.exec(p.frame)[1], v = evaluate(e);
     check(Number.isInteger(v) && v > 0, 'multdiv_orderops: a whole-number answer');
-    const depth = /\[/.test(e) ? 2 : /\(/.test(e) ? 1 : 0, ops = (e.match(/[+−×÷]/g) || []).length;
+    const depth = /\{/.test(e) ? 3 : /\[/.test(e) ? 2 : /\(/.test(e) ? 1 : 0, ops = (e.match(/[+−×÷]/g) || []).length;
     return { answer: [fmt(v)], score: [depth, ops] };
   },
   multdiv_machine(p) {
@@ -224,7 +250,7 @@ const tables = (op) => [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((t) => (op ? { t
 const PARAMS = {
   multdiv_groups: [{}], multdiv_array: [{}], multdiv_share: [{ kind: 'share' }, { kind: 'group' }], multdiv_double: [{ op: 'double' }, { op: 'half' }],
   multdiv_fact: tables('×').concat(tables('÷')), multdiv_missing: tables(), multdiv_compare: [{}], multdiv_tens: [{ op: '×' }, { op: '÷' }],
-  multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}]
+  multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}]
 };
 // practice pages to check (also run by the shared runner)
 const pages = [
@@ -237,7 +263,7 @@ const pages = [
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 
