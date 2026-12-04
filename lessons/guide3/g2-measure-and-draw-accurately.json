@@ -25,7 +25,7 @@
    "ask": "What time is 15 minutes after 2:30?",
    "look_for": {
     "right": "1: 60 · 2: 8 · 3: 70 · 4: 2:45",
-    "mistake": "Writing 2:15."
+    "mistake": "Writes 2:15: adds 15 minutes to 2:00, not 2:30."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many mm are in 1 cm?",
    "look_for": {
     "right": "10 mm",
-    "mistake": "Starting at the edge of the ruler."
+    "mistake": "Says 1 cm and 1 mm are the same size."
    }
   },
   {
@@ -70,16 +70,16 @@
    "ask": "How long is the line in mm?",
    "look_for": {
     "right": "45 mm",
-    "mistake": "Writing 4.5 mm."
+    "mistake": "Writes 4: reads the cm and forgets the small mm marks."
    }
   },
   {
    "n": 9,
-   "say": "The line starts at 2, so we count from 2.",
+   "say": "Look where the line starts before you agree with Tiny.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The line starts at 2, not 0. It is 6 cm long.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: reads 8 at the end and forgets the line starts at 2."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How long is the line in mm?",
    "look_for": {
     "right": "63 mm",
-    "mistake": "Writing 6.3."
+    "mistake": "Writes 6: reads the cm and forgets the small mm marks."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How long is the line in problem 1?",
    "look_for": {
     "right": "1: 9 cm · 2: 56 mm · 3: a 6 cm by 3 cm rectangle",
-    "mistake": "Writing 10: starting at 1."
+    "mistake": "Writes 10 in problem 1: counts the marks, not the spaces."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the line in mm?",
    "look_for": {
     "right": "1: 9 cm · 2: 56 mm · 3: a 6 cm by 3 cm rectangle",
-    "mistake": "Writing 5.6 for 56 mm."
+    "mistake": "Writes 5 for problem 2: reads the cm, not the mm."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How long is the line?",
    "look_for": {
     "right": "7 cm",
-    "mistake": "Writing 8: starting at 1."
+    "mistake": "Writes 8: counts the marks, not the spaces."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How long is the line?",
    "look_for": {
     "right": "3 cm",
-    "mistake": "Writing 4: starting at 1."
+    "mistake": "Writes 4: counts the marks, not the spaces."
    }
   },
   {
@@ -160,12 +160,12 @@
    "ask": "How long is your line?",
    "look_for": {
     "right": "a 7 cm line",
-    "mistake": "Drawing a wobbly line."
+    "mistake": "Starts at the edge of the ruler, so the line is too long."
    }
   },
   {
    "n": 19,
-   "say": "The line goes from 3 to 7, so count the gaps.",
+   "say": "Find where the line starts and where it ends.",
    "ask": "How long is the line?",
    "look_for": {
     "right": "4 cm (from 3 to 7)",
@@ -196,7 +196,7 @@
    "ask": "How long is your line?",
    "look_for": {
     "right": "a 5 cm line",
-    "mistake": "Starting at 1."
+    "mistake": "Starts at 1, so the line is only 4 cm."
    }
   }
  ]
