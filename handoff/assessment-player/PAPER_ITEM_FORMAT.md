@@ -4,7 +4,8 @@ One format for every paper a teacher goes over on the board: unit, rung and stra
 
 - Open a paper: `lessons/paper/?pdf=<site path of the paper or key PDF>` (the player finds `items.json` in the same folder), or `lessons/paper/?src=<site path of a .json file>&form=<form id>`.
 - **Student view** (default): answers are **never** in the page. The player does not copy any key-only field (marked **KEY** below) into the page or into `window.LESSON`.
-- **Key view**: `&view=key`, or a `?pdf=` that names the key PDF. The Answer button becomes **Show answer**: each click shows the next step, then **Hide**.
+- **Key view**: `&view=key`, or a `?pdf=` that names the key PDF. Beside the question, **Show steps** (DESIGN_RULES 4b): one fixed, numbered column whose room is kept from the start; **Next step** shows one step and acts on the picture in that step's color, **Back a step**, **Start over**, "Step 2 of 4"; earlier steps are dimmed, the current one is marked; the Guide's Say line follows the step; the answer fills the joined box only on the last step. **Show answer** (the player's Answer button) is separate and shows only the final answer.
+- **Layout**: when the paper has its HTML twin (`standard-pre.html`, `A.html`, `rung-pre.html`), each question is rebuilt from it for the slide: the words big at the top, the paper's own drawing as big as the room allows, then its answer line with the joined digit box, or its choices to circle. Without a twin, the cut-out picture is shown. The paper's `data-an` answers only give the number of digit spaces in the student view.
 
 The existing `items.json` files (unit, rung and strand assessments, weekly quizzes) are already read as they are (see "Shapes the player reads now"). New builders (warm-ups, homework, Preskills, review lesson sheets) should write the generic shape below.
 
@@ -48,7 +49,7 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 | `image` | all | The question's cut-out picture (`lessons/_kit/paper_cutouts.py`). It must not show the answer. When it is there, the slide shows only the picture (it already has the number, the words and the answer boxes). |
 | `svg` | all | Instead of `image`: an inline drawing (the focus picture only). The player adds the number, the words and the answer boxes. |
 | `kind` | all | `number`, `text`, `choice`, `fraction`, `time`, `measure`, `money`, `circle` (the choices are the things to compare: shown big, side by side, to circle, no letters). |
-| `choices` | all | Choice items: the choices in paper order. The player letters them A, B, C as a list at the bottom (Option 5). |
+| `choices` | all | Choice items: the choices in paper order (words, or an inline `<svg>` drawing). The player letters them A, B, C as a list at the bottom (Option 5); with `kind: "circle"` they are shown big, side by side, to circle. |
 | `boxes` | all | Number items with no `image`: how many digit spaces the joined answer box has (the same count as the paper). |
 | `answer_line` | all | The answer line on the paper, with `___` for the blank (for example `There are ___ cubes.`). It is also the No writing "say" frame. |
 | `read_aloud` | all | The read-aloud line, as the teacher says it (`Say: "..." Point to the picture.`). Shown as teacher wording. |
@@ -59,11 +60,12 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 | `supports` | all | Optional: `{visual, concrete, tools}`. `visual` and `concrete` are short steps (a string or a list); `tools` is a list of tool set-ups in the lesson guide format (`[{"k": "numberline", ...}]`). They make the Concrete/visual access card. |
 | `nowrite` | all | Optional: `{mode, prompt}` for No writing access. `mode` is `point` or `say`. The player never gives the board a key in the student view. |
 | `picture_alt` | **KEY** | A description of the picture (it can give counts away, so key only). |
-| `answer` | **KEY** | The answer, as it is marked. |
+| `answer` | **KEY** | The answer, as it is marked; for choice items the choice's words or its index (0 = the first). |
 | `paper_answer` | **KEY** | The answer as written on the key (digits that go in the boxes). |
 | `answer_full` | **KEY** | The full answer with its working, parts joined by ` · ` (for example `( ) = 11 · Answer 33`). Each part is one step of Show answer. |
-| `steps` | **KEY** | Optional: the worked steps, in order, one short line each. When present they are used instead of `answer_full`. The last step should state the answer. |
-| `mistakes` | **KEY** | Optional: for choice items, `{choice: "the mistake it shows"}` (for example `{"37": "tens and ones swapped"}`). Shown on the key with the steps. |
+| `steps` | **KEY** | Optional: the worked steps, in order. Each is a short string, or `{"do": "10 more: add 1 ten", "change": "5 tens → 6 tens", "say": "Say: \"Add 1 ten.\"", "light": [".t"], "color": "#C0392B"}`: `do` says what we do and why in a few words, `change` is the number change shown beside it, `say` is the Guide's Say line for that step, `light` are CSS selectors of the parts of the drawing (`svg`) that light up in the step's color. One idea per step; the last step gives the answer. Without `steps`, the parts of `answer_full` are used (no working is made up). |
+| `svg` parts | **KEY** | In a drawing, an element with class `pp-add` (for example the ten that is added) is shown only when a step lights it, and is left out of the student view. |
+| `mistakes` | **KEY** | Optional: for choice items, `{choice: "the mistake it shows"}` (for example `{"37": "tens and ones swapped"}`), or one string. Shown on the key as a step. |
 | `accept` | **KEY** | Other answers to accept (Forms marking). Never shown. |
 
 Rules the builder keeps (`handoff/DESIGN_RULES.md`): one question per item; every item has a `read_aloud`; choices are common mistakes and the key names them; the cut-out or drawing helps solve the problem; "assessment", never "test", in any shown text; US spelling; no em dashes.

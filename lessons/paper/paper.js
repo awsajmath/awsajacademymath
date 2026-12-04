@@ -63,30 +63,80 @@
     return { kind, title, sub, grade: d.grade || '', minutes: F.minutes, teacher: {} };
   }
 
+  /* ---------------------------------------------------------------- 1b. the paper's own question, laid out for the slide
+     The cut-outs are portrait cards, small on a 16:9 slide. When the paper has its HTML twin (standard-pre.html, A.html,
+     rung-pre.html), each question is rebuilt from it in the paper's order: its drawings (.vis, drawn as big as the room
+     allows), its answer lines (.ans, with the joined digit box) and its choices to circle. The paper's answers (data-an)
+     only give the number of digit spaces in the student view; the key view writes them in red, shown on the last step.
+     No twin, or a different number of questions: the cut-out picture. */
+  async function paperCells(F, n, isKey) {
+    const h = String(F.paper || '').replace(/\.pdf$/i, '.html');
+    if (!/\.html$/.test(h)) return null;
+    let txt; try { const r = await fetch(site(/^lessons\//.test(h) ? h : 'lessons/tests/' + h), { cache: 'no-cache' }); if (!r.ok) return null; txt = await r.text(); } catch (e) { return null; }
+    const doc = new DOMParser().parseFromString(txt, 'text/html');
+    const cells = [...doc.querySelectorAll('.cell[data-q]')];
+    if (cells.length !== n) return null;
+    const numOf = c => { const x = c.querySelector('.qh .num, .num'); return x ? x.textContent.trim() : ''; };
+    return cells.map(c => {
+      const parts = [];
+      c.querySelectorAll('.vis, .ans, .choices').forEach(el => {
+        if (el.parentElement.closest('.vis, .ans, .choices')) return;
+        if (el.matches('.vis')) [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg')).forEach(sv => {
+          const vb = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+          sv.removeAttribute('style'); sv.querySelectorAll('[data-an]').forEach(x => x.removeAttribute('data-an'));
+          if (vb.length === 4 && vb[2] > 0) { sv.setAttribute('width', vb[2]); sv.setAttribute('height', vb[3]); }
+          else { const w = +sv.getAttribute('width'), hh = +sv.getAttribute('height'); if (!(w > 0 && hh > 0)) return; sv.setAttribute('viewBox', `0 0 ${w} ${hh}`); }
+          parts.push({ t: 'fig', h: sv.outerHTML });
+        });
+        else if (el.matches('.ans')) {
+          const cl = el.cloneNode(true);
+          cl.querySelectorAll('.box').forEach(b => {
+            const an = (b.getAttribute('data-an') || '').trim(), dg = isDigits(an) ? an.replace(/,/g, '').length : 0;
+            const t = doc.createElement('span'); t.innerHTML = dg ? digitBox(dg, isKey ? an : null, true) : wideBox(isKey ? an : null);
+            b.replaceWith(...t.childNodes);
+          });
+          cl.querySelectorAll('svg').forEach(x => x.remove());
+          cl.querySelectorAll('*').forEach(x => { x.removeAttribute('style'); x.removeAttribute('data-an'); });
+          parts.push({ t: 'ans', h: cl.innerHTML });
+        } else parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) });
+      });
+      return { num: numOf(c), parts };
+    });
+  }
+
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
-    const o = { id: it.id, n: it.n, prompt: it.prompt || '', image: it.image || '', svg: it.svg || '', kind: it.kind || '',
+    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: it.svg || '', kind: it.kind || '',
       choices: Array.isArray(it.choices) ? it.choices.slice() : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
       read_aloud: ra, audio: it.audio || '', ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '' };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
+    // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
+    if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : '') });
     return o;
   }
+  // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
+  const plain = x => String(x == null ? '' : x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
+  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : esc(plain(x)));
+  // the right choice: an index (warm-up builder) or the choice's words
+  const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
   // the key's steps: the builder's own steps, else the parts of answer_full (no invented working), then the answer
   function stepsOf(o) {
     const ans = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer == null ? '' : o.answer).trim();
-    if (Array.isArray(o.steps) && o.steps.length) return o.steps.map(String);
+    if (Array.isArray(o.steps) && o.steps.length) return o.steps.slice();
     const out = [];
-    if (o.choices.length && o.kind !== 'circle') {
-      const i = o.choices.findIndex(c => String(c).toLowerCase() === String(o.answer).toLowerCase());
-      const M = o.mistakes || {};
-      o.choices.forEach((c, j) => { if (j !== i && M[c]) out.push(`${String.fromCharCode(65 + j)}, ${c}: ${M[c]}.`); });
-      out.push(i >= 0 ? `Answer: ${String.fromCharCode(65 + i)}, ${o.choices[i]}` : `Answer: ${o.answer}`);
+    if (o.choices.length) {
+      const i = rightIx(o), M = o.mistakes || {}, circle = o.kind === 'circle';
+      if (typeof M === 'string') out.push({ do: 'Watch for', change: M });
+      else o.choices.forEach((c, j) => { const w = plain(c); if (j !== i && M[w]) out.push({ do: (circle ? w : String.fromCharCode(65 + j) + ', ' + w) + ' is a mistake', change: M[w] }); });
+      const face = i >= 0 && !isSvg(o.choices[i]) ? plain(o.choices[i]) : String(o.paper_answer || o.answer);
+      out.push(i >= 0 ? `Answer: ${circle ? face : String.fromCharCode(65 + i) + ', ' + face}` : `Answer: ${o.answer}`);
       return out;
     }
     let parts = String(o.answer_full || '').split(/\s+·\s+/).map(s => s.trim()).filter(Boolean);
@@ -111,26 +161,51 @@
     for (let i = 0; i < n; i++) { const c = d[d.length - n + i] || ''; h += `<i>${hide && c ? `<span class="pp-kd">${esc(c)}</span>` : esc(c)}</i>`; }
     return h + '</span>';
   }
+  // a box for a word or expression answer (no digit spaces)
+  const wideBox = t => `<span class="pp-box pp-wbox"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
-    const key = o.answer != null, right = c => key && String(c).toLowerCase() === String(o.answer).toLowerCase() ? ' class="pp-right"' : '';
+    const key = o.answer != null, ri = key ? rightIx(o) : -2;
+    const right = (c, j) => key && (j === ri || (j == null && plain(c).toLowerCase() === String(o.answer).toLowerCase())) ? ' class="pp-right"' : '';
     const kd = key && isDigits(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
-    if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map(c => `<span${right(c)}>${esc(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
-    else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c)}><b>${String.fromCharCode(65 + j)}</b>${esc(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
+    if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
+      const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
+        : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${esc(c)}</span>`).join('')}</div>`).join('');
+      const figs = o.parts.filter(pt => pt.t === 'fig').length;
+      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${o.parts.some(pt => pt.t !== 'fig') ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+        body + (!o.parts.some(pt => pt.t !== 'fig') && kd ? `<div class="pp-aline pp-konly">${digitBox(0, kd, true)}</div>` : '') + '</div>';
+    }
+    if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
+    else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
       (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
   }
+  /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
+     from the start (nothing moves); each step says what we do in a few words, with the number change beside it, and
+     acts on the picture in the step's color (data: step.light = selectors in the drawing). Earlier steps are dimmed, the
+     current one is marked. Next step, Back a step, Start over, "Step 2 of 4". The answer fills the box on the last step.
+     Show answer (the player's Answer button) is separate: only the final answer. */
+  const SCOL = ['#1F5FA8', '#C0392B', '#2E7D32', '#8E3B8E', '#B8600B', '#0F7C7A'];
+  const stepObj = (x, i) => {
+    const o = typeof x === 'object' && x ? x : { do: String(x) };
+    let what = String(o.do || o.text || ''), chg = String(o.change || '');
+    if (!chg) { const m = what.match(/^Answer:\s*(.+)$/); if (m) { what = 'The answer'; chg = m[1]; } }
+    return { what, chg, say: o.say || '', light: list(o.light), color: o.color || SCOL[i % SCOL.length] };
+  };
   function keyBlock(o) {
-    const st = stepsOf(o);
+    const st = stepsOf(o).map(stepObj);
     if (!st.length) return '';
-    const fin = st.length - 1, raw = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer || '');
-    return `<div class="answer pp-key" hidden><div class="pp-kh">Show answer <small>· the student may point, say or write</small></div><ol class="pp-steps">` +
-      st.map((s, i) => `<li class="pp-step${i === fin ? ' pp-final' : ''}">${i === fin && isDigits(raw) && /^Answer: /.test(s) ? 'Answer: ' + digitBox(0, raw) : esc(s)}</li>`).join('') + '</ol></div>';
+    const raw = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer || '');
+    const fin = isDigits(raw) ? digitBox(0, raw) : `<b>${esc(raw)}</b>`;
+    return `<div class="pp-kp" data-n="${st.length}" data-k="0" data-steps="${esc(JSON.stringify(st))}"><div class="pp-kh"><b>Show steps</b><span class="pp-of">Step 0 of ${st.length}</span></div>` +
+      `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
+      `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
+      `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
   }
   // the student line of a read-aloud ("Say: \"...\" Point to the picture." -> the quoted words)
   const sayLine = o => { const m = String(o.read_aloud).match(/"([^"]+)"/); return m ? m[1] : o.prompt; };
@@ -170,14 +245,14 @@
     const T = o.teacher || {}, S = o.supports || {};
     let h = `<div class="gq"><div class="gqh">${esc(label)}</div>`;
     h += `<h4>Introduce</h4><p>${esc(T.introduce || 'In this question: ' + o.prompt)}</p>`;
-    h += `<h4>Teacher words</h4><p>${esc(T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
+    h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc(T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
     h += `<h4>ELL access</h4><p>${esc(T.ell || 'Point to the picture as you read. Students may point, say or write the answer.')}</p>`;
     h += `<h4>Tier 2-3 access</h4><p>${esc(T.tier2 || 'Read it again, slowly. Cover the other questions on the paper so only this one shows.')}</p>`;
     const ll = lessonLink(o);
     h += `<h4>If stuck</h4><p>${esc(T.if_stuck || K.stuck)}${ll ? ' Reteach: ' + ll + '.' : ''}</p>`;
     if (isKey) {
       if (o.picture_alt) h += `<h4>The picture</h4><p>${esc(o.picture_alt)}</p>`;
-      h += `<h4>Going over it</h4><ol>${stepsOf(o).map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
+      h += `<h4>Going over it</h4><ol>${stepsOf(o).map(stepObj).map(x => `<li>${esc(x.what)}${x.chg ? ': ' + esc(x.chg) : ''}</li>`).join('')}</ol>`;
     }
     // Concrete/visual access: the picture way from the start, and the hands-on way (the lesson's support card)
     const vis = list(S.visual).length ? list(S.visual) : ['Point to each part of the picture as you read the question.', 'Students point to the picture to show their thinking.'];
@@ -195,7 +270,7 @@
   }
 
   /* ---------------------------------------------------------------- 5. build the lesson */
-  function build(d, F, isKey, srcPath) {
+  function build(d, F, isKey, srcPath, cells) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     const items = F.items.map(it => pickItem(it, isKey));
@@ -213,10 +288,13 @@
     notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>'));
     GS.push(''); GI.push('');
     items.forEach((o, i) => {
+      // the paper's own number (a strand paper numbers on across its grade sections)
+      const pc = cells && cells[i];
+      if (pc) { if (pc.num) o.n = pc.num; if (pc.parts.length) o.parts = pc.parts; }
       const k = 'q-' + (i + 1), lab = label(o), c = o.col || col;
-      const vis = o.image ? `<div class="pp-pic vis"><img src="${esc(site(o.image))}" alt="${esc('Question ' + o.n + ': ' + o.prompt)}"></div>` : card(o);
+      const vis = o.parts || !o.image ? card(o) : o.image ? `<div class="pp-pic vis"><img src="${esc(site(o.image))}" alt="${esc('Question ' + o.n + ': ' + o.prompt)}"></div>` : card(o);
       const say = `<button type="button" class="pp-say" hidden title="Read the question aloud" aria-label="Read the question aloud" data-say="${esc(sayLine(o))}"${o.audio ? ` data-audio="${esc(site(o.audio))}"` : ''}></button>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
         say + `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
@@ -243,22 +321,36 @@
       `<script src="${esc(DIR + 'paper.js')}" data-after="1"><\/script></body></html>`;
   }
 
-  /* ---------------------------------------------------------------- 7. key view: Show answer, one step at a time */
-  function stepAnswers() {
-    const btn = document.getElementById('ansBtn'); if (!btn) return;
-    const LU = (n, w) => (window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '') + `<span class="luw">${w}</span>`;
-    const label = t => { btn.innerHTML = LU(t === 'Hide' ? 'eye-off' : 'eye', t); setTimeout(() => { const b = document.querySelector('#apHdrAns .bl'); if (b) b.textContent = t; }, 30); };
-    // the player hides the answer when the slide changes: the written-in key goes with it
-    const mo = new MutationObserver(ms => ms.forEach(m => { if (m.target.hidden) { m.target.closest('section').classList.remove('pp-done'); m.target.querySelectorAll('.pp-step').forEach(s => s.classList.remove('pp-on')); } }));
-    document.querySelectorAll('#stage .pp-key').forEach(a => mo.observe(a, { attributes: true, attributeFilter: ['hidden'] }));
-    btn.onclick = () => {
-      const a = document.querySelector('#stage section.on .answer'); if (!a) return;
-      const st = [...a.querySelectorAll('.pp-step')];
-      if (a.hidden) { st.forEach((s, i) => s.classList.toggle('pp-on', i === 0)); a.hidden = false; a.closest('section').classList.toggle('pp-done', st.length < 2); return label(st.length > 1 ? 'Next step' : 'Hide'); }
-      const nx = st.find(s => !s.classList.contains('pp-on'));
-      if (nx) { nx.classList.add('pp-on'); const done = !st.some(s => !s.classList.contains('pp-on')); a.closest('section').classList.toggle('pp-done', done); return label(done ? 'Hide' : 'Next step'); }
-      a.hidden = true; st.forEach(s => s.classList.remove('pp-on')); a.closest('section').classList.remove('pp-done'); label('Answer');
-    };
+  /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
+  function keyView() {
+    const sec = el => el.closest('section');
+    const done = S => { const kp = S.querySelector('.pp-kp'), a = S.querySelector('.pp-ans');
+      S.classList.toggle('pp-done', !!kp && (+kp.dataset.k === +kp.dataset.n || (a && !a.hidden))); };
+    function go(S, k) {
+      const kp = S.querySelector('.pp-kp'); if (!kp) return;
+      const st = JSON.parse(kp.dataset.steps || '[]'), n = st.length; k = Math.max(0, Math.min(n, k)); kp.dataset.k = k;
+      kp.querySelectorAll('.pp-step').forEach((li, i) => { li.classList.toggle('pp-seen', i < k - 1); li.classList.toggle('pp-now', i === k - 1); li.classList.toggle('pp-on', i < k); });
+      kp.querySelector('.pp-of').textContent = `Step ${k} of ${n}`;
+      kp.querySelector('[data-step="next"]').disabled = k >= n; kp.querySelector('[data-step="back"]').disabled = k <= 0;
+      // the picture: each step's parts light up in the step's color; earlier steps' parts stay, softer
+      S.querySelectorAll('.pp-lit').forEach(x => { x.classList.remove('pp-lit', 'pp-lit-old'); x.style.removeProperty('--lc'); });
+      st.slice(0, k).forEach((x, i) => (x.light || []).forEach(q => { try { S.querySelectorAll('.pp-fig ' + q).forEach(el => { el.classList.add('pp-lit'); el.classList.toggle('pp-lit-old', i < k - 1); el.style.setProperty('--lc', x.color); }); } catch (e) { } }));
+      // the Guide's Say line follows the step
+      const cur = st[k - 1], id = S.dataset.id;
+      document.querySelectorAll('.pp-gsay').forEach(p => { if (p.dataset.id !== id) return; if (!p.dataset.orig) p.dataset.orig = p.textContent;
+        p.textContent = cur ? (cur.say || `Say: "${cur.what}${cur.chg ? ': ' + cur.chg : ''}."`) : p.dataset.orig; });
+      done(S);
+    }
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.pp-kb [data-step]'); if (!b) return;
+      e.stopPropagation(); const S = sec(b), kp = S.querySelector('.pp-kp'), k = +kp.dataset.k;
+      go(S, b.dataset.step === 'next' ? k + 1 : b.dataset.step === 'back' ? k - 1 : 0);
+    }, true);
+    document.querySelectorAll('#stage .pp-kp').forEach(kp => go(sec(kp), 0));
+    // Show answer (the player's Answer button): only the final answer; the slide changing hides it again
+    const mo = new MutationObserver(ms => ms.forEach(m => done(sec(m.target))));
+    document.querySelectorAll('#stage .pp-ans').forEach(a => mo.observe(a, { attributes: true, attributeFilter: ['hidden'] }));
+    window.AwsajPaper.step = (k, S) => go(S || document.querySelector('#stage section.on'), k);
   }
 
   /* ---------------------------------------------------------------- 8. read-aloud: a quality voice, or no speaker icon */
@@ -286,9 +378,9 @@
   // second run, at the end of the written page: the player is loaded
   if (document.currentScript && document.currentScript.dataset.after) {
     const L = window.LESSON || {};
-    if (L.paper && L.paper.key) stepAnswers();
-    readAloud();
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
+    if (L.paper && L.paper.key) keyView();
+    readAloud();
     return;
   }
   (async function main() {
@@ -308,7 +400,8 @@
     } else F = all.find(f => f.id === form) || (all.length === 1 ? all[0] : null);
     if (!F) return fail('This paper has no question list yet, so it cannot be shown as slides. Open the PDF instead.');
     if (!F.items.length) return fail('This paper has no questions yet.');
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''));
+    const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells);
     document.open(); document.write(html); document.close();
   })();
 })();

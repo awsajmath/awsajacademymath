@@ -49,7 +49,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(/Algebra: Pre-assessment/.test(info.title), `${L}: page title ${info.title}`);
     // every key-only value and field name is absent from the page and from window.LESSON
     const html = await p.evaluate(() => document.documentElement.innerHTML + JSON.stringify(window.LESSON));
-    ok(!/answer_full|paper_answer|"accept"|pp-kd|class="answer/.test(html), `${L}: no key fields in the page`);
+    ok(!/answer_full|paper_answer|"accept"|pp-kd|pp-kp|pp-add|data-an|class="answer/.test(html), `${L}: no key fields in the page`);
     const leaks = ITEMS.map(it => it.answer_full).filter(a => a && a.length > 4 && html.includes(a));
     ok(!leaks.length, `${L}: no full answer text in the page ${JSON.stringify(leaks)}`);
     ok(await p.evaluate(() => !document.querySelector('#stage .answer')), `${L}: no answer element`);
@@ -58,12 +58,12 @@ const shown = p => p.evaluate(() => document.body.innerText);
     for (let i = 0; i < N; i++) {
       await p.keyboard.press('ArrowRight'); await p.waitForTimeout(250);
       seen.push(await p.evaluate(() => { const s = document.querySelector('#stage section.on'), im = s && s.querySelector('img');
-        return { q: s && s.dataset.q, img: im ? im.complete && im.naturalWidth > 0 : false,
+        return { q: s && s.dataset.q, img: im ? im.complete && im.naturalWidth > 0 : !!s.querySelector('.pp-card .pp-fig svg, .pp-card .pp-aline'),
           ans: (() => { const a = document.getElementById('ansBtn'), h = document.getElementById('apHdrAns'); return (a && a.style.display !== 'none') || (h && !h.hidden); })(),
           say: [...document.querySelectorAll('.pp-say')].some(x => !x.hidden) }; }));
     }
     ok(seen.map(s => s.q).join() === ITEMS.map((_, i) => 'q-' + (i + 1)).join(), `${L}: → goes through every question ${JSON.stringify(seen.map(s => s.q))}`);
-    ok(seen.every(s => s.img), `${L}: every cut-out picture loads`);
+    ok(seen.every(s => s.img), `${L}: every question shows its drawing or cut-out`);
     ok(seen.every(s => !s.ans), `${L}: no Answer button on any question`);
     ok(seen.every(s => !s.say), `${L}: no speaker icon without a quality voice`);
     ok(!/\btests?\b/i.test(await shown(p)), `${L}: no "test" in the shown text`);
@@ -71,28 +71,44 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.context().close();
   }
 
-  { // key view: Show answer, one step at a time
+  { // key view (DESIGN_RULES 4b): Show steps one at a time (Next, Back, Start over, "Step k of n"); Show answer = the final answer only
     const L = 'unit assessment, key view';
     const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf&layout=aplus');
-    ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-key').length), `${L}: the key view has answers`);
+    ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-kp').length), `${L}: the key view has Show steps`);
+    await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200);
     for (const [i, it] of ITEMS.entries()) {
-      await p.evaluate(k => window.AwsajPlayer && window.AwsajPlayer.show ? window.AwsajPlayer.show(k) : null, i + 1).catch(() => { });
-      if (!(await p.evaluate(k => document.querySelectorAll('#stage section')[k].classList.contains('on'), i + 1))) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200); }
-      const st = await p.evaluate(() => { const a = document.querySelector('#stage section.on .answer'); return a ? { hidden: a.hidden, n: a.querySelectorAll('.pp-step').length } : null; });
-      ok(st && st.hidden && st.n >= 1, `${L} Q${it.n}: answer hidden at first ${JSON.stringify(st)}`);
-      const counts = [];
-      for (let c = 0; c < st.n; c++) { await p.click('#apHdrAns'); await p.waitForTimeout(120);
-        counts.push(await p.evaluate(() => document.querySelectorAll('#stage section.on .pp-step.pp-on').length)); }
-      ok(counts.join() === Array.from({ length: st.n }, (_, k) => k + 1).join(), `${L} Q${it.n}: one more step per click ${counts}`);
-      const fin = await p.evaluate(() => document.querySelector('#stage section.on .pp-final').textContent.replace(/\s+/g, ''));
-      const want = String(it.paper_answer || it.answer).replace(/\s+/g, '');
-      ok(fin.includes(want) || /Answer/.test(fin), `${L} Q${it.n}: the last step gives the answer (${fin} / ${want})`);
-      ok(/Hide/.test(await p.evaluate(() => document.getElementById('apHdrAns').textContent)), `${L} Q${it.n}: then the button says Hide`);
+      const S = '#stage section.on';
+      const st0 = await p.evaluate(S => { const kp = document.querySelector(S + ' .pp-kp'); return kp ? { n: +kp.dataset.n, on: kp.querySelectorAll('.pp-step.pp-on').length, of: kp.querySelector('.pp-of').textContent,
+        done: document.querySelector(S).classList.contains('pp-done'), ans: document.querySelector(S + ' .pp-ans').hidden } : null; }, S);
+      ok(st0 && st0.n >= 1 && st0.on === 0 && st0.of === `Step 0 of ${st0.n}` && !st0.done && st0.ans, `${L} Q${it.n}: nothing shown at first ${JSON.stringify(st0)}`);
+      const seen = [];
+      for (let c = 0; c < st0.n; c++) { await p.click(S + ' .pp-kb [data-step="next"]'); await p.waitForTimeout(80);
+        seen.push(await p.evaluate(S => { const kp = document.querySelector(S + ' .pp-kp'); return [kp.querySelectorAll('.pp-step.pp-on').length, kp.querySelectorAll('.pp-step.pp-now').length, kp.querySelector('.pp-of').textContent, document.querySelector(S).classList.contains('pp-done')]; }, S)); }
+      ok(seen.every((x, k) => x[0] === k + 1 && x[1] === 1 && x[2] === `Step ${k + 1} of ${st0.n}` && x[3] === (k === st0.n - 1)), `${L} Q${it.n}: one step per Next, one current step, done only at the last ${JSON.stringify(seen)}`);
+      if (st0.n > 1) { await p.click(S + ' .pp-kb [data-step="back"]'); await p.waitForTimeout(80);
+        ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length, S) === st0.n - 1, `${L} Q${it.n}: Back a step`); }
+      await p.click(S + ' .pp-kb [data-step="start"]'); await p.waitForTimeout(80);
+      ok(await p.evaluate(S => document.querySelectorAll(S + ' .pp-step.pp-on').length === 0 && !document.querySelector(S).classList.contains('pp-done'), S), `${L} Q${it.n}: Start over`);
       await p.click('#apHdrAns'); await p.waitForTimeout(120);
-      ok(await p.evaluate(() => document.querySelector('#stage section.on .answer').hidden), `${L} Q${it.n}: Hide hides it`);
+      const a = await p.evaluate(S => ({ shown: !document.querySelector(S + ' .pp-ans').hidden, t: document.querySelector(S + ' .pp-ans').textContent.replace(/\s+/g, ''), steps: document.querySelectorAll(S + ' .pp-step.pp-on').length }), S);
+      const want = String(it.paper_answer || it.answer).replace(/\s+/g, '');
+      ok(a.shown && a.t.includes(want) && a.steps === 0, `${L} Q${it.n}: Show answer gives only the final answer ${JSON.stringify(a)} / ${want}`);
+      await p.click('#apHdrAns'); await p.waitForTimeout(80);
       if (i < N - 1) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(150); }
     }
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
+    await p.context().close();
+  }
+  { // the warm-up sample: the picture acts with the step, in the step's color
+    const p = await open(b, 'lessons/paper/?src=lessons/paper/samples/g2-warmup-core.json&view=key&layout=aplus#slide=8');
+    const S = '#stage section.on';
+    await p.click(S + ' .pp-kb [data-step="next"]'); await p.click(S + ' .pp-kb [data-step="next"]'); await p.waitForTimeout(100);
+    const r = await p.evaluate(S => ({ lit: document.querySelectorAll(S + ' .pp-fig .pp-lit:not(.pp-lit-old)').length, add: getComputedStyle(document.querySelector(S + ' .pp-add')).opacity,
+      say: [...document.querySelectorAll('.pp-gsay')].map(x => x.textContent).find(t => /5 tens/.test(t)) || '' }), S);
+    ok(r.lit === 5 && r.add === '0' && /5 tens/.test(r.say), `warm-up key: step 2 lights the 5 tens, the Guide's Say line follows ${JSON.stringify(r)}`);
+    await p.click(S + ' .pp-kb [data-step="next"]'); await p.waitForTimeout(500);
+    ok(await p.evaluate(S => getComputedStyle(document.querySelector(S + ' .pp-add')).opacity === '1', S), 'warm-up key: step 3 shows the added ten');
+    ok(!p.errs.length, `warm-up key: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
     await p.context().close();
   }
 
@@ -102,8 +118,8 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ['lessons/paper/?src=lessons/paper/samples/g2-warmup-core.json', 'warm-up sample, student', 10],
     ['lessons/paper/?src=lessons/paper/samples/g2-warmup-core.json&view=key', 'warm-up sample, key', 10]]) {
     const p = await open(b, url + '&layout=aplus');
-    const r = await p.evaluate(() => ({ q: document.querySelectorAll('#stage section[data-sec="Question"]').length, key: document.querySelectorAll('#stage .pp-key').length,
-      kd: document.querySelectorAll('.pp-kd').length, fail: !!document.querySelector('.pp-fail') }));
+    const r = await p.evaluate(() => ({ q: document.querySelectorAll('#stage section[data-sec="Question"]').length, key: document.querySelectorAll('#stage .pp-kp').length,
+      kd: document.querySelectorAll('.pp-kd, .pp-add, [data-an]').length, fail: !!document.querySelector('.pp-fail') }));
     ok(!r.fail && r.q > 0 && (n == null || r.q === n), `${L}: opens with its questions ${JSON.stringify(r)}`);
     const isKey = /key/.test(url);
     ok(isKey ? r.key === r.q : r.key === 0 && r.kd === 0, `${L}: answers only in the key view ${JSON.stringify(r)}`);
