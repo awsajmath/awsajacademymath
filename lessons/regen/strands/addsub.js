@@ -66,23 +66,23 @@
   }
   // number line with one tick per 1, labels every 10, a dot on the start and one hop per 1 (gaps between hops)
   function jumpLine(lo, hi, start, n, dir) {
-    var W = 640, L = 30, R = W - 30, y = 92, u = (R - L) / (hi - lo), body = '';
+    var fs = fmt(hi).length <= 3 ? 32 : 26, pad = Math.max(26, fmt(hi).length * fs * 0.3 + 4), W = 560, L = pad, R = W - pad, y = 100, u = (R - L) / (hi - lo), body = '';
     var X = function (v) { return +(L + (v - lo) * u).toFixed(2); };
     body += '<line x1="' + (L - 12) + '" y1="' + y + '" x2="' + (R + 12) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
     for (var v = lo; v <= hi; v++) {
       var big = (v - lo) % 10 === 0;
-      body += '<line x1="' + X(v) + '" y1="' + (y - (big ? 12 : 7)) + '" x2="' + X(v) + '" y2="' + (y + (big ? 12 : 7)) + '" stroke="#222" stroke-width="' + (big ? 2.5 : 1.6) + '"/>';
-      if (big) body += '<text x="' + X(v) + '" y="' + (y + 40) + '" text-anchor="middle" font-size="24" font-weight="700" ' + F + '>' + fmt(v) + '</text>';
+      body += '<line x1="' + X(v) + '" y1="' + (y - (big ? 14 : 9)) + '" x2="' + X(v) + '" y2="' + (y + (big ? 14 : 9)) + '" stroke="#222" stroke-width="' + (big ? 3 : 2) + '"/>';
+      if (big) body += '<text x="' + X(v) + '" y="' + (y + 46) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + fmt(v) + '</text>';
     }
-    body += '<g data-part="start"><circle cx="' + X(start) + '" cy="' + y + '" r="7" fill="' + NAVY + '"/></g>';
+    body += '<g data-part="start"><circle cx="' + X(start) + '" cy="' + y + '" r="8" fill="' + NAVY + '"/></g>';
     var sg = dir === 'right' ? 1 : -1, gap = Math.min(3, u * 0.12);
     for (var i = 0; i < n; i++) {
-      var a = X(start + sg * i) + sg * gap, b = X(start + sg * (i + 1)) - sg * gap, m = (a + b) / 2, top = y - 8 - Math.min(34, u * 1.1);
+      var a = X(start + sg * i) + sg * gap, b = X(start + sg * (i + 1)) - sg * gap, m = (a + b) / 2, top = y - 10 - Math.min(60, u * 2.2);
       // the arc ends where the arrowhead's base starts; the tip sits short of the next hop
-      body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 10) + '" fill="none" stroke="#C45500" stroke-width="2.4"/>' +
-        '<polygon points="' + (b - 4).toFixed(2) + ',' + (y - 12) + ' ' + (b + 4).toFixed(2) + ',' + (y - 12) + ' ' + b.toFixed(2) + ',' + (y - 4) + '" fill="#C45500"/></g>';
+      body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 12) + '" fill="none" stroke="#C45500" stroke-width="3"/>' +
+        '<polygon points="' + (b - 5).toFixed(2) + ',' + (y - 14) + ' ' + (b + 5).toFixed(2) + ',' + (y - 14) + ' ' + b.toFixed(2) + ',' + (y - 5) + '" fill="#C45500"/></g>';
     }
-    return svgWrap(W, 140, body, 'number line with hops');
+    return svgWrap(W, 156, body, 'number line with hops');
   }
   // column method: place value headers, the two numbers, a line, an empty answer row
   function columns(a, b, op) {
@@ -174,7 +174,7 @@
   });
 
   // ------------------------------------------------------------ 2. number bonds: part-whole model, find the missing part
-  var BOND_TIERS = [{ lo: 3, hi: 5, simple: 1 }, { lo: 6, hi: 9, simple: 1 }, { lo: 10, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { lo: 100, hi: 100, tens: true, simple: 1 }, { lo: 100, hi: 100, tens: false }];
+  var BOND_TIERS = [{ lo: 3, hi: 5, simple: 1 }, { lo: 6, hi: 9, simple: 1 }, { lo: 10, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { lo: 100, hi: 100, tens: true, simple: 1 }, { lo: 100, hi: 100, tens: false }, { lo: 1000, hi: 1000, tens: false }];
   Regen.register('addsub_bond', {
     label: 'Number bonds: find the missing part', grades: ['K', 'G1', 'G2'],
     defaults: { K: 2, G1: 3, G2: 4 },
@@ -184,6 +184,7 @@
         var w = ri(r, t.lo, t.hi), a;
         if (t.tens) a = ri(r, 1, 9) * 10;
         else if (w === 100) { a = ri(r, 11, 89); if (a % 10 === 0) continue; }
+        else if (w === 1000) { a = ri(r, 11, 89) * 10; if (a % 100 === 0) continue; }
         else a = ri(r, 1, w - 1);
         if (w > 10 && w <= 20 && a < 10 && w - a < 10) continue; // a teen bond keeps one part 10 or more
         return { w: w, a: a, miss: ri(r, 0, 1), ctx: Math.floor(r() * 1e9) };
@@ -196,7 +197,7 @@
       var pic = v.miss ? partWhole(v.w, v.a, '?') : partWhole(v.w, '?', v.a);
       var steps = [
         { text: 'Find the whole and the part we know.', change: 'whole ' + v.w + ', part ' + v.a, say: 'The whole is ' + v.w + '. One part is ' + v.a + '.' },
-        { text: 'Count on from the part to the whole.', change: v.a + ' to ' + v.w, say: v.w === 100 ? 'Count on in tens, then in ones.' : 'Count on from ' + v.a + ' to ' + v.w + '.' },
+        { text: 'Count on from the part to the whole.', change: v.a + ' to ' + v.w, say: v.w === 1000 ? 'Count on in hundreds, then in tens.' : v.w === 100 ? 'Count on in tens, then in ones.' : 'Count on from ' + v.a + ' to ' + v.w + '.' },
         { text: 'Write the missing part.', change: v.a + ' + ' + b + ' = ' + v.w, say: v.a + ' and ' + b + ' make ' + v.w + '.' }];
       if (v.w === 100 && !v.tens && v.a % 10) steps.splice(1, 1,
         { text: 'Count on to the next 10.', change: v.a + ' + ' + (10 - v.a % 10) + ' = ' + (v.a + 10 - v.a % 10), say: 'First make the next ten.' },
@@ -215,7 +216,7 @@
 
   // ------------------------------------------------------------ 3. add or subtract on a number line (hops of 1)
   var NL_TIERS = [{ lo: 2, hi: 10, cross: false, simple: 1 }, { lo: 11, hi: 20, cross: false, simple: 1 }, { lo: 11, hi: 20, cross: true },
-    { lo: 21, hi: 99, cross: false, simple: 1 }, { lo: 21, hi: 99, cross: true }, { lo: 101, hi: 999, cross: true }];
+    { lo: 21, hi: 99, cross: false, simple: 1 }, { lo: 21, hi: 99, cross: true }, { lo: 101, hi: 999, cross: true }, { lo: 1001, hi: 9999, cross: true }];
   Regen.register('addsub_numberline', {
     label: 'Add or subtract on a number line', grades: ['K', 'G1', 'G2'],
     defaults: { K: 1, G1: 2, G2: 4 },
@@ -238,16 +239,16 @@
       var ans = calc(v.a, v.op, v.b), add = v.op === '+', m = Math.min(v.a, ans), lo = m <= 10 && Math.max(v.a, ans) <= 20 ? 0 : Math.floor(m / 10) * 10, hi = lo + (Math.max(v.a, ans) <= 10 && lo === 0 ? 10 : 20);
       if (Math.max(v.a, ans) > hi) { lo = Math.floor(m / 10) * 10; hi = lo + 20; }
       var r = mulberry(v.ctx || 1), steps = [
-        { text: 'Find ' + v.a + ' on the number line.', change: 'start at ' + v.a, say: 'Put your finger on ' + v.a + '.' },
+        { text: 'Find ' + fmt(v.a) + ' on the number line.', change: 'start at ' + fmt(v.a), say: 'Put your finger on ' + fmt(v.a) + '.' },
         { text: (add ? 'Hop forward ' : 'Hop back ') + v.b + ' times.', change: v.b + ' hops ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one hop for each.' }];
       var ten = add ? Math.ceil((v.a + 1) / 10) * 10 : Math.floor((v.a - 1) / 10) * 10;
-      if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: v.a + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + ten, say: 'First hop to ' + ten + '. Then ' + Math.abs(ans - ten) + ' more.' });
-      steps.push({ text: 'Read where you land.', change: v.a + ' ' + sym(v.op) + ' ' + v.b + ' = ' + ans, say: 'We land on ' + ans + '.' });
+      if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First hop to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
+      steps.push({ text: 'Read where you land.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = ' + fmt(ans), say: 'We land on ' + fmt(ans) + '.' });
       return {
-        prompt: 'Use the number line.', frame: v.a + ' ' + sym(v.op) + ' ' + v.b + ' = []',
+        prompt: 'Use the number line.', frame: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = []',
         story: story(r, P, ['{name} hops on the number line.', '{name} counts ' + (add ? 'on' : 'back') + ' with hops.']),
-        picture: jumpLine(lo, hi, v.a, v.b, add ? 'right' : 'left'), ans: [String(ans)], steps: steps,
-        mistake: (add ? ans - 1 : ans + 1) + ' = counted the start number as a hop.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
+        picture: jumpLine(lo, hi, v.a, v.b, add ? 'right' : 'left'), ans: [fmt(ans)], steps: steps,
+        mistake: fmt(add ? ans - 1 : ans + 1) + ' = counted the start number as a hop.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
       };
     },
     demo: [
@@ -361,13 +362,13 @@
     },
     demo: [
       { label: 'G2, 136 + 457', params: { grade: 'G2', op: '+' }, values: { a: 136, b: 457, op: '+' }, src: 'Grade 2 · Add two numbers (across a 10) · Exit: "Work out 136 + 457." (exact)' },
-      { label: 'G3, 829 − 145', params: { grade: 'G3', op: '−', tier: 6 }, values: { a: 829, b: 145, op: '−' }, src: 'Grade 3 · Subtract 4-digit numbers, one exchange · I Do: "Work out 829 − 145." (exact)' },
-      { label: 'G4, 34,520 − 679', params: { grade: 'G4', op: '−', tier: 13 }, values: { a: 34520, b: 679, op: '−' }, src: 'Grade 4 · Subtract whole numbers with more than four digits · You Do: 34,520 − 679 (exact)' }]
+      { label: 'G3, 829 − 145', params: { grade: 'G3', op: '−', tier: 3 }, values: { a: 829, b: 145, op: '−' }, src: 'Grade 3 · Subtract 4-digit numbers, one exchange · I Do: "Work out 829 − 145." (exact)' },
+      { label: 'G4, 34,520 − 679', params: { grade: 'G4', op: '−', tier: 10 }, values: { a: 34520, b: 679, op: '−' }, src: 'Grade 4 · Subtract whole numbers with more than four digits · You Do: 34,520 − 679 (exact)' }]
   });
 
   // ------------------------------------------------------------ 6. missing number with a bar model
   var MISS_TIERS = [{ D: 1, kind: 0, simple: 1 }, { D: 2, kind: 0, simple: 1 }, { D: 2, kind: 1, simple: 1 }, { D: 2, kind: 2 },
-    { D: 3, kind: 1, simple: 1 }, { D: 3, kind: 2 }, { D: 4, kind: 1, simple: 1 }, { D: 4, kind: 2 }, { D: 5, kind: 1, simple: 1 }, { D: 5, kind: 2 }];
+    { D: 3, kind: 1, simple: 1 }, { D: 3, kind: 2 }, { D: 4, kind: 1, simple: 1 }, { D: 4, kind: 2 }, { D: 5, kind: 1, simple: 1 }, { D: 5, kind: 2 }, { D: 6, kind: 2 }];
   Regen.register('addsub_missing', {
     label: 'Missing number (bar model)', grades: ['G1', 'G2', 'G3', 'G4'],
     defaults: { G1: 1, G2: 3, G3: 5, G4: 7 },
@@ -466,7 +467,7 @@
   });
 
   // ------------------------------------------------------------ 8. add three or four numbers
-  var THREE_TIERS = [{ n: 3, d: 1, bond: true, simple: 1 }, { n: 3, d: 1, bond: false }, { n: 3, d: 2, tens: true, simple: 1 }, { n: 3, d: 2, tens: false }, { n: 4, d: 2, tens: false }];
+  var THREE_TIERS = [{ n: 3, d: 1, bond: true, simple: 1 }, { n: 3, d: 1, bond: false }, { n: 3, d: 2, tens: true, simple: 1 }, { n: 3, d: 2, tens: false }, { n: 4, d: 2, tens: false }, { n: 3, d: 3, tens: false }];
   Regen.register('addsub_three', {
     label: 'Add three or four numbers', grades: ['G1', 'G2'],
     defaults: { G1: 1, G2: 3 },
@@ -474,14 +475,14 @@
     pick: function (r, t) {
       for (var tries = 0; tries < 800; tries++) {
         var nums = [];
-        for (var i = 0; i < t.n; i++) nums.push(t.d === 1 ? ri(r, 1, 9) : t.tens ? ri(r, 1, 4) * 10 : ri(r, 11, 39));
+        for (var i = 0; i < t.n; i++) nums.push(t.d === 1 ? ri(r, 1, 9) : t.d === 3 ? ri(r, 101, 299) : t.tens ? ri(r, 1, 4) * 10 : ri(r, 11, 39));
         var hasBond = false;
         for (i = 0; i < t.n; i++) for (var j = i + 1; j < t.n; j++) if ((nums[i] + nums[j]) % 10 === 0) hasBond = true;
         if (t.d === 1 && hasBond !== !!t.bond) continue;
         if (t.d === 2 && !t.tens && nums.some(function (x) { return x % 10 === 0; })) continue;
         if (t.d === 2 && !t.tens && !hasBond && r() < 0.5) continue;
         var s = nums.reduce(function (a, b) { return a + b; });
-        if (s > 99 && t.n === 3) continue;
+        if (s > 99 && t.n === 3 && t.d < 3) continue;
         return { nums: nums };
       }
       throw new Error('addsub_three');

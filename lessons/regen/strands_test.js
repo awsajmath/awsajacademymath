@@ -115,6 +115,7 @@ function checkProblem(mod, p, what) {
 
 const t0 = Date.now();
 let problems = 0;
+const noStep = [];
 const strandTypes = Object.keys(R.TYPES).filter((t) => !CPV.has(t));
 for (const type of strandTypes) {
   const strand = owner[type];
@@ -129,13 +130,17 @@ for (const type of strandTypes) {
       const what = type + ' ' + grade + ' ' + JSON.stringify(params);
       let s;
       try { s = R.generate(type, P, 'same', 1); } catch (e) { ok(false, what + ': generates (' + e.message + ')'); continue; }
+      const lvE = R.levelTier(type, P, 'easier'), lvH = R.levelTier(type, P, 'harder');
+      const canE = lvE.index < lvE.same, canH = lvH.index > lvH.same;
+      if (!canE || !canH) noStep.push(what + (canE ? '' : ' (no Easier)') + (canH ? '' : ' (no Harder)'));
       for (let seed = 1; seed <= RUNS; seed++) {
         const e = R.generate(type, P, 'easier', seed), sm = R.generate(type, P, 'same', seed), h = R.generate(type, P, 'harder', seed);
         problems += 3;
         const se = checkProblem(mod, e, what), ss = checkProblem(mod, sm, what), sh = checkProblem(mod, h, what);
         if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(sm), what + ': same code, same problem');
-        ok(lt(se.score, ss.score), what + ': easier is easier than same');
-        ok(lt(ss.score, sh.score), what + ': harder is harder than same');
+        // at the lowest (highest) tier there is no Easier (Harder) step: the player hides that button
+        if (canE) ok(lt(se.score, ss.score), what + ': easier is easier than same');
+        if (canH) ok(lt(ss.score, sh.score), what + ': harder is harder than same');
       }
       const sigs = new Set(); for (let seed = 1; seed <= 20; seed++) sigs.add(R.signature(R.generate(type, P, 'same', seed)));
       ok(sigs.size >= 3, what + ': codes give new problems');
@@ -177,5 +182,6 @@ const byStrand = {};
 strandTypes.forEach((t) => { (byStrand[owner[t]] = byStrand[owner[t]] || []).push(t); });
 console.log('strands: ' + Object.entries(byStrand).map(([k, v]) => k + ' (' + v.length + ' types)').join(', '));
 console.log(`${problems} problems, ${pass} checks passed, ${fail} failed (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
+if (noStep.length) console.log('lesson tiers with no Easier or Harder step (button hidden): ' + noStep.join('; '));
 for (const k in fails) console.log('  ' + fails[k] + ' x ' + k);
 process.exit(fail ? 1 : 0);
