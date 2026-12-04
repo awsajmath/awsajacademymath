@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we say the days of the week in order.", "ask": "What will we learn today?", "look_for": {"right": "I can say the days of the week in order.", "mistake": "Mixes yesterday and tomorrow."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: wake up · 3: 40 · 4: 5", "mistake": "Counts an apple twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 9 · 2: wake up · 3: 40 · 4: 5", "mistake": "Writes 30 after 39, not 40."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "What number comes after 4: 3 or 5?", "look_for": {"right": "A: 5 · B: 6 · C: 7", "mistake": "Circles 3."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What number comes after 4: 3 or 5?", "look_for": {"right": "A: 5 · B: 6 · C: 7", "mistake": "Circles 3: picks the number before 4, not after."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many stars are there?", "look_for": {"right": "A: 5 · B: 6 · C: 7", "mistake": "Counts a star twice."}},
   {"n": 6, "say": "Let's learn 3 words: week, yesterday and tomorrow.", "ask": "What does “week” mean?", "look_for": {"right": "Week means 7 days in order.", "mistake": "Swaps yesterday and tomorrow."}},
   {"n": 7, "say": "Let's find the missing day.", "ask": "Which day is missing?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: it is next to the gap."}},
