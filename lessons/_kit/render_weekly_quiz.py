@@ -396,6 +396,44 @@ CSS_Q = """
 """
 
 
+DIGIT_MM = {'PK': 20, 'K': 20, 'G1': 15, 'G2': 15, 'G3': 12, 'G4': 12, 'G5': 12}     # DESIGN_RULES 1: digit space per grade
+BOX_RE = re.compile(r'<span class="box(?P<cls>[^"]*)" data-an="(?P<an>[^"]*)" style="(?P<st>[^"]*)"></span>')
+
+
+def joined_boxes(html, g, key):
+    """DESIGN_RULES.md 1 (Option 2): every number answer box becomes one joined box, one digit space per digit
+    (grade size, shrinking only to stay on one line), light gray dashed dividers, commas on the dividers; keys show
+    the digits in red. A box whose answer is not a whole number (a sign, a word) stays as it is."""
+    def rep(m):
+        an = H.unescape(m.group('an')).strip()
+        if not re.fullmatch(r'\d{1,3}(,\d{3})+|\d+', an): return m.group(0)
+        hm = re.search(r'height:(.*)$', m.group('st'))
+        h = hm.group(1) if hm else '17mm'
+        ds = an.replace(',', '')
+        commas = {len(an[:i].replace(',', '')) - 1 for i, c in enumerate(an) if c == ','}
+        cells = None
+        # the page plan sized this line for the old box: shrink the digit spaces only as needed to stay on that line
+        wm = re.search(r'width:max\(([\d.]+)mm', m.group('st'))
+        dw = min(DIGIT_MM[g], float(wm.group(1)) / len(ds)) if wm else DIGIT_MM[g]
+        dw = max(dw, 0.7 * DIGIT_MM[g])
+        cells = ''.join(f'<span class="jd{" cm" if i in commas else ""}" style="width:{100 / len(ds):.3f}%;line-height:{h}">{d if key else ""}</span>'
+                        for i, d in enumerate(ds))
+        return (f'<span class="box jbox{m.group("cls")}" data-an="{H.escape(an)}" style="height:{h};width:{len(ds) * dw:.1f}mm">{cells}</span>')
+    return BOX_RE.sub(rep, html)
+
+
+JBOX_CSS = """
+.box.jbox { display: inline-block; white-space: nowrap; vertical-align: middle; border: 2.5px solid #111; border-radius: 1.6mm; background: #fff;
+  box-sizing: border-box; margin: 0 1mm; padding: 0; font-size: 0; }
+.jbox .jd { display: inline-block; box-sizing: border-box; height: 100%; border-left: 2px dashed #888; position: relative; vertical-align: top;
+  font: 700 22pt Andika, sans-serif; color: #c62828; text-align: center; }
+.jbox .jd:first-child { border-left: none; }
+.jbox .jd.cm::after { content: ","; position: absolute; right: -0.16em; bottom: -0.15em; font: 700 20pt Andika, sans-serif; color: #111; }
+.choices .ch { border: none !important; font-size: calc(26pt * var(--fs, 1) * var(--k, 1)) !important; margin: 0 6mm !important; padding: 0.5mm 3mm !important; }
+.choices .ch.kc { border: 3px solid #c62828 !important; border-radius: 50%; }
+"""
+
+
 def week_label(S, wk):
     return f'Week {wk}' if S['kind'] == 'rung' else f'W{wk:02d}'
 
@@ -430,11 +468,11 @@ def build_html(S, tr, wk, its, key=False):
         blk(bar + rs[0], grow=True)
         for r in rs[1:]: blk(r, grow=True)
     pk = g == 'PK'
-    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + RU.CSS3 + CSS_Q
+    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + RU.CSS3 + CSS_Q + JBOX_CSS
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style></head><body class="{body}">'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
-            f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
+            f'<div id="pages"></div><div id="pool">{joined_boxes("".join(blocks), g, key)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
 
 def gap_words(it):
@@ -480,7 +518,55 @@ def notes_html(S, tr, wk, its):
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. First names or class numbers only.</small></h1>'
            f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Score<br>/ {len(its)}</th></tr>{body}</table></div>')
     return (f'<h1>{title}<small>{RU.GNAME[g]} · answers, every accepted form, CCSS, lessons and the read-aloud script</small></h1>'
-            f'{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
+            f'{lead}<table class="kt">{head}{"".join(rows)}</table>{teacher_page(S, tr, wk, its)}{rec}')
+
+
+TP_CSS = ('<style>.tp h4 { font: 700 10pt Lexend, sans-serif; color: #0F7C7A; margin: 2.5mm 0 0.8mm; } .tp p, .tp li { font-size: 9.5pt; margin: 0.4mm 0; } '
+          '.tp ul, .tp ol { margin: 0 0 0 5mm; padding: 0; } .tp .cols { display: flex; gap: 8mm; } .tp .cols > div { flex: 1; } '
+          'table.nx { width: 100%; border-collapse: collapse; font-size: 9pt; margin-top: 1mm; } table.nx th { background: #0F7C7A; color: #fff; '
+          'font: 700 8.5pt Lexend, sans-serif; text-align: left; padding: 1mm 1.5mm; } table.nx td { border-bottom: 0.8px solid #c9d3de; padding: 1mm 1.5mm; vertical-align: top; } '
+          'table.nx tr { break-inside: avoid; }</style>')
+
+
+def teacher_page(S, tr, wk, its):
+    """the teacher wording page (the lessons' guide format: short headed sections, lines to say in quotes)."""
+    g = S['grade']
+    nw = sum(1 for it in its if it['section'] == 'week')
+    young = g in RU.READ_ALOUD
+    launch = ['“Today is our weekly quiz.”', '“It is short. It is not for a grade. It shows me what you know.”',
+              f'“Questions 1 to {nw} are about this week. The last questions are review.”',
+              ('“I read every question. Listen. Look at the picture.”' if young else '“Put up your hand. I can read a question to you.”'),
+              '“You can point, say or write your answer.”', '“Do your best. Ready? Question 1.”']
+    rows, groups = [], {}
+    for it in its: groups.setdefault((it['section'], it['lesson']), []).append(it)
+    for (sec, _lid), grp in groups.items():
+        it = grp[0]
+        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        if sec == 'week':
+            one = f'Reteach {link} in a small group next week (Group view; the instructional assistant can lead it).'
+            most = f'Teach {link} again to the whole class (its I Do and We Do) before new lessons.'
+        else:
+            pre = it['review_of'].get('gap') == 'prior'
+            one = f'A short warm-up on {link} ({"preskill from the rung below" if pre else "taught earlier"}): 1 or 2 of its You Do problems.'
+            most = f'Put {link} in the warm-up every day next week.'
+        qs = ', '.join(str(x['n']) for x in grp)
+        rows.append(f'<tr><td><b>{qs}</b></td><td>{"This week" if sec == "week" else "Review"}</td><td>{one}</td><td>{most}</td></tr>')
+    return (f'<div class="pg tp">{TP_CSS}<h1>Teacher page: how to give this weekly quiz</h1><div class="cols"><div>'
+            f'<h4>Before</h4><ul><li>One paper copy per student, or the Google Form.</li><li>Pencils. No calculator. No timer.</li>'
+            f'<li>Students who use No-writing access get their cards.</li></ul>'
+            f'<h4>Teacher words (launch, 1 minute)</h4><ul>{"".join(f"<li>{x}</li>" for x in launch)}</ul>'
+            f'<h4>Reading aloud</h4><p>{"Read every question aloud" if young else "Read a question aloud when a student asks"}, '
+            f'one at a time, with the script in the key table (the read-aloud column). Point to the picture. '
+            f'Do not read out numbers that are only in the picture. Wait. Then go on.</p>'
+            f'</div><div>'
+            f'<h4>Point, say or write</h4><p>Every answer counts: the student may point to it, say it or write it. '
+            f'Write down what they show. Do not help with the math.</p>'
+            f'<h4>Record scores</h4><ol><li>Mark with the key: 1 point per question.</li><li>Write the score: this week out of {nw}, '
+            f'review out of {len(its) - nw}.</li><li>Enter the answers in the Google Form (Teacher entered paper copy), so the record keeps '
+            f'every week for the graph.</li><li>On paper, use first names or class numbers only.</li></ol>'
+            f'<h4>If stuck during the quiz</h4><p>Read the question again. “Show me with your finger.” Then move on.</p>'
+            f'</div></div><h4>What to do next</h4><table class="nx"><tr><th style="width:14mm">Questions</th><th style="width:18mm"></th>'
+            f'<th>A few students miss it</th><th>Most of the class misses it</th></tr>{"".join(rows)}</table></div>')
 
 
 def build_files(S, tr, wk, its, fc, report):
