@@ -293,3 +293,9 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The fluency progression must have **at least 15 levels** per grade, and each level is a **mix** of facts and skills (interleaved, as decided), not one fact family.
 - Only the fluency row changes; the rest of the page stays. The choice is remembered for that class.
 - The same buttons work in the player too (the warm-up or homework shown on the board), not only before printing.
+
+## Step by step (Tim, 4 Dec)
+- **In the tools:** Show steps highlights one part at a time and says the running result (money: first coin "25", then "+10, 35", ...). All tools work this way.
+- **On the problem itself (slide card and PDF):** picked **C** (mockups `handoff/mockups/step-by-step/`): each Next highlights the next part on the card and a number line under it grows hop by hop, with the spoken/written line ("10 more. 35 and 10 is 45.") and Back / Step N of M / Next. Use the number line where the problem is about counting on, adding or money; other problems highlight their parts with the running result.
+- **Tools follow the problem:** with a tool open, choosing a new problem switches the tool to that problem's first best tool and loads it; a small "next tool" button cycles through that problem's best tools.
+- **Tap a picture to see it big** (lightbox, pen still works); tap the problem card to make the problem big.
