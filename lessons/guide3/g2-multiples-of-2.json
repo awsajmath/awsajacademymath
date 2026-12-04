@@ -16,7 +16,7 @@
    "ask": "What is 60 + what = 100?",
    "look_for": {
     "right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams",
-    "mistake": "Writes 4 for box 3: counts 4 jumps of 10 but writes 4."
+    "mistake": "Writes 4 for box 3: counts 4 tens but writes 4, not 40."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is 38 a multiple of 2?",
    "look_for": {
     "right": "Yes, it ends in 8.",
-    "mistake": "Looking at the tens digit, not the ones digit."
+    "mistake": "Says no: looks at the 3 in the tens, not the 8."
    }
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "16 counters make 8 groups of 2.",
+   "say": "I put the counters in groups of 2 and count the groups.",
    "ask": "How many groups of 2 are in 16?",
    "look_for": {
     "right": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2",
@@ -79,7 +79,7 @@
    "ask": "Is 194 a multiple of 2?",
    "look_for": {
     "right": "The ones digit is 4. Yes, 194 is a multiple of 2",
-    "mistake": "Judging by the 9 in 194."
+    "mistake": "Says no: looks at the 9, not the ones digit 4."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiples of 2 end in 0, 2, 4, 6 or 8.",
+   "say": "Shade every number we land on when we count in 2s.",
    "ask": "What do the shaded numbers end in?",
    "look_for": {
     "right": "2, 4, 6 … 30. They end in 0, 2, 4, 6 or 8",
-    "mistake": "Shading the odd numbers."
+    "mistake": "Shades 1, 3, 5: starts counting in 2s from 1, not 0."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What comes after 6 when counting in 2s?",
    "look_for": {
     "right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even",
-    "mistake": "Missing 8 after 6."
+    "mistake": "1: writes 7 after 6: counts in 1s, not 2s."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is odd + odd a multiple of 2?",
    "look_for": {
     "right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even",
-    "mistake": "Thinking odd + odd is odd."
+    "mistake": "4: says no: thinks odd + odd is odd, without trying 3 + 5."
    }
   },
   {
@@ -187,12 +187,12 @@
    "ask": "What is 2 × 6?",
    "look_for": {
     "right": "2 × 6 = 10 + 2 = 12 · 2 × 15 = 20 + 10 = 30",
-    "mistake": "Adding 1 or 5 instead of 2."
+    "mistake": "Writes 11 for 2 × 6: adds 1 to 10, not one more 2."
    }
   },
   {
    "n": 22,
-   "say": "2 × 9 is 18, and 19 is odd.",
+   "say": "Check each fact, then look at the ones digit of 19.",
    "ask": "Is 2 × 9 = 19 true?",
    "look_for": {
     "right": "True · False (2 × 9 = 18) · 19 is odd, so it is not a multiple of 2",
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "The ones digit is 4, so it is even.",
+   "say": "Look at the ones digit of 354.",
    "ask": "Is 354 a multiple of 2?",
    "look_for": {
     "right": "Yes. The ones digit is 4, so it is even",
-    "mistake": "Judging by the 3 or 5."
+    "mistake": "Says no: looks at the 3 or 5, not the ones digit."
    }
   }
  ]
