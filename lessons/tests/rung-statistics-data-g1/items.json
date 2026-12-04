@@ -157,8 +157,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 gates and 4 marks",
-       "answer_full": "2 gates and 4 marks",
+       "paper_answer": "2 groups of 5 and 4 marks",
+       "answer_full": "2 groups of 5 and 4 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -486,8 +486,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1 gate and 2 marks",
-       "answer_full": "1 gate and 2 marks",
+       "paper_answer": "1 group of 5 and 2 marks",
+       "answer_full": "1 group of 5 and 2 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",

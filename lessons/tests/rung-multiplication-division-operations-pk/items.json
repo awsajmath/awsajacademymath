@@ -305,8 +305,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Show 3 raisins on each biscuit. Count the biscuits.",
-       "form_prompt": "Show 3 raisins on each biscuit. Count the biscuits. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Show 3 raisins on each cookie. Count the cookies.",
+       "form_prompt": "Show 3 raisins on each cookie. Count the cookies. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -314,11 +314,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 biscuits",
-       "answer_full": "3 biscuits (3 groups of 3); 1 biscuit has none",
+       "paper_answer": "3 cookies",
+       "answer_full": "3 cookies (3 groups of 3); 1 cookie has none",
        "points": 1,
-       "help": "Say: \"Show 3 raisins on each biscuit. Count the biscuits.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show 3 raisins on each biscuit. Count the biscuits.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show 3 raisins on each cookie. Count the cookies.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show 3 raisins on each cookie. Count the cookies.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-3.png",
@@ -520,8 +520,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 raisins on each biscuit.",
-       "form_prompt": "Draw 2 raisins on each biscuit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -529,11 +529,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 raisins on each of the 3 biscuits",
-       "answer_full": "2 raisins on each of the 3 biscuits (6 raisins)",
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
        "points": 1,
-       "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-3.png",

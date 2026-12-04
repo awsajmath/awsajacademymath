@@ -342,8 +342,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
-       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "paper_answer": "any shirt named: striped, spotted or flower pattern",
+       "answer_full": "any shirt named: striped, spotted or flower pattern",
        "points": 1,
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -548,8 +548,8 @@
         "K.MD.A.2",
         "K.MD.A.1"
        ],
-       "prompt": "Circle the spotty T-shirt.",
-       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the spotted T-shirt.",
+       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -557,11 +557,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotty T-shirt",
-       "answer_full": "the spotty T-shirt (middle)",
+       "paper_answer": "the spotted T-shirt",
+       "answer_full": "the spotted T-shirt (middle)",
        "points": 1,
-       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-2.png",

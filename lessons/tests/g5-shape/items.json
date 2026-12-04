@@ -788,8 +788,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A 8 cm line with a 80° angle at one end",
-       "answer_full": "A 8 cm line with a 80° angle at one end.",
+       "paper_answer": "An 8 cm line with an 80° angle at one end",
+       "answer_full": "An 8 cm line with an 80° angle at one end.",
        "points": 1,
        "help": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",

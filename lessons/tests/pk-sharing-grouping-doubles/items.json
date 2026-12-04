@@ -310,8 +310,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 raisins on each biscuit.",
-       "form_prompt": "Draw 2 raisins on each biscuit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -319,11 +319,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 raisins on each of the 3 biscuits",
-       "answer_full": "2 raisins on each of the 3 biscuits (6 raisins)",
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
        "points": 1,
-       "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1007,8 +1007,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 raisins on each biscuit.",
-       "form_prompt": "Draw 2 raisins on each biscuit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1016,11 +1016,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 raisins on each of the 3 biscuits",
-       "answer_full": "2 raisins on each of the 3 biscuits (6 raisins)",
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
        "points": 1,
-       "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1456,8 +1456,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw 2 raisins on each biscuit.",
-       "form_prompt": "Draw 2 raisins on each biscuit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1465,11 +1465,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 raisins on each of the 3 biscuits",
-       "answer_full": "2 raisins on each of the 3 biscuits (6 raisins)",
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
        "points": 1,
-       "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
