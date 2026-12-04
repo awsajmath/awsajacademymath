@@ -595,18 +595,24 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
       let gi = 0;
+      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
+      // a card's widest line (mm): its min-content width (the prompt's longest unbreakable run, the widest answer box)
+      const minc = c => { if (c.__mc == null) { const w0 = c.style.width; c.style.width = 'min-content'; c.__mc = c.getBoundingClientRect().width / PX; c.style.width = w0; } return c.__mc; };
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
         // cols: one number for every review block, or a list (one per review block)
         const gf = g.classList.contains('gf'), n = gf ? (fcols || (young ? 3 : 4)) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
-        // a card takes the full row only when its drawings cannot keep their minimum size in one column
-        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && +c.dataset.minw > colMM;
+        // a card takes the full row only when its drawings cannot keep their minimum size in one column, or its widest
+        // line (a 4-digit box, a sum kept on one line) is wider than a column
+        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || minc(c) > colMM + .3);
+        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s)
+        const gfSpan = c => { const s = c.dataset.fact === '2' ? 2 : 1, w = minc(c);
+          return w <= s * colMM + (s - 1) * 2 + .3 ? '' : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)
           const end = i === a.length - 1 || isFull(a[i + 1]);
-          c.style.gridColumn = !gf && !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
+          c.style.gridColumn = gf ? gfSpan(c) : !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
-      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
       const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 2 * PX * Math.max(0, pb.children.length - 1);   // the flex gap
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
       let narrow = false;
