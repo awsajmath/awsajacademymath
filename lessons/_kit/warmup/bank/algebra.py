@@ -379,10 +379,10 @@ def g_formeq(grade, level, rng):
                          (f'The whole is {tot}.', f'{k}{v} = {tot}'), (f'The answer is {right}.', right)],
                   mistakes=f'{v} + {k}: added the number of bags. {tot}{v} = {k}: swapped the numbers.',
                   say=f'How many bags? Each bag is {v}.', stuck='Draw a bar with one box for each bag.')
-    k, c = rng.randint(2, 6), rng.randint(1, 9); x = rng.randint(2, 9); tot = k * x + c
+    k, c = rng.randint(2, 6), rng.randint(2, 9); x = rng.randint(2, 9); tot = k * x + c
     right = f'{k}{v} + {c} = {tot}'
     a_ = choice(rng, right, [f'{k} + {c}{v} = {tot}', f'{v} + {k} + {c} = {tot}'])
-    return mk('formeq', grade, level, f'I think of {v}, multiply by {k}, then add {c}. I get {tot}. Which equation is it?', a_,
+    return mk('formeq', grade, level, f'{v} times {k}, then add {c}, is {tot}. Which equation is it?', a_,
               calc=dict(form='think', k=k, c=c, tot=tot, v=v, opts=a_['options']),
               steps=[(f'Multiply {v} by {k}.', f'{k}{v}'), (f'Then add {c}.', f'{k}{v} + {c}'), (f'It equals {tot}.', f'= {tot}'),
                      (f'The answer is {right}.', right)],
@@ -633,7 +633,7 @@ def g_twoseq(grade, level, rng):
     k1 = rng.randint(2, 4) if sup else rng.randint(2, 9)
     m = rng.randint(2, 3) if sup else rng.randint(2, 4)
     k2 = k1 * m
-    n = 4 if sup else 5
+    n = 4
     A = [k1 * i for i in range(n)]
     B = [k2 * i for i in range(n)]
     if sup or rng.random() < .4:
@@ -644,7 +644,7 @@ def g_twoseq(grade, level, rng):
                   mistakes=f'{B[-2] + k1}: used the top rule. {A[-1]}: copied the top row.',
                   say=f'Look at the bottom row only. Add {k2}.', stuck=f'Count in {k2}s from 0.',
                   ell='Point to the bottom row. Say "add".', tier2='Use a hundred square to count in jumps.')
-    return mk('twoseq', grade, level, f'Each Add {k2} number is how many times the Add {k1} number?', dig(m),
+    return mk('twoseq', grade, level, f'Each Add {k2} number is ? times the Add {k1} number.', dig(m),
               P.two_rows([(f'Add {k1}', [str(x) for x in A]), (f'Add {k2}', [str(x) for x in B])]), calc=dict(form='times', k1=k1, k2=k2, n=n),
               steps=[('Look at one column.', f'{A[1]} and {B[1]}'), (f'{A[1]} × ? = {B[1]}.', f'{A[1]} × {m} = {B[1]}'),
                      ('Check another column.', f'{A[2]} × {m} = {B[2]}'), (f'The answer is {m}.', str(m))],
@@ -732,7 +732,7 @@ def g_ratiofrac(grade, level, rng):
                   mistakes=f'{top}/{b if ask == 0 else a}: used the other part, not the total, as the bottom number.',
                   say='A ratio compares part to part. A fraction compares part to whole.', stuck='Draw the bar: one box for each part.')
     n = a + b
-    return mk('ratiofrac', grade, level, f'{a}/{n} of the fruit are apples. The rest are pears. apples : pears = {a} : ?', dig(b),
+    return mk('ratiofrac', grade, level, f'{a}/{n} are apples, the rest pears. apples : pears = {a} : ?', dig(b),
               calc=dict(form='toratio', a=a, n=n),
               steps=[(f'{n} parts in all. {a} are apples.', f'{a}/{n}'), ('The rest are pears.', f'{n} − {a} = {b}'), (f'apples : pears = {a} : {b}.', str(b))],
               mistakes=f'{n}: wrote the total, not the pears.', say='Find the rest first.', stuck=f'Draw {n} boxes. Color {a}. Count the rest.')
@@ -772,12 +772,13 @@ def g_ratioprob(grade, level, rng):
               say='How many parts in all? What is 1 part worth?', stuck='Draw a bar with one box for each part. Share the total.')
 
 
-FOODS = [('Hummus', 'chickpeas', 'g'), ('Rice', 'rice', 'g'), ('Pancakes', 'flour', 'g'), ('Date cookies', 'dates', 'g'), ('Soup', 'water', 'mL')]
+FOODS = [('Hummus', 'chickpeas', 'g', 'uses'), ('Rice', 'rice', 'g', 'uses'), ('Pancakes', 'flour', 'g', 'use'),
+         ('Date cookies', 'dates', 'g', 'use'), ('Soup', 'water', 'mL', 'uses')]
 
 
 def g_recipe(grade, level, rng):
     sup = level == 'Support'
-    dish, what, u = rng.choice(FOODS)
+    dish, what, u, verb = rng.choice(FOODS)
     if sup:
         p0 = rng.choice([1, 2]); k = rng.randint(2, 3); amt = rng.choice([50, 100, 100, 200])
         p1 = p0 * k
@@ -810,7 +811,7 @@ def g_recipe(grade, level, rng):
                   mistakes=f'{k}: found how many times, not how many cookies.', say='How many times does the recipe fit?',
                   stuck=f'Count in {amt}s up to {have}.')
     st.append((f'The answer is {ans} {u}.', f'{ans} {u}'))
-    return mk('recipe', grade, level, f'{dish} for {p0} uses {amt} {u} of {what}. Find the {what} for {p1} people.', dig(ans, unit=u),
+    return mk('recipe', grade, level, f'{dish} for {p0} people {verb} {amt} {u} of {what}. Find the {what} for {p1} people.', dig(ans, unit=u),
               calc=dict(form='scale', p0=p0, amt=amt, p1=p1), steps=st,
               mistakes=f'{amt + p1 - p0}: added the extra people, not multiplied.', say='Multiply or divide every amount by the same number.',
               stuck='Find the amount for 1 person first.' if t == 'mixed' else 'Make a ratio table with arrows on both sides.')
@@ -954,8 +955,8 @@ def r_patterns(grade, level, rng):
     pick = rng.sample(PAT_SHAPES, len(letters) + 1)
     m = dict(zip(letters, pick))
     L = len(u)
-    reps = 3 if L == 2 else 2
-    n_shown = min(7, L * reps + (rng.randint(0, L - 1) if not sup else 0))
+    reps = 2
+    n_shown = min(6, L * reps + (rng.randint(0, L - 1) if not sup else 0))
     shown = (u * 4)[:n_shown]
     nxt = u[len(shown) % L]
     seq = [m[c] for c in shown]
@@ -965,10 +966,10 @@ def r_patterns(grade, level, rng):
     rng.shuffle(cands)
     opts = [P.pattern_row(seq, r=24, cand=cd) for cd in cands]
     name = lambda c: PAT_NAME[m[c][0]]
-    return mk('patterns', grade, level, 'Circle the row with the right shape in the box.',
+    return mk('patterns', grade, level, 'Circle the row that is right.',
               {'type': 'circle', 'options': opts, 'right': cands.index(right), 'stack': True},
               calc=dict(unit=u, shown=len(shown)),
-              read='Say the pattern. Which shape comes next? Circle that row.',
+              read='Say the pattern. Which shape comes next in the box? Circle the row that is right.',
               steps=[('Say the pattern out loud.', ', '.join(name(c) for c in u) + ' …'),
                      (f'The part that repeats is {", ".join(name(c) for c in u)}.', u),
                      ('What came last? What comes after it?', name(shown[-1]) + ' → ?'),

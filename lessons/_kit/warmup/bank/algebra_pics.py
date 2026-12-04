@@ -81,7 +81,7 @@ def jump_track(cells, jump='', cw=None, ch=56, qmark=True):
     return wrap(W, top + ch + 6, b)
 
 
-def two_rows(rows, cw=54, ch=50, lw=92):
+def two_rows(rows, cw=50, ch=48, lw=86):
     """Two sequences as a table: rows = [(label, [cells])]; '?' is the box to find."""
     n = max(len(c) for _, c in rows)
     W = lw + n * cw + 8
@@ -103,15 +103,14 @@ def pattern_row(seq, r=26, cand=None):
     """Shapes in a row ((kind, color) each) and a dashed box for the next one, about 420 wide at most: '?' in the
     box, or the candidate shape `cand` (a choice row for "circle the row with the right shape in the box")."""
     n = len(seq) + 1
-    step = min(2 * r + 16, 420 / n)
-    r = min(r, (step - 14) / 2)
+    step = 2 * r + 12
     W = n * step + 8
-    H = 2 * r + 24
+    H = 2 * r + 20
     b = ''
     for i, (k, c) in enumerate(seq):
         b += tok(k, 4 + step / 2 + i * step, H / 2, r, c, tag=f'{k}-{c}')
     x = 4 + len(seq) * step + 2
-    b += f'<rect x="{x:.1f}" y="{H / 2 - r - 7:.1f}" width="{step - 4:.1f}" height="{2 * r + 14:.1f}" rx="8" fill="#fff" stroke="{BLUE_T}" stroke-width="2.5" stroke-dasharray="7 5"/>'
+    b += f'<rect x="{x:.1f}" y="{H / 2 - r - 6:.1f}" width="{step - 4:.1f}" height="{2 * r + 12:.1f}" rx="8" fill="#fff" stroke="{BLUE_T}" stroke-width="2.5" stroke-dasharray="7 5"/>'
     if cand:
         b += tok(cand[0], x + (step - 4) / 2, H / 2, r, cand[1], tag=f'cand-{cand[0]}')
     else:
@@ -285,7 +284,7 @@ def squares_with_circles(s_n, per, s=54):
 
 
 # ---------------------------------------------------------------- bar models
-def bar(parts, whole, unit, h=54, fs=24):
+def bar(parts, whole, unit, h=56, fs=30):
     """A bar model: whole on top (label), parts below sized by value. parts: [(value, label, fill)]."""
     tot = sum(p[0] for p in parts)
     ws = [max(p[0] * 300 / tot, 44) for p in parts]          # about to scale; a small part keeps room for its label
@@ -384,8 +383,8 @@ def ratio_table(heads, rows, arrow=None, cw=None, ch=48):
 
 
 def notebooks(n, price, w=56):
-    """n notebooks, each with a price tag 'QR p'."""
-    gap = 8
+    """n notebooks, each with a price tag 'QR p', a clear gap between them."""
+    gap = 18
     out = ''
     for i in range(n):
         x = 8 + i * (w + gap)
