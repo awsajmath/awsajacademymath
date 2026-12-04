@@ -7,7 +7,7 @@
    "ask": "What is 3 × 4?",
    "look_for": {
     "right": "12",
-    "mistake": "Doubling only once."
+    "mistake": "Says 6: doubles 3 only once."
    }
   },
   {
@@ -49,15 +49,15 @@
   {
    "n": 6,
    "say": "To multiply by 4, double, then double again.",
-   "ask": "What is double double 3?",
+   "ask": "How many in 3 groups of 4?",
    "look_for": {
-    "right": "12",
-    "mistake": "Doubling only once."
+    "right": "3 × 4 = 12",
+    "mistake": "Says 7: adds 3 and 4 instead of counting the groups."
    }
   },
   {
    "n": 7,
-   "say": "8 groups of 4.",
+   "say": "I count 8 groups of 4 counters.",
    "ask": "What is 8 × 4?",
    "look_for": {
     "right": "8 groups of 4. 8 × 4 = 32",
@@ -88,16 +88,16 @@
    "ask": "What two facts match the array?",
    "look_for": {
     "right": "4 × 10 = 40, 10 × 4 = 40",
-    "mistake": "Writing 4 × 4 or 10 × 10."
+    "mistake": "Writes 4 × 4 = 16: uses the rows twice."
    }
   },
   {
    "n": 11,
-   "say": "9 cards at 4 dirhams each.",
+   "say": "Each card is 4 dirhams, and Dora sells 9 cards.",
    "ask": "How much money does Dora get?",
    "look_for": {
     "right": "9 × 4 = 36. 36 dirhams",
-    "mistake": "Adding 9 + 4 = 13."
+    "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 5 × 4?",
    "look_for": {
     "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
-    "mistake": "Mixing up the boxes and the total."
+    "mistake": "Writes 9 for 5 × 4: adds 5 and 4."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is Ron right about doubling twice?",
    "look_for": {
     "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
-    "mistake": "Saying yes without trying it."
+    "mistake": "Says No: doubles 5 only once and gets 10, not 20."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "9 cards at 4 dirhams each.",
+   "say": "Each card is 4 dirhams, and Dora sells 9 cards.",
    "ask": "How much money does Dora get?",
    "look_for": {
     "right": "9 × 4 = 36. 36 dirhams",
-    "mistake": "Adding 9 + 4 = 13."
+    "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 11 × 4?",
    "look_for": {
     "right": "22, 44. 11 × 4 = 44",
-    "mistake": "Stopping at 22."
+    "mistake": "Writes 22: doubles 11 only once."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 6 × 4?",
    "look_for": {
     "right": "6 → 12 → 24. 6 × 4 = 24",
-    "mistake": "Writing 12 for 6 × 4."
+    "mistake": "Writes 12: doubles 6 only once."
    }
   }
  ]
