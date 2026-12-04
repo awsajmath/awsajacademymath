@@ -2,8 +2,8 @@
 // one question per slide.  python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/paper_player_test.js PORT
 //  - a unit assessment (?pdf= the paper): opens in A+ and classic, a title slide then one slide per question, every cut-out loads,
 //    Contents lists "Question n", → moves through every question
-//  - student view: no answer anywhere in the page or in window.LESSON (not just hidden), no Answer button, no speaker icon
-//    (no quality voice in the test browser)
+//  - student view: no answer anywhere in the page or in window.LESSON (not just hidden), no Answer button, no read-aloud
+//    play button (Tim, 4 Dec); cut-outs load from RAW_BASE (raw.githubusercontent.com), the site's copy if that fails
 //  - key view (?pdf= the key): Show answer reveals one step per click, the last step holds the answer, then Hide
 //  - the strand (Form A) and rung shapes and the generic format (the warm-up sample) open too
 //  - the assessment strip on a strand page has Slides and Key slides links that open
@@ -60,12 +60,13 @@ const shown = p => p.evaluate(() => document.body.innerText);
       seen.push(await p.evaluate(() => { const s = document.querySelector('#stage section.on'), im = s && s.querySelector('img');
         return { q: s && s.dataset.q, img: im ? im.complete && im.naturalWidth > 0 : !!s.querySelector('.pp-card .pp-fig svg, .pp-card .pp-aline'),
           ans: (() => { const a = document.getElementById('ansBtn'), h = document.getElementById('apHdrAns'); return (a && a.style.display !== 'none') || (h && !h.hidden); })(),
-          say: [...document.querySelectorAll('.pp-say')].some(x => !x.hidden) }; }));
+          say: document.querySelectorAll('.pp-say, [aria-label*="aloud" i]').length, raw: !im || !/\/paper\//.test(im.getAttribute('src')) || /^https:\/\/raw\.githubusercontent\.com\/timjmills\/awsajacademymath\/main\/lessons\/tests\//.test(im.dataset.raw || '') }; }));
     }
     ok(seen.map(s => s.q).join() === ITEMS.map((_, i) => 'q-' + (i + 1)).join(), `${L}: → goes through every question ${JSON.stringify(seen.map(s => s.q))}`);
     ok(seen.every(s => s.img), `${L}: every question shows its drawing or cut-out`);
     ok(seen.every(s => !s.ans), `${L}: no Answer button on any question`);
-    ok(seen.every(s => !s.say), `${L}: no speaker icon without a quality voice`);
+    ok(seen.every(s => !s.say), `${L}: no read-aloud play button at all (Tim, 4 Dec)`);
+    ok(seen.every(s => s.raw), `${L}: cut-outs load from RAW_BASE (GitHub)`);
     ok(!/\btests?\b/i.test(await shown(p)), `${L}: no "test" in the shown text`);
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
     await p.context().close();

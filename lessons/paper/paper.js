@@ -8,8 +8,9 @@
      lessons/paper/?src=<file.json>&form=standard/pre[&view=key]
    Student view: no answer is ever written into the page or window.LESSON (only fields the format marks for all are
    copied). Key view: the Answer button shows the answer one step at a time (Show answer), then hides it.
-   Read-aloud: a play button only with a recorded reading (item.audio) or a natural (neural) browser voice; otherwise
-   no speaker icon (DESIGN_RULES 6). Nothing is stored or sent, apart from what the lesson player itself keeps. */
+   Read-aloud: no play button (Tim, 4 Dec, "Paper player answers" 2); the read-aloud line is teacher wording only.
+   Cut-outs (the paper folder of each assessment) are left out of the live site (lessons/_kit/publish.py), so they load from
+   RAW_BASE on GitHub. Nothing is stored or sent, apart from what the lesson player itself keeps. */
 (function () {
   'use strict';
   const HERE = (document.currentScript && document.currentScript.src) || location.href;
@@ -19,6 +20,9 @@
   const Q = new URLSearchParams(location.search);
   const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const site = p => (!p ? '' : /^https?:/.test(p) ? p : ROOT + String(p).replace(/^\/+/, ''));
+  // the same address as RAW_BASE in lessons/_kit/publish.py: the Form cut-outs are not on the live site
+  const RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/';
+  const cutSrc = p => /^\/?lessons\/tests\/[^/]+\/paper\//.test(p || '') ? RAW_BASE + String(p).replace(/^\/+/, '') : site(p);
   const rel = p => String(p || '').replace(/^\/+/, '').replace(/^lessons\/tests\//, '');
   // shown text: "assessment", never "test" (Tim, 30 Nov); the data's form names say "Pre-test"
   const words = t => String(t || '').replace(/\bPre-tests?\b/g, 'Pre-assessment').replace(/\bPost-tests?\b/g, 'Post-assessment')
@@ -111,7 +115,7 @@
     const ra = it.read_aloud || it.help || '';
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: it.svg || '', kind: it.kind || '',
       choices: Array.isArray(it.choices) ? it.choices.slice() : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
-      read_aloud: ra, audio: it.audio || '', ccss: it.ccss || [], source_lesson: it.source_lesson || null,
+      read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '' };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
@@ -207,8 +211,6 @@
       `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
       `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
   }
-  // the student line of a read-aloud ("Say: \"...\" Point to the picture." -> the quoted words)
-  const sayLine = o => { const m = String(o.read_aloud).match(/"([^"]+)"/); return m ? m[1] : o.prompt; };
 
   /* ---------------------------------------------------------------- 4. teacher wording (the lesson guide's format) */
   const KIND = {
@@ -292,10 +294,11 @@
       const pc = cells && cells[i];
       if (pc) { if (pc.num) o.n = pc.num; if (pc.parts.length) o.parts = pc.parts; }
       const k = 'q-' + (i + 1), lab = label(o), c = o.col || col;
-      const vis = o.parts || !o.image ? card(o) : o.image ? `<div class="pp-pic vis"><img src="${esc(site(o.image))}" alt="${esc('Question ' + o.n + ': ' + o.prompt)}"></div>` : card(o);
-      const say = `<button type="button" class="pp-say" hidden title="Read the question aloud" aria-label="Read the question aloud" data-say="${esc(sayLine(o))}"${o.audio ? ` data-audio="${esc(site(o.audio))}"` : ''}></button>`;
+      // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
+      const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
+      const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
       stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
-        say + `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
+        `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
       notes.push(esc(o.read_aloud || o.prompt));
@@ -353,34 +356,12 @@
     window.AwsajPaper.step = (k, S) => go(S || document.querySelector('#stage section.on'), k);
   }
 
-  /* ---------------------------------------------------------------- 8. read-aloud: a quality voice, or no speaker icon */
-  let voice = null;
-  const GOOD = /\b(natural|neural|premium|enhanced)\b/i;
-  function findVoice() {
-    const S = window.speechSynthesis; if (!S || !S.getVoices) return null;
-    return S.getVoices().find(v => /^en(-|_|$)/i.test(v.lang) && GOOD.test(v.name)) || null;
-  }
-  function readAloud() {
-    const show = () => document.querySelectorAll('.pp-say').forEach(b => { b.hidden = !(b.dataset.audio || voice); });
-    voice = findVoice(); show();
-    if (window.speechSynthesis && 'onvoiceschanged' in window.speechSynthesis) window.speechSynthesis.addEventListener('voiceschanged', () => { voice = findVoice(); show(); });
-    document.addEventListener('click', e => {
-      const b = e.target.closest && e.target.closest('.pp-say'); if (!b) return;
-      e.stopPropagation();
-      if (b.dataset.audio) { new Audio(b.dataset.audio).play().catch(() => { }); return; }
-      if (!voice) return;
-      const S = window.speechSynthesis; S.cancel();
-      const u = new SpeechSynthesisUtterance(b.dataset.say || ''); u.voice = voice; u.lang = voice.lang; u.rate = 0.85; S.speak(u);
-    }, true);
-  }
-
   /* ---------------------------------------------------------------- go */
   // second run, at the end of the written page: the player is loaded
   if (document.currentScript && document.currentScript.dataset.after) {
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
-    readAloud();
     return;
   }
   (async function main() {
