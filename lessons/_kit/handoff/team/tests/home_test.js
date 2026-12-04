@@ -356,11 +356,12 @@ async function groupLine(b) {
   const G = Object.assign({}, CLASS, { iv: { strand: '' }, teach: 'group', ivg: { 'counting-place-value': { lv: 'G2', pre: false } } });
   const read = p => p.evaluate(() => { const g = document.querySelector('#maGroup'); if (!g) return null;
     return { text: g.querySelector('.hm-gline').innerText, lag: +g.dataset.lag, unit: g.dataset.groupUnit, dots: [...g.querySelectorAll('[data-dot]')].map(d => d.dataset.dot + (d.classList.contains('d') ? 'd' : '') + (d.classList.contains('c') ? 'c' : '')), open: !!g.querySelector('[data-group-catchup]') }; });
-  // on track: Tuesday 8 December
-  let { ctx, p } = await withClass(b, G, '2026-12-08T08:00:00');
+  // on track: Sunday 6 December, day 4 of the Place Value unit (ops-algebra-strand, 4 Dec: G3 Place Value moved up a week;
+  // it was Tuesday 8 December; the days between are review lessons, which belong to no unit, so the group line skips them)
+  let { ctx, p } = await withClass(b, G, '2026-12-06T08:00:00');
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   let R = await read(p);
-  ok(R && /Grade 2 Intervention: day 4 of 6\. Assessment Tue 15 Dec\. Back with the class Wed 16 Dec\./.test(R.text), 'the one line: ' + (R && R.text));
+  ok(R && /Grade 2 Intervention: day 4 of 6\. Assessment Tue 8 Dec\. Back with the class Wed 9 Dec\./.test(R.text), 'the one line: ' + (R && R.text));
   ok(R.unit === 'G3.NBT.1' && R.dots.length === 6 && R.dots[5] === 'a' && R.dots.filter(d => /c/.test(d)).length === 1 && /c/.test(R.dots[3]), '6 day dots, today ringed, the assessment day last ' + R.dots.join(' '));
   ok(!/\brung\b|\btest\b|—/i.test(R.text), 'line wording');
   ok(await p.evaluate(() => { const g = document.querySelector('#maGroup').getBoundingClientRect(), t = document.querySelector('#maToday [data-today=grade]').getBoundingClientRect(); return g.bottom <= t.top && g.height < 130; }), 'a slim line above the Today card');
@@ -389,7 +390,7 @@ async function groupLine(b) {
   // My class: I teach; per strand start level and prerequisite lessons
   await p.click('#maToday [data-act=setup]'); await p.waitForSelector('#maSetup [data-teach=group]');
   const M = await p.evaluate(() => ({ rows: document.querySelectorAll('#maSetup [data-ivg]').length, opts: [...document.querySelectorAll('#maSetup [data-ivg-lv="addition-subtraction"] option')].map(o => o.textContent), pre: !!document.querySelector('#maSetup [data-ivg-pre="counting-place-value"]') }));
-  ok(M.rows === 7 && M.opts.join('|') === 'Grade level|PK4 Intervention|Kindergarten Intervention|Grade 1 Intervention|Grade 2 Intervention' && M.pre, 'My class: 7 strands, start levels below the class grade, the prerequisite switch ' + M.opts.join(', '));
+  ok(M.rows === 8 && M.opts.join('|') === 'Grade level|PK4 Intervention|Kindergarten Intervention|Grade 1 Intervention|Grade 2 Intervention' && M.pre, 'My class: 8 strands, start levels below the class grade, the prerequisite switch ' + M.opts.join(', '));
   if (SHOT) { await p.evaluate(() => document.querySelector('#maSetup [data-ivg]').scrollIntoView({ block: 'center' })); await p.screenshot({ path: SHOT + '/7-my-class-group.png' }); }
   await p.click('#maSetup [data-teach=grade]'); await p.click('#maSetup [data-close]'); await p.waitForTimeout(300);
   ok(!(await p.$('#maGroup')), 'Grade level only: no group line');
@@ -398,7 +399,7 @@ async function groupLine(b) {
   ({ ctx, p } = await withClass(b, G, '2026-12-08T08:00:00'));
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   R = await read(p);
-  ok(/day 6 of 6/.test(R.text) && /c/.test(R.dots[5]) && /^a/.test(R.dots[5]), 'Tue 15 Dec: day 6, the assessment day ' + R.text);
+  ok(/day 6 of 6/.test(R.text) && /c/.test(R.dots[5]) && /^a/.test(R.dots[5]), 'Tue 8 Dec: day 6, the assessment day ' + R.text);
   if (SHOT) await p.screenshot({ path: SHOT + '/7-group-assessment-day.png' });
   await noErr(p, 'group day 6'); await ctx.close();
 }
