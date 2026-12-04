@@ -52,3 +52,14 @@ Each generated problem or page has a short **version code** (a seed, for example
 2. **A working pilot on 3 CPV lessons** for Tim to click through.
 3. **The whole CPV strand.**
 4. **The other strands.**
+
+## Tim's pick (4 Dec): Placement A, the tiny corner button
+Mockups: branch `regenerate-mockups`, `handoff/regenerate-mockups/`. Build the pilot with Placement A.
+
+Defaults for the mockup helper's open questions (first session's call; Tim can change them):
+- **"New context" on a bare-number problem:** add one short story line ("Omar makes 427 with blocks.") and keep the same question.
+- **After a change:** Back, Forward, Original and the version code show in the problem's title bar, and also in the corner menu.
+- **Practice page output:** two buttons, Show on board and Print PDF + key.
+- **The assessment corner menu:** Make retake version, Practice page, Original.
+- **Problem types that can't generate safely yet:** no corner button on the problem; grayed out with "not ready yet" in the lesson Practice dialog.
+- Keep the mockup `src/` scripts on the branch.
