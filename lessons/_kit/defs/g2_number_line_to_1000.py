@@ -6,6 +6,8 @@ problem, labelled start and end, write-in boxes under marks or in arrow boxes ab
 import svg
 from lessons import BOX, SBOX, _gd
 from defs._yb07 import (w4, fr, big, choices, vis, NLT, warm_guide, guide_url, TF, nl)
+from defs._yb03 import flats as _flats
+from lessons import yes_no
 
 H = dict(W=420, fs=26, abw=66)          # half-width lines: bigger text
 EACH = fr(f'Each interval is {BOX}')
@@ -41,7 +43,8 @@ L = dict(
         stem="The start is ___. The end is ___. There are ___ intervals. Each interval is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="1. Write the missing numbers. 2. Complete.", svg=nl(0, 1000, 10, labels=[0, 100, 200, 1000], boxes=[400, 700], W=760, fs=22),
+        dict(wide=True, prompt="1. Write the missing numbers. 2. Complete.",   # picture option (decision 8): a hundred flat under each interval
+             svg=svg.stack(nl(0, 1000, 10, labels=[0, 100, 200, 1000], boxes=[400, 700], W=760, fs=22), _flats(10, s=5, per_row=10, gap=21), gap=6).replace("<svg ", '<svg data-write="1" ', 1),
              work=EACH, a="400 and 700 · each interval is 100",
              notes="DO: Touch each gap and count: 10 intervals. SAY: “The start is 0. The end is 1,000. 10 intervals. Each interval is 100.” Count in 100s along the line to fill the boxes."),
         dict(wide=True, prompt="Write the number halfway.", svg=nl(600, 700, 2, labels="ends", red=[650], boxes=[650], W=520, fs=26), work="", a="650",
@@ -67,8 +70,8 @@ L = dict(
         dict(stars=2, wide=True, prompt="Write the missing numbers.", svg=nl(100, 200, 10, labels=[100, 200], arrows=[(130, None), (180, None)], W=760, fs=22), work="", a="130 and 180"),
         dict(stars=2, wide=True, prompt="Draw an arrow to 480.", svg=nl(400, 500, 10, labels="ends", draw=True, room=40, W=760, fs=22), work="", a="An arrow at the 8th mark"),
         dict(stars=2, prompt="1. Complete. 2. Write the number.", svg=nl(0, 200, 10, labels="ends", arrows=[(60, None)], **H), work=EACH, a="20 · 60"),
-        dict(stars=3, wide=True, prompt="Tiny says this number line counts in 100s. Circle True or False.", svg=nl(0, 1000, 20, labels=[0, 1000], W=760, fs=22),
-             work=TF + EACH, a="False · each interval is 50"),
+        dict(stars=3, wide=True, prompt="Tiny says: “This number line counts in 100s.” Is Tiny right? Circle Yes or No.", svg=nl(0, 1000, 20, labels=[0, 1000], W=760, fs=22),
+             work=yes_no() + EACH, a="No · each interval is 50"),
         dict(stars=3, wide=True, prompt="A is 450. B is 100 less. Write B.", svg=nl(0, 1000, 20, labels=[0, 500, 1000], arrows=[(450, "A"), (350, "B")], W=760, fs=22, abw=48),
              work=fr(f'B = {BOX}'), a="350"),
     ],
@@ -88,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Estimating positions (next step): here every value is exact.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, doubling, arrays, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a 0 to 100 line in 10s.</li><li>Count in 100s.</li><li>Count in 50s.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot count on in 100s from 200 or fill a 0 to 100 line in 10s, run the TA pre-teach (0 to 50 in 5 intervals) first.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot count on in 100s from 200 or fill a 0 to 100 line in 10s, run the instructional assistant pre-teach (0 to 50 in 5 intervals) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers at points on a line</li><li><b>interval</b> = the gap between two marks</li><li><b>halfway</b> = in the middle</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“How many intervals? What is each interval worth?”</li><li>“What number is halfway? How do you know?”</li></ul>
 <h4>Routine</h4><p>Read the ends, count the gaps, find the interval, label the marks, then read or place.</p>""",
@@ -107,7 +110,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 5s 4 times; d
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read a number line to 100.", steps=["Each interval is 10.", "Count in 10s to the arrow.", "Write 70."], tools=[NLT(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}], answer=70)],
         point="Read a line in 10s.", say="“Count the jumps in 10s.”", ell="Frame: “The arrow points to ___.”", tier2="Touch each mark and count in 10s.",
-        watch="Writing 7. Response: “Each mark is 10 more.”", stuck="Gate: run the TA pre-teach (0 to 50 in 5 intervals)."),
+        watch="Writing 7. Response: “Each mark is 10 more.”", stuck="Gate: run the instructional assistant pre-teach (0 to 50 in 5 intervals)."),
     _gd(intro="In this problem we count in 100s.", steps=["200, 300 ...", "Add 100: 400."], tools=[NLT(0, 1000, 100, labels="all")],
         point="Count in 100s.", say="“What comes after 300?”", ell="Choral count in 100s.", tier2="Use flats: add one each time.", watch="Writing 301. Response: “Count in 100s, not 1s.”"),
     _gd(intro="In this problem we count in 50s.", steps=["50, 100 ...", "Add 50: 150."], tools=[NLT(0, 300, 50, labels="all")],
@@ -158,9 +161,9 @@ for p, g in zip(L["youdo"], [
         point="★★ Place a number.", tell="“Touch each mark. Count in 10s.”", ell="Count aloud.", tier2="Label marks in pencil first.", watch="Arrow at 470 or 490. Response: “Count again from 400.”"),
     _gd(intro="In this problem the line is 0 to 200.", steps=["10 intervals.", "Each interval is 20.", "Count in 20s: 20, 40, 60."], tools=[NLT(0, 200, 20, labels="ends", marks=[{"at": 60, "show": "?"}], answer=60)],
         point="★★ Lines in 20s.", tell="“200 shared into 10 intervals.”", ell="Frame: “Each interval is ___.”", tier2="Count 2 tens for each jump.", watch="Writing 30 (counted in 10s). Response: “The end is 200, not 100.”"),
-    _gd(intro="In this problem Tiny says the line counts in 100s.", steps=["Count the intervals: 20.", "1,000 in 20 intervals: 50 each.", "Circle False. Write 50."], tools=[NLT(0, 1000, 50, labels=[0, 1000])],
+    _gd(intro="In this problem Tiny says the line counts in 100s.", steps=["Count the intervals: 20.", "1,000 in 20 intervals: 50 each.", "Circle No. Write 50."], tools=[NLT(0, 1000, 50, labels=[0, 1000])],
         point="★★★ Check the interval.", tell="“Count the gaps first.”", ell="Frame: “Tiny is wrong. Each interval is 50.”", tier2="Count in 50s along the line.",
-        watch="Circling True. Response: “Count in 100s along the marks. Do you reach 1,000 at the end?”", reveals="Finds the interval from the ends. Skip if overloaded."),
+        watch="Circling Yes. Response: “Count in 100s along the marks. Do you reach 1,000 at the end?”", reveals="Finds the interval from the ends. Skip if overloaded."),
     _gd(intro="In this problem A is 450 and B is 100 less.", steps=["Each interval is 50.", "100 less is 2 intervals back.", "Write 350."], tools=[NLT(0, 1000, 50, labels=[0, 500, 1000], marks=[{"at": 350, "show": "?"}], answer=350)],
         point="★★★ Move 100 on a line in 50s.", tell="“100 is 2 intervals here.”", ell="Frame: “100 less than 450 is ___.”", tier2="Count back in 50s: 400, 350.",
         watch="Writing 440 or 400. Response: “100 less: count back 2 jumps of 50.”", reveals="Reasons with intervals. Skip if overloaded."),
@@ -360,7 +363,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [129, 130, 131], 'answer': 130, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [179, 180, 181], 'answer': 180, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 130 and 180', tool={'k': 'numberline', 'from': 100, 'to': 200, 'step': 10, 'labels': [100, 200], 'marks': [{'at': 130, 'show': '?'}, {'at': 180, 'show': '?'}]}),
         dict(mode='build', prompt='Use the number line to show an arrow to 480.', correct_when='Builds it: An arrow at the 8th mark', tool={'k': 'numberline', 'from': 400, 'to': 500, 'step': 10, 'labels': 'ends'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '20 and ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 20 · 60', tool={'k': 'numberline', 'from': 0, 'to': 200, 'step': 20, 'labels': 'ends', 'marks': [{'at': 60, 'show': '?'}], 'answer': 60}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False · each interval is 50', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 1000]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · each interval is 50', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 1000]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[340, 350, 360], answer=350, correct_when='Shows 350 (number cards, arrow cards or base ten): 350', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 500, 1000], 'marks': [{'at': 350, 'show': '?'}], 'answer': 350}),
     ],
     "exit": [
@@ -368,3 +371,49 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[200, 300, 400], answer=300, correct_when='Shows 300 (number cards, arrow cards or base ten): 300', tool={'k': 'numberline', 'from': 200, 'to': 400, 'step': 100, 'labels': 'ends', 'marks': [{'at': 300, 'show': '?'}], 'answer': 300}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+
+
+def _missing(vals, wedo=False, at=0):
+    v = ", ".join(str(x) for x in vals)
+    prob = dict(wide=True, prompt="Write the missing numbers.", svg=nl(0, 1000, 10, labels=[0, 1000] if not wedo else [0, 100, 1000], boxes=vals, W=760, fs=22),
+                work=fr("10 intervals. 1,000 ÷ 10 = 100. Each interval is 100.") if wedo else "", a=v)
+    if wedo: prob["notes"] = "Partly worked: the interval value is found. Students count in 100s and fill the boxes."
+    else: prob["stars"] = 1
+    note = dict(intro="In this problem we finish the last step." if wedo else "In this problem we write the missing numbers.",
+                point=f"10 intervals share 1,000: each interval is 100. Count in 100s to fill the boxes: {v}.",
+                steps=["Count the intervals: 10.", "Each interval is 100.", f"Count in 100s and write {v}."],
+                ell="Frame: “Each interval is ___.”", tier2="Touch each mark and count in 100s.", watch="Writing 3 and 6 (counting marks in 1s). Response: “Each interval is 100.”",
+                stuck="Reteach the prerequisite: count in 100s to 1,000 with flats, then on the line.",
+                tools=[NL(0, 1000, 100, labels=[0, 1000], marks=[{"at": x, "show": "?"} for x in vals])])
+    if wedo: note["say"] = "“The first step is done: each interval is 100. Count in 100s with me. Write the numbers.”"
+    else: note["tell"] = "“Count the intervals first. Then count in 100s.”"
+    add_problem(L, "wedo" if wedo else "youdo", prob, note, _miss(0, 1000, 100, vals),
+                best=[NL(0, 1000, 100, labels=[0, 1000], marks=[{"at": x, "show": "?"} for x in vals])],
+                tools=({"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}, NL(0, 1000, 100, labels=[0, 1000], marks=[{"at": x, "show": "?"} for x in vals])),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the first missing number with your number cards.', choices=[vals[0] // 100, vals[0], vals[0] + 100], answer=vals[0],
+                              correct_when=f'Shows {vals[0]}: {v}', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100, 'labels': [0, 1000]}),
+                at=at)
+
+
+_missing([300, 600], wedo=True, at=0)   # decision 7: a partly worked We Do 1 (the I Do 1 type)
+# decision 7: 3 ★ "Write the missing numbers." in a row; halfway and "Complete." follow as ★★
+move(L, "youdo", 3, 1)
+_missing([300, 700], at=2)
+for _i in (3, 4): set_stars(L["youdo"][_i], 2)
+_I = "Reteach the prerequisite: count the intervals (the gaps, not the marks), then share the whole."
+_C = "Reteach the prerequisite: count in 100s, 50s and 10s on a counting stick."
+_HW = "Reteach the prerequisite: halfway. Fold a paper strip from start to end in half."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _C), (None, _I)],
+    "ido": [(None, _I), (None, _HW), (None, _I)],
+    "wedo": [(None, None), (None, _I), (None, _C), (None, _HW), (None, _I)],
+    "youdo": [(None, _I), (None, _I), (None, None), (None, _HW), (None, _I), (None, _C), (None, _I), (None, _I),
+              (None, "Reteach the prerequisite: 100 less on a line marked in 100s. Jump back 1 hundred.")],
+    "exit": [("“Read it yourself. Count the intervals.”", _I), ("“Read it yourself. Find halfway.”", _HW)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the missing numbers." problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits
