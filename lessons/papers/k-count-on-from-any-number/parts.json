@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-count-on-from-any-number",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-on-from-any-number/warmup-core.json",
+    "support": "lessons/papers/k-count-on-from-any-number/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-count-on-from-any-number/homework-core.json",
+    "support": "lessons/papers/k-count-on-from-any-number/homework-support.json"
+   }
+  }
+ ]
+}

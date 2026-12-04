@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers/warmup-core.json",
+    "support": "lessons/papers/k-compare-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers/homework-core.json",
+    "support": "lessons/papers/k-compare-numbers/homework-support.json"
+   }
+  }
+ ]
+}

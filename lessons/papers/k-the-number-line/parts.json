@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-the-number-line",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-the-number-line/warmup-core.json",
+    "support": "lessons/papers/k-the-number-line/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-the-number-line/homework-core.json",
+    "support": "lessons/papers/k-the-number-line/homework-support.json"
+   }
+  }
+ ]
+}

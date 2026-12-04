@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-partition-into-tens-and-ones",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-partition-into-tens-and-ones/warmup-core.json",
+    "support": "lessons/papers/k-partition-into-tens-and-ones/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-partition-into-tens-and-ones/homework-core.json",
+    "support": "lessons/papers/k-partition-into-tens-and-ones/homework-support.json"
+   }
+  }
+ ]
+}

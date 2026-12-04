@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-tens-to-100",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-tens-to-100/warmup-core.json",
+    "support": "lessons/papers/k-tens-to-100/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-tens-to-100/homework-core.json",
+    "support": "lessons/papers/k-tens-to-100/homework-support.json"
+   }
+  }
+ ]
+}
