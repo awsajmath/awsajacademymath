@@ -10,9 +10,11 @@
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
   var ASSESS = [["strand", "Strand assessments", "Before each unit, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
-    ["intervention", "Intervention assessments", "The rung assessments on the Intervention pathway"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach"],
+    ["intervention", "Intervention assessments", "The Grade N Intervention pre- and post-assessments"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach"],
     ["ccss", "CCSS domain assessments", "At the end of each domain"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
+  // groups in the class: the lesson Guide shows the support lines for these (simplify-player reads awsaj_class.groups)
+  var GROUPS = [["ell", "ELL", "English language learners"], ["tier23", "Tier 2-3", "Students who need more support (Tier 2 and Tier 3)"]];
 
   function get(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } }
@@ -22,7 +24,7 @@
   // ---------- the setup: read, clean, save
   function blank() {
     return { grade: "", pace: paceOf(get(PACE_KEY, "Standard")), iv: { strand: "", rung: "", pace: "Standard", start: "" },
-      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true } };
+      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [] };
   }
   function clean(x) {
     var c = blank(); x = x || {};
@@ -32,6 +34,7 @@
     c.iv.strand = /^[a-z-]{3,60}$/.test(iv.strand || "") ? iv.strand : "";
     c.iv.rung = GRADE_IDS.indexOf(iv.rung) >= 0 ? iv.rung : "";
     c.iv.pace = paceOf(iv.pace); c.iv.start = wk(iv.start);
+    if (Array.isArray(x.groups)) c.groups = GROUPS.map(function (g) { return g[0]; }).filter(function (g) { return x.groups.indexOf(g) >= 0; });
     if (x.assess) ASSESS.forEach(function (a) { if (a[0] in x.assess) c.assess[a[0]] = !!x.assess[a[0]]; });
     return c;
   }
@@ -46,7 +49,8 @@
   // ---------- the setup link: #setup&grade=G3&pace=Standard&strand=...&rung=G1&ivpace=Essential&start=W13&assess=strand,unit
   function toHash(c) {
     var q = ["grade=" + c.grade, "pace=" + c.pace];
-    if (c.iv.strand) q.push("strand=" + c.iv.strand, "rung=" + c.iv.rung, "ivpace=" + c.iv.pace, "start=" + c.iv.start);
+    if (c.iv.strand) q.push("strand=" + c.iv.strand, "level=" + c.iv.rung, "ivpace=" + c.iv.pace, "start=" + c.iv.start);
+    q.push("groups=" + c.groups.join(","));
     q.push("assess=" + ASSESS.filter(function (a) { return c.assess[a[0]]; }).map(function (a) { return a[0]; }).join(","));
     return "#setup&" + q.join("&");
   }
@@ -56,12 +60,18 @@
     if (GRADE_IDS.indexOf(p.grade) < 0) return null;
     var on = String(p.assess || "").split(",");
     var as = {}; ASSESS.forEach(function (a) { as[a[0]] = p.assess == null ? true : on.indexOf(a[0]) >= 0; });
-    return clean({ grade: p.grade, pace: p.pace, iv: { strand: p.strand, rung: p.rung, pace: p.ivpace, start: p.start }, assess: as });
+    var groups = String(p.groups || "").split(",").filter(Boolean);
+    return clean({ grade: p.grade, pace: p.pace, groups: groups, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
   }
   function link(c) { return location.href.split("#")[0] + toHash(c); }
   // a setup link opened on this device: used at once when there is no setup yet, otherwise the home page asks first
   var pending = null;
   function takeLink() {
+    if (/^#setup$/.test(location.hash)) {                 // index.html#setup: open My class (the lesson Guide's "change" link)
+      try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { }
+      var tries = 0, t = setInterval(function () { if (window.ReactDOM && document.getElementById("maTop") || ++tries > 100) { clearInterval(t); if (window.ReactDOM) openSetup(); } }, 100);
+      return;
+    }
     var c = fromHash(location.hash); if (!c) return;
     try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { }
     var mine = load();
@@ -132,26 +142,32 @@
         sec("Grade level pathway: pacing", "Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish each domain together.",
           h(Seg, { label: "Grade level pacing", value: c.pace, items: PACES.map(function (p) { return [p, p, PACE_HELP[p]]; }), onChange: function (v) { upd(function (n) { n.pace = v; }); },
             attr: function (v) { return { "data-gl-pace": v }; } })),
-        sec("Intervention pathway", "For an intervention group: the strand, the rung (level) you start on, the pacing and the week you start. Leave the strand empty if you have no intervention group.",
+        sec("Intervention pathway", "For an intervention group: the strand, the Grade Intervention level you start on, the pacing and the week you start. Leave the strand empty if you have no intervention group.",
           h(React.Fragment, null, h("div", { className: "hm-iv" },
             h("label", null, h("span", null, "Strand"), h("select", { "data-iv": "strand", value: c.iv.strand, onChange: function (e) { var v = e.target.value; upd(function (n) {
               n.iv.strand = v; var s2 = strands.find(function (s) { return s.id === v; }); var rs = s2 ? s2.rungs.map(function (r) { return r.grade; }) : [];
               if (rs.indexOf(n.iv.rung) < 0) n.iv.rung = rs.indexOf(n.grade) >= 0 ? n.grade : (rs[0] || ""); if (v && !n.iv.start) n.iv.start = curWeek(); }); } },
               h("option", { value: "" }, "No intervention group"), strands.map(function (s) { return h("option", { key: s.id, value: s.id }, s.name); }))),
             c.iv.strand ? h(React.Fragment, null,
-              h("label", null, h("span", null, "Rung"), h("select", { "data-iv": "rung", value: c.iv.rung, onChange: function (e) { var v = e.target.value; upd(function (n) { n.iv.rung = v; }); } },
-                rungs.map(function (r) { return h("option", { key: r, value: r }, gradeOf(r).name); }))),
+              h("label", null, h("span", null, "Level"), h("select", { "data-iv": "rung", value: c.iv.rung, onChange: function (e) { var v = e.target.value; upd(function (n) { n.iv.rung = v; }); } },
+                rungs.map(function (r) { return h("option", { key: r, value: r }, gradeOf(r).name + " Intervention"); }))),
               h("label", null, h("span", null, "Started in"), h("select", { "data-iv": "start", value: c.iv.start, onChange: function (e) { var v = e.target.value; upd(function (n) { n.iv.start = v; }); } },
                 wks.map(function (w) { return h("option", { key: w, value: w }, w + (w === curWeek() ? " (this week)" : "")); })))) : null),
           c.iv.strand ? h(Seg, { label: "Intervention pacing", value: c.iv.pace, items: PACES.map(function (p) { return [p, p, PACE_HELP[p]]; }), onChange: function (v) { upd(function (n) { n.iv.pace = v; }); },
             attr: function (v) { return { "data-iv-pace": v }; } }) : null)),
+        sec("Groups in my class", "The lesson Guide shows the support lines for the groups you choose. Choose none to see them all.",
+          h("div", { className: "hm-checks" }, GROUPS.map(function (g) {
+            var on = c.groups.indexOf(g[0]) >= 0;
+            return h("button", { key: g[0], type: "button", role: "switch", "aria-checked": on, "data-group-set": g[0], onClick: function () { upd(function (n) { n.groups = on ? n.groups.filter(function (x) { return x !== g[0]; }) : n.groups.concat(g[0]); }); } },
+              h("i", { "aria-hidden": "true" }, on ? "✓" : ""), h("span", null, h("b", null, g[1]), h("small", null, g[2])));
+          }))),
         sec("Assessments included", "Today and This week show only the ones switched on.",
           h("div", { className: "hm-checks" }, ASSESS.map(function (a) {
             var on = !!c.assess[a[0]];
             return h("button", { key: a[0], type: "button", role: "switch", "aria-checked": on, "data-assess": a[0], onClick: function () { upd(function (n) { n.assess[a[0]] = !on; }); } },
               h("i", { "aria-hidden": "true" }, on ? "✓" : ""), h("span", null, h("b", null, a[1]), h("small", null, a[2])));
           }))),
-        sec("Another device", "The link holds this setup only (grade, pacing, assessments). Open it on another device to use the same setup there.",
+        sec("Another device", "The link holds this setup only (grade, pacing, groups, assessments; no student data). Open it on another device to use the same setup there.",
           h("div", null,
             h("button", { type: "button", "data-act": "copysetup", disabled: !c.grade, onClick: copy, className: "hm-btn" }, copied ? "Copied" : "Copy my setup link"),
             copied ? h("input", { readOnly: true, value: copied, "aria-label": "Setup link", className: "hm-link", onFocus: function (e) { e.target.select(); } }) : null,
@@ -240,7 +256,7 @@
       var L = (st.lessons || []).map(function (id) { return ix[id]; }).filter(Boolean)[0] || {};
       return { title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : "", st.ccss || ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
     });
-    return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: R.name || gradeOf(R.grade).name };
+    return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: gradeOf(R.grade).name };
   }
   var IX = null;
   function useLessonIndex() {
@@ -263,8 +279,8 @@
       h("div", { className: "hm-big", style: { background: props.color, color: props.tone } }, h("span", null, props.big), h("small", null, props.bigSub)),
       h("div", { className: "hm-main" },
         h("p", { className: "hm-k" }, props.kicker),
-        h("div", { className: "hm-pills" }, props.pills.map(function (x, j) { return h("span", { key: j, className: "hm-pill" + (/pacing$/.test(x) ? " pace" : /^Rung week/.test(x) ? " now" : "") }, x); }),
-          L ? h("span", { className: "hm-pill now" }, w.wk + " · lesson " + (i + 1) + " of " + list.length) : null),
+        h("div", { className: "hm-pills" }, props.pills.map(function (x, j) { return h("span", { key: j, className: "hm-pill" + (/pacing$/.test(x) ? " pace" : /^Intervention week/.test(x) ? " now" : "") }, x); }),
+          L ? h("span", { className: "hm-pill now" }, "Week " + parseInt(w.wk.slice(1), 10) + " · lesson " + (i + 1) + " of " + list.length) : null),
         L ? h(React.Fragment, null,
           h("h2", { className: "hm-title", "data-today-title": 1 }, L.title),
           h("p", { className: "hm-sub2" }, L.sub.map(function (x, j) { return h(React.Fragment, { key: j }, j ? " · " : "", j === 0 && /^Unit: /.test(x) ? h("b", null, x) : x); })),
@@ -330,8 +346,8 @@
           onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: function (L, list) { return h(PrintPack, { id: "grade", L: L, list: list }); }, after: props.after && props.after.grade }),
       c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
         : h(TodayCard, { id: "intervention", w: w, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
-          pills: [(iv.rung || "") + " rung", c.iv.pace + " pacing", "Rung week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
-          empty: iv.of && iv.n > iv.of ? "The rung's lessons are done. Give the rung assessment, then choose the next rung in My class." : "No lessons on this rung yet.",
+          pills: [(iv.rung || "") + " Intervention", c.iv.pace + " pacing", "Intervention week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
+          empty: iv.of && iv.n > iv.of ? "This level's lessons are done. Give the post-assessment, then choose the next Grade Intervention level in My class." : "No lessons at this level yet.",
           extra: function (L, list) { return h(PrintPack, { id: "intervention", L: L, list: list }); }, after: props.after && props.after.intervention })) : null,
       h(WeekAssessments, { c: c, w: w }));
   }
@@ -393,12 +409,12 @@
     var S = c.iv.strand && pw ? (pw.strands || []).find(function (x) { return x.id === c.iv.strand; }) : null, R = S ? S.rungs.find(function (r) { return r.grade === c.iv.rung; }) : null;
     if (R && A) {
       var p = c.iv.pace.toLowerCase(), nSteps = R.steps.filter(function (st) { return st.kind === "core" && (!st.pacings || st.pacings.indexOf(p) >= 0); }).length;
-      var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), rn = (R.name || gradeOf(R.grade).name) + " rung";
+      var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), rn = gradeOf(R.grade).name + " Intervention";
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], rf = A.pick(A.rungTests(T, S.id, R.grade, S.name));
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id)); add({ wk: wks[i0], day: 0, path: "intervention", type: "Strand assessment, Form A", name: S.name + " (where to start each student)", order: 0, links: [{ label: "Print", href: sf2.A }, { label: "Key", href: sf2.AKey }] }); }
       if (inc.intervention) {
-        add({ wk: wks[i0], day: 0, path: "intervention", type: "Rung pre-assessment", name: S.name + ", " + rn, order: 1, links: [{ label: "Print", href: rf.pre || rf.one }, { label: "Key", href: rf.preKey || rf.oneKey }] });
-        add({ wk: wEnd, day: weekInfo(wEnd).days - 1, path: "intervention", type: "Rung post-assessment", name: S.name + ", " + rn, order: 3, links: [{ label: "Print", href: rf.post || rf.one }, { label: "Key", href: rf.postKey || rf.oneKey }] });
+        add({ wk: wks[i0], day: 0, path: "intervention", type: "Intervention pre-assessment", name: S.name + ", " + rn, order: 1, links: [{ label: "Print", href: rf.pre || rf.one }, { label: "Key", href: rf.preKey || rf.oneKey }] });
+        add({ wk: wEnd, day: weekInfo(wEnd).days - 1, path: "intervention", type: "Intervention post-assessment", name: S.name + ", " + rn, order: 3, links: [{ label: "Print", href: rf.post || rf.one }, { label: "Key", href: rf.postKey || rf.oneKey }] });
       }
       if (inc.quiz) (quizzes || []).forEach(function (q) {
         if (q.quiz_of !== "rung" || q.strand !== S.id || q.grade !== R.grade || q.week > nW) return;
@@ -430,7 +446,7 @@
     var list = all.filter(function (e) { return e.wk === w.wk; });
     var on = ASSESS.filter(function (a) { return c.assess[a[0]]; });
     return h("section", { className: "hm-assess", id: "maWeekAssess", "data-week": w.wk },
-      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "This week · " + w.wk), h("span", { className: "hm-sub2" }, "assessments for this class"),
+      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "This week · Week " + parseInt(w.wk.slice(1), 10)), h("span", { className: "hm-sub2" }, "assessments for this class"),
         h("button", { type: "button", className: "hm-link-btn", "data-act": "calendar", onClick: openCalendar }, "Assessment calendar")),
       list.length ? h("ul", null, list.map(function (e, i) { return h(AssessRow, { key: i, e: e }); }))
         : h("p", { className: "hm-sub2", "data-assess-none": 1 }, on.length ? "No assessments this week." : "No assessment types are switched on in My class."));
@@ -443,7 +459,7 @@
     var fmt = function (s) { var d = new Date(s + "T00:00:00"); return d.getDate() + " " + MONTHS[d.getMonth()].slice(0, 3); };
     return h("div", { id: "maCalendar", role: "dialog", "aria-modal": "true", "aria-label": "Assessment calendar", className: "hm-cal" },
       h("div", { className: "hm-ph" }, Ic("cal", 22), h("b", null, "Assessment calendar"),
-        c ? h("span", { className: "hm-sub2", style: { margin: 0 } }, gradeOf(c.grade).name + " · " + c.pace + " pacing" + (c.iv.strand ? " · Intervention: " + gradeOf(c.iv.rung).name + " rung, " + c.iv.pace : "")) : null,
+        c ? h("span", { className: "hm-sub2", style: { margin: 0 } }, gradeOf(c.grade).name + " · " + c.pace + " pacing" + (c.iv.strand ? " · " + gradeOf(c.iv.rung).name + " Intervention, " + c.iv.pace : "")) : null,
         h("button", { type: "button", className: "hm-btn", "data-act": "printcal", onClick: function () { window.print(); } }, Ic("print", 20), "Print"),
         h("button", { type: "button", onClick: props.onClose, "aria-label": "Close", "data-close": 1, className: "hm-x" }, Ic("x"))),
       h("div", { className: "hm-calb", ref: ref }, !c ? h("p", null, "Set up your class first.") : !all ? h("p", { className: "hm-sub2" }, "Loading the year…")
@@ -462,5 +478,5 @@
     function close() { calRoot.render(null); document.documentElement.classList.remove("hm-cal-open"); try { if (back && back.focus) back.focus(); } catch (e) { } }
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, PACES: PACES, ASSESS: ASSESS };
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

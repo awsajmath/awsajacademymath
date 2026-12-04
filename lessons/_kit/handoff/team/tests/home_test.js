@@ -37,12 +37,14 @@ async function setup(b) {
   await p.selectOption('#maSetup [data-iv=strand]', 'counting-place-value'); await p.waitForTimeout(150);
   await p.selectOption('#maSetup [data-iv=rung]', 'G1'); await p.click('#maSetup [data-iv-pace=Essential]');
   await p.click('#maSetup [data-assess=ccss]');
+  await p.click('#maSetup [data-group-set=ell]');
   let c = await store(p);
+  ok(c && JSON.stringify(c.groups) === '["ell"]', 'Groups in my class: ELL saved as groups ["ell"]');
   ok(c && c.grade === 'G3' && c.pace === 'Priority' && c.iv.strand === 'counting-place-value' && c.iv.rung === 'G1' && c.iv.pace === 'Essential' && /^W\d\d$/.test(c.iv.start) && c.assess.ccss === false && c.assess.quiz === true, 'saved on the device as it changes ' + JSON.stringify(c));
   ok(await p.evaluate(() => localStorage.getItem('awsajAssess:pace') === 'Priority'), 'the lesson list pacing key follows the class');
   await p.click('#maSetup [data-act=copysetup]'); await p.waitForSelector('#maSetup .hm-link');
   const link = await p.evaluate(() => document.querySelector('#maSetup .hm-link').value);
-  ok(/#setup&grade=G3&pace=Priority&strand=counting-place-value&rung=G1&ivpace=Essential&start=W\d\d&assess=strand,unit,intervention,quiz$/.test(link), 'setup link ' + link);
+  ok(/#setup&grade=G3&pace=Priority&strand=counting-place-value&level=G1&ivpace=Essential&start=W\d\d&groups=ell&assess=strand,unit,intervention,quiz$/.test(link), 'setup link ' + link);
   ok(!/SAMPLE|name=|student/i.test(link), 'the setup link holds no student data');
   await p.click('#maSetup [data-act=setupdone]'); await p.waitForTimeout(300);
   ok(!(await p.$('#maSetup')), 'Done closes My class');
@@ -63,7 +65,7 @@ async function setup(b) {
   ({ ctx, p } = await open(b));
   await home(p, link);
   c = await store(p);
-  ok(c && c.grade === 'G3' && c.pace === 'Priority' && c.iv.rung === 'G1' && c.assess.ccss === false, 'link restores the setup on a new device');
+  ok(c && c.grade === 'G3' && c.pace === 'Priority' && c.iv.rung === 'G1' && c.assess.ccss === false && c.groups.join() === 'ell', 'link restores the setup (with groups) on a new device');
   ok(!/#setup/.test(p.url()), 'the setup leaves the address bar after restoring');
   ok(await p.evaluate(() => (document.querySelector('[data-setup-link]') || {}).dataset.setupLink === 'used'), 'a note says the setup was restored');
   // a device with a different setup asks first
@@ -79,6 +81,9 @@ async function setup(b) {
   ok(await p.evaluate(() => (document.querySelector('[data-setup-link]') || {}).dataset.setupLink === 'ask'), 'a link pasted into an open tab asks too');
   await p.click('[data-act=keepmine]'); await p.waitForTimeout(200);
   ok((await store(p)).grade === 'G4', '"Keep mine" keeps the device setup');
+  // index.html#setup opens My class (the lesson Guide links here to change the groups)
+  await p.goto('about:blank'); await p.goto(BASE + 'index.html#setup'); await p.waitForSelector('#maSetup', { timeout: 15000 });
+  ok(await p.evaluate(() => !!document.querySelector('#maSetup [data-group-set=tier23]') && !/#setup/.test(location.href)), 'index.html#setup opens My class');
   await noErr(p, 'link'); await ctx.close();
 }
 
@@ -109,8 +114,8 @@ async function today(b) {
   ok(T.grade.teach.b <= 768, 'Teach is on the first screen');
   ok(T.grade.teach && require('fs').existsSync(require('path').join(__dirname, '../../../../..', T.grade.teach.href.split('#')[0], 'index.html')), 'Teach opens a real lesson');
   ok(/Choose another lesson/.test(T.grade.text), '"Choose another lesson" is there');
-  ok(T.iv && T.iv.week.length === 2 && /Rung week 2 of/.test(T.iv.text) && /Grade 1 rung/.test(T.iv.text), 'Intervention: rung week 2 (started W12), 2 lessons ' + JSON.stringify(T.iv && T.iv.week.map(x => x.t)));
-  ok(T.iv && T.iv.teach && /^lessons\/g1-/.test(T.iv.teach.href), 'Intervention Teach opens a Grade 1 rung lesson ' + (T.iv.teach || {}).href);
+  ok(T.iv && T.iv.week.length === 2 && /Intervention week 2 of/.test(T.iv.text) && /Grade 1 Intervention/.test(T.iv.text) && !/\brung\b/i.test(T.iv.text), 'Intervention: Intervention week 2 (started W12), 2 lessons ' + JSON.stringify(T.iv && T.iv.week.map(x => x.t)));
+  ok(T.iv && T.iv.teach && /^lessons\/g1-/.test(T.iv.teach.href), 'Intervention Teach opens a Grade 1 lesson ' + (T.iv.teach || {}).href);
   ok(!/\btest\b|\u2014/i.test(T.grade.text + T.iv.text), 'Today wording: no "test", no em dashes');
   // a lesson picked from This week stays on the card
   await p.click('#maToday [data-today=grade] [data-week-lesson="0"]'); await p.waitForTimeout(150);
@@ -140,6 +145,7 @@ async function assessments(b) {
   await home(p); await p.waitForSelector('#maWeekAssess [data-assess-row]', { timeout: 20000 }); await p.waitForTimeout(300);
   const R = await p.evaluate(() => ({ wk: document.querySelector('#maWeekAssess').dataset.week, rows: [...document.querySelectorAll('#maWeekAssess [data-assess-row]')].map(e => ({ k: e.dataset.assessRow, day: e.dataset.day, text: e.innerText, links: [...e.querySelectorAll('a[data-alink]')].map(a => [a.dataset.alink, a.getAttribute('href')]) })) }));
   ok(R.wk === 'W14', 'This week assessments: W14');
+  ok(await p.evaluate(() => /This week · Week 14/i.test(document.querySelector('#maWeekAssess').innerText) && [...document.querySelectorAll('#maToday [data-today]')].every(e => e.dataset.week === 'W14' && /Week 14 · lesson/.test(e.innerText)) && /Week 14/.test(document.querySelector('#maToday .hm-head').innerText)), 'the same week (Week 14) on Today, the lesson pills and the assessments');
   const exp = await p.evaluate(() => new Promise(r => Promise.all([AwsajAssess.load(''), AwsajHome.loadQuizzes(), fetch('lessons/intervention/pathways.json').then(x => x.json())]).then(([as, q, pw]) => r(AwsajHome.yearAssessments(AwsajHome.load(), as, q, pw).filter(e => e.wk === 'W14').map(e => e.path + ':' + e.type)))));
   ok(R.rows.map(r => r.k).join('|') === exp.join('|') && R.rows.length >= 2, 'only this week\'s assessments, by day ' + R.rows.map(r => r.day + ' ' + r.k).join(', '));
   const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu'];
@@ -148,6 +154,7 @@ async function assessments(b) {
   const post = R.rows.find(r => /grade:Unit post-assessment/.test(r.k));
   ok(post && /Place Value/.test(post.text) && post.links.every(([, h]) => fs.existsSync(path.join(ROOT, h))), 'Unit post-assessment: Place Value, its PDFs exist ' + JSON.stringify(post && post.links));
   const qz = R.rows.filter(r => /Weekly quiz/.test(r.k));
+  ok(R.rows.every(r => !/\brung\b/i.test(r.text)), 'no "rung" in visible text (now Grade N Intervention)');
   ok(qz.length === 2 && qz.every(r => r.links.map(l => l[0]).join() === 'Print,Slides' && r.links.every(([, h]) => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m && fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))); })), 'weekly quizzes (grade and rung) open the paper player on real quiz files');
   ok(qz.every(r => /&print=sheet\.html$/.test(r.links[0][1]) && !/print=/.test(r.links[1][1])), 'quiz Print is the print view, Slides the player');
   ok(R.rows.every(r => !/\btest\b|\u2014/i.test(r.text)), 'assessment wording: no "test", no em dashes');
@@ -164,7 +171,7 @@ async function assessments(b) {
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
   ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W14', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
-  ok(['grade:Strand assessment, Form A', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Rung pre-assessment', 'intervention:Rung post-assessment', 'intervention:Weekly quiz'].every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  ok(['grade:Strand assessment, Form A', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Intervention pre-assessment', 'intervention:Intervention post-assessment', 'intervention:Weekly quiz'].every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
   await noErr(p, 'assessments'); await ctx.close();
