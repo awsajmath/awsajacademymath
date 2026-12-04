@@ -387,7 +387,7 @@ def enrich_badge(L):
     under "Enrichment (beyond CCSS)" (patch_site_enrich.py)."""
     e = L.get("enrichment")
     if not e: return ""
-    why = e if isinstance(e, str) else "Beyond CCSS: not on the grade's calendar or unit tests."
+    why = e if isinstance(e, str) else "Beyond CCSS: not on the grade's calendar or unit assessments."
     return (f'<div class="enrbadge" title="{esc(why)}" style="position:absolute;top:26px;right:30px;font:700 20px/1 system-ui,sans-serif;'
             f'letter-spacing:.08em;color:#5B2A86;background:#EFE6F8;border:2px solid #C6A9E3;border-radius:8px;padding:8px 14px">'
             f'ENRICHMENT · BEYOND CCSS</div>')

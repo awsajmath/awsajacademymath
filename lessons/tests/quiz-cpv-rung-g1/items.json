@@ -1,0 +1,2096 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "rung",
+ "unit": "RUNG.counting-place-value.G1",
+ "name": "Counting and Place Value, Grade 1 rung",
+ "grade": "G1",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-rung-g1",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention rung",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz Week 1",
+     "week": 1,
+     "paper": "quiz-cpv-rung-g1/rung-w01.json",
+     "key": "quiz-cpv-rung-g1/rung-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_Numbers_to_20",
+       "title": "Numbers to 20"
+      },
+      {
+       "id": "G1_Count_objects_to_100_by_making_10s",
+       "title": "Count objects to 100 by making 10s"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count. Use the full ten frame first.",
+       "form_prompt": "Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 11",
+       "accept": [
+        "1; 11",
+        "1, 11"
+       ],
+       "paper_answer": "10 + 1 = 11",
+       "answer_full": "10 + 1 = 11",
+       "points": 1,
+       "help": "Say: \"Count. Use the full ten frame first.\" Point to the picture. Point to each box as you read: \"10 + … = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count. Use the full ten frame first.\" Point to the picture. Point to each box as you read: \"10 + … = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "problem": "Exit ticket 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9, 12, 13, 15",
+       "answer_full": "9, 12, 13, 15",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "problem": "You Do 4",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1",
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "56",
+       "accept": [
+        "56"
+       ],
+       "paper_answer": "56",
+       "answer_full": "56",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "There are ___ cubes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "46": "56"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1",
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "65",
+       "accept": [
+        "65"
+       ],
+       "paper_answer": "65",
+       "answer_full": "65",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "There are ___ cubes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "You Do 4",
+        "helper": "cube_rows"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "35": "65"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 15,
+        "gap": "prior",
+        "lesson": "K_Partition_into_tens_and_ones",
+        "from": "rung",
+        "grade": "K"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "problem": "You Do 4",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 14,
+        "gap": "prior",
+        "lesson": "K_Groups_of_tens_and_ones",
+        "from": "rung",
+        "grade": "K"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 6",
+       "accept": [
+        "1; 6",
+        "1, 6"
+       ],
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
+       "points": 1,
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Point to each box as you read: \"… ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Point to each box as you read: \"… ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 14,
+        "gap": "prior",
+        "lesson": "K_Count_by_making_groups_of_tens",
+        "from": "rung",
+        "grade": "K"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle groups of ten. Count.",
+       "form_prompt": "Circle groups of ten. Count. (a) ___ tens and (b) ___ ones (c) ___ in all Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4; 34",
+       "accept": [
+        "3; 4; 34",
+        "3, 4, 34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "3; 4; 34",
+       "points": 1,
+       "help": "Say: \"Circle groups of ten. Count.\" Point to the picture. Point to each box as you read: \"… tens and … ones. … in all.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of ten. Count.\" Point to the picture. Point to each box as you read: \"… tens and … ones. … in all.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones ___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "problem": "Exit ticket 1",
+        "helper": "rows10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz Week 2",
+     "week": 2,
+     "paper": "quiz-cpv-rung-g1/rung-w02.json",
+     "key": "quiz-cpv-rung-g1/rung-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_Recognise_tens_and_ones",
+       "title": "Recognize tens and ones"
+      },
+      {
+       "id": "G1_Use_a_place_value_chart",
+       "title": "Use a place value chart"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W02 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "4 tens 5 ones",
+       "answer_full": "4 tens 5 ones · 45",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "Exit ticket 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Tiny says the number is 14. What is the number?",
+       "form_prompt": "Tiny says the number is 14. What is the number? The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "86",
+       "accept": [
+        "86"
+       ],
+       "paper_answer": "86",
+       "answer_full": "86 (8 tens and 6 ones)",
+       "points": 1,
+       "help": "Say: \"Tiny says the number is 14. What is the number?\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the number is 14. What is the number?\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "Exit ticket 2",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "6 tens 0 ones",
+       "answer_full": "6 tens 0 ones · 60",
+       "points": 1,
+       "help": "Say: \"Count the straws.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "You Do 4",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 7; 47",
+       "accept": [
+        "4; 7; 47",
+        "4, 7, 47"
+       ],
+       "paper_answer": "47",
+       "answer_full": "4 tens and 7 ones. 47.",
+       "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Use_a_place_value_chart",
+        "title": "Use a place value chart",
+        "url": "/lessons/g1-use-a-place-value-chart/",
+        "problem": "Exit ticket 1",
+        "helper": "chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write 60 in the chart.",
+       "form_prompt": "Write 60 in the chart.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 in Tens, 0 in Ones",
+       "accept": [
+        "6 in Tens, 0 in Ones",
+        "6 in tens, 0 in ones"
+       ],
+       "paper_answer": "6 in Tens, 0 in Ones",
+       "answer_full": "6 in Tens, 0 in Ones.",
+       "points": 1,
+       "help": "Say: \"Write 60 in the chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 60 in the chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Use_a_place_value_chart",
+        "title": "Use a place value chart",
+        "url": "/lessons/g1-use-a-place-value-chart/",
+        "problem": "Exit ticket 2",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G1_Count_objects_to_100_by_making_10s"
+       },
+       "ccss": [
+        "1.NBT.A.1",
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36",
+       "accept": [
+        "36"
+       ],
+       "paper_answer": "36",
+       "answer_full": "36",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "There are ___ cubes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "46": "36"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G1_Numbers_to_20"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count. Write the number. Use the full ten frame first.",
+       "form_prompt": "Count. Write the number. Use the full ten frame first.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13"
+       ],
+       "paper_answer": "13",
+       "answer_full": "13",
+       "points": 1,
+       "help": "Say: \"Count. Write the number. Use the full ten frame first.\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count. Write the number. Use the full ten frame first.\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz Week 3",
+     "week": 3,
+     "paper": "quiz-cpv-rung-g1/rung-w03.json",
+     "key": "quiz-cpv-rung-g1/rung-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_Partition_numbers_to_100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "id": "G1_Flexibly_partition_numbers_to_100",
+       "title": "Flexibly partition numbers to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 80 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "88",
+       "accept": [
+        "88"
+       ],
+       "paper_answer": "88",
+       "answer_full": "88",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"80 + 8 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"80 + 8 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 + 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "problem": "You Do 7",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "9": "8",
+        "50": "80",
+        "59": "88"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Tiny says the whole is 69. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 69. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "73",
+       "accept": [
+        "73"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 70 + 3 = 73",
+       "points": 1,
+       "help": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Point to each box as you read: \"The whole is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Point to each box as you read: \"The whole is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "problem": "You Do 8",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "39": "69",
+        "90": "70",
+        "93": "73"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count. Complete.",
+       "form_prompt": "Count. Complete. 27 = 10 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Count. Complete.\" Point to the picture. Point to each box as you read: \"27 = 10 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count. Complete.\" Point to the picture. Point to each box as you read: \"27 = 10 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "27 = 10 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Flexibly_partition_numbers_to_100",
+        "title": "Flexibly partition numbers to 100",
+        "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+        "problem": "You Do 1",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. 38 = 20 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Point to each box as you read: \"38 = 20 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Point to each box as you read: \"38 = 20 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "38 = 20 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Flexibly_partition_numbers_to_100",
+        "title": "Flexibly partition numbers to 100",
+        "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+        "problem": "You Do 3",
+        "helper": "PW"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G1_Recognise_tens_and_ones"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "72",
+       "accept": [
+        "72"
+       ],
+       "paper_answer": "7 tens 2 ones",
+       "answer_full": "7 tens 2 ones · 72",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "You Do 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G1_Count_objects_to_100_by_making_10s"
+       },
+       "ccss": [
+        "1.NBT.A.1",
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Point to each box as you read: \"There are … cubes.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "There are ___ cubes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "You Do 4",
+        "helper": "cube_rows"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "35": "15"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G1_Numbers_to_20"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write the numbers in numerals.",
+       "form_prompt": "Write the numbers in numerals. fifteen = (a) ___ eighteen = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15; 18",
+       "accept": [
+        "15; 18",
+        "15, 18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "15; 18",
+       "points": 1,
+       "help": "Say: \"Write the numbers in numerals.\" Point to each box as you read: \"fifteen = … eighteen = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers in numerals.\" Point to each box as you read: \"fifteen = … eighteen = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "fifteen = ___ eighteen = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w04": {
+     "name": "Weekly quiz Week 4",
+     "week": 4,
+     "paper": "quiz-cpv-rung-g1/rung-w04.json",
+     "key": "quiz-cpv-rung-g1/rung-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w04.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_10s_on_the_number_line_to_100",
+       "title": "10s on the number line to 100"
+      },
+      {
+       "id": "G1_10s_and_1s_on_the_number_line_to_100",
+       "title": "10s and 1s on the number line to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "60",
+       "points": 1,
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "The arrow is pointing to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_on_the_number_line_to_100",
+        "title": "10s on the number line to 100",
+        "url": "/lessons/g1-10s-on-the-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "70": "60"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "The arrow is pointing to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_on_the_number_line_to_100",
+        "title": "10s on the number line to 100",
+        "url": "/lessons/g1-10s-on-the-number-line-to-100/",
+        "problem": "You Do 4",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "40": "30"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "53",
+       "accept": [
+        "53"
+       ],
+       "paper_answer": "53",
+       "answer_full": "53",
+       "points": 1,
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is on …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is on …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "The arrow is on ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_and_1s_on_the_number_line_to_100",
+        "title": "10s and 1s on the number line to 100",
+        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Draw an arrow to show fifty-nine.",
+       "form_prompt": "Draw an arrow to show fifty-nine. 59 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 60",
+       "accept": [
+        "50; 60",
+        "50, 60"
+       ],
+       "paper_answer": "4 marks after 55",
+       "answer_full": "4 marks after 55 (1 mark before 60). 59 is between 50 and 60.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to show fifty-nine.\" Point to the picture. Point to each box as you read: \"59 is between … and …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to show fifty-nine.\" Point to the picture. Point to each box as you read: \"59 is between … and …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "59 is between ___ and ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_and_1s_on_the_number_line_to_100",
+        "title": "10s and 1s on the number line to 100",
+        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 1,
+        "lesson": "G1_Flexibly_partition_numbers_to_100"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Partition 53 in 2 ways.",
+       "form_prompt": "Partition 53 in 2 ways. 53 = 50 + (a) ___ 53 = 40 + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "13",
+       "answer_full": "3 · 13",
+       "points": 1,
+       "help": "Say: \"Partition 53 in 2 ways.\" Point to each box as you read: \"53 = 50 + … 53 = 40 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 53 in 2 ways.\" Point to each box as you read: \"53 = 50 + … 53 = 40 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "53 = 50 + ___ 53 = 40 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Flexibly_partition_numbers_to_100",
+        "title": "Flexibly partition numbers to 100",
+        "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "G1_Recognise_tens_and_ones"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "3 tens 4 ones",
+       "answer_full": "3 tens 4 ones · 34",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "You Do 2",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w04-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 3,
+        "lesson": "G1_Numbers_to_20"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the tens and the ones.",
+       "form_prompt": "Count the tens and the ones. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 15",
+       "accept": [
+        "5; 15",
+        "5, 15"
+       ],
+       "paper_answer": "10 + 5 = 15",
+       "answer_full": "10 + 5 = 15",
+       "points": 1,
+       "help": "Say: \"Count the tens and the ones.\" Point to the picture. Point to each box as you read: \"10 + … = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tens and the ones.\" Point to the picture. Point to each box as you read: \"10 + … = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "problem": "You Do 6",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w05": {
+     "name": "Weekly quiz Week 5",
+     "week": 5,
+     "paper": "quiz-cpv-rung-g1/rung-w05.json",
+     "key": "quiz-cpv-rung-g1/rung-w05.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w05.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_Compare_numbers",
+       "title": "Compare numbers"
+      },
+      {
+       "id": "G1_Count_on_to_120",
+       "title": "Count on to 120"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W05 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W05 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W05 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "63 > 49",
+       "answer_full": "63 > 49 · 52 < 59",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"63 … 49. 52 … 59.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"63 … 49. 52 … 59.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "63 ___ 49 52 ___ 59",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "39": "49",
+        "62": "52",
+        "69": "59",
+        "93": "63"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "83 > 49",
+       "answer_full": "83 > 49 · 52 < 59",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"83 … 49. 52 … 59.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"83 … 49. 52 … 59.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "83 ___ 49 52 ___ 59",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "39": "49",
+        "62": "52",
+        "69": "59",
+        "93": "83"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count on. Fill the track.",
+       "form_prompt": "Count on. Fill the track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "104, 105, 106",
+       "accept": [
+        "104, 105, 106"
+       ],
+       "paper_answer": "104, 105, 106",
+       "answer_full": "104, 105, 106",
+       "points": 1,
+       "help": "Say: \"Count on. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "You Do 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 1,
+        "lesson": "G1_10s_on_the_number_line_to_100"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "80",
+       "points": 1,
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "The arrow is pointing to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_on_the_number_line_to_100",
+        "title": "10s on the number line to 100",
+        "url": "/lessons/g1-10s-on-the-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "70": "80"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 2,
+        "lesson": "G1_Flexibly_partition_numbers_to_100"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Partition 45 in 2 ways.",
+       "form_prompt": "Partition 45 in 2 ways. 45 = 40 + (a) ___ 45 = 30 + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 15",
+       "accept": [
+        "5; 15",
+        "5, 15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "5 · 15",
+       "points": 1,
+       "help": "Say: \"Partition 45 in 2 ways.\" Point to each box as you read: \"45 = 40 + … 45 = 30 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 45 in 2 ways.\" Point to each box as you read: \"45 = 40 + … 45 = 30 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "45 = 40 + ___ 45 = 30 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Flexibly_partition_numbers_to_100",
+        "title": "Flexibly partition numbers to 100",
+        "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w05-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 4,
+        "lesson": "G1_Count_objects_to_100_by_making_10s"
+       },
+       "ccss": [
+        "1.NBT.A.1",
+        "1.NBT.B.2"
+       ],
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. (a) ___ groups of 10 and (b) ___ more The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 4; 54",
+       "accept": [
+        "5; 4; 54",
+        "5, 4, 54"
+       ],
+       "paper_answer": "54",
+       "answer_full": "5 groups of 10 and 4 more. 54.",
+       "points": 1,
+       "help": "Say: \"Count the straws.\" Point to the picture. Point to each box as you read: \"… groups of 10 and … more. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws.\" Point to the picture. Point to each box as you read: \"… groups of 10 and … more. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ groups of 10 and ___ more The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "Exit ticket 1",
+        "helper": "straws"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w06": {
+     "name": "Weekly quiz Week 6",
+     "week": 6,
+     "paper": "quiz-cpv-rung-g1/rung-w06.json",
+     "key": "quiz-cpv-rung-g1/rung-w06.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g1/rung-w06.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G1_Order_objects_and_numbers",
+       "title": "Order objects and numbers"
+      },
+      {
+       "id": "G1_Count_in_2s_5s_and_10s",
+       "title": "Count in 2s, 5s and 10s"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g1 rung W06 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write from greatest to smallest: 93, 47, 90",
+       "form_prompt": "Write from greatest to smallest: 93, 47, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "93; 90; 47",
+       "accept": [
+        "93; 90; 47",
+        "93, 90, 47"
+       ],
+       "paper_answer": "93, 90, 47",
+       "answer_full": "93, 90, 47",
+       "points": 1,
+       "help": "Say: \"Write from greatest to smallest: 93, 47, 90\" Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write from greatest to smallest: 93, 47, 90\" Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "37": "47",
+        "70": "90",
+        "73": "93"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write from greatest to smallest: 93, 17, 90",
+       "form_prompt": "Write from greatest to smallest: 93, 17, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "93; 90; 17",
+       "accept": [
+        "93; 90; 17",
+        "93, 90, 17"
+       ],
+       "paper_answer": "93, 90, 17",
+       "answer_full": "93, 90, 17",
+       "points": 1,
+       "help": "Say: \"Write from greatest to smallest: 93, 17, 90\" Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write from greatest to smallest: 93, 17, 90\" Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "37": "17",
+        "70": "90",
+        "73": "93"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 60, 65, 70, (a) ___ , (b) ___ , 85 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "75; 80",
+       "accept": [
+        "75; 80",
+        "75, 80"
+       ],
+       "paper_answer": "75, 80",
+       "answer_full": "75, 80",
+       "points": 1,
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to each box as you read: \"60, 65, 70, …, …, 85.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to each box as you read: \"60, 65, 70, …, …, 85.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "60, 65, 70, ___ , ___ , 85",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count back in 10s from 82.",
+       "form_prompt": "Count back in 10s from 82. 82, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "72; 62; 52",
+       "accept": [
+        "72; 62; 52",
+        "72, 62, 52"
+       ],
+       "paper_answer": "72, 62, 52",
+       "answer_full": "72, 62, 52",
+       "points": 1,
+       "help": "Say: \"Count back in 10s from 82.\" Point to each box as you read: \"82, …, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back in 10s from 82.\" Point to each box as you read: \"82, …, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "82, ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 1,
+        "lesson": "G1_Count_on_to_120"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count on to 120.",
+       "form_prompt": "Count on to 120.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "117, 118, 119, 120",
+       "accept": [
+        "117, 118, 119, 120"
+       ],
+       "paper_answer": "117, 118, 119, 120",
+       "answer_full": "117, 118, 119, 120",
+       "points": 1,
+       "help": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "You Do 2",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 2,
+        "lesson": "G1_10s_on_the_number_line_to_100"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "60",
+       "points": 1,
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Point to each box as you read: \"The arrow is pointing to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "The arrow is pointing to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_10s_on_the_number_line_to_100",
+        "title": "10s on the number line to 100",
+        "url": "/lessons/g1-10s-on-the-number-line-to-100/",
+        "problem": "You Do 4",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "40": "60"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g1-rung-w06-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 4,
+        "lesson": "G1_Recognise_tens_and_ones"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "8 tens 3 ones",
+       "answer_full": "8 tens 3 ones · 83",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "problem": "You Do 5",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

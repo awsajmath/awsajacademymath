@@ -30,5 +30,10 @@ pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3); none from this bra
 - `pk4/compare-mass-exit-{before,after}.png`: "Hold a book and a pencil" (nothing to mark on paper) is now "Circle the heavier
   one." with the book and pencil sitting in the balance pans.
 
+## Next, after the wrong/misleading pass (coordinator, Tim decision "Simplify" item 8)
+One look per manipulative everywhere (base-ten style A as in tools-frame, counters, ten frames, place value counters, number
+lines, fraction bars). Step 1: `handoff/picture-fixes/MANIPULATIVES.md` plus a picture sheet, matched to the tools-frame
+drawings (coordinate with the tools-frame session). Send the sheet for Tim BEFORE changing any drawing code.
+
 ## Questions for Tim
 (none yet)

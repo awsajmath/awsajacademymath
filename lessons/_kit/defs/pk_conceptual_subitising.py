@@ -29,7 +29,8 @@ L = dict(
     id="PK_Conceptual_subitising", warm_h=30, check_h=46,
     tools=["partwhole", "tenframe", "counters"],
     grade="PK4",
-    title="Conceptual subitising",
+    title="Conceptual subitizing",
+    slug="pk-conceptual-subitising",  # old title "Conceptual subitising" (UK spelling): the slug keeps the live URL
     ican="I can see the parts in 6, 7 and 8.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 3 · Step 10",
@@ -86,7 +87,7 @@ L["student_intro"] = "In this lesson we will see the parts in 6, 7 and 8 without
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B3 Step 10), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitising"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitizing"
 L["guide_url"] = "https://drive.google.com/file/d/1mUPwFVwNOX9KdUVHFCJviQoZS15Wt7vW/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We see 6, 7 and 8 as small groups we know without counting: “___ is a part and ___ is a part. The whole is ___.”</p>
@@ -95,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting in ones as the first move. + and = signs.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), doubles (last week), 1 less (last month), shapes (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>See 5 on a dice without counting.</li><li>Combine 2 and 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot subitize up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = a small group you can see</li><li><b>whole</b> = all the dots</li><li><b>how many</b> = count them: the last number we say</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“Can you see it in a different way?”</li></ul>
 <h4>Routine</h4><p>Flash, see the parts, say the parts, say the whole, show again to check.</p>
@@ -128,7 +129,7 @@ attach(L,
             point="We know the dice 5 without counting: 4 corners and 1 in the middle.", say="“How many? Do not count. How did you know?”", ell="Frame: “I see 5.”",
             tier2="Flash real dice for 2 to 5.",
             watch="Counting each dot. Response: “It is a dice pattern: 4 corners and 1 in the middle. You know it.”",
-            stuck="Gate: if subitising to 5 is not instant, practice dice and finger patterns before the lesson."),
+            stuck="Gate: if subitizing to 5 is not instant, practice dice and finger patterns before the lesson."),
         _gd(intro="In this problem we put 2 groups together.", steps=["See 2.", "See 3.", "Say: “5 in all.”"],
             tools=[{"k": "partwhole", "whole": 5, "parts": [2, 3]}],
             point="2 and 3 make 5. “In all” means both groups.", say="“How many in all? How do you know?”", ell="Frame: “There are 2 here and 3 here.”",

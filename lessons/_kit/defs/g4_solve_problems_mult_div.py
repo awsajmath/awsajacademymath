@@ -34,8 +34,8 @@ L = dict(
              high=dict(q=f'<p class="big">7,005 − 2,368 = {SBOX}</p>', a="4,637", slide="7,005 − 2,368 = ___")),
     ],
     prereq=[
-        dict(q=f'4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷.{OP}', a="× (4 × 6 = 24 sweets)",
-             slide="4 bags, 6 sweets in each bag. How many sweets? × or ÷?"),
+        dict(q=f'4 bags. 6 candies in each bag. How many candies? Circle × or ÷.{OP}', a="× (4 × 6 = 24 candies)",
+             slide="4 bags, 6 candies in each bag. How many candies? × or ÷?"),
         dict(q=f'<p class="big">84 ÷ 4 = {SBOX}</p>', a="21", slide="84 ÷ 4 = ___"),
         dict(q=f'<p class="frame">26 ÷ 4 = {SBOX}</p>', a="6 r 2", slide="26 ÷ 4 = ___"),
     ],
@@ -56,10 +56,10 @@ L = dict(
              svg=bar_model(["378", "?"], "480", fills=[BLUE, LORANGE]),
              work=S("480 − 378 = □") + ANS("players"), a="480 − 378 = 102 players",
              notes="SAY: 'This is step 2. First I found 480. Now the bar has two parts: 378 scored, the rest did not.' Point to the ?: 'Part unknown, so subtract.' 480 − 378 = 102. 'First I multiplied, then I subtracted.'"),
-        dict(prompt="Ron puts 4 sweets in each party bag. Ron has 615 sweets. How many bags can Ron fill?",
+        dict(prompt="Ron puts 4 candies in each party bag. Ron has 615 candies. How many bags can Ron fill?",
              svg=bar_model(["4", "4", "4", "…", "4", "3"], "615", None, fills=[BLUE] * 5 + [LORANGE]),
-             work=S("615 ÷ 4 = □") + ANS("bags"), a="615 ÷ 4 = 153 r 3, so 153 bags (3 sweets left over)",
-             notes="SAY: 'A total, put into groups of 4: divide.' Short division: 615 ÷ 4 = 153 r 3. THINK ALOUD: 'What does the 3 mean? 3 sweets left over. A bag needs 4, so they cannot fill another bag.' Answer: 153 bags."),
+             work=S("615 ÷ 4 = □") + ANS("bags"), a="615 ÷ 4 = 153 r 3, so 153 bags (3 candies left over)",
+             notes="SAY: 'A total, put into groups of 4: divide.' Short division: 615 ÷ 4 = 153 r 3. THINK ALOUD: 'What does the 3 mean? 3 candies left over. A bag needs 4, so they cannot fill another bag.' Answer: 153 bags."),
     ],
     wedo=[
         dict(prompt="Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?",
@@ -118,12 +118,12 @@ L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 11 · Solve pro
 L["guide_url"] = "https://drive.google.com/file/d/1UzbTDgQ5nGo5ztHNhUBoG8M2qyihDcQc/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A word problem tells us which operation to use: multiply to find a total from equal groups, divide to share or group. Then read the story to explain the answer: “I know ___ and ___, so I need to ___ (× or ÷). The remainder means ___.”</p>
-<div class="dnm"><b>Do not miss:</b> choose × or ÷ from the structure, then answer the real question. 153 r 3 is not an answer: say what it means (153 bags, 3 sweets left).</div>
+<div class="dnm"><b>Do not miss:</b> choose × or ÷ from the structure, then answer the real question. 153 r 3 is not an answer: say what it means (153 bags, 3 candies left).</div>
 <h4>Key model</h4><p>The bar model: whole known and parts unknown, divide; one part repeated, multiply. A Know → Operation → Answer plan for 2-step problems.</p>
 <h4>Avoid</h4><p>Do not re-teach column × or short ÷ from scratch. Teach the choice.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Choose × from a story (4 bags of 6).</li><li>Short division: 84 ÷ 4 = 21.</li><li>Division with a remainder: 26 ÷ 4 = 6 r 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot yet choose × or ÷ from a story, run the TA pre-teach first: “What do you know? What operation is needed?” before any calculating. Use small numbers (60 ÷ 4) first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot yet choose × or ÷ from a story, run the instructional assistant pre-teach first: “What do you know? What operation is needed?” before any calculating. Use small numbers (60 ÷ 4) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = the sign you choose: ×, ÷, + or −</li><li><b>remainder</b> = the amount left over</li><li><b>altogether</b> = the total</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you know? What must you find?”</li><li>“Which operation is needed, multiply or divide? Why?”</li><li>“In a two-step problem, what must you find first?”</li><li>“There is a remainder. What does it mean here?”</li></ul>
 <h4>Routine</h4><p>Read it, draw the bar, say the structure, solve it, answer in a sentence. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -146,7 +146,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to the × card or the ÷ card before speaking. Frame: “I will multiply because there are 4 equal bags.”",
         tier2="4 cups with 6 counters each; count the total.",
         watch="Circling ÷ because there are bags. “Do we know the total, or must we find it?”",
-        stuck="Gate: if students cannot choose, run the TA pre-teach before the main lesson."),
+        stuck="Gate: if students cannot choose, run the instructional assistant pre-teach before the main lesson."),
     _gd(point="Short division is secure.", say="“How many 4s in 8 tens? In 4 ones?”",
         ell="Read it aloud: “84 divided by 4”. Frame: “84 ÷ 4 = 21.”",
         tier2="Place value counters in a chart: share 84 into 4 rows.",
@@ -172,7 +172,7 @@ for p, g in zip(L["ido"], [
         student="“There are 3 left over, so Ron can fill 153 bags.”",
         ell="Underline “fill” = make full. Point to the orange 3 on the bar.",
         tier2="Place value counters for 615 shared into 4 rows.",
-        watch="Writing 153 r 3 as the answer, or 154 bags. “Can 3 sweets fill a bag of 4?”"),
+        watch="Writing 153 r 3 as the answer, or 154 bags. “Can 3 candies fill a bag of 4?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Full boxes and left over: 122 full boxes, 3 left.", say="“Which number is the full boxes? Which is left over?”",
@@ -327,8 +327,8 @@ _add(L, "ido", [
           "“The ? is a part. Part unknown: subtract.”", [BAR_PW(480, [378, "?"], "players", 102), {"k": "numberline", "from": 370, "to": 490, "step": 10, "open": True, "jumps": [[378, 380, "+2"], [380, 480, "+100"]]}])),
     ([BAR_GR(615, 4, "sweets", "153 r 3"), COLT("÷", 615, 4)],
      _sup(["Build 615 with place value counters: 6 hundreds, 1 ten, 5 ones.", "Share into 4 rows; exchange what is left.", "Each row has 153. 3 ones are left."],
-          ["Short division on grid paper: 615 ÷ 4.", "Draw the last bag with 3 sweets: it is not full."],
-          "“3 sweets cannot fill a bag of 4. So 153 bags.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 615}, COLT("÷", 615, 4)])),
+          ["Short division on grid paper: 615 ÷ 4.", "Draw the last bag with 3 candies: it is not full."],
+          "“3 candies cannot fill a bag of 4. So 153 bags.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 615}, COLT("÷", 615, 4)])),
 ])
 _add(L, "wedo", [
     ([BAR_GR(735, 6, "pencils", "122 r 3"), COLT("÷", 735, 6)],
@@ -433,14 +433,14 @@ _sb(L, {
         [{"k": "column", "op": "x", "a": 46, "b": 3}, {"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}],
     ],
     "prereq": [
-        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}, {"k": "barbuilder", "story": "4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷. × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}, {"k": "barbuilder", "story": "4 bags. 6 candies in each bag. How many candies? Circle × or ÷. × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}],
         [{"k": "column", "op": "÷", "a": 84, "b": 4}, {"k": "barbuilder", "story": "84 ÷ 4 =", "target": {"mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}}, {"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": "ends", "marks": [84]}],
         [{"k": "column", "op": "÷", "a": 26, "b": 4}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2}, {"k": "areamodel", "mode": "divide", "area": 26, "b": 4, "a": "?", "answer": 6}],
     ],
     "ido": [
         [{"k": "barmodel", "mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}, {"k": "barbuilder", "story": "A sports team has 15 players. There are 32 teams. How many players are there altogether?", "target": {"mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}}, {"k": "column", "op": "x", "a": 15, "b": 32}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}, {"k": "barbuilder", "story": "480 players. 378 players scored a point. How many players scored 0 points?", "target": {"mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}}, {"k": "column", "op": "-", "a": 480, "b": 378}],
-        [{"k": "barmodel", "mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}, {"k": "barbuilder", "story": "Ron puts 4 sweets in each party bag. Ron has 615 sweets. How many bags can Ron fill?", "target": {"mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}}, {"k": "column", "op": "÷", "a": 615, "b": 4}],
+        [{"k": "barmodel", "mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}, {"k": "barbuilder", "story": "Ron puts 4 candies in each party bag. Ron has 615 candies. How many bags can Ron fill?", "target": {"mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}}, {"k": "column", "op": "÷", "a": 615, "b": 4}],
     ],
     "wedo": [
         [{"k": "barmodel", "mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}, {"k": "barbuilder", "story": "Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?", "target": {"mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}}, {"k": "column", "op": "÷", "a": 735, "b": 6}],

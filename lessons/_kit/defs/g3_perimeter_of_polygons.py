@@ -182,7 +182,7 @@ L["guide"] = guide(
     avoid="A length × width formula; counting squares inside (that is area); thinking unlabeled sides are equal when the shape is not regular.",
     strands=["multiplication (fluency)", "length (last week)", "angles (last month)", "addition (last term)"],
     checks=["6 + 7 + 4 = 17.", "40 − 37 = 3.", "Perimeter is the distance all the way around."],
-    gate="if students cannot add a string of 3 or 4 lengths, stop and practice adding in pairs first (TA pre-teach). Every perimeter here is an addition.",
+    gate="if students cannot add a string of 3 or 4 lengths, stop and practice adding in pairs first (instructional assistant pre-teach). Every perimeter here is an addition.",
     vocab=[("perimeter", "the distance all the way around a shape"), ("regular polygon", "all sides equal and all angles equal"),
            ("irregular polygon", "not all sides or not all angles are equal")],
     words=["“Show me the perimeter: trace all the way around.”", "“Is it regular? Are the sides AND the angles equal?”",
@@ -221,7 +221,7 @@ _NOTES = {
           tools=[NL(35, 40, [[37, 40, "+3"]])]),
         N("In this problem we say what perimeter means.", "Perimeter is the edge, all the way around, not the space inside.", ["Trace the edge of a book.", "Say “around”.", "Circle."],
           "Point to the edge and say “perimeter”.", "Trace a book's edge with a finger.", "Circling “space inside” (area). Response: “Perimeter is the edge.”",
-          stuck="Gate: if adding 3 numbers is not secure, run the TA pre-teach first.", tools=[RU]),
+          stuck="Gate: if adding 3 numbers is not secure, run the instructional assistant pre-teach first.", tools=[RU]),
     ],
     "ido": [
         N("In this problem we find the regular polygon.", "Regular needs equal sides AND equal angles. The rhombus has equal sides, but 2 thin and 2 wide angles.",

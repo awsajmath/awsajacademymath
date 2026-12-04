@@ -291,7 +291,7 @@ _SUP = {
   _sup(["Put out 10 bundles and 6 straws.", "Count bundles: 10 ... 100. Count on: 101 ... 106."],
        ["Draw 10 tens sticks and 6 dots.", "Write 100, then 106."],
        "“10 tens are 100. 6 more is 106.”", [{"k": "bundles", "tens": 10, "ones": 6}, _hw(101, 110, [106])]),
-  _sup(["Lay number cards 96 to 120 in rows of 10.", "Turn over 98, 100, 107, 109, 118, 120.", "Name each hidden card from its neighbours."],
+  _sup(["Lay number cards 96 to 120 in rows of 10.", "Turn over 98, 100, 107, 109, 118, 120.", "Name each hidden card from its neighbors."],
        ["Draw the 3 rows of 5.", "Draw arrows: across is 1 more, down is 10 more."],
        "“Look beside it: 1 more. Look above it: 10 more.”", [_hw(91, 120, [98, 100, 107, 109, 118, 120])]),
   _sup(["Show 10 bundles and 9 straws: 109.", "Add 1 straw. Bundle the loose 10: 110.", "Is that 200 straws? No."],

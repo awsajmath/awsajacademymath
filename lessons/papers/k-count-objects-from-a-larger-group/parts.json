@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-count-objects-from-a-larger-group",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-objects-from-a-larger-group/warmup-core.json",
+    "support": "lessons/papers/k-count-objects-from-a-larger-group/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-count-objects-from-a-larger-group/homework-core.json",
+    "support": "lessons/papers/k-count-objects-from-a-larger-group/homework-support.json"
+   }
+  }
+ ]
+}

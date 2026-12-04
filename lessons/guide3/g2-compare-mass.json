@@ -1,0 +1,194 @@
+{
+ "slug": "g2-compare-mass",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare masses in grams and kilograms.",
+   "ask": "Which is heavier, 1 kg or 900 g?",
+   "look_for": {
+    "right": "1 kg, because 1 kg is 1,000 g.",
+    "mistake": "Comparing only the numbers: 900 is bigger than 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4 × 5?",
+   "look_for": {
+    "right": "1: 20 · 2: 43 · 3: 12 · 4: 3",
+    "mistake": "Writing 9 for 4 × 5: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many feet are in 1 yard?",
+   "look_for": {
+    "right": "1: 20 · 2: 43 · 3: 12 · 4: 3",
+    "mistake": "Writing 12: inches in a foot."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Which is heavier, 1 kg or 100 g?",
+   "look_for": {
+    "right": "A: melon · B: 1 kg · C: >",
+    "mistake": "Circling 100 g because the number is bigger."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which side of the balance went down?",
+   "look_for": {
+    "right": "A: melon · B: 1 kg · C: >",
+    "mistake": "Circling the apple."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Look at the unit first: kilograms are heavier than grams.",
+   "ask": "How many grams are in 1 kg?",
+   "look_for": {
+    "right": "1,000 g",
+    "mistake": "Comparing only the numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The side that goes down is heavier.",
+   "ask": "Is the book heavier or lighter than the can?",
+   "look_for": {
+    "right": "heavier",
+    "mistake": "Circling lighter."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The units are the same, so I compare the numbers.",
+   "ask": "Which sign goes between 3 kg and 6 kg?",
+   "look_for": {
+    "right": "3 kg < 6 kg",
+    "mistake": "Writing >."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The numbers are the same, but kilograms are heavier.",
+   "ask": "Which sign goes between 100 g and 100 kg?",
+   "look_for": {
+    "right": "100 g < 100 kg",
+    "mistake": "Writing = because the numbers match."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Read the number the pointer is on.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "400 g",
+    "mistake": "Writing 4, not 400."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Kilograms are heavier than grams.",
+   "ask": "Which sign goes between 750 g and 50 kg?",
+   "look_for": {
+    "right": "750 g < 50 kg",
+    "mistake": "Writing > because 750 is bigger."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The kilograms are the same, so compare the grams.",
+   "ask": "Which is heavier, 12 kg 750 g or 12 kg 600 g?",
+   "look_for": {
+    "right": "12 kg 750 g > 12 kg 600 g",
+    "mistake": "Writing =."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1 kg is 1,000 g.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which sign goes between 300 g and 3 kg?",
+   "look_for": {
+    "right": "1: the apple · 2: 5 kg > 2 kg · 3: 600 g · 4: 300 g < 3 kg · 5: 400 g, 1 kg, 3 kg",
+    "mistake": "Writing > because 300 is bigger."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is the order from lightest to heaviest?",
+   "look_for": {
+    "right": "1: the apple · 2: 5 kg > 2 kg · 3: 600 g · 4: 300 g < 3 kg · 5: 400 g, 1 kg, 3 kg",
+    "mistake": "Circling the melon as lighter."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which sign goes between 900 g and 1 kg?",
+   "look_for": {
+    "right": "1: 900 g < 1 kg · 2: 1 kg 300 g < 3 kg 300 g",
+    "mistake": "Writing > because 900 is bigger than 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The kilograms are the same, so compare the grams.",
+   "ask": "Which is heavier, 12 kg 750 g or 12 kg 600 g?",
+   "look_for": {
+    "right": "12 kg 750 g > 12 kg 600 g",
+    "mistake": "Writing =."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1 kg is 1,000 g.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Read both parcels, then compare.",
+   "ask": "Which parcel is heavier?",
+   "look_for": {
+    "right": "B (700 g)",
+    "mistake": "Circling A."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The kilograms are the same, so compare the grams.",
+   "ask": "Which is heavier, 2 kg 400 g or 2 kg 900 g?",
+   "look_for": {
+    "right": "2 kg 400 g < 2 kg 900 g",
+    "mistake": "Writing =."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Kilograms are heavier than grams.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "heavier; heavier",
+    "mistake": "Agreeing with Tiny."
+   }
+  }
+ ]
+}

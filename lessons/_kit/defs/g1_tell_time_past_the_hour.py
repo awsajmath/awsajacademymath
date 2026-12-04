@@ -85,7 +85,7 @@ L["guide"] = guide(
     avoid="Minutes to the hour (25 to, 20 to): the next step.",
     strands=["addition (fluency)", "time (last week)", "position (last week)", "add tens (last term)"],
     checks=["Quarter past 6.", "5, 10, 15, 20, 25.", "The minute hand is the long hand."],
-    gate="if quarter past and half past are not secure, run the TA pre-teach first (quarter past on 3, half past on 6 with the hour hand halfway).",
+    gate="if quarter past and half past are not secure, run the instructional assistant pre-teach first (quarter past on 3, half past on 6 with the hour hand halfway).",
     vocab=[("minutes past", "minutes after the hour"), ("minute hand", "the long hand"), ("1 hour", "60 minutes")],
     words=["“Count in 5s round the clock.”", "“Which number does the minute hand point to? Count in 5s to it.”",
            "“What do you notice about the hour hand?”", "“It is ___ minutes past ___.”"],
@@ -117,7 +117,7 @@ attach(L, {
     "prereq": [
         N("In this problem we read quarter past 6.", "Minute hand on 3: quarter past; hour hand just past 6.", ["Minute hand: 3.", "Hour hand: just past 6.", "Write 6."],
           "Frame: “It is quarter past 6.”", "A pupil clock set to the time.", "Writing 3. Response: “The short hand tells the hour.”", tools=[CLK(6, 15)],
-          stuck="Gate: if quarter past is not secure, run the TA pre-teach first."),
+          stuck="Gate: if quarter past is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we count in 5s.", "Counting in 5s goes 5, 10, 15, 20, 25.", ["Say 5, 10, 15.", "Go on: 20, 25.", "Write 20 and 25."],
           "Choral count in 5s with a clap.", "Use a number line in 5s.", "Writing 16, 17. Response: “Add 5 each time.”", tools=[NL5]),
         N("In this problem we name the minute hand.", "The minute hand is the long hand.", ["Think: minute hand.", "Circle long."],

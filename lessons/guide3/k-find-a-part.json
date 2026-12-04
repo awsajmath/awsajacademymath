@@ -1,0 +1,22 @@
+{"slug": "k-find-a-part",
+ "slides": [
+  {"n": 1, "say": "Today we will find the other part.", "ask": "What will we learn today?", "look_for": {"right": "Find the other part when I know the whole and one part.", "mistake": "Adds the numbers (4 + 5 = 9)."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 7 · 2: the bottom line · 3: 30 · 4: the triangle (3rd shape)", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 7 · 2: the bottom line · 3: 30 · 4: the triangle (3rd shape)", "mistake": "Writes 21."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What goes in the boxes?", "look_for": {"right": "A: 2 · B: 6 · C: 8", "mistake": "Writes 6 (adding 2 and 4)."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is the whole?", "look_for": {"right": "A: 2 · B: 6 · C: 8", "mistake": "Writes 4 or 44."}},
+  {"n": 6, "say": "Let's learn 3 words: whole, part, the other part.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Adds the two numbers you can see."}},
+  {"n": 7, "say": "There are 5 coins.", "ask": "What is the coins under the cup?", "look_for": {"right": "1 coin. 4 + 1 = 5", "mistake": "Says 9 (adding 4 and 5)."}},
+  {"n": 8, "say": "The whole is 10 and one part is 6.", "ask": "What is the other part?", "look_for": {"right": "4. 6 + 4 = 10", "mistake": "Writes 16 or 10 in the box."}},
+  {"n": 9, "say": "Let's find the hidden part.", "ask": "What is the hidden part?", "look_for": {"right": "7. 3 + 7 = 10", "mistake": "Counts up on fingers from 3."}},
+  {"n": 10, "say": "7 children: 2 wear glasses.", "ask": "What goes in the box?", "look_for": {"right": "5 children. 2 + 5 = 7", "mistake": "Writes 9 (adding 7 and 2)."}},
+  {"n": 11, "say": "Let's find Tiny's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 4 = 6", "mistake": "Says 10 (adding 4 and 6)."}},
+  {"n": 12, "say": "Turn to your page and start at 1 star.", "ask": "What is the marbles in the cup?", "look_for": {"right": "1: 3 marbles. 3 + 5 = 8 · 2: 2 blue crayons. 2 + 6 = 8", "mistake": "Writes 13 (adding 5 and 8)."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 marbles. 3 + 5 = 8 · 2: 2 blue crayons. 2 + 6 = 8", "mistake": "Writes 13 (adding 5 and 8)."}},
+  {"n": 14, "say": "Show me what you learned today.", "ask": "What number is missing?", "look_for": {"right": "3. 2 + 3 = 5", "mistake": "Writes 7 (adding 5 and 2)."}},
+  {"n": 15, "say": "Let's find Tiny's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 4 = 6", "mistake": "Says 10 (adding 4 and 6)."}},
+  {"n": 16, "say": "The whole 5 is first.", "ask": "What is the missing part?", "look_for": {"right": "4. 5 = 4 + 1", "mistake": "Writes 6 (adding 5 and 1)."}},
+  {"n": 17, "say": "Let's find Kim's number.", "ask": "What is the number?", "look_for": {"right": "7. 7 + 2 = 9", "mistake": "Says 11 (adding 2 and 9)."}},
+  {"n": 18, "say": "Let's check this sentence.", "ask": "Is it true or false?", "look_for": {"right": "False. 3 + 6 = 9, so the other part is 6", "mistake": "Says true without checking."}},
+  {"n": 19, "say": "Let's complete 3 + ___ = 7.", "ask": "What goes in the box?", "look_for": {"right": "4. 3 + 4 = 7, the bond to 7 for 3 is 4", "mistake": "Writes 10 (adding 3 and 7)."}}
+ ]}

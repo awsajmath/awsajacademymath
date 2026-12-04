@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Reciting the 2 times-table without linking multiple, even and the ones digit.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition of 2.</li><li>Count on in 2s from 24.</li><li>Groups of 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot count in 2s, use the TA pre-teach first (counting stick in 2s; link to the 2 times-table).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot count in 2s, use the instructional assistant pre-teach first (counting stick in 2s; link to the 2 times-table).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 2</b> = a number we land on counting in 2s</li><li><b>even</b> = splits into 2 equal groups</li><li><b>ones digit</b> = the last digit</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next multiple of 2? The one before?”</li><li>“Which digit tells you if it is a multiple of 2?”</li><li>“Can it split into groups of 2 with none left over?”</li></ul>
 <h4>Routine</h4><p>Jump in 2s, read the ones digit, say even or odd, justify. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -143,7 +143,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as the class says it. Frame: “After 28 comes ___.”",
         tier2="Count along a number line in 2s.",
         watch="29 (adding 1). Response: “Each step is 2. 28 and 2 more is…?”",
-        stuck="Gate: if counting in 2s is not secure, use the TA pre-teach (counting stick in 2s) first."),
+        stuck="Gate: if counting in 2s is not secure, use the instructional assistant pre-teach (counting stick in 2s) first."),
     _gd(point="Count groups of 2.", say="“How many groups of 2?”",
         ell="Point to each plate: “one group of 2…” Frame: “There are ___ groups.”",
         tier2="Students touch each plate and tally one mark per plate.",

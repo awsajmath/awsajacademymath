@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Saying color sorting is wrong: it is a real rule. The words vertex and polygon (later).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, length, number, counting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a triangle.</li><li>Count the sides of a rectangle: 4.</li><li>A turned square is still a square.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot name and count the sides of a triangle and a square, run the TA pre-teach (odd one out) first.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name and count the sides of a triangle and a square, run the instructional assistant pre-teach (odd one out) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put things into groups</li><li><b>side</b> = a straight edge of a shape</li><li><b>rule</b> = how we choose the group</li></ul>
 <h4>Teacher words</h4><ul><li>“How have these shapes been sorted?”</li><li>“What is the same about this group?”</li><li>“Can you sort them a different way?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, sort it. Choral, partner, alone.</p>""",
@@ -148,7 +148,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the triangle.", steps=["Look at each shape.", "Count the sides: 3 is a triangle.", "Circle it."], tools=[sh("square", "triangle", "circle")],
         point="Name a triangle by its 3 sides.", say="“Which one has 3 sides?”", ell="Point and name: square, triangle, circle.", tier2="Hold a real triangle tile next to the picture.",
         watch="Circling the square. Response: “Count the sides. A triangle has 3.”",
-        stuck="Gate: if naming is shaky, run the TA pre-teach first."),
+        stuck="Gate: if naming is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count the sides of a rectangle.", steps=["Trace each side with a finger.", "Count: 1, 2, 3, 4.", "Write 4."], tools=[sh("rectangle")],
         point="Count sides.", say="“Go around once.”", ell="Gesture: slide a finger along a side for “side”.", tier2="Put a counter on each side.",
         watch="Writing 2 (only the long sides). Response: “Count the short sides too.”"),

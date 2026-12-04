@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-compare-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-compare-objects/warmup-core.json",
+    "support": "lessons/papers/g1-compare-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-compare-objects/homework-core.json",
+    "support": "lessons/papers/g1-compare-objects/homework-support.json"
+   }
+  }
+ ]
+}

@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Leading with the × symbol or the word “times” before the stem is secure. Only counting the total.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: place value (last month), add 2-digit numbers (last week), time (last term), money in dirhams (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group reliably, one by one.</li><li>Equal or not equal? How do you know?</li><li>Equal means the same.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot count a group one by one, stay here: every number in the stem rests on it. Run the TA pre-teach first (8 counters into 2 equal groups, then 4 unequal).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot count a group one by one, stay here: every number in the stem rests on it. Run the instructional assistant pre-teach first (8 counters into 2 equal groups, then 4 unequal).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>not equal</b> = not the same</li><li><b>altogether</b> = the total</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the groups equal or not equal? How do you know?”</li><li>“How can you make the groups equal?”</li><li>“How many equal groups? How many in each?”</li><li>“Show me with the counters.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -169,7 +169,7 @@ finish(L, {
              say="“Touch each one and count.”", ell="Count aloud together, pointing. Frame: “There are ___ in the group.”",
              tier2="Give 6 real counters on a plate. Move each one as it is counted.",
              watch="Counting a counter twice or skipping one. Response: “Touch and move each one. Count again.”",
-             stuck="Gate: if counting one by one is not secure, run the TA pre-teach before the lesson.", tools=[CT(6)]),
+             stuck="Gate: if counting one by one is not secure, run the instructional assistant pre-teach before the lesson.", tools=[CT(6)]),
         dict(intro="In this problem we check if the groups are equal.", point="Equal means the same number in every group, so we count what is on each plate.",
              say="“Count each plate. Are they all the same?”",
              ell="Teach “equal” with two hands level, “not equal” with one hand up. Frame: “They are not equal because ___.”",

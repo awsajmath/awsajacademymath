@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-flexibly-partition-numbers-to-100",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-flexibly-partition-numbers-to-100/warmup-core.json",
+    "support": "lessons/papers/g1-flexibly-partition-numbers-to-100/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-flexibly-partition-numbers-to-100/homework-core.json",
+    "support": "lessons/papers/g1-flexibly-partition-numbers-to-100/homework-support.json"
+   }
+  }
+ ]
+}

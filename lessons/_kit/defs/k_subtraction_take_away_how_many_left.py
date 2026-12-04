@@ -128,7 +128,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="8 counters. Cross out 2. Write the subtraction.", svg=tfx(8, 0, cell=34), work=sub(), a="8 − 2 = 6"),
-        dict(wide=True, prompt="Ron has 7 sweets. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.", svg=rowx("sweet", 7, 3, s=36),
+        dict(wide=True, prompt="Ron has 7 candies. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.", svg=rowx("sweet", 7, 3, s=36),
              work=TF + sub(), a="False. 7 − 3 = 4"),
     ],
 )
@@ -143,7 +143,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Starting the subtraction with the smaller number (3 − 7 = 4 cannot be done). Dropping the story before the sentence is secure. Number lines are the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, compare, number track, part-whole.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Take away by crossing out (last step): 6 counters, 2 crossed out, 4 are left.</li><li>Count to 10: 9 counters.</li><li>Read the − sign: “take away”.</li></ul>
-<div class="dnm"><b>Gate:</b> if children cannot yet take away and say how many are left, run the TA pre-teach first: a tower of 6 cubes, take 2 away, “First 6, then 2 taken away, now 4.”</div>""",
+<div class="dnm"><b>Gate:</b> if children cannot yet take away and say how many are left, run the instructional assistant pre-teach first: a tower of 6 cubes, take 2 away, “First 6, then 2 taken away, now 4.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>take away</b> = move some away</li><li><b>left</b> = what is still there</li><li><b>whole</b> = all of it, at the start</li></ul>
 <h4>Teacher words</h4><ul><li>“How many were there first?”</li><li>“Then what happened? How many were taken away?”</li><li>“How many are left now?”</li><li>“Which number was there first? That one goes at the start.”</li><li>“What is the subtraction?”</li></ul>
 <h4>Routine</h4><p>See it, cross it out, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -172,7 +172,7 @@ for p, g in zip(L["prereq"], [
         point="Take away by crossing out (last step): count only the ones left.", say="“Crossed out means taken away. Count the ones still there.”",
         ell="Teach “left”: point to the counters still there. Frame: “There are ___ left.”", tier2="Cover the crossed out counters with a hand, then count.",
         watch="Writing 6 or 2. Response: “Point to the ones still there. Count those.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (tower of 6 cubes, take 2 away) before the main lesson."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (tower of 6 cubes, take 2 away) before the main lesson."),
     _gd(intro="In this problem we count 9 counters.", steps=["Touch each counter once.", "Count: 1, 2, 3 ... 9.", "Write 9."], tools=[TFR(9), CTR(9)],
         point="Count reliably to 10: the last number says how many.", say="“Touch and count. How many?”",
         ell="Choral count with a finger on each counter.", tier2="The top row is 5. Count on: 6, 7, 8, 9.",
@@ -274,10 +274,10 @@ for p, g in zip(L["exit"], [
         point="Cross out, count what is left, write the whole first.", reveals="Crosses out, counts left, writes 8 − 2 = 6. Students who write 2 − 8 or 8 − 6 need tomorrow's pre-teach.",
         ell="Read the question aloud and point to the counters.", tier2="Read aloud; allow real counters.",
         watch="Writing 8 − 6 = 2 or 2 − 8 = 6. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we check Ron. Ron writes 3 − 7 = 4.", steps=["First Ron had 7 sweets.", "Ron ate 3.", "The whole, 7, goes first.", "Circle false. Write 7 − 3 = 4."],
+    _gd(intro="In this problem we check Ron. Ron writes 3 − 7 = 4.", steps=["First Ron had 7 candies.", "Ron ate 3.", "The whole, 7, goes first.", "Circle false. Write 7 − 3 = 4."],
         tools=[CTR(7), PWT(7, 3, 4)],
         point="The whole goes first in a subtraction.", reveals="False: 7 − 3 = 4. Knows the order of a subtraction.",
-        ell="Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the story aloud.", tier2="Read aloud; let them point to the 7 sweets first.",
+        ell="Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the story aloud.", tier2="Read aloud; let them point to the 7 candies first.",
         watch="Circling True because the numbers are right. Note it for tomorrow."),
 ]): p["guide"] = g
 
@@ -359,7 +359,7 @@ add_support(L, {
     ],
     "exit": [
         T(8, 2, "“8 take away 2 leaves 6.”"),
-        S(["Hold 7 sweets (counters). Eat 3: move them away.", "4 are left. Which number did we start with? 7."], ["Draw 7 circles. Cross out 3.", "Write the whole first: 7 \u2212 3 = 4."],
+        S(["Hold 7 candies (counters). Eat 3: move them away.", "4 are left. Which number did we start with? 7."], ["Draw 7 circles. Cross out 3.", "Write the whole first: 7 \u2212 3 = 4."],
           "“Ron started with 3. The whole, 7, goes first. False.”", [CTR(7), PWT(7, 3, 4)]),
     ],
 })

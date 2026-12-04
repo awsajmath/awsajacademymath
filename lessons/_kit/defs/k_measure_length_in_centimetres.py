@@ -137,7 +137,7 @@ L = dict(
 )
 
 # ---------- Guide D (Y1 Spr B4 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure length in centimetres"
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure length in centimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1HizB1wVSdqk3Tf6uLB4DYlAs1gip8R49/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A centimeter (cm) is a standard unit of length; measure with a ruler by lining the start up with 0 and reading the end number: “The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.”</p>
@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>mm, half centimeters and meters. Counting the gaps between marks like cubes.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), number line to 20 (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Longer and shorter: circle the longer pencil.</li><li>Measure with cubes: the train is 6 cubes long.</li><li>Count on to 15: after 7 comes 8.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say why big and small cubes give different counts, pause: this is why we need a standard unit, the centimeter. Run the TA pre-teach (measure in cubes, then explore 15 cm rulers).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say why big and small cubes give different counts, pause: this is why we need a standard unit, the centimeter. Run the instructional assistant pre-teach (measure in cubes, then explore 15 cm rulers).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>centimeter (cm)</b> = a small unit of length; it is always the same size</li><li><b>ruler</b> = a tool to measure length in cm</li><li><b>length</b> = how long something is</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the start lined up with 0?”</li><li>“What number is the end lined up with?”</li><li>“So how long is it, in centimeters?”</li><li>“Nearer to which number? That is the nearest cm.”</li></ul>
 <h4>Routine</h4><p>See it, touch 0, say the end number, write the cm. Rehearse: choral, partner, on your own.</p>""",
@@ -170,7 +170,7 @@ for p, g in zip(L["prereq"], [
         tier2="Line up 2 real pencils at one end.", watch="Circling the thicker or the top pencil without looking. Response: “Look at the ends. Which goes further?”"),
     _gd(point="Measure with cubes: count each cube once.", say="“How many cubes long?”", ell="Frame: “It is 6 cubes long.”",
         tier2="Touch each cube as you count.", watch="Counting a cube twice. Response: “Touch each cube once.”",
-        stuck="Gate: if counting the cubes is not secure, run the TA pre-teach (measure in cubes) first."),
+        stuck="Gate: if counting the cubes is not secure, run the instructional assistant pre-teach (measure in cubes) first."),
     _gd(point="Count on: the numbers on a ruler go up in 1s.", say="“6, 7, what comes next?”", ell="Choral count with a finger on a ruler.",
         tier2="Point along a real ruler from 0.", watch="Circling 9. Response: “Count again: 6, 7, 8.”"),
 ]): p["guide"] = g

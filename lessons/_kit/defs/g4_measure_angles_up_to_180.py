@@ -142,7 +142,7 @@ attach(L, {
           "Frame: “It is obtuse, so 110°.”", "Color the left 0.", "Reading 70. Response: “Which 0 is on the arm?”", tools=[PR(110)]),
         N("In this problem we estimate.", "Wider than a right angle, so more than 90°. Only 140° is more than 90.", ["Hold the right angle.", "Wider: more than 90.", "Circle 140°."],
           "Read the 3 choices aloud.", "Paper right angle.", "Circling 40°. Response: “Is it wider than the corner?”", tools=[AN(140)]),
-        N("In this problem we measure to the nearest 5° (test question).", "Small marks are 1°. 130, then 5 marks: 135.", ["Obtuse.", "Count from 0 on the arm.", "130, then 5 marks.", "135°."],
+        N("In this problem we measure to the nearest 5°.", "Small marks are 1°. 130, then 5 marks: 135.", ["Obtuse.", "Count from 0 on the arm.", "130, then 5 marks.", "135°."],
           "Frame: “The angle is 135°.”", "Point to the long mark at 5.", "Writing 130. Response: “Count the small marks.”", tools=[PR(135)]),
     ],
     "youdo": [
@@ -152,7 +152,7 @@ attach(L, {
           "Color the left 0.", "Reading 150. Response: “Which 0 is on the arm?”", tell="“Find the 0 on the arm.”", tools=[PR(30)]),
         N("In this problem we decide acute or obtuse.", "Wider than a right angle: obtuse.", ["Hold a right angle on it.", "Wider: obtuse."], "Frame: “It is obtuse.”",
           "Paper right angle.", "Circling acute. Response: “Is it wider than the corner?”", tell="“Use a square corner to check.”", tools=[AN(100)]),
-        N("In this problem we measure to the nearest 5° (test question).", "Arm on the left 0; 130 then 5: 135. Obtuse.", ["Obtuse.", "0 on the left arm.", "130, then 5 marks."],
+        N("In this problem we measure to the nearest 5°.", "Arm on the left 0; 130 then 5: 135. Obtuse.", ["Obtuse.", "0 on the left arm.", "130, then 5 marks."],
           "Frame: “The angle is 135°.”", "Count the small marks aloud.", "Writing 45. Response: “Is it obtuse?”", tell="“After the 10s, count the small marks.”", tools=[PR(135)]),
         N("In this problem we read 85°.", "Just less than a right angle: 80, then 5: 85.", ["Acute (just).", "0 on the arm.", "80, then 5 marks."],
           "Frame: “It is acute, so 85°.”", "Paper right angle.", "Reading 95. Response: “Smaller or bigger than 90?”", tell="“Close to 90: check carefully.”", tools=[PR(85)]),

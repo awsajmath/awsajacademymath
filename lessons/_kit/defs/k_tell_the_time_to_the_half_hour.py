@@ -111,7 +111,7 @@ L["guide"] = guide(
     avoid="Minutes past, digital times, “quarter”. Leaving the hour hand on a number.",
     strands=["counting (fluency)", "position (last week)", "compare (last month)", "addition (last month)"],
     checks=["4 o’clock.", "The long hand is the minute hand.", "Halfway between 5 and 6."],
-    gate="if “halfway between two numbers” is not secure, run the TA pre-teach number line first (halfway between 5 and 6, 9 and 10).",
+    gate="if “halfway between two numbers” is not secure, run the instructional assistant pre-teach number line first (halfway between 5 and 6, 9 and 10).",
     vocab=[("half past", "the minute hand points to 6"), ("halfway", "in the middle"), ("hour hand", "the short hand")],
     words=["“Where is the long hand? On 6: half past.”", "“The short hand is between which 2 numbers?”",
            "“Which number has it just passed?”", "“It is half past ___.”"],
@@ -145,7 +145,7 @@ attach(L, {
           "Frame: “The minute hand is long.”", "Lay 2 pencils side by side.", "Circling short. Response: “The minute hand is the long hand.”", tools=[CLK(3)]),
         N("In this problem we find halfway between 5 and 6.", "Halfway is in the middle of 2 numbers.", ["Find 5 and 6.", "The arrow is in the middle.", "Write 6."],
           "Frame: “It is halfway between 5 and 6.”", "Walk along a floor number line and stop halfway.", "Writing 5. Response: “5 and what?”",
-          stuck="Gate: if halfway is not secure, run the TA pre-teach number line first."),
+          stuck="Gate: if halfway is not secure, run the instructional assistant pre-teach number line first."),
     ],
     "ido": [
         N("In this problem we read half past 1.", "The long hand has gone half way round, to 6. The short hand has gone half way from 1 to 2. It has passed 1, so it is half past 1.",

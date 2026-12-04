@@ -133,7 +133,7 @@ L["guide"] = guide(
     avoid="“Bigger” or “smaller” for length: say longer, shorter, taller. Measuring with units (next step).",
     strands=["counting (fluency)", "addition within 5 (last term)", "compare numbers (last month)", "shape (last term)"],
     checks=["Circle the tall tower.", "Circle the long ribbon.", "Tall is a height word."],
-    gate="if a child does not know long, short and tall, stop. TA pre-teach: hold up a long and a short pencil, then a tall and a short bottle, and name each.",
+    gate="if a child does not know long, short and tall, stop. instructional assistant pre-teach: hold up a long and a short pencil, then a tall and a short bottle, and name each.",
     vocab=[("longer", "goes further"), ("shorter", "does not go as far"), ("taller", "goes higher")],
     words=["“Do they start at the same place?”", "“Look at the other end. Which goes further?”",
            "“Say it both ways: longer than, shorter than.”", "“It stands up: is it taller or shorter?”"],
@@ -170,7 +170,7 @@ attach(L, {
         N("In this problem we choose a height word.", "Tall is for things that stand up: height.",
           ["Height is how high.", "Tall is a height word.", "Circle tall."], "Read both words aloud with a gesture.", "Show a tall bottle and a long pencil.",
           "Circling long. Response: “Long is for things lying flat.”",
-          stuck="Gate: if long, short and tall are not known, run the TA pre-teach first.", tools=[HT("bottle", 7, "pencil", 3)]),
+          stuck="Gate: if long, short and tall are not known, run the instructional assistant pre-teach first.", tools=[HT("bottle", 7, "pencil", 3)]),
     ],
     "ido": [
         N("In this problem we compare a pen and a pencil.", "They start at the same line, so the one that goes further is longer.",

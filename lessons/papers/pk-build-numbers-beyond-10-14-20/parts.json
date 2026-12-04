@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-build-numbers-beyond-10-14-20",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-build-numbers-beyond-10-14-20/warmup-core.json",
+    "support": "lessons/papers/pk-build-numbers-beyond-10-14-20/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-build-numbers-beyond-10-14-20/homework-core.json",
+    "support": "lessons/papers/pk-build-numbers-beyond-10-14-20/homework-support.json"
+   }
+  }
+ ]
+}

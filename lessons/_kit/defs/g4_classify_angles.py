@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="Measuring with a protractor (next steps). Judging by the length of the lines (Tiny). Calling 180° obtuse. Reading a reflex angle as acute.",
     strands=["multiplication (fluency)", "rounding (last term)", "decimals (last month)", "subtraction (earlier grade)"],
     checks=["A right angle = 90°.", "A straight line = 180°.", "The angle is less than a right angle."],
-    gate="if “right angle = 90°, straight line = 180°” is not secure, stop and run the TA pre-teach: fold paper corners, put 2 together to make a straight line.",
+    gate="if “right angle = 90°, straight line = 180°” is not secure, stop and run the instructional assistant pre-teach: fold paper corners, put 2 together to make a straight line.",
     vocab=[("acute angle", "less than 90°"), ("obtuse angle", "greater than 90° and less than 180°"), ("reflex angle", "greater than 180°")],
     words=["“Is this angle bigger or smaller than a right angle?”", "“Is it greater than a straight line? Then it is reflex.”",
            "“Compare it with the corner. Do not look at the line length.”", "“What fact helps you decide?”"],
@@ -138,7 +138,7 @@ attach(L, {
         N("In this problem we compare with a right angle.", "The angle fits inside the paper corner, so it is less than a right angle.",
           ["Put the paper corner on the angle.", "Does the angle fit inside?", "Circle less than."], "Frame: “It is less than a right angle.”",
           "Use a paper corner.", "Circling greater than (long lines). Response: “Look at the opening, not the lines.”",
-          stuck="Gate: if 90° and 180° are not secure, run the TA pre-teach first.", tools=[PR(50)]),
+          stuck="Gate: if 90° and 180° are not secure, run the instructional assistant pre-teach first.", tools=[PR(50)]),
     ],
     "ido": [
         N("In this problem we name an acute angle.", "It is smaller than a right angle, so it is less than 90°: acute.",

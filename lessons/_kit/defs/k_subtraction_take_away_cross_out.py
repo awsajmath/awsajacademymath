@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The − sign and “equals”: that is the next step. Say the story in words today.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), tens (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a set to 10: 6 apples.</li><li>Whole and part: the whole is 5.</li><li>Find the other part: the whole is 4, one part is 3, the other part is 1.</li></ul>
-<div class="dnm"><b>Gate:</b> if children cannot count a set or name the whole, stay here. Run the TA pre-teach “pirate treasure”: take some coins away, count what is left.</div>""",
+<div class="dnm"><b>Gate:</b> if children cannot count a set or name the whole, stay here. Run the instructional assistant pre-teach “pirate treasure”: take some coins away, count what is left.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>take away</b> = some go away</li><li><b>left</b> = still there</li><li><b>whole</b> = all of them at the start</li></ul>
 <h4>Teacher words</h4><ul><li>“How many are there to start with: the whole?”</li><li>“Cross out the ones that are taken away.”</li><li>“How many are left now?”</li><li>“Tell me the story: First … Then … Now …”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Act it out with counters first, then cross out on paper.</p>""",
@@ -138,7 +138,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "partwhole", "whole": 4, "parts": [3, "?"], "answer": 1}, CT(4)],
         point="Whole and part: what is left when 3 of the 4 go is the other part.", ell="Frame: “The other part is 1.”", tier2="Hold 4 counters; hide 3 in your hand; count what is left.",
         watch="Writing 7 (adding). Response: “There are only 4. Can a part be 7?”",
-        stuck="Gate: if whole and part are not secure, run the TA pre-teach before crossing out."),
+        stuck="Gate: if whole and part are not secure, run the instructional assistant pre-teach before crossing out."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: take away, left, whole.",
                        point="Take away: start with the whole, some go, count what is left. Crossing out shows the ones that are gone.",
@@ -248,7 +248,7 @@ from defs._tgaps import cubes_minus
 _p = dict(stars=2, prompt="5 cubes take away 4 cubes. Write the number sentence.", svg=cubes_minus(5, 4),
           work=fr("{B} − {B} = {B}"), a="5 − 4 = 1",
           guide=_gd(intro="In this problem we see 5 red cubes, take away 4 blue cubes.",
-              point="★★ This is the test picture: cubes − cubes = ___. The − sign means take away. "
+              point="★★ This is the assessment picture: cubes − cubes = ___. The − sign means take away. "
                     "Take 4 away from 5 and 1 is left, so 5 − 4 = 1.",
               steps=["Count the red cubes: 5. Write 5.", "Count the blue cubes: 4. Write 4.",
                      "Say: “5 take away 4.” Cross out 4 of the 5 red cubes.", "Count what is left: 1. Write 1."],

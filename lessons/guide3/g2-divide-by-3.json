@@ -1,0 +1,203 @@
+{
+ "slug": "g2-divide-by-3",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide by 3: share into 3 groups or make groups of 3.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Mixing up 3 groups and groups of 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What comes after 6 when we count in 3s?",
+   "look_for": {
+    "right": "1: 20 · 2: 9, 15 · 3: 8 · 4: 76",
+    "mistake": "Writing 7 or 13: counting in 1s."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 14 − 6?",
+   "look_for": {
+    "right": "1: 20 · 2: 9, 15 · 3: 8 · 4: 76",
+    "mistake": "Writing 12: working out 6 − 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 6 × 3?",
+   "look_for": {
+    "right": "A: 18 · B: 6 and 15 · C: 4",
+    "mistake": "Writing 9 for 6 × 3: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many groups of 3 are in 12?",
+   "look_for": {
+    "right": "A: 18 · B: 6 and 15 · C: 4",
+    "mistake": "Writing 12: counting all the cubes."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Share into 3 groups, or make groups of 3: both give the answer.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Mixing up 3 groups and groups of 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I share 6 children into 3 teams, one at a time.",
+   "ask": "How many are in each team?",
+   "look_for": {
+    "right": "2 in each team. 6 ÷ 3 = 2.",
+    "mistake": "Writing 3: the number of teams."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I put 3 cakes on each plate and count the plates.",
+   "ask": "How many plates are there?",
+   "look_for": {
+    "right": "7 groups of 3. 21 ÷ 3 = 7 plates.",
+    "mistake": "Counting the cakes, not the groups."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count the jumps of 3, not the numbers.",
+   "ask": "How many boxes are there?",
+   "look_for": {
+    "right": "8 jumps. 24 ÷ 3 = 8 boxes.",
+    "mistake": "Counting the numbers 3, 6, 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Circle groups of 3 and count the groups.",
+   "ask": "What is 18 ÷ 3?",
+   "look_for": {
+    "right": "6 groups of 3. 18 ÷ 3 = 6.",
+    "mistake": "Missing a counter."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Share 30 into 3 equal parts.",
+   "ask": "What is 30 ÷ 3?",
+   "look_for": {
+    "right": "10 in each part. 30 ÷ 3 = 10.",
+    "mistake": "Writing 27: taking away 3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each one with groups of 3.",
+   "ask": "Is 27 ÷ 3 = 8 true or false?",
+   "look_for": {
+    "right": "True. False (27 ÷ 3 = 9). True.",
+    "mistake": "Circling True for 27 ÷ 3 = 8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many pencils go in each pot?",
+   "look_for": {
+    "right": "1: 5 in each pot. 15 ÷ 3 = 5. · 2: 9 boxes. 27 ÷ 3 = 9. · 3: No",
+    "mistake": "Drawing unequal pots."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Tiny right that 15 ÷ 3 = 12?",
+   "look_for": {
+    "right": "1: 5 in each pot. 15 ÷ 3 = 5. · 2: 9 boxes. 27 ÷ 3 = 9. · 3: No",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 21 ÷ 3?",
+   "look_for": {
+    "right": "1: 7 · 2: 10",
+    "mistake": "Writing 18: taking away 3."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Share 30 into 3 equal parts.",
+   "ask": "What is 30 ÷ 3?",
+   "look_for": {
+    "right": "10 in each part. 30 ÷ 3 = 10.",
+    "mistake": "Writing 27: taking away 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check each one with groups of 3.",
+   "ask": "Is 27 ÷ 3 = 8 true or false?",
+   "look_for": {
+    "right": "True. False (27 ÷ 3 = 9). True.",
+    "mistake": "Circling True for 27 ÷ 3 = 8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Circle groups of 3 and count them.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "4 groups. 12 ÷ 3 = 4.",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Make groups of 3.",
+   "ask": "What is 9 ÷ 3?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writing 6: taking away 3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count in 3s to 24.",
+   "ask": "How many groups of 3 are in 24?",
+   "look_for": {
+    "right": "8 groups. 24 ÷ 3 = 8.",
+    "mistake": "Writing 21."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count in 3s to 18.",
+   "ask": "What is 18 ÷ 3?",
+   "look_for": {
+    "right": "b) 6",
+    "mistake": "Circling 15: taking away 3."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find all the children first, then divide by 3.",
+   "ask": "How many teams are there?",
+   "look_for": {
+    "right": "15 + 12 = 27. 27 ÷ 3 = 9 teams.",
+    "mistake": "Dividing only the 15 boys."
+   }
+  }
+ ]
+}

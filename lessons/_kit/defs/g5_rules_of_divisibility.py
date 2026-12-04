@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Digit sum for any divisor (it works only for 3 and 9). Teaching a rule for 7.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: decimals, fractions, measurement, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiples: is 96 a multiple of 4?</li><li>The ones digit of 5,462 is 2.</li><li>Add the digits of 801: 9.</li></ul>
-<div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the TA Pre-teach first.</div>""",
+<div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the instructional assistant Pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisible by</b> = divides with no remainder</li><li><b>ones digit</b> = the last digit</li><li><b>digit sum</b> = add all the digits</li></ul>
 <h4>Routine</h4><p>Read the number, find the row for the divisor, do that test, say yes or no, give the rule.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Ones digit: ÷10 ends in 0, ÷5 ends in 0 or 5 (hundred square).</li><li>Digit sum: 513 → 9, so ÷3 and ÷9.</li><li>Two rules: ÷6 = even and ÷3.</li></ol>
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Recall multiples.", say="“Is 96 in the 4 times table?”",
         ell="Frame: “96 is a multiple of 4 because 4 × 24 = 96.”", tier2="Count in 4s from 80: 84, 88, 92, 96.",
         watch="Saying no because 96 is not in the 4 × table to 12. “Count on in 4s from 80.”",
-        stuck="Gate: if multiples are weak, run the TA Pre-teach first."),
+        stuck="Gate: if multiples are weak, run the instructional assistant Pre-teach first."),
     _gd(point="Find the ones digit.", say="“Which digit is in the ones column?”",
         ell="Point to the last digit: “ones digit”.", tier2="Write 5,462 in a place value chart.",
         watch="Writing 5 (the first digit). “Ones is the last digit, on the right.”"),

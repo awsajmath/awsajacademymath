@@ -20,7 +20,7 @@ STYLES = {
     "A_Classic": dict(name="Style A: Classic", mode="line", badge_bg="#111", badge_radius="0", bar_bg="#fff", bar_fg="#111",
                       bar_border="2px solid #111", box_radius="0", ican_bg="#fff", ican_border="2px solid #111",
                       cell_border="1.5px solid #111", body_pt="12.5pt", star="#111"),
-    "B_Accent": dict(name="Style B: One accent colour", mode="fill", badge_bg="#1f4e8c", badge_radius="50%", bar_bg="#1f4e8c", bar_fg="#fff",
+    "B_Accent": dict(name="Style B: One accent color", mode="fill", badge_bg="#1f4e8c", badge_radius="50%", bar_bg="#1f4e8c", bar_fg="#fff",
                      bar_border="2px solid #1f4e8c", box_radius="0", ican_bg="#e8f0fa", ican_border="2px solid #1f4e8c",
                      cell_border="1.5px solid #1f4e8c", body_pt="12.5pt", star="#1f4e8c"),
     "C_Soft": dict(name="Style C: Soft and roomy", mode="tint", badge_bg="#444", badge_radius="50%", bar_bg="#ececec", bar_fg="#111",

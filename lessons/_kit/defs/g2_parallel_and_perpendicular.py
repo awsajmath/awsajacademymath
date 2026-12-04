@@ -117,7 +117,7 @@ L["guide"] = guide(
     avoid="Judging parallel by length (Amir). Saying “not perpendicular” before making the lines longer (Tiny). Only accepting horizontal and vertical lines.",
     strands=["addition (fluency)", "shape (last term)", "lines (last week)", "time (last month)"],
     checks=["Right angle: B.", "A rectangle has 4 right angles.", "The line is horizontal."],
-    gate="perpendicular needs right angle. If students cannot find a right angle with a paper corner, run the TA pre-teach (right angles in a rectangle) first.",
+    gate="perpendicular needs right angle. If students cannot find a right angle with a paper corner, run the instructional assistant pre-teach (right angles in a rectangle) first.",
     vocab=[("parallel", "always the same distance apart; they never meet"), ("perpendicular", "lines that meet at a right angle"),
            ("right angle", "a square corner, a quarter turn")],
     words=["“Is the gap the same all the way along?”", "“If the lines carry on, will they meet?”",
@@ -162,7 +162,7 @@ attach(L, {
         N("In this problem we name a line.", "Horizontal lines go across, like the floor. Vertical lines go up and down.",
           ["Trace the line with a finger.", "Across or up and down?", "Circle horizontal."],
           "Gesture: arm across = horizontal, arm up = vertical.", "Trace the line, then copy it with an arm.", "Circling vertical. Response: “Does it go across like the floor?”",
-          stuck="Gate: if right angles are not secure, run the TA pre-teach before perpendicular."),
+          stuck="Gate: if right angles are not secure, run the instructional assistant pre-teach before perpendicular."),
     ],
     "ido": [
         N("In this problem we check if 2 lines are parallel.", "Parallel lines keep the same gap. The blue gaps are the same, so the lines never meet.",

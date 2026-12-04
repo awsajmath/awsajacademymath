@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Guide3 preview (SAY / ASK / LOOK FOR)</title>
+<!-- Review page for Tim only: not linked from the site. Shows a lesson slide (the real player, in a frame) next to its
+     3 hand-written Guide lines from lessons/guide3/<slug>.json.
+     Use: lessons/guide3/preview.html?slug=g3-what-is-area&n=9   (n = slide number, 1-based; arrow keys step) -->
+<style>
+  @font-face { font-family: Lexend; src: url("../player/fonts/lexend-400.woff") format("woff"); font-weight: 400; }
+  @font-face { font-family: Lexend; src: url("../player/fonts/lexend-700.woff") format("woff"); font-weight: 600 700; }
+  html, body { margin: 0; height: 100%; background: #1d1d1f; font-family: Lexend, "Segoe UI", Arial, sans-serif; }
+  #wrap { display: flex; height: 100vh; }
+  #slide { flex: 1 1 auto; border: 0; height: 100%; background: #fff; min-width: 0; }
+  #panel { flex: 0 0 380px; display: flex; flex-direction: column; background: #eef3fa; border-left: 3px solid #1F4E8C; }
+  #head { background: #1F4E8C; color: #fff; padding: 10px 16px; font-weight: 700; font-size: 17px; }
+  #head small { display: block; font-weight: 400; font-size: 13px; opacity: .85; margin-top: 2px; }
+  #cards { padding: 14px; display: flex; flex-direction: column; gap: 12px; overflow: auto; }
+  .card { background: #fff; border: 2.5px solid; border-radius: 10px; padding: 10px 14px 12px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #fff; border-radius: 4px; padding: 2px 7px; margin-bottom: 6px; }
+  .say { border-color: #1F5FA8; } .say .tag { background: #1F5FA8; }
+  .ask { border-color: #2E7D32; } .ask .tag { background: #2E7D32; }
+  .look { border-color: #B8860B; } .look .tag { background: #8a6a1a; }
+  .say p, .ask p { margin: 0; font-size: 21px; line-height: 1.3; color: #12233d; font-weight: 600; }
+  .ask p { color: #1b4d1f; }
+  .look .row { display: flex; gap: 8px; font-size: 17px; line-height: 1.35; margin-top: 4px; color: #222; }
+  .look .row b { flex: 0 0 auto; font-size: 18px; }
+  .look .ok b { color: #2E7D32; } .look .no b { color: #C0392B; }
+  .look ul { margin: 0; padding-left: 0; list-style: none; }
+  .look li { margin: 1px 0; }
+  .look li i { font-style: normal; font-weight: 700; color: #1F4E8C; margin-right: 4px; }
+  #err { color: #fff; padding: 20px; font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <iframe id="slide" title="Lesson slide"></iframe>
+  <div id="panel">
+    <div id="head">Guide<small id="sub"></small></div>
+    <div id="cards">
+      <div class="card say"><span class="tag">SAY</span><p id="say"></p></div>
+      <div class="card ask"><span class="tag">ASK</span><p id="ask"></p></div>
+      <div class="card look"><span class="tag">LOOK FOR</span>
+        <div class="row ok"><b>&#10003;</b><div id="right"></div></div>
+        <div class="row no"><b>&#10007;</b><div id="mistake"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const slug = q.get('slug') || 'pk-compare-mass';
+  let n = parseInt(q.get('n') || '1', 10);
+  const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  let data, title = slug;
+  try {
+    data = await (await fetch(slug + '.json', { cache: 'no-store' })).json();
+    const html = await (await fetch('../' + slug + '/index.html', { cache: 'no-store' })).text();
+    const id = (html.match(/"id": "([^"]+)"/) || [])[1];
+    const t = (html.match(/"title": "([^"]+)"/) || [])[1];
+    if (t) title = t;
+    // open the slide full size: the player's own Guide panel closed (this page shows the new one)
+    if (id) localStorage.setItem('lesson:' + id + ':guideOpen', 'false');
+  } catch (e) {
+    document.getElementById('wrap').innerHTML = '<div id="err">Could not load ' + esc(slug) + '.json</div>';
+    return;
+  }
+  const frame = document.getElementById('slide');
+  // fold the player's own side deck (old Guide, Supports, Contents) so the slide shows big, as with the new panel
+  frame.addEventListener('load', () => setTimeout(() => {
+    try {
+      const b = frame.contentDocument.getElementById('apCollapse');
+      if (b && /^Fold/.test(b.title)) b.click();
+    } catch (e) { }
+  }, 800));
+  const show = () => {
+    const s = data.slides[n - 1];
+    if (!s) return;
+    document.getElementById('sub').textContent = title + ' · slide ' + n + ' of ' + data.slides.length;
+    document.getElementById('say').textContent = s.say;
+    document.getElementById('ask').textContent = s.ask;
+    const r = s.look_for.right;
+    // several problems ("1: x · 2: y"): one line each
+    const parts = r.split(/\s·\s(?=[0-9A-H]{1,2}:\s)/);
+    document.getElementById('right').innerHTML = parts.length > 1 && /^[0-9A-H]{1,2}:\s/.test(r)
+      ? '<ul>' + parts.map(p => { const m = p.match(/^([0-9A-H]{1,2}):\s(.*)$/); return '<li><i>' + esc(m[1]) + '</i>' + esc(m[2]) + '</li>'; }).join('') + '</ul>'
+      : esc(r);
+    document.getElementById('mistake').textContent = s.look_for.mistake;
+    frame.src = '../' + slug + '/index.html?layout=aplus#slide=' + n;
+  };
+  show();
+  addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' && n < data.slides.length) { n++; history.replaceState(null, '', '?slug=' + slug + '&n=' + n); show(); }
+    if (e.key === 'ArrowLeft' && n > 1) { n--; history.replaceState(null, '', '?slug=' + slug + '&n=' + n); show(); }
+  });
+})();
+</script>
+</body>
+</html>
