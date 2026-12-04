@@ -1,0 +1,10 @@
+G5 | W30 | none | - | Negative numbers | wrm B1 S8 | ccss 6.NS.C.6 | kind standard
+G5 | W30 | none | - | Reflections | wrm B13 S5 | ccss 5.G.A.1 | kind standard
+K | W31 | none | - | Find and make number bonds to 20 | wrm B5 S3 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+K | W31 | none | - | Subtract ones using number bonds | wrm B5 S6 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+G1 | W31 | none | - | Make equal groups – grouping | wrm B5 S7 | ccss 3.OA.A.2 | kind standard
+G2 | W31 | none | - | Related calculations | wrm B4 S2 | ccss 3.NBT.A.3,3.OA.B.5 | kind priority
+G2 | W31 | none | - | Divide by 4 | wrm B3 S10 | ccss 3.OA.A.2,3.OA.C.7 | kind standard
+G2 | W31 | none | - | Divide by 8 | wrm B3 S13 | ccss 3.OA.A.2,3.OA.C.7 | kind standard
+G2 | W31 | none | - | Multiply by 8 | wrm B3 S12 | ccss 3.OA.A.1,3.OA.C.7 | kind standard
+G2 | W31 | none | - | The 8 times-table | wrm B3 S14 | ccss 3.OA.C.7 | kind standard

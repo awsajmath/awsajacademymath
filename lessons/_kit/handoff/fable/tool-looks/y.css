@@ -1,0 +1,47 @@
+/* Option Y "Context actions": a quiet, almost empty window. The header carries the values; the picture
+   carries everything else through small action bubbles. */
+.opt-y .win { background: var(--win); border-radius: 22px; box-shadow: var(--shadow); overflow: hidden; }
+.opt-y .win-bar { height: 58px; padding: 0 6px 0 20px; }
+.opt-y .win-ico { font-size: 20px; opacity: .8; }
+.opt-y .win-title { font-size: calc(16px * var(--z)); color: var(--muted); font-weight: 700; letter-spacing: .01em; }
+.opt-y .win-ctl button { color: var(--muted); border-radius: 14px; }
+.opt-y .win-ctl button:hover { background: var(--win2); color: var(--ink); }
+.opt-y .win-ctl [data-w="x"]:hover { background: var(--bad); color: #fff; }
+.opt-y .win-body { display: flex; flex-direction: column; }
+
+/* the value band: the readout is the header */
+.y-vals { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 6px 16px 10px 20px; flex-wrap: wrap; }
+.y-fields { display: flex; align-items: center; gap: 10px 18px; flex-wrap: wrap; }
+.y-f { display: inline-flex; align-items: center; gap: 10px; font-size: calc(18px * var(--z)); color: var(--muted); }
+.y-f button { min-width: 72px; min-height: 60px; padding: 0 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); }
+.y-f button.on:hover { border-color: var(--accent); }
+.y-f button.q { border: 3px dashed var(--q); background: var(--q-soft); color: var(--q); }
+.y-f.big button { min-width: 116px; font-size: calc(38px * var(--z)); }
+.y-f .fr { font-size: .72em; }
+.y-eq { font: 700 32px var(--num); color: var(--muted); }
+.y-set { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: calc(16px * var(--z)); }
+.y-set button { min-height: 56px; min-width: 56px; padding: 0 12px; border: 0; border-radius: 12px; background: none; font: 700 calc(20px * var(--z)) var(--num); color: var(--ink); text-decoration: underline dotted var(--muted); text-underline-offset: 6px; }
+.y-set button:hover { background: var(--win2); }
+.y-set .y-reset { display: inline-flex; align-items: center; gap: 8px; font: 400 calc(16px * var(--z)) var(--ui); color: var(--muted); text-decoration: none; }
+.y-reset svg { width: 22px; height: 22px; }
+
+.y-main { flex: 1; min-height: 0; position: relative; padding: 4px 20px 14px; display: flex; flex-direction: column; gap: 8px; }
+.y-main .pic-host { flex: 1; align-items: center; }
+.y-foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.y-hint { margin: 0; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 16px; transition: opacity .3s; pointer-events: none; }
+.y-hint svg { width: 26px; height: 26px; color: var(--accent); }
+.y-hint.gone { opacity: 0; }
+.y-eye { display: inline-flex; align-items: center; gap: 12px; min-height: 68px; padding: 0 26px 0 20px; border-radius: 34px; border: 0; background: var(--accent); color: var(--accent-ink); font-size: calc(19px * var(--z)); font-weight: 700; box-shadow: var(--shadow); }
+.y-eye svg { width: 32px; height: 32px; }
+.y-eye[aria-pressed="true"] { background: var(--win2); color: var(--ink); border: 2px solid var(--line); }
+
+/* the bubble */
+.y-bub { flex-direction: column; gap: 6px; padding: 10px; border-radius: 20px; }
+.y-bt { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 0 6px; }
+.y-ba { display: flex; gap: 6px; }
+.y-ba button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 96px; max-width: 140px; min-height: 76px; padding: 8px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); font-size: 14px; line-height: 1.15; text-align: center; }
+.y-ba button svg { width: 28px; height: 28px; color: var(--accent); }
+.y-ba button.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.y-ba button.pri svg { color: var(--accent-ink); }
+.y-ba button[aria-disabled="true"] { opacity: .4; }
+.opt-y .it, .opt-y .colbg, .opt-y .pail-body { cursor: pointer; }

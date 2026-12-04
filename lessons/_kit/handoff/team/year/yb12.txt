@@ -1,0 +1,10 @@
+G2 | W13 | old | G2_Number_line_to_100 | Number line to 100 | wrm B1 S3 | ccss 2.MD.B.6,2.NBT.A.1 | kind standard
+G2 | W13 | none | - | How many ways? | wrm B4 S11 | ccss  | kind support_block
+G3 | W13 | old | G3_Round_to_nearest_10_100_or_1000 | Round to the nearest 10, 100 or 1,000 | wrm B1 S17 | ccss 3.NBT.A.1,4.NBT.A.3 | kind intervention
+G3 | W13 | old | G3_Round_to_the_nearest_10 | Round to the nearest 10 | wrm B1 S14 | ccss 3.NBT.A.1 | kind priority
+G3 | W13 | old | G3_Round_to_the_nearest_100 | Round to the nearest 100 | wrm B1 S15 | ccss 3.NBT.A.1 | kind priority
+G3 | W13 | old | G3_Estimate_on_a_number_line_to_10000 | Estimate on a number line to 10,000 | wrm B1 S10 | ccss 3.NBT.A.1 | kind standard
+G3 | W13 | old | G3_Roman_numerals | Roman numerals | wrm B1 S13 | ccss  | kind standard
+G3 | W13 | none | - | Tenths as fractions | wrm B8 S1 | ccss  | kind support_block
+G3 | W13 | none | - | Make a whole with hundredths | wrm B9 S2 | ccss  | kind support_block
+G3 | W13 | none | - | Make a whole with tenths | wrm B9 S1 | ccss  | kind support_block

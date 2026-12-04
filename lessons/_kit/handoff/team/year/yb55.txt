@@ -1,0 +1,10 @@
+G3 | W24 | none | - | Years, months, weeks and days | wrm B11 S1 | ccss 3.MD.A.1 | kind standard
+G3 | W24 | none | - | Compare and order angles | wrm B12 S3 | ccss  | kind support_block
+G3 | W24 | none | - | Quadrilaterals | wrm B12 S5 | ccss  | kind support_block
+G4 | W24 | none | - | Translation | wrm B11 S3 | ccss 4.G.A.1,5.G.A.1 | kind standard
+K | W25 | none | - | Compare groups by matching | wrm B1 S10 | ccss  | kind support_block
+K | W25 | none | - | Compare capacity | wrm B8 S7 | ccss K.MD.A.2 | kind standard
+G2 | W25 | none | - | Collect and represent data | wrm B12 S5 | ccss 2.MD.D.10 | kind standard
+G2 | W25 | none | - | Draw bar charts | wrm B12 S4 | ccss 2.MD.D.10 | kind standard
+G2 | W25 | none | - | Two-way tables | wrm B12 S6 | ccss 2.MD.D.10 | kind standard
+G2 | W25 | none | - | Make 3D shapes | wrm B11 S10 | ccss  | kind support_block

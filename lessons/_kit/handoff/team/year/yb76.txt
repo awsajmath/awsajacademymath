@@ -1,0 +1,10 @@
+G4 | W03 | none | - | Round within 100,000 | wrm B1 S13 | ccss 4.NBT.A.3 | kind standard
+G5 | W03 | none | - | Multiply up to a 4-digit number by a 2-digit number | wrm B2 S7 | ccss 5.NBT.B.5 | kind standard
+G5 | W03 | none | - | Short division | wrm B2 S9 | ccss 5.NBT.B.6 | kind standard
+G5 | W03 | none | - | Solve problems with multiplication | wrm B2 S8 | ccss 5.NBT.B.5,4.OA.A.3 | kind standard
+K | W02 | none | - | 1 more | wrm B1 S7 | ccss K.CC.B.4 | kind standard
+K | W02 | none | - | Count on from any number | wrm B1 S6 | ccss K.CC.A.2 | kind standard
+K | W02 | none | - | Recognise numbers as words | wrm B1 S5 | ccss K.CC.A.3,2.NBT.A.3 | kind standard
+G3 | W02 | none | - | 6 times-table and division facts | wrm B4 S3 | ccss 3.OA.B.6,3.OA.C.7 | kind standard
+G3 | W02 | none | - | Multiply and divide by 6 | wrm B4 S2 | ccss 3.OA.B.5,3.OA.C.7 | kind standard
+G3 | W02 | none | - | Multiply and divide by 9 | wrm B4 S4 | ccss 3.OA.B.5,3.OA.C.7 | kind standard

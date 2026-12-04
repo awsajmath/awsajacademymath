@@ -1,0 +1,10 @@
+G1 | W13 | old | G1_Count_faces_on_3D_shapes | Count faces on 3D shapes | wrm B3 S8 | ccss 1.G.A.1,2.G.A.1 | kind priority
+G1 | W13 | old | G1_Draw_2D_shapes | Draw 2D shapes | wrm B3 S4 | ccss 1.G.A.1,2.G.A.1,K.G.B.5 | kind standard
+G1 | W13 | old | G1_Lines_of_symmetry_on_shapes | Lines of symmetry on shapes | wrm B3 S5 | ccss 1.G.A.1,4.G.A.3 | kind standard
+G1 | W13 | old | G1_Sort_2D_shapes | Sort 2D shapes | wrm B3 S7 | ccss 1.G.A.1,K.G.B.4 | kind standard
+G1 | W13 | none | - | Measure in centimetres | wrm B6 S1 | ccss  | kind support_block
+G1 | W13 | none | - | Measure in metres | wrm B6 S2 | ccss  | kind support_block
+G2 | W13 | none | - | Count in 50s | wrm B1 S14 | ccss  | kind support_block
+G2 | W13 | old | G2_Apply_number_bonds_within_10 | Apply number bonds within 10 | wrm B2 S1 | ccss  | kind support_block
+G2 | W13 | old | G2_Add_and_subtract_on_a_number_line | Add and subtract within 100 on a number line (jumps of tens and ones) | wrm None | ccss 2.MD.B.6,2.NBT.B.5 | kind ccss_build
+G2 | W13 | old | G2_Estimate_on_a_number_line_to_1000 | Estimate on a number line to 1,000 | wrm B1 S11 | ccss 2.MD.B.6,2.NBT.A.1 | kind standard

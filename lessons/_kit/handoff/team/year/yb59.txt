@@ -1,0 +1,10 @@
+G3 | W27 | none | - | Translate on a grid | wrm B14 S4 | ccss  | kind support_block
+G4 | W27 | none | - | Read and interpret timetables | wrm B9 S5 | ccss 4.MD.A.2 | kind priority
+G4 | W27 | none | - | Read and interpret tables | wrm B9 S3 | ccss 4.OA.A.3 | kind standard
+G4 | W27 | none | - | Calculate angles around a point | wrm B10 S6 | ccss  | kind support_block
+G5 | W27 | none | - | Angles in polygons | wrm B12 S8 | ccss 4.MD.C.7 | kind standard
+G5 | W27 | none | - | Angles in quadrilaterals | wrm B12 S7 | ccss 4.MD.C.7 | kind standard
+G1 | W28 | none | - | Two-step problems (US: dollars & cents) | wrm B4 S10 | ccss 2.MD.C.8,2.OA.A.1 | kind priority
+G1 | W28 | none | - | Count money - notes and coins (US: dollars & cents) | wrm B4 S2 | ccss 2.MD.C.8 | kind standard
+G3 | W28 | none | - | Lines of symmetry | wrm B12 S7 | ccss  | kind support_block
+G3 | W28 | none | - | Complete a symmetric figure | wrm B12 S8 | ccss  | kind support_block

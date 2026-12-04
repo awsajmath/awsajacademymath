@@ -1,0 +1,10 @@
+G4 | W22 | none | - | Draw lines and angles accurately | wrm B10 S5 | ccss 4.G.A.1,4.MD.C.6 | kind standard
+G4 | W22 | none | - | Measure angles up to 180° | wrm B10 S4 | ccss 4.MD.C.6 | kind standard
+G4 | W22 | none | - | Area of rectangles | wrm B8 S4 | ccss  | kind support_block
+G4 | W22 | none | - | Perimeter of rectangles | wrm B8 S1 | ccss  | kind support_block
+G4 | W22 | none | - | Convert between metric and imperial units | wrm B14 S4 | ccss  | kind support_block
+G5 | W22 | none | - | Area and perimeter | wrm B10 S2 | ccss 3.MD.D.8,4.MD.A.3 | kind standard
+G5 | W22 | none | - | Area of a right-angled triangle | wrm B10 S4 | ccss 3.MD.C.7 | kind standard
+G5 | W22 | none | - | Area of a triangle (counting squares) | wrm B10 S3 | ccss 3.MD.C.6 | kind standard
+G5 | W22 | none | - | Area of any triangle | wrm B10 S5 | ccss 3.MD.C.7 | kind standard
+K | W23 | none | - | Fewer, more, same | wrm B1 S11 | ccss  | kind support_block

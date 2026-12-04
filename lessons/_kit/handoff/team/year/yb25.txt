@@ -1,0 +1,10 @@
+G3 | W08 | none | - | Divide a 1-digit number by 10 | wrm B8 S5 | ccss  | kind support_block
+G3 | W08 | none | - | Divide a 1- or 2-digit number by 100 | wrm B8 S10 | ccss  | kind support_block
+G4 | W08 | old | G4_Prime_numbers | Prime numbers | wrm B3 S5 | ccss 4.OA.B.4 | kind intervention
+G4 | W08 | old | G4_Common_factors | Common factors | wrm B3 S4 | ccss 4.OA.B.4,6.NS.B.4 | kind standard
+G4 | W08 | old | G4_Common_multiples | Common multiples | wrm B3 S2 | ccss 4.OA.B.4,6.NS.B.4 | kind standard
+G4 | W08 | old | G4_Factors | Factors | wrm B3 S3 | ccss 4.OA.B.4 | kind standard
+G5 | W08 | old | G5_Divide_by_a_decimal | Divide by a decimal | wrm None | ccss 5.NBT.B.7 | kind ccss_build
+G5 | W08 | old | G5_Multiply_decimals_by_decimals | Multiply decimals by decimals | wrm None | ccss 5.NBT.B.7 | kind ccss_build
+G5 | W08 | old | G5_Divide_decimals_by_integers | Divide decimals by integers | wrm B8 S8 | ccss 5.NBT.B.7 | kind standard
+G5 | W08 | old | G5_Multiply_decimals_by_integers | Multiply decimals by integers | wrm B8 S7 | ccss 5.NBT.B.7 | kind standard

@@ -1,0 +1,10 @@
+K | W18 | none | - | Understand 10 | wrm B4 S2 | ccss K.NBT.A.1 | kind standard
+K | W18 | none | - | Understand 11, 12 and 13 | wrm B4 S3 | ccss K.NBT.A.1 | kind standard
+K | W18 | none | - | Understand 14, 15 and 16 | wrm B4 S4 | ccss K.NBT.A.1 | kind standard
+K | W18 | none | - | Heavier and lighter | wrm B8 S1 | ccss  | kind support_block
+K | W18 | none | - | Find a quarter of a quantity | wrm B10 S8 | ccss  | kind support_block
+G1 | W18 | none | - | Language of position | wrm B11 S1 | ccss K.G.A.1 | kind standard
+G1 | W18 | none | - | Recognise three quarters | wrm B8 S13 | ccss 1.G.A.3 | kind standard
+G1 | W18 | none | - | Compare volume and capacity | wrm B7 S5 | ccss  | kind support_block
+G2 | W18 | none | - | Compare capacity and volume | wrm B7 S10 | ccss K.MD.A.2 | kind standard
+G2 | W18 | none | - | Compare mass | wrm B7 S5 | ccss K.MD.A.2 | kind standard

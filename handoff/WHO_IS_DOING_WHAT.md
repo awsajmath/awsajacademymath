@@ -1,0 +1,65 @@
+# Who is doing what (both accounts, read before starting work)
+
+Updated 4 Dec by the first account. Edit this file when you take or finish something.
+
+## First account (helpers, GitHub branches only, no Cloudflare)
+| Work | Branch | Notes |
+|---|---|---|
+| Preskills pilot, Counting and Place Value (units + rungs) | preskills-pilot | New files only; report in handoff/PRESKILLS_PILOT_REPORT.md |
+| Weekly quiz pilot, Counting and Place Value (both pathways) | weekly-quiz-pilot | New folders only; report in handoff/WEEKLY_QUIZ_PILOT_REPORT.md |
+| Report-only audits for decisions 6, 7, 8, 12 and 15 | audit-reports-4dec | Done; reports in handoff/audits/ |
+| The 24 assessment questions with no right option on the Form | fix-answer-choices | May overlap audit-assessments |
+| Counting and Place Value lesson fixes (plain English, partly worked step, practice, pictures, teacher wording) | cpv-lesson-fixes | |
+| Warm-up and homework audit and design, fluency scope and sequence, mockups | warmup-audit | |
+| Done 4 Dec: Measurement Form pictures re-cut; 1,329 missing build-kit files restored to main | main | |
+
+## Strand rollout (new sessions Tim starts)
+One session per strand, from `handoff/STRAND_ROLLOUT_PROMPTS.md`, on branch `strand-<slug>`.
+
+## Second account (active again on 4 Dec: the picture audits and the hands swap, among others)
+- tools-frame (gear, Show steps)
+- paper-pilot (digit boxes)
+- audit-assessments (key PDFs still to rebuild)
+- checker-fixes
+- the hands swap
+- unit colors
+- picture audits for all 7 grades
+
+## Not yet owned (from SPED_ELL_DECISIONS.md)
+- Step strip (6)
+- Picture option from the start (8)
+- Decision points after checks (10)
+- Key word pictures (11)
+- Plain-English rewrites (12)
+- Layout fixes (13)
+- "Helps solve" rule and Show steps everywhere (14)
+- Answer-choice fixes (15)
+- Read-aloud play button, quality voice or off (16)
+- Regenerate and Practice pages
+
+- Teacher wording for tools (goes with the tool frame branch), for Intervention rung lessons and for support options. Audit first: what exists, what's missing.
+
+Start the fixes for 6, 7, 8, 12 and 15 after the audit reports land.
+
+## Cloudflare
+Deploys happen only when Tim asks. `handoff/deploy_main.sh` deploys GitHub main to awsaj-math (never the tracker). Last deploy: main 2515c6e4, version adab7e1d, 4 Dec.
+
+
+## 4 Dec, later: coordinator session started
+Tim opened a **coordinator session** from `handoff/ORCHESTRATOR_PROMPT.md`. It runs sub-sessions for:
+1. the tool bar options;
+2. the PK4 hand card;
+3. the tool leftovers;
+4. the CPV audit fixes;
+5. the Regenerate pilot (after Tim picks);
+6. the strand rollouts.
+
+**The first account's main session starts no new jobs.** It only finishes and collects its running helpers:
+- `answer-boxes-joined`
+- `assessment-player`
+- `regenerate-mockups`
+- `weekly-quiz-pilot`
+- `cpv-lesson-fixes`
+- `fix-answer-choices`
+
+It shows Tim their screenshots, then hands each branch to the coordinator to merge.
