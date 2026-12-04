@@ -305,20 +305,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Show 3 raisins on each cookie. Count the cookies.",
-       "form_prompt": "Show 3 raisins on each cookie. Count the cookies. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.",
+       "form_prompt": "Put 3 raisins on each cookie. How many cookies get 3 raisins? Type the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "3 cookies",
-       "answer_full": "3 cookies (3 groups of 3); 1 cookie has none",
+       "paper_answer": "3",
+       "answer_full": "3 (3 groups of 3; 1 cookie has none)",
        "points": 1,
-       "help": "Say: \"Show 3 raisins on each cookie. Count the cookies.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show 3 raisins on each cookie. Count the cookies.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.\" The child draws 3 raisins on each cookie, then circles a number. Record what they show.",
+       "read_aloud": "Say: \"Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.\" The child draws 3 raisins on each cookie, then circles a number. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-3.png",
@@ -409,8 +409,8 @@
         "K.CC.B.5",
         "K.OA.A.1"
        ],
-       "prompt": "Count the red rods. Match the brown rod.",
-       "form_prompt": "Count the red rods. Match the brown rod.",
+       "prompt": "How many red rods make the brown rod? Circle the number.",
+       "form_prompt": "How many red rods make the brown rod? Type the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -418,11 +418,11 @@
        "accept": [
         "4"
        ],
-       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
-       "answer_full": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",
+       "paper_answer": "4",
+       "answer_full": "4 (4 red rods are as long as 1 brown rod)",
        "points": 1,
-       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many red rods make the brown rod? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"How many red rods make the brown rod? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
@@ -554,8 +554,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count each plate. Circle even or odd.",
-       "form_prompt": "Count each plate. Circle even or odd.",
+       "prompt": "Count all the counters. Circle even or odd.",
+       "form_prompt": "Count all the counters. Are they even or odd? Type even or odd.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -564,10 +564,10 @@
         "even"
        ],
        "paper_answer": "even",
-       "answer_full": "even (3 and 3, none left over)",
+       "answer_full": "even (6: 3 and 3, none left over)",
        "points": 1,
-       "help": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-4.png",

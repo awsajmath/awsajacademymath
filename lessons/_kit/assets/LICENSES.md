@@ -6,7 +6,7 @@ clearly in black and white.
 
 ## Microsoft Fluent Emoji (Flat style), MIT License
 
-Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
+Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`), `old_woman.svg` (from `assets/Old woman/Default/Flat/`, used for the kind `grandma`).
 
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 
