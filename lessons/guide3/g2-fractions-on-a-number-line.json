@@ -1,0 +1,203 @@
+{
+ "slug": "g2-fractions-on-a-number-line",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we count the equal parts on a number line and name each part.",
+   "ask": "Do we count the gaps or the marks?",
+   "look_for": {
+    "right": "The gaps.",
+    "mistake": "Counting 5 marks for 4 gaps."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 64 + 29?",
+   "look_for": {
+    "right": "1: 16 · 2: 93 · 3: 7:45 · 4: 65 dirhams",
+    "mistake": "Writing 83: forgetting the exchange."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "1: 16 · 2: 93 · 3: 7:45 · 4: 65 dirhams",
+    "mistake": "Writing 8:45: reading the next hour."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many equal parts are in the bar?",
+   "look_for": {
+    "right": "A: 5 · B: 35 · C: 5/8",
+    "mistake": "Writing 6: counting the lines."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is half of 70?",
+   "look_for": {
+    "right": "A: 5 · B: 35 · C: 5/8",
+    "mistake": "Writing 30 or 40."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count the gaps, not the marks.",
+   "ask": "If there are 4 equal gaps, what is each interval?",
+   "look_for": {
+    "right": "1 quarter",
+    "mistake": "Counting 5 marks for 4 gaps."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count the gaps from 0 to 1: there are 4.",
+   "ask": "What is each interval?",
+   "look_for": {
+    "right": "1/4 (4 equal parts)",
+    "mistake": "Saying 5: counting the marks."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I count 5 equal gaps from 0 to 1.",
+   "ask": "What is each interval?",
+   "look_for": {
+    "right": "1/5 (5 equal parts)",
+    "mistake": "Writing 1 sixth: counting the marks."
+   }
+  },
+  {
+   "n": 9,
+   "say": "4 equal parts need 3 lines inside 0 and 1.",
+   "ask": "How many lines go inside?",
+   "look_for": {
+    "right": "3 lines",
+    "mistake": "Circling 4 lines."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Every interval is the same size, so each one is 1 third.",
+   "ask": "What fraction goes over each interval?",
+   "look_for": {
+    "right": "1/3 over each interval",
+    "mistake": "Counting up: 1 third, 2 thirds, 3 thirds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the gaps from 0 to 1.",
+   "ask": "What is each interval?",
+   "look_for": {
+    "right": "1/8 (8 equal parts)",
+    "mistake": "Writing 1 ninth: counting the marks."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 sixth is the first mark after 0.",
+   "ask": "Which letter shows 1 sixth?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Choosing C, the 6th mark, which is 1."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The parts must be equal.",
+   "ask": "Is each interval 1 quarter?",
+   "look_for": {
+    "right": "No. The parts are not equal.",
+    "mistake": "Circling Yes because there are 4 gaps."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is each interval in problem 1?",
+   "look_for": {
+    "right": "1: 1/6 (6 equal parts) · 2: 5 lines · 3: 5 lines at the dots. A on the 5th line from 0.",
+    "mistake": "Writing 7: counting the marks."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many lines make 6 equal parts?",
+   "look_for": {
+    "right": "1: 1/6 (6 equal parts) · 2: 5 lines · 3: 5 lines at the dots. A on the 5th line from 0.",
+    "mistake": "Marking A on the 6th mark, which is 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many lines make 5 equal parts?",
+   "look_for": {
+    "right": "1: 1 quarter (4 equal parts) · 2: 4 lines",
+    "mistake": "Writing 5 lines."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The parts must be equal.",
+   "ask": "Is each interval 1 quarter?",
+   "look_for": {
+    "right": "No. The parts are not equal.",
+    "mistake": "Circling Yes because there are 4 gaps."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Every interval is the same size.",
+   "ask": "What fraction goes over each interval?",
+   "look_for": {
+    "right": "1/2 over each interval",
+    "mistake": "Writing 1 half and 2 halves."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the gaps from 0 to 1.",
+   "ask": "What is each interval?",
+   "look_for": {
+    "right": "1/10",
+    "mistake": "Writing 1 eleventh: counting the marks."
+   }
+  },
+  {
+   "n": 20,
+   "say": "4 equal parts need 3 lines.",
+   "ask": "How many lines do you draw?",
+   "look_for": {
+    "right": "3 lines at the dots",
+    "mistake": "Drawing 4 lines."
+   }
+  },
+  {
+   "n": 21,
+   "say": "1 fifth is the first mark after 0.",
+   "ask": "Which letter shows 1 fifth?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Choosing A because it is read first."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count the gaps, not the marks.",
+   "ask": "Is Tom right?",
+   "look_for": {
+    "right": "No. 5 equal gaps, so 1/5 . Tom counted the 6 marks.",
+    "mistake": "Agreeing with Tom."
+   }
+  }
+ ]
+}

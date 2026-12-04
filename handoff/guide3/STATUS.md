@@ -66,10 +66,11 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 
 ## G2
 
-Lessons done: 52 / 149. Slides written: 1100. Checker (`--grade g2`): 0 failures.
+Lessons done: 58 / 149. Slides written: 1225. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
+- g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 
 ## G4
 30 / 150 lessons done, 610 slides. Checker: 0 failures (--grade g4).
