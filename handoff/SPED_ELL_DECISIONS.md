@@ -97,3 +97,6 @@ Report: `handoff/warmup-audit/REPORT.md` on branch `warmup-audit`.
 8. **Intervention rung papers:** no grade printed (the rung name only); the box size follows the rung's level.
 9. **White Rose Flashback 4:** we don't use it. Where its problem sequences and visuals are good, we may take or replicate them in our warm-ups and homework (the site is private).
 10. **"Which is longer?":** both layouts, depending on level and difficulty. Easier: lined up, starting at the same left line. Harder: objects not aligned (side by side or offset), so students must reason or measure.
+
+## One player for every paper (Tim, 4 Dec)
+Assessments, short pre-assessments, warm-ups, homework, weekly quizzes and review lesson sheets all open in **the same player as lessons**, one question per slide, with the same options as lesson problems. Student mode hides answers; key mode shows them step by step. It is built on branch `assessment-player`, and every paper builder outputs the shared item format in `handoff/assessment-player/PAPER_ITEM_FORMAT.md`.
