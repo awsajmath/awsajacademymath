@@ -575,12 +575,16 @@ def _gf_height(cards, young, n=None):
 
 def gf_orders(cards, young):
     """Other orders of the quick facts that may pack the facts grid tighter (lists of indexes into cards): the reading
-    order the old dense flow gave, 4 and 3 to a row, and the wide facts first or last."""
+    order the old dense flow gave, 4 and 3 to a row, the wide facts first or last, and the facts with a picture (the
+    tall ones) together, first or last."""
     out, k = [], range(len(cards))
+    pic = [1 if cd.fpic else 0 for cd in cards]
     for n in ((3,) if young else (4, 3)):
         sp = gf_spans(cards, young, n)
         pl = gf_place(sp, n, dense=True)
         out += [sorted(k, key=lambda i: pl[i]), sorted(k, key=lambda i: -sp[i]), sorted(k, key=lambda i: sp[i])]
+        if any(pic):
+            out += [sorted(k, key=lambda i: (s1 * pic[i], s2 * sp[i])) for s1 in (-1, 1) for s2 in (-1, 1, 0)]
     seen, res = {tuple(k)}, []
     for o in out:
         if tuple(o) not in seen: seen.add(tuple(o)); res.append(o)

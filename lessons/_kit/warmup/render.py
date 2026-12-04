@@ -227,15 +227,15 @@ def fact_pic_svg(f):
 
 def fact_pic_paper(f, young):
     """A quick fact's picture for the paper player, drawn small so the fact stays a card in the facts grid: (svg sized at
-    its print size, its height in mm), or ('', 0). About 20 mm tall (PK4 and K: ten frames and dot rows 22 mm, count dots
-    25 mm), and no wider than one facts column (40 mm; PK4 and K 52 mm). Two ten frames side by side and base-ten blocks
-    may take two columns (88 mm; PK4 and K 120 mm)."""
+    its print size, its height in mm), or ('', 0). 18 mm tall (PK4 and K count dots 20 mm: every mm of a picture adds to
+    its row of facts), and no wider than one facts column (40 mm; PK4 and K 52 mm), so a long dot row is shorter. Two ten
+    frames side by side and base-ten blocks may take two columns (88 mm; PK4 and K 120 mm)."""
     s = fact_pic_svg(f)
     m = re.match(r'(<svg\b[^>]*?\bwidth=")([\d.]+)("[^>]*?\bheight=")([\d.]+)(")', s)
     if not m: return s, 0
     ar = float(m.group(2)) / float(m.group(4))
     k = (f.get('pic') or ('dots',))[0]
-    h = (25 if k == 'dots' else 22) if young else 20
+    h = 20 if young and k == 'dots' else 18
     wmax = (120 if young else 88) if k in ('frames', 'frames2', 'b10') else (52 if young else 40)
     h = round(min(h, wmax / ar), 1)
     px = 96 / 25.4

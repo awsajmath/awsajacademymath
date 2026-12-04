@@ -247,12 +247,16 @@ def _order_facts(X, fr):
     from . import render as R
     f0 = list(X['facts'])
     cards = [FIT.Card(R._fact_item(k + 1, f, X['slug'], fr.kind), X['grade']) for k, f in enumerate(f0)]
+    best = (fr.t - .5, None)
     for o in FIT.gf_orders(cards, X['grade'] in ('PK', 'K')):
         X['facts'][:] = [f0[i] for i in o]
         t = fr.measure()
-        if t < fr.t - .5: fr.t = t; return True
-    X['facts'][:] = f0
-    return False
+        if t < best[0]: best = (t, o)
+    if best[1] is None:
+        X['facts'][:] = f0
+        return False
+    X['facts'][:] = [f0[i] for i in best[1]]; fr.t = best[0]
+    return True
 
 
 def _order_before(H, fr):
