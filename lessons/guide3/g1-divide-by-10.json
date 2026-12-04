@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know about 10s.", "ask": "What is 4 × 10?", "look_for": {"right": "A: 40 · B: 30 · C: 6", "mistake": "A: circles 410, writing 4 and 10 side by side."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "How many tens are in 60?", "look_for": {"right": "A: 40 · B: 30 · C: 6", "mistake": "B: writes 21 after 20."}},
   {"n": 6, "say": "Count the groups of 10.", "ask": "How many groups of 10 are in 40?", "look_for": {"right": "4 groups. 40 ÷ 10 = 4.", "mistake": "Says 10, the size of each group."}},
-  {"n": 7, "say": "40 in groups of 10 makes 4 groups.", "ask": "How many jars are there?", "look_for": {"right": "4 groups of 10 · 40 ÷ 10 = 4 jars", "mistake": "Writes 10, the number in each jar."}},
+  {"n": 7, "say": "Let's put 10 candies in each jar and count the jars.", "ask": "How many jars are there?", "look_for": {"right": "4 groups of 10 · 40 ÷ 10 = 4 jars", "mistake": "Writes 10, the number in each jar."}},
   {"n": 8, "say": "Give one to each plate, again and again.", "ask": "How many are on each plate?", "look_for": {"right": "3 on each plate · 30 ÷ 10 = 3", "mistake": "Writes 10, the number of plates."}},
   {"n": 9, "say": "Count the rods that make 80.", "ask": "How many rods make 80?", "look_for": {"right": "8 tens · 80 ÷ 10 = 8", "mistake": "Writes 80, not counting the rods."}},
   {"n": 10, "say": "Count the jumps of 10.", "ask": "How many jumps of 10 from 0 to 90?", "look_for": {"right": "9 jumps · 90 ÷ 10 = 9", "mistake": "Counts the marks and gets 10."}},
