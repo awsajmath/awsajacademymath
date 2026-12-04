@@ -25,7 +25,7 @@
    "ask": "How many hundredths are in 0.3?",
    "look_for": {
     "right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)",
-    "mistake": "Writing 3 for box 3."
+    "mistake": "Writes 3 for box 3: mixes up tenths and hundredths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which operation finds the eggs in 4 boxes?",
    "look_for": {
     "right": "A: 330 · B: × (4 × 6 = 24) · C: 400",
-    "mistake": "Writing 40 for C."
+    "mistake": "Writes 40 for C: uses 10 cm in a meter, not 100."
    }
   },
   {

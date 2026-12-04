@@ -25,7 +25,7 @@
    "ask": "What is 4,562,318 to the nearest million?",
    "look_for": {
     "right": "1: 72 · 2: 5,000,000 · 3: 26,575 · 4: 38 cm",
-    "mistake": "Writing 4,000,000 for box 2."
+    "mistake": "Writes 4,000,000: rounds down and ignores the 5 hundred thousands."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many hundreds make 1 thousand?",
    "look_for": {
     "right": "A: 7 · B: 300 · C: 10",
-    "mistake": "Writing 30 for 900 ÷ 3."
+    "mistake": "Writes 30 for 900 ÷ 3: drops a zero."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 900 ÷ 3?",
    "look_for": {
     "right": "A: 7 · B: 300 · C: 10",
-    "mistake": "Writing 100 for C."
+    "mistake": "Writes 100 for C: counts tens, not hundreds."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many 4s are in 8 hundreds?",
    "look_for": {
     "right": "1,221",
-    "mistake": "Writing 1,211: skips a digit."
+    "mistake": "Writes 221: forgets to divide the thousands."
    }
   },
   {
@@ -70,13 +70,13 @@
    "ask": "What is left after 5 thousands ÷ 4?",
    "look_for": {
     "right": "1,322 r 3",
-    "mistake": "Writing 1,322 r 1: forgets to carry from the hundreds."
+    "mistake": "Writes 1,320 r 1: forgets to carry the 1 ten to the ones."
    }
   },
   {
    "n": 9,
    "say": "Some places will have a 0.",
-   "ask": "How many 6s are in 6 tens?",
+   "ask": "How many 6s are in 4 tens?",
    "look_for": {
     "right": "4,107",
     "mistake": "Writing 417: leaves out the 0."
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny lost the zeros.",
+   "say": "Check Tiny's answer with short division.",
    "ask": "How many 4s are in 0 hundreds?",
    "look_for": {
     "right": "False. 8,036 ÷ 4 = 2,009: Tiny lost the 0s.",
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Can 5 fit in 7?",
+   "ask": "In 637 ÷ 5, can the remainder be 7?",
    "look_for": {
     "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 163 rides (1,136 ÷ 7 = 162 r 2, so 1 more ride)",
     "mistake": "Writing 126 r 7 for 637 ÷ 5."
