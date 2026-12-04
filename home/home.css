@@ -76,3 +76,31 @@
 .hm-tag{font-size:13px;font-weight:700;background:#F6C96A;color:#1A1614;border-radius:999px;padding:1px 8px}
 @media (max-width:700px){.hm-today{grid-template-columns:1fr}.hm-big{flex-direction:row;align-items:center}.hm-big span{font-size:48px}.hm-title{font-size:26px}.hm-head .hm-classline{margin-left:0}}
 .hm-pill.pace{background:#DDF0EE;border-color:#8CC5C1;color:#0B5452}
+/* Assessments: This week by day, and the Assessment calendar (Simplify 5, mockup handoff/simplify/05-assessment-week.png) */
+.hm-assess{border:2px solid var(--ink);border-radius:16px;padding:12px 18px;background:var(--paper)}
+.hm-ahead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hm-ahead .hm-k{margin:0}
+.hm-ahead .hm-sub2{margin:0}
+.hm-ahead .hm-link-btn{margin-left:auto}
+.hm-assess ul,.hm-calwk ul{list-style:none;margin:6px 0 0;padding:0}
+.hm-arow{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.hm-arow:first-child{border-top:0}
+.hm-aday{font-size:18px}
+.hm-aname{display:flex;flex-direction:column;min-width:0}
+.hm-aname small{font-size:13.5px;color:var(--ink-2)}
+.hm-aname span{font-size:17px;font-weight:600}
+.hm-alinks{display:flex;gap:4px}
+.hm-alinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.hm-alinks small{font-size:14px;color:var(--ink-2)}
+.hm-cal{position:fixed;inset:0;z-index:9995;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+.hm-cal .hm-ph{background:var(--paper);flex-wrap:wrap}
+.hm-cal .hm-ph>b{flex:0 0 auto}
+.hm-cal .hm-ph>.hm-sub2{flex:1}
+.hm-calb{overflow:auto;padding:12px 40px 40px;display:grid;gap:8px;align-content:start}
+.hm-calwk{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.hm-calwk.now{border:2px solid var(--ink);box-shadow:0 0 0 3px #F6C96A}
+.hm-calwk .hm-sub2{margin:8px 0}
+.hm-calrail b{display:block;font-size:20px}
+.hm-calrail small{font-size:14px;color:var(--ink-2)}
+@media (max-width:700px){.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
+@media print{html.hm-cal-open body>*:not(#maCalHost){display:none!important}html.hm-cal-open .hm-cal{position:static}html.hm-cal-open .hm-calb{overflow:visible}html.hm-cal-open .hm-cal .hm-btn,html.hm-cal-open .hm-x{display:none}}

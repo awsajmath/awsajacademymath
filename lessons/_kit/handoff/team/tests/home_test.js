@@ -133,10 +133,48 @@ async function today(b) {
   await sideways(p, 'today 390'); await noErr(p, 'today 390'); await ctx.close();
 }
 
+async function assessments(b) {
+  const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
+  // Tuesday 15 December 2026: Week 14
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00');
+  await home(p); await p.waitForSelector('#maWeekAssess [data-assess-row]', { timeout: 20000 }); await p.waitForTimeout(300);
+  const R = await p.evaluate(() => ({ wk: document.querySelector('#maWeekAssess').dataset.week, rows: [...document.querySelectorAll('#maWeekAssess [data-assess-row]')].map(e => ({ k: e.dataset.assessRow, day: e.dataset.day, text: e.innerText, links: [...e.querySelectorAll('a[data-alink]')].map(a => [a.dataset.alink, a.getAttribute('href')]) })) }));
+  ok(R.wk === 'W14', 'This week assessments: W14');
+  const exp = await p.evaluate(() => new Promise(r => Promise.all([AwsajAssess.load(''), AwsajHome.loadQuizzes(), fetch('lessons/intervention/pathways.json').then(x => x.json())]).then(([as, q, pw]) => r(AwsajHome.yearAssessments(AwsajHome.load(), as, q, pw).filter(e => e.wk === 'W14').map(e => e.path + ':' + e.type)))));
+  ok(R.rows.map(r => r.k).join('|') === exp.join('|') && R.rows.length >= 2, 'only this week\'s assessments, by day ' + R.rows.map(r => r.day + ' ' + r.k).join(', '));
+  const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu'];
+  ok(R.rows.every((r, i) => DAYS.includes(r.day) && (!i || DAYS.indexOf(r.day) >= DAYS.indexOf(R.rows[i - 1].day))), 'days in order, school days only');
+  ok(R.rows.every(r => r.links.length >= 1 && r.links.length <= 2 && r.links[0][0] === 'Print' && (!r.links[1] || /^(Key|Slides)$/.test(r.links[1][0]))), 'each: Print plus Key or Slides');
+  const post = R.rows.find(r => /grade:Unit post-assessment/.test(r.k));
+  ok(post && /Place Value/.test(post.text) && post.links.every(([, h]) => fs.existsSync(path.join(ROOT, h))), 'Unit post-assessment: Place Value, its PDFs exist ' + JSON.stringify(post && post.links));
+  const qz = R.rows.filter(r => /Weekly quiz/.test(r.k));
+  ok(qz.length === 2 && qz.every(r => r.links.map(l => l[0]).join() === 'Print,Slides' && r.links.every(([, h]) => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m && fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))); })), 'weekly quizzes (grade and rung) open the paper player on real quiz files');
+  ok(qz.every(r => /&print=sheet\.html$/.test(r.links[0][1]) && !/print=/.test(r.links[1][1])), 'quiz Print is the print view, Slides the player');
+  ok(R.rows.every(r => !/\btest\b|\u2014/i.test(r.text)), 'assessment wording: no "test", no em dashes');
+  // only the included types
+  await p.evaluate(() => { const c = AwsajHome.load(); c.assess.quiz = false; AwsajHome.save(c); }); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => ![...document.querySelectorAll('#maWeekAssess [data-assess-row]')].some(e => /Weekly quiz/.test(e.dataset.assessRow)) && document.querySelectorAll('#maWeekAssess [data-assess-row]').length > 0), 'weekly quizzes switched off: gone from the list');
+  await p.evaluate(() => { const c = AwsajHome.load(); Object.keys(c.assess).forEach(k => { c.assess[k] = false; }); AwsajHome.save(c); }); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => !document.querySelector('#maWeekAssess [data-assess-row]') && /No assessment types are switched on/.test(document.querySelector('#maWeekAssess').innerText)), 'all switched off: a plain note');
+  await p.evaluate(() => { const c = AwsajHome.load(); Object.keys(c.assess).forEach(k => { c.assess[k] = true; }); AwsajHome.save(c); }); await p.waitForTimeout(300);
+  // the Assessment calendar: the whole year by week
+  await p.click('#maWeekAssess [data-act=calendar]'); await p.waitForSelector('#maCalendar [data-cal-week]'); await p.waitForTimeout(400);
+  const K = await p.evaluate(() => ({ weeks: [...document.querySelectorAll('#maCalendar [data-cal-week]')].map(e => e.dataset.calWeek), now: (document.querySelector('#maCalendar .hm-calwk.now') || {}).dataset,
+    nowTop: document.querySelector('#maCalendar [data-cal-week=W14]').getBoundingClientRect().top, rows: document.querySelectorAll('#maCalendar [data-assess-row]').length,
+    kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
+  ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W14', `calendar: ${K.weeks.length} weeks, this week marked`);
+  ok(K.nowTop < 200, 'calendar opens at this week');
+  ok(['grade:Strand assessment, Form A', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Rung pre-assessment', 'intervention:Rung post-assessment', 'intervention:Weekly quiz'].every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  await p.keyboard.press('Escape'); await p.waitForTimeout(150);
+  ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
+  await noErr(p, 'assessments'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
   try { await today(b); } catch (e) { ok(false, 'today crashed: ' + e.message); }
+  try { await assessments(b); } catch (e) { ok(false, 'assessments crashed: ' + e.message); }
   await b.close();
   console.log(`\nhome_test: ${pass} passed, ${fail} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   process.exit(fail ? 1 : 0);
