@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 10% of 350?",
    "look_for": {
-    "right": "A: 35 · B: 4 · C: 700",
+    "right": "5: 35 · 6: 4 · 7: 700",
     "mistake": "Writing 3.5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many lots of 25% make 100%?",
    "look_for": {
-    "right": "A: 35 · B: 4 · C: 700",
+    "right": "5: 35 · 6: 4 · 7: 700",
     "mistake": "Saying 25."
    }
   },

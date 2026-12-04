@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2,313 × 30?",
    "look_for": {
-    "right": "A: 4,626 · B: 69,390 · C: 60,000",
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
     "mistake": "Writes 6,939: forgets the 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 2,313 × 30?",
    "look_for": {
-    "right": "A: 4,626 · B: 69,390 · C: 60,000",
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
     "mistake": "Writes 6,939: forgets the 0."
    }
   },

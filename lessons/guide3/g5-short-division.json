@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many hundreds make 1 thousand?",
    "look_for": {
-    "right": "A: 7 · B: 300 · C: 10",
+    "right": "5: 7 · 6: 300 · 7: 10",
     "mistake": "Writes 30 for 900 ÷ 3: drops a zero."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 900 ÷ 3?",
    "look_for": {
-    "right": "A: 7 · B: 300 · C: 10",
+    "right": "5: 7 · 6: 300 · 7: 10",
     "mistake": "Writes 100 for C: counts tens, not hundreds."
    }
   },

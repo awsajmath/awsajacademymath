@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What do angles on a straight line add up to?",
    "look_for": {
-    "right": "A: 48 · B: 110° · C: Yes",
+    "right": "5: 48 · 6: 110° · 7: Yes",
     "mistake": "Writing 20° for B: takes 70 from 90."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 180 − 70?",
    "look_for": {
-    "right": "A: 48 · B: 110° · C: Yes",
+    "right": "5: 48 · 6: 110° · 7: Yes",
     "mistake": "Writing 58 for A."
    }
   },

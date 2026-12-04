@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many centimeters are in 4 m?",
    "look_for": {
-    "right": "A: 330 · B: × (4 × 6 = 24) · C: 400",
+    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
     "mistake": "Choosing + for B: adds 6 + 4."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which operation finds the eggs in 4 boxes?",
    "look_for": {
-    "right": "A: 330 · B: × (4 × 6 = 24) · C: 400",
+    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
     "mistake": "Writes 40 for C: uses 10 cm in a meter, not 100."
    }
   },

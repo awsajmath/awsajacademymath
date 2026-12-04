@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 180 − 139?",
    "look_for": {
-    "right": "A: 139 · B: 41 · C: 55°",
+    "right": "5: 139 · 6: 41 · 7: 55°",
     "mistake": "Getting 51 or 49 when subtracting."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Why is a = 55° on the straight line?",
    "look_for": {
-    "right": "A: 139 · B: 41 · C: 55°",
+    "right": "5: 139 · 6: 41 · 7: 55°",
     "mistake": "Writing 125° because a looks like it matches."
    }
   },

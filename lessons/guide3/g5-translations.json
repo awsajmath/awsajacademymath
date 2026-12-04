@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number is 2 left of 1?",
    "look_for": {
-    "right": "A: (2, −3) · B: −1 · C: slide",
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
     "mistake": "Writing 3 for B: counts right."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is a translation a slide, a flip or a turn?",
    "look_for": {
-    "right": "A: (2, −3) · B: −1 · C: slide",
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
     "mistake": "Writing (2, 3) for A: drops the negative sign."
    }
   },

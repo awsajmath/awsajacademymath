@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Where do the commas go in 4326509?",
    "look_for": {
-    "right": "A: three hundred twenty-six · B: 4,326,509 · C: 2,000,000",
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
     "mistake": "Writing 432,650,9."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the 2 worth in 2,046,143?",
    "look_for": {
-    "right": "A: three hundred twenty-six · B: 4,326,509 · C: 2,000,000",
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
     "mistake": "Saying 2,000."
    }
   },

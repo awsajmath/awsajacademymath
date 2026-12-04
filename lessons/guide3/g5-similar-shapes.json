@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 × 2?",
    "look_for": {
-    "right": "A: 10 cm · B: 2 · C: 3",
+    "right": "5: 10 cm · 6: 2 · 7: 3",
     "mistake": "Writing 3 for B: finds 6 − 3."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What times 3 makes 6?",
    "look_for": {
-    "right": "A: 10 cm · B: 2 · C: 3",
+    "right": "5: 10 cm · 6: 2 · 7: 3",
     "mistake": "Writing 7 cm for A: adds 2."
    }
   },

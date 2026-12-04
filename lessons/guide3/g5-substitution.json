@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What does 4x mean?",
    "look_for": {
-    "right": "A: 15 · B: b) 4 × x · C: 16",
+    "right": "5: 15 · 6: b) 4 × x · 7: 16",
     "mistake": "Choosing 44 for B."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 3 × 5 + 1?",
    "look_for": {
-    "right": "A: 15 · B: b) 4 × x · C: 16",
+    "right": "5: 15 · 6: b) 4 × x · 7: 16",
     "mistake": "Writing 18 for C: does 5 + 1 first."
    }
   },

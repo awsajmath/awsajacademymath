@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the order from smallest: 52, 25, 205?",
    "look_for": {
-    "right": "A: < · B: 6 · C: 25, 52, 205",
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
     "mistake": "Puts 205 before 52: reads the first digit only."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the order from smallest: 52, 25, 205?",
    "look_for": {
-    "right": "A: < · B: 6 · C: 25, 52, 205",
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
     "mistake": "Puts 205 before 52: reads the first digit only."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is missing in 42,305 = 40,000 + ▢ + 300 + 5?",
    "look_for": {
-    "right": "A: 31,043 · B: 2,000 · C: 300",
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
     "mistake": "Writing 2 instead of 2,000."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the value of the 3 in 42,305?",
    "look_for": {
-    "right": "A: 31,043 · B: 2,000 · C: 300",
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
     "mistake": "Saying 3."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which axis goes up?",
    "look_for": {
-    "right": "A: 4 · B: the y-axis · C: 5",
+    "right": "5: 4 · 6: the y-axis · 7: 5",
     "mistake": "Choosing the x-axis for B."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "In (5, 7), which number comes first?",
    "look_for": {
-    "right": "A: 4 · B: the y-axis · C: 5",
+    "right": "5: 4 · 6: the y-axis · 7: 5",
     "mistake": "Writing 7 for C."
    }
   },

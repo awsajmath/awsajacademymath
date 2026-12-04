@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number plus 5 makes 12?",
    "look_for": {
-    "right": "A: b) ÷ 3 · B: 7 · C: 3a",
+    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
     "mistake": "Writing 17 for B: adds 5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What undoes × 3?",
    "look_for": {
-    "right": "A: b) ÷ 3 · B: 7 · C: 3a",
+    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
     "mistake": "Choosing − 3 for A."
    }
   },

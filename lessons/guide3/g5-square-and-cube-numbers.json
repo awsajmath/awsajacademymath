@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2 × 2 × 2?",
    "look_for": {
-    "right": "A: 16 · B: 8 · C: 12",
+    "right": "5: 16 · 6: 8 · 7: 12",
     "mistake": "Writing 6 for B: adds the 2s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 4 × 4?",
    "look_for": {
-    "right": "A: 16 · B: 8 · C: 12",
+    "right": "5: 16 · 6: 8 · 7: 12",
     "mistake": "Writing 8 for A: does 4 + 4."
    }
   },

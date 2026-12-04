@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many times as many as 4 is 12?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 5",
+    "right": "5: 3 · 6: 4 · 7: 5",
     "mistake": "Writing 8 for A: does 12 − 4."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which number divides both 10 and 15?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 5",
+    "right": "5: 3 · 6: 4 · 7: 5",
     "mistake": "Writing 2 for C: 2 does not divide 15."
    }
   },

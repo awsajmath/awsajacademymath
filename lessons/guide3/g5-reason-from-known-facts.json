@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 30 × 4?",
    "look_for": {
-    "right": "A: 12 · B: 120 · C: 3",
+    "right": "5: 12 · 6: 120 · 7: 3",
     "mistake": "Writing 12 or 1,200."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 ÷ 4?",
    "look_for": {
-    "right": "A: 12 · B: 120 · C: 3",
+    "right": "5: 12 · 6: 120 · 7: 3",
     "mistake": "Writing 48 by multiplying."
    }
   },

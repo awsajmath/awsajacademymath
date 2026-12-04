@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the y-coordinate of (6, 8)?",
    "look_for": {
-    "right": "A: 8 · B: x · C: 8",
+    "right": "5: 8 · 6: x · 7: 8",
     "mistake": "Writes 6 in box A: reads x, not y."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the y-coordinate of (6, 8)?",
    "look_for": {
-    "right": "A: 8 · B: x · C: 8",
+    "right": "5: 8 · 6: x · 7: 8",
     "mistake": "Writes 6 in box A: reads x, not y."
    }
   },

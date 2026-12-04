@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the coordinates of A?",
    "look_for": {
-    "right": "A: (4, 3) · B: slide · C: 4",
+    "right": "5: (4, 3) · 6: slide · 7: 4",
     "mistake": "Writes (3, 4) in box A: goes up first."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What are the coordinates of A?",
    "look_for": {
-    "right": "A: (4, 3) · B: slide · C: 4",
+    "right": "5: (4, 3) · 6: slide · 7: 4",
     "mistake": "Writes (3, 4) in box A: goes up first."
    }
   },

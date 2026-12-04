@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 4 in 348?",
    "look_for": {
-    "right": "A: 253 · B: 40 · C: 165",
+    "right": "5: 253 · 6: 40 · 7: 165",
     "mistake": "Writes 4: gives the digit, not its value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 4 in 348?",
    "look_for": {
-    "right": "A: 253 · B: 40 · C: 165",
+    "right": "5: 253 · 6: 40 · 7: 165",
     "mistake": "Writes 4: gives the digit, not its value."
    }
   },

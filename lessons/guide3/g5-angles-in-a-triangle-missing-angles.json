@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 180 − 137?",
    "look_for": {
-    "right": "A: 43° · B: 71° · C: 60°",
+    "right": "5: 43° · 6: 71° · 7: 60°",
     "mistake": "Taking 137 from 360: 223°."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Why is a = 71°?",
    "look_for": {
-    "right": "A: 43° · B: 71° · C: 60°",
+    "right": "5: 43° · 6: 71° · 7: 60°",
     "mistake": "Writing 109°, using the straight line fact."
    }
   },

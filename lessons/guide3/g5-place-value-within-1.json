@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths are in 0.5?",
    "look_for": {
-    "right": "A: 1 · B: 5 · C: 4",
+    "right": "5: 1 · 6: 5 · 7: 4",
     "mistake": "Saying 50."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "0.34 is 3 tenths and how many hundredths?",
    "look_for": {
-    "right": "A: 1 · B: 5 · C: 4",
+    "right": "5: 1 · 6: 5 · 7: 4",
     "mistake": "Saying 34."
    }
   },

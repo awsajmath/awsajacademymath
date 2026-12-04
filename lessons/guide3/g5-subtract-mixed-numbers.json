@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many quarters are in 1 whole?",
    "look_for": {
-    "right": "A: 2 5/4 · B: 7/12 · C: No ( 1/2 = 4/8 )",
+    "right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )",
     "mistake": "Writing 2 1/4 for A: forgets to add the 4 quarters."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many eighths is 1/2?",
    "look_for": {
-    "right": "A: 2 5/4 · B: 7/12 · C: No ( 1/2 = 4/8 )",
+    "right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )",
     "mistake": "Writing 4/2 for B: subtracts tops and bottoms."
    }
   },

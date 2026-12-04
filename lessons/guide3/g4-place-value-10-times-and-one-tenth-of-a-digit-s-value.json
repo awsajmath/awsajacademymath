@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 4 in 3,482?",
    "look_for": {
-    "right": "A: 400 · B: 10 tens · C: 70",
+    "right": "5: 400 · 6: 10 tens · 7: 70",
     "mistake": "Writes 4 in box A: gives the digit, not its value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 4 in 3,482?",
    "look_for": {
-    "right": "A: 400 · B: 10 tens · C: 70",
+    "right": "5: 400 · 6: 10 tens · 7: 70",
     "mistake": "Writes 4 in box A: gives the digit, not its value."
    }
   },

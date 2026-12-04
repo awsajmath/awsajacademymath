@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many decimal places does 5.213 have?",
    "look_for": {
-    "right": "A: 4,400 · B: 2.7 · C: 3",
+    "right": "5: 4,400 · 6: 2.7 · 7: 3",
     "mistake": "Writing 4: counts every digit."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 4,372 to the nearest 100?",
    "look_for": {
-    "right": "A: 4,400 · B: 2.7 · C: 3",
+    "right": "5: 4,400 · 6: 2.7 · 7: 3",
     "mistake": "Writing 4,300 for A."
    }
   },

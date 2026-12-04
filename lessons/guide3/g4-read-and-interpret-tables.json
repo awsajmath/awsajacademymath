@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many children chose banana?",
    "look_for": {
-    "right": "A: 12 · B: 18 · C: 72",
+    "right": "5: 12 · 6: 18 · 7: 72",
     "mistake": "Writes 8 in box A: reads the top row."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many children chose banana?",
    "look_for": {
-    "right": "A: 12 · B: 18 · C: 72",
+    "right": "5: 12 · 6: 18 · 7: 72",
     "mistake": "Writes 8 in box A: reads the top row."
    }
   },
