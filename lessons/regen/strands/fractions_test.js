@@ -149,7 +149,7 @@ const solve = {
     return { answer: [sym], score: [rank, p.picture ? 0 : 1] };
   },
   fractions_order(p) {
-    const fr = p.frame.split(/\s{2,}/).map((s) => parseQ(s)), up = /smallest to greatest/.test(p.prompt);
+    const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest/.test(p.prompt);
     const s = fr.slice().sort((a, b) => (up ? 1 : -1) * (a[0] * b[1] - b[0] * a[1]));
     const rank = fr.every((f) => f[1] === fr[0][1]) ? 0 : fr.every((f) => f[0] === fr[0][0]) ? 1 : 2;
     return { answer: s.flatMap((f) => [String(f[0]), String(f[1])]), score: [rank, fr.length] };
@@ -260,7 +260,7 @@ const solve = {
     return { answer: [sym], score: [x[1] !== y[1] ? 1 : 0, pos] };
   },
   fractions_dec_order(p) {
-    const nums = p.frame.split(/\s{2,}/), up = /smallest to greatest/.test(p.prompt);
+    const nums = p.frame.split(/,\s+/), up = /smallest to greatest/.test(p.prompt);
     const val = (s) => { const d = dparse(s); return same(d[0], d, 3); };
     const s = nums.slice().sort((a, b) => (up ? 1 : -1) * (val(a) - val(b)));
     const dps = nums.map((x) => dparse(x)[1]);
@@ -337,7 +337,7 @@ FRACTION_TYPES.forEach((t) => {
   };
 });
 // ordering: the sorted list is not already on the page
-leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer, list = []; for (let i = 0; i < a.length; i += 2) list.push(a[i] + '/' + a[i + 1]); return text.replace(/\s+/g, ' ').indexOf(list.join(' ')) >= 0; };
+leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer, list = []; for (let i = 0; i < a.length; i += 2) list.push(a[i] + '/' + a[i + 1]); return text.replace(/,/g, ' ').replace(/\s+/g, ' ').indexOf(list.join(' ')) >= 0; };
 
 const G = ['G3', 'G4', 'G5'];
 const params = {

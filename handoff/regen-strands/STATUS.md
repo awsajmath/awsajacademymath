@@ -45,15 +45,15 @@ Files: `lessons/regen/strands/fractions.js` (28 types), `fractions_test.js` (sol
 - Not word problems. No percentages: the strand's lessons have no percentage problems.
 - Tests: `node lessons/regen/strands/fractions_test.js 60`: 20,865 problems, 360,639 checks, **0 failed**. The shared runner (`node lessons/regen/strands_test.js 60`) with all three strands: 0 failed.
 - Coverage (`coverage_strands.py`): **985 of 2,274 lesson problems (43%)**: G1 60 of 177, G2 2 of 39, G3 180 of 486, G4 452 of 922, G5 291 of 650. Not yet: True or False, Tiny's mistakes, circle/shade/draw, word problems with measures or money, fraction families and walls, decompose in two ways, sequences, missing-value × and ÷, value of a digit in a decimal.
-- Left: screenshots of each type from `demo_strands.html` (`handoff/regen-strands/fractions-*.png`).
+- Done: screenshots at 1366 x 768, `handoff/regen-strands/fractions-<type>.png` (28 types, key on), plus `fractions-example-addsub.png` and `fractions-practice-improper-to-mixed.png`. Checked: equal parts, stacked boxes, decimal circles. Ordering frames now use commas between items.
+- For the shared demo owner: (1) format `fractions` answers show in one row and run off the card (needs a stacked list); (2) a frame with no picture uses `--fs:1.6`, so long decimal frames (`fractions-dec-addsub.png`, `fractions-dec-partition.png`) run off the card or shrink the boxes too much.
+- Half-done: nothing. Next steps: the two demo fixes above (shared owner); more coverage (value of a digit, decompose two ways, missing-value × ÷).
+- Questions for Tim (fractions): 1. Key text: use `meta.answerText` (`2 3/4`) for the key? Recommendation: yes. 2. Percentages: none in the strand's lessons; add later? Recommendation: wait until lessons have them.
 
 ## Questions for Tim (multdiv)
 1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
 2. Division with remainders in G5: write the answer as `6 r 3` only, or also as a fraction or decimal? Recommendation: `6 r 3` only for now; fractions and decimals belong to the Fractions strand.
 3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
-
-## Fractions (`fractions`)
-- (teammate)
 
 ## Questions for Tim
 - (none yet)
