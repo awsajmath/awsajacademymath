@@ -245,7 +245,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- CCSS test gap (K OA test Q1): picture − picture = __ (branch tgaps) ----------
 from defs._tgaps import cubes_minus
-_p = dict(stars=2, prompt="Count the cubes. Write the number sentence.", svg=cubes_minus(5, 4),
+_p = dict(stars=2, prompt="5 cubes take away 4 cubes. Write the number sentence.", svg=cubes_minus(5, 4),
           work=fr("{B} − {B} = {B}"), a="5 − 4 = 1",
           guide=_gd(intro="In this problem we see 5 red cubes, take away 4 blue cubes.",
               point="★★ This is the test picture: cubes − cubes = ___. The − sign means take away. "

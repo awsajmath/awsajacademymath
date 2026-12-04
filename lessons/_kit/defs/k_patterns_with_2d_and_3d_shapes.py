@@ -8,6 +8,14 @@ from lessons import yes_no
 from defs._yb31 import (gd, N, attach, finish_warm, guide, vis, big, fr, pick, choices, wq, Wm, nc, W, done,
                         prow, shape, lens)
 from defs._yb18 import labeled
+
+_prow = prow
+
+
+def prow(items, blanks=0, s=70, gap=14):
+    """picture fixes (4 Dec): the empty boxes to draw in have well rounded corners and a soft fill, so a blank does not
+    look like a square in the pattern (the next shape is not given away)."""
+    return _prow(items, blanks=blanks, s=s, gap=gap).replace('rx="6" fill="white"', f'rx="{round(s * 0.28)}" fill="#f4f6f8"')
 from defs._yb14_b import hstack
 from defs._yb01 import group
 
@@ -61,7 +69,7 @@ L = dict(
              a="square, circle",
              notes="Say it: “circle, square, circle, square, circle ...” “The next shape is a square. Then a circle.” Draw them in the boxes."),
         dict(prompt="Which 2 shapes come next? Circle A, B or C.",
-             svg=prow([CU, PY, SP, CU], blanks=2, s=56), work=vis(opts([PY, SP], [CU, PY], [SP, CU], s=44)) + choices(["A", "B", "C"]),
+             svg=nc(__import__("svg").stack(prow([CU, PY, SP, CU], blanks=2, s=56), opts([PY, SP], [CU, PY], [SP, CU], s=44), gap=34)), work=choices(["A", "B", "C"]),
              a="A (pyramid, sphere)",
              notes="Say the 3D pattern: “cube, pyramid, sphere.” It repeats. “After the cube comes a pyramid, then a sphere.” A fits."),
     ],

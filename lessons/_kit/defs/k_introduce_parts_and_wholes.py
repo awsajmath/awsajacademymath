@@ -130,7 +130,7 @@ L = dict(
              work=PF + PF, a="1 and 5, the whole is 6. 3 and 3, the whole is 6."),
         dict(stars=3, prompt="Tiny says: the whole is 7. Is Tiny right?", svg=crow(7, 2, split=True),
              work=yes_no() + f'<p class="frame">Whole: {SBOX}</p>', a="No. 7 is a part. 2 is a part. The whole is 9."),
-        dict(stars=3, prompt="All 6 balls went in the hoop!", svg=hoop_throw(6, 0, kind="ball", col=ORG),
+        dict(stars=3, prompt="All 6 balls went in the hoop! 0 balls are out.", svg=hoops(many("ball", 6, ORG), [], labels=("in the hoop", "out"), per=3),
              work=PF, a="6 is a part. 0 is a part. The whole is 6."),
     ],
     exit=[
@@ -274,7 +274,8 @@ def _pt(p, txt):
 _pt(L["ido"][0], "Swapping the parts does not change the whole: no cube is added or taken away, so the count is still 5.")
 _pt(L["ido"][1], "A random split still has 2 parts and 1 whole. The whole is the biggest because it holds both parts.")
 _pt(L["wedo"][2], "Zero can be a part: an empty hoop is a part with nothing in it, so the whole is all in the other part.")
-_pt(L["youdo"][6], "★★★ The whole is bigger than each part, because the whole holds both parts: 7 red and 2 yellow is 9.")
+_pt(L["youdo"][5], "★★★ The whole is bigger than each part, because the whole holds both parts: 7 red and 2 yellow is 9.")
+_pt(L["youdo"][6], "★★★ Zero can be a part: 6 balls are in the hoop and 0 are out. The parts are 6 and 0, so the whole is 6.")
 
 # ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
 from lessons import _gd
