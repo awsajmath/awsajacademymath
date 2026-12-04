@@ -7,6 +7,8 @@
 @font-face { font-family: Andika; src: url(../fonts/andika-700.woff) format('woff'); font-weight: 700; font-display: swap; }
 
 .wy {
+  /* base-ten pieces (Tim, 4 Dec, style A: the slides' look); the same in dark mode, like real blocks */
+  --b10-ten: #ffd21f; --b10-ten-edge: #7a5c00; --b10-one: #e8352e; --b10-one-edge: #6e1210; --b10-hun: #3d8be0; --b10-hun-edge: #123e6e;
   --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
   /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */

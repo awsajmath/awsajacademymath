@@ -37,12 +37,12 @@ const DEFS = `<svg width="0" height="0" style="position:absolute"><defs>
     await p.waitForTimeout(800);
     await p.evaluate(() => { const x = window.AwsajTK.live().find(t => t.def.key === 'base10'); x._canLoad = null; x.load(); });
     await p.waitForTimeout(2400);            // the 'loaded' note fades first
-    if (v !== '0') await p.evaluate(([css, defs]) => { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); document.body.insertAdjacentHTML('beforeend', defs); }, [S[v], DEFS]);
+    if (v !== '0' && v !== 'now') await p.evaluate(([css, defs]) => { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); document.body.insertAdjacentHTML('beforeend', defs); }, [S[v], DEFS]);
     await p.waitForTimeout(300);
     const m = await p.evaluate(() => { const x = window.AwsajTK.live().find(t => t.def.key === 'base10'), q = s => [...x.v.box.querySelectorAll(s)].map(e => e.getBoundingClientRect()).filter(r => r.width);
       const g = q('.b10-p.k1')[0], f = r => r ? Math.round(r.width) + 'x' + Math.round(r.height) : '-'; return 'rod ' + f(g) + ' cube ' + f(q('.b10-p.k0 .b10-b.front')[0]) + ' room ' + f(x.v.host.getBoundingClientRect()); });
     console.log(v, m);
-    await p.screenshot({ path: v === '0' ? '/tmp/claude-0/s/864713263633/scratchpad/b10-style-0.png' : `${OUT}base10-style-${v}.png` }); await c.close();
+    await p.screenshot({ path: v === '0' || v === 'now' ? '/tmp/claude-0/s/864713263633/scratchpad/b10-style-' + v + '.png' : `${OUT}base10-style-${v}.png` }); await c.close();
   }
   await b.close();
 })();
