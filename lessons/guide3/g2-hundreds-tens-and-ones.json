@@ -34,7 +34,7 @@
    "ask": "What is 200 + 50?",
    "look_for": {
     "right": "A: 250 · B: 80 · C: 5",
-    "mistake": "Writing 2050."
+    "mistake": "Writes 2050 for A: writes 200 and 50 side by side."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 200 + 40 + 7?",
    "look_for": {
     "right": "247",
-    "mistake": "Writing 200407."
+    "mistake": "Writes 200407: writes 200, 40 and 7 side by side."
    }
   },
   {
@@ -79,12 +79,12 @@
    "ask": "What number is shown?",
    "look_for": {
     "right": "249",
-    "mistake": "Writing 2409 or 15."
+    "mistake": "Writes 15: adds the digits 2 + 4 + 9."
    }
   },
   {
    "n": 10,
-   "say": "Draw 4 hundreds, 2 tens and 3 ones.",
+   "say": "Read each digit of 423 and draw it in its column.",
    "ask": "How many hundreds do you draw?",
    "look_for": {
     "right": "4 hundreds, 2 tens, 3 ones",
@@ -106,7 +106,7 @@
    "ask": "What number can Sara make?",
    "look_for": {
     "right": "430, 421, 412 or 403",
-    "mistake": "Writing 47."
+    "mistake": "Writes 47: writes 4 hundreds as 4, not 400."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Draw 4 hundreds, 7 tens and 6 ones.",
+   "say": "Read each digit of 476 and draw it in its column.",
    "ask": "How many tens do you draw?",
    "look_for": {
     "right": "4 hundreds, 7 tens, 6 ones",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "209 has 0 tens, and 73 has 0 hundreds.",
+   "say": "Look at each number in a place value chart.",
    "ask": "How many hundreds does 73 have?",
    "look_for": {
     "right": "0 · 0",
@@ -187,7 +187,7 @@
    "ask": "What is Omar's number?",
    "look_for": {
     "right": "624 (400 + 210 + 14)",
-    "mistake": "Writing 42114."
+    "mistake": "Writes 42114: writes 4, 21 and 14 side by side."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "What number can Sara make?",
    "look_for": {
     "right": "430, 421, 412 or 403",
-    "mistake": "Writing 47."
+    "mistake": "Writes 47: writes 4 hundreds as 4, not 400."
    }
   }
  ]
