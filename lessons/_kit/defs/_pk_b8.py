@@ -6,7 +6,7 @@ import math
 import svg
 from lessons import _gd
 from defs._w07_k import _place, _size, _w
-from defs._pk_a import pkpic, frame, side, stack, caption, numcard, line_of, INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F
+from defs._pk_a import lettered, pkpic, frame, side, stack, caption, numcard, line_of, INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F
 
 V = lambda s: f'<div class="vis">{s}</div>'
 H3 = math.sqrt(3) / 2
@@ -88,7 +88,7 @@ def shp(kind, s=90, col=None, rot=0, kind2="fill"):
 
 def opts(*svgs, gap=24, pad=10, write=True):
     """pictures side by side, each in its own card (to circle one)."""
-    out = side(*[frame(s, pad=pad) for s in svgs], gap=gap)
+    out = lettered(*[frame(s, pad=pad) for s in svgs], gap=gap)
     return _w(out) if write else out
 
 

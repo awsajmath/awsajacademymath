@@ -39,12 +39,106 @@ def strip_svgs(s):
 
 def plain(s):
     s = strip_svgs(s)
-    s = re.sub(r'<span class="box[^"]*"[^>]*></span>', " ___ ", s)
+    s = re.sub(r'<span class="box[^"]*"[^>]*></span>', _box_mark, s)
     s = re.sub(r"</p>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = H.unescape(s)
     s = "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in s.split("\n"))
     return re.sub(r"\n+", "\n", s).strip()
+
+# ---------- joined answer boxes on the slides (Tim, 4 Dec; DESIGN_RULES section 1, Option 2): the same boxes as the
+# paper (render_sheet2.digit_strip), one digit space per digit inside ONE box with a thick outer border and light gray
+# dashed dividers; a comma or decimal point sits on a divider. plain() turns a box that knows its number answer (data-an,
+# render_sheet2.annotate_answers) into a marker; slide() draws the marker. Size by grade, relative to the slide text.
+GRADE = None                                           # the lesson being built (set by build)
+# digit space: 1.5 x the text (G3 to G5), 1.75 (G1, G2), 2 (PK4, K), never smaller than 70, 85 or 100 px on the
+# 1600 x 900 stage (the paper's 12 : 15 : 20 mm), never larger than 2 x that
+SLIDE_BOX = {"PK4": (2, 100), "Kindergarten": (2, 100), "Grade 1": (1.75, 85), "Grade 2": (1.75, 85)}   # G3 to G5: (1.5, 70)
+# Tim, 4 Dec: commas are bold printed commas, at least 40% of the digit height, on the baseline between the digit spaces.
+# A decimal answer shows a blank circle (about 0.27 x the box, 40%+ of the digit height) on EVERY divider, so the place
+# of the point is not given away; the student fills one in. Answer slides (and the Answer step) fill the right one red.
+JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #111;border-radius:8px;background:#fff;"
+            "margin:.14em .12em;white-space:nowrap;line-height:1}.jbox>.jd{display:inline-block;width:var(--js);height:var(--js);"
+            "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd,.jbox>.jp+.jd{border-left:3px dashed #888}.jbox>.js,.jbox>.jp{display:inline-block;"
+            "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:calc(var(--js) * -.13);"
+            "bottom:calc(var(--js) * .12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}"
+            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .42);height:calc(var(--js) * .42);"
+            "left:calc(var(--js) * -.21);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
+            "box-sizing:border-box}.jbox>.jp.on::after,section:has(.answer:not([hidden])) .jbox>.jp.ans::after{background:#c62828;"
+            "border-color:#c62828}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
+            "justify-content:center;color:#c62828;font-weight:700}"
+            # the Answer step fills the digits in red; the answer card goes when the boxes show the whole answer
+            ".jbox .kd.ans{visibility:hidden}section:has(.answer:not([hidden])) .jbox .kd.ans{visibility:visible}"
+            ".answer.inbox{position:absolute!important;left:-9999px!important}")
+MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
+
+
+def is_num_answer(a):
+    """a number answer (digits with commas, a decimal point or a colon): it gets one digit space per digit."""
+    a = str(a or "").strip()
+    return bool(re.fullmatch(r"\d[\d,.:]*", a)) and a[-1].isdigit()
+
+
+def _box_mark(m):
+    an = re.search(r'data-an="([^"]*)"', m.group(0))
+    return f" \u27e6{an.group(1)}\u27e7 " if an and is_num_answer(an.group(1)) else " ___ "
+
+
+def jbox(an, key=False, dec=False):
+    """the slide's joined answer box for the number an (key: the digits in red). A decimal answer: a circle on every
+    divider (not a printed point), the right one red on an answer slide and when the answer is shown."""
+    if "." in an or dec and "," not in an:                     # dec: decimals in the problem (blank circles)
+        ds = [c for c in an if c.isdigit()]
+        at = len(an.split(".")[0].replace(",", "")) if "." in an else -1   # the point comes after this many digits
+        cells = ""
+        for i, c in enumerate(ds):
+            if i: cells += f'<span class="jp{" on" if key and i == at else ""}{" ans" if i == at else ""}"></span>'
+            cells += f'<span class="jd"><span class="kd{"" if key else " ans"}">{c}</span></span>'
+    else:
+        cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
+                        f'<span class="jd"><span class="kd{"" if key else " ans"}">{c}</span></span>' for c in an)
+    return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px, {SLIDE_BOX.get(GRADE, (1.5, 70))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px)">{cells}</span>'
+
+
+def fitwrap(body):
+    """a problem slide's body. The player's slide fill (player.js, on by default) makes it fill the slide, so no wrapper."""
+    return body
+
+
+def annotated(p):
+    """p with data-an on its answer boxes (render_sheet2.annotate_answers), or p unchanged."""
+    try:
+        import render_sheet2 as R2
+        return R2.annotate_answers(p)
+    except Exception:
+        return p
+
+
+def slide_box_below(text, p, key=False):
+    """the joined box for a Check or warm-up slide whose text has no blank while the paper has one number box
+    ("Round 583 to the nearest 100." [ ][ ][ ]): the slide shows the same box, under the text."""
+    if re.search(r"_{3,}|\u27e6", text): return ""
+    q = annotated(dict(p))
+    ans = re.findall(r'data-an="([^"]*)"', "".join(v for v in (q.get("q"), q.get("work")) if isinstance(v, str)))
+    if len(ans) != 1 or not is_num_answer(ans[0]): return ""
+    return f'<div class="sbelow" style="text-align:center;font-size:44px;margin-top:10px">\u27e6{"!" if key else ""}{ans[0]}\u27e7</div>'
+
+
+def fill_blanks(text, p, key=False):
+    """a slide line with "___" blanks (warm-up and Check slides): each blank whose answer is a number becomes a joined
+    box marker. The answers come from the sheet's boxes (p's q / work, annotated), else from p['a'] for one blank."""
+    pat = r"(?<![\w>])_{3,}(?![\w])"
+    n = len(re.findall(pat, text))
+    if not n: return text
+    q = annotated(dict(p))
+    ans = re.findall(r'data-an="([^"]*)"', "".join(v for v in (q.get("q"), q.get("work")) if isinstance(v, str)))
+    if len(ans) != n:
+        ans = [str(p.get("a", "")).strip()] if n == 1 else []
+    if len(ans) != n: return text
+    it = iter(ans)
+    k = "!" if key else ""
+    return re.sub(pat, lambda m: (lambda a: f"\u27e6{k}{a}\u27e7" if is_num_answer(a) else m.group(0))(next(it)), text)
+
 
 def visual(p, cls="vis"):
     if p.get("img"):
@@ -419,7 +513,19 @@ def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
-    a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
+    dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", "", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
+    inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
+    if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
+    try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
+        import answer_boxes as _AB
+        inner = _AB.given_points(inner)
+        if 'class="gdp"' in inner: inner = "<style>b.gdp{font-weight:inherit;position:relative;-webkit-text-fill-color:transparent}b.gdp::after{content:'';position:absolute;left:50%;bottom:.3em;width:.24em;height:.24em;margin-left:-.12em;border-radius:50%;background:currentColor}</style>" + inner
+    except (ImportError, AttributeError):
+        pass
+    # the card goes when every number of the answer is in a joined box of the slide (the boxes then show it)
+    nums = re.findall(r"\d[\d,]*(?:\.\d+)?", str(answer or ""))
+    inbox = bool(nums) and all(f'data-an="{x}"' in inner for x in nums) and not re.search(r"[A-Za-z]{3,}", str(answer or ""))
+    a = f'<div class="answer{" inbox" if inbox else ""}" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     if 'class="sch"' in inner or 'class="spick"' in inner: inner = f"<style>{CHOICE_CSS}</style>" + inner
@@ -444,6 +550,8 @@ def build(L, youdo=None, extra=None, exits=None):
     Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
     Those get an "Extra Practice" section at the end, after the exit ticket, one slide each, in the order and with the
     numbers of extra.pdf. exits: indexes of the exit problems on the sheet; the exit slide shows only those."""
+    global GRADE
+    GRADE = L.get("grade")
     T = L["title"]; S = []
     yk = list(range(len(L["youdo"]))) if youdo is None else list(youdo)
     ys = [L["youdo"][i] for i in yk]
@@ -465,12 +573,12 @@ def build(L, youdo=None, extra=None, exits=None):
         big = " wcalc" if w.get("calc") else ""
         span = " span2" if w.get("full") else ""
         cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
-                  f'{_wt(w, v)}{v}</div>')
+                  f'{fill_blanks(_wt(w, v), w)}{v}</div>')
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
                    notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
                               do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
                               watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
-    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x)}</div>'
+    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}</div>'
                      f'{visual(w, "avis")}'
                      f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
@@ -483,8 +591,9 @@ def build(L, youdo=None, extra=None, exits=None):
             ins, pr = slide_text(p["slide"], bool(v))
             txt = (f'<div class="ctxt {"" if v else "huge"}">{ins}</div>' if not pr else
                    f'<div class="ctxt">{ins}</div><div class="ctxt huge" style="margin-top:{"30" if v else "150"}px">{pr}</div>')
-            out += (f'<div class="ccell"><b class="badge">{chr(65+i)}</b>'
-                    f'{txt}{v}'
+            # Tim, 4 Dec: Check problems are numbered on from the warm-up (5, 6, 7), so choices can be lettered A, B, C
+            out += (f'<div class="ccell"><b class="badge">{len(W4) + 1 + i}</b>'
+                    f'{fill_blanks(txt, p, key=show)}{v}{slide_box_below(txt, p, key=show)}'
                     f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
         return out
     S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
@@ -520,10 +629,11 @@ def build(L, youdo=None, extra=None, exits=None):
             return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
         return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
     def prob(sec, n, p, stars=0):
+        p = annotated(p)                      # number answers print as joined digit boxes, like the paper
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
         pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
-        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{pr}</div>{body}',
+        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{pr}</div>{fitwrap(body)}',
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
@@ -541,6 +651,7 @@ def build(L, youdo=None, extra=None, exits=None):
         return ' class="ypicw"' if wide else ' class="ypic"'
     items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
+    ys = [annotated(p) for p in ys]           # the pop-ups show the joined boxes too
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
                    for i, p in enumerate(ys))
     # one You Do problem per slide, large and centered with its picture (Tim, 4 Dec, Simplify item 7); the first one's notes
@@ -554,6 +665,7 @@ def build(L, youdo=None, extra=None, exits=None):
     items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
+        p = annotated(p)
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
         o = outer_svg(_wk(p)) if not v else None
         if o: v = f'<div class="evis">{o}</div>'
@@ -568,8 +680,8 @@ def build(L, youdo=None, extra=None, exits=None):
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
-        p = L[kind][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>{pbody(p)}',
+        p = annotated(L[kind][i]); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>{fitwrap(pbody(p))}',
                        teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 

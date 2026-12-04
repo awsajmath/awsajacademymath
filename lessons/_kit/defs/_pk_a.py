@@ -184,6 +184,27 @@ def frame(inner, pad=14, rx=14, stroke="#777", fill="white", label=None, write=F
     return _w(out) if write else out
 
 
+def lettered(*cards, gap=30, vertical=False):
+    """picture choices (Tim, 4 Dec; handoff/mockups/stacking/option-4): each boxed picture with a lettered bubble
+    (A, B, C) beside it, so a child can circle or fill in the letter. vertical: one choice a line (left-aligned)."""
+    out = []
+    for k, c in enumerate(cards):
+        w, h = _size(c)
+        r = max(16, min(24, h * .16))
+        bub = svg._svg(2 * r + 6, 2 * r + 6,
+                       f'<circle data-letter="{"ABCDEFGH"[k]}" cx="{r + 3:.1f}" cy="{r + 3:.1f}" r="{r:.1f}" fill="white" stroke="#333" stroke-width="2.4"/>'
+                       f'<text x="{r + 3:.1f}" y="{r + 3 + r * .38:.1f}" font-family="Lexend, Andika, sans-serif" font-size="{r * 1.05:.1f}" '
+                       f'font-weight="700" fill="#8a94a0" text-anchor="middle">{"ABCDEFGH"[k]}</text>')
+        out.append(side(bub, c, gap=10 if vertical else 8))
+    if vertical:
+        W_ = max(_size(o)[0] for o in out)
+        body, y = "", 0
+        for o in out:
+            body += _place(o, 0, y); y += _size(o)[1] + gap
+        return svg._svg(W_, y - gap, body)
+    return side(*out, gap=gap)
+
+
 def side(*svgs, gap=36, write=False, valign="middle"):
     """svgs side by side, centered on one middle line."""
     sz = [_size(s) for s in svgs]
@@ -702,21 +723,12 @@ PLATES = {"4sq": [(-0.6, -0.6), (0.6, -0.6), (-0.6, 0.6), (0.6, 0.6)], "4line": 
           "3line": [(-0.8, 0), (0, 0), (0.8, 0)], "3tri": [(0, -0.6), (-0.6, 0.5), (0.6, 0.5)]}
 
 
-def hand(n, s=150, col="#f2c9a0"):
-    """an open hand with n fingers up (thumb counts as one when n is 5)."""
-    W, H = s * 0.8, s
-    body = f'<rect x="{W*0.12}" y="{H*0.45}" width="{W*0.66}" height="{H*0.5}" rx="{W*0.2}" fill="{col}" {K}/>'
-    fx = [W * 0.17, W * 0.33, W * 0.49, W * 0.65]
-    up = min(n, 4) if n < 5 else 4
-    for i, x in enumerate(fx):
-        hh = H * (0.42 if i in (1, 2) else 0.36) if i < up else H * 0.1
-        body += f'<rect x="{x}" y="{H*0.5-hh}" width="{W*0.13}" height="{hh+H*0.1}" rx="{W*0.065}" fill="{col}" {K}/>'
-    body += f'<rect x="{W*0.12}" y="{H*0.48}" width="{W*0.66}" height="{H*0.3}" fill="{col}"/>'
-    if n >= 5:
-        body += f'<rect x="{W*0.72}" y="{H*0.42}" width="{W*0.13}" height="{H*0.34}" rx="{W*0.065}" fill="{col}" {K} transform="rotate(35 {W*0.78} {H*0.7})"/>'
-    else:
-        body += f'<ellipse cx="{W*0.74}" cy="{H*0.66}" rx="{W*0.09}" ry="{H*0.08}" fill="{col}" {K}/>'
-    return svg._svg(W + 8, H + 4, body)
+def hand(n, s=150, col=None, tone=None, side="R"):
+    """a hand with n fingers up (0 = fist), s px tall: the APPROVED hand set (Tim, 4 Dec), from the shared module
+    lessons/_kit/hands.py. Tones light, brown and dark take turns, so a page shows mixed hands (DESIGN_RULES 4).
+    (col is ignored: the old flat hand's color.)"""
+    import hands
+    return hands.hand_svg(n, tone=tone, side=side, h=s)
 
 
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):
