@@ -3,14 +3,14 @@
 
      clockSVG(h, m, opts) -> an <svg> string
      opts: size (CSS length or px number, default '4.5cm', the paper minimum), hands (false = blank face), hourHand,
-           minuteHand (false = leave that hand off), numbers (false = ticks only), hourCol, minCol, face, label, key (true = a tiny key under the face: "hour" red, "minute" blue).
-   Hour hand RED, minute hand BLUE (Tim, 4 Dec); 4.5 cm minimum on paper, at least 70% of its area on slides.
+           minuteHand (false = leave that hand off), numbers (false = ticks only), hourCol, minCol, face, label, key (true = a tiny key under the face: "hour" blue, "minute" red).
+   Hour hand BLUE, minute hand RED (Tim, 4 Dec); 4.5 cm minimum on paper, at least 70% of its area on slides.
 
    Rules: large numbers 1 to 12 drawn last with a white halo, so a hand never hides a digit; hands stop short of the number
    ring; the hour hand is thick (11) and clearly shorter (40) than the minute hand (5.5, 62) and moves with the minutes;
    60 minute ticks, the 5-minute ticks longer. Works in the browser (window.AwsajClock) and in Node (module.exports). */
 (function (root) {
-  const INK = '#222', HOUR_COL = '#D32F2F', MIN_COL = '#1565C0';
+  const INK = '#222', HOUR_COL = '#1565C0', MIN_COL = '#D32F2F';
   const pt = (c, r, deg) => { const a = (deg - 90) * Math.PI / 180; return [c + r * Math.cos(a), c + r * Math.sin(a)]; };
   const f = v => v.toFixed(2);
 

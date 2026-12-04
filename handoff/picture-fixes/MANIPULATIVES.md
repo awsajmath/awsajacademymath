@@ -15,9 +15,10 @@ drawing code changes. The clock is done first (priority request).
 
 Rules (Tim, 4 Dec, updated):
 - At least **4.5 cm across on paper** (the default size). On slides, at least **70% of its area**.
-- **Hour hand RED** (#D32F2F), short (40 of 100) and thick (11). **Minute hand BLUE** (#1565C0), long (62) and thinner (5.5).
+- **Hour hand BLUE** (#1565C0), short (40 of 100) and thick (11). **Minute hand RED** (#D32F2F), long (62) and thinner (5.5),
+  the same colors as the clock tool (Tim, confirmed 4 Dec).
   In grayscale print they still differ by length and thickness.
-- **Key:** `key=True` adds a tiny key under the face ("hour" in red, "minute" in blue). Use it **only** on PK4 to G2 Support
+- **Key:** `key=True` adds a tiny key under the face ("hour" in blue, "minute" in red). Use it **only** on PK4 to G2 Support
   papers and on lesson slides that teach time.
 - **Numbers 1 to 12 large** (24 of 200 units, bold) and **never hidden**: they are drawn last with a white halo, so a hand passes
   under a number with a clear gap.

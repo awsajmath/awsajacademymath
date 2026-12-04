@@ -11,8 +11,8 @@ Rules it keeps:
   the hours with the minutes (3:30 points half way between 3 and 4);
 - 60 minute ticks, the 5-minute ticks longer and thicker;
 - at least 4.5 cm across on paper (the default width); on slides give a size that fills at least 70% of its area;
-- hour hand RED, minute hand BLUE; in grayscale they still differ by length and thickness;
-- key=True adds a tiny key under the face ("hour" in red, "minute" in blue): use it on PK4 to G2 Support papers and on
+- hour hand BLUE, minute hand RED (as the clock tool); in grayscale they still differ by length and thickness;
+- key=True adds a tiny key under the face ("hour" in blue, "minute" in red): use it on PK4 to G2 Support papers and on
   lesson slides that teach time.
 Options: hands=False draws a blank face (for "draw the hands"), minute_hand / hour_hand False to draw one hand only,
 numbers=False for a face with ticks only, colors for the hands."""
@@ -20,8 +20,8 @@ import math
 import re
 
 INK = "#222"
-HOUR_COL = "#D32F2F"      # hour hand: RED, thick, short (Tim, 4 Dec)
-MIN_COL = "#1565C0"       # minute hand: BLUE, long, thinner
+HOUR_COL = "#1565C0"      # hour hand: BLUE, thick, short (Tim, 4 Dec: matches the clock tool)
+MIN_COL = "#D32F2F"       # minute hand: RED, long, thinner
 
 
 def _pt(cx, cy, r, ang_deg):
