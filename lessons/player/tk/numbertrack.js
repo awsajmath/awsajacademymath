@@ -86,7 +86,8 @@
       let best = p0;
       if (rm.w > 0 && rm.h > 0) {
         const k = p => { const G = geo(s, p); return Math.min(rm.w / G.W, rm.h / G.H); }, k0 = k(p0);
-        [10, Math.ceil(n / 2), 5].filter(p => p < n && p < p0).forEach(p => { if (k(p) > k0 * 1.15 && k(p) > k(best)) best = p; });
+        // more rows when the squares come out about as big (within 3%) or bigger: the track then fills its room
+        [10, Math.ceil(n / 2), 5].filter(p => p < n && p < p0).forEach(p => { if (k(p) >= k(best) * 0.97) best = p; });
       }
       Object.defineProperty(s, '_per', { value: best, writable: true, configurable: true, enumerable: false });
     },
