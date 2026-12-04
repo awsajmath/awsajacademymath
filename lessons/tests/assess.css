@@ -24,6 +24,10 @@
 .as-b.as-key { background: var(--as-card); color: var(--as-t) !important; border: 2px solid currentColor; padding: 0 12px; }
 .as-strand .as-b.as-key, .as-spanel .as-b.as-key { color: var(--as-v) !important; }
 .as-stop .as-b.as-key { color: var(--as-r) !important; }
+.as-b.as-sl { background: var(--as-card); color: var(--as-t) !important; border: 2px dashed currentColor; padding: 0 12px 0 10px; gap: 6px; }
+.as-b.as-sl::before { content: ""; border: 6px solid transparent; border-left: 10px solid currentColor; border-right: 0; }
+.as-strand .as-b.as-sl, .as-spanel .as-b.as-sl { color: var(--as-v) !important; }
+.as-stop .as-b.as-sl { color: var(--as-r) !important; }
 .as-none { font-size: 14px; color: var(--as-ink2); }
 /* Keys: one small menu instead of key chips */
 .as-keys { position: relative; display: inline-block; }
