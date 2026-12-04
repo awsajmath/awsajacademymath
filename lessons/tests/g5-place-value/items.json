@@ -345,16 +345,16 @@
        ],
        "answer": "2,700,001 and 3,000,000",
        "accept": [
-        "2,700,001 and 3,000,000",
-        "2700001 and 3000000"
+        "2,700,001",
+        "3,000,000"
        ],
        "paper_answer": "2,700,001 and 3,000,000",
-       "answer_full": "2,700,001 and 3,000,000",
+       "answer_full": "2,700,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,700,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,700,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-standard-pre-6.png",
@@ -370,6 +370,11 @@
        "numbers_changed": {
         "2500000": "2700000",
         "2500001": "2700001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {
@@ -632,16 +637,16 @@
        ],
        "answer": "2,800,001 and 3,000,000",
        "accept": [
-        "2,800,001 and 3,000,000",
-        "2800001 and 3000000"
+        "2,800,001",
+        "3,000,000"
        ],
        "paper_answer": "2,800,001 and 3,000,000",
-       "answer_full": "2,800,001 and 3,000,000",
+       "answer_full": "2,800,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,800,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,800,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-standard-post-6.png",
@@ -657,6 +662,11 @@
        "numbers_changed": {
         "2500000": "2800000",
         "2500001": "2800001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {
@@ -1025,16 +1035,16 @@
        ],
        "answer": "2,700,001 and 3,000,000",
        "accept": [
-        "2,700,001 and 3,000,000",
-        "2700001 and 3000000"
+        "2,700,001",
+        "3,000,000"
        ],
        "paper_answer": "2,700,001 and 3,000,000",
-       "answer_full": "2,700,001 and 3,000,000",
+       "answer_full": "2,700,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,700,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,700,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-priority-pre-6.png",
@@ -1050,6 +1060,11 @@
        "numbers_changed": {
         "2500000": "2700000",
         "2500001": "2700001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {
@@ -1312,16 +1327,16 @@
        ],
        "answer": "2,800,001 and 3,000,000",
        "accept": [
-        "2,800,001 and 3,000,000",
-        "2800001 and 3000000"
+        "2,800,001",
+        "3,000,000"
        ],
        "paper_answer": "2,800,001 and 3,000,000",
-       "answer_full": "2,800,001 and 3,000,000",
+       "answer_full": "2,800,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,800,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,800,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-priority-post-6.png",
@@ -1337,6 +1352,11 @@
        "numbers_changed": {
         "2500000": "2800000",
         "2500001": "2800001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {
@@ -1705,16 +1725,16 @@
        ],
        "answer": "2,700,001 and 3,000,000",
        "accept": [
-        "2,700,001 and 3,000,000",
-        "2700001 and 3000000"
+        "2,700,001",
+        "3,000,000"
        ],
        "paper_answer": "2,700,001 and 3,000,000",
-       "answer_full": "2,700,001 and 3,000,000",
+       "answer_full": "2,700,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,700,000.\" Read the choices: \"2,050,000\", \"2,700,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,700,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,700,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-essential-pre-6.png",
@@ -1730,6 +1750,11 @@
        "numbers_changed": {
         "2500000": "2700000",
         "2500001": "2700001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {
@@ -1992,16 +2017,16 @@
        ],
        "answer": "2,800,001 and 3,000,000",
        "accept": [
-        "2,800,001 and 3,000,000",
-        "2800001 and 3000000"
+        "2,800,001",
+        "3,000,000"
        ],
        "paper_answer": "2,800,001 and 3,000,000",
-       "answer_full": "2,800,001 and 3,000,000",
+       "answer_full": "2,800,001 and 3,000,000 (2,050,000 = looked only at the millions digit (2 millions, like the target); 999,999 = more 9s is bigger (it has only 6 digits))",
        "points": 1,
        "help": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the numbers greater than 2,800,000.\" Read the choices: \"2,050,000\", \"2,800,001\", \"999,999\", \"3,000,000\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,050,000 2,800,001 999,999 3,000,000",
+       "answer_line": "A 2,050,000 B 2,800,001 C 999,999 D 3,000,000",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-place-value/paper/G5_NBT_1-essential-post-6.png",
@@ -2017,6 +2042,11 @@
        "numbers_changed": {
         "2500000": "2800000",
         "2500001": "2800001"
+       },
+       "multi": true,
+       "mistakes": {
+        "2,050,000": "looked only at the millions digit (2 millions, like the target)",
+        "999,999": "more 9s is bigger (it has only 6 digits)"
        }
       },
       {

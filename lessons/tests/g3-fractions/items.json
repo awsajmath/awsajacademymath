@@ -233,11 +233,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -255,7 +255,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-standard-pre-3",
@@ -991,11 +996,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -1013,7 +1018,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-priority-pre-3",
@@ -1749,11 +1759,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -1771,7 +1781,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-essential-pre-3",

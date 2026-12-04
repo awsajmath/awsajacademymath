@@ -501,18 +501,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True"
        ],
-       "paper_answer": "True: a square has 4 equal sides",
-       "answer_full": "True: a square has 4 equal sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks the right angles stop a square being a rhombus)",
        "points": 1,
        "help": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-pre-7.png",
@@ -525,7 +524,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks the right angles stop a square being a rhombus"
+       }
       },
       {
        "id": "G5_G_1-standard-pre-8",
@@ -545,17 +547,19 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral",
+        "parallelogram",
+        "rhombus"
        ],
-       "paper_answer": "quadrilateral, parallelogram, rhombus",
-       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "paper_answer": "quadrilateral and parallelogram and rhombus",
+       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
        "points": 1,
        "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-pre-8.png",
@@ -568,7 +572,12 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
+        "square": "equal sides make it a square (a square also needs right angles)"
+       }
       }
      ]
     },
@@ -835,18 +844,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
        "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-post-7.png",
@@ -859,7 +867,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
+       }
       },
       {
        "id": "G5_G_1-standard-post-8",
@@ -1056,7 +1067,7 @@
      "name": "Pre-test",
      "paper": "g5-shape/priority-pre.pdf",
      "key": "g5-shape/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1232,18 +1243,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True"
        ],
-       "paper_answer": "True: a square has 4 equal sides",
-       "answer_full": "True: a square has 4 equal sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks the right angles stop a square being a rhombus)",
        "points": 1,
        "help": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-priority-pre-5.png",
@@ -1256,7 +1266,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks the right angles stop a square being a rhombus"
+       }
       },
       {
        "id": "G5_G_1-priority-pre-6",
@@ -1276,17 +1289,19 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral",
+        "parallelogram",
+        "rhombus"
        ],
-       "paper_answer": "quadrilateral, parallelogram, rhombus",
-       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "paper_answer": "quadrilateral and parallelogram and rhombus",
+       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
        "points": 1,
        "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-priority-pre-6.png",
@@ -1299,7 +1314,12 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
+        "square": "equal sides make it a square (a square also needs right angles)"
+       }
       }
      ]
     },
@@ -1483,18 +1503,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
        "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-priority-post-5.png",
@@ -1507,7 +1526,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
+       }
       },
       {
        "id": "G5_G_1-priority-post-6",
@@ -1704,7 +1726,7 @@
      "name": "Pre-test",
      "paper": "g5-shape/essential-pre.pdf",
      "key": "g5-shape/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1880,18 +1902,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True"
        ],
-       "paper_answer": "True: a square has 4 equal sides",
-       "answer_full": "True: a square has 4 equal sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks the right angles stop a square being a rhombus)",
        "points": 1,
        "help": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-essential-pre-5.png",
@@ -1904,7 +1925,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks the right angles stop a square being a rhombus"
+       }
       },
       {
        "id": "G5_G_1-essential-pre-6",
@@ -1924,17 +1948,19 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral",
+        "parallelogram",
+        "rhombus"
        ],
-       "paper_answer": "quadrilateral, parallelogram, rhombus",
-       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "paper_answer": "quadrilateral and parallelogram and rhombus",
+       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
        "points": 1,
        "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-essential-pre-6.png",
@@ -1947,7 +1973,12 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
+        "square": "equal sides make it a square (a square also needs right angles)"
+       }
       }
      ]
     },
@@ -2131,18 +2162,17 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
        "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-essential-post-5.png",
@@ -2155,7 +2185,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
+       }
       },
       {
        "id": "G5_G_1-essential-post-6",

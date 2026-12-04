@@ -142,17 +142,19 @@
         "48 ÷ (4 − 2)",
         "(2 + 4) × 4"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "30 − 3 × 2",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
        ],
-       "paper_answer": "(2 + 4) × 4, 48 ÷",
-       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "paper_answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
+       "answer_full": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "30 − 3 × 2 2 + 4 × 4 48 ÷ (4 − 2) (2 + 4) × 4",
+       "answer_line": "A 30 − 3 × 2 B 2 + 4 × 4 C 48 ÷ (4 − 2) D (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-1.png",
@@ -165,7 +167,11 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
       },
       {
        "id": "G5_OA_3-standard-pre-2",
@@ -434,17 +440,19 @@
         "48 ÷ (4 − 2)",
         "(2 + 4) × 4"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "30 − 3 × 2",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
        ],
-       "paper_answer": "(2 + 4) × 4, 48 ÷",
-       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "paper_answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
+       "answer_full": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 + 4 × 4 30 − 3 × 2 48 ÷ (4 − 2) (2 + 4) × 4",
+       "answer_line": "A 2 + 4 × 4 B 30 − 3 × 2 C 48 ÷ (4 − 2) D (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-1.png",
@@ -457,7 +465,11 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
       },
       {
        "id": "G5_OA_3-standard-post-2",

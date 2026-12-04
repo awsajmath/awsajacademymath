@@ -456,24 +456,23 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 at night",
-        "b) 2 in the day",
-        "c) half past 10 at night",
-        "d) half past 10 in the morning"
+        "2 at night",
+        "2 in the day",
+        "half past 10 at night",
+        "half past 10 in the morning"
        ],
-       "answer": "a) and c)",
+       "answer": "2 at night and half past 10 at night",
        "accept": [
-        "a) and c)",
-        "a",
-        "and c)"
+        "2 at night",
+        "half past 10 at night"
        ],
-       "paper_answer": "a) and c)",
-       "answer_full": "a) and c)",
+       "paper_answer": "2 at night and half past 10 at night",
+       "answer_full": "2 at night and half past 10 at night (2 in the day = mixes up day and night; half past 10 in the morning = mixes up morning and night)",
        "points": 1,
-       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 at night b) 2 in the day c) half past 10 at night d) half past 10 in the morning",
+       "answer_line": "A 2 at night B 2 in the day C half past 10 at night D half past 10 in the morning",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-3.png",
@@ -486,7 +485,12 @@
         "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 in the day": "mixes up day and night",
+        "half past 10 in the morning": "mixes up morning and night"
+       }
       },
       {
        "id": "G1_MD_4-standard-post-4",

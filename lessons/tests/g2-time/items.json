@@ -751,7 +751,7 @@
      "name": "Pre-test",
      "paper": "g2-time/priority-pre.pdf",
      "key": "g2-time/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -963,17 +963,17 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
-       "paper_answer": "8:15 p.m",
-       "answer_full": "8:15 p.m.",
+       "paper_answer": "8:15 p.m.",
+       "answer_full": "8:15 p.m. (8:15 a.m. = mixes up morning and night)",
        "points": 1,
        "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "answer_line": "A 8:15 p.m. B 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-6.png",
@@ -986,7 +986,10 @@
         "helper": "sky"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "8:15 a.m.": "mixes up morning and night"
+       }
       }
      ]
     },
@@ -1288,7 +1291,7 @@
      "name": "Pre-test",
      "paper": "g2-time/essential-pre.pdf",
      "key": "g2-time/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1500,17 +1503,17 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
-       "paper_answer": "8:15 p.m",
-       "answer_full": "8:15 p.m.",
+       "paper_answer": "8:15 p.m.",
+       "answer_full": "8:15 p.m. (8:15 a.m. = mixes up morning and night)",
        "points": 1,
        "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "answer_line": "A 8:15 p.m. B 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-6.png",
@@ -1523,7 +1526,10 @@
         "helper": "sky"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "8:15 a.m.": "mixes up morning and night"
+       }
       }
      ]
     },

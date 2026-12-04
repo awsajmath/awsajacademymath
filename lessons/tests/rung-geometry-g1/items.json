@@ -742,13 +742,12 @@
         "more",
         "fewer"
        ],
-       "answer": "A cylinder has fewer vertices than a cube",
+       "answer": "fewer",
        "accept": [
-        "A cylinder has fewer vertices than a cube",
-        "a cylinder has fewer vertices than a cube"
+        "fewer"
        ],
-       "paper_answer": "A cylinder has fewer vertices than a cube",
-       "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
+       "paper_answer": "fewer",
+       "answer_full": "fewer (more = counted the curved edges as corners)",
        "points": 1,
        "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
@@ -764,7 +763,10 @@
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "more": "counted the curved edges as corners"
+       }
       },
       {
        "id": "RUNG_geometry_G1-rung-post-6",

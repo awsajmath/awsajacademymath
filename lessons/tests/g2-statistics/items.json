@@ -1063,17 +1063,18 @@
         "yellow",
         "red"
        ],
-       "answer": "red and white",
+       "answer": "white and red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
-       "paper_answer": "red and white",
-       "answer_full": "red and white",
+       "paper_answer": "white and red",
+       "answer_full": "white and red (blue = 7 cars: counted the half square as 2 cars (8), and 8 is not more than 8; yellow = 3 cars: counted the squares as cars, or circled every color)",
        "points": 1,
        "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "blue white yellow red",
+       "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-1.png",
@@ -1086,7 +1087,12 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "blue": "7 cars: counted the half square as 2 cars (8), and 8 is not more than 8",
+        "yellow": "3 cars: counted the squares as cars, or circled every color"
+       }
       },
       {
        "id": "G2_MD_5-priority-post-2",
@@ -1714,17 +1720,18 @@
         "yellow",
         "red"
        ],
-       "answer": "red and white",
+       "answer": "white and red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
-       "paper_answer": "red and white",
-       "answer_full": "red and white",
+       "paper_answer": "white and red",
+       "answer_full": "white and red (blue = 7 cars: counted the half square as 2 cars (8), and 8 is not more than 8; yellow = 3 cars: counted the squares as cars, or circled every color)",
        "points": 1,
        "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "blue white yellow red",
+       "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-1.png",
@@ -1737,7 +1744,12 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "blue": "7 cars: counted the half square as 2 cars (8), and 8 is not more than 8",
+        "yellow": "3 cars: counted the squares as cars, or circled every color"
+       }
       },
       {
        "id": "G2_MD_5-essential-post-2",

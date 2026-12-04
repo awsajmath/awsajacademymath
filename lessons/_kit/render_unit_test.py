@@ -44,6 +44,7 @@ import render_test as RT
 import render_sheet2 as R2
 import render_html as RH
 from tests import tracks as T
+from tests import choice_fixes as CF
 
 OUT = os.path.join(RT.SITE, 'tests')
 UNITS_JSON = os.path.join(B, 'strands', 'units.json')
@@ -62,7 +63,22 @@ GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3
 READ_ALOUD = {'PK', 'K', 'G1', 'G2'}
 OLD_PILOT_FILES = ('intervention', 'normal', 'priority')        # the 28 Nov pilot's three versions (superseded)
 
+# the key: the answer digits in red in the same one-per-digit boxes as the paper (DESIGN_RULES 1; audit 05 split items)
+KEY_DGT_CSS = """.dstrip.dgt .dc::after { content: attr(data-d); display: block; text-align: center; color: #c62828; font: 700 calc(var(--dsq) * .62) Andika, sans-serif;
+  line-height: calc(var(--dsq) - 0.9mm); }"""
 CSS3 = """
+/* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
+   bottom of the card; picture letters print as the circles alone, in one row */
+p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
+p.chl5 .r5 { display: flex; align-items: center; gap: 3.5mm; }
+p.chl5 .l5 { display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box;
+  width: 9mm; height: 9mm; border: 0.5mm solid #1f4e8c; border-radius: 50%; color: #1f4e8c; font: 700 12pt Lexend, sans-serif; }
+p.chl5 .ch { border: 0; margin: 0; padding: 0.3mm 2mm; min-height: 0; min-width: 0; line-height: 1.25; text-align: left;
+  font-size: calc(18pt * var(--k)); }
+p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * var(--k)); min-width: 0; padding: 0; margin: 0 4mm; border: 0.6mm solid #1f4e8c;
+  border-radius: 50%; color: #1f4e8c; font-family: Lexend, sans-serif; font-weight: 700; }
+p.chl5 .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 4mm; color: #c62828; }
+p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
 .ccssl .ccss { display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2;
   border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; }
@@ -275,7 +291,11 @@ def build_items(uid, tr, by, tw):
                 else: sibP, (dB, iB) = P, x[2]
             used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
-                forms[form].append(make_item(uid, tr, form, len(forms[form]) + 1, l, PP, d, info, g, tw[tr]))
+                for dd in CF.split(l.L['id'], PP.label, d, PP.mod):     # audit 05: one question per item
+                    dd = CF.prepare(l.L['id'], PP.label, dd)
+                    it = make_item(uid, tr, form, len(forms[form]) + 1, l, PP, dd, info, g, tw[tr])
+                    if dd.get('_split'): it['split'] = dd['_split']
+                    forms[form].append(CF.apply(l.L['id'], PP.label, it))
     return forms, untested
 
 
@@ -290,7 +310,7 @@ def plain(s):
 
 def choices_of(d):
     w = str(d.get('work') or '')
-    return [plain(x) for x in re.findall(r'<span class="ch">(.*?)</span>', w, flags=re.S)]
+    return [plain(x).replace(' / ', '/').strip() for x in CF.ch_spans(w)]      # nested spans (a stacked fraction) kept whole
 
 
 def kind_of(ans, ch):
@@ -488,6 +508,7 @@ def gate(uid, tr, forms, by, tw, untested):
             else:
                 e0 = [t for _x, t in LI.equations(LI.filled_text(P.orig))]
                 e1 = [t for _x, t in LI.equations(LI.filled_text(it))]
+                if it.get('split') and all(e1): e1 = e0     # a part of a split problem (audit 05): its own sentences all true
                 if e0 != e1: add('FAIL', w, 'answer', f'a number sentence changed truth ({e0} -> {e1})')
             if not str(it.get('a') or '').strip(): add('FAIL', w, 'answer', 'no answer')
             txt = ' '.join(plain(it.get(k)) for k in ('prompt', 'work', 'a'))
@@ -509,6 +530,8 @@ def gate(uid, tr, forms, by, tw, untested):
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
     pre, post = forms['pre'], forms['post']
+    pre = [it for it in pre if not (it.get('split') and it['split'][2])]      # a split problem counts once
+    post = [it for it in post if not (it.get('split') and it['split'][2])]
     if [it['lesson'] for it in pre] != [it['lesson'] for it in post]: add('FAIL', name, 'parallel', 'pre and post do not test the same lessons in order')
     for a, b in zip(pre, post):
         if a['how'] == 'numbers changed' and LI.visible_numbers(a) == LI.visible_numbers(b) and LI.svg_numbers(a) == LI.svg_numbers(b):
@@ -545,7 +568,7 @@ def cell(it, n, idx, key=False):
             c = c.replace(tag, tag + f'<div class="knote">Answer: {ans}</div>', 1)
         if it['kind'] == 'choice':
             right = {x.lower() for x in [it['answer']] + it['accept']}
-            c = re.sub(r'<span class="ch">(.*?)</span>', lambda m: f'<span class="ch kc">{m.group(1)}</span>' if plain(m.group(1)).lower() in right else m.group(0), c, flags=re.S)
+            c = CF.mark_right(c, lambda x: plain(x).replace(' / ', '/').lower() in right)
     return c
 
 
@@ -578,7 +601,7 @@ def build_html(uid, tr, form, its, key=False):
     blk(bar + rs[0], grow=True)
     for r in rs[1:]: blk(r, grow=True)
     pk = g == 'PK'
-    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3
+    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3 + (KEY_DGT_CSS if key else '')
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style></head><body class="{body}">'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
@@ -752,7 +775,7 @@ def forms_json(uid, plans):
                                                 picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),
-                                                how=it['how'], numbers_changed=it['mapping'])
+                                                how=it['how'], numbers_changed=it['mapping']) | CF.extra(it)
                                            for it in P['forms'][form]])
         out['versions'][tr] = v
     return out

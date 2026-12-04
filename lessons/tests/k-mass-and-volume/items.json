@@ -1520,17 +1520,17 @@
         "clip",
         "book"
        ],
-       "answer": "the book",
+       "answer": "book",
        "accept": [
-        "the book"
+        "book"
        ],
-       "paper_answer": "the book",
-       "answer_full": "the book",
+       "paper_answer": "book",
+       "answer_full": "book (clip = mixes up heavier and lighter)",
        "points": 1,
        "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "clip book",
+       "answer_line": "A clip B book",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-1.png",
@@ -1543,7 +1543,10 @@
         "helper": "balance"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "clip": "mixes up heavier and lighter"
+       }
       },
       {
        "id": "K_MD_2-essential-post-2",
@@ -1560,17 +1563,17 @@
         "spoon",
         "bucket"
        ],
-       "answer": "the spoon",
+       "answer": "spoon",
        "accept": [
-        "the spoon"
+        "spoon"
        ],
-       "paper_answer": "the spoon",
-       "answer_full": "the spoon",
+       "paper_answer": "spoon",
+       "answer_full": "spoon (bucket = mixes up lighter and heavier (chose the bigger one))",
        "points": 1,
        "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "spoon bucket",
+       "answer_line": "A spoon B bucket",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-2.png",
@@ -1583,7 +1586,10 @@
         "helper": "balance"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "bucket": "mixes up lighter and heavier (chose the bigger one)"
+       }
       },
       {
        "id": "K_MD_2-essential-post-3",

@@ -99,7 +99,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -123,23 +123,35 @@
       "level": "WARN",
       "where": "K.G.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Standard pre 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
      },
@@ -193,7 +205,7 @@
      "paper": "k-shape/standard-pre.pdf",
      "key": "k-shape/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 9,
      "items": [
       {
        "id": "K_G_1-standard-pre-1",
@@ -276,25 +288,22 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "square"
-       ],
-       "answer": "4 sides",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sides"
+        "4"
        ],
        "paper_answer": "4 sides",
-       "answer_full": "4 sides · square",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides triangle square",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-3.png",
@@ -312,6 +321,49 @@
       {
        "id": "K_G_1-standard-pre-4",
        "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3), or a turned square looks like a new shape)",
+       "points": 1,
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A triangle B square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "one"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3), or a turned square looks like a new shape"
+       }
+      },
+      {
+       "id": "K_G_1-standard-pre-5",
+       "n": 5,
        "ccss": [
         "K.G.A.2",
         "K.G.B.4"
@@ -334,7 +386,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -347,8 +399,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-standard-pre-5",
-       "n": 5,
+       "id": "K_G_1-standard-pre-6",
+       "n": 6,
        "ccss": [
         "K.G.A.2"
        ],
@@ -370,7 +422,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -383,33 +435,30 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-standard-pre-6",
-       "n": 6,
+       "id": "K_G_1-standard-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "1. Count the sides. 2. Circle the shape.",
-       "form_prompt": "1. Count the sides. 2. Circle the shape.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "4 sticks",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sticks"
+        "4"
        ],
-       "paper_answer": "4 sticks",
-       "answer_full": "4 sticks · square",
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides square triangle",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -422,8 +471,50 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-standard-pre-7",
-       "n": 7,
+       "id": "K_G_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the shape.",
+       "form_prompt": "Circle the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "triangle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3))",
+       "points": 1,
+       "help": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A square B triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3)"
+       }
+      },
+      {
+       "id": "K_G_1-standard-pre-9",
+       "n": 9,
        "ccss": [
         "K.G.B.6"
        ],
@@ -448,7 +539,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -801,7 +892,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -825,17 +916,29 @@
       "level": "WARN",
       "where": "K.G.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
      },
@@ -883,7 +986,7 @@
      "paper": "k-shape/priority-pre.pdf",
      "key": "k-shape/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "K_G_1-priority-pre-1",
@@ -966,25 +1069,22 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "square"
-       ],
-       "answer": "4 sides",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sides"
+        "4"
        ],
        "paper_answer": "4 sides",
-       "answer_full": "4 sides · square",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides triangle square",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-3.png",
@@ -1002,6 +1102,49 @@
       {
        "id": "K_G_1-priority-pre-4",
        "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3), or a turned square looks like a new shape)",
+       "points": 1,
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A triangle B square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "one"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3), or a turned square looks like a new shape"
+       }
+      },
+      {
+       "id": "K_G_1-priority-pre-5",
+       "n": 5,
        "ccss": [
         "K.G.A.2",
         "K.G.B.4"
@@ -1024,7 +1167,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1037,33 +1180,30 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-priority-pre-5",
-       "n": 5,
+       "id": "K_G_1-priority-pre-6",
+       "n": 6,
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "1. Count the sides. 2. Circle the shape.",
-       "form_prompt": "1. Count the sides. 2. Circle the shape.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "4 sticks",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sticks"
+        "4"
        ],
-       "paper_answer": "4 sticks",
-       "answer_full": "4 sticks · square",
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides square triangle",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1076,8 +1216,50 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-priority-pre-6",
-       "n": 6,
+       "id": "K_G_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the shape.",
+       "form_prompt": "Circle the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "triangle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3))",
+       "points": 1,
+       "help": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A square B triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-7.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3)"
+       }
+      },
+      {
+       "id": "K_G_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1102,7 +1284,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1396,7 +1578,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -1420,29 +1602,41 @@
       "level": "WARN",
       "where": "K.G.1 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Essential pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Essential pre 10",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
      },
@@ -1501,8 +1695,8 @@
      "name": "Pre-test",
      "paper": "k-shape/essential-pre.pdf",
      "key": "k-shape/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "K_G_1-essential-pre-1",
@@ -1585,25 +1779,22 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "square"
-       ],
-       "answer": "4 sides",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sides"
+        "4"
        ],
        "paper_answer": "4 sides",
-       "answer_full": "4 sides · square",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides triangle square",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-3.png",
@@ -1621,6 +1812,49 @@
       {
        "id": "K_G_1-essential-pre-4",
        "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3), or a turned square looks like a new shape)",
+       "points": 1,
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A triangle B square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "one"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3), or a turned square looks like a new shape"
+       }
+      },
+      {
+       "id": "K_G_1-essential-pre-5",
+       "n": 5,
        "ccss": [
         "K.G.A.2",
         "K.G.A.3"
@@ -1643,7 +1877,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1656,33 +1890,30 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-5",
-       "n": 5,
+       "id": "K_G_1-essential-pre-6",
+       "n": 6,
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "1. Count the sides. 2. Circle the shape.",
-       "form_prompt": "1. Count the sides. 2. Circle the shape.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "4 sticks",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sticks"
+        "4"
        ],
-       "paper_answer": "4 sticks",
-       "answer_full": "4 sticks · square",
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ sides square triangle",
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1695,8 +1926,50 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-6",
-       "n": 6,
+       "id": "K_G_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the shape.",
+       "form_prompt": "Circle the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "triangle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3))",
+       "points": 1,
+       "help": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A square B triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3)"
+       }
+      },
+      {
+       "id": "K_G_1-essential-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.B.5"
        ],
@@ -1718,7 +1991,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1731,8 +2004,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-7",
-       "n": 7,
+       "id": "K_G_1-essential-pre-9",
+       "n": 9,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1757,7 +2030,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1770,8 +2043,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-8",
-       "n": 8,
+       "id": "K_G_1-essential-pre-10",
+       "n": 10,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1793,7 +2066,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-10.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
