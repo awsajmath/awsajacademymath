@@ -25,7 +25,7 @@
   },
   "lesson": "lessons/g2-compare-numbers-to-1000/",
   "fluency": {
-   "ladder": "lessons/paper/samples/fluency-G2.json",
+   "ladder": "lessons/papers/fluency/G2.json",
    "level": 3
   }
  },

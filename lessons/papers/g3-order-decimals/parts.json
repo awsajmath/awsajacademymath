@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-order-decimals",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-order-decimals/warmup-core.json",
+    "support": "lessons/papers/g3-order-decimals/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-order-decimals/homework-core.json",
+    "support": "lessons/papers/g3-order-decimals/homework-support.json"
+   }
+  }
+ ]
+}
