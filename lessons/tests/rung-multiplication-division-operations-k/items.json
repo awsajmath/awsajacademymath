@@ -1,9 +1,9 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.multiplication-division-operations.K",
- "name": "Multiplication, Division, Operations, Kindergarten",
+ "name": "Multiplication and Division, Kindergarten",
  "grade": "K",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "rung-multiplication-division-operations-k",
  "ways": [
   "Student online",
@@ -83,7 +83,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-multiplication-division-operations-k/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-k/rung-pre-key.pdf",
      "pages": 2,
@@ -95,6 +95,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -110,8 +112,10 @@
        "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -129,6 +133,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -145,8 +151,10 @@
        "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -164,6 +172,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many muffins?",
        "form_prompt": "How many muffins? There are (a) ___ trays of 10. There are (b) ___ muffins. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -174,14 +184,16 @@
         "3; 30",
         "3, 30"
        ],
-       "paper_answer": "3 trays",
+       "paper_answer": "30 muffins",
        "answer_full": "3 trays. 30 muffins.",
        "points": 1,
        "help": "Say: \"How many muffins?\" Point to the picture. Read the answer line: \"There are blank trays of 10. There are blank muffins.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many muffins?\" Point to the picture. Read the answer line: \"There are blank trays of 10. There are blank muffins.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "There are ___ trays of 10. There are ___ muffins.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -196,7 +208,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
      "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
      "pages": 2,
@@ -208,8 +220,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -218,14 +232,16 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 groups of 10",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -243,6 +259,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -253,14 +271,16 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 frames",
+       "paper_answer": "20 in total",
        "answer_full": "2 frames. 20 in total.",
        "points": 1,
        "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -278,6 +298,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -293,8 +315,10 @@
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",

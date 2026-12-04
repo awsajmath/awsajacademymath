@@ -2,12 +2,12 @@
  "RUNG.multiplication-division-operations.PK rung-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3
+  "warn": 2
  },
  "RUNG.multiplication-division-operations.PK rung-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3
+  "warn": 2
  },
  "RUNG.multiplication-division-operations.K rung-pre": {
   "pages": 2,
@@ -20,19 +20,19 @@
   "warn": 2
  },
  "RUNG.multiplication-division-operations.G2 rung-pre": {
-  "pages": 4,
+  "pages": 3,
   "fail": 0,
-  "warn": 3
+  "warn": 2
  },
  "RUNG.multiplication-division-operations.G2 rung-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 0
+  "warn": 1
  },
  "RUNG.multiplication-division-operations.G3 rung-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 7
+  "warn": 6
  },
  "RUNG.multiplication-division-operations.G3 rung-post": {
   "pages": 2,
@@ -42,12 +42,12 @@
  "RUNG.multiplication-division-operations.G4 rung-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2
+  "warn": 1
  },
  "RUNG.multiplication-division-operations.G4 rung-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1
+  "warn": 0
  },
  "RUNG.multiplication-division-operations.G5 rung-pre": {
   "pages": 3,
@@ -55,8 +55,8 @@
   "warn": 1
  },
  "RUNG.multiplication-division-operations.G5 rung-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 5
+  "warn": 2
  }
 }

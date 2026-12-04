@@ -1,9 +1,9 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.multiplication-division-operations.G5",
- "name": "Multiplication, Division, Operations, Grade 5",
+ "name": "Multiplication and Division, Grade 5",
  "grade": "G5",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "rung-multiplication-division-operations-g5",
  "ways": [
   "Student online",
@@ -29,22 +29,13 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_Add_and_subtract_integers",
-     "title": "Add and subtract integers",
-     "week": "W02",
-     "codes": [
-      "4.NBT.B.4"
-     ],
-     "tested": false
-    },
-    {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
      "title": "Multiply up to a 4-digit number by a 2-digit number",
      "week": "W03",
      "codes": [
       "5.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Solve_problems_with_multiplication",
@@ -63,7 +54,7 @@
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Division_using_factors",
@@ -82,7 +73,7 @@
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Long_division_with_remainders",
@@ -91,7 +82,7 @@
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Solve_problems_with_division",
@@ -101,7 +92,7 @@
       "5.NBT.B.6",
       "4.OA.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Reason_from_known_facts",
@@ -120,7 +111,7 @@
      "codes": [
       "5.NBT.A.2"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Divide_by_10_100_and_1000",
@@ -141,210 +132,83 @@
       "4.NBT.A.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Solve_multi_step_problems",
-     "title": "Solve multi-step problems",
-     "week": "W11",
-     "codes": [
-      "4.OA.A.3"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_Order_of_operations",
-     "title": "Order of operations",
-     "week": "W11",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Evaluate_expressions_with_brackets",
-     "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W11",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_Write_and_interpret_numerical_expressions",
-     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-     "week": "W11",
-     "codes": [
-      "5.OA.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_1_step_function_machines",
-     "title": "1-step function machines",
-     "week": "W12",
-     "codes": [
-      "5.OA.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_2_step_function_machines",
-     "title": "2-step function machines",
-     "week": "W12",
-     "codes": [
-      "5.OA.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_Form_ordered_pairs",
-     "title": "Form ordered pairs from corresponding terms",
-     "week": "W13",
-     "codes": [
-      "5.OA.B.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Generate_two_sequences",
-     "title": "Generate two sequences using two different rules",
-     "week": "W13",
-     "codes": [
-      "5.OA.B.3"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_Consolidation_of_arithmetic",
-     "title": "Consolidation of arithmetic",
-     "week": "W38",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G5_Endofyear_investigation_projects",
-     "title": "End-of-year investigation projects",
-     "week": "W38",
-     "codes": [
-      "5.NBT.B.7",
-      "5.MD.B.2",
-      "5.MD.C.5"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Problem_solving_across_strands",
-     "title": "Problem solving across strands",
-     "week": "W38",
-     "codes": [
-      "5.MD.A.1",
-      "5.NBT.B.7",
-      "5.NF.B.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Reasoning_tasks",
-     "title": "Reasoning tasks",
-     "week": "W38",
-     "codes": [
-      "5.NBT.A.3.B",
-      "5.NF.B.5",
-      "5.G.B.3",
-      "4.OA.B.4"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 27,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Solve_problems_with_division as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Short_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G5 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Mental_calculations_and_estimation as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Reason_from_known_facts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung pre 6",
+      "where": "RUNG.multiplication-division-operations.G5 Rung pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Form_ordered_pairs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Endofyear_investigation_projects as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Mental_calculations_and_estimation as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Solve_problems_with_division as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Short_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G5 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Mental_calculations_and_estimation as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Reason_from_known_facts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung post 6",
+      "where": "RUNG.multiplication-division-operations.G5 Rung post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Endofyear_investigation_projects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Add and subtract integers\" (G5_Add_and_subtract_integers, W02) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Multiply up to a 4-digit number by a 2-digit number\" (G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "no number to change: Exit ticket 2 of G5_Mental_calculations_and_estimation as the lesson has it"
      },
      {
       "level": "WARN",
@@ -356,115 +220,60 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Short division\" (G5_Short_division, W03) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
       "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Long division with remainders\" (G5_Long_division_with_remainders, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Multiply by 10, 100 and 1,000\" (G5_Multiply_by_10_100_and_1000, W07) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Solve multi-step problems\" (G5_Solve_multi_step_problems, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Evaluate expressions with parentheses, brackets and braces\" (G5_Evaluate_expressions_with_brackets, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Write and interpret numerical expressions (words to expressions, expressions to words)\" (G5_Write_and_interpret_numerical_expressions, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"1-step function machines\" (G5_1_step_function_machines, W12) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"2-step function machines\" (G5_2_step_function_machines, W12) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Generate two sequences using two different rules\" (G5_Generate_two_sequences, W13) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Rung",
-      "rule": "sampled",
-      "msg": "\"Consolidation of arithmetic\" (G5_Consolidation_of_arithmetic, W38) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-multiplication-division-operations-g5/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-g5/rung-pre-key.pdf",
      "pages": 3,
-     "minutes": 9,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-pre-1",
        "n": 1,
        "ccss": [
-        "5.NBT.B.6"
+        "5.NBT.B.5"
        ],
-       "prompt": "Use a part-whole model: 868 ÷ 4.",
-       "form_prompt": "Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "200; 17; 217",
+       "answer": "936; 6,240; 7,176",
        "accept": [
-        "200; 17; 217",
-        "200, 17, 217"
+        "936; 6,240; 7,176",
+        "936; 6240; 7176",
+        "936, 6,240, 7,176"
        ],
-       "paper_answer": "200; 17; 217",
-       "answer_full": "200; 17; 217",
+       "paper_answer": "936; 6,240; 7,176",
+       "answer_full": "936; 6,240; 7,176",
        "points": 1,
-       "help": "Say: \"Use a part-whole model: 868 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 68 ÷ 4 = blank 868 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use a part-whole model: 868 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 68 ÷ 4 = blank 868 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_division",
-        "title": "Solve problems with division",
-        "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W05",
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "pw"
+        "helper": "G"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -473,8 +282,125 @@
        "id": "RUNG_multiplication-division-operations_G5-rung-pre-2",
        "n": 2,
        "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 6,252 ÷ 4. Use short division.",
+       "form_prompt": "Find 6,252 ÷ 4. Use short division.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,563",
+       "accept": [
+        "1,563",
+        "1563"
+       ],
+       "paper_answer": "1,563",
+       "answer_full": "1,563",
+       "points": 1,
+       "help": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "B"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 714 ÷ 42. Use long division.",
+       "form_prompt": "Divide 714 ÷ 42. Use long division.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "ldiv"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 834 ÷ 18. Use long division.",
+       "form_prompt": "Divide 834 ÷ 18. Use long division.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "46 r 6",
+       "accept": [
+        "46 r 6"
+       ],
+       "paper_answer": "46 r 6",
+       "answer_full": "46 r 6",
+       "points": 1,
+       "help": "Say: \"Divide 834 ÷ 18. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 834 ÷ 18. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Long_division_with_remainders",
+        "title": "Long division with remainders",
+        "url": "/lessons/g5-long-division-with-remainders/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "ldiv"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-5",
+       "n": 5,
+       "ccss": [
         "5.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
        "prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6.",
        "form_prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6. 85 × 6 = ___",
        "form": "as on paper",
@@ -490,8 +416,10 @@
        "help": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "85 × 6 = ___",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -504,12 +432,55 @@
        "numbers_changed": {}
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-3",
-       "n": 3,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Draw the arrows. 0.96 × 100 = ?",
+       "form_prompt": "Draw the arrows. 0.96 × 100 = ? 0.96 × 100 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "96",
+       "accept": [
+        "96"
+       ],
+       "paper_answer": "96",
+       "answer_full": "96",
+       "points": 1,
+       "help": "Say: \"Draw the arrows. 0.96 × 100 = ?\" Point to the picture. Read the answer line: \"0.96 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the arrows. 0.96 × 100 = ?\" Point to the picture. Read the answer line: \"0.96 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.96 × 100 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "pv_shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.86": "0.96",
+        "86": "96"
+       }
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
        "prompt": "Draw the arrows. 55 ÷ 100 = ?",
        "form_prompt": "Draw the arrows. 55 ÷ 100 = ? 55 ÷ 100 = ___",
        "form": "as on paper",
@@ -525,8 +496,10 @@
        "help": "Say: \"Draw the arrows. 55 ÷ 100 = ?\" Point to the picture. Read the answer line: \"55 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the arrows. 55 ÷ 100 = ?\" Point to the picture. Read the answer line: \"55 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "55 ÷ 100 = ___",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -542,11 +515,13 @@
        }
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-8",
+       "n": 8,
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Work out 57 + 35 in your head. Say your strategy.",
        "form_prompt": "Work out 57 + 35 in your head. Say your strategy. 57 + 35 = ___ I used ______________________",
        "form": "as on paper",
@@ -562,8 +537,10 @@
        "help": "Say: \"Work out 57 + 35 in your head. Say your strategy.\" Read the answer line: \"57 + 35 = blank I used blankblankblankblankblankblankblank_\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 57 + 35 in your head. Say your strategy.\" Read the answer line: \"57 + 35 = blank I used blankblankblankblankblankblankblank_\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "57 + 35 = ___ I used ______________________",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -574,230 +551,52 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "142",
-       "accept": [
-        "142",
-        "9 × 13 = 117, 25 + 117 = 142"
-       ],
-       "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
-       "answer_full": "9 × 13 = 117, 25 + 117 = 142",
-       "points": 1,
-       "help": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.OA.B.3"
-       ],
-       "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
-       "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(0, 0),",
-       "accept": [
-        "(0, 0),"
-       ],
-       "paper_answer": "(0, 0),",
-       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
-       "points": 1,
-       "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G5_Form_ordered_pairs",
-        "title": "Form ordered pairs from corresponding terms",
-        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": "big"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
-       ],
-       "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
-       "form_prompt": "A garden bed is 6 m long and 4 m wide. Find the area. ___ m²",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24 m²",
-       "answer_full": "24 m²",
-       "points": 1,
-       "help": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G5_Endofyear_investigation_projects",
-        "title": "End-of-year investigation projects",
-        "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
-        "problem": "You Do 1",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.MD.A.1",
-        "5.NBT.B.7"
-       ],
-       "prompt": "5 tickets cost QR 6.50 each. Find the total cost.",
-       "form_prompt": "5 tickets cost QR 6.50 each. Find the total cost. QR ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32.50",
-       "accept": [
-        "32.50",
-        "32.5"
-       ],
-       "paper_answer": "QR 32.50",
-       "answer_full": "QR 32.50",
-       "points": 1,
-       "help": "Say: \"5 tickets cost QR 6.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"5 tickets cost QR 6.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Problem_solving_across_strands",
-        "title": "Problem solving across strands",
-        "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "7.5": "6.5",
-        "22.5": "32.5"
-       }
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.A.3.B",
-        "5.NF.B.5"
-       ],
-       "prompt": "0.5 is greater than 0.48. Circle True or False.",
-       "form_prompt": "0.5 is greater than 0.48. Circle True or False.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "True",
-       "accept": [
-        "True",
-        "true"
-       ],
-       "paper_answer": "True",
-       "answer_full": "True (0.80 > 0.28)",
-       "points": 1,
-       "help": "Say: \"0.5 is greater than 0.48. Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"0.5 is greater than 0.48. Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G5_Reasoning_tasks",
-        "title": "Reasoning tasks",
-        "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.58": "0.28",
-        "0.6": "0.8"
-       }
       }
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-multiplication-division-operations-g5/rung-post.pdf",
      "key": "rung-multiplication-division-operations-g5/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 9,
+     "pages": 2,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-post-1",
        "n": 1,
        "ccss": [
-        "5.NBT.B.6"
+        "5.NBT.B.5"
        ],
-       "prompt": "Use a part-whole model: 840 ÷ 4.",
-       "form_prompt": "Use a part-whole model: 840 ÷ 4. 800 ÷ 4 = (a) ___ 40 ÷ 4 = (b) ___ 840 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "200; 10; 210",
+       "answer": "16,144; 80,720; 96,864",
        "accept": [
-        "200; 10; 210",
-        "200, 10, 210"
+        "16,144; 80,720; 96,864",
+        "16144; 80720; 96864",
+        "16,144, 80,720, 96,864"
        ],
-       "paper_answer": "200; 10; 210",
-       "answer_full": "200; 10; 210",
+       "paper_answer": "16,144; 80,720; 96,864",
+       "answer_full": "16,144; 80,720; 96,864",
        "points": 1,
-       "help": "Say: \"Use a part-whole model: 840 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 40 ÷ 4 = blank 840 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use a part-whole model: 840 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 40 ÷ 4 = blank 840 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_division",
-        "title": "Solve problems with division",
-        "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W05",
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W03",
         "problem": "You Do 1",
-        "helper": "pw"
+        "helper": "G"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -806,8 +605,125 @@
        "id": "RUNG_multiplication-division-operations_G5-rung-post-2",
        "n": 2,
        "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 8,564 ÷ 4. Use short division.",
+       "form_prompt": "Find 8,564 ÷ 4. Use short division.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2,141",
+       "accept": [
+        "2,141",
+        "2141"
+       ],
+       "paper_answer": "2,141",
+       "answer_full": "2,141",
+       "points": 1,
+       "help": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "B"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form_prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21",
+       "accept": [
+        "21"
+       ],
+       "paper_answer": "21",
+       "answer_full": "21",
+       "points": 1,
+       "help": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-3.png",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "ldiv"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.",
+       "form_prompt": "Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "50 r 10",
+       "accept": [
+        "50 r 10"
+       ],
+       "paper_answer": "50 r 10",
+       "answer_full": "50 r 10",
+       "points": 1,
+       "help": "Say: \"Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_Long_division_with_remainders",
+        "title": "Long division with remainders",
+        "url": "/lessons/g5-long-division-with-remainders/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "ldiv"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-5",
+       "n": 5,
+       "ccss": [
         "5.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
        "prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5.",
        "form_prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5. 25 × 5 = ___",
        "form": "as on paper",
@@ -823,8 +739,10 @@
        "help": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "25 × 5 = ___",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -837,12 +755,55 @@
        "numbers_changed": {}
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-3",
-       "n": 3,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Draw the arrows. 0.76 × 100 = ?",
+       "form_prompt": "Draw the arrows. 0.76 × 100 = ? 0.76 × 100 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "76",
+       "accept": [
+        "76"
+       ],
+       "paper_answer": "76",
+       "answer_full": "76",
+       "points": 1,
+       "help": "Say: \"Draw the arrows. 0.76 × 100 = ?\" Point to the picture. Read the answer line: \"0.76 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the arrows. 0.76 × 100 = ?\" Point to the picture. Read the answer line: \"0.76 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.76 × 100 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "pv_shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.86": "0.76",
+        "86": "76"
+       }
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
        "prompt": "Draw the arrows. 45 ÷ 100 = ?",
        "form_prompt": "Draw the arrows. 45 ÷ 100 = ? 45 ÷ 100 = ___",
        "form": "as on paper",
@@ -858,8 +819,10 @@
        "help": "Say: \"Draw the arrows. 45 ÷ 100 = ?\" Point to the picture. Read the answer line: \"45 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the arrows. 45 ÷ 100 = ?\" Point to the picture. Read the answer line: \"45 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "45 ÷ 100 = ___",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -875,11 +838,13 @@
        }
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-8",
+       "n": 8,
        "ccss": [
         "5.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
        "prompt": "Estimate 790 − 210.",
        "form_prompt": "Estimate 790 − 210. ≈ (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -896,8 +861,10 @@
        "help": "Say: \"Estimate 790 − 210.\" Read the answer line: \"≈ blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 790 − 210.\" Read the answer line: \"≈ blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -908,189 +875,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "19",
-       "accept": [
-        "19",
-        "3 × 5 = 15, 4 + 15 = 19"
-       ],
-       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
-       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
-       "points": 1,
-       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-5.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W11",
-        "problem": "You Do 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "5.OA.B.3"
-       ],
-       "prompt": "Look at the pairs. Complete the sentence.",
-       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 times",
-       "answer_full": "3 times",
-       "points": 1,
-       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-6.png",
-       "source_lesson": {
-        "id": "G5_Form_ordered_pairs",
-        "title": "Form ordered pairs from corresponding terms",
-        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "big"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
-       ],
-       "prompt": "Find the perimeter of the garden bed.",
-       "form_prompt": "Find the perimeter of the garden bed. ___ m",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "20",
-       "accept": [
-        "20"
-       ],
-       "paper_answer": "20 m",
-       "answer_full": "20 m",
-       "points": 1,
-       "help": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-7.png",
-       "source_lesson": {
-        "id": "G5_Endofyear_investigation_projects",
-        "title": "End-of-year investigation projects",
-        "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
-        "problem": "You Do 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "5.MD.A.1",
-        "5.NBT.B.7"
-       ],
-       "prompt": "5 tickets cost QR 9.50 each. Find the total cost.",
-       "form_prompt": "5 tickets cost QR 9.50 each. Find the total cost. QR ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "47.50",
-       "accept": [
-        "47.50",
-        "47.5"
-       ],
-       "paper_answer": "QR 47.50",
-       "answer_full": "QR 47.50",
-       "points": 1,
-       "help": "Say: \"5 tickets cost QR 9.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"5 tickets cost QR 9.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-8.png",
-       "source_lesson": {
-        "id": "G5_Problem_solving_across_strands",
-        "title": "Problem solving across strands",
-        "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "7.5": "9.5",
-        "22.5": "47.5"
-       }
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.A.3.B",
-        "5.NF.B.5"
-       ],
-       "prompt": "0.8 is greater than 0.78. Circle True or False.",
-       "form_prompt": "0.8 is greater than 0.78. Circle True or False.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "True",
-       "accept": [
-        "True",
-        "true"
-       ],
-       "paper_answer": "True",
-       "answer_full": "True (0.40 > 0.38)",
-       "points": 1,
-       "help": "Say: \"0.8 is greater than 0.78. Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"0.8 is greater than 0.78. Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-9.png",
-       "source_lesson": {
-        "id": "G5_Reasoning_tasks",
-        "title": "Reasoning tasks",
-        "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.58": "0.38",
-        "0.6": "0.4"
-       }
       }
      ]
     }
@@ -1101,16 +885,6 @@
  "strand_slug": "multiplication-division-operations",
  "rung": "G5",
  "critical_steps": [
-  {
-   "step": "g5-add-and-subtract-integers",
-   "title": "Add and subtract integers",
-   "ccss": "4.NBT.B.4",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "G5_Add_and_subtract_integers"
-   ]
-  },
   {
    "step": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
    "title": "Multiply up to a 4-digit number by a 2-digit number",
@@ -1212,14 +986,6 @@
    ]
   },
   {
-   "step": "g5-common-multiples",
-   "title": "Common multiples",
-   "ccss": "4.OA.B.4, 6.NS.B.4",
-   "critical": false,
-   "connection": true,
-   "lessons": []
-  },
-  {
    "step": "g5-mental-calculations-and-estimation",
    "title": "Mental calculations and estimation",
    "ccss": "5.OA.A.2, 4.NBT.A.3",
@@ -1227,126 +993,6 @@
    "connection": false,
    "lessons": [
     "G5_Mental_calculations_and_estimation"
-   ]
-  },
-  {
-   "step": "g5-solve-multi-step-problems",
-   "title": "Solve multi-step problems",
-   "ccss": "4.OA.A.3",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "G5_Solve_multi_step_problems"
-   ]
-  },
-  {
-   "step": "g5-order-of-operations",
-   "title": "Order of operations",
-   "ccss": "5.OA.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Order_of_operations"
-   ]
-  },
-  {
-   "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-   "title": "Evaluate expressions with parentheses, brackets and braces",
-   "ccss": "5.OA.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Evaluate_expressions_with_brackets"
-   ]
-  },
-  {
-   "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-   "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-   "ccss": "5.OA.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Write_and_interpret_numerical_expressions"
-   ]
-  },
-  {
-   "step": "g5-1-step-function-machines",
-   "title": "1-step function machines",
-   "ccss": "5.OA.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_1_step_function_machines"
-   ]
-  },
-  {
-   "step": "g5-2-step-function-machines",
-   "title": "2-step function machines",
-   "ccss": "5.OA.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_2_step_function_machines"
-   ]
-  },
-  {
-   "step": "g5-form-ordered-pairs-from-corresponding-terms",
-   "title": "Form ordered pairs from corresponding terms",
-   "ccss": "5.OA.B.3",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Form_ordered_pairs"
-   ]
-  },
-  {
-   "step": "g5-generate-two-sequences-using-two-different-rules",
-   "title": "Generate two sequences using two different rules",
-   "ccss": "5.OA.B.3",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Generate_two_sequences"
-   ]
-  },
-  {
-   "step": "g5-consolidation-of-arithmetic",
-   "title": "Consolidation of arithmetic",
-   "ccss": "5.OA.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Consolidation_of_arithmetic"
-   ]
-  },
-  {
-   "step": "g5-end-of-year-investigation-projects",
-   "title": "End-of-year investigation projects",
-   "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Endofyear_investigation_projects"
-   ]
-  },
-  {
-   "step": "g5-problem-solving-across-strands",
-   "title": "Problem solving across strands",
-   "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Problem_solving_across_strands"
-   ]
-  },
-  {
-   "step": "g5-reasoning-tasks",
-   "title": "Reasoning tasks",
-   "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G5_Reasoning_tasks"
    ]
   }
  ],
