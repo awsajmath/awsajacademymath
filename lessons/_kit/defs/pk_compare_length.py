@@ -219,7 +219,7 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.dots(6), _E[0], _E[1], w.position("cat", "in", "box", "front", when="last term")])
+w.w4(L, [w.dots(6), _E[0], _E[1], w.position("cat", "in", "box", "front", when="last term", kind="catbody", s=72)])
 
 
 # ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
@@ -374,7 +374,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='point', prompt='Point to the longer ribbon.', correct_when='Points to the blue ribbon. “The blue ribbon is longer than the green ribbon.”', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'green ribbon', 'len': 6, 'color': 'green'}, {'name': 'blue ribbon', 'len': 10, 'color': 'blue'}], 'unit': 'cubes', 'units': False}),
-        dict(mode='point', prompt='Point to the longer pencil.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to Line up the ends first. Then we see the blue pencil is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'blue pencil', 'len': 8, 'color': 'blue'}, {'name': 'red pencil', 'len': 6, 'color': 'red'}], 'unit': 'cubes', 'units': False, 'aligned': False}),
+        dict(mode='point', prompt='Point to the longer pencil.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the blue pencil (top). Line up the ends first. Then we see the blue pencil is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'blue pencil', 'len': 8, 'color': 'blue'}, {'name': 'red pencil', 'len': 6, 'color': 'red'}], 'unit': 'cubes', 'units': False, 'aligned': False}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the shorter ribbon.', correct_when='Points to the pink ribbon. “The pink ribbon is shorter than the green ribbon.”', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'pink ribbon', 'len': 5, 'color': 'pink'}, {'name': 'green ribbon', 'len': 9, 'color': 'green'}], 'unit': 'cubes', 'units': False}),

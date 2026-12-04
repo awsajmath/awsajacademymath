@@ -15,7 +15,7 @@
   {"n": 13, "say": "10 cars go in 2 car parks.", "ask": "How many in each car park?", "look_for": {"right": "9 and 1 are a bond to 10.", "mistake": "Loses a car when moving them."}},
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many counters do you draw?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn", "mistake": "Leaves a box empty."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "Is the ten frame full?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn", "mistake": "Draws too many, so some are outside the frame."}},
-  {"n": 16, "say": "Show 2 parts of 10, then finish 8.", "ask": "8 and what make 10?", "look_for": {"right": "Like 6 and 4; the other part of 8 is 2.", "mistake": "Says 8 for the other part."}},
+  {"n": 16, "say": "Show 2 parts of 10, then finish 8.", "ask": "8 and what make 10?", "look_for": {"right": "1: two parts that make 10, like 6 and 4 · 2: 2. 8 and 2 make 10.", "mistake": "Says 8 for the other part."}},
   {"n": 17, "say": "There are 4; draw counters to make 10.", "ask": "How many counters do you draw?", "look_for": {"right": "6 counters drawn; the ten frame is full.", "mistake": "Draws too many or too few."}},
   {"n": 18, "say": "Count the gaps.", "ask": "How many more make 10?", "look_for": {"right": "2.", "mistake": "Circles 8: counts the pom poms, not the gaps."}},
   {"n": 19, "say": "Match the parts that make 10.", "ask": "7 and what make 10?", "look_for": {"right": "7 to 3; 4 to 6.", "mistake": "Joins 7 to 6: that makes 13."}},

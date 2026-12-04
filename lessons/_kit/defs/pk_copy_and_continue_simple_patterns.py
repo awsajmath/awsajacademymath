@@ -147,7 +147,7 @@ attach(L, {
             ell="Point to each one as the class says it.", tier2="Put real dates and bananas in a line.",
             watch="Putting a banana. Response: “Read it again. After banana comes ...? Date, every time.”"),
         _gd(intro="Here is a tower. We copy it.", steps=["Look at the top cube: red.", "Put a red cube.", "Next: yellow. Keep going.", "Check: “Same as mine?”"],
-            tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 0, "items": "colors"}, {"k": "cube", "towers": [6]}],
+            tools=[{"k": "patternmaker", "pattern": "AC", "repeats": 3, "blanks": 0, "items": "colors"}, {"k": "cube", "towers": [6]}],
             point="A pattern can go down too. The part red, yellow repeats from top to bottom.", say="“Copy my tower. What repeats?”", student="“Red, yellow, red, yellow.”",
             ell="Say each color as you build.", tier2="Build it beside the model, cube by cube.",
             watch="Two reds together. Response: “The part is red, yellow. After red comes ... yellow.”"),
@@ -172,7 +172,7 @@ attach(L, {
             point="The part ball, car repeats. After ball comes car.", ell="Frame: “The car comes next.”", tier2="Point to each picture with them.",
             tell="“Say the pattern first.”", watch="Circling the ball. Response: “Read it: ball, car, ball ... After ball comes car.”"),
         _gd(intro="Copy the cube train.", steps=["Look at the first cube: red.", "Color the first empty cube red.", "Next: yellow. Keep going."],
-            tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 0, "items": "colors"}],
+            tools=[{"k": "patternmaker", "pattern": "AC", "repeats": 2, "blanks": 0, "items": "colors"}],
             point="★★ Copy cube by cube: each empty cube the same color as the cube in the same place.", ell="Say each color as you color.", tier2="Cover the rest; show one cube at a time.",
             tell="“Look at the model, then color the same.”", watch="Colors out of order. Response: “Point to the same cube in the model. Is it the same color?”"),
         _gd(intro="Look at the dot and ring. Draw the next 2.", steps=["Read it: dot, ring ...", "Draw a dot.", "Draw a ring."],
@@ -183,7 +183,7 @@ attach(L, {
     ],
     "exit": [
         _gd(intro="Copy the train. Add the next cube.", steps=["Build blue, yellow, blue, yellow.", "Add the next cube: blue.", "Say: “The blue comes next.”"],
-            tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}],
+            tools=[{"k": "patternmaker", "pattern": "BC", "repeats": 2, "blanks": 1, "items": "colors"}],
             point="Copy an AB pattern and continue it; the part that repeats tells what comes next.", reveals="Copies and adds blue; names both parts. Note who adds any color.",
             ell="Frame: “The pattern is blue, yellow. The blue comes next.”", tier2="Allow real cubes.",
             watch="Adding yellow. Note it; do not correct during the exit ticket."),
@@ -293,11 +293,11 @@ set_best(L, {
         [b.PAT("AB", items="colors", repeats=1, blanks=0), b.OBI(("cube", 1, "red"), ("cube", 1, "blue")), b.CT(2)],
     ],
     "ido": [b.PATB("AB", 3, 0, items="objects"), b.PATB("AB", 3, 1, items="objects", colors=("red", "yellow"))],
-    "wedo": [b.PATB("AB", 3, 1, items="objects", colors=("brown", "yellow")), [b.PAT("AB", items="colors", repeats=3, blanks=0), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.CT(6)],
+    "wedo": [b.PATB("AB", 3, 1, items="objects", colors=("brown", "yellow")), [b.PAT("AC", items="colors", repeats=3, blanks=0), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.CT(6)],
              b.PATB("AB", 3, 1, items="objects"), b.PATB("AB", 3, 2, items="objects")],
-    "youdo": [b.PATB("AB", 3, 1), b.PATB("AB", 2, 2, items="objects"), [b.PAT("AB", items="colors", repeats=2, blanks=0), b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.CT(4)],
+    "youdo": [b.PATB("AB", 3, 1), b.PATB("AB", 2, 2, items="objects"), [b.PAT("AC", items="colors", repeats=2, blanks=0), b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.CT(4)],
               b.PATB("AB", 3, 2, items="shapes")],
-    "exit": [[b.PAT("AB", items="colors", repeats=2, blanks=1), b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.CT(5)]],
+    "exit": [[b.PAT("BC", items="colors", repeats=2, blanks=1), b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.CT(5)]],
 })
 set_support_tools(L, {
     "warm": [(b.FG(2), b.DC(2)), (b.OBI(("ball", 1), ("car", 1), ("apple", 1)), b.OBI(("ball", 1), ("car", 1), ("apple", 1))), (b.POUR(["cup"], [0.5], ask="full"), b.JUG(0.15, 0.95, 0.5)),
@@ -305,10 +305,10 @@ set_support_tools(L, {
     "prereq": [({"k": "objects", "kind": "apple", "n": 1, "color": "red", "label": "Picture counters: the apple (hold a real banana)"}, b.SORT(["apple", "banana"], ["banana", "not a banana"], answers=["not a banana", "banana"])),
                (b.OBI(("cube", 1, "red"), ("cube", 1, "blue")), b.PAT("AB", items="colors", repeats=1, blanks=0))],
     "ido": [b.PATS("AB", 3, 0, items="objects"), b.PATS("AB", 3, 1, items="objects", colors=("red", "yellow"))],
-    "wedo": [b.PATS("AB", 3, 1, items="objects", colors=("brown", "yellow")), (b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="colors", repeats=3, blanks=0)),
+    "wedo": [b.PATS("AB", 3, 1, items="objects", colors=("brown", "yellow")), (b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AC", items="colors", repeats=3, blanks=0)),
              b.PATS("AB", 3, 1, items="objects"), b.PATS("AB", 3, 2, items="objects")],
-    "youdo": [b.PATS("AB", 3, 1), b.PATS("AB", 2, 2, items="objects"), (b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=0)), b.PATS("AB", 3, 2, items="shapes")],
-    "exit": [(b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=1))],
+    "youdo": [b.PATS("AB", 3, 1), b.PATS("AB", 2, 2, items="objects"), (b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.PAT("AC", items="colors", repeats=2, blanks=0)), b.PATS("AB", 3, 2, items="shapes")],
+    "exit": [(b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.PAT("BC", items="colors", repeats=2, blanks=1))],
 })
 
 
@@ -327,22 +327,22 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use cubes to show the cubes the same: red, blue.', correct_when='Builds it: red, then blue', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 1}),
     ],
     "ido": [
-        dict(mode='build', prompt='Copy my pattern: clap, jump.', correct_when='Builds it: clap, jump, clap, jump, clap, jump', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'repeats': 3}),
-        dict(mode='point', prompt='Point to what comes next.', correct_when='Points to apple. “The apple comes next.”', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 1, 'repeats': 3}),
+        dict(mode='say', prompt='Copy my pattern: clap, jump.', frame='clap, jump, ___, ___.', correct_when='Claps and jumps (or says it): clap, jump, clap, jump'),
+        dict(mode='tap', card='picture', prompt='Point to what comes next.', choices=['banana', 'apple', 'star'], answer='apple', correct_when='Points to or taps the apple. “The apple comes next.”'),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to what comes next.', correct_when='Points to date. “The date comes next.”', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 1, 'repeats': 3}),
-        dict(mode='build', prompt='Copy the tower.', correct_when='Builds it: red, yellow, red, yellow, red, yellow (top to bottom)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
-        dict(mode='point', prompt='Point to what comes next.', correct_when='Points to cat. “The cat comes next.”', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 1, 'repeats': 3}),
-        dict(mode='build', prompt='Copy the pattern outside.', correct_when='Builds it: shell, feather (copy, then continue: shell, feather)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 2, 'repeats': 3}),
+        dict(mode='tap', card='picture', prompt='Point to what comes next.', choices=['banana', 'date', 'apple'], answer='date', correct_when='Points to or taps the date. “The date comes next.”'),
+        dict(mode='build', prompt='Copy the tower.', correct_when='Builds it: red, yellow, red, yellow, red, yellow (top to bottom)', tool={'k': 'patternmaker', 'pattern': 'AC', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
+        dict(mode='tap', card='picture', prompt='Point to what comes next.', choices=['dog', 'cat', 'ball'], answer='cat', correct_when='Points to or taps the cat. “The cat comes next.”'),
+        dict(mode='tap', card='picture', prompt='Point to what goes in each box, one at a time.', steps=[{'prompt': 'The first box is ___.', 'choices': ['shell', 'feather'], 'answer': 'shell', 'card': 'picture'}, {'prompt': 'The next box is ___.', 'choices': ['shell', 'feather'], 'answer': 'feather', 'card': 'picture'}], correct_when='Points to shell, then feather (copy, then continue: shell, feather)'),
     ],
     "youdo": [
         dict(mode='build', prompt='Use cubes to show the next cube.', correct_when='Builds it: red', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 1, 'repeats': 3}),
         dict(mode='point', prompt='Point to what comes next.', correct_when='Points to the car', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 2, 'repeats': 2}),
-        dict(mode='build', prompt='Use cubes to copy the pattern.', correct_when='Builds it: red, yellow, red, yellow', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
-        dict(mode='build', prompt='Use cubes to show the next 2.', correct_when='Builds it: a dot, then a ring (red counter, then empty circle)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 2, 'repeats': 3}),
+        dict(mode='build', prompt='Use cubes to copy the pattern.', correct_when='Builds it: red, yellow, red, yellow', tool={'k': 'patternmaker', 'pattern': 'AC', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
+        dict(mode='build', prompt='Use a red counter and a ring to show the next 2.', correct_when='Builds it: a dot, then a ring (red counter, then empty circle)'),
     ],
     "exit": [
-        dict(mode='build', prompt='Copy the train, then add the next cube.', correct_when='Builds it: blue, yellow, blue, yellow, then blue. “The blue comes next.”', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 1, 'repeats': 2}),
+        dict(mode='build', prompt='Copy the train, then add the next cube.', correct_when='Builds it: blue, yellow, blue, yellow, then blue. “The blue comes next.”', tool={'k': 'patternmaker', 'pattern': 'BC', 'items': 'colors', 'blanks': 1, 'repeats': 2}),
     ],
 })

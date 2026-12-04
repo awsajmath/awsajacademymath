@@ -97,7 +97,7 @@ def read_slides(slug):
                     answers.append((lab.group(1).strip(), re.sub(r"^=\s*", "", frac_text(av.group(1)))))
             multi = True
         elif 'class="ylist ans"' in body:
-            for li in re.findall(r"<li>(.*?)</li>", body, re.S):
+            for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S):
                 lab = re.search(r'class="badge">([^<]*)</b>', li)
                 a = re.search(r'<span class="a">(.*?)</span>(?=</li>|$)', li, re.S)
                 if lab and a:

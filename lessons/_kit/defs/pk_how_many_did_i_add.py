@@ -337,12 +337,12 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 got in', tool={'k': 'tenframe', 'count': 3, 'count2': 2}),
     ],
     "youdo": [
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 (in the middle)', tool={'k': 'tenframe', 'count': 5, 'count2': 2}),
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 (on the left)', tool={'k': 'tenframe', 'count': 3, 'count2': 2}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many were added.', choices=[7, 2, 5], answer=2, correct_when='Points to or taps 2: 2 (in the middle)', tool={'k': 'tenframe', 'count': 5, 'count2': 2}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many were added.', choices=[2, 5, 3], answer=2, correct_when='Points to or taps 2: 2 (on the left)', tool={'k': 'tenframe', 'count': 3, 'count2': 2}),
         dict(mode='build', prompt='Use counters on the ten frame to show yellow counters to make 8.', correct_when='Builds it: 2 counters colored yellow: 2 were added', tool={'k': 'tenframe', 'count': 6, 'count2': 2}),
         dict(mode='build', prompt='Use counters on the ten frame to show more ducks to make 7.', correct_when='Builds it: 3 ducks drawn: 3 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): 3 were added. Then: “I had 6, now I have 6”: 0 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many you added.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (the 3 card): 3 were added. Then: “I had 6, now I have 6”: 0 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
 })

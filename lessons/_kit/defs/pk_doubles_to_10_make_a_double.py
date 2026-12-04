@@ -76,7 +76,7 @@ L = dict(
              a="“I have made double 5. Double 5 is 10.” The ten frame is full.",
              notes="Children put 5 red in the top row, then 5 blue. ASK: 'What do you notice?' (it is full) "
                    "SAY: 'Double 5 is 10.' Then the barrier game: one child shows some toy ducks, the partner builds the same."),
-        dict(prompt="Find 2 equal parts of 8.", svg=side(card(8), dframe(0, 0, s=56), gap=50),
+        dict(prompt="Put 8 counters in 2 equal rows.", svg=side(card(8), dframe(0, 0, s=56), gap=50),
              a="4 and 4. “Double 4 is 8.”",
              notes="Pick a numeral card: 8. Count out 8 counters. ASK: 'How can we make 2 rows the same?' Share them one to each row: 4 and 4. "
                    "SAY: '8 is double 4.' Try 5 and 3: 'Same? No. Not a double.'"),
@@ -378,7 +378,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show double 3.', correct_when='Builds it: “I have made double 3. Double 3 is 6.”', tool={'k': 'tenframe', 'count': 3, 'count2': 3}),
         dict(mode='build', prompt='Show double 2.', correct_when='Builds it: “I have made double 2. Double 2 is 4.”', tool={'k': 'tenframe', 'count': 2, 'count2': 2}),
         dict(mode='build', prompt='Show double 5.', correct_when='Builds it: “I have made double 5. Double 5 is 10.” The ten frame is full.', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
-        dict(mode='point', prompt='Point to 2 equal parts of 8.', correct_when='Points to 4 and 4. “Double 4 is 8.”', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'cube'}),
+        dict(mode='build', prompt='Put 8 counters in 2 equal rows.', correct_when='Builds it: 4 and 4. “Double 4 is 8.”', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'counter'}),
     ],
     "youdo": [
         dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 spots drawn: double 3 is 6', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'spot', 'kind_b': 'spot'}),
@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use counters on the plates to show 2 equal groups that make 6.', correct_when='Builds it: 3 and 3: double 3 is 6', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'counter'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)', tool={'k': 'tenframe', 'count': 3, 'count2': 3}),
+        dict(mode='tap', card='number', prompt='Point to the number for double 3.', choices=[5, 6, 7], answer=6, correct_when='Points to or taps 6: 3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)', tool={'k': 'tenframe', 'count': 3, 'count2': 3}),
     ],
 })
 
