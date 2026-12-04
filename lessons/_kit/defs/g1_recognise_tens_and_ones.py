@@ -69,7 +69,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number.", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
-        dict(wide=True, prompt="Tiny says the number is 14. What is the number?", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
+        dict(wide=True, prompt="Tiny says the number is 14. Is Tiny right? What is the number?", svg=B10(8, 6), work=yes_no() + eq("The number is {B}."), a="No. 86 (8 tens and 6 ones)"),
     ],
 )
 

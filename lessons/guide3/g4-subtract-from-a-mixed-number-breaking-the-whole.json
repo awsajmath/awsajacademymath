@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many fifths make 1 whole?",
    "look_for": {
-    "right": "A: 5/5 · B: 12/3 · C: 3/6 ( 2/3 = 4/6 )",
+    "right": "5: 5/5 · 6: 12/3 · 7: 3/6 ( 2/3 = 4/6 )",
     "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many fifths make 1 whole?",
    "look_for": {
-    "right": "A: 5/5 · B: 12/3 · C: 3/6 ( 2/3 = 4/6 )",
+    "right": "5: 5/5 · 6: 12/3 · 7: 3/6 ( 2/3 = 4/6 )",
     "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."
    }
   },

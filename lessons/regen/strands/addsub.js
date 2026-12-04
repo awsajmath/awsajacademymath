@@ -644,6 +644,64 @@
       { label: 'K, 1 less than 6', params: { grade: 'K', tier: 0, op: 'less' }, values: { n: 6, d: 1, op: 'less' }, src: 'KG · Missing number problems · prereq: "Write 1 less than 6." (exact)' }]
   });
 
+  // ------------------------------------------------------------ 10b. two-part: 1, 10 or 100 less AND more on one number line
+  // Tim, 4 Dec (choice C): one card, one number line, the start number in the middle, a minus hop (red) and a plus hop
+  // (green), and the answer boxes where each hop lands. The boxes sit in the picture: <foreignObject data-slot="i">
+  // (meta.slots), which the demo fills with answer box i.
+  var LM_TIERS = [{ d: 1, lo: 2, hi: 9, simple: 1 }, { d: 1, lo: 11, hi: 19, simple: 1 }, { d: 1, lo: 21, hi: 98, simple: 1 },
+    { d: 10, lo: 11, hi: 89, simple: 1 }, { d: 10, lo: 101, hi: 989 }, { d: 100, lo: 101, hi: 899 }];
+  var LM_RED = '#C62828', LM_GREEN = '#2E7D32';
+  function lessMoreLine(n, d) {
+    var y = 104, M = 220, xs = [72, M, 368], lab = function (x, t, c, name) {
+      return '<g data-part="' + name + '"><text x="' + ((x + M) / 2) + '" y="36" text-anchor="middle" font-size="30" font-weight="700" fill="' + c + '" ' + F + '>' + t + '</text></g>';
+    };
+    var hop = function (x, c, name) {
+      var dir = x < M ? 1 : -1; // arrowhead points down at the landing tick
+      return '<g data-part="' + name + '" data-from="' + M + '" data-to="' + x + '"><path d="M' + M + ',' + (y - 2) + ' Q' + ((x + M) / 2) + ',' + (y - 104) + ' ' + x + ',' + (y - 4) + '" fill="none" stroke="' + c + '" stroke-width="4.5"/>' +
+        '<polygon points="' + x + ',' + (y - 2) + ' ' + (x + dir * 3 - 9) + ',' + (y - 20) + ' ' + (x + dir * 3 + 9) + ',' + (y - 16) + '" fill="' + c + '"/></g>';
+    };
+    return svgWrap(440, 200,
+      '<line x1="12" y1="' + y + '" x2="428" y2="' + y + '" stroke="#222" stroke-width="4"/>' +
+      xs.map(function (x) { return '<line x1="' + x + '" y1="' + (y - 13) + '" x2="' + x + '" y2="' + (y + 13) + '" stroke="#222" stroke-width="4"/>'; }).join('') +
+      hop(xs[0], LM_RED, 'hopless') + hop(xs[2], LM_GREEN, 'hopmore') +
+      lab(xs[0], MINUS + fmt(d), LM_RED, 'labless') + lab(xs[2], '+' + fmt(d), LM_GREEN, 'labmore') +
+      '<g data-part="start"><text x="' + M + '" y="160" text-anchor="middle" font-size="40" font-weight="700" fill="#111" ' + F + '>' + fmt(n) + '</text></g>' +
+      [0, 2].map(function (k, i) { return '<foreignObject data-slot="' + i + '" x="' + (xs[k] - 72) + '" y="' + (y + 20) + '" width="144" height="64"></foreignObject>'; }).join(''));
+  }
+  Regen.register('addsub_lessmore', {
+    label: '1, 10 or 100 less and more (one number line)', grades: ['K', 'G1', 'G2'],
+    defaults: { K: 1, G1: 3, G2: 4 },
+    tiers: function () { return LM_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var n = ri(r, t.lo, t.hi);
+        if (n - t.d < 1) continue;
+        if (t.d === 10 && n % 10 === 0 && r() < 0.8) continue;
+        if (t.d === 100 && n % 100 === 0) continue;
+        if (t.d === 10 && t.lo > 100 && Math.floor((n - 10) / 100) === Math.floor((n + 10) / 100) && r() < 0.5) continue; // often across a hundred
+        return { n: n, d: t.d };
+      }
+      throw new Error('addsub_lessmore');
+    },
+    build: function (v, P) {
+      var lo = v.n - v.d, hi = v.n + v.d, D = fmt(v.d), N = fmt(v.n), place = v.d === 1 ? 'ones' : v.d === 10 ? 'tens' : 'hundreds';
+      var wrongD = v.d === 1 ? 10 : 1;
+      return {
+        prompt: 'Find ' + D + ' less and ' + D + ' more than ' + N + '.', frame: '', picture: lessMoreLine(v.n, v.d),
+        ans: [fmt(lo), fmt(hi)], join: ' and ',
+        steps: [
+          { text: 'Start at ' + N + ' in the middle.', change: 'start at ' + N, say: 'Put your finger on ' + N + '.' },
+          { text: 'Hop back ' + D + '. Write ' + D + ' less.', change: D + ' less than ' + N + ' is ' + fmt(lo), say: 'The ' + place + ' digit goes down by 1.' },
+          { text: 'Hop on ' + D + '. Write ' + D + ' more.', change: D + ' more than ' + N + ' is ' + fmt(hi), say: 'The ' + place + ' digit goes up by 1.' }],
+        mistake: fmt(v.n + wrongD) + ' = changed the ' + (v.d === 1 ? 'tens' : 'ones') + ', not the ' + place + '.',
+        meta: { n: v.n, d: v.d, max: hi, slots: 2, answerText: fmt(lo) + ' and ' + fmt(hi) }
+      };
+    },
+    demo: [
+      { label: 'G1, 10 less and 10 more than 32', params: { grade: 'G1' }, values: { n: 32, d: 10 }, src: 'Grade 1 · 10 more, 10 less · I Do: "Find 10 less and 10 more than 32." (exact)' },
+      { label: 'K, 1 less and 1 more than 7', params: { grade: 'K' }, values: { n: 7, d: 1 }, src: 'one number line, both hops (Tim, 4 Dec, choice C)' }]
+  });
+
   // ------------------------------------------------------------ 11. fact families (part-whole model, four facts)
   var FF_TIERS = [{ lo: 3, hi: 5, simple: 1 }, { lo: 6, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { D: 2, simple: 1 }, { D: 3, simple: 1 }, { D: 4, simple: 1 }, { D: 5 }];
   Regen.register('addsub_factfamily', {

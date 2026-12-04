@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "For every 1 yellow, how many red?",
    "look_for": {
-    "right": "A: 2 · B: 2 · C: 3",
+    "right": "5: 2 · 6: 2 · 7: 3",
     "mistake": "Counting all the red."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "8 is how many times as many as 4?",
    "look_for": {
-    "right": "A: 2 · B: 2 · C: 3",
+    "right": "5: 2 · 6: 2 · 7: 3",
     "mistake": "Saying 4 by subtracting."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which number is the denominator in 3/4?",
    "look_for": {
-    "right": "A: 7 · B: 21 · C: 4",
+    "right": "5: 7 · 6: 21 · 7: 4",
     "mistake": "Picks 3: mixes up the top and the bottom."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which number is the denominator in 3/4?",
    "look_for": {
-    "right": "A: 7 · B: 21 · C: 4",
+    "right": "5: 7 · 6: 21 · 7: 4",
     "mistake": "Picks 3: mixes up the top and the bottom."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is 2.5 the same as 2.50?",
    "look_for": {
-    "right": "A: Yes · B: 4.87 · C: 1 one",
+    "right": "5: Yes · 6: 4.87 · 7: 1 one",
     "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is 2.5 the same as 2.50?",
    "look_for": {
-    "right": "A: Yes · B: 4.87 · C: 1 one",
+    "right": "5: Yes · 6: 4.87 · 7: 1 one",
     "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
    }
   },

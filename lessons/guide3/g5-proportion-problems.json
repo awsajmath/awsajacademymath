@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many pens are in 3 packs?",
    "look_for": {
-    "right": "A: 30 · B: 3 · C: 8.04",
+    "right": "5: 30 · 6: 3 · 7: 8.04",
     "mistake": "Writing 13 by adding."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 2.68 × 3?",
    "look_for": {
-    "right": "A: 30 · B: 3 · C: 8.04",
+    "right": "5: 30 · 6: 3 · 7: 8.04",
     "mistake": "Writing 6.84 by forgetting to carry."
    }
   },

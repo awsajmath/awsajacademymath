@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Where does the arrow point?",
    "look_for": {
-    "right": "A: −3 · B: (4, 2) · C: −2",
+    "right": "5: −3 · 6: (4, 2) · 7: −2",
     "mistake": "Writing 3 without the minus sign."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 3 − 5?",
    "look_for": {
-    "right": "A: −3 · B: (4, 2) · C: −2",
+    "right": "5: −3 · 6: (4, 2) · 7: −2",
     "mistake": "Writing 2."
    }
   },

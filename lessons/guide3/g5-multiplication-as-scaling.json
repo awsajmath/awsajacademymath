@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/2 × 6?",
    "look_for": {
-    "right": "A: 3 · B: 3/8 · C: greater",
+    "right": "5: 3 · 6: 3/8 · 7: greater",
     "mistake": "Writing 12."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 5/4 greater than 1?",
    "look_for": {
-    "right": "A: 3 · B: 3/8 · C: greater",
+    "right": "5: 3 · 6: 3/8 · 7: greater",
     "mistake": "Saying less because 5/4 is a fraction."
    }
   },

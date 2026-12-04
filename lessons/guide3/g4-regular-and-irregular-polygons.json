@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is a circle a polygon?",
    "look_for": {
-    "right": "A: no · B: 6 · C: yes",
+    "right": "5: no · 6: 6 · 7: yes",
     "mistake": "Says yes in box A: a circle has no straight sides."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is a circle a polygon?",
    "look_for": {
-    "right": "A: no · B: 6 · C: yes",
+    "right": "5: no · 6: 6 · 7: yes",
     "mistake": "Says yes in box A: a circle has no straight sides."
    }
   },

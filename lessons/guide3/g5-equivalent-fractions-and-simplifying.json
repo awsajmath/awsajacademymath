@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3/4 in twelfths?",
    "look_for": {
-    "right": "A: 9/12 · B: 6 · C: 3",
+    "right": "5: 9/12 · 6: 6 · 7: 3",
     "mistake": "Writing 3/12."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is a common factor of 6 and 9?",
    "look_for": {
-    "right": "A: 9/12 · B: 6 · C: 3",
+    "right": "5: 9/12 · 6: 6 · 7: 3",
     "mistake": "Choosing 2."
    }
   },

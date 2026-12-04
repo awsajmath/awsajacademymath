@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3 fifths as a percent?",
    "look_for": {
-    "right": "A: 60% · B: < · C: 0.5 = 50%",
+    "right": "5: 60% · 6: < · 7: 0.5 = 50%",
     "mistake": "Writing 35%."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is greater, 0.45 or 0.5?",
    "look_for": {
-    "right": "A: 60% · B: < · C: 0.5 = 50%",
+    "right": "5: 60% · 6: < · 7: 0.5 = 50%",
     "mistake": "Choosing 0.45 because 45 > 5."
    }
   },

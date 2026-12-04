@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 4 in 3,456?",
    "look_for": {
-    "right": "A: 400 · B: 300 · C: 50",
+    "right": "5: 400 · 6: 300 · 7: 50",
     "mistake": "Saying 4 or 40."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 500 ÷ 10?",
    "look_for": {
-    "right": "A: 400 · B: 300 · C: 50",
+    "right": "5: 400 · 6: 300 · 7: 50",
     "mistake": "Writing 5,000."
    }
   },

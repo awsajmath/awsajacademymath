@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 10 × 10 × 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 390 · C: 0.73",
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
     "mistake": "Writing 30."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 7.3 ÷ 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 390 · C: 0.73",
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
     "mistake": "Writing 73 by multiplying."
    }
   },

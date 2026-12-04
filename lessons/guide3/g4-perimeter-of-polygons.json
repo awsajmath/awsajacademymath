@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the perimeter of an 8 cm by 3 cm rectangle?",
    "look_for": {
-    "right": "A: 22 · B: regular · C: 18",
+    "right": "5: 22 · 6: regular · 7: 18",
     "mistake": "Writes 11: adds only 2 sides."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the perimeter of an 8 cm by 3 cm rectangle?",
    "look_for": {
-    "right": "A: 22 · B: regular · C: 18",
+    "right": "5: 22 · 6: regular · 7: 18",
     "mistake": "Writes 11: adds only 2 sides."
    }
   },

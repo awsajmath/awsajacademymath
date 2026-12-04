@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many hundredths are in 0.6?",
    "look_for": {
-    "right": "A: 60 · B: 0.007 · C: 40",
+    "right": "5: 60 · 6: 0.007 · 7: 40",
     "mistake": "Saying 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the 7 worth in 0.307?",
    "look_for": {
-    "right": "A: 60 · B: 0.007 · C: 40",
+    "right": "5: 60 · 6: 0.007 · 7: 40",
     "mistake": "Saying 0.7 or 7."
    }
   },

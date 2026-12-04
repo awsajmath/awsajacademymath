@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many small squares are shaded?",
    "look_for": {
-    "right": "A: 23 · B: 10 · C: 30/100 (or 3/10 )",
+    "right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )",
     "mistake": "Counts one by one and loses track."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many small squares are shaded?",
    "look_for": {
-    "right": "A: 23 · B: 10 · C: 30/100 (or 3/10 )",
+    "right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )",
     "mistake": "Counts one by one and loses track."
    }
   },

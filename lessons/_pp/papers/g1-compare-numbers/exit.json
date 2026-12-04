@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare numbers",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Compare_numbers-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "93 ___ 39\n62 ___ 69",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare numbers",
+    "url": "lessons/g1-compare-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "93 > 39 · 62 < 69",
+   "answer_full": "93 > 39 · 62 < 69",
+   "work": "<p class=\"frame\">93 <span class=\"box sm\"></span> 39</p><p class=\"frame\">62 <span class=\"box sm\"></span> 69</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 93 and 39. Then 62 and 69.",
+    "say": "“Read it yourself. Tens first, then ones.”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: same tens, then compare the ones. Build both with rods and cubes and count the cubes."
+   }
+  },
+  {
+   "id": "G1_Compare_numbers-exit-2",
+   "n": 2,
+   "prompt": "Circle the greater amount: 9 tens or 9 ones.",
+   "kind": "text",
+   "answer_line": "9 tens 9 ones\n___ > ___",
+   "read_aloud": "Say: \"Circle the greater amount: 9 tens or 9 ones.\"",
+   "ccss": "1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare numbers",
+    "url": "lessons/g1-compare-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "9 tens. 90 > 9",
+   "answer_full": "9 tens. 90 > 9",
+   "work": "<p class=\"choices\"><span class=\"ch\">9 tens</span><span class=\"ch\">9 ones</span></p><p class=\"frame\"><span class=\"box sm\"></span> &gt; <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 9 tens and 9 ones.",
+    "say": "“Read it yourself. How many is 9 tens?”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: write the number first. 6 tens and 7 ones is 67: build it with rods and cubes."
+   }
+  }
+ ]
+}

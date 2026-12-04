@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the sum of the digits of 801?",
    "look_for": {
-    "right": "A: Yes: 4 × 24 = 96 · B: 2 · C: 9",
+    "right": "5: Yes: 4 × 24 = 96 · 6: 2 · 7: 9",
     "mistake": "Writing 5 for the ones digit of 5,462."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What times 4 makes 96?",
    "look_for": {
-    "right": "A: Yes: 4 × 24 = 96 · B: 2 · C: 9",
+    "right": "5: Yes: 4 × 24 = 96 · 6: 2 · 7: 9",
     "mistake": "Saying no to A: 96 is not in the 4 times table to 12."
    }
   },

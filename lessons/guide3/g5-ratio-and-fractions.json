@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is red to blue?",
    "look_for": {
-    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
     "mistake": "Writing 5 : 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many parts does 2 : 3 have altogether?",
    "look_for": {
-    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
     "mistake": "Saying 3."
    }
   },
