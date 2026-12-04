@@ -25,13 +25,15 @@ const BASE = `http://127.0.0.1:${PORT}/`;
 const LESSON = 'lessons/g3-6-times-table-and-division-facts/index.html';
 // in usage order; each batch adds the tools it converts (handoff/tools-frame/STATUS.md)
 const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10',
-  'array', 'column', 'partwhole', 'equalgroups', 'multchart'];
+  'array', 'column', 'partwhole', 'equalgroups', 'multchart',
+  'numbertrack', 'areatiles'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
   pvchart: { k: 'pvchart', digits: 245 }, barmodel: { k: 'barmodel', mode: 'partwhole', whole: 10, parts: [6, '?'], answer: 4 }, tenframe: { k: 'tenframe', count: 7 },
   base10: { k: 'base10', a: 27, b: 15, op: '+' }, array: { k: 'array', rows: 3, cols: 7, split: 5 }, column: { k: 'column', a: 347, b: 285, op: '+' },
   partwhole: { k: 'partwhole', whole: '?', parts: [6, 4], answer: 10 }, equalgroups: { k: 'equalgroups', groups: 3, each: 4 }, multchart: { k: 'multchart', row: 6, col: 7 },
+  numbertrack: { k: 'numbertrack', from: 10, to: 20, marker: 13, hide: [16], answer: 16 }, areatiles: { k: 'areatiles', cols: 6, rows: 4, answer: 24 },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
