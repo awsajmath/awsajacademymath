@@ -25,10 +25,10 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     const st = await p.evaluate(() => {
       const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
       const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.querySelector('.pb-name').textContent, dots: x.querySelectorAll('.pb-dot').length }));
-      const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();
+      const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.querySelector('#coachRow #partbar') ? '#coachRow' : document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();   // A+: the Coach layout's row under the top bar
       const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
       const toc = document.querySelector('#navToc'), ctab = [...document.querySelectorAll('#apTabs .ap-tab')].filter(t => /Contents/.test(t.textContent) && t.offsetParent);
-      const print = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apHdrPrint' : '#navPrint').getBoundingClientRect();
+      const print = document.querySelector('#coachRow #partbar') ? { left: innerWidth } : document.querySelector(document.documentElement.classList.contains('aplus') ? '#apHdrPrint' : '#navPrint').getBoundingClientRect();
       return { secs, parts, r: [r.left, r.right, r.top, r.bottom], hdr: [hdr.top, hdr.bottom], over: kids.some((a, i) => kids.some((c, j) => j > i && a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom && c.top < a.bottom)),
         tocShown: !!(toc && toc.offsetParent), ctab: ctab.length, printR: print.left,
         pills: [...document.querySelectorAll('#partbar .pb-pill')].map(x => ({ t: x.textContent.replace(/\s+/g, ' ').trim(), a: x.tagName === 'A', href: x.href || '' })),
@@ -38,7 +38,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
     ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit', `${tag}: parts ${st.parts.map(x => x.n)}`);
     ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
-    ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar, before Print ${st.r}`);
+    ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar (A+: the Coach row under it), before Print ${st.r}`);
     ok(!st.over, `${tag}: no part or pill overlaps another`);
     ok(!st.tocShown && st.ctab === 0, `${tag}: Contents is replaced (button ${st.tocShown}, tab ${st.ctab})`);
     // pills

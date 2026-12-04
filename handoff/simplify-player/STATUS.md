@@ -70,19 +70,24 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    no mistake 2.0%). Screenshots `02-guide-*.png` incl. `02-guide-g3-aplus-after-more-pinned.png` (More open, Point and
    Steps pinned). Test `simplify_guide_test.js` 96/0.
 
-## Not done / next (stopped at the coordinator's usage limit, 4 Dec)
-- `guide_tabs_test.js` FAILS (45 FAIL lines): it checks the support pills and the Additional supports tab that option C
-  removes. It needs rewriting for option C.
+## Not done / next
 - Guide: on slides with several problems the guide3 lines are per slide, so SAY / ASK / LOOK FOR do not change with the
   picked problem (only the box name does). The No writing access switch shows / hides itself; it does not change the
   board. At 1366x768 the supports sit partly below the fold (the panel scrolls). guide_counts.md covers PK4 + G3 fully,
   other grades only a 40-lesson sample.
-- Re-run after the Guide merge: tools_touch_test, tools_aplus_test, nopencil_test, aplus_test, pl1_player_test (not re-run).
 - Remember the Guide panel width across lessons (A+ keeps it per lesson).
 
-## Test results (after the Guide merge, 4 Dec)
-simplify_guide 96/0, simplify_bar 330/0, simplify_coach 125/0, menus_test 110/0; earlier on this branch: simplify_stems
-638/0, simplify_partbar 271/0, lessonlist_test 2879/0, tools_touch 0 failed. guide_tabs_test: fails (see above).
+## Test results (4 Dec, after merging origin/main with assessment-player, and the Guide)
+| Suite | Result | Note |
+|---|---|---|
+| menus_test | 110 / 0 | |
+| tools_touch_test | 2216 / 0 | |
+| tools_aplus_test | 256 / 0 | |
+| guide_tabs_test | 660 / 0 | rewritten for option C: tools on top, SAY / ASK / LOOK FOR, Supports with groups, More help shows every part of the note, pins, no pills or tab, print unchanged |
+| simplify_bar / stems / partbar / coach / guide | 330/0, 638/0, 271/0, 125/0, 96/0 | partbar test: in A+ the part bar is in the Coach row under the top bar |
+| aplus_test | fails | the Guide's options and (change) buttons were under 44 px (647 "small targets" lines): fixed (44 x 44), re-checked on pk-1-more and g1-count-on-to-120. The rest are tool placement from tools-frame (tabs and split, number line as a band, base-ten split, objects band, crash after "slides") and "gaps g2-hundreds" (main crashes on g2-hundreds too). |
+| pl1_player_test | stops | at the tool header Feedback button that tools-frame moved into the tool's bar (same on tools-frame alone; tools-frame is not on main yet) |
+| nopencil_test | 16 fails, ran out of time at 40 min | the same 8 PK4 lessons as main ("right zone shows no ✓"), in both layouts; none from the bar or the Guide |
 
 ## Tests that fail on main itself (origin/main, 4 Dec, before any of this branch)
 - `pl1_player_test`: "tool feedback" on pk-1-more, k-count-from-50-to-100, g2-the-3-times-table,
