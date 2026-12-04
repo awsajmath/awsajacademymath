@@ -54,11 +54,18 @@ GRADE = None                                           # the lesson being built 
 # digit space: 1.5 x the text (G3 to G5), 1.75 (G1, G2), 2 (PK4, K), never smaller than 70, 85 or 100 px on the
 # 1600 x 900 stage (the paper's 12 : 15 : 20 mm), never larger than 2 x that
 SLIDE_BOX = {"PK4": (2, 100), "Kindergarten": (2, 100), "Grade 1": (1.75, 85), "Grade 2": (1.75, 85)}   # G3 to G5: (1.5, 70)
+# Tim, 4 Dec: commas are bold printed commas, at least 40% of the digit height, on the baseline between the digit spaces.
+# A decimal answer shows a blank circle (about 0.27 x the box, 40%+ of the digit height) on EVERY divider, so the place
+# of the point is not given away; the student fills one in. Answer slides (and the Answer step) fill the right one red.
 JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #111;border-radius:8px;background:#fff;"
             "margin:.14em .12em;white-space:nowrap;line-height:1}.jbox>.jd{display:inline-block;width:var(--js);height:var(--js);"
-            "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd{border-left:3px dashed #888}.jbox>.js{display:inline-block;"
-            "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:-.16em;"
-            "bottom:-.08em;font-weight:700;color:#111}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
+            "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd,.jbox>.jp+.jd{border-left:3px dashed #888}.jbox>.js,.jbox>.jp{display:inline-block;"
+            "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:calc(var(--js) * -.13);"
+            "bottom:calc(var(--js) * -.12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}"
+            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .27);height:calc(var(--js) * .27);"
+            "left:calc(var(--js) * -.135);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
+            "box-sizing:border-box}.jbox>.jp.on::after,section:has(.answer:not([hidden])) .jbox>.jp.ans::after{background:#c62828;"
+            "border-color:#c62828}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
             "justify-content:center;color:#c62828;font-weight:700}")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
@@ -75,9 +82,18 @@ def _box_mark(m):
 
 
 def jbox(an, key=False):
-    """the slide's joined answer box for the number an (key: the digits in red)."""
-    cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
-                    (f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>') for c in an)
+    """the slide's joined answer box for the number an (key: the digits in red). A decimal answer: a circle on every
+    divider (not a printed point), the right one red on an answer slide and when the answer is shown."""
+    if "." in an:
+        ds = [c for c in an if c.isdigit()]
+        at = len(an.split(".")[0].replace(",", ""))                # the point comes after this many digits
+        cells = ""
+        for i, c in enumerate(ds):
+            if i: cells += f'<span class="jp{" on" if key and i == at else ""}{" ans" if i == at else ""}"></span>'
+            cells += f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>'
+    else:
+        cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
+                        (f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>') for c in an)
     return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px, {SLIDE_BOX.get(GRADE, (1.5, 70))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px)">{cells}</span>'
 
 
@@ -357,6 +373,12 @@ def slide(sec, inner, notes="", answer=""):
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1))), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
+    try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
+        import answer_boxes as _AB
+        inner = _AB.given_points(inner)
+        if 'class="gdp"' in inner: inner = "<style>b.gdp{font-weight:900;font-size:1.6em;line-height:0}</style>" + inner
+    except (ImportError, AttributeError):
+        pass
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
