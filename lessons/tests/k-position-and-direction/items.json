@@ -167,6 +167,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The arrow turns. What turn is it?",
        "form_prompt": "The arrow turns. What turn is it?",
        "form": "as on paper",
@@ -191,7 +193,7 @@
        "answer_line": "a) quarter turn b) half turn c) full turn",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
@@ -209,14 +211,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle in the 4th square",
        "accept": [
-        "1"
+        "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -227,7 +231,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -245,6 +249,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves 3 squares. Circle the word.",
        "form_prompt": "The car moves 3 squares. Circle the word.",
        "form": "as on paper",
@@ -263,7 +269,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -281,6 +287,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The heart is ___ the star. Circle the word.",
        "form_prompt": "The heart is ___ the star. Circle the word.",
        "form": "as on paper",
@@ -299,7 +307,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -317,14 +325,15 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Start at the front. Circle the 3rd one.",
        "form_prompt": "Start at the front. Circle the 3rd one.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "apple",
+       "answer": "the apple",
        "accept": [
-        "apple",
         "the apple"
        ],
        "paper_answer": "the apple",
@@ -336,7 +345,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -363,6 +372,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Complete the sentence. Circle the turn.",
        "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -381,7 +392,7 @@
        "answer_line": "This is a quarter turn half turn .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
@@ -399,14 +410,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "right",
        "accept": [
-        "1"
+        "right"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -417,7 +430,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -435,14 +448,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a dot in the 3rd square",
        "accept": [
-        "1"
+        "a dot in the 3rd square"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -453,7 +468,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -471,6 +486,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square below the triangle.",
        "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -489,7 +506,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-4.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -507,14 +524,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Is the 5th star the last one? Type yes or no.",
+       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "yes",
+       "answer": "last",
        "accept": [
-        "yes"
+        "last"
        ],
        "paper_answer": "the 5th star; Yes, it is last",
        "answer_full": "the 5th star; Yes, it is last",
@@ -525,7 +544,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-5.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -723,14 +742,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle in the 4th square",
        "accept": [
-        "1"
+        "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -741,7 +762,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -759,14 +780,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "right",
        "accept": [
-        "1"
+        "right"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -777,7 +800,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -795,6 +818,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves 3 squares. Circle the word.",
        "form_prompt": "The car moves 3 squares. Circle the word.",
        "form": "as on paper",
@@ -813,7 +838,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -831,14 +856,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a dot in the 3rd square",
        "accept": [
-        "1"
+        "a dot in the 3rd square"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -849,7 +876,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -867,6 +894,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The heart is ___ the star. Circle the word.",
        "form_prompt": "The heart is ___ the star. Circle the word.",
        "form": "as on paper",
@@ -885,7 +914,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -903,6 +932,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square below the triangle.",
        "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -921,7 +952,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -939,14 +970,15 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Start at the front. Circle the 3rd one.",
        "form_prompt": "Start at the front. Circle the 3rd one.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "apple",
+       "answer": "the apple",
        "accept": [
-        "apple",
         "the apple"
        ],
        "paper_answer": "the apple",
@@ -958,7 +990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-7.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -976,14 +1008,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Is the 5th star the last one? Type yes or no.",
+       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "yes",
+       "answer": "last",
        "accept": [
-        "yes"
+        "last"
        ],
        "paper_answer": "the 5th star; Yes, it is last",
        "answer_full": "the 5th star; Yes, it is last",
@@ -994,7 +1028,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-8.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -1021,14 +1055,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form_prompt": "Move the circle 4 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the circle 4 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a circle in the 5th square",
        "accept": [
-        "1"
+        "a circle in the 5th square"
        ],
        "paper_answer": "a circle in the 5th square",
        "answer_full": "a circle in the 5th square",
@@ -1039,7 +1075,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-1.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1057,14 +1093,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form_prompt": "Move the triangle 3 squares to the left. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the triangle 3 squares to the left. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle in the 3rd square",
        "accept": [
-        "1"
+        "a triangle in the 3rd square"
        ],
        "paper_answer": "a triangle in the 3rd square",
        "answer_full": "a triangle in the 3rd square",
@@ -1075,7 +1113,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1093,6 +1131,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves to the dot. Circle the word.",
        "form_prompt": "The car moves to the dot. Circle the word.",
        "form": "as on paper",
@@ -1111,7 +1151,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1129,6 +1169,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves to the dot. Circle the word.",
        "form_prompt": "The car moves to the dot. Circle the word.",
        "form": "as on paper",
@@ -1147,7 +1189,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-4.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1165,6 +1207,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The triangle is ___ the star. Circle the word.",
        "form_prompt": "The triangle is ___ the star. Circle the word.",
        "form": "as on paper",
@@ -1183,7 +1227,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-5.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -1201,6 +1245,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The apple is ___ the cup. Circle the word.",
        "form_prompt": "The apple is ___ the cup. Circle the word.",
        "form": "as on paper",
@@ -1219,7 +1265,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-6.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -1237,14 +1283,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Start at the front. Circle the 2nd apple.",
-       "form_prompt": "Start at the front. Circle the 2nd apple. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Start at the front. Circle the 2nd apple.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2nd apple from the front",
        "accept": [
-        "1"
+        "the 2nd apple from the front"
        ],
        "paper_answer": "the 2nd apple from the front",
        "answer_full": "the 2nd apple from the front",
@@ -1255,7 +1303,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-7.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-7.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -1273,6 +1321,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Circle the last cube.",
        "form_prompt": "Circle the last cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1291,7 +1341,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-8.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-8.png",
        "source_lesson": {
         "id": "K_Ordinal_numbers",
         "title": "Ordinal numbers",
@@ -1432,14 +1482,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle in the 4th square",
        "accept": [
-        "1"
+        "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -1450,7 +1502,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1468,14 +1520,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "right",
        "accept": [
-        "1"
+        "right"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -1486,7 +1540,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1504,6 +1558,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves 3 squares. Circle the word.",
        "form_prompt": "The car moves 3 squares. Circle the word.",
        "form": "as on paper",
@@ -1522,7 +1578,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1540,14 +1596,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a dot in the 3rd square",
        "accept": [
-        "1"
+        "a dot in the 3rd square"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -1558,7 +1616,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1576,6 +1634,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The heart is ___ the star. Circle the word.",
        "form_prompt": "The heart is ___ the star. Circle the word.",
        "form": "as on paper",
@@ -1594,7 +1654,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -1612,6 +1672,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Draw a square below the triangle.",
        "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1630,7 +1692,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -1657,14 +1719,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form_prompt": "Move the circle 4 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the circle 4 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a circle in the 5th square",
        "accept": [
-        "1"
+        "a circle in the 5th square"
        ],
        "paper_answer": "a circle in the 5th square",
        "answer_full": "a circle in the 5th square",
@@ -1675,7 +1739,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-1.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1693,14 +1757,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form_prompt": "Move the triangle 3 squares to the left. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Move the triangle 3 squares to the left. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle in the 3rd square",
        "accept": [
-        "1"
+        "a triangle in the 3rd square"
        ],
        "paper_answer": "a triangle in the 3rd square",
        "answer_full": "a triangle in the 3rd square",
@@ -1711,7 +1777,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-2.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
@@ -1729,6 +1795,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves to the dot. Circle the word.",
        "form_prompt": "The car moves to the dot. Circle the word.",
        "form": "as on paper",
@@ -1747,7 +1815,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1765,6 +1833,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The car moves to the dot. Circle the word.",
        "form_prompt": "The car moves to the dot. Circle the word.",
        "form": "as on paper",
@@ -1783,7 +1853,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-4.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -1801,6 +1871,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The triangle is ___ the star. Circle the word.",
        "form_prompt": "The triangle is ___ the star. Circle the word.",
        "form": "as on paper",
@@ -1819,7 +1891,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-5.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -1837,6 +1909,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "The apple is ___ the cup. Circle the word.",
        "form_prompt": "The apple is ___ the cup. Circle the word.",
        "form": "as on paper",
@@ -1855,7 +1929,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-6.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",

@@ -69,7 +69,7 @@ L = dict(
              work=fr("1 less than {B} is 1 more than {B}."), a="Any 2 numbers 2 apart: 12 and 10 (both make 11), or 15 and 13 (both make 14)."),
     ],
     exit=[
-        dict(wide=True, prompt="Fill in the numbers.", svg=T(lo=14), work=frs("1 more than 17 is {B}.", "1 less than 20 is {B}."), a="18 and 19"),
+        dict(wide=True, prompt="Use the track. Fill in the boxes.", svg=T(lo=14), work=frs("1 more than 17 is {B}.", "1 less than 20 is {B}."), a="18 and 19"),
         dict(wide=True, prompt="Say it both ways. Fill in the numbers.",
              work=frs("13 is 1 more than {B}.", "12 is 1 less than {B}."), a="12 · 13"),
     ],

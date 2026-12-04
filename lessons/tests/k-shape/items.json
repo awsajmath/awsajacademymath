@@ -234,7 +234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -273,7 +273,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -312,7 +312,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -354,7 +354,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -396,7 +396,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -434,7 +434,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -472,7 +472,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -513,7 +513,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -557,7 +557,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-9.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -585,6 +585,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cubes.",
        "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -603,7 +605,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -622,6 +624,8 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Sort the shapes. Write the letters in the hoops.",
        "form_prompt": "Sort the shapes. Write the letters in the hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -640,7 +644,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -659,6 +663,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -677,7 +683,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -696,12 +702,14 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Circle the label for this group.",
        "form_prompt": "Circle the label for this group.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "rectangles",
+        "triangles",
         "squares"
        ],
        "answer": "squares",
@@ -711,13 +719,13 @@
        "paper_answer": "squares",
        "answer_full": "squares (some are turned: 4 sides, all the same)",
        "points": 1,
-       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "rectangles squares",
+       "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -735,6 +743,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "The repeating pattern is ___, ___. Circle.",
        "form_prompt": "The repeating pattern is ___, ___. Circle.",
        "form": "as on paper",
@@ -756,7 +766,7 @@
        "answer_line": "square, square square, triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -774,6 +784,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Draw a rectangle. Use the dots.",
        "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -792,7 +804,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -810,6 +822,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the squares in the rectangle.",
        "form_prompt": "Count the squares in the rectangle.",
        "form": "as on paper",
@@ -828,7 +842,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1033,7 +1047,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1072,7 +1086,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1111,7 +1125,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1153,7 +1167,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1195,7 +1209,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1233,7 +1247,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1274,7 +1288,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1318,7 +1332,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1346,6 +1360,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cubes.",
        "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1364,7 +1380,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1383,6 +1399,8 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Sort the shapes. Write the letters in the hoops.",
        "form_prompt": "Sort the shapes. Write the letters in the hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1401,7 +1419,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1420,6 +1438,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1438,7 +1458,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1457,12 +1477,14 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Circle the label for this group.",
        "form_prompt": "Circle the label for this group.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "rectangles",
+        "triangles",
         "squares"
        ],
        "answer": "squares",
@@ -1472,13 +1494,13 @@
        "paper_answer": "squares",
        "answer_full": "squares (some are turned: 4 sides, all the same)",
        "points": 1,
-       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "rectangles squares",
+       "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1496,6 +1518,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Draw a rectangle. Use the dots.",
        "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1514,7 +1538,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1532,6 +1556,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the squares in the rectangle.",
        "form_prompt": "Count the squares in the rectangle.",
        "form": "as on paper",
@@ -1550,7 +1576,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1759,7 +1785,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1798,7 +1824,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1837,7 +1863,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1879,7 +1905,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1921,7 +1947,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1959,7 +1985,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2000,7 +2026,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2041,7 +2067,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2082,7 +2108,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-9.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -2120,7 +2146,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-10.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-10.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -2148,6 +2174,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cone.",
        "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2166,7 +2194,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -2185,6 +2213,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Color the flat shapes blue. Color the solid shapes red.",
        "form_prompt": "Color the flat shapes blue. Color the solid shapes red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2203,7 +2233,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -2222,6 +2252,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the name.",
        "form_prompt": "Circle the name.",
        "form": "as on paper",
@@ -2243,7 +2275,7 @@
        "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -2262,6 +2294,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the name.",
        "form_prompt": "Circle the name.",
        "form": "as on paper",
@@ -2283,7 +2317,7 @@
        "answer_line": "triangle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -2301,6 +2335,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Count the sides.",
        "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
@@ -2319,7 +2355,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2337,6 +2373,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Complete the triangle. Draw the last side.",
        "form_prompt": "Complete the triangle. Draw the last side. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2355,7 +2393,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2373,6 +2411,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape the 2 rectangles make.",
        "form_prompt": "Circle the shape the 2 rectangles make.",
        "form": "as on paper",
@@ -2394,14 +2434,14 @@
        "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "week": "W30",
         "problem": "You Do 1",
-        "helper": "join"
+        "helper": "stacked_q"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2412,6 +2452,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the triangles in the square.",
        "form_prompt": "Count the triangles in the square.",
        "form": "as on paper",
@@ -2430,7 +2472,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",

@@ -26,6 +26,14 @@ WARM4 = [
     Wm(wq("Write the number.", nc(rods(1, 4, s=20))) + fr("{B}"), "14", "1 ten and 4 ones. Write the number.", "Place value", "last term"),
 ]
 
+# picture fixes (4 Dec, Tim: every clock at least 3.5 cm on paper): clocks are drawn at the large picture size
+from defs._k_picfix import bigpic as _bigpic  # noqa: E402
+_clk0 = clk
+
+
+def clk(*a, **k):
+    return _bigpic(_clk0(*a, **k))
+
 L = dict(
     id="K_Hours_minutes_and_seconds", warm_h=30, check_h=48,
     tools=["timer", "clock", "numbertrack"],

@@ -144,15 +144,6 @@
      "tested": false
     },
     {
-     "id": "K_Estimate_on_a_number_line_to_20",
-     "title": "Estimate on a number line to 20",
-     "week": "W06",
-     "codes": [
-      "K.CC.A.3"
-     ],
-     "tested": false
-    },
-    {
      "id": "K_Compare_numbers_to_20",
      "title": "Compare numbers to 20",
      "week": "W07",
@@ -189,16 +180,6 @@
      "codes": [
       "K.CC.A.1",
       "1.NBT.B.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "K_Estimate_on_a_number_line_to_50",
-     "title": "Estimate on a number line to 50",
-     "week": "W08",
-     "codes": [
-      "K.CC.A.2",
-      "1.NBT.A.1"
      ],
      "tested": false
     },
@@ -319,7 +300,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 35,
+    "warn": 33,
     "findings": [
      {
       "level": "WARN",
@@ -445,12 +426,6 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Estimate on a number line to 20\" (K_Estimate_on_a_number_line_to_20, W06) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Rung",
-      "rule": "sampled",
       "msg": "\"Compare numbers to 20\" (K_Compare_numbers_to_20, W07) has no item: the 8-minute test samples the lessons"
      },
      {
@@ -464,12 +439,6 @@
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
       "msg": "\"20, 30, 40 and 50\" (K_20_30_40_and_50, W07) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Rung",
-      "rule": "sampled",
-      "msg": "\"Estimate on a number line to 50\" (K_Estimate_on_a_number_line_to_50, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -548,6 +517,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -563,8 +534,10 @@
        "help": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -584,6 +557,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -599,8 +574,10 @@
        "help": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -620,6 +597,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Count. Write <, > or =.",
        "form_prompt": "Count. Write <, > or =. 4 ___ 8",
        "form": "as on paper",
@@ -635,14 +614,16 @@
        "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 8\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 ___ 8",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/k-compare-numbers/",
         "week": "W04",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -658,6 +639,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -674,14 +657,16 @@
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W04",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -697,6 +682,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Fill in the track.",
        "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -712,8 +699,10 @@
        "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -731,6 +720,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
        "form_prompt": "Write in order, smallest first: 16, 18, 17.",
        "form": "as on paper",
@@ -738,8 +729,7 @@
        "choices": [],
        "answer": "16, 17, 18",
        "accept": [
-        "16, 17, 18",
-        "16; 17; 18"
+        "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
        "answer_full": "16, 17, 18",
@@ -747,8 +737,10 @@
        "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -767,6 +759,8 @@
         "K.CC.A.3",
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
        "prompt": "Complete the sentence.",
        "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -777,14 +771,16 @@
         "2; 0",
         "2, 0"
        ],
-       "paper_answer": "2; 0",
+       "paper_answer": "0",
        "answer_full": "2; 0",
        "points": 1,
        "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -802,6 +798,8 @@
        "ccss": [
         "K.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the rule.",
        "form_prompt": "Circle the rule. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -817,8 +815,10 @@
        "help": "Say: \"Circle the rule.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rule.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",
@@ -846,6 +846,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -861,8 +863,10 @@
        "help": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -882,6 +886,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -897,8 +903,10 @@
        "help": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -918,6 +926,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Count. Write <, > or =.",
        "form_prompt": "Count. Write <, > or =. 4 ___ 7",
        "form": "as on paper",
@@ -933,14 +943,16 @@
        "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 7\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 ___ 7",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/k-compare-numbers/",
         "week": "W04",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -956,6 +968,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -972,14 +986,16 @@
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W04",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -995,6 +1011,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Count the counters. Write the number.",
        "form_prompt": "Count the counters. Write the number. ___ counters",
        "form": "as on paper",
@@ -1010,8 +1028,10 @@
        "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1029,6 +1049,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
        "form_prompt": "Write in order, greatest first: 9, 20, 19.",
        "form": "as on paper",
@@ -1036,8 +1058,7 @@
        "choices": [],
        "answer": "20, 19, 9",
        "accept": [
-        "20, 19, 9",
-        "20; 19; 9"
+        "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
        "answer_full": "20, 19, 9",
@@ -1045,8 +1066,10 @@
        "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1065,6 +1088,8 @@
         "K.CC.A.3",
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
        "prompt": "Circle the ten frames that show 20.",
        "form_prompt": "Circle the ten frames that show 20.",
        "form": "as on paper",
@@ -1084,8 +1109,10 @@
        "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -1103,6 +1130,8 @@
        "ccss": [
         "K.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle another way to sort.",
        "form_prompt": "Circle another way to sort. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1118,8 +1147,10 @@
        "help": "Say: \"Circle another way to sort.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle another way to sort.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",
@@ -1271,16 +1302,6 @@
    ]
   },
   {
-   "step": "k-estimate-on-a-number-line-to-20",
-   "title": "Estimate on a number line to 20",
-   "ccss": "K.CC.A.3",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "K_Estimate_on_a_number_line_to_20"
-   ]
-  },
-  {
    "step": "k-compare-numbers-to-20",
    "title": "Compare numbers to 20",
    "ccss": "K.CC.C.7, 1.NBT.B.3",
@@ -1318,16 +1339,6 @@
    "connection": false,
    "lessons": [
     "K_20_30_40_and_50"
-   ]
-  },
-  {
-   "step": "k-estimate-on-a-number-line-to-50",
-   "title": "Estimate on a number line to 50",
-   "ccss": "K.CC.A.2, 1.NBT.A.1",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "K_Estimate_on_a_number_line_to_50"
    ]
   },
   {

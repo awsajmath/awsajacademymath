@@ -165,7 +165,7 @@
       "level": "WARN",
       "where": "K.CC.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,6 +190,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Fill in the track.",
        "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -208,7 +210,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -226,8 +228,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -239,13 +243,13 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -263,6 +267,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -281,7 +287,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -299,6 +305,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -317,7 +325,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -337,6 +345,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Which arrow shows 14? Circle.",
        "form_prompt": "Which arrow shows 14? Circle.",
        "form": "as on paper",
@@ -359,7 +369,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Estimate_on_a_number_line_to_20",
         "title": "Estimate on a number line to 20",
@@ -377,6 +387,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
@@ -396,7 +408,7 @@
        "answer_line": "Ali Noor",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -414,6 +426,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
        "form_prompt": "Write in order, smallest first: 16, 18, 17.",
        "form": "as on paper",
@@ -421,8 +435,7 @@
        "choices": [],
        "answer": "16, 17, 18",
        "accept": [
-        "16, 17, 18",
-        "16; 17; 18"
+        "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
        "answer_full": "16, 17, 18",
@@ -433,7 +446,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -461,6 +474,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Count the counters. Write the number.",
        "form_prompt": "Count the counters. Write the number. ___ counters",
        "form": "as on paper",
@@ -479,7 +494,7 @@
        "answer_line": "___ counters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -497,8 +512,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -509,13 +526,13 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -533,6 +550,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Write the 2 numbers before 20.",
        "form_prompt": "Write the 2 numbers before 20.",
        "form": "as on paper",
@@ -540,8 +559,7 @@
        "choices": [],
        "answer": "18, 19",
        "accept": [
-        "18, 19",
-        "18; 19"
+        "18, 19"
        ],
        "paper_answer": "18, 19",
        "answer_full": "18, 19",
@@ -552,7 +570,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -570,6 +588,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -588,7 +608,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-4.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -608,6 +628,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Draw an arrow to estimate 18.",
        "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -626,7 +648,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-5.png",
        "source_lesson": {
         "id": "K_Estimate_on_a_number_line_to_20",
         "title": "Estimate on a number line to 20",
@@ -644,6 +666,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Circle the smaller number.",
        "form_prompt": "Circle the smaller number.",
        "form": "as on paper",
@@ -665,13 +689,13 @@
        "answer_line": "16 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-6.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
         "url": "/lessons/k-compare-numbers-to-20/",
         "week": "W07",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
@@ -683,6 +707,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
        "form_prompt": "Write in order, greatest first: 9, 20, 19.",
        "form": "as on paper",
@@ -690,8 +716,7 @@
        "choices": [],
        "answer": "20, 19, 9",
        "accept": [
-        "20, 19, 9",
-        "20; 19; 9"
+        "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
        "answer_full": "20, 19, 9",
@@ -702,7 +727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-7.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -859,7 +884,7 @@
       "level": "WARN",
       "where": "K.CC.2 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -884,6 +909,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Fill in the track.",
        "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -902,7 +929,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -920,8 +947,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -933,13 +962,13 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -957,6 +986,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -975,7 +1006,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -993,6 +1024,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -1011,7 +1044,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -1031,6 +1064,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Which arrow shows 14? Circle.",
        "form_prompt": "Which arrow shows 14? Circle.",
        "form": "as on paper",
@@ -1053,7 +1088,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Estimate_on_a_number_line_to_20",
         "title": "Estimate on a number line to 20",
@@ -1071,6 +1106,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
@@ -1090,7 +1127,7 @@
        "answer_line": "Ali Noor",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -1108,6 +1145,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
        "form_prompt": "Write in order, smallest first: 16, 18, 17.",
        "form": "as on paper",
@@ -1115,8 +1154,7 @@
        "choices": [],
        "answer": "16, 17, 18",
        "accept": [
-        "16, 17, 18",
-        "16; 17; 18"
+        "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
        "answer_full": "16, 17, 18",
@@ -1127,7 +1165,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1155,6 +1193,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Count the counters. Write the number.",
        "form_prompt": "Count the counters. Write the number. ___ counters",
        "form": "as on paper",
@@ -1173,7 +1213,7 @@
        "answer_line": "___ counters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1191,8 +1231,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1203,13 +1245,13 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1227,6 +1269,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Write the 2 numbers before 20.",
        "form_prompt": "Write the 2 numbers before 20.",
        "form": "as on paper",
@@ -1234,8 +1278,7 @@
        "choices": [],
        "answer": "18, 19",
        "accept": [
-        "18, 19",
-        "18; 19"
+        "18, 19"
        ],
        "paper_answer": "18, 19",
        "answer_full": "18, 19",
@@ -1246,7 +1289,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -1264,6 +1307,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -1282,7 +1327,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-4.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -1302,6 +1347,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Draw an arrow to estimate 18.",
        "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1320,7 +1367,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-5.png",
        "source_lesson": {
         "id": "K_Estimate_on_a_number_line_to_20",
         "title": "Estimate on a number line to 20",
@@ -1338,6 +1385,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Circle the smaller number.",
        "form_prompt": "Circle the smaller number.",
        "form": "as on paper",
@@ -1359,13 +1408,13 @@
        "answer_line": "16 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-6.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
         "url": "/lessons/k-compare-numbers-to-20/",
         "week": "W07",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
@@ -1377,6 +1426,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
        "form_prompt": "Write in order, greatest first: 9, 20, 19.",
        "form": "as on paper",
@@ -1384,8 +1435,7 @@
        "choices": [],
        "answer": "20, 19, 9",
        "accept": [
-        "20, 19, 9",
-        "20; 19; 9"
+        "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
        "answer_full": "20, 19, 9",
@@ -1396,7 +1446,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-7.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1523,7 +1573,7 @@
       "level": "WARN",
       "where": "K.CC.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1548,6 +1598,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Fill in the track.",
        "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1566,7 +1618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1584,8 +1636,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1597,13 +1651,13 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1621,6 +1675,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1639,7 +1695,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -1657,6 +1713,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
@@ -1676,7 +1734,7 @@
        "answer_line": "Ali Noor",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -1694,6 +1752,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
        "form_prompt": "Write in order, smallest first: 16, 18, 17.",
        "form": "as on paper",
@@ -1701,8 +1761,7 @@
        "choices": [],
        "answer": "16, 17, 18",
        "accept": [
-        "16, 17, 18",
-        "16; 17; 18"
+        "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
        "answer_full": "16, 17, 18",
@@ -1713,7 +1772,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1741,6 +1800,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Count the counters. Write the number.",
        "form_prompt": "Count the counters. Write the number. ___ counters",
        "form": "as on paper",
@@ -1759,7 +1820,7 @@
        "answer_line": "___ counters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-1.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1777,8 +1838,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1789,13 +1852,13 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-2.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1813,6 +1876,8 @@
        "ccss": [
         "K.CC.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3",
        "prompt": "Write the 2 numbers before 20.",
        "form_prompt": "Write the 2 numbers before 20.",
        "form": "as on paper",
@@ -1820,8 +1885,7 @@
        "choices": [],
        "answer": "18, 19",
        "accept": [
-        "18, 19",
-        "18; 19"
+        "18, 19"
        ],
        "paper_answer": "18, 19",
        "answer_full": "18, 19",
@@ -1832,7 +1896,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-3.png",
        "source_lesson": {
         "id": "K_The_number_line_to_20",
         "title": "The number line to 20",
@@ -1850,6 +1914,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Circle the smaller number.",
        "form_prompt": "Circle the smaller number.",
        "form": "as on paper",
@@ -1871,13 +1937,13 @@
        "answer_line": "16 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
         "url": "/lessons/k-compare-numbers-to-20/",
         "week": "W07",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
@@ -1889,6 +1955,8 @@
        "ccss": [
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
        "form_prompt": "Write in order, greatest first: 9, 20, 19.",
        "form": "as on paper",
@@ -1896,8 +1964,7 @@
        "choices": [],
        "answer": "20, 19, 9",
        "accept": [
-        "20, 19, 9",
-        "20; 19; 9"
+        "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
        "answer_full": "20, 19, 9",
@@ -1908,7 +1975,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",

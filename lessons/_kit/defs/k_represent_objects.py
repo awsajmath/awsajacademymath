@@ -77,7 +77,7 @@ L = dict(
              work=TF.replace("True", "Yes").replace("False", "No"), a="Yes. 10 counters fill the ten frame."),
     ],
     exit=[
-        dict(wide=True, prompt="There are 7 cars. Draw 7 counters.", svg=EMPTY(54), a="7 counters: 5 on top, 2 below"),
+        dict(wide=True, prompt="There are 7 cars. Draw 7 counters.", svg=set_and_frame("car", 7, s=50, per=7, cell=54), a="7 counters: 5 on top, 2 below"),
         dict(wide=True, prompt="How many counters? Write the number.", svg=TF_(5, 48), work=fr(WRITE), a="5"),
     ],
 )

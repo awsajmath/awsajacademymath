@@ -118,6 +118,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -136,7 +138,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -154,6 +156,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -173,7 +177,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -191,8 +195,10 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Make the same again. Complete.",
-       "form_prompt": "Make the same again. Complete. Double 2 is ___ .",
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -203,13 +209,13 @@
        "paper_answer": "Double 2 is 4",
        "answer_full": "Double 2 is 4.",
        "points": 1,
-       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -227,15 +233,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Draw the same on the empty ten frame. Complete.",
        "form_prompt": "Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 10",
+       "answer": "10.; 10",
        "accept": [
-        "10; 10",
-        "10, 10"
+        "10.; 10",
+        "10., 10"
        ],
        "paper_answer": "5 + 5 = 10",
        "answer_full": "5 + 5 = 10. Double 5 is 10.",
@@ -246,7 +254,7 @@
        "answer_line": "5 + 5 = ___ Double 5 is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -273,8 +281,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -283,16 +293,16 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -310,6 +320,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -329,7 +341,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -347,8 +359,10 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Make the same again. Complete.",
-       "form_prompt": "Make the same again. Complete. Double 2 is ___ .",
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -359,13 +373,13 @@
        "paper_answer": "Double 2 is 4",
        "answer_full": "Double 2 is 4.",
        "points": 1,
-       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -383,6 +397,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Make the same again. Complete.",
        "form_prompt": "Make the same again. Complete. Double 4 is ___ .",
        "form": "as on paper",
@@ -401,7 +417,7 @@
        "answer_line": "Double 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -489,6 +505,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -507,7 +525,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -525,6 +543,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -544,7 +564,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -562,8 +582,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -572,16 +594,16 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -608,6 +630,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -627,7 +651,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -645,6 +669,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -663,7 +689,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -681,6 +707,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back in 10s. Complete the track.",
        "form_prompt": "Count back in 10s. Complete the track.",
        "form": "as on paper",
@@ -688,8 +716,7 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10",
-        "50; 30; 10"
+        "50, 30, 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",
@@ -700,7 +727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -788,6 +815,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -806,7 +835,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -824,6 +853,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -843,7 +874,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -861,8 +892,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -871,16 +904,16 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -907,6 +940,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -926,7 +961,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -944,6 +979,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -962,7 +999,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -980,6 +1017,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back in 10s. Complete the track.",
        "form_prompt": "Count back in 10s. Complete the track.",
        "form": "as on paper",
@@ -987,8 +1026,7 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10",
-        "50; 30; 10"
+        "50, 30, 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",
@@ -999,7 +1037,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",

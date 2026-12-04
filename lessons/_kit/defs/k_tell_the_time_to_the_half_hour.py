@@ -25,6 +25,28 @@ WARM4 = [
     calc("6 + 2 =", "8", "Addition", "last month"),
 ]
 
+# picture fixes (4 Dec, Tim: every clock at least 3.5 cm on paper): clocks are drawn at the large picture size
+from defs._k_picfix import bigpic as _bigpic  # noqa: E402
+_clk0 = clk
+
+
+def clk(*a, **k):
+    return _bigpic(_clk0(*a, **k))
+
+
+_blank0 = blank
+
+
+def blank(*a, **k):
+    return _bigpic(_blank0(*a, **k))
+
+
+_clocks0 = clocks
+
+
+def clocks(*a, **k):
+    return _bigpic(_clocks0(*a, **k))
+
 L = dict(
     id="K_Tell_the_time_to_the_half_hour", warm_h=30, check_h=48,
     tools=["clock", "numberline", "timer"],

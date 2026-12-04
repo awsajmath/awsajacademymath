@@ -194,6 +194,15 @@ def kbalance(left, right, tip="left", s=92, W=360):
     return nc(svg._svg(W, cy + 98, b))
 
 
+def bigpic(s):
+    """mark a picture as one the sheet draws large (the write-picture size, 1.25 x the picture size): used for clocks,
+    which must be at least 3.5 cm across on paper (Tim, 4 Dec)."""
+    i = s.find('<svg')
+    if i < 0 or 'data-write' in s[i:s.find('>', i)]:
+        return s
+    return s[:i] + '<svg data-write="1"' + s[i + 4:]
+
+
 def nc(s):
     """a picture with no write-in cells."""
     import re

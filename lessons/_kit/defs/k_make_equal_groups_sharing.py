@@ -7,6 +7,14 @@ No ÷ symbol and no number sentences yet. Pictures are our own: things to share 
 from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, wtrack, plates, share, share_h, rows_of, kids, cstack, arrow_pair,
                         mc, fin, N, guide, learn_guide, warm_guide, CNT, SHARE, EQG, wide3)
 from defs._k_w11 import tower
+import svg as _svgm
+from defs._k_picfix import dashbox
+
+
+def share_boxes(n, k, kind="ball", s=30, per=10, b=84):
+    """picture fixes (4 Dec): the things to share on top, k empty boxes below to draw them into."""
+    boxes = _svgm.side_by_side(*[dashbox(b, b) for _ in range(k)], gap=16)
+    return arrow_pair(rows_of(n, per, kind, s=s, gap=6), boxes).replace('<svg ', '<svg data-write="1" ', 1)
 
 EACH = lambda what="in each group": fr(f"{{B}} {what}")
 
@@ -65,7 +73,7 @@ L = dict(
              work=EACH(), a="3"),
         dict(stars=2, prompt="Share 8 counters into 4 groups. How many in each group? Circle it.", svg=plates([0, 0, 0, 0], s=26),
              work=mc(["2", "4", "8"]), a="a) 2"),
-        dict(stars=3, prompt="Share 20 balls into 5 boxes. How many in each box?", svg=rows_of(20, 10, "ball", s=30, gap=6),
+        dict(stars=3, prompt="Share 20 balls into 5 boxes. How many in each box?", svg=share_boxes(20, 5, "ball", s=34, per=5, b=70),
              work=fr("{B} in each box"), a="4"),
         dict(stars=3, prompt="Tiny shares 10 counters into 2 groups. Tiny says it is equal. Circle True or False.", svg=plates([6, 4], "counter", s=28),
              work=TF + fr("Equal is {B} in each group."), a="False. 6 and 4 are not equal. Equal is 5 in each group."),
