@@ -43,7 +43,7 @@
    "ask": "How many hundreds are in 538?",
    "look_for": {
     "right": "A: > · B: 432 · C: 5",
-    "mistake": "Writing 500 or 8."
+    "mistake": "Writes 8: reads the ones digit, not the hundreds."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "All have 3 or 4 hundreds; then compare the tens.",
+   "say": "Compare the hundreds first, then the tens.",
    "ask": "What is the order, smallest first?",
    "look_for": {
     "right": "341, 413, 431",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "95 has no hundreds, so it is the smallest.",
+   "say": "Check the hundreds digit of each number first.",
    "ask": "What is the order, smallest first?",
    "look_for": {
     "right": "95, 509, 590",
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "84 has no hundreds, so it is not the greatest.",
+   "say": "Compare the hundreds, not the biggest digit.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 84 has no hundreds. 435 is the greatest.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: looks at the biggest digit, not its place."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which list is in ascending order?",
    "look_for": {
     "right": "a) 123, 132, 213",
-    "mistake": "Circling b)."
+    "mistake": "Circles b): mixes up ascending and descending."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the order in problem 3?",
    "look_for": {
     "right": "1: 125, 152, 215 · 2: 607, 670, 760 · 3: 156, 165, 516, 561",
-    "mistake": "Missing a number."
+    "mistake": "Writes 165 before 156: compares the ones, not the tens."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "325, 335, 345: the tens go up by 1.",
+   "say": "Look at how the tens change from 325 to 345.",
    "ask": "What is the missing digit?",
    "look_for": {
     "right": "3 (335)",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5: copies the ones digit."
    }
   },
   {

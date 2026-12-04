@@ -52,12 +52,12 @@
    "ask": "What do we exchange when there are not enough tens?",
    "look_for": {
     "right": "Exchange 1 hundred for 10 tens.",
-    "mistake": "Does 3 − 2 instead of 2 − 3 in the tens."
+    "mistake": "Takes the smaller tens digit from the bigger one instead of exchanging."
    }
   },
   {
    "n": 7,
-   "say": "2 tens take 3 tens is not enough, so exchange a hundred.",
+   "say": "We cannot take 3 tens from 2 tens, so we exchange a hundred.",
    "ask": "What is 326 − 134?",
    "look_for": {
     "right": "Ones: 2 · Tens: 12 − 3 = 9 · Hundreds: 1 · 192",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Tiny exchanged a hundred, so the 6 must become 5.",
+   "say": "Check each column of Tiny's answer, starting with the ones.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 627 − 354 = 273",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Use counters: 4 tens take 6 tens needs an exchange.",
+   "say": "Make 444 with counters, then take away 262.",
    "ask": "What is 444 − 262?",
    "look_for": {
     "right": "14 − 6 = 8 · 3 − 2 = 1 · 182",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "834 − 157 needs an exchange in the ones and the tens.",
+   "say": "Check each column before you subtract.",
    "ask": "What is 834 − 157?",
    "look_for": {
     "right": "677 (2 exchanges)",
@@ -169,7 +169,7 @@
    "ask": "Which calculation needs both exchanges?",
    "look_for": {
     "right": "No: 672 − 301 · A 10: 452 − 124 · A 100: 835 − 261 · Both: 532 − 247",
-    "mistake": "Puts 532 − 247 in one group: misses an exchange."
+    "mistake": "Puts 532 − 247 in Exchange a 10: misses the exchange in the tens."
    }
   },
   {

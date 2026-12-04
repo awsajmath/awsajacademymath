@@ -16,7 +16,7 @@
    "ask": "What is 2/5 of 30?",
    "look_for": {
     "right": "1: 54 · 2: 26 · 3: 6,500 · 4: 12",
-    "mistake": "Writing 6, only 1 fifth."
+    "mistake": "Writes 6: finds only 1 fifth of 30."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 180 − 30 − 80?",
    "look_for": {
     "right": "70",
-    "mistake": "Writing 90°."
+    "mistake": "Writes 110: adds 30 + 80 and forgets to take it from 180."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Start with what you know: the base.",
+   "say": "Look at what the picture gives you.",
    "ask": "What do you draw first?",
    "look_for": {
     "right": "b) the 6 cm base",
-    "mistake": "Choosing the 50° angle."
+    "mistake": "Picks a): starts with an angle but has no line to measure from."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the 3rd angle?",
    "look_for": {
     "right": "70",
-    "mistake": "Writing 80°."
+    "mistake": "Writes 110: adds 50 + 60 and forgets to take it from 180."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 180 − 40 − 60?",
    "look_for": {
     "right": "1: A 5 by 5 square on the squares. · 2: 80 · 3: 50 (180 − 65 − 65)",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100: adds 40 + 60 and forgets to take it from 180."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which tool draws a 45° angle?",
    "look_for": {
     "right": "1: 65 · 2: b) a protractor",
-    "mistake": "Choosing a ruler."
+    "mistake": "Picks a) a ruler: a ruler draws lines but cannot measure angles."
    }
   },
   {
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Use a ruler for the line and a protractor for the angle.",
-   "ask": "Where does 0 go?",
+   "ask": "Where do you line up the 0 on the protractor?",
    "look_for": {
     "right": "A 7 cm line with a 70° angle at one end.",
     "mistake": "Reading the wrong scale and drawing 110°."
@@ -178,12 +178,12 @@
    "ask": "Which triangle can you draw?",
    "look_for": {
     "right": "b) 60° and 60°",
-    "mistake": "Choosing c) 120° and 70°."
+    "mistake": "Picks c): does not add 120 + 70 to see it is more than 180."
    }
   },
   {
    "n": 21,
-   "say": "Area 12 and perimeter 14.",
+   "say": "Find a rectangle with area 12 and perimeter 14.",
    "ask": "Which rectangle works?",
    "look_for": {
     "right": "A 4 by 3 rectangle: 4 × 3 = 12 squares, 4 + 3 + 4 + 3 = 14.",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "180 − 30 − 80 = 70.",
+   "say": "Find the 3rd angle, then compare it with Mo's 80°.",
    "ask": "Why is Mo's drawing wrong?",
    "look_for": {
     "right": "70; 70",

@@ -52,7 +52,7 @@
    "ask": "How do we write 1 tenth as a decimal?",
    "look_for": {
     "right": "0.1",
-    "mistake": "Writes 1.0 or 0.01."
+    "mistake": "Writes 1.0 or 0.01: puts the 1 in the wrong place."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "0.6 is 6 tenths.",
+   "say": "Shade the bar first, then write the fraction.",
    "ask": "How do you write 0.6 as a fraction?",
    "look_for": {
     "right": "Shade 6 parts. 6/10.",
@@ -124,7 +124,7 @@
    "ask": "What are 3/10 and 9/10 as decimals?",
    "look_for": {
     "right": "0.3. 0.9.",
-    "mistake": "Writes 0.03 and 0.09."
+    "mistake": "Writes 0.03 and 0.09: puts the digit in the hundredths."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which cards are equal to 0.7?",
    "look_for": {
     "right": "7/10 and 7 tenths.",
-    "mistake": "Circles 0.07 or 7/100."
+    "mistake": "Circles 0.07 or 7/100: sees a 7 and thinks they match."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "10 tenths make 1 whole.",
+   "say": "Count on in tenths from 0.8.",
    "ask": "What comes after 0.9?",
    "look_for": {
     "right": "No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth.",

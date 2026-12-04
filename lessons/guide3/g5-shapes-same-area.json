@@ -25,7 +25,7 @@
    "ask": "What is 3,462 to the nearest 1,000?",
    "look_for": {
     "right": "1: 56 · 2: 12 · 3: 60 · 4: 3,000",
-    "mistake": "Writing 4,000 for box 4."
+    "mistake": "Writes 4,000: rounds up when the hundreds digit is 4."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "This shape is not a rectangle, so count the squares.",
+   "say": "Look at the shape before you use length × width.",
    "ask": "How many squares are in each part?",
    "look_for": {
     "right": "False: the shape is not a rectangle; count: 2 + 2 + 8 = 12 cm²",
@@ -106,12 +106,12 @@
    "ask": "What times 2 makes 6?",
    "look_for": {
     "right": "1 by 6 or 2 by 3",
-    "mistake": "Drawing a 6 by 6 square."
+    "mistake": "Draws a 6 by 6 square: uses 6 for both sides."
    }
   },
   {
    "n": 13,
-   "say": "Each factor pair makes a rectangle.",
+   "say": "Write the factors in pairs, then check each pair.",
    "ask": "What are the factors of 8?",
    "look_for": {
     "right": "1, 2, 4, 8; True (1 × 8 and 2 × 4)",
@@ -151,12 +151,12 @@
    "ask": "What times 2 makes 6?",
    "look_for": {
     "right": "1 by 6 or 2 by 3",
-    "mistake": "Drawing a 6 by 6 square."
+    "mistake": "Draws a 6 by 6 square: uses 6 for both sides."
    }
   },
   {
    "n": 18,
-   "say": "Each factor pair makes a rectangle.",
+   "say": "Write the factors in pairs, then check each pair.",
    "ask": "What are the factors of 8?",
    "look_for": {
     "right": "1, 2, 4, 8; True (1 × 8 and 2 × 4)",
