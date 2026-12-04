@@ -137,7 +137,7 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
   .ll-ub h2{font-size:26px}
   .ll-ub .as-strip{grid-template-columns:1fr}
   .ll-ue .as-btns{margin-left:0}
-  .ll-lb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%}
+  .ll-lb{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
   .ll-lb .ll-b{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
 }
 </style>
@@ -848,9 +848,9 @@ function MaStrand({ s, by, draft }) {
               React.createElement("div", { style: { display: "flex", gap: 8, flexWrap: "wrap" } },
                 st.lessons.map(id => { const l = by[id];
                   return l ? React.createElement("span", { key: id, className: "ma-lr" }, st.lessons.length > 1 && React.createElement("b", { style: { flex: "1 1 100%", fontSize: 15 } }, maUS(l.title)),
-                      l.sheet && React.createElement("a", { href: l.path + "#sheet", target: "_blank", rel: "noreferrer", title: "The student sheet, in the lesson (Sheet view)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
-                      React.createElement("a", { href: l.path + "#slides", target: "_blank", rel: "noreferrer", "data-lesson": id, title: "The lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Slides"),
-                      React.createElement("a", { href: l.path + "#print", target: "_blank", rel: "noreferrer", title: "Print: tick the parts you want, then print or save as PDF", style: MA_B }, React.createElement(MaIc, { n: "print", s: 18 }), "Print"),
+                      // Teach and Parts (Tim, 4 Dec; home/home.js), in place of Sheet, Slides and Print; Group stays
+                      React.createElement("a", { href: l.path + "#slides", target: "_blank", rel: "noreferrer", "data-lesson": id, "data-open-lesson": l.path, title: "Teach: the lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Teach"),
+                      window.AwsajHome && React.createElement("button", { type: "button", "data-parts": l.path, "aria-haspopup": "dialog", onClick: () => AwsajHome.openParts({ path: l.path, sheet: l.sheet, extra: l.extra, title: maUS(l.title), kind: "intervention", grade: r.grade }), title: "Parts: warm-up, lesson, exit ticket, homework, practice", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Parts"),
                       React.createElement("a", { href: l.path + "group.html", target: "_blank", rel: "noreferrer", title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"))
                     : React.createElement("span", { key: id, style: { fontSize: 14, color: "var(--ink-2)" } }, maUS(id.replace(/_/g, " ")), " (not built yet)"); })))))));
       })));
@@ -1084,9 +1084,9 @@ function MaGradeLessons({ grade }) {
         "data-week": r.wk, "data-src": st.wk + ":" + st.si, "data-moved": r.moved ? st.wk : undefined },
       h("div", { className: "t" }, h("b", null, st.n), h("small", null, ...meta)),
       cl ? h("div", { className: "ll-lb" },
-        cl.sheet ? h("a", { className: "ll-b", href: cl.path + "#sheet", target: "_blank", rel: "noreferrer", "data-sheet-lesson": cl.path, title: "The student sheet, in the lesson (Sheet view)" }, h(MaIc, { n: "sheet", s: 18 }), "Sheet") : null,
-        h("a", { className: "ll-b pri", href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "The lesson slides, with pens, tools and teacher notes" }, h(MaIc, { n: "play", s: 18 }), "Slides"),
-        h("a", { className: "ll-b", href: cl.path + "#print", target: "_blank", rel: "noreferrer", "data-print-lesson": cl.path, title: "Print: tick the parts you want, then print or save as PDF" }, h(MaIc, { n: "print", s: 18 }), "Print"),
+        // Teach and Parts (Tim, 4 Dec; home/home.js), in place of Sheet, Slides and Print; Group stays
+        window.AwsajHome ? h(AwsajHome.TeachParts, { L: { path: cl.path, sheet: cl.sheet, extra: cl.extra, title: st.n, wk: r.wk, grade: grade.id, kind: "grade" } })
+          : h("a", { className: "ll-b pri", href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path }, h(MaIc, { n: "play", s: 18 }), "Slides"),
         h("a", { className: "ll-b", href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group" }, h(MaIc, { n: "group", s: 18 }), "Group"))
         : h("span", { className: "ll-none" }, "Not built yet")); };
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain

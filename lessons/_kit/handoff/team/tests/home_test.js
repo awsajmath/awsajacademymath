@@ -223,8 +223,66 @@ async function printPack(b) {
   await noErr(p, 'print pack'); await sideways(p, 'print pack'); await ctx.close();
 }
 
+// Teach and Parts (Tim, 4 Dec): on the Today card, the This week chips and every lesson row
+async function teachParts(b) {
+  const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
+  const real = h => { const u = h.split('#')[0]; const m = /^lessons\/paper\/\?src=([^&]+)/.exec(u); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, u, /\/$/.test(u) ? 'index.html' : '')); };
+  // Tuesday 15 December: Week 14, the Place Value unit post-assessment day
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00');
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] .hm-tp [data-parts]', { timeout: 20000 }); await p.waitForTimeout(800);
+  const T = await p.evaluate(() => { const c = document.querySelector('#maToday [data-today=grade]'), t = c.querySelector('.hm-tp [data-act=teach]').getBoundingClientRect(), q = c.querySelector('.hm-tp [data-parts]').getBoundingClientRect();
+    return { side: Math.abs(t.top - q.top) < 4 && q.left > t.right, h: q.height, chips: [...c.querySelectorAll('.hm-chipw')].map(w => !!w.querySelector('[data-act=teach]') && !!w.querySelector('[data-parts]')),
+      todayAs: [...c.querySelectorAll('[data-today-assess] [data-assess-row]')].map(e => e.innerText.replace(/\n/g, ' | ')) }; });
+  ok(T.side && T.h >= 60, 'Today card: Teach, then Parts beside it, both big');
+  ok(T.chips.length >= 3 && T.chips.every(Boolean), 'This week: every lesson chip has Teach and Parts');
+  ok(T.todayAs.length >= 1 && T.todayAs.some(x => /Unit post-assessment/.test(x) && /Print/.test(x) && /Key/.test(x)), "Today card shows the day's assessment with Print and Key " + JSON.stringify(T.todayAs));
+  // the pop-up: what each button opens
+  await p.evaluate(() => { window.__opened = []; window.open = (u) => { window.__opened.push(String(u || '')); return { close() { }, location: {}, document: { write() { } } }; }; });
+  await p.click('#maToday [data-today=grade] .hm-tp [data-parts]'); await p.waitForSelector('#maParts [data-part-row=practice]'); await p.waitForTimeout(1200);
+  const rows = await p.evaluate(() => [...document.querySelectorAll('#maParts [data-part-row]')].map(e => ({ k: e.dataset.partRow, acts: [...e.querySelectorAll('[data-part-act]')].map(x => x.dataset.partAct), coming: e.querySelectorAll('.hm-coming').length, text: e.innerText })));
+  ok(rows.slice(0, 5).map(r => r.k).join() === 'warmup,lesson,exit,homework,practice', 'Parts: Warm-up, Lesson, Exit ticket, Homework, Practice ' + rows.map(r => r.k));
+  ok(rows.some(r => /^assess/.test(r.k) && /Unit post-assessment/.test(r.text)), "Parts: the day's Assessment row");
+  ok(rows.filter(r => !/^assess/.test(r.k)).every(r => r.acts.join() === 'slides,pdf,print'), 'each part has Slides, PDF and Print (this lesson has every part)');
+  ok(rows.every(r => !/\btest\b|—|\brung\b/i.test(r.text)), 'Parts wording: no "test", em dashes or "rung"');
+  const click = async (row, act) => { await p.evaluate(() => { window.__opened = window.__opened || []; window.__opened.length = 0; }); await p.click(`#maParts [data-part-row=${row}] [data-part-act=${act}]`); await p.waitForTimeout(250); return p.evaluate(() => window.__opened.filter(Boolean)); };
+  const lesson = await p.evaluate(() => document.querySelector('#maToday [data-today=grade] .hm-tp [data-parts]').dataset.parts);
+  let o = await click('lesson', 'slides'); ok(o[0] === lesson + '#slides', 'Lesson Slides: the lesson slides ' + o[0]);
+  o = await click('warmup', 'slides'); ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+warmup-core\.json$/.test(o[0]) && real(o[0]), 'Warm-up Slides: the warm-up paper in the player ' + o[0]);
+  o = await click('homework', 'print'); ok(/homework-core\.json&print=sheet\.html$/.test(o[0]) && real(o[0]), 'Homework Print: the paper print view ' + o[0]);
+  o = await click('practice', 'pdf'); ok(/extra\.pdf$/.test(o[0]) && real(o[0]), 'Practice PDF: extra.pdf ' + o[0]);
+  o = await click('exit', 'slides'); const ex = o[0] || '';
+  ok(/#slide=\d+&slides$/.test(ex), 'Exit ticket Slides: a slide number ' + ex);
+  await p.evaluate(SPY); await p.click('#maParts [data-part-row=exit] [data-part-act=pdf]');
+  await p.waitForFunction(() => window.__packs.length === 1, null, { timeout: 30000 });
+  const r = await p.evaluate(() => window.__packs[0]);
+  ok(r.parts.join() === 'exit' && r.pages >= 1 && !r.err, 'Exit ticket PDF: one PDF of the exit ticket ' + JSON.stringify(r));
+  await p.keyboard.press('Escape'); await p.waitForTimeout(100);
+  ok(!(await p.$('#maParts')), 'Escape closes Parts');
+  await noErr(p, 'parts'); await ctx.close();
+  // the Exit ticket slide link lands on the exit ticket
+  ({ ctx, p } = await open(b)); await p.goto(BASE + ex); await p.waitForTimeout(2500);
+  ok(await p.evaluate(() => { const s = [...document.querySelectorAll('[data-sec]')].find(e => { const r = e.getBoundingClientRect(); return r.width > 300 && r.height > 200 && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none' && r.left >= -5 && r.left < innerWidth / 2; }); return s ? s.dataset.sec : ''; }) === 'Exit', 'the Exit ticket Slides link opens the exit ticket slide');
+  await ctx.close();
+  // a lesson with no papers and no Extra Practice: "coming"
+  ({ ctx, p } = await withClass(b, CLASS, '2026-12-15T08:00:00'));
+  await home(p); await p.waitForSelector('#maToday [data-parts]', { timeout: 20000 });
+  await p.evaluate(() => AwsajHome.openParts({ path: 'lessons/g3-convert-to-the-24-hour-clock/', sheet: 'lessons/g3-convert-to-the-24-hour-clock/sheet.pdf', title: 'Convert to the 24-hour clock' }));
+  await p.waitForSelector('#maParts [data-part-row=practice]'); await p.waitForTimeout(800);
+  const c2 = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('#maParts [data-part-row]')].map(e => [e.dataset.partRow, !!e.querySelector('[data-coming]')])));
+  ok(c2.homework && c2.practice && !c2.lesson && !c2.warmup && !c2.exit, 'missing parts show "coming" ' + JSON.stringify(c2));
+  await p.keyboard.press('Escape');
+  // lesson rows in a lesson list: Teach, Parts, Group
+  await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-parts]'); await p.waitForTimeout(500);
+  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
+  ok(L.length > 5 && L.every(x => x === 'Teach|Parts|Group'), 'lesson rows: Teach | Parts | Group (no Sheet, Slides or Print) ' + L[0]);
+  await p.click('#maLessonList [data-parts]'); await p.waitForSelector('#maParts [data-part-row]');
+  ok(await p.evaluate(() => document.querySelectorAll('#maParts [data-part-row]').length >= 5), 'a lesson row opens Parts');
+  await noErr(p, 'parts rows'); await sideways(p, 'parts rows'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
+  try { await teachParts(b); } catch (e) { ok(false, 'teach and parts crashed: ' + e.message); }
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
   try { await today(b); } catch (e) { ok(false, 'today crashed: ' + e.message); }
   try { await assessments(b); } catch (e) { ok(false, 'assessments crashed: ' + e.message); }

@@ -239,7 +239,7 @@
         if (r.wk !== w.wk) return;
         var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || c.grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
         var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); }); if (u.n) bits.push(u.n);
-        out.push({ title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : "", unit: r.id || "", block: b });
+        out.push({ wk: w.wk, kind: "grade", grade: c.grade, title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : "", unit: r.id || "", block: b });
       });
     });
     return out;
@@ -254,7 +254,7 @@
     var wks = weeks(), n = Math.max(1, wks.indexOf(w.wk) - Math.max(0, wks.indexOf(c.iv.start || w.wk)) + 1);
     var list = steps.slice((n - 1) * RUNG_PER_WEEK, n * RUNG_PER_WEEK).map(function (st) {
       var L = (st.lessons || []).map(function (id) { return ix[id]; }).filter(Boolean)[0] || {};
-      return { title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : "", st.ccss || ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
+      return { wk: w.wk, kind: "intervention", grade: c.iv.rung, title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : "", st.ccss || ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
     });
     return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: gradeOf(R.grade).name };
   }
@@ -286,16 +286,20 @@
           h("p", { className: "hm-sub2" }, L.sub.map(function (x, j) { return h(React.Fragment, { key: j }, j ? " · " : "", j === 0 && /^Unit: /.test(x) ? h("b", null, x) : x); })),
           h("div", { className: "hm-acts" },
             h("div", { className: "hm-teachcol" },
-              L.path ? h("a", { className: "hm-teach", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach" }, Ic("play", 26), "Teach")
-                : h("span", { className: "hm-none" }, "This lesson is not built yet"),
+              h("div", { className: "hm-tp" }, h(TeachParts, { L: L, big: true })),
               h("button", { type: "button", className: "hm-link-btn", "data-act": "choose", onClick: props.onChoose }, "Choose another lesson")),
-            props.extra ? props.extra(L, list) : null))
+            props.extra ? props.extra(L, list) : null),
+          props.year ? (function () { var d = posDay(i, list.length, w.days), A = props.year.filter(function (e) { return e.wk === w.wk && e.day === d && e.path === props.id; });
+            return A.length ? h("div", { className: "hm-todayas", "data-today-assess": props.id }, h("p", { className: "hm-k" }, "Assessment" + (A.length > 1 ? "s" : "") + " on this day"),
+              h("ul", null, A.map(function (e, k) { return h(AssessRow, { key: k, e: e }); }))) : null; })() : null)
           : h("p", { className: "hm-sub2", "data-today-none": 1 }, props.empty || "No lessons this week."),
         list.length ? h("div", { className: "hm-week", "data-this-week": props.id },
           h("p", { className: "hm-k" }, "This week"),
           h("div", { className: "hm-chips" }, list.map(function (x, j) {
-            return h("button", { key: j, type: "button", className: "hm-chip", "aria-pressed": j === i, "data-week-lesson": j, title: x.title, onClick: function () { pk[1](j === auto ? null : j); } },
-              h("b", null, "Lesson " + (j + 1)), " · " + x.title + (x.why ? " (" + x.why.toLowerCase() + ")" : ""), j === auto && w.inWeek ? h("span", { className: "hm-tag" }, "today") : null);
+            return h("div", { key: j, className: "hm-chipw" + (j === i ? " on" : "") },
+              h("button", { type: "button", className: "hm-chip", "aria-pressed": j === i, "data-week-lesson": j, title: x.title, onClick: function () { pk[1](j === auto ? null : j); } },
+                h("b", null, "Lesson " + (j + 1)), " · " + x.title + (x.why ? " (" + x.why.toLowerCase() + ")" : ""), j === auto && w.inWeek ? h("span", { className: "hm-tag" }, "today") : null),
+              h("span", { className: "hm-chipacts" }, h(TeachParts, { L: x })));
           }))) : null,
         props.after || null));
   }
@@ -330,7 +334,7 @@
         busy === "week" ? "Making the week's PDF…" : "Print this week's pack (" + week.length + " lessons)") : null);
   }
   function Today(props) {
-    var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex();
+    var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex(), year = useYear(c);
     var g = gradeOf(c.grade), hr = new Date().getHours();
     var gl = as ? gradeWeek(c, w, as) : null, iv = c.iv.strand && pw && ix ? rungWeek(c, w, pw, ix) : null;
     var choose = function (gid) { if (typeof maOpenGrade === "function" && props.onGo) maOpenGrade(props.onGo, gid); };
@@ -342,10 +346,10 @@
         h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
       gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
-        : h(TodayCard, { id: "grade", w: w, list: gl, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
+        : h(TodayCard, { id: "grade", w: w, year: year, list: gl, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
           onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: function (L, list) { return h(PrintPack, { id: "grade", L: L, list: list }); }, after: props.after && props.after.grade }),
       c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
-        : h(TodayCard, { id: "intervention", w: w, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
+        : h(TodayCard, { id: "intervention", w: w, year: year, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
           pills: [(iv.rung || "") + " Intervention", c.iv.pace + " pacing", "Intervention week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
           empty: iv.of && iv.n > iv.of ? "This level's lessons are done. Give the post-assessment, then choose the next Grade Intervention level in My class." : "No lessons at this level yet.",
           extra: function (L, list) { return h(PrintPack, { id: "intervention", L: L, list: list }); }, after: props.after && props.after.intervention })) : null,
@@ -478,5 +482,108 @@
     function close() { calRoot.render(null); document.documentElement.classList.remove("hm-cal-open"); try { if (back && back.focus) back.focus(); } catch (e) { } }
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  // ---------- Teach and Parts (Tim, 4 Dec, SPED_ELL_DECISIONS "Teach and Parts buttons"): on every lesson, Teach opens the
+  // slides at once; Parts opens a pop-up: Warm-up, Lesson, Exit ticket, Homework, Practice and the day's Assessment, each
+  // with Slides, PDF and Print. Paper parts come from lessons/papers/<slug>/parts.json (papers-in-player); a part that is
+  // not there yet shows "coming".
+  var PJ = {}, SEC = {};
+  function slugOf(path) { return String(path || "").replace(/\/$/, "").split("/").pop(); }
+  function partsJson(path) { var k = slugOf(path); if (!(k in PJ)) PJ[k] = fetch("lessons/papers/" + k + "/parts.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); return PJ[k]; }
+  // the slide number where each section starts (data-sec on the lesson's slides): {"Warm-up": 2, "Exit": 25, ...}
+  function sections(path) {
+    if (!(path in SEC)) SEC[path] = fetch(path + "index.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
+      var out = {}, re = /data-sec="([^"]+)"/g, m, i = 0; while ((m = re.exec(t))) { i++; if (!(m[1] in out)) out[m[1]] = i; } return out; }).catch(function () { return {}; });
+    return SEC[path];
+  }
+  function paperLink(src, print) { return "lessons/paper/?src=" + encodeURIComponent(src) + (print ? "&print=sheet.html" : ""); }
+  function openUrl(u) { var w = window.open(u, "_blank"); if (!w) location.href = u; }
+  function printPdf(u) {        // print a PDF without leaving the page (a hidden frame), or open it when the browser will not
+    var f = document.createElement("iframe"); f.style.cssText = "position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0"; f.src = u;
+    f.onload = function () { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { openUrl(u); } setTimeout(function () { f.remove(); }, 60000); };
+    document.body.appendChild(f);
+  }
+  function packPart(L, part, print, support) {
+    var P = window.AwsajPack; if (!P) return Promise.resolve();
+    var tab = print ? null : window.open("", "_blank");
+    return P.build([{ path: L.path, sheet: L.sheet, extra: L.extra, title: L.title }], [part], { open: false, support: !!support }).then(function (r) {
+      if (!r.url) { if (tab) tab.close(); return r; }
+      if (print) printPdf(r.url); else if (tab) tab.location.href = r.url; else openUrl(r.url);
+      return r;
+    });
+  }
+  // the school day a lesson falls on in its week, for the class (to find that day's assessments)
+  function lessonDay(c, L, as, pw, ix) {
+    if (!c || !L.wk) return -1; var w = { wk: L.wk }, list = [];
+    if (L.kind !== "intervention" && (!L.grade || L.grade === c.grade)) list = gradeWeek(c, w, as);
+    if (!list.some(function (x) { return x.path === L.path; }) && c.iv.strand && pw && ix) list = rungWeek(c, w, pw, ix).list;
+    var i = list.findIndex(function (x) { return x.path === L.path; });
+    return i < 0 ? -1 : posDay(i, list.length, weekInfo(L.wk).days);
+  }
+  function PartsDialog(props) {
+    var L = props.L, c = useClass(), as = useIU(), pw = usePathways(), ix = useLessonIndex(), year = useYear(c);
+    var st = React.useState(null), pj = st[0], setPj = st[1], sc = React.useState(null), secs = sc[0], setSecs = sc[1], bz = React.useState(""), busy = bz[0], setBusy = bz[1];
+    var ref = React.useRef(null);
+    React.useEffect(function () {
+      partsJson(L.path).then(function (x) { setPj(x || {}); }); sections(L.path).then(setSecs);
+      var k = function (e) { if (e.key === "Escape") props.onClose(); }; document.addEventListener("keydown", k);
+      if (ref.current) { var b = ref.current.querySelector("[data-close]"); if (b) b.focus(); }
+      return function () { document.removeEventListener("keydown", k); };
+    }, []);
+    var support = !!(c && (c.groups || []).indexOf("tier23") >= 0);
+    var paper = function (key) { var pt = ((pj && pj.parts) || []).find(function (x) { return x.key === key; }); return pt && pt.levels ? pt.levels.core || "" : ""; };
+    var slide = function (sec) { return secs && secs[sec] ? L.path + "#slide=" + secs[sec] + "&slides" : ""; };
+    var act = function (id, label, fn) { return { id: id, label: label, fn: fn }; };
+    var go = function (id, f) { if (busy) return; setBusy(id); Promise.resolve(f()).then(function () { setBusy(""); }, function () { setBusy(""); }); };
+    var link = function (u) { return u ? function () { openUrl(u); } : null; };
+    var rows = [];
+    var wu = paper("warmup"), hw = paper("homework");
+    rows.push({ k: "warmup", name: "Warm-up", sub: wu ? "The warm-up paper" : "The lesson's warm-up page",
+      a: [act("slides", "Slides", wu ? link(paperLink(wu)) : link(slide("Warm-up") || L.path + "#slides")), act("pdf", "PDF", function () { return packPart(L, "warmup", false, support); }),
+        act("print", "Print", wu ? link(paperLink(wu, true)) : function () { return packPart(L, "warmup", true, support); })] });
+    rows.push({ k: "lesson", name: "Lesson", sub: "I Do, We Do, You Do", a: [act("slides", "Slides", link(L.path + "#slides")), act("pdf", "PDF", function () { return packPart(L, "sheet", false); }), act("print", "Print", function () { return packPart(L, "sheet", true); })] });
+    rows.push({ k: "exit", name: "Exit ticket", sub: "The last check, one per student", a: [act("slides", "Slides", link(slide("Exit"))), act("pdf", "PDF", function () { return packPart(L, "exit", false); }), act("print", "Print", function () { return packPart(L, "exit", true); })] });
+    rows.push({ k: "homework", name: "Homework", sub: hw ? "Core" + (support ? " and Support" : "") + ", to take home" : "To take home",
+      a: hw ? [act("slides", "Slides", link(paperLink(hw))), act("pdf", "PDF", function () { return packPart(L, "homework", false, support); }), act("print", "Print", link(paperLink(hw, true)))] : null });
+    var ex = L.extra || (L.path ? L.path + "extra.pdf" : "");
+    rows.push({ k: "practice", name: "Practice", sub: "Extra Practice: more problems for early finishers or another day",
+      a: L.extra ? [act("slides", "Slides", link(L.path + "#extra")), act("pdf", "PDF", link(ex)), act("print", "Print", function () { printPdf(ex); })] : null });
+    var day = year ? lessonDay(c, L, as, pw, ix) : -1;
+    (year && day >= 0 ? year.filter(function (e) { return e.wk === L.wk && e.day === day; }) : []).forEach(function (e, i) {
+      var pr = (e.links.find(function (l) { return l.label === "Print"; }) || {}).href || "", sl = (e.links.find(function (l) { return l.label === "Slides"; }) || {}).href || "";
+      var isQuiz = /^lessons\/paper\//.test(pr), A = window.AwsajAssess;
+      if (!sl && pr && A && A.slidesHref) sl = A.slidesHref(pr);
+      rows.push({ k: "assess" + i, name: "Assessment", sub: e.type + ": " + e.name,
+        a: pr ? [act("slides", "Slides", link(sl)), act("pdf", "PDF", isQuiz ? null : link(pr)), act("print", "Print", isQuiz ? link(pr) : /\.pdf$/i.test(pr) ? function () { printPdf(pr); } : link(pr))] : null });
+    });
+    return h("div", { id: "maParts", ref: ref, role: "dialog", "aria-modal": "true", "aria-label": "Parts: " + L.title, className: "hm-parts" },
+      h("div", { className: "hm-ph" }, Ic("sheet", 22), h("span", { className: "hm-pt" }, h("b", null, "Parts"), h("small", null, L.title)),
+        h("button", { type: "button", onClick: props.onClose, "aria-label": "Close", "data-close": 1, className: "hm-x" }, Ic("x"))),
+      h("ul", { className: "hm-plist" }, rows.map(function (r) {
+        return h("li", { key: r.k, "data-part-row": r.k },
+          h("span", { className: "hm-pn" }, h("b", null, r.name), h("small", null, r.sub)),
+          r.a ? r.a.map(function (x) {
+            var id = r.k + ":" + x.id;
+            return x.fn ? h("button", { key: x.id, type: "button", className: "hm-pb2" + (x.id === "slides" ? " pri" : ""), "data-part-act": x.id, disabled: !!busy, onClick: function () { go(id, x.fn); } }, busy === id ? "…" : x.label)
+              : h("span", { key: x.id, className: "hm-coming" }, "coming");
+          }) : h("span", { className: "hm-coming wide", "data-coming": 1 }, "coming"));
+      })),
+      pj == null ? h("p", { className: "hm-sub2", style: { padding: "0 20px" } }, "Checking the papers…") : null);
+  }
+  var partsHost = null, partsRoot = null;
+  function openParts(L) {
+    if (!partsHost) { partsHost = document.createElement("div"); partsHost.id = "maPartsHost"; document.body.appendChild(partsHost); partsRoot = ReactDOM.createRoot(partsHost); }
+    var back = document.activeElement;
+    var close = function () { partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
+    partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
+  }
+  // Teach + Parts for one lesson; big on the Today card, normal in lists (class ll-b, the lesson rows' buttons)
+  function TeachParts(props) {
+    var L = props.L, big = props.big;
+    if (!L.path) return h("span", { className: big ? "hm-none" : "ll-none" }, "Not built yet");
+    return h(React.Fragment, null,
+      h("a", { className: big ? "hm-teach" : "ll-b pri", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach", title: "Teach: the lesson slides, with pens, tools and teacher notes" }, Ic("play", big ? 26 : 18), "Teach"),
+      h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"));
+  }
+
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

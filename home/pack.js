@@ -21,7 +21,7 @@
   const KEY = 'awsajPack:parts';
 
   const PARTS = [
-    { id: 'warmup', label: 'Warm-up', sub: 'The warm-up and quick check page' },
+    { id: 'warmup', label: 'Warm-up', sub: 'The warm-up paper (or the sheet\'s warm-up page)' },
     { id: 'sheet', label: 'Sheet', sub: 'I Do, We Do, You Do' },
     { id: 'exit', label: 'Exit ticket', sub: 'The last check' },
     { id: 'homework', label: 'Homework', sub: 'Practice to take home (Core; Support too for a Tier 2-3 class)' },
@@ -181,7 +181,7 @@
           need('warmup') || need('sheet') || need('exit') ? getSheetMap(dir) : null,
           need('warmup') ? getBytes(dir + 'warmup.pdf') : null,
           need('homework') ? getBytes(dir + 'homework.pdf') : null,
-          need('homework') ? getPartsJson(dir) : null,
+          need('homework') || need('warmup') ? getPartsJson(dir) : null,
           need('extra') ? getBytes(L.extra ? abs(L.extra) : dir + 'extra.pdf') : null]);
         const sheet = sheetB ? await PDFDocument.load(sheetB) : null;
         const n = sheet ? sheet.getPageCount() : 0;
@@ -189,7 +189,15 @@
 
         // Warm-up
         if (need('warmup')) {
-          if (warmB) { const d = await PDFDocument.load(warmB); await addPages(d, d.getPageIndices()); }
+          const wsrc = ['core'].concat(opts.support ? ['support'] : []).map(lv => paperSrc(pj, 'warmup', lv)).filter(Boolean);
+          let wdone = false;
+          if (warmB) { const d = await PDFDocument.load(warmB); await addPages(d, d.getPageIndices()); wdone = true; }
+          else for (const src of wsrc) {          // the warm-up paper (papers-in-player), as Parts shows it
+            const pgs = await paperPages(src).catch(() => null); if (!pgs) continue;
+            for (const x of pgs) { const im = await out.embedPng(x.png), W = x.w * 0.75, H = x.h * 0.75; out.addPage([W, H]).drawImage(im, { x: 0, y: 0, width: W, height: H }); }
+            wdone = true;
+          }
+          if (wdone) { }
           else if (lay && lay.warm.length) await addPages(sheet, lay.warm);
           else miss(L, 'warmup', sheet ? 'the sheet has no separate warm-up page' : 'no sheet PDF');
         }

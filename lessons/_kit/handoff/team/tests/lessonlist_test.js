@@ -53,7 +53,7 @@ async function setPace(p, pace) { await pick(p, '#maLessonList [data-pace-change
 const read = p => p.evaluate(() => {
   const L = document.querySelector('#maLessonList');
   const rows = [...L.querySelectorAll('[data-lesson-row]')].map(r => ({ u: r.dataset.lessonUnit || '', src: r.dataset.src, wk: r.dataset.week, other: r.dataset.other || '',
-    title: r.querySelector('.t b').textContent, hrefs: [...r.querySelectorAll('a.ll-b')].map(a => a.getAttribute('href')) }));
+    title: r.querySelector('.t b').textContent, hrefs: [...r.querySelectorAll('a.ll-b')].map(a => a.getAttribute('href')), parts: !!r.querySelector('button[data-parts]') }));
   const seq = [...L.querySelectorAll('[data-lesson-row], [data-unit-card], [data-unit-stop]')].map(e => e.dataset.unitCard ? 'card:' + e.dataset.unitCard : e.dataset.unitStop ? 'stop:' + e.dataset.unitStop : 'row:' + (e.dataset.lessonUnit || ''));
   const bars = [...L.querySelectorAll('[data-glance-unit]')].map(e => { const r = e.getBoundingClientRect(); return { u: e.dataset.glanceUnit, from: +e.dataset.from, to: +e.dataset.to, l: r.left, r: r.right, t: Math.round(r.top) }; });
   const counts = Object.fromEntries([...L.querySelectorAll('[data-pace-count]')].map(e => [e.dataset.paceCount, parseInt(e.textContent.replace(/\D+/g, ''), 10)]));
@@ -121,7 +121,7 @@ async function desktop(b) {
         // links
         const badL = R.rows.flatMap(r => r.hrefs).filter(h => !fileOk(h));
         ok(!badL.length, `${L}: every lesson button links to a real file (${badL.slice(0, 3).join(', ')})`);
-        ok(R.rows.every(r => r.hrefs.length === 0 || (r.hrefs.length >= 3 && r.hrefs.some(h => /#slides$/.test(h)) && r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /group\.html$/.test(h)))), `${L}: lesson rows keep Slides / Print / Group`);
+        ok(R.rows.every(r => r.hrefs.length === 0 || (r.hrefs.length === 2 && r.parts && /#slides$/.test(r.hrefs[0]) && /group\.html$/.test(r.hrefs[1]))), `${L}: lesson rows have Teach / Parts / Group (Tim, 4 Dec)`);
         // wording
         ok(!/Review and support lessons|lesson to build/i.test(R.text), `${L}: no "Review and support lessons" / "lesson to build"`);
         ok(!/\btests?\b/i.test(R.text), `${L}: says "assessment", never "test" (${(R.text.match(/.{20}\btests?\b.{20}/i) || [''])[0]})`);

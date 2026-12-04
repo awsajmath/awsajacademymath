@@ -15,8 +15,8 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 
 ## Tests (all 4 steps, main merged in)
 - menus_test 110 passed, 0 failed.
-- lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, since the tabs are gone).
-- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 85 passed, 0 failed.
+- lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, and checks rows have Teach / Parts / Group).
+- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 106 passed, 0 failed.
 
 ## Screenshots (1366 x 768)
 - `handoff/simplify-home/1-home-no-setup.png`
@@ -42,6 +42,13 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 - Mockup 10 is now on main: the panel follows its idea (set once, "pacing: Standard · change" chip on the lesson list).
 
 - Homework in the pack (coordinator, 4 Dec): from the homework papers on main (`lessons/papers/<slug>/parts.json`, `homework-core.json`, `homework-support.json`; 147 lessons). The paper player's print view loads in a hidden frame and each page is drawn into the same PDF (fonts inlined), so the pack stays one PDF. Core always; Support too when My class has Tier 2-3. Homework is ticked by default; a lesson with no homework paper is listed in the note. Picture: `handoff/simplify-home/4-homework-in-pack.png`. Found in the paper itself (not the pack): G3 Round to the nearest 10 homework Core Q13 "What time is it?" draws the half-shaded bars over the choices, and Q11 "What number is the arrow on?" has no number line (for papers-in-player).
+
+- Teach and Parts (Tim, 4 Dec, SPED_ELL_DECISIONS "Teach and Parts buttons"): on the Today card (big, side by side), on every This week chip, on every lesson row of the grade lesson lists and on the Intervention ladder rows: Teach (the slides at once) and Parts. Sheet, Slides and Print on the rows are gone; Group stays. Parts is a pop-up: Warm-up, Lesson, Exit ticket, Homework, Practice, and Assessment when the class has one that day; each with Slides, PDF and Print.
+  - Warm-up: the warm-up paper from `lessons/papers/<slug>/parts.json` (player, its print view; PDF drawn by the pack), else the lesson's warm-up slide and sheet page. The print pack's Warm-up now also uses the warm-up paper when there is one.
+  - Lesson: the slides; PDF and Print are the sheet's I Do, We Do, You Do pages. Exit ticket: the slide where the Exit section starts (`#slide=N&slides`, checked to land on it); PDF and Print cut from the sheet.
+  - Homework: the homework paper (Core; PDF adds Support for a Tier 2-3 class). Practice: Extra Practice (`#extra`, `extra.pdf`, printed in place). A part that is not there shows "coming".
+  - The Today card also shows the day's assessments with Print and Key or Slides.
+  - Screenshots: `5-today-teach-parts.png`, `5-parts-today.png` (pop-up on the Today card), `5-today-day-assessment.png`, `5-lesson-rows-teach-parts.png`, `5-parts-lesson-row.png` (pop-up on a lesson row).
 
 ## Left
 - Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.
