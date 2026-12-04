@@ -20,10 +20,11 @@
   {"n": 18, "say": "Let's count the counters in the frames.", "ask": "What is the number?", "look_for": {"right": "20", "mistake": "Writes 2: counts the frames, not the counters."}},
   {"n": 19, "say": "Let's count the beads.", "ask": "What is the number?", "look_for": {"right": "20", "mistake": "Writes 19: misses a bead."}},
   {"n": 20, "say": "Let's draw 10 more to make 20.", "ask": "Where do the 10 counters go?", "look_for": {"right": "10 counters in the second frame", "mistake": "Draws only 1 counter: thinks 1 more makes 20."}},
-  {"n": 21, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. It shows 2.", "mistake": "Circles True: sees 2 frames and thinks 2 tens."}},
-  {"n": 22, "say": "Let's find 10 and what number make 20.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Writes 20: copies the total."}},
-  {"n": 23, "say": "Let's find all the pictures of 20.", "ask": "Which pictures show 20?", "look_for": {"right": "A and B", "mistake": "Circles only A: misses that the 2 rods show 20 too."}},
-  {"n": 24, "say": "Let's find the frames that show 20.", "ask": "Which ten frames show 20?", "look_for": {"right": "B", "mistake": "Circles A: does not see the 1 empty space."}},
-  {"n": 25, "say": "Let's choose how to write 20.", "ask": "Which is the number for 2 tens?", "look_for": {"right": "c) 20", "mistake": "Circles b) 02: puts the tens last."}},
-  {"n": 26, "say": "Let's compare Amir and Noor.", "ask": "Who has 20?", "look_for": {"right": "c) both", "mistake": "Circles a) Amir: thinks more pieces means more."}}
+  {"n": 21, "say": "Let's find all the pictures of 20.", "ask": "Which pictures show 20?", "look_for": {"right": "A and B", "mistake": "Circles only A: misses that the 2 rods show 20 too."}},
+  {"n": 22, "say": "Let's find the frames that show 20.", "ask": "Which ten frames show 20?", "look_for": {"right": "B", "mistake": "Circles A: does not see the 1 empty space."}},
+  {"n": 23, "say": "Let's choose how to write 20.", "ask": "Which is the number for 2 tens?", "look_for": {"right": "c) 20", "mistake": "Circles b) 02: puts the tens last."}},
+  {"n": 24, "say": "Let's count the counters in the frames.", "ask": "What is the number?", "look_for": {"right": "20", "mistake": "Writes 2: counts the frames, not the counters."}},
+  {"n": 25, "say": "Let's compare Amir and Noor.", "ask": "Who has 20?", "look_for": {"right": "c) both", "mistake": "Circles a) Amir: thinks more pieces means more."}},
+  {"n": 26, "say": "Let's find 10 and what number make 20.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Writes 20: copies the total."}},
+  {"n": 27, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. It shows 2.", "mistake": "Circles True: sees 2 frames and thinks 2 tens."}}
  ]}

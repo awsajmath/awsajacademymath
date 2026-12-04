@@ -25,7 +25,7 @@
    "ask": "How many meters is 2 km 80 m?",
    "look_for": {
     "right": "1: 63 · 2: 3 and 6 · 3: 1,725 · 4: 2,080",
-    "mistake": "Writing 280 m."
+    "mistake": "Writes 280: thinks 2 km is 200 m."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 8 − 2 × 3?",
    "look_for": {
     "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
-    "mistake": "Writing 18 for both."
+    "mistake": "Writes 18 for both: does 8 − 2 first even with no brackets."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Multiply before you add.",
+   "say": "Use the pyramid to check Tiny's order.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-    "mistake": "Agreeing with 32."
+    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Multiply before you subtract.",
+   "say": "Use the pyramid to check the order.",
    "ask": "Is 18 − 2 × 6 equal to 96?",
    "look_for": {
     "right": "False. × first: 2 × 6 = 12, 18 − 12 = 6.",
@@ -183,16 +183,16 @@
   },
   {
    "n": 21,
-   "say": "4 groups of 1 + 2.",
+   "say": "Look at what is in each row of counters.",
    "ask": "Which calculation matches the counters?",
    "look_for": {
     "right": "b) 4 × (1 + 2) = 12",
-    "mistake": "Choosing 4 × 1 + 2."
+    "mistake": "Picks a): does 4 × 1 first and gets 6, not 12."
    }
   },
   {
    "n": 22,
-   "say": "Add, then take away 7 × 5.",
+   "say": "Find the money Dora has, then the cost of the books.",
    "ask": "How much money is left?",
    "look_for": {
     "right": "100 + 25 − 7 × 5 = 125 − 35 = QR 90",

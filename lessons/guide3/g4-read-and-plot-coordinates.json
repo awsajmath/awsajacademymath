@@ -34,7 +34,7 @@
    "ask": "What is the y-coordinate of (5, 7)?",
    "look_for": {
     "right": "5: (0, 0) · 6: 7 · 7: (6, 8)",
-    "mistake": "Writes 5 in box B: reads x, not y."
+    "mistake": "Writes 5 in box 6: reads x, not y."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the y-coordinate of (5, 7)?",
    "look_for": {
     "right": "5: (0, 0) · 6: 7 · 7: (6, 8)",
-    "mistake": "Writes 5 in box B: reads x, not y."
+    "mistake": "Writes 5 in box 6: reads x, not y."
    }
   },
   {

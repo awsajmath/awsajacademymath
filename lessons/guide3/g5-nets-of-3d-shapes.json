@@ -52,7 +52,7 @@
    "ask": "How many faces does a cube net have?",
    "look_for": {
     "right": "6 squares.",
-    "mistake": "Drawing 6 squares that overlap when folded."
+    "mistake": "Says 4: counts only the row of squares across the middle."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What shape does this net make?",
    "look_for": {
     "right": "triangular prism (3 rectangles and 2 triangles)",
-    "mistake": "Choosing square-based pyramid."
+    "mistake": "Circles square-based pyramid: sees the triangles and does not count the rectangles."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "There is 1 square and there are 4 triangles.",
+   "say": "Count the squares and the triangles in the net.",
    "ask": "What shape does this net make?",
    "look_for": {
     "right": "b) square-based pyramid",
-    "mistake": "Choosing triangular prism."
+    "mistake": "Circles triangular prism: sees triangles and does not look at the square."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "All 4 faces are triangles.",
+   "say": "Count the faces and name their shapes.",
    "ask": "What shape does this net make?",
    "look_for": {
     "right": "a) triangular-based pyramid",
-    "mistake": "Choosing triangular prism."
+    "mistake": "Circles triangular prism: sees triangles but there are no rectangles."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Which shape is it?",
    "look_for": {
     "right": "B (square-based pyramid)",
-    "mistake": "Choosing the triangular prism."
+    "mistake": "Circles C: sees triangles but C has rectangles, not 1 square."
    }
   },
   {

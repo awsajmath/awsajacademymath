@@ -34,7 +34,7 @@
    "ask": "What is 93 ÷ 3?",
    "look_for": {
     "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
-    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+    "mistake": "Writes 21 in box 5: subtracts instead of dividing."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 93 ÷ 3?",
    "look_for": {
     "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
-    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+    "mistake": "Writes 21 in box 5: subtracts instead of dividing."
    }
   },
   {

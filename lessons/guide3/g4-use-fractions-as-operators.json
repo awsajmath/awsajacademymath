@@ -34,7 +34,7 @@
    "ask": "What is 12 ÷ 3?",
    "look_for": {
     "right": "5: 4 · 6: 2 · 7: 6/5",
-    "mistake": "Writes 9 in box A: takes away instead of sharing."
+    "mistake": "Writes 9 in box 5: takes away instead of sharing."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 12 ÷ 3?",
    "look_for": {
     "right": "5: 4 · 6: 2 · 7: 6/5",
-    "mistake": "Writes 9 in box A: takes away instead of sharing."
+    "mistake": "Writes 9 in box 5: takes away instead of sharing."
    }
   },
   {

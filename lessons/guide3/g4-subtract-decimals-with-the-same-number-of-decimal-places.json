@@ -34,7 +34,7 @@
    "ask": "How many tenths make 1 one?",
    "look_for": {
     "right": "5: 10 · 6: 10 · 7: 3.3",
-    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+    "mistake": "Writes 1 in box 5: mixes up ones and tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many tenths make 1 one?",
    "look_for": {
     "right": "5: 10 · 6: 10 · 7: 3.3",
-    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+    "mistake": "Writes 1 in box 5: mixes up ones and tenths."
    }
   },
   {

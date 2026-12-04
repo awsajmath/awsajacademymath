@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.OA.2",
  "name": "Addition and Subtraction within 20",
  "grade": "K",
@@ -124,7 +124,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-20/standard-pre.pdf",
      "key": "k-addition-and-subtraction-within-20/standard-pre-key.pdf",
      "pages": 3,
@@ -136,6 +136,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -175,6 +177,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -187,12 +191,12 @@
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 5 3 + 5 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -200,7 +204,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W15",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -214,6 +218,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "I double a number. I get 8. Find the number.",
        "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
        "form": "as on paper",
@@ -251,8 +257,10 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
-       "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
+       "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
+       "form_prompt": "Draw the jumps from 8 back to 4. Count them. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -263,8 +271,8 @@
        "paper_answer": "4",
        "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "8 − ___ = 4",
        "scoring": "auto",
@@ -287,6 +295,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have?",
        "form_prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",
@@ -327,6 +337,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Use the number line. Find the missing number.",
        "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 7",
        "form": "as on paper",
@@ -364,7 +376,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-20/standard-post.pdf",
      "key": "k-addition-and-subtraction-within-20/standard-post-key.pdf",
      "pages": 3,
@@ -376,6 +388,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -415,6 +429,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -427,12 +443,12 @@
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 4 3 + 4 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -440,7 +456,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W15",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -455,6 +471,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Complete the sentence.",
        "form_prompt": "Complete the sentence. Double 1 is ___ .",
        "form": "as on paper",
@@ -492,6 +510,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "Start at 8. Count back 5. Where do you end?",
        "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
        "form": "as on paper",
@@ -528,6 +548,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have?",
        "form_prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",
@@ -568,6 +590,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Use the number line. Find the missing number.",
        "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 8",
        "form": "as on paper",
@@ -696,7 +720,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-20/priority-pre.pdf",
      "key": "k-addition-and-subtraction-within-20/priority-pre-key.pdf",
      "pages": 3,
@@ -708,6 +732,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -747,6 +773,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -759,12 +787,12 @@
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 5 3 + 5 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -772,7 +800,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W17",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -786,6 +814,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "I double a number. I get 8. Find the number.",
        "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
        "form": "as on paper",
@@ -823,8 +853,10 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
-       "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
+       "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
+       "form_prompt": "Draw the jumps from 8 back to 4. Count them. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -835,8 +867,8 @@
        "paper_answer": "4",
        "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "8 − ___ = 4",
        "scoring": "auto",
@@ -859,6 +891,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have?",
        "form_prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",
@@ -896,7 +930,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-20/priority-post.pdf",
      "key": "k-addition-and-subtraction-within-20/priority-post-key.pdf",
      "pages": 3,
@@ -908,6 +942,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -947,6 +983,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -959,12 +997,12 @@
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 4 3 + 4 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -972,7 +1010,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W17",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -987,6 +1025,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Complete the sentence.",
        "form_prompt": "Complete the sentence. Double 1 is ___ .",
        "form": "as on paper",
@@ -1024,6 +1064,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "Start at 8. Count back 5. Where do you end?",
        "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
        "form": "as on paper",
@@ -1060,6 +1102,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have?",
        "form_prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",
@@ -1188,7 +1232,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-20/essential-pre.pdf",
      "key": "k-addition-and-subtraction-within-20/essential-pre-key.pdf",
      "pages": 3,
@@ -1200,6 +1244,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -1239,6 +1285,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1251,12 +1299,12 @@
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 5 3 + 5 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -1264,7 +1312,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W17",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -1278,6 +1326,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "I double a number. I get 8. Find the number.",
        "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
        "form": "as on paper",
@@ -1315,8 +1365,10 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
-       "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
+       "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
+       "form_prompt": "Draw the jumps from 8 back to 4. Count them. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1327,8 +1379,8 @@
        "paper_answer": "4",
        "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "8 − ___ = 4",
        "scoring": "auto",
@@ -1351,6 +1403,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have?",
        "form_prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",
@@ -1388,7 +1442,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-20/essential-post.pdf",
      "key": "k-addition-and-subtraction-within-20/essential-post-key.pdf",
      "pages": 3,
@@ -1400,6 +1454,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
        "prompt": "Write the answer.",
        "form_prompt": "Write the answer.",
        "form": "as on paper",
@@ -1439,6 +1495,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
        "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1451,12 +1509,12 @@
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
-       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "3 4 3 + 4 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/paper/K_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -1464,7 +1522,7 @@
         "url": "/lessons/k-add-by-counting-on-within-20/",
         "week": "W17",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "first_then"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -1479,6 +1537,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Complete the sentence.",
        "form_prompt": "Complete the sentence. Double 1 is ___ .",
        "form": "as on paper",
@@ -1516,6 +1576,8 @@
         "K.OA.A.2",
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
        "prompt": "Start at 8. Count back 5. Where do you end?",
        "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
        "form": "as on paper",
@@ -1552,6 +1614,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have?",
        "form_prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have? Ali has ___ more.",
        "form": "as on paper",

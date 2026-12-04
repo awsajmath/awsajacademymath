@@ -25,7 +25,7 @@
    "ask": "What is the 4 worth in 2,048,300?",
    "look_for": {
     "right": "1: 108 · 2: 234 · 3: 40,000 · 4: 38 cm",
-    "mistake": "Saying 4,000."
+    "mistake": "Says 4,000 for 3: miscounts the places in 2,048,300."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 13 ÷ 4?",
    "look_for": {
     "right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40",
-    "mistake": "Writing 3 r 2."
+    "mistake": "Writes 3 for 6: drops the 1 counter left over."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 359 ÷ 16?",
    "look_for": {
     "right": "22 r 7",
-    "mistake": "Writing 22 r 23 with a remainder that is too big."
+    "mistake": "Writes 21 r 23: stops at 16 × 21 = 336, but 23 is more than 16."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "What is 764 ÷ 14?",
    "look_for": {
     "right": "54 r 8",
-    "mistake": "Writing 54 r 22."
+    "mistake": "Writes 53 r 22: stops at 14 × 53 = 742, but 22 is more than 14."
    }
   },
   {
    "n": 11,
-   "say": "The remainder must be less than 17.",
+   "say": "Look at Tiny's remainder and the divisor.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False: 19 is greater than 17, so divide once more. 835 ÷ 17 = 49 r 2.",
-    "mistake": "Agreeing with r 19."
+    "mistake": "Circles True: does not compare the remainder 19 with 17."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "How many boxes are needed?",
    "look_for": {
     "right": "c) 26 (380 ÷ 15 = 25 r 5: round up)",
-    "mistake": "Choosing 25 or 25 r 5."
+    "mistake": "Circles a) 25: leaves the 5 extra cupcakes with no box."
    }
   },
   {
    "n": 13,
-   "say": "There is a 0 in the tens of the answer.",
+   "say": "Use the multiples of 18, and write a digit for every step.",
    "ask": "What is 1,840 ÷ 18?",
    "look_for": {
     "right": "102 r 4",

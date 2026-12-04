@@ -102,16 +102,16 @@
   },
   {
    "n": 12,
-   "say": "a is vertically opposite 70°.",
+   "say": "Find a first, then use the triangle to find b.",
    "ask": "What is a?",
    "look_for": {
     "right": "a = 70° (vertically opposite); b = 180 − 60 − 70 = 50°",
-    "mistake": "Writing a = 110°."
+    "mistake": "Writes a = 110°: uses the straight line fact."
    }
   },
   {
    "n": 13,
-   "say": "Tiny has the right number but the wrong reason.",
+   "say": "Check Tiny's number and Tiny's reason.",
    "ask": "Which fact gives b?",
    "look_for": {
     "right": "False. b is 50°, but the reason is angles on a straight line.",
@@ -124,7 +124,7 @@
    "ask": "Which angle can you find first?",
    "look_for": {
     "right": "1: b = 60° · 2: a = 75° (vertically opposite) · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
-    "mistake": "Using the wrong fact as the reason."
+    "mistake": "Item 3: writes c = 130°: does 180 − 50 and leaves out b."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "a is vertically opposite 65°.",
+   "say": "Find a first, then use the triangle to find b.",
    "ask": "What is b?",
    "look_for": {
     "right": "a = 65°; b = 25°",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "a is opposite 75°.",
+   "say": "Look at the two lines that make angle a.",
    "ask": "Which reason goes with a?",
    "look_for": {
     "right": "b) vertically opposite angles are equal",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "a is vertically opposite 40°.",
+   "say": "Find a first, then use the triangle to find b.",
    "ask": "What is b?",
    "look_for": {
     "right": "a = 40°; b = 50°",

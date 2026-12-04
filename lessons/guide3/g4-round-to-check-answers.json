@@ -34,7 +34,7 @@
    "ask": "What is 3,845 to the nearest 1,000?",
    "look_for": {
     "right": "5: 4,000 · 6: 3,800 · 7: b) 12,000",
-    "mistake": "Writes 3,000 in box A: looks only at the 3."
+    "mistake": "Writes 3,000 in box 5: looks only at the 3."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 3,845 to the nearest 1,000?",
    "look_for": {
     "right": "5: 4,000 · 6: 3,800 · 7: b) 12,000",
-    "mistake": "Writes 3,000 in box A: looks only at the 3."
+    "mistake": "Writes 3,000 in box 5: looks only at the 3."
    }
   },
   {

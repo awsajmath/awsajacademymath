@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in fractions up to a whole",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Count_in_fractions_up_to_a_whole-exit-1",
+   "n": 1,
+   "prompt": "Write the fractions.",
+   "kind": "text",
+   "answer_line": "___ 4   ___ 4   ___ 4   ___ 4",
+   "read_aloud": "Say: \"Write the fractions.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C",
+   "source_lesson": {
+    "title": "Count in fractions up to a whole",
+    "url": "lessons/g1-count-in-fractions-up-to-a-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "1 quarter, 2 quarters, 3 quarters, 4 quarters (4 quarters = 1 whole)",
+   "answer_full": "1 quarter, 2 quarters, 3 quarters, 4 quarters (4 quarters = 1 whole)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330.0 128.0\" width=\"330.0\" height=\"128.0\"><svg x=\"0\" y=\"0\" width=\"62.0\" height=\"118.0\" viewBox=\"0 0 62 118\"><rect x=\"4\" y=\"4.0\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"31.5\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"59.0\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"86.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg><svg x=\"86.0\" y=\"0\" width=\"62.0\" height=\"118.0\" viewBox=\"0 0 62 118\"><rect x=\"4\" y=\"4.0\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"31.5\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"59.0\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"86.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg><svg x=\"172.0\" y=\"0\" width=\"62.0\" height=\"118.0\" viewBox=\"0 0 62 118\"><rect x=\"4\" y=\"4.0\" width=\"54\" height=\"27.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"31.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"59.0\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"86.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg><svg x=\"258.0\" y=\"0\" width=\"72.0\" height=\"128.0\" viewBox=\"-5 -5 72 128\"><rect x=\"4\" y=\"4.0\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"31.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"59.0\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"86.5\" width=\"54\" height=\"27.5\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"-2.0\" y=\"-2.0\" width=\"66.0\" height=\"122.0\" rx=\"10\" fill=\"none\" stroke=\"#1f6fd6\" stroke-width=\"4\" data-whole=\"1\"/></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span class=\"fd\">4</span></span> &nbsp; <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span class=\"fd\">4</span></span> &nbsp; <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span class=\"fd\">4</span></span> &nbsp; <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span class=\"fd\">4</span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count in quarters.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G1_Count_in_fractions_up_to_a_whole-exit-2",
+   "n": 2,
+   "prompt": "How many halves make 1 whole?",
+   "kind": "number",
+   "answer_line": "___ halves",
+   "read_aloud": "Say: \"How many halves make 1 whole?\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C",
+   "source_lesson": {
+    "title": "Count in fractions up to a whole",
+    "url": "lessons/g1-count-in-fractions-up-to-a-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 halves",
+   "answer_full": "2 halves",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-5 -5 114 114\" width=\"114\" height=\"114\"><path d=\"M52,52 L52.0,4.0 A48,48 0 0 1 52.0,100.0 Z\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\"/><path d=\"M52,52 L52.0,100.0 A48,48 0 0 1 52.0,4.0 Z\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"52.0\" cy=\"52.0\" r=\"54.0\" fill=\"none\" stroke=\"#1f6fd6\" stroke-width=\"4\" data-whole=\"1\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> halves</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find halves in a whole.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

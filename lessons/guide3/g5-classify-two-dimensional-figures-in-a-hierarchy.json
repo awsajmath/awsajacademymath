@@ -16,7 +16,7 @@
    "ask": "What is 2/5 of 30?",
    "look_for": {
     "right": "1: 54 · 2: 12 cubes · 3: 50° · 4: 12",
-    "mistake": "Writing 6, only 1 fifth."
+    "mistake": "Writes 6 for 4: finds 1 fifth of 30 but does not multiply by 2."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many equal sides does a rhombus have?",
    "look_for": {
     "right": "5: 4 · 6: B · 7: 4",
-    "mistake": "Says 2 for C: counts one pair of equal sides and stops."
+    "mistake": "Says 2 for 7: counts one pair of equal sides and stops."
    }
   },
   {
@@ -57,20 +57,20 @@
   },
   {
    "n": 7,
-   "say": "A square has every property in the tree.",
+   "say": "Check each name against the properties of the square.",
    "ask": "Which names fit a square?",
    "look_for": {
     "right": "quadrilateral, parallelogram, rectangle, rhombus, square (all 5)",
-    "mistake": "Circling only \"square\"."
+    "mistake": "Circles only square: thinks a shape can have only one name."
    }
   },
   {
    "n": 8,
-   "say": "Rectangle and rhombus both sit under parallelogram.",
-   "ask": "Where does the square go?",
+   "say": "Let's find the right box for each shape.",
+   "ask": "Where do rectangle and rhombus go?",
    "look_for": {
     "right": "rectangle and rhombus in the 2 middle boxes (under parallelogram, above square)",
-    "mistake": "Putting square above rectangle."
+    "mistake": "Writes rectangle below square: thinks a square is more general than a rectangle."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Is this rectangle a square?",
    "look_for": {
     "right": "quadrilateral, parallelogram, rectangle",
-    "mistake": "Circling square too."
+    "mistake": "Circles square too: forgets a square needs 4 equal sides."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "A rectangle can have 2 long sides and 2 short sides.",
+   "say": "Let's check what makes a shape a square.",
    "ask": "Are all rectangles squares?",
    "look_for": {
     "right": "False: a rectangle does not always have 4 equal sides.",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Every parallelogram has 2 pairs of parallel sides.",
+   "say": "Look at the sides and the angles of the parallelogram.",
    "ask": "Which property do all parallelograms have?",
    "look_for": {
     "right": "2 pairs of parallel sides",
-    "mistake": "Choosing 4 right angles."
+    "mistake": "Chooses 4 right angles: thinks of a rectangle, not every parallelogram."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is a rhombus a parallelogram?",
    "look_for": {
     "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
-    "mistake": "Circling square for a rhombus."
+    "mistake": "Circles square in 1: a rhombus has 4 equal sides but no right angles."
    }
   },
   {
@@ -142,21 +142,21 @@
    "ask": "Which shapes are parallelograms?",
    "look_for": {
     "right": "A, C and E (square, rhombus, rectangle)",
-    "mistake": "Leaving out the square."
+    "mistake": "Leaves out A, the square: thinks a square is not a parallelogram."
    }
   },
   {
    "n": 17,
-   "say": "A rhombus has 4 equal sides.",
+   "say": "Think about what every rhombus has.",
    "ask": "Why is a square a rhombus?",
    "look_for": {
     "right": "4 equal sides",
-    "mistake": "Choosing 4 right angles."
+    "mistake": "Chooses 4 right angles: a rhombus does not need right angles."
    }
   },
   {
    "n": 18,
-   "say": "This parallelogram has no right angles and unequal sides.",
+   "say": "Check the sides and the angles of this shape.",
    "ask": "Which names fit?",
    "look_for": {
     "right": "quadrilateral, parallelogram",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "4 equal sides and no right angles.",
+   "say": "Read each clue and cross out the shapes that do not fit.",
    "ask": "What is the best name?",
    "look_for": {
     "right": "rhombus (a parallelogram too, but rhombus is the best name)",

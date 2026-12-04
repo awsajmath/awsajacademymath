@@ -34,7 +34,7 @@
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 20 cm · 6: 8 · 7: 28",
-    "mistake": "Writes 10 in box A: adds only 2 sides."
+    "mistake": "Writes 10 in box 5: adds only 2 sides."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 20 cm · 6: 8 · 7: 28",
-    "mistake": "Writes 10 in box A: adds only 2 sides."
+    "mistake": "Writes 10 in box 5: adds only 2 sides."
    }
   },
   {

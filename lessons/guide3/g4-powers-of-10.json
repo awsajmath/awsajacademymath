@@ -34,7 +34,7 @@
    "ask": "How many ones make 1 ten?",
    "look_for": {
     "right": "5: 10 · 6: 60 · 7: H",
-    "mistake": "Writes 1 in box A: mixes up ones and tens."
+    "mistake": "Writes 1 in box 5: mixes up ones and tens."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many ones make 1 ten?",
    "look_for": {
     "right": "5: 10 · 6: 60 · 7: H",
-    "mistake": "Writes 1 in box A: mixes up ones and tens."
+    "mistake": "Writes 1 in box 5: mixes up ones and tens."
    }
   },
   {

@@ -34,7 +34,7 @@
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
     "right": "5: b) 3 tenths · 6: 10 · 7: 49",
-    "mistake": "Circles 3 hundredths in box A."
+    "mistake": "Circles 3 hundredths in box 5."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
     "right": "5: b) 3 tenths · 6: 10 · 7: 49",
-    "mistake": "Circles 3 hundredths in box A."
+    "mistake": "Circles 3 hundredths in box 5."
    }
   },
   {

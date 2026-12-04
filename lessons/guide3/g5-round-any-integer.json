@@ -7,7 +7,7 @@
    "ask": "What two multiples is 427,241 between, in 10,000s?",
    "look_for": {
     "right": "420,000 and 430,000, so it rounds to 430,000.",
-    "mistake": "Looking at the wrong digit to decide."
+    "mistake": "Writes 427,000: rounds to the nearest 1,000, not 10,000."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 45,662 − 28,915?",
    "look_for": {
     "right": "1: 54 · 2: < · 3: 16,747 · 4: 50",
-    "mistake": "Writing 23,253: takes the smaller digit from the bigger."
+    "mistake": "Writes 23,353 for 3: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "Is 46 past the midpoint 45?",
    "look_for": {
     "right": "1: 54 · 2: < · 3: 16,747 · 4: 50",
-    "mistake": "Writing 40 for box 4."
+    "mistake": "Writes 40 for 4: rounds down, but 46 is past the midpoint 45."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is 3,404 past 3,450?",
    "look_for": {
     "right": "5: 430,000 · 6: 3,400 · 7: 5,000",
-    "mistake": "Writing 3,500 for problem 6."
+    "mistake": "Writes 3,500 for 6: rounds up, but 3,404 is below the midpoint 3,450."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Find the multiples and the midpoint with me.",
    "ask": "Is 563,180 past 565,000?",
    "look_for": {
-    "right": "560,000",
+    "right": "No, so it rounds down to 560,000.",
     "mistake": "Writing 570,000: thinks 6 means round up."
    }
   },
@@ -106,16 +106,16 @@
    "ask": "What is 547,639 to the nearest 1,000?",
    "look_for": {
     "right": "547,600; 548,000; 550,000; 500,000",
-    "mistake": "Writing 547,000 for the nearest 1,000."
+    "mistake": "Writes 547,000 for the nearest 1,000: drops the hundreds instead of rounding up."
    }
   },
   {
    "n": 13,
-   "say": "Each number must be between 37,500 and 38,499.",
+   "say": "Find the midpoints below and above 38,000.",
    "ask": "Does 38,500 round to 38,000?",
    "look_for": {
     "right": "37,500, 38,499 and 38,050",
-    "mistake": "Circles 38,500 or 37,499."
+    "mistake": "Circles 38,500: forgets a midpoint rounds up, to 39,000."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which way does a midpoint round?",
    "look_for": {
     "right": "b) 70,000",
-    "mistake": "Choosing a) 60,000 or c) 65,000."
+    "mistake": "Circles c) 65,000: leaves the number as it is."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 46,372 to the nearest 1,000?",
    "look_for": {
     "right": "46,000",
-    "mistake": "Writing 47,000 for 46,372."
+    "mistake": "Writes 47,000: rounds up, but 46,372 is below 46,500."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Each number must be between 37,500 and 38,499.",
+   "say": "Find the midpoints below and above 38,000.",
    "ask": "Does 38,500 round to 38,000?",
    "look_for": {
     "right": "37,500, 38,499 and 38,050",
-    "mistake": "Circles 38,500 or 37,499."
+    "mistake": "Circles 38,500: forgets a midpoint rounds up, to 39,000."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which way does a midpoint round?",
    "look_for": {
     "right": "b) 70,000",
-    "mistake": "Choosing a) 60,000 or c) 65,000."
+    "mistake": "Circles c) 65,000: leaves the number as it is."
    }
   },
   {
@@ -205,12 +205,12 @@
    "ask": "What is 68,547 to the nearest 10?",
    "look_for": {
     "right": "68,550; 68,500; 69,000; 70,000",
-    "mistake": "Writing 68,540 for the nearest 10."
+    "mistake": "Writes 68,540 for the nearest 10: rounds down, but the ones digit is 7."
    }
   },
   {
    "n": 24,
-   "say": "Ali takes away 100,000.",
+   "say": "Look at what Ali did to the number.",
    "ask": "What is 428,513 to the nearest 100,000?",
    "look_for": {
     "right": "False. 400,000. Rounding does not take away 100,000.",
@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "Find the number between 450,000 and 549,999.",
+   "say": "Find the midpoints below and above 500,000.",
    "ask": "Which number rounds to 500,000?",
    "look_for": {
     "right": "c) 512,300",

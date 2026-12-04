@@ -25,7 +25,7 @@
    "ask": "What is 2,016 ÷ 6?",
    "look_for": {
     "right": "1: 63 · 2: 3 5/6 · 3: 7,221 · 4: 336",
-    "mistake": "Writing 36 for box 4: loses a digit."
+    "mistake": "Writes 36 for 4: drops the first 3 from 20 ÷ 6."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many sixths are in 1 whole?",
    "look_for": {
     "right": "6 sixths, so 3 2/6 = 2 8/6.",
-    "mistake": "Writes 3 2/6 = 2 12/6: adds 10."
+    "mistake": "Writes 2 12/6: breaks the whole into 10 parts, not 6 sixths."
    }
   },
   {
@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Tiny thinks we cannot do it.",
-   "ask": "Can we break a whole into tenths?",
+   "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Break a whole: 3 2/10 = 2 12/10 . 2 12/10 − 1 5/10 = 1 7/10 .",
     "mistake": "Saying Yes: thinks we cannot take a bigger part away."

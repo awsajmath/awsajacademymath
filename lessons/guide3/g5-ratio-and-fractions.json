@@ -34,7 +34,7 @@
    "ask": "What is red to blue?",
    "look_for": {
     "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
-    "mistake": "Writing 5 : 2."
+    "mistake": "Writes 5 : 2 for 6: writes blue before red."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is apples to pears?",
    "look_for": {
     "right": "4 : 5",
-    "mistake": "Writing 4 : 9."
+    "mistake": "Writes 4 : 9: uses the whole 9 instead of the 5 pears."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "1 + 2 + 4 = 7 parts.",
+   "say": "Add all the parts to find the whole.",
    "ask": "What fraction is C?",
    "look_for": {
     "right": "1/7 , 2/7 , 4/7",
@@ -102,20 +102,20 @@
   },
   {
    "n": 12,
-   "say": "1 : 2 has 3 parts.",
+   "say": "Count all the parts in 1 : 2.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 : 2 has 3 parts, so the first part is 1/3 .",
-    "mistake": "Agreeing that 1 : 2 is 1/2."
+    "mistake": "Circles True: reads 1 : 2 as 1 out of 2, not 1 out of 3 parts."
    }
   },
   {
    "n": 13,
-   "say": "The rest is 3 quarters.",
+   "say": "Find what fraction is white first.",
    "ask": "What is blue to white?",
    "look_for": {
     "right": "b) 1 : 3",
-    "mistake": "Choosing 1 : 4."
+    "mistake": "Circles a) 1 : 4: uses the whole 4 instead of the 3 white parts."
    }
   },
   {
@@ -160,21 +160,21 @@
    "ask": "What is red to white?",
    "look_for": {
     "right": "2 : 5",
-    "mistake": "Writing 2 : 7."
+    "mistake": "Writes 2 : 7: uses all 7 cars instead of the 5 white cars."
    }
   },
   {
    "n": 19,
-   "say": "3 : 5 has 8 parts.",
+   "say": "Count all the parts in 3 : 5 first.",
    "ask": "Which are true?",
    "look_for": {
     "right": "a), c) and d)",
-    "mistake": "Circling b) 3/5."
+    "mistake": "Circles b) 3/5: uses the second part as the whole, not all 8 parts."
    }
   },
   {
    "n": 20,
-   "say": "1 : 3 has 4 parts.",
+   "say": "Find the fraction that is juice first.",
    "ask": "How much juice is there?",
    "look_for": {
     "right": "1/4 is juice. 400 ÷ 4 = 100 ml of juice.",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "1 : 2 has 3 parts.",
+   "say": "Count all the parts in 1 : 2.",
    "ask": "Is 1 : 2 the same as 1/2?",
    "look_for": {
     "right": "False. There are 3 parts, so it is 1/3 .",

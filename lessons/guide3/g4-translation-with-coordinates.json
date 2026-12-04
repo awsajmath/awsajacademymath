@@ -34,7 +34,7 @@
    "ask": "What are the coordinates of A?",
    "look_for": {
     "right": "5: (4, 3) · 6: slide · 7: 4",
-    "mistake": "Writes (3, 4) in box A: goes up first."
+    "mistake": "Writes (3, 4) in box 5: goes up first."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What are the coordinates of A?",
    "look_for": {
     "right": "5: (4, 3) · 6: slide · 7: 4",
-    "mistake": "Writes (3, 4) in box A: goes up first."
+    "mistake": "Writes (3, 4) in box 5: goes up first."
    }
   },
   {
