@@ -31,7 +31,9 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
-  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition'];
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
+  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
+  'functionmachine', 'calendar', 'lineplot', 'timer'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -65,6 +67,22 @@ const PROB = {
   partmat: {"k": "partmat", "whole": 10, "parts": [6, "?"], "answer": 4, "hide": "part"},
   unitmeasure: {"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": true, "items": [{"name": "pencil", "len": 7, "color": "red"}, {"name": "crayon", "len": 4, "color": "blue"}], "answer": 3},
   partition: {"k": "partition", "shape": "circle", "parts": 4, "shade": 3, "answer": "3/4"},
+  jug: {"k": "jug", "value": "?", "answer": 250, "max": 500, "step": 100, "minor": 2, "unit": "mL"},
+  barchart: {"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [6, "?", 3, 5], "answers": [7], "step": 2, "max": 12, "axis": "Pets", "answer": 7},
+  scale: {"k": "scale", "mode": "dial", "value": "?", "answer": 12, "max": 20, "step": 5, "minor": 5, "unit": "kg"},
+  sorter: {"k": "sorter", "items": [12, 7, 20, 15, 8, 31], "sort": "even", "answer": 3},
+  ruletable: {"k": "ruletable", "rule": "× 4 + 1", "inputs": [1, 2, 3, 10], "outputs": [5, 9, 13, "?"], "answer": 41},
+  turns: {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["door", "window", "board", "clock"], "answer": "window"},
+  tally: {"k": "tally", "cats": ["Red", "Blue", "Green"], "counts": [7, 12, 5], "hide": true, "answer": 24},
+  patternmaker: {"k": "patternmaker", "pattern": "AAB", "items": "shapes", "repeats": 2, "blanks": 3, "answer": "AAB"},
+  factorpairs: {"k": "factorpairs", "n": 12, "answer": 3},
+  position: {"k": "position", "obj": "ball", "spot": "under", "hide": true},
+  volume: {"k": "volume", "l": 4, "w": 3, "h": "?", "volume": 24, "answer": 2},
+  dice: {"k": "dice", "n": 2, "values": [4, 3], "answer": 7},
+  functionmachine: {"k": "functionmachine", "input": 6, "rules": ["× 2", "+ 3"], "output": "?", "answer": 15},
+  calendar: {"k": "calendar", "month": "March", "start": "Wednesday", "days": 31, "from": 5, "to": 21, "answer": 16},
+  lineplot: {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1", "1 1/4", "1 1/2"], "answer": "3/4"},
+  timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
