@@ -27,7 +27,8 @@ Branch `picture-audit-g3`. Report: `handoff/picture-audit/G3.md`. Report only: n
 ## Screenshots and examples
 - Capture PNGs were kept outside the repo (scratchpad), not committed.
 - Example crops: `handoff/picture-audit/examples/g3/` (list in its README.md).
-Not chosen yet.
+- 11 crops (10 lesson faults, 1 assessment fault): wrong count (01), symbols printed as code (02), words vs picture (03), cut off by the answer pill (04, 05, 07), run-together choices (06), too small (08, 09), answer box missing (10), unclear count on an assessment (11).
+- Note: the assessment cut-out `lessons/tests/g3-shape/paper/G3_G_1-essential-post-1.png` now shows 3 answer boxes (row 29 says 2), so it may already have been re-rendered; check the key before fixing.
 
 ## Questions for Tim
 - The two lesson folders "add-two-4-digit-numbers-one-exchange" and "...-more-than-one-exchange" teach 3-digit addition (page titles say "Add two 3-digit numbers"). Recommendation: keep the content (it matches the WRM step) and fix the folder or menu name only if the menu shows it.
