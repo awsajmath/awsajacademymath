@@ -28,6 +28,11 @@ Brief: `handoff/subsessions/alt-account-2.md`, Jobs 1 and 2. Tim's answers: `han
 ## Screenshots
 - `handoff/regen-engine/pictures-sheet.png`: every object big and labeled, plus the thinnest and smallest at slide size.
 
+- **Job 1 follow-up (4 Dec, second session):** `coverage.json` and `REPORT.md` re-run (per-grade before and after table in REPORT.md).
+- **The 51 out-of-range matches are fixed:** range off 0, wrong type 0, 983 matched. See "The 51 out of range, fixed" in MATCH_AUDIT.md.
+- **Job 2 plug-in hooks:** lettered choices in `finish()` (`core.choices`), family files in `lessons/regen/types/` (registered types, `_solve.js` checkers, `_rules.json` coverage rules, `demo` entries). Families in progress: true or false, Tiny's mistakes, matching, sorting, estimating, story banks.
+- **menus_test:** not run in this session; starting a local web server was refused by the session's permission check.
+
 ## Left (stopped for usage, 4 Dec)
 - **Not yet done: `coverage.json` and `REPORT.md`.** They still show the first report's numbers. Regenerate them with `PYTHONDONTWRITEBYTECODE=1 python3 lessons/regen/coverage.py --json handoff/regen-engine/coverage.json` and add per-grade before and after numbers to REPORT.md.
 - **Job 2 (not started in code).** The plan below follows rules DESIGN_RULES already decides, so no mockups are needed:
