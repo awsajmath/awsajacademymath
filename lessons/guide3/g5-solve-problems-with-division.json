@@ -28,8 +28,24 @@
     "mistake": "Writing 4,236: subtracts the wrong way across zeros."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 180 ÷ 6?", "look_for": {"right": "5: 100 · 6: 30 · 7: 21", "mistake": "Writing 3 for 6: loses the 0."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 84 ÷ 4?", "look_for": {"right": "5: 100 · 6: 30 · 7: 21", "mistake": "Writing 12 for 7."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 180 ÷ 6?",
+   "look_for": {
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writing 3 for 6: loses the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 84 ÷ 4?",
+   "look_for": {
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writing 12 for 7."
+   }
+  },
   {
    "n": 6,
    "say": "Split the number into parts that divide easily.",

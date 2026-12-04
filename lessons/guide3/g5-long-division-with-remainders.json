@@ -28,8 +28,24 @@
     "mistake": "Saying 4,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 13 ÷ 4?", "look_for": {"right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40", "mistake": "Writing 3 r 2."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 800 ÷ 20?", "look_for": {"right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40", "mistake": "Writing 400 or 4."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 13 ÷ 4?",
+   "look_for": {
+    "right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40",
+    "mistake": "Writing 3 r 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 800 ÷ 20?",
+   "look_for": {
+    "right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40",
+    "mistake": "Writing 400 or 4."
+   }
+  },
   {
    "n": 6,
    "say": "Divide, multiply, subtract, bring down, and check the remainder.",

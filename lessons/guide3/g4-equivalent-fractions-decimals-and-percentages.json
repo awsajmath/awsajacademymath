@@ -28,8 +28,24 @@
     "mistake": "Writes 326: takes the smaller digit from the bigger in each column."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 30% as a decimal?", "look_for": {"right": "5: 0.3 · 6: 20/100 · 7: 30%", "mistake": "Writes 0.03: puts the 3 in the hundredths."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 30% as a decimal?", "look_for": {"right": "5: 0.3 · 6: 20/100 · 7: 30%", "mistake": "Writes 0.03: puts the 3 in the hundredths."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 30% as a decimal?",
+   "look_for": {
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
+    "mistake": "Writes 0.03: puts the 3 in the hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 30% as a decimal?",
+   "look_for": {
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
+    "mistake": "Writes 0.03: puts the 3 in the hundredths."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

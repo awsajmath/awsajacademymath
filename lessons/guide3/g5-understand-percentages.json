@@ -28,8 +28,24 @@
     "mistake": "Writing 3.60 for box 4."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many hundredths are in 6 tenths?", "look_for": {"right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )", "mistake": "Writing 2.3 for 6."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How do you write 23 out of 100 as a decimal?", "look_for": {"right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )", "mistake": "Writing 6 for 7."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many hundredths are in 6 tenths?",
+   "look_for": {
+    "right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )",
+    "mistake": "Writing 2.3 for 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How do you write 23 out of 100 as a decimal?",
+   "look_for": {
+    "right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )",
+    "mistake": "Writing 6 for 7."
+   }
+  },
   {
    "n": 6,
    "say": "Each small square is 1%, and the whole is 100%.",

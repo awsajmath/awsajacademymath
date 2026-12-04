@@ -28,8 +28,24 @@
     "mistake": "Writes 200: thinks 1 hour is 100 minutes."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 09:50 + 20 minutes?", "look_for": {"right": "5: 10:10 · 6: 6 · 7: a) 5 pm", "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 09:50 + 20 minutes?", "look_for": {"right": "5: 10:10 · 6: 6 · 7: a) 5 pm", "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 09:50 + 20 minutes?",
+   "look_for": {
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
+    "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 09:50 + 20 minutes?",
+   "look_for": {
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
+    "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

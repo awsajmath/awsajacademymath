@@ -28,8 +28,24 @@
     "mistake": "Writing 3,233 by taking the smaller digit from the bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 10 × 10 × 10?", "look_for": {"right": "5: 1,000 · 6: 390 · 7: 0.73", "mistake": "Writing 30."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 7.3 ÷ 10?", "look_for": {"right": "5: 1,000 · 6: 390 · 7: 0.73", "mistake": "Writing 73 by multiplying."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10 × 10 × 10?",
+   "look_for": {
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
+    "mistake": "Writing 30."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 7.3 ÷ 10?",
+   "look_for": {
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
+    "mistake": "Writing 73 by multiplying."
+   }
+  },
   {
    "n": 6,
    "say": "The exponent tells us how many 10s we multiply.",

@@ -28,8 +28,24 @@
     "mistake": "Writing 140°."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 360 − 285?", "look_for": {"right": "5: 180 · 6: 60 · 7: 75", "mistake": "Writing 85 or 125."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is x when the triangle has 70° and 50°?", "look_for": {"right": "5: 180 · 6: 60 · 7: 75", "mistake": "Taking from 360: 240°."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 360 − 285?",
+   "look_for": {
+    "right": "5: 180 · 6: 60 · 7: 75",
+    "mistake": "Writing 85 or 125."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is x when the triangle has 70° and 50°?",
+   "look_for": {
+    "right": "5: 180 · 6: 60 · 7: 75",
+    "mistake": "Taking from 360: 240°."
+   }
+  },
   {
    "n": 6,
    "say": "One line splits a quadrilateral into 2 triangles, so 2 × 180° = 360°.",

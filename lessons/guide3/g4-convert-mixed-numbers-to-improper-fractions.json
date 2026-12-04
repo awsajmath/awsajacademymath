@@ -28,8 +28,24 @@
     "mistake": "Writes 96: multiplies 24 × 4."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 5 wholes of 6 parts: 5 × 6?", "look_for": {"right": "5: 6 · 6: 30 · 7: 7/2", "mistake": "Writes 11: adds 5 + 6."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 5 wholes of 6 parts: 5 × 6?", "look_for": {"right": "5: 6 · 6: 30 · 7: 7/2", "mistake": "Writes 11: adds 5 + 6."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 wholes of 6 parts: 5 × 6?",
+   "look_for": {
+    "right": "5: 6 · 6: 30 · 7: 7/2",
+    "mistake": "Writes 11: adds 5 + 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 5 wholes of 6 parts: 5 × 6?",
+   "look_for": {
+    "right": "5: 6 · 6: 30 · 7: 7/2",
+    "mistake": "Writes 11: adds 5 + 6."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

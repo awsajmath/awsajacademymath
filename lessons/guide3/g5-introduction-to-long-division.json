@@ -28,8 +28,24 @@
     "mistake": "Writing 356,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What comes after 13, 26, 39?", "look_for": {"right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282", "mistake": "Writing 42 by adding 3."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 13 × 40?", "look_for": {"right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282", "mistake": "Writing 52 or 5,200."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What comes after 13, 26, 39?",
+   "look_for": {
+    "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
+    "mistake": "Writing 42 by adding 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 13 × 40?",
+   "look_for": {
+    "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
+    "mistake": "Writing 52 or 5,200."
+   }
+  },
   {
    "n": 6,
    "say": "List the multiples of the divisor first.",

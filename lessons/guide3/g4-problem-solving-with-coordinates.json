@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the y-coordinate of (6, 8)?", "look_for": {"right": "5: 8 · 6: x · 7: 8", "mistake": "Writes 6 in box A: reads x, not y."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the y-coordinate of (6, 8)?", "look_for": {"right": "5: 8 · 6: x · 7: 8", "mistake": "Writes 6 in box A: reads x, not y."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the y-coordinate of (6, 8)?",
+   "look_for": {
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box A: reads x, not y."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the y-coordinate of (6, 8)?",
+   "look_for": {
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box A: reads x, not y."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

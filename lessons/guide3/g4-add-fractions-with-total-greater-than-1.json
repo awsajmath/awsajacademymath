@@ -28,8 +28,24 @@
     "mistake": "Writes 7: adds 4 + 3, not 3 times 4."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3/4 + 1/12?", "look_for": {"right": "5: 10/12 · 6: 1 3/6 · 7: 4/6", "mistake": "Writes 4/16: adds the tops and the bottoms."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 3/4 + 1/12?", "look_for": {"right": "5: 10/12 · 6: 1 3/6 · 7: 4/6", "mistake": "Writes 4/16: adds the tops and the bottoms."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/4 + 1/12?",
+   "look_for": {
+    "right": "5: 10/12 · 6: 1 3/6 · 7: 4/6",
+    "mistake": "Writes 4/16: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 3/4 + 1/12?",
+   "look_for": {
+    "right": "5: 10/12 · 6: 1 3/6 · 7: 4/6",
+    "mistake": "Writes 4/16: adds the tops and the bottoms."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

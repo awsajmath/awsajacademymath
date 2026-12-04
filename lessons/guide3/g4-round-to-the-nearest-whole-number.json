@@ -28,8 +28,24 @@
     "mistake": "Writes 42 or 56 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 36 to the nearest 10?", "look_for": {"right": "5: 40 · 6: 4.3 · 7: 9", "mistake": "Writes 30 in box A: does not check the halfway point."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 36 to the nearest 10?", "look_for": {"right": "5: 40 · 6: 4.3 · 7: 9", "mistake": "Writes 30 in box A: does not check the halfway point."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 36 to the nearest 10?",
+   "look_for": {
+    "right": "5: 40 · 6: 4.3 · 7: 9",
+    "mistake": "Writes 30 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 36 to the nearest 10?",
+   "look_for": {
+    "right": "5: 40 · 6: 4.3 · 7: 9",
+    "mistake": "Writes 30 in box A: does not check the halfway point."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

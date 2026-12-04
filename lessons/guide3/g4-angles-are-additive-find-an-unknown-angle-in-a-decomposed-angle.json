@@ -28,8 +28,24 @@
     "mistake": "Says 75 minutes: subtracts 335 from 410 like whole numbers."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 90 − 35?", "look_for": {"right": "5: 55 · 6: 75 · 7: B", "mistake": "Writes 65: takes 0 from 5 in the ones."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 90 − 35?", "look_for": {"right": "5: 55 · 6: 75 · 7: B", "mistake": "Writes 65: takes 0 from 5 in the ones."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 90 − 35?",
+   "look_for": {
+    "right": "5: 55 · 6: 75 · 7: B",
+    "mistake": "Writes 65: takes 0 from 5 in the ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 90 − 35?",
+   "look_for": {
+    "right": "5: 55 · 6: 75 · 7: B",
+    "mistake": "Writes 65: takes 0 from 5 in the ones."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3 4/5 as a whole and a fraction?", "look_for": {"right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8", "mistake": "Writes 3 + 4 in box A: forgets the fifths."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 3 4/5 as a whole and a fraction?", "look_for": {"right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8", "mistake": "Writes 3 + 4 in box A: forgets the fifths."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 4/5 as a whole and a fraction?",
+   "look_for": {
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
+    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 3 4/5 as a whole and a fraction?",
+   "look_for": {
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
+    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,8 +28,24 @@
     "mistake": "Writes 48,000: rounds up when the hundreds digit is 3."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 2,313 × 30?", "look_for": {"right": "5: 4,626 · 6: 69,390 · 7: 60,000", "mistake": "Writes 6,939: forgets the 0."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 2,313 × 30?", "look_for": {"right": "5: 4,626 · 6: 69,390 · 7: 60,000", "mistake": "Writes 6,939: forgets the 0."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2,313 × 30?",
+   "look_for": {
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
+    "mistake": "Writes 6,939: forgets the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 2,313 × 30?",
+   "look_for": {
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
+    "mistake": "Writes 6,939: forgets the 0."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

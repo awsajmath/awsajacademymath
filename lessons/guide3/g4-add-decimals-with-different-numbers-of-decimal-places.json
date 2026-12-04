@@ -28,8 +28,24 @@
     "mistake": "Writes 12: does not round 0.5 up."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is 2.5 the same as 2.50?", "look_for": {"right": "5: Yes · 6: 4.87 · 7: 1 one", "mistake": "Says no: thinks 2.50 is bigger because it has more digits."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Is 2.5 the same as 2.50?", "look_for": {"right": "5: Yes · 6: 4.87 · 7: 1 one", "mistake": "Says no: thinks 2.50 is bigger because it has more digits."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is 2.5 the same as 2.50?",
+   "look_for": {
+    "right": "5: Yes · 6: 4.87 · 7: 1 one",
+    "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is 2.5 the same as 2.50?",
+   "look_for": {
+    "right": "5: Yes · 6: 4.87 · 7: 1 one",
+    "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

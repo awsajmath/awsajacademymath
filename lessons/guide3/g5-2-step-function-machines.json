@@ -28,8 +28,24 @@
     "mistake": "Working left to right: 7 × 5 = 35."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What undoes × 5?", "look_for": {"right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)", "mistake": "Choosing × 5 again."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Why is the input 10 when − 8 gives 2?", "look_for": {"right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)", "mistake": "Doing 2 − 8 or writing 6."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What undoes × 5?",
+   "look_for": {
+    "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
+    "mistake": "Choosing × 5 again."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Why is the input 10 when − 8 gives 2?",
+   "look_for": {
+    "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
+    "mistake": "Doing 2 − 8 or writing 6."
+   }
+  },
   {
    "n": 6,
    "say": "Do the first box, then carry the number into the next box.",

@@ -28,8 +28,24 @@
     "mistake": "Writing < for box 3: 85 > 9."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 4 × 3 × 2?", "look_for": {"right": "5: 12 cubes · 6: 24 cm³ · 7: 60", "mistake": "Writing 9 cm³ for 6: adds."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 5 × 2 × 6?", "look_for": {"right": "5: 12 cubes · 6: 24 cm³ · 7: 60", "mistake": "Writing 13 for 7: adds."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4 × 3 × 2?",
+   "look_for": {
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 9 cm³ for 6: adds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 5 × 2 × 6?",
+   "look_for": {
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 13 for 7: adds."
+   }
+  },
   {
    "n": 6,
    "say": "Split the solid, find each prism, then add.",

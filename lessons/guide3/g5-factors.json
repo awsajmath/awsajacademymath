@@ -28,8 +28,24 @@
     "mistake": "Writing 750 mL."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is a factor pair of 12?", "look_for": {"right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4", "mistake": "Writing 2 × 5."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is any left over when 20 is shared into 5 groups?", "look_for": {"right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4", "mistake": "Saying yes."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is a factor pair of 12?",
+   "look_for": {
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
+    "mistake": "Writing 2 × 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is any left over when 20 is shared into 5 groups?",
+   "look_for": {
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
+    "mistake": "Saying yes."
+   }
+  },
   {
    "n": 6,
    "say": "Factors come in pairs that multiply to the number.",

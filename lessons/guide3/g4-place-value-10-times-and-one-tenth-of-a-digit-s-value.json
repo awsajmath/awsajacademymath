@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the value of the 4 in 3,482?", "look_for": {"right": "5: 400 · 6: 10 tens · 7: 70", "mistake": "Writes 4 in box A: gives the digit, not its value."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the value of the 4 in 3,482?", "look_for": {"right": "5: 400 · 6: 10 tens · 7: 70", "mistake": "Writes 4 in box A: gives the digit, not its value."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 3,482?",
+   "look_for": {
+    "right": "5: 400 · 6: 10 tens · 7: 70",
+    "mistake": "Writes 4 in box A: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 4 in 3,482?",
+   "look_for": {
+    "right": "5: 400 · 6: 10 tens · 7: 70",
+    "mistake": "Writes 4 in box A: gives the digit, not its value."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

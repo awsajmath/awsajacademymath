@@ -28,8 +28,24 @@
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 93 ÷ 3?", "look_for": {"right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)", "mistake": "Writes 21 in box A: subtracts instead of dividing."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 93 ÷ 3?", "look_for": {"right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)", "mistake": "Writes 21 in box A: subtracts instead of dividing."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 93 ÷ 3?",
+   "look_for": {
+    "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
+    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 93 ÷ 3?",
+   "look_for": {
+    "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
+    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

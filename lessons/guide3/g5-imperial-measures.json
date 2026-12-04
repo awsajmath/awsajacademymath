@@ -28,8 +28,24 @@
     "mistake": "Writing 49 or 4,900."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 16 × 3?", "look_for": {"right": "5: 60 · 6: 48 · 7: centimeter", "mistake": "Writing 38 or 19."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which unit is metric?", "look_for": {"right": "5: 60 · 6: 48 · 7: centimeter", "mistake": "Choosing foot."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 16 × 3?",
+   "look_for": {
+    "right": "5: 60 · 6: 48 · 7: centimeter",
+    "mistake": "Writing 38 or 19."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which unit is metric?",
+   "look_for": {
+    "right": "5: 60 · 6: 48 · 7: centimeter",
+    "mistake": "Choosing foot."
+   }
+  },
   {
    "n": 6,
    "say": "Big unit to small unit, multiply; small to big, divide.",

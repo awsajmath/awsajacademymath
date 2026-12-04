@@ -28,8 +28,24 @@
     "mistake": "Writing 450."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which is a unit of mass?", "look_for": {"right": "5: kg · 6: 1 km · 7: 7 cm", "mistake": "Choosing mL."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which is longer, 1 m or 1 km?", "look_for": {"right": "5: kg · 6: 1 km · 7: 7 cm", "mistake": "Choosing 1 m."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is a unit of mass?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Choosing mL."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is longer, 1 m or 1 km?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Choosing 1 m."
+   }
+  },
   {
    "n": 6,
    "say": "Small things use small units, big things use big units.",

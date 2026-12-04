@@ -28,8 +28,24 @@
     "mistake": "Taking the smaller digit from the bigger: 3,326."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 140 ÷ 2?", "look_for": {"right": "5: 180 · 6: 140 · 7: 70", "mistake": "Writing 60 or 80."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What do the angles in a triangle add to?", "look_for": {"right": "5: 180 · 6: 140 · 7: 70", "mistake": "Saying 360."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 140 ÷ 2?",
+   "look_for": {
+    "right": "5: 180 · 6: 140 · 7: 70",
+    "mistake": "Writing 60 or 80."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What do the angles in a triangle add to?",
+   "look_for": {
+    "right": "5: 180 · 6: 140 · 7: 70",
+    "mistake": "Saying 360."
+   }
+  },
   {
    "n": 6,
    "say": "The dashes show equal sides, and equal sides face equal angles.",

@@ -28,8 +28,24 @@
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?", "look_for": {"right": "5: 20 cm · 6: 8 · 7: 28", "mistake": "Writes 10 in box A: adds only 2 sides."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?", "look_for": {"right": "5: 20 cm · 6: 8 · 7: 28", "mistake": "Writes 10 in box A: adds only 2 sides."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "5: 20 cm · 6: 8 · 7: 28",
+    "mistake": "Writes 10 in box A: adds only 2 sides."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "5: 20 cm · 6: 8 · 7: 28",
+    "mistake": "Writes 10 in box A: adds only 2 sides."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

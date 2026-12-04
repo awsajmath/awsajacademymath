@@ -28,8 +28,24 @@
     "mistake": "Writing 52: forgetting the exchange."
    }
   },
-  {"n": 4, "say": "Show me what you already know.", "ask": "What is 200 + 50?", "look_for": {"right": "5: 250 · 6: 80 · 7: 5", "mistake": "Writing 2050."}},
-  {"n": 5, "say": "Let's check A, B and C.", "ask": "What is the 8 in 384 worth?", "look_for": {"right": "5: 250 · 6: 80 · 7: 5", "mistake": "Writing 8, not 80."}},
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 200 + 50?",
+   "look_for": {
+    "right": "5: 250 · 6: 80 · 7: 5",
+    "mistake": "Writing 2050."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is the 8 in 384 worth?",
+   "look_for": {
+    "right": "5: 250 · 6: 80 · 7: 5",
+    "mistake": "Writing 8, not 80."
+   }
+  },
   {
    "n": 6,
    "say": "The column tells the value of each digit.",
@@ -113,6 +129,24 @@
   },
   {
    "n": 15,
+   "say": "Now do problem 2 the same way.",
+   "ask": "What number is shown in problem 2?",
+   "look_for": {
+    "right": "1: 268 · 2: 374 · 3: 135",
+    "mistake": "Writing 473: hundreds and ones swapped."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now do problem 3.",
+   "ask": "What number is shown in problem 3?",
+   "look_for": {
+    "right": "1: 268 · 2: 374 · 3: 135",
+    "mistake": "Writing 9: counting the counters."
+   }
+  },
+  {
+   "n": 17,
    "say": "Let's check your You Do answers.",
    "ask": "What number is shown in problem 3?",
    "look_for": {
@@ -120,10 +154,26 @@
     "mistake": "Writing 9: counting the counters."
    }
   },
-  {"n": 16, "say": "Work alone, then tick how you feel.", "ask": "What number is shown?", "look_for": {"right": "5 hundreds 2 tens 8 ones. The number is 528", "mistake": "Writing 15: counting the counters."}},
-  {"n": 17, "say": "Draw 4 hundreds, 7 tens and 6 ones.", "ask": "How many tens do you draw?", "look_for": {"right": "4 hundreds, 7 tens, 6 ones", "mistake": "Drawing 6 tens."}},
   {
    "n": 18,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What number is shown?",
+   "look_for": {
+    "right": "5 hundreds 2 tens 8 ones. The number is 528",
+    "mistake": "Writing 15: counting the counters."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Draw 4 hundreds, 7 tens and 6 ones.",
+   "ask": "How many tens do you draw?",
+   "look_for": {
+    "right": "4 hundreds, 7 tens, 6 ones",
+    "mistake": "Drawing 6 tens."
+   }
+  },
+  {
+   "n": 20,
    "say": "Look at the tens digit, then the hundreds digit.",
    "ask": "How many tens does 832 have?",
    "look_for": {
@@ -132,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "209 has 0 tens, and 73 has 0 hundreds.",
    "ask": "How many hundreds does 73 have?",
    "look_for": {
@@ -141,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The counters are in the hundreds and ones, with 0 tens.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -150,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "21 tens is 210, and 14 ones is 14.",
    "ask": "What is Omar's number?",
    "look_for": {
@@ -159,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "3 counters are hundreds, so 3 more are tens or ones.",
    "ask": "What numbers can Mo make?",
    "look_for": {
@@ -168,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Put the hundreds first, then the tens, then the ones.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -177,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Put the hundreds first, then the tens, then the ones.",
    "ask": "What is Huda's number?",
    "look_for": {
@@ -186,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "4 counters are hundreds, so 3 counters are tens or ones.",
    "ask": "What number can Sara make?",
    "look_for": {

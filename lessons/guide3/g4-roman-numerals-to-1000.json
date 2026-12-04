@@ -28,8 +28,24 @@
     "mistake": "Writes 54 or 64 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number is XV?", "look_for": {"right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9", "mistake": "Circles 51 in box A: reads the letters the wrong way."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What number is XV?", "look_for": {"right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9", "mistake": "Circles 51 in box A: reads the letters the wrong way."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is XV?",
+   "look_for": {
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
+    "mistake": "Circles 51 in box A: reads the letters the wrong way."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number is XV?",
+   "look_for": {
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
+    "mistake": "Circles 51 in box A: reads the letters the wrong way."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

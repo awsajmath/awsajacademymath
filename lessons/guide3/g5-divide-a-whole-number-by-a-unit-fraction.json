@@ -28,8 +28,24 @@
     "mistake": "Writing 36, the area."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many quarters make 1 whole?", "look_for": {"right": "5: 4 · 6: 3 · 7: 15", "mistake": "Saying 1."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many thirds make 1 whole?", "look_for": {"right": "5: 4 · 6: 3 · 7: 15", "mistake": "Saying 1 or 2."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many quarters make 1 whole?",
+   "look_for": {
+    "right": "5: 4 · 6: 3 · 7: 15",
+    "mistake": "Saying 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many thirds make 1 whole?",
+   "look_for": {
+    "right": "5: 4 · 6: 3 · 7: 15",
+    "mistake": "Saying 1 or 2."
+   }
+  },
   {
    "n": 6,
    "say": "Dividing by a unit fraction asks how many fit.",

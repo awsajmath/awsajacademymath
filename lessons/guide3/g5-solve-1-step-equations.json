@@ -28,8 +28,24 @@
     "mistake": "Writing 3,753: takes the smaller digit from the bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number plus 5 makes 12?", "look_for": {"right": "5: b) ÷ 3 · 6: 7 · 7: 3a", "mistake": "Writing 17 for 6: adds 5."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What undoes × 3?", "look_for": {"right": "5: b) ÷ 3 · 6: 7 · 7: 3a", "mistake": "Choosing − 3 for 5."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number plus 5 makes 12?",
+   "look_for": {
+    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
+    "mistake": "Writing 17 for 6: adds 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What undoes × 3?",
+   "look_for": {
+    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
+    "mistake": "Choosing − 3 for 5."
+   }
+  },
   {
    "n": 6,
    "say": "An equation is balanced, so do the same to both sides.",

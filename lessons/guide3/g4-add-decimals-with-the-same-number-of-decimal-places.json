@@ -28,8 +28,24 @@
     "mistake": "Writes 426: takes the smaller digit from the bigger in each column."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?", "look_for": {"right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth", "mistake": "Picks 4: reads the digit, not its place."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?", "look_for": {"right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth", "mistake": "Picks 4: reads the digit, not its place."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?",
+   "look_for": {
+    "right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth",
+    "mistake": "Picks 4: reads the digit, not its place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?",
+   "look_for": {
+    "right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth",
+    "mistake": "Picks 4: reads the digit, not its place."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

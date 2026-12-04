@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What are the coordinates of A?", "look_for": {"right": "5: (4, 3) · 6: slide · 7: 4", "mistake": "Writes (3, 4) in box A: goes up first."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What are the coordinates of A?", "look_for": {"right": "5: (4, 3) · 6: slide · 7: 4", "mistake": "Writes (3, 4) in box A: goes up first."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "5: (4, 3) · 6: slide · 7: 4",
+    "mistake": "Writes (3, 4) in box A: goes up first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "5: (4, 3) · 6: slide · 7: 4",
+    "mistake": "Writes (3, 4) in box A: goes up first."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

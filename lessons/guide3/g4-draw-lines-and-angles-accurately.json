@@ -28,8 +28,24 @@
     "mistake": "Picks the acute angle: mixes up acute and obtuse."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What angle does the protractor show?", "look_for": {"right": "5: bigger · 6: 50° · 7: 6 cm", "mistake": "Reads 130°: uses the wrong scale."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What angle does the protractor show?", "look_for": {"right": "5: bigger · 6: 50° · 7: 6 cm", "mistake": "Reads 130°: uses the wrong scale."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What angle does the protractor show?",
+   "look_for": {
+    "right": "5: bigger · 6: 50° · 7: 6 cm",
+    "mistake": "Reads 130°: uses the wrong scale."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What angle does the protractor show?",
+   "look_for": {
+    "right": "5: bigger · 6: 50° · 7: 6 cm",
+    "mistake": "Reads 130°: uses the wrong scale."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

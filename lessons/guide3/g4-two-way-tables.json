@@ -28,8 +28,24 @@
     "mistake": "Writes 63 or 81 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many blue pencils are there?", "look_for": {"right": "5: 9 · 6: 34 · 7: 19", "mistake": "Writes 8 in box A: reads the pens row."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many blue pencils are there?", "look_for": {"right": "5: 9 · 6: 34 · 7: 19", "mistake": "Writes 8 in box A: reads the pens row."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many blue pencils are there?",
+   "look_for": {
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box A: reads the pens row."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many blue pencils are there?",
+   "look_for": {
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box A: reads the pens row."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

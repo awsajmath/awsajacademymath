@@ -13,11 +13,12 @@
   {"n": 11, "say": "Let's see 8 a different way.", "ask": "What are the parts now?", "look_for": {"right": "5 and 3 are the parts; the whole is 8.", "mistake": "Says 5 as the whole."}},
   {"n": 12, "say": "Let's find the small groups.", "ask": "What do you see?", "look_for": {"right": "5 and 2 are the parts; the whole is 7.", "mistake": "Says 8: counts a dot twice."}},
   {"n": 13, "say": "Let's see 7 a different way.", "ask": "What are the parts now?", "look_for": {"right": "4 and 3 are the parts; the whole is 7.", "mistake": "Counts in ones and loses track."}},
-  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What is the whole?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 5: one part only."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 5: one part only."}},
-  {"n": 16, "say": "Say the parts, then show 7 another way.", "ask": "What is the whole?", "look_for": {"right": "6 and 1: the whole is 7; then like 4 and 3.", "mistake": "Counts in ones before speaking."}},
-  {"n": 17, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "8 (2 and 6).", "mistake": "Circles 2: one part only."}},
-  {"n": 18, "say": "Draw a loop around each part.", "ask": "How many in each part?", "look_for": {"right": "A loop around the 4 and a loop around the 2.", "mistake": "Draws one loop around all."}},
-  {"n": 19, "say": "Color 7 in 2 parts: red and blue.", "ask": "How many red, how many blue?", "look_for": {"right": "7 in 2 parts, like 4 red and 3 blue.", "mistake": "Leaves dots white."}},
-  {"n": 20, "say": "Find the card that shows 8.", "ask": "Which card shows 8?", "look_for": {"right": "The bottom card (4 and 4 make 8).", "mistake": "Circles 4 and 3: that is 7."}}
+  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What is the whole?", "look_for": {"right": "6 (5 and 1)", "mistake": "Circles 5: one part only."}},
+  {"n": 15, "say": "Now find the parts of the next one.", "ask": "What is the whole?", "look_for": {"right": "7 (5 and 2)", "mistake": "Circles 5: one part only."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 5: one part only."}},
+  {"n": 17, "say": "Say the parts, then show 7 another way.", "ask": "What is the whole?", "look_for": {"right": "6 and 1: the whole is 7; then like 4 and 3.", "mistake": "Counts in ones before speaking."}},
+  {"n": 18, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "8 (2 and 6).", "mistake": "Circles 2: one part only."}},
+  {"n": 19, "say": "Draw a loop around each part.", "ask": "How many in each part?", "look_for": {"right": "A loop around the 4 and a loop around the 2.", "mistake": "Draws one loop around all."}},
+  {"n": 20, "say": "Color 7 in 2 parts: red and blue.", "ask": "How many red, how many blue?", "look_for": {"right": "7 in 2 parts, like 4 red and 3 blue.", "mistake": "Leaves dots white."}},
+  {"n": 21, "say": "Find the card that shows 8.", "ask": "Which card shows 8?", "look_for": {"right": "The bottom card (4 and 4 make 8).", "mistake": "Circles 4 and 3: that is 7."}}
  ]}

@@ -28,8 +28,24 @@
     "mistake": "Writing 6, only 1 fifth."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 0.3 × 6?", "look_for": {"right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)", "mistake": "Writing 18 or 0.18."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 8.4 ÷ 4?", "look_for": {"right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)", "mistake": "Writing 2.01."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 0.3 × 6?",
+   "look_for": {
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
+    "mistake": "Writing 18 or 0.18."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 8.4 ÷ 4?",
+   "look_for": {
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
+    "mistake": "Writing 2.01."
+   }
+  },
   {
    "n": 6,
    "say": "Draw the bar, then choose × or ÷.",

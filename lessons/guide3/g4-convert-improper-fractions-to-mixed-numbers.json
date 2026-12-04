@@ -28,8 +28,24 @@
     "mistake": "Says yes: thinks every odd number is prime."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which is the mixed number: 7/3 or 2 1/3?", "look_for": {"right": "5: 4 · 6: 2 1/3 · 7: 3 r 2", "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Which is the mixed number: 7/3 or 2 1/3?", "look_for": {"right": "5: 4 · 6: 2 1/3 · 7: 3 r 2", "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is the mixed number: 7/3 or 2 1/3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 1/3 · 7: 3 r 2",
+    "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which is the mixed number: 7/3 or 2 1/3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 1/3 · 7: 3 r 2",
+    "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

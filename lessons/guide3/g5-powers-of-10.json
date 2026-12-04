@@ -28,8 +28,24 @@
     "mistake": "Writing 54 by multiplying."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 34 × 10?", "look_for": {"right": "5: 340 · 6: 50 · 7: 30", "mistake": "Writing 3,400."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many tens are in 300?", "look_for": {"right": "5: 340 · 6: 50 · 7: 30", "mistake": "Saying 3."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 34 × 10?",
+   "look_for": {
+    "right": "5: 340 · 6: 50 · 7: 30",
+    "mistake": "Writing 3,400."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many tens are in 300?",
+   "look_for": {
+    "right": "5: 340 · 6: 50 · 7: 30",
+    "mistake": "Saying 3."
+   }
+  },
   {
    "n": 6,
    "say": "× 100 moves the digits 2 places to the left.",

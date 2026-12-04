@@ -28,8 +28,24 @@
     "mistake": "Forgetting to add the carried digits."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 28 × 3?", "look_for": {"right": "5: 84 · 6: 1 · 7: 4", "mistake": "Writing 64 by forgetting to carry."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many tenths are in 0.4?", "look_for": {"right": "5: 84 · 6: 1 · 7: 4", "mistake": "Saying 40."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 28 × 3?",
+   "look_for": {
+    "right": "5: 84 · 6: 1 · 7: 4",
+    "mistake": "Writing 64 by forgetting to carry."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many tenths are in 0.4?",
+   "look_for": {
+    "right": "5: 84 · 6: 1 · 7: 4",
+    "mistake": "Saying 40."
+   }
+  },
   {
    "n": 6,
    "say": "Exchange 10 tenths for 1 one.",

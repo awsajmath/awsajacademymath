@@ -28,8 +28,24 @@
     "mistake": "Writes 63 or 81 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What comes after 3, 2, 1?", "look_for": {"right": "5: 0 · 6: 6 °C · 7: 0", "mistake": "Writes −1 in box A: skips 0."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What comes after 3, 2, 1?", "look_for": {"right": "5: 0 · 6: 6 °C · 7: 0", "mistake": "Writes −1 in box A: skips 0."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What comes after 3, 2, 1?",
+   "look_for": {
+    "right": "5: 0 · 6: 6 °C · 7: 0",
+    "mistake": "Writes −1 in box A: skips 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What comes after 3, 2, 1?",
+   "look_for": {
+    "right": "5: 0 · 6: 6 °C · 7: 0",
+    "mistake": "Writes −1 in box A: skips 0."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

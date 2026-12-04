@@ -28,8 +28,24 @@
     "mistake": "Writing 3.6 or 0.306."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3/7 in fourteenths?", "look_for": {"right": "5: 3/7 &lt; 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )", "mistake": "Writing 3/14."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is 7/12 greater than 1/2?", "look_for": {"right": "5: 3/7 &lt; 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )", "mistake": "Saying no because 7/12 looks small."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/7 in fourteenths?",
+   "look_for": {
+    "right": "5: 3/7 &lt; 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )",
+    "mistake": "Writing 3/14."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is 7/12 greater than 1/2?",
+   "look_for": {
+    "right": "5: 3/7 &lt; 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )",
+    "mistake": "Saying no because 7/12 looks small."
+   }
+  },
   {
    "n": 6,
    "say": "Same numerator: the greater the denominator, the smaller the parts.",

@@ -28,8 +28,24 @@
     "mistake": "Writing 3,400,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What are the factor pairs of 30?", "look_for": {"right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210", "mistake": "Writing 2 × 28."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 840 ÷ 4?", "look_for": {"right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210", "mistake": "Writing 420."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the factor pairs of 30?",
+   "look_for": {
+    "right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210",
+    "mistake": "Writing 2 × 28."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 840 ÷ 4?",
+   "look_for": {
+    "right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210",
+    "mistake": "Writing 420."
+   }
+  },
   {
    "n": 6,
    "say": "Split the divisor into a factor pair and divide twice.",

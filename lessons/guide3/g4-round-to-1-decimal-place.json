@@ -28,8 +28,24 @@
     "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number is at the arrow?", "look_for": {"right": "5: 4.15 · 6: Yes · 7: 5", "mistake": "Writes 4.5 in box A: counts each mark as a tenth."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What number is at the arrow?", "look_for": {"right": "5: 4.15 · 6: Yes · 7: 5", "mistake": "Writes 4.5 in box A: counts each mark as a tenth."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "5: 4.15 · 6: Yes · 7: 5",
+    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "5: 4.15 · 6: Yes · 7: 5",
+    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

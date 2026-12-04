@@ -28,8 +28,24 @@
     "mistake": "Writing 60."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3/8 of 56?", "look_for": {"right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )", "mistake": "Writing 7, only 1 eighth."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is the blue part more or less than half?", "look_for": {"right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )", "mistake": "Saying more because 3 and 8 look big."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/8 of 56?",
+   "look_for": {
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Writing 7, only 1 eighth."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is the blue part more or less than half?",
+   "look_for": {
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Saying more because 3 and 8 look big."
+   }
+  },
   {
    "n": 6,
    "say": "Find the fraction of the circle, then the fraction of the total.",

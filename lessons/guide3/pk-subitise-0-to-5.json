@@ -12,9 +12,11 @@
   {"n": 10, "say": "Look fast, then show your fingers.", "ask": "How do you know?", "look_for": {"right": "5 candles: I can subitize 5.", "mistake": "Says 4: sees the 4 and misses the 1."}},
   {"n": 11, "say": "The dots moved, but none were added.", "ask": "Is it the same amount?", "look_for": {"right": "4 and 4: the same amount in a new pattern.", "mistake": "Says the new pattern has more."}},
   {"n": 12, "say": "Turn over 2 cards and say how many.", "ask": "Same amount?", "look_for": {"right": "3 dots and the plate of 3; blank card and empty plate.", "mistake": "Matches cards by color, not by how many."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many candles?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0", "mistake": "Circles 1 for the empty plate, not 0."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "How many dots on the empty plate?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0", "mistake": "Circles 1 for the empty plate, not 0."}},
-  {"n": 15, "say": "Look at each plate, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "5, then 0 (a closed hand).", "mistake": "Shows 1 finger for the empty plate."}},
-  {"n": 16, "say": "Look at each plate, then draw a line.", "ask": "Which number goes with 4 dots?", "look_for": {"right": "4 dots to 4; 1 dot to 1.", "mistake": "Matches 4 dots to 1."}},
-  {"n": 17, "say": "Make a pattern you can see.", "ask": "Can you see 4?", "look_for": {"right": "4 dots (any pattern).", "mistake": "Draws 5 dots or keeps adding dots."}}
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many candles?", "look_for": {"right": "2", "mistake": "Circles 1: counts the candles too fast."}},
+  {"n": 14, "say": "Now look at the dots.", "ask": "How many dots?", "look_for": {"right": "3", "mistake": "Counts one dot twice and circles 4."}},
+  {"n": 15, "say": "Look at the empty plate.", "ask": "How many dots on the empty plate?", "look_for": {"right": "0", "mistake": "Circles 1 for the empty plate, not 0."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "How many dots on the empty plate?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0", "mistake": "Circles 1 for the empty plate, not 0."}},
+  {"n": 17, "say": "Look at each plate, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "5, then 0 (a closed hand).", "mistake": "Shows 1 finger for the empty plate."}},
+  {"n": 18, "say": "Look at each plate, then draw a line.", "ask": "Which number goes with 4 dots?", "look_for": {"right": "4 dots to 4; 1 dot to 1.", "mistake": "Matches 4 dots to 1."}},
+  {"n": 19, "say": "Make a pattern you can see.", "ask": "Can you see 4?", "look_for": {"right": "4 dots (any pattern).", "mistake": "Draws 5 dots or keeps adding dots."}}
  ]}

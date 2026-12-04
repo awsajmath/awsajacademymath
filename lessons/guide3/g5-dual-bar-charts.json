@@ -28,8 +28,24 @@
     "mistake": "Adding: 12."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many children chose apples?", "look_for": {"right": "5: 8 · 6: 8 · 7: 5", "mistake": "Counting the lines, not reading the scale."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many more is 13 than 8?", "look_for": {"right": "5: 8 · 6: 8 · 7: 5", "mistake": "Writing 21 by adding."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many children chose apples?",
+   "look_for": {
+    "right": "5: 8 · 6: 8 · 7: 5",
+    "mistake": "Counting the lines, not reading the scale."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many more is 13 than 8?",
+   "look_for": {
+    "right": "5: 8 · 6: 8 · 7: 5",
+    "mistake": "Writing 21 by adding."
+   }
+  },
   {
    "n": 6,
    "say": "Read the key, read the scale, then read across from the top of the bar.",

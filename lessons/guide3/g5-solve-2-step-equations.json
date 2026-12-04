@@ -28,8 +28,24 @@
     "mistake": "Writing 7,208: forgets to regroup."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is a if 3a = 30?", "look_for": {"right": "5: 16 · 6: 10 · 7: b) − 5", "mistake": "Writing 24 for 5: adds 4."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What undoes + 5?", "look_for": {"right": "5: 16 · 6: 10 · 7: b) − 5", "mistake": "Writing 27 for 6: takes away 3."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is a if 3a = 30?",
+   "look_for": {
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 24 for 5: adds 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What undoes + 5?",
+   "look_for": {
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 27 for 6: takes away 3."
+   }
+  },
   {
    "n": 6,
    "say": "Undo the + or − first, then the × or ÷.",

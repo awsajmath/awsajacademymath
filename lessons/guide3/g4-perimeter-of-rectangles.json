@@ -28,8 +28,24 @@
     "mistake": "Writes 427 in box 4: takes the small digit from the big one."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How long is the blue line?", "look_for": {"right": "5: 5 · 6: 22 · 7: 14", "mistake": "Writes 6 in box A: counts the marks, not the spaces."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How long is the blue line?", "look_for": {"right": "5: 5 · 6: 22 · 7: 14", "mistake": "Writes 6 in box A: counts the marks, not the spaces."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How long is the blue line?",
+   "look_for": {
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box A: counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How long is the blue line?",
+   "look_for": {
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box A: counts the marks, not the spaces."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

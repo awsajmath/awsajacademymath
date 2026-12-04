@@ -28,8 +28,24 @@
     "mistake": "Writes QR 1.25: forgets the 0.05."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 480 ÷ 4?", "look_for": {"right": "5: 120 · 6: 282 · 7: 10", "mistake": "Writes 12: forgets the 0."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 480 ÷ 4?", "look_for": {"right": "5: 120 · 6: 282 · 7: 10", "mistake": "Writes 12: forgets the 0."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 480 ÷ 4?",
+   "look_for": {
+    "right": "5: 120 · 6: 282 · 7: 10",
+    "mistake": "Writes 12: forgets the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 480 ÷ 4?",
+   "look_for": {
+    "right": "5: 120 · 6: 282 · 7: 10",
+    "mistake": "Writes 12: forgets the 0."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

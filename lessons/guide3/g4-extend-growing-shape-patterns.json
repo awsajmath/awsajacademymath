@@ -28,8 +28,24 @@
     "mistake": "Picks 2/3: thinks a bigger bottom number is bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What shape comes next?", "look_for": {"right": "5: 5 · 6: 11 · 7: circle", "mistake": "Says triangle: does not follow the order."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What shape comes next?", "look_for": {"right": "5: 5 · 6: 11 · 7: circle", "mistake": "Says triangle: does not follow the order."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What shape comes next?",
+   "look_for": {
+    "right": "5: 5 · 6: 11 · 7: circle",
+    "mistake": "Says triangle: does not follow the order."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What shape comes next?",
+   "look_for": {
+    "right": "5: 5 · 6: 11 · 7: circle",
+    "mistake": "Says triangle: does not follow the order."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

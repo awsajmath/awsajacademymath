@@ -28,8 +28,24 @@
     "mistake": "Writes 14: adds only 2 sides."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1 straight line = ___ °?", "look_for": {"right": "5: 90 · 6: 180 · 7: 120", "mistake": "Says 360: mixes up a straight line and a full turn."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1 straight line = ___ °?", "look_for": {"right": "5: 90 · 6: 180 · 7: 120", "mistake": "Says 360: mixes up a straight line and a full turn."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1 straight line = ___ °?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 120",
+    "mistake": "Says 360: mixes up a straight line and a full turn."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1 straight line = ___ °?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 120",
+    "mistake": "Says 360: mixes up a straight line and a full turn."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

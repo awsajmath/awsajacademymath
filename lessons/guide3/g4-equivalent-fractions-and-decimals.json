@@ -28,8 +28,24 @@
     "mistake": "Picks 3/8 or 5/8: does not see that 4 is half of 8."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1/2 = ___ hundredths?", "look_for": {"right": "5: 0.25 · 6: 50/100 · 7: 4", "mistake": "Writes 12/100: copies the digits."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1/2 = ___ hundredths?", "look_for": {"right": "5: 0.25 · 6: 50/100 · 7: 4", "mistake": "Writes 12/100: copies the digits."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1/2 = ___ hundredths?",
+   "look_for": {
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
+    "mistake": "Writes 12/100: copies the digits."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1/2 = ___ hundredths?",
+   "look_for": {
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
+    "mistake": "Writes 12/100: copies the digits."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

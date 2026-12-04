@@ -28,8 +28,24 @@
     "mistake": "Writing 9 for box 2: adds 3 + 4 + 2."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 2 × 2 × 2?", "look_for": {"right": "5: 16 · 6: 8 · 7: 12", "mistake": "Writing 6 for 6: adds the 2s."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 4 × 4?", "look_for": {"right": "5: 16 · 6: 8 · 7: 12", "mistake": "Writing 8 for 5: does 4 + 4."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2 × 2 × 2?",
+   "look_for": {
+    "right": "5: 16 · 6: 8 · 7: 12",
+    "mistake": "Writing 6 for 6: adds the 2s."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 4 × 4?",
+   "look_for": {
+    "right": "5: 16 · 6: 8 · 7: 12",
+    "mistake": "Writing 8 for 5: does 4 + 4."
+   }
+  },
   {
    "n": 6,
    "say": "Square means times itself; cube means times itself, then times itself again.",

@@ -28,8 +28,24 @@
     "mistake": "Circling 91 for box 2: guesses it divides by 3."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which axis goes up?", "look_for": {"right": "5: 4 · 6: the y-axis · 7: 5", "mistake": "Choosing the x-axis for 6."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "In (5, 7), which number comes first?", "look_for": {"right": "5: 4 · 6: the y-axis · 7: 5", "mistake": "Writing 7 for 7."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which axis goes up?",
+   "look_for": {
+    "right": "5: 4 · 6: the y-axis · 7: 5",
+    "mistake": "Choosing the x-axis for 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "In (5, 7), which number comes first?",
+   "look_for": {
+    "right": "5: 4 · 6: the y-axis · 7: 5",
+    "mistake": "Writing 7 for 7."
+   }
+  },
   {
    "n": 6,
    "say": "Start at the origin, go across, then go up.",

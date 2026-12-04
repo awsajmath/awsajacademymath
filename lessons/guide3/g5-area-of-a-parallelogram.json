@@ -28,8 +28,24 @@
     "mistake": "Writing 30 inches."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the area of a 6 cm by 4 cm rectangle?", "look_for": {"right": "5: 24 cm² · 6: 36 · 7: 4", "mistake": "Adding the sides: 20 cm."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What times 6 makes 24?", "look_for": {"right": "5: 24 cm² · 6: 36 · 7: 4", "mistake": "Writing 18 (24 − 6)."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the area of a 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
+    "mistake": "Adding the sides: 20 cm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What times 6 makes 24?",
+   "look_for": {
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
+    "mistake": "Writing 18 (24 − 6)."
+   }
+  },
   {
    "n": 6,
    "say": "Area is base × perpendicular height.",

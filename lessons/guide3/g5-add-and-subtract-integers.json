@@ -28,8 +28,24 @@
     "mistake": "Rounding down to 4,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 623 + 358?", "look_for": {"right": "5: 981 · 6: 1 · 7: M", "mistake": "Forgetting to carry: 971."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 981 · 6: 1 · 7: M", "mistake": "Not carrying the 1 ten in 3 + 8 = 11."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 623 + 358?",
+   "look_for": {
+    "right": "5: 981 · 6: 1 · 7: M",
+    "mistake": "Forgetting to carry: 971."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many ones make 1 ten?",
+   "look_for": {
+    "right": "5: 981 · 6: 1 · 7: M",
+    "mistake": "Not carrying the 1 ten in 3 + 8 = 11."
+   }
+  },
   {
    "n": 6,
    "say": "Line up the ones, add from the right, and exchange when a column has 10 or more.",

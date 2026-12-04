@@ -28,8 +28,24 @@
     "mistake": "Writes 200: thinks 1 hour is 100 minutes."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1, 0, ___, −2?", "look_for": {"right": "5: < · 6: −1 · 7: 53", "mistake": "Writes 1: forgets the numbers go down past 0."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1, 0, ___, −2?", "look_for": {"right": "5: < · 6: −1 · 7: 53", "mistake": "Writes 1: forgets the numbers go down past 0."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1, 0, ___, −2?",
+   "look_for": {
+    "right": "5: < · 6: −1 · 7: 53",
+    "mistake": "Writes 1: forgets the numbers go down past 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1, 0, ___, −2?",
+   "look_for": {
+    "right": "5: < · 6: −1 · 7: 53",
+    "mistake": "Writes 1: forgets the numbers go down past 0."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

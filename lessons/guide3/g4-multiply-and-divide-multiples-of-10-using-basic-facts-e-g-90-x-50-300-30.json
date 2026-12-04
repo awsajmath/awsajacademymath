@@ -28,8 +28,24 @@
     "mistake": "Writes >: compares the last digits."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 10 × 45?", "look_for": {"right": "5: 42 · 6: 450 · 7: 9", "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 10 × 45?", "look_for": {"right": "5: 42 · 6: 450 · 7: 9", "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10 × 45?",
+   "look_for": {
+    "right": "5: 42 · 6: 450 · 7: 9",
+    "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 10 × 45?",
+   "look_for": {
+    "right": "5: 42 · 6: 450 · 7: 9",
+    "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

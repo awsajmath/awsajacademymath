@@ -28,8 +28,24 @@
     "mistake": "Writing 145° for box 3: takes away only 35°."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number is 2 left of 1?", "look_for": {"right": "5: (2, −3) · 6: −1 · 7: slide", "mistake": "Writing 3 for 6: counts right."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is a translation a slide, a flip or a turn?", "look_for": {"right": "5: (2, −3) · 6: −1 · 7: slide", "mistake": "Writing (2, 3) for 5: drops the negative sign."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is 2 left of 1?",
+   "look_for": {
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
+    "mistake": "Writing 3 for 6: counts right."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is a translation a slide, a flip or a turn?",
+   "look_for": {
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
+    "mistake": "Writing (2, 3) for 5: drops the negative sign."
+   }
+  },
   {
    "n": 6,
    "say": "A translation slides a shape; every vertex moves the same way.",

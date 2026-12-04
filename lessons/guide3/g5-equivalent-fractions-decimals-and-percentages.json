@@ -28,8 +28,24 @@
     "mistake": "Writing 4.5."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What does 31% mean?", "look_for": {"right": "5: 100 · 6: 80 · 7: 10", "mistake": "Saying 31 out of 10."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many hundredths are in 0.1?", "look_for": {"right": "5: 100 · 6: 80 · 7: 10", "mistake": "Saying 1."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What does 31% mean?",
+   "look_for": {
+    "right": "5: 100 · 6: 80 · 7: 10",
+    "mistake": "Saying 31 out of 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many hundredths are in 0.1?",
+   "look_for": {
+    "right": "5: 100 · 6: 80 · 7: 10",
+    "mistake": "Saying 1."
+   }
+  },
   {
    "n": 6,
    "say": "Hundredths are the bridge between fractions, decimals and percents.",

@@ -28,8 +28,24 @@
     "mistake": "Says line segment: does not see the arrow at one end."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which holds more: a gallon or a cup?", "look_for": {"right": "5: 20 · 6: 60 minutes · 7: gallon", "mistake": "Says cup: mixes up the sizes of the units."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Which holds more: a gallon or a cup?", "look_for": {"right": "5: 20 · 6: 60 minutes · 7: gallon", "mistake": "Says cup: mixes up the sizes of the units."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which holds more: a gallon or a cup?",
+   "look_for": {
+    "right": "5: 20 · 6: 60 minutes · 7: gallon",
+    "mistake": "Says cup: mixes up the sizes of the units."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which holds more: a gallon or a cup?",
+   "look_for": {
+    "right": "5: 20 · 6: 60 minutes · 7: gallon",
+    "mistake": "Says cup: mixes up the sizes of the units."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

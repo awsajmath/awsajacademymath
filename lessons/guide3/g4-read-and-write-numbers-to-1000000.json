@@ -28,8 +28,24 @@
     "mistake": "Writes 64 or 81 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the value of the 2 in 214,254?", "look_for": {"right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010", "mistake": "Writes 2 in box B: gives the digit, not its value."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the value of the 2 in 214,254?", "look_for": {"right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010", "mistake": "Writes 2 in box B: gives the digit, not its value."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 2 in 214,254?",
+   "look_for": {
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
+    "mistake": "Writes 2 in box B: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 2 in 214,254?",
+   "look_for": {
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
+    "mistake": "Writes 2 in box B: gives the digit, not its value."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

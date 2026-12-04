@@ -28,8 +28,24 @@
     "mistake": "Writes 47,000: rounds up when the hundreds digit is 3."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 4,714 + 4,561?", "look_for": {"right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275", "mistake": "Writes 8,275: forgets the exchanged 1 thousand."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 4,714 + 4,561?", "look_for": {"right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275", "mistake": "Writes 8,275: forgets the exchanged 1 thousand."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4,714 + 4,561?",
+   "look_for": {
+    "right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275",
+    "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 4,714 + 4,561?",
+   "look_for": {
+    "right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275",
+    "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

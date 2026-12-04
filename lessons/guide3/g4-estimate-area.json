@@ -28,8 +28,24 @@
     "mistake": "Writes 2: does not double the top number."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the area of the shape?", "look_for": {"right": "5: 6 cm² · 6: 1 · 7: 12 cm²", "mistake": "Counts the corners, not the squares."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the area of the shape?", "look_for": {"right": "5: 6 cm² · 6: 1 · 7: 12 cm²", "mistake": "Counts the corners, not the squares."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
+    "mistake": "Counts the corners, not the squares."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
+    "mistake": "Counts the corners, not the squares."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

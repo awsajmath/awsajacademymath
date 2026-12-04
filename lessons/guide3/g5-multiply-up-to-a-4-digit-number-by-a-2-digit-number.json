@@ -28,8 +28,24 @@
     "mistake": "Writing 7,371 by forgetting to carry."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 147 × 6?", "look_for": {"right": "5: 882 · 6: 720 · 7: 43,452", "mistake": "Writing 642 by forgetting to carry."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 12 × 60?", "look_for": {"right": "5: 882 · 6: 720 · 7: 43,452", "mistake": "Writing 72."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 147 × 6?",
+   "look_for": {
+    "right": "5: 882 · 6: 720 · 7: 43,452",
+    "mistake": "Writing 642 by forgetting to carry."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 × 60?",
+   "look_for": {
+    "right": "5: 882 · 6: 720 · 7: 43,452",
+    "mistake": "Writing 72."
+   }
+  },
   {
    "n": 6,
    "say": "Multiply by the ones, then by the tens, then add.",

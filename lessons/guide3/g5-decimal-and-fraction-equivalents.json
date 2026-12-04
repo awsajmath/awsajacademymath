@@ -28,8 +28,24 @@
     "mistake": "Writing 48,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 2/5 in tenths?", "look_for": {"right": "5: 0.7 · 6: 4/10 · 7: 0.5", "mistake": "Writing 2/10."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 1/2 as a decimal?", "look_for": {"right": "5: 0.7 · 6: 4/10 · 7: 0.5", "mistake": "Writing 1.2."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/5 in tenths?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
+    "mistake": "Writing 2/10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 1/2 as a decimal?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
+    "mistake": "Writing 1.2."
+   }
+  },
   {
    "n": 6,
    "say": "Make the denominator 10, 100 or 1,000, then read the decimal.",

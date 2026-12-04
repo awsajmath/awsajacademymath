@@ -28,8 +28,24 @@
     "mistake": "Writes 13: adds 9 + 4 and does not double it."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Angles on a straight line: 70° and?", "look_for": {"right": "5: 360 · 6: 110 · 7: 230", "mistake": "Writes 290: uses 360°, not 180°."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Angles on a straight line: 70° and?", "look_for": {"right": "5: 360 · 6: 110 · 7: 230", "mistake": "Writes 290: uses 360°, not 180°."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Angles on a straight line: 70° and?",
+   "look_for": {
+    "right": "5: 360 · 6: 110 · 7: 230",
+    "mistake": "Writes 290: uses 360°, not 180°."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Angles on a straight line: 70° and?",
+   "look_for": {
+    "right": "5: 360 · 6: 110 · 7: 230",
+    "mistake": "Writes 290: uses 360°, not 180°."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

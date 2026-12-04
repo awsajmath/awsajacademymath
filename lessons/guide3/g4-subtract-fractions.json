@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 7/10 − 3/10?", "look_for": {"right": "5: 4/10 · 6: 6/8 · 7: 3", "mistake": "Writes 4/0 in box A: subtracts the denominators."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 7/10 − 3/10?", "look_for": {"right": "5: 4/10 · 6: 6/8 · 7: 3", "mistake": "Writes 4/0 in box A: subtracts the denominators."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 7/10 − 3/10?",
+   "look_for": {
+    "right": "5: 4/10 · 6: 6/8 · 7: 3",
+    "mistake": "Writes 4/0 in box A: subtracts the denominators."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 7/10 − 3/10?",
+   "look_for": {
+    "right": "5: 4/10 · 6: 6/8 · 7: 3",
+    "mistake": "Writes 4/0 in box A: subtracts the denominators."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

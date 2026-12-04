@@ -28,8 +28,24 @@
     "mistake": "Writes 3%: mixes up tenths and hundredths."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 34 hundredths as a decimal?", "look_for": {"right": "5: 0.1 · 6: 0.34 · 7: 0.01", "mistake": "Writes 3.4: puts the point in the wrong place."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 34 hundredths as a decimal?", "look_for": {"right": "5: 0.1 · 6: 0.34 · 7: 0.01", "mistake": "Writes 3.4: puts the point in the wrong place."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 34 hundredths as a decimal?",
+   "look_for": {
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
+    "mistake": "Writes 3.4: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 34 hundredths as a decimal?",
+   "look_for": {
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
+    "mistake": "Writes 3.4: puts the point in the wrong place."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

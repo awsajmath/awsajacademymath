@@ -28,8 +28,24 @@
     "mistake": "Writing 2,005 or 250."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What do the angles in a quadrilateral add to?", "look_for": {"right": "5: 180 · 6: 360 · 7: 540", "mistake": "Saying 180."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 180 × 3?", "look_for": {"right": "5: 180 · 6: 360 · 7: 540", "mistake": "Writing 360 or 480."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What do the angles in a quadrilateral add to?",
+   "look_for": {
+    "right": "5: 180 · 6: 360 · 7: 540",
+    "mistake": "Saying 180."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 180 × 3?",
+   "look_for": {
+    "right": "5: 180 · 6: 360 · 7: 540",
+    "mistake": "Writing 360 or 480."
+   }
+  },
   {
    "n": 6,
    "say": "Split the polygon into triangles from 1 vertex.",

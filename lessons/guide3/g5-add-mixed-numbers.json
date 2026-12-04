@@ -28,8 +28,24 @@
     "mistake": "Writing 7/16 by adding the denominators."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 19/15 as a mixed number?", "look_for": {"right": "5: 1 4/15 · 6: 8/12 · 7: 11/12", "mistake": "Writing 4 1/15 or 1 19/15."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How do you change 2/3 into twelfths?", "look_for": {"right": "5: 1 4/15 · 6: 8/12 · 7: 11/12", "mistake": "Writing 2/12."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 19/15 as a mixed number?",
+   "look_for": {
+    "right": "5: 1 4/15 · 6: 8/12 · 7: 11/12",
+    "mistake": "Writing 4 1/15 or 1 19/15."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How do you change 2/3 into twelfths?",
+   "look_for": {
+    "right": "5: 1 4/15 · 6: 8/12 · 7: 11/12",
+    "mistake": "Writing 2/12."
+   }
+  },
   {
    "n": 6,
    "say": "Add the wholes, then add the parts with a common denominator.",

@@ -28,8 +28,24 @@
     "mistake": "Circles 9, 15 or 21: thinks every odd number is prime."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1/3 = ___ /6?", "look_for": {"right": "5: 2/6 · 6: 3/6 · 7: 4", "mistake": "Writes 1/6: changes only the denominator."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1/3 = ___ /6?", "look_for": {"right": "5: 2/6 · 6: 3/6 · 7: 4", "mistake": "Writes 1/6: changes only the denominator."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1/3 = ___ /6?",
+   "look_for": {
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
+    "mistake": "Writes 1/6: changes only the denominator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1/3 = ___ /6?",
+   "look_for": {
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
+    "mistake": "Writes 1/6: changes only the denominator."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

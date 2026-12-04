@@ -28,8 +28,24 @@
     "mistake": "Writes 7: adds 4 + 3."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 2/5 = ___ /20?", "look_for": {"right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)", "mistake": "Writes 2/20: changes only the denominator."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 2/5 = ___ /20?", "look_for": {"right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)", "mistake": "Writes 2/20: changes only the denominator."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 2/5 = ___ /20?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
+    "mistake": "Writes 2/20: changes only the denominator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 2/5 = ___ /20?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
+    "mistake": "Writes 2/20: changes only the denominator."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

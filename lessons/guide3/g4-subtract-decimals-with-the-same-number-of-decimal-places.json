@@ -28,8 +28,24 @@
     "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many tenths make 1 one?", "look_for": {"right": "5: 10 · 6: 10 · 7: 3.3", "mistake": "Writes 1 in box A: mixes up ones and tenths."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many tenths make 1 one?", "look_for": {"right": "5: 10 · 6: 10 · 7: 3.3", "mistake": "Writes 1 in box A: mixes up ones and tenths."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths make 1 one?",
+   "look_for": {
+    "right": "5: 10 · 6: 10 · 7: 3.3",
+    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many tenths make 1 one?",
+   "look_for": {
+    "right": "5: 10 · 6: 10 · 7: 3.3",
+    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

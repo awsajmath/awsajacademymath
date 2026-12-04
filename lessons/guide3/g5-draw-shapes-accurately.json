@@ -28,8 +28,24 @@
     "mistake": "Writing 40, the area."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How long is the pencil?", "look_for": {"right": "5: 7 · 6: 50 · 7: 70", "mistake": "Starting the count at 1, not 0."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What does the protractor read?", "look_for": {"right": "5: 7 · 6: 50 · 7: 70", "mistake": "Reading the outer scale: 130°."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How long is the pencil?",
+   "look_for": {
+    "right": "5: 7 · 6: 50 · 7: 70",
+    "mistake": "Starting the count at 1, not 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What does the protractor read?",
+   "look_for": {
+    "right": "5: 7 · 6: 50 · 7: 70",
+    "mistake": "Reading the outer scale: 130°."
+   }
+  },
   {
    "n": 6,
    "say": "Draw the base, then the angles, then join and check.",

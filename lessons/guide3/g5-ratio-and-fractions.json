@@ -28,8 +28,24 @@
     "mistake": "Writing 5,393 by forgetting to carry."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is red to blue?", "look_for": {"right": "5: a) 3/4 · 6: 2 : 5 · 7: 5", "mistake": "Writing 5 : 2."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many parts does 2 : 3 have altogether?", "look_for": {"right": "5: a) 3/4 · 6: 2 : 5 · 7: 5", "mistake": "Saying 3."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is red to blue?",
+   "look_for": {
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
+    "mistake": "Writing 5 : 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many parts does 2 : 3 have altogether?",
+   "look_for": {
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
+    "mistake": "Saying 3."
+   }
+  },
   {
    "n": 6,
    "say": "Count the whole first.",

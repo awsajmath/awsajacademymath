@@ -28,8 +28,24 @@
     "mistake": "Writes 54 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many children chose banana?", "look_for": {"right": "5: 12 · 6: 18 · 7: 72", "mistake": "Writes 8 in box A: reads the top row."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many children chose banana?", "look_for": {"right": "5: 12 · 6: 18 · 7: 72", "mistake": "Writes 8 in box A: reads the top row."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many children chose banana?",
+   "look_for": {
+    "right": "5: 12 · 6: 18 · 7: 72",
+    "mistake": "Writes 8 in box A: reads the top row."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many children chose banana?",
+   "look_for": {
+    "right": "5: 12 · 6: 18 · 7: 72",
+    "mistake": "Writes 8 in box A: reads the top row."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

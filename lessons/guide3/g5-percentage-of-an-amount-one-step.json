@@ -28,8 +28,24 @@
     "mistake": "Saying 6, the number of faces."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1 quarter of 20?", "look_for": {"right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)", "mistake": "Writing 4 by dividing by 5."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 10% as a fraction?", "look_for": {"right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)", "mistake": "Writing 1/100."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1 quarter of 20?",
+   "look_for": {
+    "right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)",
+    "mistake": "Writing 4 by dividing by 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 10% as a fraction?",
+   "look_for": {
+    "right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)",
+    "mistake": "Writing 1/100."
+   }
+  },
   {
    "n": 6,
    "say": "50% divide by 2, 25% divide by 4, 10% divide by 10.",

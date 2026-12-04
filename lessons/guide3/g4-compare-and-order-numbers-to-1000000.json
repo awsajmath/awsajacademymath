@@ -28,8 +28,24 @@
     "mistake": "Writes 336: takes the smaller digit from the bigger in each column."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1,003 ___ 978?", "look_for": {"right": "5: > · 6: 40,000 · 7: 15,120", "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1,003 ___ 978?", "look_for": {"right": "5: > · 6: 40,000 · 7: 15,120", "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1,003 ___ 978?",
+   "look_for": {
+    "right": "5: > · 6: 40,000 · 7: 15,120",
+    "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1,003 ___ 978?",
+   "look_for": {
+    "right": "5: > · 6: 40,000 · 7: 15,120",
+    "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

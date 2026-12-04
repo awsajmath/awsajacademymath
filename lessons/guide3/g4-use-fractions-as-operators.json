@@ -28,8 +28,24 @@
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "5: 4 · 6: 2 · 7: 6/5", "mistake": "Writes 9 in box A: takes away instead of sharing."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "5: 4 · 6: 2 · 7: 6/5", "mistake": "Writes 9 in box A: takes away instead of sharing."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box A: takes away instead of sharing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box A: takes away instead of sharing."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

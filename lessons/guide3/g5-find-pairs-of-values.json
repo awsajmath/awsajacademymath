@@ -28,8 +28,24 @@
     "mistake": "Writing 8,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "If a + 3 = 10, what is a?", "look_for": {"right": "5: 6 · 6: 7 · 7: a) 3 × 4", "mistake": "Writing 13 by adding."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which is a factor pair of 12?", "look_for": {"right": "5: 6 · 6: 7 · 7: a) 3 × 4", "mistake": "Choosing 6 + 6, which is adding."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "If a + 3 = 10, what is a?",
+   "look_for": {
+    "right": "5: 6 · 6: 7 · 7: a) 3 × 4",
+    "mistake": "Writing 13 by adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is a factor pair of 12?",
+   "look_for": {
+    "right": "5: 6 · 6: 7 · 7: a) 3 × 4",
+    "mistake": "Choosing 6 + 6, which is adding."
+   }
+  },
   {
    "n": 6,
    "say": "Fix one unknown, work out the other, and go in order.",

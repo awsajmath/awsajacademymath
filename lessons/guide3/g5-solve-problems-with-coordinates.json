@@ -28,8 +28,24 @@
     "mistake": "Writing 3.05 for box 4."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many steps from −1 to 4?", "look_for": {"right": "5: (−3, 2) · 6: equal · 7: 5", "mistake": "Writing (2, −3) for P: swaps x and y."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which number comes first in a coordinate?", "look_for": {"right": "5: (−3, 2) · 6: equal · 7: 5", "mistake": "Writing 3 for 7: does 4 − 1."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many steps from −1 to 4?",
+   "look_for": {
+    "right": "5: (−3, 2) · 6: equal · 7: 5",
+    "mistake": "Writing (2, −3) for P: swaps x and y."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which number comes first in a coordinate?",
+   "look_for": {
+    "right": "5: (−3, 2) · 6: equal · 7: 5",
+    "mistake": "Writing 3 for 7: does 4 − 1."
+   }
+  },
   {
    "n": 6,
    "say": "On a horizontal line y stays the same; on a vertical line x stays the same.",

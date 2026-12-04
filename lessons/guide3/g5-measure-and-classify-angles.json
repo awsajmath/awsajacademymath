@@ -28,8 +28,24 @@
     "mistake": "Writing 300 m."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many degrees is a right angle?", "look_for": {"right": "5: 90 · 6: 180 · 7: 34", "mistake": "Saying 180."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 180 − 146?", "look_for": {"right": "5: 90 · 6: 180 · 7: 34", "mistake": "Writing 44."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many degrees is a right angle?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 34",
+    "mistake": "Saying 180."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 180 − 146?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 34",
+    "mistake": "Writing 44."
+   }
+  },
   {
    "n": 6,
    "say": "Compare with a right angle first, then measure.",

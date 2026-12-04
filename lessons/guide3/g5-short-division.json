@@ -28,8 +28,24 @@
     "mistake": "Writing 4,000,000 for box 2."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many hundreds make 1 thousand?", "look_for": {"right": "5: 7 · 6: 300 · 7: 10", "mistake": "Writing 30 for 900 ÷ 3."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 900 ÷ 3?", "look_for": {"right": "5: 7 · 6: 300 · 7: 10", "mistake": "Writing 100 for 7."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many hundreds make 1 thousand?",
+   "look_for": {
+    "right": "5: 7 · 6: 300 · 7: 10",
+    "mistake": "Writing 30 for 900 ÷ 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 900 ÷ 3?",
+   "look_for": {
+    "right": "5: 7 · 6: 300 · 7: 10",
+    "mistake": "Writing 100 for 7."
+   }
+  },
   {
    "n": 6,
    "say": "Start with the greatest place and carry what is left to the next place.",

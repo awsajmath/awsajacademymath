@@ -28,8 +28,24 @@
     "mistake": "Says no: does not know that 6 × 7 = 42."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?", "look_for": {"right": "5: 0.4 · 6: 100 · 7: 8", "mistake": "Picks 0: reads the tenths digit."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?", "look_for": {"right": "5: 0.4 · 6: 100 · 7: 8", "mistake": "Picks 0: reads the tenths digit."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
+   "look_for": {
+    "right": "5: 0.4 · 6: 100 · 7: 8",
+    "mistake": "Picks 0: reads the tenths digit."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
+   "look_for": {
+    "right": "5: 0.4 · 6: 100 · 7: 8",
+    "mistake": "Picks 0: reads the tenths digit."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

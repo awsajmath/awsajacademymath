@@ -28,8 +28,24 @@
     "mistake": "Writing 742."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 4,200 ÷ 100?", "look_for": {"right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42", "mistake": "Choosing 420."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the 6 worth in 5.06?", "look_for": {"right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42", "mistake": "Choosing 0.6."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4,200 ÷ 100?",
+   "look_for": {
+    "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
+    "mistake": "Choosing 420."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the 6 worth in 5.06?",
+   "look_for": {
+    "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
+    "mistake": "Choosing 0.6."
+   }
+  },
   {
    "n": 6,
    "say": "÷ 10 moves 1 place, ÷ 100 moves 2, ÷ 1,000 moves 3.",

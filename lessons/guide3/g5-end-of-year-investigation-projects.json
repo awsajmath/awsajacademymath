@@ -28,8 +28,24 @@
     "mistake": "Writing 3,346 by taking the smaller digit from the bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is QR 2.50 × 4?", "look_for": {"right": "5: QR 10 · 6: 15 · 7: 1/4", "mistake": "Writing QR 8.20."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What fraction is 6 out of 24?", "look_for": {"right": "5: QR 10 · 6: 15 · 7: 1/4", "mistake": "Writing 6/18."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is QR 2.50 × 4?",
+   "look_for": {
+    "right": "5: QR 10 · 6: 15 · 7: 1/4",
+    "mistake": "Writing QR 8.20."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What fraction is 6 out of 24?",
+   "look_for": {
+    "right": "5: QR 10 · 6: 15 · 7: 1/4",
+    "mistake": "Writing 6/18."
+   }
+  },
   {
    "n": 6,
    "say": "Ask a question, collect data, organize it, and explain.",

@@ -28,8 +28,24 @@
     "mistake": "Thinking every odd number is prime."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What undoes + 9?", "look_for": {"right": "5: 36 · 6: − 9 · 7: 7", "mistake": "Choosing + 9, the same step, to undo + 9."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How can you check that 12 × 7 = 84?", "look_for": {"right": "5: 36 · 6: − 9 · 7: 7", "mistake": "Writing 72 (84 − 12) instead of dividing."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What undoes + 9?",
+   "look_for": {
+    "right": "5: 36 · 6: − 9 · 7: 7",
+    "mistake": "Choosing + 9, the same step, to undo + 9."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How can you check that 12 × 7 = 84?",
+   "look_for": {
+    "right": "5: 36 · 6: − 9 · 7: 7",
+    "mistake": "Writing 72 (84 − 12) instead of dividing."
+   }
+  },
   {
    "n": 6,
    "say": "The input goes in, the function is the rule, and the output comes out.",

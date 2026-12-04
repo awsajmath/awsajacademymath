@@ -28,8 +28,24 @@
     "mistake": "Writing (2, 3)."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3/4 in twelfths?", "look_for": {"right": "5: 9/12 · 6: 6 · 7: 3", "mistake": "Writing 3/12."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is a common factor of 6 and 9?", "look_for": {"right": "5: 9/12 · 6: 6 · 7: 3", "mistake": "Choosing 2."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/4 in twelfths?",
+   "look_for": {
+    "right": "5: 9/12 · 6: 6 · 7: 3",
+    "mistake": "Writing 3/12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is a common factor of 6 and 9?",
+   "look_for": {
+    "right": "5: 9/12 · 6: 6 · 7: 3",
+    "mistake": "Choosing 2."
+   }
+  },
   {
    "n": 6,
    "say": "Divide both numbers by a common factor.",

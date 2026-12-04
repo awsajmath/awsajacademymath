@@ -28,8 +28,24 @@
     "mistake": "Writes 75 minutes: subtracts the numbers like whole numbers."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 47 × 3?", "look_for": {"right": "5: 210 · 6: 141 · 7: 644", "mistake": "Writes 121: forgets the exchanged 2 tens."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 47 × 3?", "look_for": {"right": "5: 210 · 6: 141 · 7: 644", "mistake": "Writes 121: forgets the exchanged 2 tens."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 47 × 3?",
+   "look_for": {
+    "right": "5: 210 · 6: 141 · 7: 644",
+    "mistake": "Writes 121: forgets the exchanged 2 tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 47 × 3?",
+   "look_for": {
+    "right": "5: 210 · 6: 141 · 7: 644",
+    "mistake": "Writes 121: forgets the exchanged 2 tens."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

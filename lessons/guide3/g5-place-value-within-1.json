@@ -28,8 +28,24 @@
     "mistake": "Writing 3,000,000."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many tenths are in 0.5?", "look_for": {"right": "5: 1 · 6: 5 · 7: 4", "mistake": "Saying 50."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "0.34 is 3 tenths and how many hundredths?", "look_for": {"right": "5: 1 · 6: 5 · 7: 4", "mistake": "Saying 34."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 0.5?",
+   "look_for": {
+    "right": "5: 1 · 6: 5 · 7: 4",
+    "mistake": "Saying 50."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "0.34 is 3 tenths and how many hundredths?",
+   "look_for": {
+    "right": "5: 1 · 6: 5 · 7: 4",
+    "mistake": "Saying 34."
+   }
+  },
   {
    "n": 6,
    "say": "10 of one place make 1 of the place to the left.",

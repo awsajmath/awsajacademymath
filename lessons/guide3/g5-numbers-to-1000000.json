@@ -28,8 +28,24 @@
     "mistake": "Saying 70."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is missing in 42,305 = 40,000 + ▢ + 300 + 5?", "look_for": {"right": "5: 31,043 · 6: 2,000 · 7: 300", "mistake": "Writing 2 instead of 2,000."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the value of the 3 in 42,305?", "look_for": {"right": "5: 31,043 · 6: 2,000 · 7: 300", "mistake": "Saying 3."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is missing in 42,305 = 40,000 + ▢ + 300 + 5?",
+   "look_for": {
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
+    "mistake": "Writing 2 instead of 2,000."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the value of the 3 in 42,305?",
+   "look_for": {
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
+    "mistake": "Saying 3."
+   }
+  },
   {
    "n": 6,
    "say": "Each digit is worth more as it moves left.",

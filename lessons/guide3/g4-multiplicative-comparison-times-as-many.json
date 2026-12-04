@@ -28,8 +28,24 @@
     "mistake": "Writes 2:70: does not change 60 minutes to 1 hour."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 5 + 5 + 5 as a multiplication?", "look_for": {"right": "5: 3 × 5 = 15 · 6: 24 · 7: 16", "mistake": "Writes 5 × 5: counts the 5s wrong."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 5 + 5 + 5 as a multiplication?", "look_for": {"right": "5: 3 × 5 = 15 · 6: 24 · 7: 16", "mistake": "Writes 5 × 5: counts the 5s wrong."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 + 5 + 5 as a multiplication?",
+   "look_for": {
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
+    "mistake": "Writes 5 × 5: counts the 5s wrong."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 5 + 5 + 5 as a multiplication?",
+   "look_for": {
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
+    "mistake": "Writes 5 × 5: counts the 5s wrong."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

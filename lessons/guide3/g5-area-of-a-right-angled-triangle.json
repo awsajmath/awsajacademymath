@@ -28,8 +28,24 @@
     "mistake": "Writing 8 or 36."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is half of 24?", "look_for": {"right": "5: 24 · 6: 12 · 7: 15", "mistake": "Writing 48 by doubling."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 30 ÷ 2?", "look_for": {"right": "5: 24 · 6: 12 · 7: 15", "mistake": "Writing 60 or 16."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is half of 24?",
+   "look_for": {
+    "right": "5: 24 · 6: 12 · 7: 15",
+    "mistake": "Writing 48 by doubling."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 30 ÷ 2?",
+   "look_for": {
+    "right": "5: 24 · 6: 12 · 7: 15",
+    "mistake": "Writing 60 or 16."
+   }
+  },
   {
    "n": 6,
    "say": "Area = base × height ÷ 2.",

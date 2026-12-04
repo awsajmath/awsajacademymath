@@ -28,8 +28,24 @@
     "mistake": "Writing (1, 5)."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 2/5 in twentieths?", "look_for": {"right": "5: 8/20 · 6: 12 · 7: 3/8 &lt; 5/8", "mistake": "Writing 2/20."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which is greater, 3/8 or 5/8?", "look_for": {"right": "5: 8/20 · 6: 12 · 7: 3/8 &lt; 5/8", "mistake": "Thinking 3/8 is greater."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/5 in twentieths?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 &lt; 5/8",
+    "mistake": "Writing 2/20."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is greater, 3/8 or 5/8?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 &lt; 5/8",
+    "mistake": "Thinking 3/8 is greater."
+   }
+  },
   {
    "n": 6,
    "say": "Make the denominators the same, then compare the numerators.",

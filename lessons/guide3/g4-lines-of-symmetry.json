@@ -28,8 +28,24 @@
     "mistake": "Says acute: thinks 120° is small."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is the dashed line a line of symmetry?", "look_for": {"right": "5: Yes · 6: B · 7: 6", "mistake": "Says no: does not try to fold."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "Is the dashed line a line of symmetry?", "look_for": {"right": "5: Yes · 6: B · 7: 6", "mistake": "Says no: does not try to fold."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "5: Yes · 6: B · 7: 6",
+    "mistake": "Says no: does not try to fold."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "5: Yes · 6: B · 7: 6",
+    "mistake": "Says no: does not try to fold."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

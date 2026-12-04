@@ -28,8 +28,24 @@
     "mistake": "Writing 230° or 40°."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "If a = 10 and b = 4, what is 3a + b?", "look_for": {"right": "5: 34 · 6: × 2 · 7: 24 cm²", "mistake": "Writing 314 by putting the digits side by side."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the rule for squares and circles?", "look_for": {"right": "5: 34 · 6: × 2 · 7: 24 cm²", "mistake": "Writing + 1."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "If a = 10 and b = 4, what is 3a + b?",
+   "look_for": {
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
+    "mistake": "Writing 314 by putting the digits side by side."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the rule for squares and circles?",
+   "look_for": {
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
+    "mistake": "Writing + 1."
+   }
+  },
   {
    "n": 6,
    "say": "Say what each letter stands for, then substitute.",

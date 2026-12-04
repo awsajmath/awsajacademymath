@@ -28,8 +28,24 @@
     "mistake": "Writes 4.30: adds a 0 instead of moving the digits."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What undoes × 100?", "look_for": {"right": "5: 2 · 6: right · 7: ÷ 100", "mistake": "Picks ÷ 10: undoes with the wrong number."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What undoes × 100?", "look_for": {"right": "5: 2 · 6: right · 7: ÷ 100", "mistake": "Picks ÷ 10: undoes with the wrong number."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What undoes × 100?",
+   "look_for": {
+    "right": "5: 2 · 6: right · 7: ÷ 100",
+    "mistake": "Picks ÷ 10: undoes with the wrong number."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What undoes × 100?",
+   "look_for": {
+    "right": "5: 2 · 6: right · 7: ÷ 100",
+    "mistake": "Picks ÷ 10: undoes with the wrong number."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

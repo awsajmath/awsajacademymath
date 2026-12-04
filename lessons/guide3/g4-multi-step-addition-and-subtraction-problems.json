@@ -28,8 +28,24 @@
     "mistake": "Writes 2 sixths: does not double the top number."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many more does Dora have?", "look_for": {"right": "5: 5,105 · 6: 15 · 7: 280", "mistake": "Writes 75: adds instead of finding the difference."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many more does Dora have?", "look_for": {"right": "5: 5,105 · 6: 15 · 7: 280", "mistake": "Writes 75: adds instead of finding the difference."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many more does Dora have?",
+   "look_for": {
+    "right": "5: 5,105 · 6: 15 · 7: 280",
+    "mistake": "Writes 75: adds instead of finding the difference."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many more does Dora have?",
+   "look_for": {
+    "right": "5: 5,105 · 6: 15 · 7: 280",
+    "mistake": "Writes 75: adds instead of finding the difference."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

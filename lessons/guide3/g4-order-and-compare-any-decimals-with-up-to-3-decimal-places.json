@@ -28,8 +28,24 @@
     "mistake": "Writes 5 or 0.05: counts the places wrong."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many hundredths are in 0.3?", "look_for": {"right": "5: < · 6: 30 · 7: 0.06", "mistake": "Writes 3: mixes up tenths and hundredths."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many hundredths are in 0.3?", "look_for": {"right": "5: < · 6: 30 · 7: 0.06", "mistake": "Writes 3: mixes up tenths and hundredths."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many hundredths are in 0.3?",
+   "look_for": {
+    "right": "5: < · 6: 30 · 7: 0.06",
+    "mistake": "Writes 3: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many hundredths are in 0.3?",
+   "look_for": {
+    "right": "5: < · 6: 30 · 7: 0.06",
+    "mistake": "Writes 3: mixes up tenths and hundredths."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

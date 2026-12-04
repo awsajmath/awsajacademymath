@@ -28,8 +28,24 @@
     "mistake": "Writing 5,645: takes the smaller digit from the bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What does \"the sum of 4 and 5\" mean?", "look_for": {"right": "5: 24 · 6: 18 · 7: 4 + 5", "mistake": "Writing 19 for 5: does 7 × 2 first."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What do we do first in (5 + 7) × 2?", "look_for": {"right": "5: 24 · 6: 18 · 7: 4 + 5", "mistake": "Choosing 4 × 5 for 7: mixes up sum and product."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What does \"the sum of 4 and 5\" mean?",
+   "look_for": {
+    "right": "5: 24 · 6: 18 · 7: 4 + 5",
+    "mistake": "Writing 19 for 5: does 7 × 2 first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What do we do first in (5 + 7) × 2?",
+   "look_for": {
+    "right": "5: 24 · 6: 18 · 7: 4 + 5",
+    "mistake": "Choosing 4 × 5 for 7: mixes up sum and product."
+   }
+  },
   {
    "n": 6,
    "say": "The first step goes in ( ), and \"then\" goes outside.",

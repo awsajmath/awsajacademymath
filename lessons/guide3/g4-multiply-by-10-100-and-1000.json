@@ -28,8 +28,24 @@
     "mistake": "Writes 4,000: rounds down when the hundreds digit is 5."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the value of the 4 in 3,470?", "look_for": {"right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)", "mistake": "Writes 4: gives the digit, not its value."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the value of the 4 in 3,470?", "look_for": {"right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)", "mistake": "Writes 4: gives the digit, not its value."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 3,470?",
+   "look_for": {
+    "right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 4 in 3,470?",
+   "look_for": {
+    "right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

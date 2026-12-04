@@ -28,8 +28,24 @@
     "mistake": "Writing 5/16."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1/2 × 6?", "look_for": {"right": "5: 3 · 6: 3/8 · 7: greater", "mistake": "Writing 12."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is 5/4 greater than 1?", "look_for": {"right": "5: 3 · 6: 3/8 · 7: greater", "mistake": "Saying less because 5/4 is a fraction."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/2 × 6?",
+   "look_for": {
+    "right": "5: 3 · 6: 3/8 · 7: greater",
+    "mistake": "Writing 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is 5/4 greater than 1?",
+   "look_for": {
+    "right": "5: 3 · 6: 3/8 · 7: greater",
+    "mistake": "Saying less because 5/4 is a fraction."
+   }
+  },
   {
    "n": 6,
    "say": "Greater than 1 makes it greater; less than 1 makes it less.",

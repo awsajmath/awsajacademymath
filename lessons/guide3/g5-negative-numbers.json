@@ -28,8 +28,24 @@
     "mistake": "Writing 5,250."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 5 − 8?", "look_for": {"right": "5: −2 · 6: −3 · 7: −3 °C", "mistake": "Writing 3."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What number comes between −3 and −1?", "look_for": {"right": "5: −2 · 6: −3 · 7: −3 °C", "mistake": "Writing 2 without the minus sign."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 − 8?",
+   "look_for": {
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What number comes between −3 and −1?",
+   "look_for": {
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
+    "mistake": "Writing 2 without the minus sign."
+   }
+  },
   {
    "n": 6,
    "say": "Numbers to the left of 0 are negative.",

@@ -28,8 +28,24 @@
     "mistake": "Writing 5,125: forgets to regroup."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 15 ÷ 3?", "look_for": {"right": "5: 15 · 6: 5 · 7: 24", "mistake": "Writing 3 for 6."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 7 + 3 + 5?", "look_for": {"right": "5: 15 · 6: 5 · 7: 24", "mistake": "Writing 10 for 7: adds 6 + 4."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 15 ÷ 3?",
+   "look_for": {
+    "right": "5: 15 · 6: 5 · 7: 24",
+    "mistake": "Writing 3 for 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 7 + 3 + 5?",
+   "look_for": {
+    "right": "5: 15 · 6: 5 · 7: 24",
+    "mistake": "Writing 10 for 7: adds 6 + 4."
+   }
+  },
   {
    "n": 6,
    "say": "The mean is the total shared equally.",

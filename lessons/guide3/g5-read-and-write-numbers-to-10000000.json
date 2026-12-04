@@ -28,8 +28,24 @@
     "mistake": "Choosing 0.45 because 45 > 5."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Where do the commas go in 4326509?", "look_for": {"right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000", "mistake": "Writing 432,650,9."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the 2 worth in 2,046,143?", "look_for": {"right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000", "mistake": "Saying 2,000."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Where do the commas go in 4326509?",
+   "look_for": {
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
+    "mistake": "Writing 432,650,9."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the 2 worth in 2,046,143?",
+   "look_for": {
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
+    "mistake": "Saying 2,000."
+   }
+  },
   {
    "n": 6,
    "say": "Read each group of 3 digits, then say its name.",

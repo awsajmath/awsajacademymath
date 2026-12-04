@@ -28,8 +28,24 @@
     "mistake": "Adding and not dividing: 21."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 360 ÷ 36?", "look_for": {"right": "5: 360 · 6: 10 · 7: 1/4", "mistake": "Writing 100."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 5 out of 20 as a fraction?", "look_for": {"right": "5: 360 · 6: 10 · 7: 1/4", "mistake": "Writing 5/15."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 360 ÷ 36?",
+   "look_for": {
+    "right": "5: 360 · 6: 10 · 7: 1/4",
+    "mistake": "Writing 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 5 out of 20 as a fraction?",
+   "look_for": {
+    "right": "5: 360 · 6: 10 · 7: 1/4",
+    "mistake": "Writing 5/15."
+   }
+  },
   {
    "n": 6,
    "say": "Find 360 ÷ the total to get the degrees for 1, then multiply.",

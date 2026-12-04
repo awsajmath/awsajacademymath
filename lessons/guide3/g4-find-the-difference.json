@@ -28,8 +28,24 @@
     "mistake": "Picks 3/8: thinks the smaller top number is bigger."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number goes between −4 and −2?", "look_for": {"right": "5: −3 · 6: 4 · 7: 7", "mistake": "Writes −1 or 3: counts the wrong way below 0."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What number goes between −4 and −2?", "look_for": {"right": "5: −3 · 6: 4 · 7: 7", "mistake": "Writes −1 or 3: counts the wrong way below 0."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number goes between −4 and −2?",
+   "look_for": {
+    "right": "5: −3 · 6: 4 · 7: 7",
+    "mistake": "Writes −1 or 3: counts the wrong way below 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number goes between −4 and −2?",
+   "look_for": {
+    "right": "5: −3 · 6: 4 · 7: 7",
+    "mistake": "Writes −1 or 3: counts the wrong way below 0."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

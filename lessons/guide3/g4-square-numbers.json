@@ -28,8 +28,24 @@
     "mistake": "Writes 46 or 56 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 6 × 6?", "look_for": {"right": "5: 36 · 6: 9 · 7: 16", "mistake": "Writes 12 in box A: adds 6 + 6."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 6 × 6?", "look_for": {"right": "5: 36 · 6: 9 · 7: 16", "mistake": "Writes 12 in box A: adds 6 + 6."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 6 × 6?",
+   "look_for": {
+    "right": "5: 36 · 6: 9 · 7: 16",
+    "mistake": "Writes 12 in box A: adds 6 + 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 6 × 6?",
+   "look_for": {
+    "right": "5: 36 · 6: 9 · 7: 16",
+    "mistake": "Writes 12 in box A: adds 6 + 6."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

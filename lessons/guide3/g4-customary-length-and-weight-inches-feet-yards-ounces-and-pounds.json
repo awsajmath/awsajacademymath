@@ -28,8 +28,24 @@
     "mistake": "Writes 7,400: rounds down when the tens digit is 5."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "1 foot = ___ inches: 10, 12 or 100?", "look_for": {"right": "5: 36 · 6: 32 · 7: 12", "mistake": "Says 10: thinks 1 foot is 10 inches."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "1 foot = ___ inches: 10, 12 or 100?", "look_for": {"right": "5: 36 · 6: 32 · 7: 12", "mistake": "Says 10: thinks 1 foot is 10 inches."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "1 foot = ___ inches: 10, 12 or 100?",
+   "look_for": {
+    "right": "5: 36 · 6: 32 · 7: 12",
+    "mistake": "Says 10: thinks 1 foot is 10 inches."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "1 foot = ___ inches: 10, 12 or 100?",
+   "look_for": {
+    "right": "5: 36 · 6: 32 · 7: 12",
+    "mistake": "Says 10: thinks 1 foot is 10 inches."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

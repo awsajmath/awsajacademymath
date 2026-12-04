@@ -28,8 +28,24 @@
     "mistake": "Writes the unshaded part instead."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the value of the 4 in 348?", "look_for": {"right": "5: 253 · 6: 40 · 7: 165", "mistake": "Writes 4: gives the digit, not its value."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the value of the 4 in 348?", "look_for": {"right": "5: 253 · 6: 40 · 7: 165", "mistake": "Writes 4: gives the digit, not its value."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 348?",
+   "look_for": {
+    "right": "5: 253 · 6: 40 · 7: 165",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 4 in 348?",
+   "look_for": {
+    "right": "5: 253 · 6: 40 · 7: 165",
+    "mistake": "Writes 4: gives the digit, not its value."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

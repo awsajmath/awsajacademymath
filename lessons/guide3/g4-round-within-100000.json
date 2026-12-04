@@ -28,8 +28,24 @@
     "mistake": "Writes 42 or 54 in box 1: uses the wrong fact."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 470 to the nearest 100?", "look_for": {"right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000", "mistake": "Writes 400 in box A: does not check the halfway point."}},
-  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 470 to the nearest 100?", "look_for": {"right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000", "mistake": "Writes 400 in box A: does not check the halfway point."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 470 to the nearest 100?",
+   "look_for": {
+    "right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000",
+    "mistake": "Writes 400 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 470 to the nearest 100?",
+   "look_for": {
+    "right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000",
+    "mistake": "Writes 400 in box A: does not check the halfway point."
+   }
+  },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,8 +28,24 @@
     "mistake": "Writing 5,350 by forgetting to carry."
    }
   },
-  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many grams are in 1 kg?", "look_for": {"right": "5: 1,000 · 6: 3.25 · 7: 16", "mistake": "Saying 100."}},
-  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the perimeter of a 5 cm by 3 cm rectangle?", "look_for": {"right": "5: 1,000 · 6: 3.25 · 7: 16", "mistake": "Writing 15 cm, the area."}},
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many grams are in 1 kg?",
+   "look_for": {
+    "right": "5: 1,000 · 6: 3.25 · 7: 16",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the perimeter of a 5 cm by 3 cm rectangle?",
+   "look_for": {
+    "right": "5: 1,000 · 6: 3.25 · 7: 16",
+    "mistake": "Writing 15 cm, the area."
+   }
+  },
   {
    "n": 6,
    "say": "Read, plan, solve, then check.",
