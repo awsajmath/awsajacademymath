@@ -1,0 +1,167 @@
+{
+ "slug": "g5-negative-numbers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we work with negative numbers.",
+   "ask": "Which is less, −3 or 2?",
+   "look_for": {
+    "right": "−3",
+    "mistake": "Thinking −3 is bigger because 3 > 2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 4,762 to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
+    "mistake": "Writing 4,700."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 6,000 − 1,250?",
+   "look_for": {
+    "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
+    "mistake": "Writing 5,250."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 − 8?",
+   "look_for": {
+    "right": "A: −2 · B: −3 · C: −3 °C",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What number comes between −3 and −1?",
+   "look_for": {
+    "right": "A: −2 · B: −3 · C: −3 °C",
+    "mistake": "Writing 2 without the minus sign."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Numbers to the left of 0 are negative.",
+   "ask": "What is 1 − 4?",
+   "look_for": {
+    "right": "−3",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count back 4 from 1.",
+   "ask": "What is 1 − 4?",
+   "look_for": {
+    "right": "−3",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count from 9 to 0, then from 0 to −4.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "13 degrees",
+    "mistake": "Writing 5 by doing 9 − 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count on from −3.",
+   "ask": "What is −3 + 5?",
+   "look_for": {
+    "right": "2. 0.",
+    "mistake": "Writing −8."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on 5 from −3.",
+   "ask": "What is −3 + 5?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Writing −8 or 8."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count to 0, then past it.",
+   "ask": "What is the difference between 16 °C and −8 °C?",
+   "look_for": {
+    "right": "12. 24.",
+    "mistake": "Writing 8 by doing 16 − 8."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Add the part below and the part above.",
+   "ask": "How tall is the ship?",
+   "look_for": {
+    "right": "16 m (5 + 11)",
+    "mistake": "Writing 6 m by subtracting."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The bigger the number after the minus, the smaller it is.",
+   "ask": "Which is the smallest?",
+   "look_for": {
+    "right": "−7, −4, −2, 0, 3",
+    "mistake": "Putting −2 before −7."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which is warmer, −5 °C or −2 °C?",
+   "look_for": {
+    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
+    "mistake": "Choosing −5 °C because 5 > 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which floor is the lift on now?",
+   "look_for": {
+    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
+    "mistake": "Writing floor 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 2 − 6?",
+   "look_for": {
+    "right": "1: −4. 3. · 2: 10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+    "mistake": "Writing 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count from −6 to 0, then to 8.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "14 degrees",
+    "mistake": "Writing 2 by doing 8 − 6."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add 9, then take away 6.",
+   "ask": "What is the temperature at 8 pm?",
+   "look_for": {
+    "right": "−4 + 9 = 5 °C; 5 − 6 = −1 °C",
+    "mistake": "Writing 1 °C."
+   }
+  }
+ ]
+}

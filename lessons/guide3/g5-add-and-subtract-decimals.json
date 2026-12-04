@@ -1,0 +1,149 @@
+{
+ "slug": "g5-add-and-subtract-decimals",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add and subtract decimals by lining up the decimal points.",
+   "ask": "Why do we line up the decimal points?",
+   "look_for": {
+    "right": "So ones are under ones and tenths are under tenths.",
+    "mistake": "Lining up the last digits on the right."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the area of a 9 m by 7 m rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 3/5 · 3: 6,281 · 4: 63 m²",
+    "mistake": "Adding the sides: 16 m or 32 m."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Why is 2/5 + 1/5 equal to 3/5 and not 3/10?",
+   "look_for": {
+    "right": "1: 56 · 2: 3/5 · 3: 6,281 · 4: 63 m²",
+    "mistake": "Adding the denominators: 3/10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is greater, 0.5 or 0.45?",
+   "look_for": {
+    "right": "A: 31 · B: tenth · C: 0.5 (5 tenths is more than 4 tenths)",
+    "mistake": "Choosing 0.45 because 45 is more than 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many tenths are in 3.1?",
+   "look_for": {
+    "right": "A: 31 · B: tenth · C: 0.5 (5 tenths is more than 4 tenths)",
+    "mistake": "Writing 1 tenth, looking only at the tenths digit."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Line up the decimal points, add from the right, and exchange 10 for 1.",
+   "ask": "What is a placeholder zero for?",
+   "look_for": {
+    "right": "It fills an empty column, like 2.5 = 2.50.",
+    "mistake": "Lining up the digits from the right, not the decimal points."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Put each digit in its place on the chart.",
+   "ask": "What is 2.5 + 3.16?",
+   "look_for": {
+    "right": "5.66",
+    "mistake": "Lining up the right digits: 0.25 + 3.16 = 3.41."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We cannot take 6 tenths from 1 tenth, so we exchange 1 one.",
+   "ask": "What is 3.18 − 1.6?",
+   "look_for": {
+    "right": "1.58",
+    "mistake": "Taking the smaller digit from the bigger: 2.58."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Line up the points and subtract column by column.",
+   "ask": "What is 6.73 − 1.3?",
+   "look_for": {
+    "right": "5.43",
+    "mistake": "Lining up the 3s: 6.73 − 0.13 = 6.60."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Line up the decimal points, then add.",
+   "ask": "What is 15.027 + 9.58?",
+   "look_for": {
+    "right": "24.607",
+    "mistake": "Lining up the right digits and getting 15.985."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write 1.5 as 1.50 to subtract.",
+   "ask": "How much water is left?",
+   "look_for": {
+    "right": "0.85 L",
+    "mistake": "Writing 1.15 L or 0.65 L."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 12.35 + 4.12?",
+   "look_for": {
+    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
+    "mistake": "Forgetting to exchange in 6.48 + 2.35 and writing 8.713."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 4.5 + 2.35?",
+   "look_for": {
+    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
+    "mistake": "Writing 2.80 by lining up the right digits."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 12.25 + 3.09?",
+   "look_for": {
+    "right": "15.34",
+    "mistake": "Forgetting to exchange: 15.214."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Find plank C first, then add all three.",
+   "ask": "How long is plank C?",
+   "look_for": {
+    "right": "Plank C = 0.975 m. Total = 2.655 m.",
+    "mistake": "Adding 0.145 to plank B instead of taking it away."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Exchange where the top digit is too small.",
+   "ask": "What is 12.25 − 3.09?",
+   "look_for": {
+    "right": "9.16",
+    "mistake": "Taking the smaller digit from the bigger: 11.24."
+   }
+  }
+ ]
+}

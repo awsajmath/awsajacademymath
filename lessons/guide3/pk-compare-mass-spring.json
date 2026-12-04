@@ -1,0 +1,20 @@
+{"slug": "pk-compare-mass-spring",
+ "slides": [
+  {"n": 1, "say": "Today we use a balance scale.", "ask": "Which side goes down?", "look_for": {"right": "The heavier side goes down.", "mistake": "Thinks the side that is up is heavier."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fish?", "look_for": {"right": "1: 4 · 2: the empty plate · 3: the bed at night · 4: the triangle", "mistake": "Counts a fish twice and says 5."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which plate has 0?", "look_for": {"right": "1: 4 · 2: the empty plate · 3: the bed at night · 4: the triangle", "mistake": "Circles the plate with cookies."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one is heavy?", "look_for": {"right": "A: the brick (on the right) · B: the big ball (on the right)", "mistake": "Circles the feather."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which ball is big?", "look_for": {"right": "A: the brick (on the right) · B: the big ball (on the right)", "mistake": "Circles the small ball."}},
+  {"n": 6, "say": "The heavier object is lower.", "ask": "Where is the lighter object?", "look_for": {"right": "The lighter object is higher.", "mistake": "Mixes up heavier and lighter."}},
+  {"n": 7, "say": "I look at the balance scale.", "ask": "Which object is heavier?", "look_for": {"right": "The apple is heavier than the strawberry.", "mistake": "Points to the side that is up."}},
+  {"n": 8, "say": "I find the lighter object.", "ask": "Which object is lighter?", "look_for": {"right": "The feather is lighter than the brick.", "mistake": "Mixes up heavier and lighter."}},
+  {"n": 9, "say": "Hold them first, then use the scale.", "ask": "Which object is heavier?", "look_for": {"right": "The teddy (its side is lower).", "mistake": "Guesses without holding them."}},
+  {"n": 10, "say": "Look at the balance scale.", "ask": "Which object is lighter?", "look_for": {"right": "The pencil (its side is higher).", "mistake": "Picks the cubes because they are tall."}},
+  {"n": 11, "say": "A big feather and a small shell.", "ask": "Which one is heavier?", "look_for": {"right": "The small shell is heavier than the big feather.", "mistake": "Says the big feather is heavier."}},
+  {"n": 12, "say": "Put 2 apples and 1 apple on the scale.", "ask": "Which side is heavier?", "look_for": {"right": "The side with 2 apples.", "mistake": "Thinks both sides are the same."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which object is heavier?", "look_for": {"right": "1: the bucket · 2: the shell", "mistake": "Circles the feather."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Why is the shell heavier?", "look_for": {"right": "1: the bucket · 2: the shell", "mistake": "Circles the feather because it is big."}},
+  {"n": 15, "say": "Look at the balance scale.", "ask": "Which object is heavier?", "look_for": {"right": "The brick: it went down; it is lower.", "mistake": "Circles the higher side."}},
+  {"n": 16, "say": "Look at the balance scale.", "ask": "Which object is lighter?", "look_for": {"right": "The teddy (its side is higher).", "mistake": "Circles the brick on the low side."}},
+  {"n": 17, "say": "Draw something heavier than the feather.", "ask": "What is heavier than a feather?", "look_for": {"right": "Any heavier object, like a book, a bag or a brick.", "mistake": "Draws a leaf: it is light too."}}
+ ]}

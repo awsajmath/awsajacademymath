@@ -1,0 +1,23 @@
+{"slug": "g3-partition-shapes-into-equal-areas",
+ "slides": [
+  {"n": 1, "say": "Today we split shapes into parts with equal areas.", "ask": "What makes parts equal?", "look_for": {"right": "They have the same area, even if they are not the same shape.", "mistake": "Calls 4 unequal parts fourths."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 4 × 9?", "look_for": {"right": "1: 36 · 2: 493 · 3: QR 1 and 85 dh · 4: 6:40", "mistake": "Writes 403 for 503 − 10: takes away 100, not 10."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 10 less than 503?", "look_for": {"right": "1: 36 · 2: 493 · 3: QR 1 and 85 dh · 4: 6:40", "mistake": "Writes 7:40 for the clock: the hour hand is not yet at 7."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many squares cover the rectangle?", "look_for": {"right": "A: 8 · B: A · C: one fourth", "mistake": "Calls 1 of 4 parts one third: counts the white parts."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What do we call 1 of 4 equal parts?", "look_for": {"right": "A: 8 · B: A · C: one fourth", "mistake": "Picks B for halves: the 2 parts are not equal."}},
+  {"n": 6, "say": "Equal parts have the same area, but not always the same shape.", "ask": "What is each part if there are 4 equal parts?", "look_for": {"right": "1/4 of the area.", "mistake": "Thinks parts must be the same shape to be equal."}},
+  {"n": 7, "say": "I count the parts, not the lines.", "ask": "How many equal parts?", "look_for": {"right": "4 equal parts: each is 1/4 of the area.", "mistake": "Writes 1/5: counts the lines."}},
+  {"n": 8, "say": "I count the squares in each part.", "ask": "Are the 4 parts equal?", "look_for": {"right": "Each part has 4 squares: equal, so each is 1/4.", "mistake": "Says not equal because the shapes are different."}},
+  {"n": 9, "say": "I count the squares in each of the 4 parts.", "ask": "Is each part 1/4 of the area?", "look_for": {"right": "No: the parts have 1, 2, 2 and 3 squares.", "mistake": "Says yes because there are 4 parts."}},
+  {"n": 10, "say": "Let's make 3 parts with the same number of squares.", "ask": "How many squares in each part?", "look_for": {"right": "Each part has 6 squares; shade 1 part: 1/3.", "mistake": "Draws 3 lines and makes 4 parts."}},
+  {"n": 11, "say": "Let's count all the parts.", "ask": "What fraction is shaded?", "look_for": {"right": "6 equal parts: the shaded part is 1/6.", "mistake": "Writes 1/5: counts only the white parts."}},
+  {"n": 12, "say": "Let's count the squares in each part.", "ask": "Are the 4 parts equal?", "look_for": {"right": "Equal: 4 squares each, so each is 1/4.", "mistake": "Says the strips are bigger without counting."}},
+  {"n": 13, "say": "Fourths are 4 equal parts.", "ask": "Is the circle split into fourths?", "look_for": {"right": "No: the 4 parts are not equal.", "mistake": "Says yes because there are 4 parts."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "How many parts in all?", "look_for": {"right": "1: 1/6 · 2: 1/8 · 3: Equal: 4 squares each, each is 1/3 · 4: The same, both are 1/4 of the same square.", "mistake": "Picks Amira: the triangle looks bigger than the square part."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why did Amira and Omar shade the same?", "look_for": {"right": "1: 1/6 · 2: 1/8 · 3: Equal: 4 squares each, each is 1/3 · 4: The same, both are 1/4 of the same square.", "mistake": "Writes 1/7 for problem 2: counts only the white parts."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 1 of 3 equal parts?", "look_for": {"right": "1: 1 third · 2: Equal, 3 squares in each part", "mistake": "Writes 3 or 1 half: cannot name the unit fraction."}},
+  {"n": 17, "say": "Check that the parts of each shape are the same size.", "ask": "Is the line in the middle?", "look_for": {"right": "A and C", "mistake": "Picks D: the line is straight but not in the middle."}},
+  {"n": 18, "say": "Make 4 parts with 4 squares each.", "ask": "How many squares in each part?", "look_for": {"right": "Each part has 4 squares; shade 1 part.", "mistake": "Makes parts of 3, 4, 4 and 5 squares."}},
+  {"n": 19, "say": "Tiny says the shape is in thirds because it has 3 parts.", "ask": "Is Tiny right?", "look_for": {"right": "No: the parts have 2, 2 and 4 squares.", "mistake": "Agrees with Tiny: does not count the squares."}},
+  {"n": 20, "say": "Make 3 parts of different shapes with the same area.", "ask": "How many squares in each part?", "look_for": {"right": "Each part has 4 squares, like a 2 by 2 square and two L shapes.", "mistake": "Makes parts of 3 and 5 squares."}}
+ ]}

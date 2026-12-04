@@ -1,0 +1,194 @@
+{
+ "slug": "g5-understand-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read, write and shade percentages as parts out of 100.",
+   "ask": "What does percent mean?",
+   "look_for": {
+    "right": "Parts out of 100.",
+    "mistake": "Thinks any number of shaded parts is that percent."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is a if a + 15 = 42?",
+   "look_for": {
+    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "mistake": "Writing 57 for box 2: adds 15."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3.6 × 10?",
+   "look_for": {
+    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "mistake": "Writing 3.60 for box 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many hundredths are in 6 tenths?",
+   "look_for": {
+    "right": "A: 2 · B: 0.23 · C: 60 ( 6/10 = 60/100 )",
+    "mistake": "Writing 2.3 for B."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How do you write 23 out of 100 as a decimal?",
+   "look_for": {
+    "right": "A: 2 · B: 0.23 · C: 60 ( 6/10 = 60/100 )",
+    "mistake": "Writing 6 for C."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Each small square is 1%, and the whole is 100%.",
+   "ask": "What percent is the whole square?",
+   "look_for": {
+    "right": "100%",
+    "mistake": "Thinks the whole is 1%."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the shaded squares; they are not in order.",
+   "ask": "How many squares out of 100 are shaded?",
+   "look_for": {
+    "right": "49 parts. 49%.",
+    "mistake": "Counting a square twice."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The whole bar is 100%.",
+   "ask": "What is 100 ÷ 4?",
+   "look_for": {
+    "right": "25% in each part (100 ÷ 4 = 25).",
+    "mistake": "Writing 4%: counts the parts."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Tiny counts parts, not percent.",
+   "ask": "How much is each of the 10 parts worth?",
+   "look_for": {
+    "right": "No. Each part is 10%: 60%.",
+    "mistake": "Saying Yes: 6 parts is 6%."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shaded and not shaded make 100%.",
+   "ask": "What is 100% − 38%?",
+   "look_for": {
+    "right": "38%. 62%.",
+    "mistake": "Writing 72% for not shaded."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find what 1 part is worth first.",
+   "ask": "What is 100% ÷ 5?",
+   "look_for": {
+    "right": "d) 60% (each part 20%).",
+    "mistake": "Choosing a) 3%: counts the parts."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each way to make 75%.",
+   "ask": "What is 100% − 20%?",
+   "look_for": {
+    "right": "True. True. False (100% − 25% = 75%).",
+    "mistake": "Saying True for 100% − 20%."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many squares are shaded in 1?",
+   "look_for": {
+    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
+    "mistake": "Writing 75% for 3: stops after adding."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 100% − 36%?",
+   "look_for": {
+    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
+    "mistake": "Shading 36 columns, not 36 squares, for 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is each of the 5 parts worth?",
+   "look_for": {
+    "right": "1: 54%. 46%. · 2: 40% (each part is 20%).",
+    "mistake": "Writing 2% for 2: counts the parts."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each way to make 75%.",
+   "ask": "What is 100% − 20%?",
+   "look_for": {
+    "right": "True. True. False (100% − 25% = 75%).",
+    "mistake": "Saying True for 100% − 20%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each part is 10%.",
+   "ask": "How many parts are shaded?",
+   "look_for": {
+    "right": "90%",
+    "mistake": "Writing 9%: counts the parts."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each part is 10%, so 5% is half a part.",
+   "ask": "How many whole parts make 80%?",
+   "look_for": {
+    "right": "8 parts and half of the 9th part.",
+    "mistake": "Shading 8 parts and 5 small bits."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the parts in the bar.",
+   "ask": "How many parts does the bar have?",
+   "look_for": {
+    "right": "No. The bar has 10 parts, so 1 part is 10%.",
+    "mistake": "Saying Yes: 1 part is always 1%."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check each way to make 80%.",
+   "ask": "What is 8 × 1%?",
+   "look_for": {
+    "right": "4 × 20%, 100% − 20%, 50% + 30%. Not 8 × 1% (8%).",
+    "mistake": "Circling 8 × 1%: thinks it is 80%."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use adding and subtracting to make 65%.",
+   "ask": "What plus 15% makes 65%?",
+   "look_for": {
+    "right": "For example 50% + 15%; 100% − 35%.",
+    "mistake": "Writing 100% − 65%: gives 35%."
+   }
+  }
+ ]
+}
