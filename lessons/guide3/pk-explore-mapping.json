@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after banana?", "look_for": {"right": "1: 7 · 2: the brick · 3: the apple · 4: the middle cup", "mistake": "Circles the banana after banana."}},
   {"n": 4, "say": "Show me what you know.", "ask": "What does a bird see?", "look_for": {"right": "A: the right picture (the table top) · B: the right picture", "mistake": "Circles the table with legs, seen from the side."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Where is the ball?", "look_for": {"right": "A: the right picture (the table top) · B: the right picture", "mistake": "Circles the ball on the box, not next to it."}},
-  {"n": 6, "say": "A map shows a real place from above.", "ask": "What does above mean on a map?", "look_for": {"right": "Above is higher on the map.", "mistake": "Thinks the shapes on a map are not real places."}},
+  {"n": 6, "say": "A map shows a real place from above.", "ask": "What does above mean on a map?", "look_for": {"right": "Above is higher on the map.", "mistake": "Says above means on top, not higher on the map."}},
   {"n": 7, "say": "A bird looks down on the school.", "ask": "What can you see on the map?", "look_for": {"right": "I can see a playground.", "mistake": "Names things that are not on the map."}},
   {"n": 8, "say": "I point to the school, then the playground.", "ask": "What is next to the school?", "look_for": {"right": "The playground is next to the school.", "mistake": "Says the playground is in the school."}},
   {"n": 9, "say": "Find the small boxes on the map.", "ask": "What else can you see?", "look_for": {"right": "I can see a parking lot. It has cars in it.", "mistake": "Thinks the small boxes are toys, not cars from above."}},
