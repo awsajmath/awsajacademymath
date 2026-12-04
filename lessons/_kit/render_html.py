@@ -235,7 +235,7 @@ def teacher_notes(p, fallback=""):
     g = guide_parts(p.get("guide", ""))
     do = g.get("How to do it") or p.get("notes", "") or fallback
     say = g.get("Teacher words") or g.get("Tell students") or g.get("Students say", "")
-    return notes_text(g.get("Introduce", ""), say, do, g.get("Watch for", ""), g.get("ELL access", ""), g.get("Tier 2 access", ""))
+    return notes_text(g.get("Introduce", ""), say, do, g.get("Watch for", ""), g.get("ELL access", ""), g.get("Tier 2-3 access") or g.get("Tier 2 access", ""))  # label renamed 29 Nov
 
 
 def key_words(L):
