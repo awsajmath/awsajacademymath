@@ -34,6 +34,16 @@ Rules come from `handoff/TOOLS_PLAN.md` and the tools section of `handoff/DESIGN
 - Update the comment at the top of the file (what taps do, what is under the picture, what is behind the gear).
 - Wording: "assessment" not "test" in visible text; US spelling; no em dashes; plain words for a child.
 
+## Size (Tim, 4 Dec): the picture fills the tool area
+- Tools open as a tab in the A+ Guide panel. A tool marked band / split in `lessons/player/aplus_places.js` gets a panel
+  half the screen wide (683 px at 1366); others keep the narrower panel. In a tab the frame moves the controls and the bar
+  into a column beside the picture whenever that draws the picture bigger (not for `fluid` tools).
+- The picture must fill its area: no wide empty margins inside the drawing (tighten fixed paddings, minimum cell sizes,
+  label bands), shapes as big as their cells allow (dots, counters, cubes: about 80% of their cell), and nothing drawn
+  that the readings already show. Compare a screenshot before and after: the main shapes should be clearly bigger.
+- A tool whose drawing can match its room's shape (fluid: 'both') may read `ctx.room()` in draw and lay out for it
+  (see `fitRoom` in base10.js and the row choice in numbertrack.js).
+
 ## Testing (each helper uses its own port)
 ```
 cd /home/user/awsajacademymath
