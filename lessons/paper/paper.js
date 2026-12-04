@@ -165,7 +165,7 @@
       choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null };
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0 };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
@@ -249,7 +249,8 @@
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
-      (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
+      // a quick fact's picture (pic_mm: its height): drawn small above the answer, so the card stays a quick fact
+      (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
   }
   /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
      from the start (nothing moves); each step says what we do in a few words, with the number change beside it, and
@@ -473,6 +474,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg > svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk > svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg > svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
+.pp-fpic{flex:none;width:100%;height:var(--ph);display:flex;align-items:center;justify-content:center;min-width:0}.pp-fpic > svg{height:100%;width:auto;max-width:100%;display:block}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 .pkey .pp-right{color:#C62828;font-weight:700}
@@ -565,7 +567,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
-        c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
+        c.dataset.minw = w ? Math.ceil(w + 6) : 0;
+        // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
+        c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
+          const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1); c.dataset.pw = Math.max(+c.dataset.pw || 0, +p.dataset.ph * ar + 5); }); });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
     }
@@ -603,9 +608,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const gf = g.classList.contains('gf'), n = gf ? (fcols || (young ? 3 : 4)) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
         // a card takes the full row only when its drawings cannot keep their minimum size in one column, or its widest
         // line (a 4-digit box, a sum kept on one line) is wider than a column
-        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || minc(c) > colMM + .3);
+        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || Math.max(minc(c), +c.dataset.pw || 0) > colMM + .3);
         // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s)
-        const gfSpan = c => { const s = c.dataset.fact === '2' ? 2 : 1, w = minc(c);
+        const gfSpan = c => { const s = c.dataset.fact === '2' ? 2 : 1, w = Math.max(minc(c), +c.dataset.pw || 0);
           return w <= s * colMM + (s - 1) * 2 + .3 ? '' : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;

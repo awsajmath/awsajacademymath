@@ -21,7 +21,9 @@ before a paper spills onto a second page. What it follows from paper.js:
     45 mm, its labels at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones
     too until 7f699cee1, the outer ones now), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times
     that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes); a quick
-    fact with a picture (count dots, Support ten frames) is an ordinary card, so its block is not the facts grid;
+    fact's picture (count dots, Support ten frames) with pic_mm is drawn that tall on its own line above the answer and
+    the card stays a quick fact (paper.js .pp-fpic, spanning 2 columns when wider than one); without pic_mm (as landed
+    at 7c536cfe4) it is an ordinary drawing, so the card is not a quick fact and its block is not the facts grid;
   * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
     adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
@@ -241,6 +243,7 @@ class Card:
         self.pf, self.lf = (17, 19) if young else (15, 17)
         self.prompt = plain(it.get('prompt'))
         self.figs = []            # [fig]
+        self.fpic = None          # a quick fact's small picture: (height mm, aspect)
         self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
         self.line = 0             # the answer line's length as fitPrint counts it (text + 4 per digit space)
         work = it.get('work') if isinstance(it.get('work'), str) else None
@@ -248,7 +251,11 @@ class Card:
         if work is not None:
             self._work(svg, work)
         else:
-            if svg:
+            ph = float(it.get('pic_mm') or 0)
+            if svg and ph:                            # a quick fact's picture (paper.js .pp-fpic): ph mm tall, above the answer
+                m = re.match(r'<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"', svg)
+                self.fpic = (ph, float(m.group(1)) / float(m.group(2)) if m else 1)
+            elif svg:
                 f = fig_of(svg)
                 if f: self.figs.append(f)
             self._answer(it)
@@ -458,6 +465,7 @@ class Card:
         L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
         ch = max(8, L * self.pf * 1.2 * PT + .5)
         rest, figs, narrow = 5 + ch + CAL['card_add'], [], False
+        if self.fpic: rest += 1.2 + self.fpic[0]
         for f in self.figs:
             m, w, nw = fig_min(f, cw); rest += 1.2; figs.append((m + CAL['fig_add'], w + CAL['fig_add'])); narrow = narrow or nw
         for a in self.ans:
@@ -476,12 +484,12 @@ class Card:
                 (tw_, th), (bw_, bh) = self.box(fb[1], dw, gf), self.box(fb[2], dw, gf)
                 its.append((max(tw_, bw_) + 1.5, th + bh + 2 + .6 + CAL['frac_add'], None, None, None))
         minc = max([w if t is None else max(tw(x, f, p) for x in (words(t) or [''])) for w, h, t, f, p in its] or [0])
-        if chw + cgap + minc <= inner + .01:
+        if chw + cgap + minc <= inner + .01 and not self.fpic:   # a picture (100% wide) puts the answer on its own line
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
             return max(8, ah)
         L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf)
-        ch = max(8, L * self.pf * 1.2 * PT + .5)
+        ch = max(8, L * self.pf * 1.2 * PT + .5) + (rgap + self.fpic[0] if self.fpic else 0)
         ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
         return ch + rgap + ah
 
@@ -505,7 +513,7 @@ class Card:
             elif a[0] in ('circle', 'chs'):
                 for c in a[1]:
                     if 'data-fr' not in str(c) and not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in words(plain(c))] or [0]) + 4)
-        return w + pad
+        return max(w + pad, self.fpic[0] * self.fpic[1] + 5 if self.fpic else 0)    # paper.js data-pw
 
     def _fact_h(self, W, young):
         inner = W - 5
@@ -513,7 +521,7 @@ class Card:
         if self.fact == 1:
             return self._fact1(inner, dw, True, 2, .8) + 3.4 + CAL['gf_add']
         L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
-        ch = max(8, L * self.pf * 1.2 * PT + .5)
+        ch = max(8, L * self.pf * 1.2 * PT + .5) + (.8 + self.fpic[0] if self.fpic else 0)
         ah = 0
         for a in self.ans:
             ah += self.ans_h(a, inner, dw, gf=True)[0]
@@ -567,12 +575,16 @@ def _gf_height(cards, young, n=None):
 
 def gf_orders(cards, young):
     """Other orders of the quick facts that may pack the facts grid tighter (lists of indexes into cards): the reading
-    order the old dense flow gave, 4 and 3 to a row, and the wide facts first or last."""
+    order the old dense flow gave, 4 and 3 to a row, the wide facts first or last, and the facts with a picture (the
+    tall ones) together, first or last."""
     out, k = [], range(len(cards))
+    pic = [1 if cd.fpic else 0 for cd in cards]
     for n in ((3,) if young else (4, 3)):
         sp = gf_spans(cards, young, n)
         pl = gf_place(sp, n, dense=True)
         out += [sorted(k, key=lambda i: pl[i]), sorted(k, key=lambda i: -sp[i]), sorted(k, key=lambda i: sp[i])]
+        if any(pic):
+            out += [sorted(k, key=lambda i: (s1 * pic[i], s2 * sp[i])) for s1 in (-1, 1) for s2 in (-1, 1, 0)]
     seen, res = {tuple(k)}, []
     for o in out:
         if tuple(o) not in seen: seen.add(tuple(o)); res.append(o)
