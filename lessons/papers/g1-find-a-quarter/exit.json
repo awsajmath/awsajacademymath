@@ -33,7 +33,7 @@
    },
    "answer": "4",
    "answer_full": "4",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482.0 120.0\" width=\"482.0\" height=\"120.0\"><circle cx=\"58.0\" cy=\"58.0\" r=\"52.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"180.0\" cy=\"58.0\" r=\"52.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"302.0\" cy=\"58.0\" r=\"52.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"424.0\" cy=\"58.0\" r=\"52.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 626 156\" width=\"626\" height=\"156\"><circle cx=\"76.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"234.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"392.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"550.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
    "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of 16 = <span class=\"box sm\"></span></p>",
    "boxes": 1,
    "teacher": {

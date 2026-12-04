@@ -21,7 +21,8 @@ choices, answer-box shapes) and pattern 6 (key labels, waiting for Tim's key dec
 | PK4 | done: compare-mass (Tim's example), 4 lesson slices (about 170 rows) and the PK assessments (about 40 rows) | menus 110 passed 0 failed; checker 2082/0; cards 32 failed, all old (pk-1-less, pk-conceptual-subitising-to-10, pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3; was 34) |
 | PK4 | merged to main (43af3fea) | |
 | K | done: 4 wrong + about 56 misleading lesson rows + 9 assessment rows; 58 lessons re-rendered; 16 K forms re-made with cut-outs; 71 pairs in `k/pairs/`, 30 on `k-contact-sheet.png` | menus 110/0; checker 2082/0; cards: only the 32 old PK fails; check_guide3 0 failures (50 K guide files realigned) |
-| G1 to G5 | next, one grade at a time (partial work on picture-fixes-g1 ... -g5) | |
+| G1 | done: 7 of 9 wrong rows (2 are shared pattern 2), about 70 misleading lesson rows, 8 assessments re-made with cut-outs; 84 lessons re-rendered; 77 guide files rewritten for the new slides (one line per slide); 118 pairs in `g1/pairs/`, 30 on `g1-contact-sheet.png` | menus 110/0; checker 2078/0; cards only the 32 old PK fails; check_guide3 0 failures |
+| G2 to G5 | next, one grade at a time (partial work on picture-fixes-g2 ... -g5) | |
 
 cards_test: 34 fails already there after merging cpv-lesson-fixes (pk-1-less, pk-conceptual-subitising-to-10,
 pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3); none from this branch.
@@ -75,6 +76,11 @@ drawings (coordinate with the tools-frame session). Send the sheet for Tim BEFOR
 | G4 | worktree-agent-a144b352413d1e275 | 7238dc9b | wrong rows, protractors, about 25 misleading, pairs | clocks uncommitted; about 26 misleading rows; tests |
 | G5 | worktree-agent-a854b595383a6088e | dd2acb61 | about 60 rows (all wrong), 6 assessments, pairs | 3 re-renders; 2 rung assessments |
 Pushed (Tim, 4 Dec) as picture-fixes-k, picture-fixes-g1 ... picture-fixes-g5; not merged.
+
+## G1: left
+- About 60 No-writing hold-up boards show no picture: the one-line `nopencil.js` fix for the player owner (see Questions).
+- 31 paper clocks under 3.5 cm (render_sheet caps picture height; another session owns it); `key=True` not yet on time slides.
+- "Too small on paper" and slide layout rows the generators control; shared patterns 1 to 6 skipped.
 
 ## K: left
 - Clocks under 3.5 cm on paper (rows 93 to 96) in tell-the-time-to-the-hour, -half-hour and hours-minutes-and-seconds sheets and
