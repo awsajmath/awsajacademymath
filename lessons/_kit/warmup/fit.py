@@ -43,7 +43,7 @@ def card_need(it, card_mm, grade, home=False):
     elif t in ('digits', 'sign'):
         need += (home_box(grade) if home else min(BOXMM[grade], 15)) + 3
     elif t == 'fraction':
-        need += 2 * 11 + 6
+        need += 2 * (9 if card_mm < 70 else 11) + 6
     elif t == 'choice':
         need += 9 if card_mm < 70 else 9 * len(a['options'])
     elif t == 'circle' and not pic:

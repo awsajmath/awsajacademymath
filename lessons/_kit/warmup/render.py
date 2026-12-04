@@ -301,7 +301,7 @@ def fraction_boxes(v, size, key):
 def ans_line(a, size, key, w_mm):
     t = a['type']
     if t == 'fraction':
-        return f'<div class="ans">{fraction_boxes(a["value"], min(size, 11), key)}</div>'
+        return f'<div class="ans">{fraction_boxes(a["value"], min(size, 9 if w_mm < 70 else 11), key)}</div>'
     nd = ndig(a['value'])
     extra = (len(a.get('unit') or '') + len(a.get('prefix') or '')) * 4.5
     bx = min(size, (w_mm - 14 - extra) / max(nd, 1))
@@ -364,9 +364,10 @@ def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
             for i, o in enumerate(a['options']):
                 o2 = fit_svg(o, (maxw - 26 * len(a['options'])) / len(a['options']), h_px * .7) if str(o).startswith('<svg') else o
                 cells += f'<div class="{"ok" if key and i == a["right"] else ""}">{o2}</div>'
-            body = q + f'<div class="circ">{cells}</div>'
+            body = q + pic + f'<div class="circ">{cells}</div>'
     elif t == 'sign':
-        body = '<div class="q">Write &lt;, &gt; or =.</div>' + f'<div class="sign">{a["left"]:,} <span>{esc(a["value"]) if key else ""}</span> {a["right_n"]:,}</div>'
+        L, R = (f'{x:,}' if isinstance(x, int) else esc(x) for x in (a['left'], a['right_n']))
+        body = f'<div class="q">{esc(it.get("prompt") or "Write <, > or =.")}</div>' + pic + f'<div class="sign">{L} <span>{esc(a["value"]) if key else ""}</span> {R}</div>'
     elif t == 'work':
         body = q + work_html(a, key)
     else:
@@ -560,7 +561,7 @@ def _item(n, c, slug, kind):
         it.update(kind='circle', choices=a['options'], answer=a['right'], paper_answer=['1st', '2nd', '3rd', '4th'][a['right']],
                   layout='stack' if a.get('stack') else 'side-by-side', mistakes=c['mistakes'])
     elif t == 'sign':
-        it.update(kind='text', answer_line=f'{a["left"]:,} ___ {a["right_n"]:,}', answer=a['value'], paper_answer=a['value'])
+        it.update(kind='text', answer_line=' ___ '.join(f'{x:,}' if isinstance(x, int) else str(x) for x in (a['left'], a['right_n'])), answer=a['value'], paper_answer=a['value'])
     it['mistakes'] = it.get('mistakes') or c['mistakes']
     if c.get('steps'): st = c['steps']
     elif t == 'work':

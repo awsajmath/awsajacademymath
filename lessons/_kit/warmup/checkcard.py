@@ -46,6 +46,22 @@ def _answer_token(a):
     return m.group(0).strip() if m else None
 
 
+def _wrap_top_svgs(h):
+    """Put every TOP-LEVEL drawing that is not inside a picture box or a line into <div class="vis"> (nested svgs kept)."""
+    out, i, depth_div = '', 0, 0
+    while True:
+        j = h.find('<svg', i)
+        if j < 0: return out + h[i:]
+        k, depth = j, 0                                     # the matching </svg>, counting nested svgs
+        for m in re.finditer(r'<svg\b|</svg>', h[j:]):
+            depth += 1 if m.group(0) == '<svg' else -1
+            if depth == 0: k = j + m.end(); break
+        before = h[:j]
+        inside = before.count('<div class="vis">') > before.count('</div>') or before.rfind('<p') > before.rfind('</p>')
+        out += h[i:j] + (h[j:k] if inside else f'<div class="vis">{h[j:k]}</div>')
+        i = k
+
+
 def check_item(slug, i):
     ck = C.lesson_checks(slug)
     if i >= len(ck): return None
@@ -56,7 +72,7 @@ def check_item(slug, i):
     if not prompt: return None
     work = re.sub(r'<span style="display:inline-block;border:[^"]*">', '<span class="pick">', work)
     # a drawing that is not inside a picture box gets one (so it is sized like every other picture)
-    work = re.sub(r'(?<!<div class="vis">)(<svg\b.*?</svg>)', lambda m: m.group(1) if '<p' in work[:m.start()].split('</p>')[-1] else f'<div class="vis">{m.group(1)}</div>', work, flags=re.S)
+    work = _wrap_top_svgs(work)
     a_plain = plain(a)
     nbox = len(re.findall(r'<span class="box', work))
     chs = [plain(x) for x in re.findall(r'<span class="ch">(.*?)</span>', work, re.S)]
@@ -72,6 +88,9 @@ def check_item(slug, i):
         hit = [j for j, c in enumerate(picks) if norm(c) and (norm(c) in norm(a_plain))]
         if not hit: return None
         pick_answers = hit; kind = 'text'
+    if not nbox and not chs and not picks and tok and re.fullmatch(NUM, tok) and '<svg' not in work:
+        # a bare sum ("12 ÷ 3 =") with no box in the lesson's own HTML: give it the answer box
+        work += '<p class="big"><span class="box"></span></p>'; nbox = 1
     if nbox == 1:
         if not tok: return None
         box_answers = [tok]
