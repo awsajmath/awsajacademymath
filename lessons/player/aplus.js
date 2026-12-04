@@ -199,7 +199,10 @@
     const tab = id => S.tabs.find(t => t.id === id);
     const isOut = w => !!w && w.where !== 'tab';
     const tabOut = id => isTool(id) && isOut(W[kOf(id)]);
-    const catPlace = k => PLACES[k] || 'tab';
+    // Tim, 4 Dec: every tool docks INTO the Guide panel as a tab (only the tools that sit on the problem stay overlays);
+    // the catalogue's band / split now only says the tool needs a wider panel (wideOf)
+    const catPlace = k => PLACES[k] === 'overlay' ? 'overlay' : 'tab';
+    const wideOf = k => PLACES[k] === 'band' || PLACES[k] === 'split';
     const prefOf = k => LS.get('place:' + k, null) || (catPlace(k) === 'tab' ? 'tab' : catPlace(k) === 'overlay' ? 'overlay' : 'stage');
     const edgeOf = k => LS.get('edge:' + k, null) || ({ band: 'bottom', split: 'right' }[catPlace(k)] || 'right');
     const bandE = e => e === 'top' || e === 'bottom';
@@ -214,7 +217,10 @@
     // so the picture grows and still fits (tk.js fit keeps every picture inside its room)
     const zOf = w => (w && w.el && w.el._tk ? Math.max(1, w.el._tk.z || 1) : 1);
     const zTab = () => (isTool(S.active) && W[kOf(S.active)] && W[kOf(S.active)].where === 'tab' ? zOf(W[kOf(S.active)]) : 1);
-    const openW = () => Math.round(Math.min(maxW(), Math.max(340, (S.width || defW()) * zTab())));
+    // the panel widens to half the screen only while a tool that needs more room is the tab on show (Tim, 4 Dec: base-ten
+    // layout C, its buttons in a column beside the picture); the slide shrinks to match
+    const needW = () => { const w = isTool(S.active) && W[kOf(S.active)]; return w && w.where === 'tab' && wideOf(w.k) ? Math.round(innerWidth * 0.5) : 0; };
+    const openW = () => Math.round(Math.min(maxW(), Math.max(340, Math.max(S.width || defW(), needW()) * zTab())));
     // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
     // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
     let autoFold = false, autoKeep = null;
