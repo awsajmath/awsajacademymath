@@ -5,6 +5,9 @@ bar models; a function machine; a hundred grid).
 Every counted piece carries data-v (its value: 100, 10 or 1) and, when it is crossed out, data-x="1", so solve() can
 count what the picture really shows (count_value). Fonts are 18 or more in the drawing's own units, and drawings are
 wide (about 2.5 to 4.5 wide to 1 high) so they fill the warm-up and homework cards.
+
+Grade 3 adds a place value chart with counters (pv_chart), fraction bars for subtracting from whole amounts
+(frac_wholes) and a comparison bar model (compare_bars).
 """
 import re
 
@@ -322,4 +325,97 @@ def min_h_mm(s):
     if cubes: need.append(2.5 * H / min(cubes))
     sq = re.findall(r'<rect\b[^>]*\swidth="([0-9.]+)"[^>]*data-sq=', s)
     if sq: need.append(2.5 * H / float(sq[0]))
+    pv = [float(r) for r in re.findall(r'<circle\b[^>]*\sr="([0-9.]+)"[^>]*data-pv=', s)]
+    if pv: need.append(3.0 * H / (2 * min(pv)))                 # place value counters at least 3 mm across
+    fp = re.findall(r'<rect\b[^>]*\swidth="([0-9.]+)" height="([0-9.]+)"[^>]*data-fp=', s)
+    if fp: need.append(max(4.0 * H / min(float(w) for w, _ in fp), 6.0 * H / min(float(h) for _, h in fp)))
     return int(-(-max(need) // 1))
+
+
+# ---------------------------------------------------------------- Grade 3: place value chart with counters
+PV_COL = {1000: '#7b4fa0', 100: '#3f9b3a', 10: '#e0a800', 1: '#d62828'}
+PV_HEAD = {1000: '1,000s', 100: '100s', 10: '10s', 1: '1s'}
+
+
+def pv_chart(n, add=0, take=0, places=None, r=11, fs=22):
+    """A place value chart (1,000s, 100s, 10s, 1s) with a counter for each unit of n, in the column's color; `add`
+    more drawn blue after them; `take` (no exchange) crossed out from the end of each column. Counters sit 3 to a row
+    (4 to a row when a column holds more than 9, as after adding with an exchange). Every counter has data-v (its
+    value) and data-pv, and data-x="1" when crossed out, so count_value() reads what the chart shows."""
+    places = places or (4 if max(n, n + add) >= 1000 else 3)
+    cols = [1000, 100, 10, 1][4 - places:]
+    d = 2 * r + 4
+    cnt = {p: n // p % 10 + add // p % 10 for p in cols}
+    per = 3 if max(cnt.values()) <= 9 else 4
+    rows = max(1, max((c + per - 1) // per for c in cnt.values()))
+    cw = per * d + 12
+    head = fs + 12
+    W, H = len(cols) * cw + 8, head + rows * d + 14
+    b = (f'<rect x="4" y="4" width="{W - 8}" height="{H - 8}" fill="#fff" stroke="{INK}" stroke-width="2.4"/>'
+         f'<line x1="4" y1="{head + 4}" x2="{W - 4}" y2="{head + 4}" stroke="{INK}" stroke-width="2"/>')
+    for ci, p in enumerate(cols):
+        x0 = 4 + ci * cw
+        if ci: b += f'<line x1="{x0}" y1="4" x2="{x0}" y2="{H - 4}" stroke="{INK}" stroke-width="2"/>'
+        b += text(x0 + cw / 2, 4 + fs + 2, PV_HEAD[p], fs)
+        k, tk, ad = n // p % 10, take // p % 10, add // p % 10
+        for i in range(k + ad):
+            cx = x0 + 6 + r + 2 + (i % per) * d
+            cy = head + 4 + 7 + r + 2 + (i // per) * d
+            crossed = k - tk <= i < k
+            col = ADD if i >= k else PV_COL[p]
+            b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{"#e6e6e6" if crossed else col}" stroke="{INK}" '
+                  f'stroke-width="1.6" data-v="{p}" data-pv="1"' + (' data-x="1"' if crossed else '') + '/>')
+            if crossed: b += cross(cx - r * .8, cy - r * .8, r * 1.6, r * 1.6)
+    return svg(W, H, b)
+
+
+# ---------------------------------------------------------------- Grade 3: fraction bars, one per whole
+def frac_wholes(w, n, d, W=260, h=40):
+    """w bars (one for each whole), each cut into d equal parts and all shaded; the last n parts crossed out (taken
+    away). Each part has data-fp and data-d (and data-x="1" when crossed), so the parts left can be counted."""
+    pw = (W - 8) / d
+    b, k = '', 0
+    total = w * d
+    for i in range(w):
+        y = 4 + i * (h + 12)
+        for j in range(d):
+            x = 4 + j * pw
+            crossed = k >= total - n
+            b += (f'<rect x="{x:.1f}" y="{y}" width="{pw:.1f}" height="{h}" fill="{"#eef5fb" if crossed else "#7cc0ea"}" '
+                  f'stroke="{INK}" stroke-width="2" data-fp="1" data-d="{d}"' + (' data-x="1"' if crossed else '') + '/>')
+            if crossed: b += cross(x + pw * .18, y + h * .18, pw * .64, h * .64)
+            k += 1
+        b += f'<rect x="4" y="{y}" width="{W - 8}" height="{h}" fill="none" stroke="{INK}" stroke-width="3.2"/>'
+    return svg(W, 4 + w * (h + 12) - 4, b)
+
+
+def count_parts(s):
+    """(parts not crossed out, parts in one whole) in a frac_wholes() picture."""
+    parts = re.findall(r'<rect\b[^>]*data-fp="1"[^>]*>', s or '')
+    left = sum(1 for p in parts if 'data-x="1"' not in p)
+    d = int(re.search(r'data-d="(\d+)"', parts[0]).group(1))
+    return left, d
+
+
+# ---------------------------------------------------------------- Grade 3: comparison bar model
+def compare_bars(top, bot, diff, names=('', ''), W=380, h=50, fs=26):
+    """Two bars for a comparison: the top bar (the greater amount) and the bottom bar (the smaller one) with a dashed
+    piece for the difference. top, bot and diff are (value, label) pairs; a label '?' is the unknown, drawn blue.
+    names: short words drawn left of each bar."""
+    nw = 92 if any(names) else 0
+    L = W - nw - 10
+    tv, bv, dv = top[0], bot[0], diff[0]
+    X = lambda v: L * v / tv
+    y1, y2 = 6, 6 + h + 14
+    x0 = 4 + nw
+    b = ''
+    for y, nm in ((y1, names[0]), (y2, names[1])):
+        if nm: b += text(4, y + h / 2 + 8, nm, 22, anchor='start')
+
+    def lab(x, y, w_, t, key):
+        return text(x + w_ / 2, y + h / 2 + fs * .36, t, fs, BLUE if t == '?' else INK).replace('<text ', f'<text data-{key}="{t}" ', 1)
+    b += f'<rect x="{x0}" y="{y1}" width="{L:.1f}" height="{h}" fill="#fff8e1" stroke="{INK}" stroke-width="2.4"/>' + lab(x0, y1, L, top[1], 'top')
+    b += f'<rect x="{x0}" y="{y2}" width="{X(bv):.1f}" height="{h}" fill="#d6ecd0" stroke="{INK}" stroke-width="2.4"/>' + lab(x0, y2, X(bv), bot[1], 'bot')
+    b += (f'<rect x="{x0 + X(bv):.1f}" y="{y2}" width="{X(dv):.1f}" height="{h}" fill="#fff" stroke="{BLUE}" stroke-width="2.4" stroke-dasharray="7 5"/>'
+          + lab(x0 + X(bv), y2, X(dv), diff[1], 'diff'))
+    return svg(W, y2 + h + 6, b)
