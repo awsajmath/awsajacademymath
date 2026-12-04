@@ -285,7 +285,7 @@
        "answer_line": "5 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -324,7 +324,7 @@
        "answer_line": "2 × 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
@@ -364,7 +364,7 @@
        "answer_line": "10 × 6 = ___ 10 × 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -404,7 +404,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -443,7 +443,7 @@
        "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -483,7 +483,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
@@ -523,7 +523,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -565,7 +565,7 @@
        "answer_line": "41 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
@@ -616,7 +616,7 @@
        "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -655,7 +655,7 @@
        "answer_line": "8 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
@@ -695,7 +695,7 @@
        "answer_line": "9 × 6 = ___ 9 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -735,7 +735,7 @@
        "answer_line": "5 × 7 = ___ 2 × 7 = ___ 7 × 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -774,7 +774,7 @@
        "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -814,7 +814,7 @@
        "answer_line": "10 × 9 = ___ 11 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
@@ -854,7 +854,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -896,7 +896,7 @@
        "answer_line": "21 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-8.png",
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",

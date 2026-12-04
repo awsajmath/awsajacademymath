@@ -158,7 +158,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -197,7 +197,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -235,7 +235,7 @@
        "answer_line": "45 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -275,7 +275,7 @@
        "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -314,7 +314,7 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -353,7 +353,7 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -401,7 +401,7 @@
        "answer_line": "Every product ends in ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -443,7 +443,7 @@
        "answer_line": "5 × 8 odd even",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -481,7 +481,7 @@
        "answer_line": "75 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -522,7 +522,7 @@
        "answer_line": "2 × 5 = ___ 5 × 2 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -560,7 +560,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -599,7 +599,7 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",

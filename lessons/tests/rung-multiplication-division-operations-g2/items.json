@@ -223,7 +223,7 @@
        "answer_line": "There are ___ equal groups of ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiplication_equal_groups",
         "title": "Multiplication - equal groups",
@@ -261,7 +261,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -300,7 +300,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -339,7 +339,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -378,7 +378,7 @@
        "answer_line": null,
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_The_4_times_table",
         "title": "The 4 times-table",
@@ -417,7 +417,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -455,7 +455,7 @@
        "answer_line": "3 × 6 ___ 6 × 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -503,7 +503,7 @@
        "answer_line": "There are ___ equal groups of ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Multiplication_equal_groups",
         "title": "Multiplication - equal groups",
@@ -541,7 +541,7 @@
        "answer_line": "6 × 10 = ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -580,7 +580,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -619,7 +619,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -658,7 +658,7 @@
        "answer_line": "___ groups of 4 = ___ ___ × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_The_4_times_table",
         "title": "The 4 times-table",
@@ -697,7 +697,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -735,7 +735,7 @@
        "answer_line": "5 × 2 ___ 4 × 2",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",

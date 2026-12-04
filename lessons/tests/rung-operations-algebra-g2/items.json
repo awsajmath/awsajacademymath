@@ -141,7 +141,7 @@
        "answer_line": "34 + 25 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -179,7 +179,7 @@
        "answer_line": "True False ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -217,7 +217,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -255,7 +255,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -303,7 +303,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -345,7 +345,7 @@
        "answer_line": "72 + 35 = ? 72 − 35 = ? 35 − 72 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -383,7 +383,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -421,7 +421,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/paper/RUNG_operations-algebra_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",

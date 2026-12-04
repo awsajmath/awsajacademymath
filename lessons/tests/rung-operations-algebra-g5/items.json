@@ -244,7 +244,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -286,7 +286,7 @@
        "answer_line": "40 − 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -328,7 +328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -366,7 +366,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -416,7 +416,7 @@
        "answer_line": "A 30 − 3 × 2 B (2 + 4) × 4 C 48 ÷ (4 − 2) D 2 + 4 × 4",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -459,7 +459,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -498,7 +498,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -542,7 +542,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -592,7 +592,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -634,7 +634,7 @@
        "answer_line": "40 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -676,7 +676,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -714,7 +714,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -764,7 +764,7 @@
        "answer_line": "A 2 + 4 × 4 B (2 + 4) × 4 C 48 ÷ (4 − 2) D 30 − 3 × 2",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -807,7 +807,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -846,7 +846,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -890,7 +890,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-8.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/paper/RUNG_operations-algebra_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",

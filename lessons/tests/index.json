@@ -198,8 +198,8 @@
   "summary": "3 PASS, 19 WARN only, 0 FAIL of 22 printed tests and rungs"
  },
  "unit_tests": {
-  "about": "Lesson-focused unit tests, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-11-29",
+  "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
+  "generated": "2026-12-04",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -2484,7 +2484,7 @@
        "pre": {
         "paper": "k-shape/standard-pre.pdf",
         "key": "k-shape/standard-pre-key.pdf",
-        "items": 7,
+        "items": 9,
         "pages": 3
        },
        "post": {
@@ -2509,7 +2509,7 @@
        "pre": {
         "paper": "k-shape/priority-pre.pdf",
         "key": "k-shape/priority-pre-key.pdf",
-        "items": 6,
+        "items": 8,
         "pages": 3
        },
        "post": {
@@ -2532,8 +2532,8 @@
        "pre": {
         "paper": "k-shape/essential-pre.pdf",
         "key": "k-shape/essential-pre-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 10,
+        "pages": 4
        },
        "post": {
         "paper": "k-shape/essential-post.pdf",
@@ -2773,8 +2773,8 @@
        "pre": {
         "paper": "g1-shape/standard-pre.pdf",
         "key": "g1-shape/standard-pre-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 9,
+        "pages": 4
        },
        "post": {
         "paper": "g1-shape/standard-post.pdf",
@@ -2799,7 +2799,7 @@
        "pre": {
         "paper": "g1-shape/priority-pre.pdf",
         "key": "g1-shape/priority-pre-key.pdf",
-        "items": 6,
+        "items": 7,
         "pages": 3
        },
        "post": {
@@ -3541,14 +3541,14 @@
        "pre": {
         "paper": "g2-multiplication-and-division-b/standard-pre.pdf",
         "key": "g2-multiplication-and-division-b/standard-pre-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 6,
+        "pages": 3
        },
        "post": {
         "paper": "g2-multiplication-and-division-b/standard-post.pdf",
         "key": "g2-multiplication-and-division-b/standard-post-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 6,
+        "pages": 3
        }
       }
      },
@@ -3562,14 +3562,14 @@
        "pre": {
         "paper": "g2-multiplication-and-division-b/priority-pre.pdf",
         "key": "g2-multiplication-and-division-b/priority-pre-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 6,
+        "pages": 3
        },
        "post": {
         "paper": "g2-multiplication-and-division-b/priority-post.pdf",
         "key": "g2-multiplication-and-division-b/priority-post-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 6,
+        "pages": 3
        }
       }
      },
@@ -3599,14 +3599,12 @@
     "unit": "G2.OA.1",
     "name": "Multiplication and Division A",
     "grade": "G2",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "items": "g2-multiplication-and-division-a/items.json",
     "versions": {
      "standard": {
       "test_week": "W12",
       "lessons": [
-       "G2_One_step_word_problems_bar_models",
-       "G2_Two_step_word_problems",
        "G2_Multiplication_equal_groups",
        "G2_Use_arrays",
        "G2_Multiples_of_2",
@@ -3633,10 +3631,8 @@
       }
      },
      "priority": {
-      "test_week": "W13",
+      "test_week": "W12",
       "lessons": [
-       "G2_One_step_word_problems_bar_models",
-       "G2_Two_step_word_problems",
        "G2_Multiplication_equal_groups",
        "G2_Use_arrays",
        "G2_Multiples_of_2",
@@ -3663,10 +3659,8 @@
       }
      },
      "essential": {
-      "test_week": "W13",
+      "test_week": "W12",
       "lessons": [
-       "G2_One_step_word_problems_bar_models",
-       "G2_Two_step_word_problems",
        "G2_Multiplication_equal_groups",
        "G2_Use_arrays",
        "G2_Multiples_of_2",
@@ -3929,7 +3923,7 @@
         "paper": "g2-time/priority-pre.pdf",
         "key": "g2-time/priority-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g2-time/priority-post.pdf",
@@ -3951,7 +3945,7 @@
         "paper": "g2-time/essential-pre.pdf",
         "key": "g2-time/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g2-time/essential-post.pdf",
@@ -4198,10 +4192,82 @@
     }
    },
    {
+    "unit": "G2.OA.4",
+    "name": "Operations and Algebra",
+    "grade": "G2",
+    "strand": "Operations and Algebra",
+    "items": "g2-operations-and-algebra/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W30",
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g2-operations-and-algebra/standard-pre.pdf",
+        "key": "g2-operations-and-algebra/standard-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g2-operations-and-algebra/standard-post.pdf",
+        "key": "g2-operations-and-algebra/standard-post-key.pdf",
+        "items": 4,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W30",
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g2-operations-and-algebra/priority-pre.pdf",
+        "key": "g2-operations-and-algebra/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g2-operations-and-algebra/priority-post.pdf",
+        "key": "g2-operations-and-algebra/priority-post-key.pdf",
+        "items": 4,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W30",
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g2-operations-and-algebra/essential-pre.pdf",
+        "key": "g2-operations-and-algebra/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g2-operations-and-algebra/essential-post.pdf",
+        "key": "g2-operations-and-algebra/essential-post-key.pdf",
+        "items": 4,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G3.OA.1",
     "name": "Multiplication and Division A",
     "grade": "G3",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "items": "g3-multiplication-and-division-a/items.json",
     "versions": {
      "standard": {
@@ -4217,8 +4283,7 @@
        "G3_7_times_table_and_division_facts",
        "G3_11_times_table_and_division_facts",
        "G3_12_times_table_and_division_facts",
-       "G3_Multiply_three_numbers",
-       "G3_Patterns_on_the_multiplication_table"
+       "G3_Multiply_three_numbers"
       ],
       "files": {
        "pre": {
@@ -4236,7 +4301,7 @@
       }
      },
      "priority": {
-      "test_week": "W06",
+      "test_week": "W05",
       "lessons": [
        "G3_Multiples_of_3",
        "G3_Multiply_and_divide_by_6",
@@ -4247,8 +4312,7 @@
        "G3_Multiply_and_divide_by_7",
        "G3_7_times_table_and_division_facts",
        "G3_11_times_table_and_division_facts",
-       "G3_12_times_table_and_division_facts",
-       "G3_Patterns_on_the_multiplication_table"
+       "G3_12_times_table_and_division_facts"
       ],
       "files": {
        "pre": {
@@ -4276,8 +4340,7 @@
        "G3_Multiply_and_divide_by_7",
        "G3_7_times_table_and_division_facts",
        "G3_11_times_table_and_division_facts",
-       "G3_12_times_table_and_division_facts",
-       "G3_Patterns_on_the_multiplication_table"
+       "G3_12_times_table_and_division_facts"
       ],
       "files": {
        "pre": {
@@ -4300,17 +4363,14 @@
     "unit": "G3.OA.2",
     "name": "Multiplication and Division B",
     "grade": "G3",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "items": "g3-multiplication-and-division-b/items.json",
     "versions": {
      "standard": {
-      "test_week": "W07",
+      "test_week": "W06",
       "lessons": [
        "G3_Multiply_by_1_and_0",
        "G3_Divide_a_number_by_1_and_itself",
-       "G3_Properties_of_multiplication",
-       "G3_Find_the_rule_in_an_input_output_table",
-       "G3_Two_step_word_problems_with_the_four_operations",
        "G3_Factor_pairs",
        "G3_Use_factor_pairs",
        "G3_Correspondence_problems",
@@ -4320,24 +4380,21 @@
        "pre": {
         "paper": "g3-multiplication-and-division-b/standard-pre.pdf",
         "key": "g3-multiplication-and-division-b/standard-pre-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 6,
+        "pages": 2
        },
        "post": {
         "paper": "g3-multiplication-and-division-b/standard-post.pdf",
         "key": "g3-multiplication-and-division-b/standard-post-key.pdf",
-        "items": 8,
+        "items": 6,
         "pages": 2
        }
       }
      },
      "priority": {
-      "test_week": "W07",
+      "test_week": "W06",
       "lessons": [
        "G3_Multiply_by_1_and_0",
-       "G3_Properties_of_multiplication",
-       "G3_Find_the_rule_in_an_input_output_table",
-       "G3_Two_step_word_problems_with_the_four_operations",
        "G3_Factor_pairs",
        "G3_Use_factor_pairs",
        "G3_Correspondence_problems"
@@ -4346,37 +4403,34 @@
        "pre": {
         "paper": "g3-multiplication-and-division-b/priority-pre.pdf",
         "key": "g3-multiplication-and-division-b/priority-pre-key.pdf",
-        "items": 7,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        },
        "post": {
         "paper": "g3-multiplication-and-division-b/priority-post.pdf",
         "key": "g3-multiplication-and-division-b/priority-post-key.pdf",
-        "items": 7,
-        "pages": 3
+        "items": 8,
+        "pages": 2
        }
       }
      },
      "essential": {
-      "test_week": "W07",
+      "test_week": "W06",
       "lessons": [
-       "G3_Properties_of_multiplication",
-       "G3_Find_the_rule_in_an_input_output_table",
-       "G3_Two_step_word_problems_with_the_four_operations",
        "G3_Factor_pairs"
       ],
       "files": {
        "pre": {
         "paper": "g3-multiplication-and-division-b/essential-pre.pdf",
         "key": "g3-multiplication-and-division-b/essential-pre-key.pdf",
-        "items": 8,
-        "pages": 2
+        "items": 3,
+        "pages": 1
        },
        "post": {
         "paper": "g3-multiplication-and-division-b/essential-post.pdf",
         "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 3,
+        "pages": 1
        }
       }
      }
@@ -5050,6 +5104,84 @@
     }
    },
    {
+    "unit": "G3.OA.4",
+    "name": "Operations and Algebra",
+    "grade": "G3",
+    "strand": "Operations and Algebra",
+    "items": "g3-operations-and-algebra/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W30",
+      "lessons": [
+       "G3_Patterns_on_the_multiplication_table",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Properties_of_multiplication",
+       "G3_Two_step_word_problems_with_the_four_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g3-operations-and-algebra/standard-pre.pdf",
+        "key": "g3-operations-and-algebra/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g3-operations-and-algebra/standard-post.pdf",
+        "key": "g3-operations-and-algebra/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W30",
+      "lessons": [
+       "G3_Patterns_on_the_multiplication_table",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Properties_of_multiplication",
+       "G3_Two_step_word_problems_with_the_four_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g3-operations-and-algebra/priority-pre.pdf",
+        "key": "g3-operations-and-algebra/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g3-operations-and-algebra/priority-post.pdf",
+        "key": "g3-operations-and-algebra/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W30",
+      "lessons": [
+       "G3_Patterns_on_the_multiplication_table",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Properties_of_multiplication",
+       "G3_Two_step_word_problems_with_the_four_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g3-operations-and-algebra/essential-pre.pdf",
+        "key": "g3-operations-and-algebra/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g3-operations-and-algebra/essential-post.pdf",
+        "key": "g3-operations-and-algebra/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G4.NBT.1",
     "name": "Place Value",
     "grade": "G4",
@@ -5333,11 +5465,11 @@
     "unit": "G4.OA.1",
     "name": "Multiplication and Division A",
     "grade": "G4",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "items": "g4-multiplication-and-division-a/items.json",
     "versions": {
      "standard": {
-      "test_week": "W11",
+      "test_week": "W09",
       "lessons": [
        "G4_Multiply_by_10_100_and_1000",
        "G4_Divide_by_10_100_and_1000",
@@ -5345,30 +5477,26 @@
        "G4_Factors",
        "G4_Prime_numbers",
        "G4_Multiples_of_10_100_and_1000",
-       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-       "G4_Find_emergent_features",
-       "G4_Extend_growing_shape_patterns",
        "G4_Multiplicative_comparison_times_as_many",
-       "G4_Multiplicative_comparison_word_problems",
-       "G4_Divide_and_interpret_the_remainder"
+       "G4_Multiplicative_comparison_word_problems"
       ],
       "files": {
        "pre": {
         "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
         "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/standard-post.pdf",
         "key": "g4-multiplication-and-division-a/standard-post-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        }
       }
      },
      "priority": {
-      "test_week": "W11",
+      "test_week": "W09",
       "lessons": [
        "G4_Multiply_by_10_100_and_1000",
        "G4_Divide_by_10_100_and_1000",
@@ -5376,55 +5504,47 @@
        "G4_Factors",
        "G4_Prime_numbers",
        "G4_Multiples_of_10_100_and_1000",
-       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-       "G4_Find_emergent_features",
-       "G4_Extend_growing_shape_patterns",
        "G4_Multiplicative_comparison_times_as_many",
-       "G4_Multiplicative_comparison_word_problems",
-       "G4_Divide_and_interpret_the_remainder"
+       "G4_Multiplicative_comparison_word_problems"
       ],
       "files": {
        "pre": {
         "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
         "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/priority-post.pdf",
         "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        }
       }
      },
      "essential": {
-      "test_week": "W11",
+      "test_week": "W09",
       "lessons": [
        "G4_Multiply_by_10_100_and_1000",
        "G4_Divide_by_10_100_and_1000",
        "G4_Multiples",
        "G4_Factors",
        "G4_Prime_numbers",
-       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-       "G4_Find_emergent_features",
-       "G4_Extend_growing_shape_patterns",
        "G4_Multiplicative_comparison_times_as_many",
-       "G4_Multiplicative_comparison_word_problems",
-       "G4_Divide_and_interpret_the_remainder"
+       "G4_Multiplicative_comparison_word_problems"
       ],
       "files": {
        "pre": {
         "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
         "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 6,
+        "pages": 2
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/essential-post.pdf",
         "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 6,
+        "pages": 2
        }
       }
      }
@@ -6133,6 +6253,84 @@
     }
    },
    {
+    "unit": "G4.OA.3",
+    "name": "Operations and Algebra",
+    "grade": "G4",
+    "strand": "Operations and Algebra",
+    "items": "g4-operations-and-algebra/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Extend_growing_shape_patterns",
+       "G4_Find_emergent_features",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-operations-and-algebra/standard-pre.pdf",
+        "key": "g4-operations-and-algebra/standard-pre-key.pdf",
+        "items": 9,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-operations-and-algebra/standard-post.pdf",
+        "key": "g4-operations-and-algebra/standard-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Extend_growing_shape_patterns",
+       "G4_Find_emergent_features",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-operations-and-algebra/priority-pre.pdf",
+        "key": "g4-operations-and-algebra/priority-pre-key.pdf",
+        "items": 9,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-operations-and-algebra/priority-post.pdf",
+        "key": "g4-operations-and-algebra/priority-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Extend_growing_shape_patterns",
+       "G4_Find_emergent_features",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-operations-and-algebra/essential-pre.pdf",
+        "key": "g4-operations-and-algebra/essential-pre-key.pdf",
+        "items": 9,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-operations-and-algebra/essential-post.pdf",
+        "key": "g4-operations-and-algebra/essential-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G5.NBT.1",
     "name": "Place Value",
     "grade": "G5",
@@ -6223,11 +6421,11 @@
     "unit": "G5.NBT.2",
     "name": "Four Operations",
     "grade": "G5",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "items": "g5-four-operations/items.json",
     "versions": {
      "standard": {
-      "test_week": "W11",
+      "test_week": "W10",
       "lessons": [
        "G5_Add_and_subtract_integers",
        "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -6242,9 +6440,7 @@
        "G5_Divide_by_10_100_and_1000",
        "G5_Mental_calculations_and_estimation",
        "G5_Rules_of_divisibility",
-       "G5_Primes_to_100",
-       "G5_Solve_multi_step_problems",
-       "G5_Order_of_operations"
+       "G5_Primes_to_100"
       ],
       "files": {
        "pre": {
@@ -6262,7 +6458,7 @@
       }
      },
      "priority": {
-      "test_week": "W11",
+      "test_week": "W10",
       "lessons": [
        "G5_Add_and_subtract_integers",
        "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -6277,9 +6473,7 @@
        "G5_Divide_by_10_100_and_1000",
        "G5_Mental_calculations_and_estimation",
        "G5_Rules_of_divisibility",
-       "G5_Primes_to_100",
-       "G5_Solve_multi_step_problems",
-       "G5_Order_of_operations"
+       "G5_Primes_to_100"
       ],
       "files": {
        "pre": {
@@ -6297,7 +6491,7 @@
       }
      },
      "essential": {
-      "test_week": "W11",
+      "test_week": "W10",
       "lessons": [
        "G5_Add_and_subtract_integers",
        "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -6308,8 +6502,7 @@
        "G5_Solve_problems_with_division",
        "G5_Multiply_by_10_100_and_1000",
        "G5_Divide_by_10_100_and_1000",
-       "G5_Primes_to_100",
-       "G5_Order_of_operations"
+       "G5_Primes_to_100"
       ],
       "files": {
        "pre": {
@@ -6436,80 +6629,85 @@
    },
    {
     "unit": "G5.OA.2",
-    "name": "Algebra",
+    "name": "Operations and Algebra",
     "grade": "G5",
-    "strand": "Multiplication, Division, Operations",
-    "items": "g5-algebra/items.json",
+    "strand": "Operations and Algebra",
+    "items": "g5-operations-and-algebra/items.json",
     "versions": {
      "standard": {
-      "test_week": "W13",
+      "test_week": "W30",
       "lessons": [
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations",
        "G5_Evaluate_expressions_with_brackets",
        "G5_Write_and_interpret_numerical_expressions",
        "G5_1_step_function_machines",
        "G5_2_step_function_machines",
-       "G5_Generate_two_sequences",
-       "G5_Form_ordered_pairs"
+       "G5_Form_ordered_pairs",
+       "G5_Generate_two_sequences"
       ],
       "files": {
        "pre": {
-        "paper": "g5-algebra/standard-pre.pdf",
-        "key": "g5-algebra/standard-pre-key.pdf",
-        "items": 6,
-        "pages": 2
+        "paper": "g5-operations-and-algebra/standard-pre.pdf",
+        "key": "g5-operations-and-algebra/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
        },
        "post": {
-        "paper": "g5-algebra/standard-post.pdf",
-        "key": "g5-algebra/standard-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "paper": "g5-operations-and-algebra/standard-post.pdf",
+        "key": "g5-operations-and-algebra/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
        }
       }
      },
      "priority": {
-      "test_week": "W13",
+      "test_week": "W30",
       "lessons": [
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations",
        "G5_Evaluate_expressions_with_brackets",
        "G5_Write_and_interpret_numerical_expressions",
        "G5_1_step_function_machines",
-       "G5_Generate_two_sequences",
-       "G5_Form_ordered_pairs"
+       "G5_Form_ordered_pairs",
+       "G5_Generate_two_sequences"
       ],
       "files": {
        "pre": {
-        "paper": "g5-algebra/priority-pre.pdf",
-        "key": "g5-algebra/priority-pre-key.pdf",
-        "items": 5,
-        "pages": 2
+        "paper": "g5-operations-and-algebra/priority-pre.pdf",
+        "key": "g5-operations-and-algebra/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 3
        },
        "post": {
-        "paper": "g5-algebra/priority-post.pdf",
-        "key": "g5-algebra/priority-post-key.pdf",
-        "items": 5,
-        "pages": 2
+        "paper": "g5-operations-and-algebra/priority-post.pdf",
+        "key": "g5-operations-and-algebra/priority-post-key.pdf",
+        "items": 7,
+        "pages": 3
        }
       }
      },
      "essential": {
-      "test_week": "W13",
+      "test_week": "W30",
       "lessons": [
+       "G5_Order_of_operations",
        "G5_Evaluate_expressions_with_brackets",
        "G5_Write_and_interpret_numerical_expressions",
        "G5_1_step_function_machines",
-       "G5_Generate_two_sequences",
-       "G5_Form_ordered_pairs"
+       "G5_Form_ordered_pairs",
+       "G5_Generate_two_sequences"
       ],
       "files": {
        "pre": {
-        "paper": "g5-algebra/essential-pre.pdf",
-        "key": "g5-algebra/essential-pre-key.pdf",
-        "items": 5,
+        "paper": "g5-operations-and-algebra/essential-pre.pdf",
+        "key": "g5-operations-and-algebra/essential-pre-key.pdf",
+        "items": 6,
         "pages": 2
        },
        "post": {
-        "paper": "g5-algebra/essential-post.pdf",
-        "key": "g5-algebra/essential-post-key.pdf",
-        "items": 5,
+        "paper": "g5-operations-and-algebra/essential-post.pdf",
+        "key": "g5-operations-and-algebra/essential-post-key.pdf",
+        "items": 6,
         "pages": 2
        }
       }
@@ -7052,7 +7250,7 @@
         "paper": "g5-shape/priority-pre.pdf",
         "key": "g5-shape/priority-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g5-shape/priority-post.pdf",
@@ -7074,7 +7272,7 @@
         "paper": "g5-shape/essential-pre.pdf",
         "key": "g5-shape/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g5-shape/essential-post.pdf",
@@ -7159,11 +7357,11 @@
     "unit": "G5.OA.1",
     "name": "Ratio",
     "grade": "G5",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Operations and Algebra",
     "items": "g5-ratio/items.json",
     "versions": {
      "standard": {
-      "test_week": "W18",
+      "test_week": "W29",
       "lessons": [
        "G5_Add_or_multiply"
       ],
@@ -7188,7 +7386,7 @@
     "unit": "G5.OA.3",
     "name": "Projects & Taskmaster",
     "grade": "G5",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Operations and Algebra",
     "items": "g5-projects-taskmaster/items.json",
     "versions": {
      "standard": {

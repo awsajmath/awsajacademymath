@@ -301,7 +301,7 @@
        "answer_line": "4,400 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -343,7 +343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -381,7 +381,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -419,7 +419,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -458,7 +458,7 @@
        "answer_line": "___ × ___ = 15, so ___ and ___ are factors of 15.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -497,7 +497,7 @@
        "answer_line": "Factors: ___ and ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
@@ -536,7 +536,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -576,7 +576,7 @@
        "answer_line": "24 × 7 = ___ Answer: ___ eggs",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
@@ -623,7 +623,7 @@
        "answer_line": "7,700 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -665,7 +665,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -704,7 +704,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -743,7 +743,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -781,7 +781,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -820,7 +820,7 @@
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
@@ -858,7 +858,7 @@
        "answer_line": "20 is ___ times as many as 5.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -898,7 +898,7 @@
        "answer_line": "96 ÷ 4 = ___ Answer: ___ stickers",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",

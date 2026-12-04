@@ -135,7 +135,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -173,7 +173,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -211,7 +211,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -249,7 +249,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -296,7 +296,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -334,7 +334,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -372,7 +372,7 @@
        "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -410,7 +410,7 @@
        "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
