@@ -61,7 +61,7 @@
    "ask": "How many faces, edges and vertices does a cube have?",
    "look_for": {
     "right": "6 faces, 12 edges, 8 vertices",
-    "mistake": "Saying 3 faces."
+    "mistake": "Says 3 faces: counts only the faces we can see."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many faces does the prism have?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: counts only the faces we can see."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "A cube has 12 edges.",
+   "say": "Count the edges of the cube, the hidden ones too.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. A cube has 12 edges.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: counts only the 9 edges we can see."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is a cube a square?",
    "look_for": {
     "right": "1: sphere · 2: 5 faces, 9 edges, 6 vertices · 3: False. 3D. Squares.",
-    "mistake": "Writing square."
+    "mistake": "Circles True: mixes up the cube with its square faces."
    }
   },
   {
@@ -133,16 +133,16 @@
    "ask": "How many faces, edges and vertices are there?",
    "look_for": {
     "right": "6 faces, 12 edges, 8 vertices",
-    "mistake": "Writing 3 faces."
+    "mistake": "Writes 3 faces: counts only the faces we can see."
    }
   },
   {
    "n": 16,
-   "say": "A cube has 12 edges.",
+   "say": "Count the edges of the cube, the hidden ones too.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. A cube has 12 edges.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: counts only the 9 edges we can see."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many flat faces does a cylinder have?",
    "look_for": {
     "right": "2",
-    "mistake": "Writing 1 or 3."
+    "mistake": "Writes 3: counts the curved surface as a face."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many faces does the pyramid have?",
    "look_for": {
     "right": "Rectangular prism 6, 12, 8. Pyramid 5, 8, 5.",
-    "mistake": "Writing in the wrong column."
+    "mistake": "Writes 4 faces for the pyramid: forgets the base."
    }
   },
   {
