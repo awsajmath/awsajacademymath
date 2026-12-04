@@ -123,6 +123,9 @@ def render(L):
 </html>
 '''
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
+    # the Exit ticket as a paper for the player's part bar (awsaj-paper/1; coordinator, 4 Dec)
+    pdir = os.path.join(SITE, 'papers', slug(L).rstrip('/').split('/')[-1]); os.makedirs(pdir, exist_ok=True)
+    json.dump(R.exit_paper(L, slug(L).rstrip('/').split('/')[-1]), open(os.path.join(pdir, 'exit.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # student sheet (built above): planned A4 pages, always full, printed by the built-in builder (render_sheet_weasy.py)
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
         t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../player/fonts/')

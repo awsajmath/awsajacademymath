@@ -352,7 +352,7 @@ CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radiu
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
 # one joined answer box (Tim, 4 Dec, Simplify item 7 and DESIGN_RULES 1): when a problem's whole work line is one blank and
 # its answer is a number, the slide shows a joined box with a space per digit (light dashed dividers), centered
-JBOX_CSS = (".jbox{font-size:1.6em;display:inline-flex;border:4px solid #111;border-radius:12px;background:#fff;vertical-align:middle;margin:.1em 0}"
+JBOX_CSS = (".jbox{font-size:2.6em;display:inline-flex;border:4px solid #111;border-radius:12px;background:#fff;vertical-align:middle;margin:.1em 0}"
             ".jbox i{display:block;width:.95em;height:1.25em}.jbox i+i{border-left:2px dashed #888}.jbox b{display:block;width:.3em;"
             "height:1.25em;border-left:2px dashed #888;position:relative}.jbox b::after{content:',';position:absolute;left:-.12em;bottom:-.1em}")
 def jbox(answer):
@@ -361,6 +361,38 @@ def jbox(answer):
     if not m: return None
     cells = "".join("<b></b>" if ch == "," else "<i></i>" for ch in m.group(1)).replace("<i></i><b></b>", "<i></i><b></b>")
     return f'<span class="jbox">{cells}</span>'
+
+
+def exit_paper(L, slug):
+    """The lesson's Exit ticket as an awsaj-paper/1 file (handoff/assessment-player/PAPER_ITEM_FORMAT.md), so the part bar
+    can open it as a paper deck (coordinator, 4 Dec). Key-only fields: answer, paper_answer, answer_full."""
+    items = []
+    for n, p in enumerate(L.get("exit", []), 1):
+        w = _wk(p); g = guide_parts(p.get("guide", ""))
+        pic = p.get("svg") or outer_svg(w) or ""
+        work = strip_svgs(w) if p.get("svg") or outer_svg(w) else w
+        one = len(re.findall(r'class="box|_{3,}|\{B\}', work)) == 1 and not re.search(r'class="(pick|ch)"', work)
+        num = jbox(p.get("a")) if one else None; prompt = plain(p["prompt"])
+        it = {"id": f'{L["id"]}-exit-{n}', "n": n, "prompt": prompt, "kind": "number" if num else "text",
+              "answer_line": plain(work), "read_aloud": f'Say: "{prompt}"' + (" Point to the picture." if pic else ""),
+              "ccss": L.get("ccss", ""), "source_lesson": {"title": L.get("title", ""), "url": f"lessons/{slug}/", "problem": f"Exit {n}"},
+              "answer": H.unescape(p.get("a", "")), "answer_full": H.unescape(p.get("a", ""))}
+        if pic: it["svg"] = pic
+        if work.strip(): it["work"] = work
+        if num: it["boxes"] = num.count("<i>")
+        if p.get("img"): it["image"] = f'lessons/{slug}/img/{p["img"]}'
+        t = {k2: g[k1] for k1, k2 in (("Introduce", "introduce"), ("Teacher words", "say"), ("ELL access", "ell"),
+                                      ("Tier 2-3 access", "tier2"), ("If stuck", "if_stuck")) if g.get(k1)}
+        if t: it["teacher"] = t
+        items.append(it)
+    gid = {"PK4": "PK", "Kindergarten": "K"}.get(L.get("grade"), "G" + "".join(c for c in str(L.get("grade", "")) if c.isdigit()))
+    return {"format": "awsaj-paper/1",
+            "paper": {"kind": "exit-ticket", "title": "Exit ticket", "subtitle": L.get("title", ""), "grade": gid, "minutes": 4,
+                      "teacher": {"launch": ["Say: \"Show me what you learned today. Work alone.\""],
+                                  "access": "Point, say or write: every answer counts.",
+                                  "going_over": "Go over each answer with Show answer.",
+                                  "next": ["A student misses a problem: use its If stuck reteach tomorrow."]}},
+            "items": items}
 
 
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
