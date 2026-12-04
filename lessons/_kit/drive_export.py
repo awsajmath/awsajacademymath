@@ -78,9 +78,10 @@ def safe_name(s):
     """A Drive-safe file or folder name: no / \\ : * ? " < > |, no control characters, single spaces,
     and no leading or trailing spaces or dots."""
     s = s.replace('&', 'and')
-    s = re.sub(r'(\d)\s*/\s*(\d)', '\\1\u2044\\2', s)       # 1/10 -> 1⁄10 (fraction slash)
+    s = re.sub(r'(\d)/(\d)', '\\1\u2044\\2', s)             # 1/10 -> 1⁄10 (fraction slash)
     s = re.sub(r'\s*/\s*', ', ', s)                           # 10 / 100 -> 10, 100
-    s = re.sub(r'\s*:\s*', ' - ', s)                          # Place value: 10 times -> Place value - 10 times
+    s = s.replace('(US: ', '(US ')                            # (US: dollars and cents) -> (US dollars and cents)
+    s = re.sub(r'\s*:\s*', ' - ', s)                         # Place value: 10 times -> Place value - 10 times
     s = s.replace('?', '').replace('"', "'").replace('*', 'x')
     s = re.sub(r'[\\<>|]', '-', s)
     s = re.sub(r'[\x00-\x1f\x7f]', '', s)
