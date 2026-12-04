@@ -10,7 +10,7 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 
 - **Slug:** `review-cpv-match-objects`
 - **Preskill:** Match objects, from PK4; critical-path step(s): Match objects (critical)
-- **Used before:** PK.CC.2
+- **Used before:** PK.CC.1, PK.CC.2, RUNG.counting-place-value.PK
 - **Goal:** I can find the one that is the same.
 - **Key words:** same, match
 - **Objects:** pairs of real things: 2 spoons, 2 cups, 2 toy cars, 2 balls; a bag
@@ -56,11 +56,60 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 - **Concrete / visual access:** objects: pairs of real things: 2 spoons, 2 cups, 2 toy cars, 2 balls; a bag. No objects: Picture cards in pairs (print 2 copies of a picture card page and cut them out).
 - **No-writing access:** point, say, or hold up a number card or fingers for every answer; the adult writes it.
 
+## Same or different (15 min)
+
+- **Slug:** `review-cpv-same-different`
+- **Preskill:** Same or different, from PK4; critical-path step(s): Match objects (critical)
+- **Used before:** PK.CC.1, RUNG.counting-place-value.PK
+- **Goal:** I can say same or different.
+- **Key words:** same, different
+- **Objects:** pairs of real things: 2 spoons, a spoon and a cup, 2 balls, a ball and a car
+- **No objects (picture-only option):** Picture cards: pairs that are the same and pairs that are different.
+
+**1. With objects**
+
+- Hold up 2 spoons. Say: "Same." Hold up a spoon and a cup. Say: "Different." Students echo with a thumb up (same) or a wave (different).
+- Child picks 2 things and says same or different.
+
+**2. With pictures**
+
+- Child looks at 2 pictures and says same or different.
+
+**3. With numbers**
+
+- Child matches the number cards: 2 and 2 are the same; 2 and 3 are different.
+
+**Check (2 problems)**
+
+- Same or different? (2 balls)
+- Same or different? (a teddy and a pencil)
+
+**Still stuck:** Use only 2 things at a time, very different first (a ball and a spoon).
+
+**Teacher wording (Group view, instructional assistant)**
+
+- **Launch:** "Today we practice one thing: same or different." Read the I can line: "I can say same or different." Students echo.
+- **Key words:** point and say same, different; students echo each word.
+- **Routine:** with objects (I Do), with pictures (We Do), with numbers (You Do), then the 2 check problems alone.
+- **With objects:** Hold up 2 spoons. Say: "Same." Hold up a spoon and a cup. Say: "Different." Students echo with a thumb up (same) or a wave (different). Say: "Watch me. Now you." If stuck, say or show: "Touch each one and count with me."
+- **With pictures:** Child looks at 2 pictures and says same or different. Say: "Point with me." If stuck, say or show: go back to the objects.
+- **With numbers:** Child matches the number cards: 2 and 2 are the same; 2 and 3 are different. Say: "Now with numbers only." If stuck, say or show: draw it, or build it again.
+- **If still stuck:** Use only 2 things at a time, very different first (a ball and a spoon). This review lesson is the Intervention step "Match objects"; if it is still hard, teach the step before it on the pathway.
+- **Going over answers:** for each check problem: "Show me how you know." The student shows it with objects or the picture.
+- **What to do next:** 2 of 2 right: ready for the unit. 1 of 2: start the unit; reteach with objects on day 1. 0 of 2: teach this review lesson again with objects only, and tell the teacher.
+
+**Support options (same as every lesson)**
+
+- **ELL access:** teach the words same, different with a gesture or picture; one sentence frame for the whole lesson; students echo, then say it to a partner.
+- **Tier 2-3 access:** Use only 2 things at a time, very different first (a ball and a spoon).
+- **Concrete / visual access:** objects: pairs of real things: 2 spoons, a spoon and a cup, 2 balls, a ball and a car. No objects: Picture cards: pairs that are the same and pairs that are different.
+- **No-writing access:** point, say, or hold up a number card or fingers for every answer; the adult writes it.
+
 ## Find the group with more (15 min)
 
 - **Slug:** `review-cpv-more`
 - **Preskill:** Find the group with more, from PK4; critical-path step(s): Compare amounts (critical)
-- **Used before:** PK.CC.2, PK.CC.3
+- **Used before:** PK.CC.2, PK.CC.6
 - **Goal:** I can find the group with more.
 - **Key words:** more, fewer, same
 - **Objects:** counters or cubes; 2 paper plates
@@ -105,11 +154,60 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 - **Concrete / visual access:** objects: counters or cubes; 2 paper plates. No objects: The "Find the group with more" picture page: 2 rows of apples to line up with a finger.
 - **No-writing access:** point, say, or hold up a number card or fingers for every answer; the adult writes it.
 
+## Count 1, 2 and 3 (15 min)
+
+- **Slug:** `review-cpv-count-to-3`
+- **Preskill:** Count 1, 2 and 3, from PK4; critical-path step(s): Represent 1, 2 and 3 (critical)
+- **Used before:** PK.CC.3
+- **Goal:** I can count 1, 2 and 3 things.
+- **Key words:** count, how many
+- **Objects:** 3 counters; 3 toy cars; a plate
+- **No objects (picture-only option):** The picture page of 1, 2 and 3 stars to touch and count.
+
+**1. With objects**
+
+- Put 1 car on the plate: "1." Add 1: "2." Add 1: "3." Say: "There are 3."
+- Child puts 2 counters on the plate and counts.
+
+**2. With pictures**
+
+- Child touches each star in a row of 2, then 3, and says one number for each.
+
+**3. With numbers**
+
+- Child matches number cards 1, 2, 3 to the pictures.
+
+**Check (2 problems)**
+
+- How many stars? (2)
+- How many balls? (3)
+
+**Still stuck:** Move each object from one plate to another as you count it.
+
+**Teacher wording (Group view, instructional assistant)**
+
+- **Launch:** "Today we practice one thing: count 1, 2 and 3." Read the I can line: "I can count 1, 2 and 3 things." Students echo.
+- **Key words:** point and say count, how many; students echo each word.
+- **Routine:** with objects (I Do), with pictures (We Do), with numbers (You Do), then the 2 check problems alone.
+- **With objects:** Put 1 car on the plate: "1." Add 1: "2." Add 1: "3." Say: "There are 3." Say: "Watch me. Now you." If stuck, say or show: "Touch each one and count with me."
+- **With pictures:** Child touches each star in a row of 2, then 3, and says one number for each. Say: "Point with me." If stuck, say or show: go back to the objects.
+- **With numbers:** Child matches number cards 1, 2, 3 to the pictures. Say: "Now with numbers only." If stuck, say or show: draw it, or build it again.
+- **If still stuck:** Move each object from one plate to another as you count it. This review lesson is the Intervention step "Represent 1, 2 and 3"; if it is still hard, teach the step before it on the pathway.
+- **Going over answers:** for each check problem: "Show me how you know." The student shows it with objects or the picture.
+- **What to do next:** 2 of 2 right: ready for the unit. 1 of 2: start the unit; reteach with objects on day 1. 0 of 2: teach this review lesson again with objects only, and tell the teacher.
+
+**Support options (same as every lesson)**
+
+- **ELL access:** teach the words count, how many with a gesture or picture; one sentence frame for the whole lesson; students echo, then say it to a partner.
+- **Tier 2-3 access:** Move each object from one plate to another as you count it.
+- **Concrete / visual access:** objects: 3 counters; 3 toy cars; a plate. No objects: The picture page of 1, 2 and 3 stars to touch and count.
+- **No-writing access:** point, say, or hold up a number card or fingers for every answer; the adult writes it.
+
 ## 1 more (15 min)
 
 - **Slug:** `review-cpv-1-more`
 - **Preskill:** 1 more (to 5), from PK4; critical-path step(s): 1 more (critical)
-- **Used before:** PK.CC.3, PK.CC.4, PK.CC.5, PK.CC.6, K.CC.1, RUNG.counting-place-value.K
+- **Used before:** PK.CC.3, PK.CC.5, PK.CC.6, PK.CC.7, K.CC.1, RUNG.counting-place-value.K
 - **Goal:** I can find 1 more.
 - **Key words:** 1 more, now
 - **Objects:** 5 cubes; a number track 1 to 5
@@ -158,7 +256,7 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 
 - **Slug:** `review-cpv-1-less`
 - **Preskill:** 1 less (to 10), from PK4; critical-path step(s): 1 less (critical), 1 less (critical), Count backwards within 10 (critical)
-- **Used before:** K.CC.2, K.NBT.1, G4.NBT.5
+- **Used before:** PK.CC.4, K.CC.2, K.NBT.1, G4.NBT.5
 - **Goal:** I can find 1 less. I can count back.
 - **Key words:** 1 less, count back, before
 - **Objects:** 10 cubes; a number track 1 to 10
@@ -207,7 +305,7 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 
 - **Slug:** `review-cpv-count-to-5`
 - **Preskill:** Count to 5, from PK4; critical-path step(s): Represent 4 and 5 (critical)
-- **Used before:** PK.CC.4, PK.CC.5, PK.CC.6
+- **Used before:** PK.CC.4, PK.CC.5
 - **Goal:** I can count to 5. The last number tells how many.
 - **Key words:** count, how many
 - **Objects:** 5 counters; a five frame (or an egg box cut to 5)
@@ -256,7 +354,7 @@ Built as real lessons in the pilot: **Tens and ones** (`lessons/review-cpv-tens-
 
 - **Slug:** `review-cpv-count-6-7-8`
 - **Preskill:** Count 6, 7 and 8, from PK4; critical-path step(s): Represent 6, 7 and 8 (critical)
-- **Used before:** PK.CC.6, PK.CC.7
+- **Used before:** PK.CC.6
 - **Goal:** I can count 6, 7 and 8 on a ten frame.
 - **Key words:** count, ten frame, 5 and some more
 - **Objects:** 8 counters; a ten frame

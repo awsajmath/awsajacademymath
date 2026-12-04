@@ -1,0 +1,513 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Negative Numbers: Preskills and unit questions</title><style>.bar.sec-warmup { background:#D9731A; color:#fff; border:2px solid #D9731A; }
+.bar.sec-check { background:#6A4C93; color:#fff; border:2px solid #6A4C93; }
+.bar.sec-learn { background:#1E8C80; color:#fff; border:2px solid #1E8C80; }
+.bar.sec-ido { background:#1F5FA8; color:#fff; border:2px solid #1F5FA8; }
+.bar.sec-wedo { background:#2E7D32; color:#fff; border:2px solid #2E7D32; }
+.bar.sec-youdo { background:#C0392B; color:#fff; border:2px solid #C0392B; }
+.bar.sec-exit { background:#444444; color:#fff; border:2px solid #444444; }
+
+@font-face { font-family: Andika; src: url('file:///home/user/preskills-wt/lessons/_kit/fonts/andika-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Andika; src: url('file:///home/user/preskills-wt/lessons/_kit/fonts/andika-latin-700-normal.woff'); font-weight: 700; }
+@font-face { font-family: Lexend; src: url('file:///home/user/preskills-wt/lessons/_kit/fonts/lexend-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Lexend; src: url('file:///home/user/preskills-wt/lessons/_kit/fonts/lexend-latin-700-normal.woff'); font-weight: 700; }
+
+* { box-sizing: border-box; }
+body { font-family: Andika, 'DejaVu Sans', sans-serif; font-size: 12.5pt; color: #111; margin: 0; }
+.foot { string-set: foot content(); height: 0; overflow: hidden; font-size: 1pt; color: white; }
+.runhead { position: running(head); }
+.p1 { page-break-after: always; }
+.keep { page-break-inside: avoid; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+.title { font-family: Lexend, sans-serif; font-weight: 700; font-size: 16pt; text-align: center;
+  border-bottom: 2.5px solid #111; padding: 0.5mm 0 1mm; margin-bottom: 2mm; }
+.title small { font-family: Andika; font-weight: 400; font-size: 9.5pt; color: #555; display: block; }
+.ican { background: #e8f0fa; border: 2px solid #1f4e8c; border-radius: 0; padding: 1.5mm 3mm;
+  font-weight: 700; font-size: 13pt; margin-bottom: 1mm; }
+.bar { background: #1f4e8c; color: #fff; border: 2px solid #1f4e8c; border-radius: 0;
+  font-family: Lexend, sans-serif; font-weight: 700; font-size: 12pt; padding: 1mm 3mm; margin: 2.5mm 0 1.5mm; }
+.bar .hint { font-family: Andika; font-weight: 400; font-size: 10pt; margin-left: 3mm; }
+table.warm { width: 100%; border-collapse: collapse; }
+table.warm th { font-family: Lexend; font-size: 10.5pt; text-align: left; padding: 1mm 2mm; color: #1f4e8c; }
+table.warm td { border: 1.5px solid #1f4e8c; padding: 1.5mm 2.5mm; vertical-align: top; width: 47%; }
+table.warm td { width: 50%; height: 31mm; }
+table.warm .big { font-size: 21pt; }
+table.warm .box { width: 15mm; height: 12mm; }
+.dtag { float: right; font-size: 8pt; color: #777; }
+table.warm td.dom { width: 6%; border: 0; font-size: 8pt; color: #666; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; padding: 0; }
+.grid { display: block; }
+table.gt { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 2.2mm; margin: -2.2mm 0 0; }
+table.gt tr { page-break-inside: avoid; }
+table.gt td.gc { vertical-align: top; padding: 0; }
+table.gt td.gap { width: 2.5mm; }
+table.wide { width: 100%; } table.wide td { vertical-align: middle; }
+.cell { border: 1.5px solid #1f4e8c; border-radius: 0; padding: 2.5mm 3mm; height: 100%; }
+.cell.youdo { min-height: 50mm; }
+.cell.youdo.full { min-height: 0; }
+.frame .box { width: 12mm; }
+.cell.ex { min-height: 62mm; }
+.grid .cell:nth-child(2n) { margin-right: 0; }
+.cell.full { width: 100%; }
+.grid .cell.third:nth-child(2n) { margin-right: 2%; }
+.grid .cell.third:nth-child(3n) { margin-right: 0; }
+.num { display: inline-block; background: #1f4e8c; color: #fff; border-radius: 50%; width: 6mm; height: 6mm;
+  text-align: center; font-weight: 700; font-size: 10pt; line-height: 6mm; margin-right: 1.5mm; }
+.stars { color: #1f4e8c; font-size: 10pt; margin-right: 1mm; font-family: 'DejaVu Sans'; }
+.prompt { font-weight: 700; }
+.vis { text-align: center; margin: 1mm 0; }
+table.warm .vis svg { max-height: 15mm; width: auto; }
+.cell.third { min-height: 50mm; }
+.cell.third .vis svg { max-height: 26mm; }
+.cell.third .big { font-size: 20pt; }
+.vis img { max-width: 100%; max-height: 25mm; }
+.vis svg { max-width: 100%; max-height: 26mm; width: auto; height: auto; }
+.cell.full .vis svg { max-height: 30mm; }
+.cell.youdo .vis svg { max-height: 22mm; }
+.cell.youdo .vis img { max-height: 25mm; }
+.big { font-size: 18pt; text-align: center; margin: 1mm 0; letter-spacing: 0.5px; }
+.bigline { font-size: 17pt; text-align: center; margin: 2mm 0; word-spacing: 6mm; }
+.box { display: inline-block; width: 15mm; height: 12mm; border: 1.6px solid #111; vertical-align: middle; margin: 0 1mm; background: #fff; }
+.box.sm { width: 13mm; height: 11mm; }
+.frame { margin: 1mm 0; line-height: 13mm; }
+.wline { border-bottom: 1.2px solid #111; height: 12mm; }
+.choices { text-align: center; margin: 2mm 0; }
+.ch { display: inline-block; font-size: 20pt; padding: 0.5mm 3mm; margin: 0 1.2mm; }
+.pick { display: inline-block; border: 1.5px solid #111; border-radius: 6px; padding: 1.5mm 6mm; font-size: 14pt; margin-right: 4mm; font-weight: 700; }
+.drawbox { border: 1.5px dashed #777; height: 44mm; margin-top: 2mm; }
+.match { display: grid; grid-template-columns: 1fr 1fr; align-items: center; justify-items: center; row-gap: 2mm; }
+.match .mt { font-size: 18pt; font-weight: 700; border: 1.5px solid #111; padding: 0 4mm; }
+.remember { border-left: 8px solid #1E8C80 !important; border: 1.5px solid #1f4e8c; border-radius: 0; padding: 2mm 3mm; display: flex; gap: 4mm; align-items: center; }
+.remember { border-left: 8px solid #1E8C80; }
+.remember .words { flex: 1; }
+.chip { display: inline-block; border: 1.3px solid #111; border-radius: 4px; padding: 0.3mm 2mm; margin: 0 1mm 1mm 0; font-size: 10.5pt; }
+.chip b { font-weight: 700; }
+.rule { font-weight: 700; margin-top: 1mm; }
+.stem { font-size: 11pt; margin-top: 1mm; }
+.support { font-size: 11pt; margin: 1mm 0 3mm; display: flex; align-items: center; gap: 4mm; page-break-inside: avoid; }
+.support.side { float: right; width: 52mm; display: block; text-align: center; border: 1.2px dashed #777; padding: 2mm; margin: 0 0 2mm 3mm; font-size: 9.5pt; }
+.cut { border-top: 2px dashed #777; text-align: center; font-size: 9pt; color: #777; margin: 5mm 0; }
+.selfcheck { margin-top: 3mm; font-size: 12pt; }
+.selfcheck span { display: inline-block; margin-right: 8mm; }
+.selfcheck i { display: inline-block; width: 6mm; height: 6mm; border: 1.6px solid #111; vertical-align: middle; margin-right: 2mm; }
+.wrapside .grid .cell { width: 100%; }
+
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; background: #fff; }
+#pool { position: absolute; left: -9999px; top: 0; width: 188mm; }
+.page { width: 210mm; height: 296.5mm; padding: 9mm 11mm 7mm; box-sizing: border-box; display: flex; flex-direction: column;
+  page-break-after: always; break-after: page; overflow: hidden; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.phead { flex: none; }
+.phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.phead .hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+.pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.blk { flex: none; }
+.fill .blk.grow { flex: 1 1 auto; }
+.blk.grow { display: flex; flex-direction: column; min-height: 0; }
+.row { display: flex; gap: 3mm; flex: 1 1 auto; min-height: 0; margin-top: 2.2mm; }
+.row > .cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; height: auto; }
+.cell .vis { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 26mm; margin: 1mm 0; }
+:root { --pic: 26mm; --wpic: 14mm; }
+body[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+.cell .vis > img, .cell .vis > svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
+.warmrow .cell .vis > img, .warmrow .cell .vis > svg, .checkrow .cell .vis > svg, .checkrow .cell .vis > img { max-height: var(--wpic) !important; }
+
+.cell.full .wide { flex: 1 1 auto; }
+.cell .frame, .cell .wline, .cell .choices, .cell .drawbox { flex: none; }
+.cell .drawbox { flex: 1 1 auto; min-height: 40mm; }
+.cell .gapfill { flex: 1 1 auto; min-height: 6mm; }
+.warmrow .cell { min-height: 19mm; display: block; } .checkrow .cell { display: block; }
+.qh { flex: none; line-height: 1.35; }
+.pw { flex: 1 1 auto; display: flex; gap: 4mm; align-items: stretch; min-height: 0; }
+.pw > .vis { flex: 1.3 1 0; margin: 0; } .pw > .pwork { flex: 1 1 0; display: flex; flex-direction: column; justify-content: center; }
+.support .hsq svg, .support > svg { max-height: none; }
+.support svg[data-hs] { height: 52mm; width: auto; max-width: 70%; }
+body[data-level="2"] .support svg[data-hs] { height: 46mm; }
+.support svg:not([data-hs]) { max-width: 100%; height: auto; }
+.row > .cell.youdo { min-height: 34mm; } body[data-level="1"] .row > .cell.youdo { min-height: 26mm; } body[data-level="2"] .row > .cell.youdo { min-height: 0; }
+.row > .cell.ex { min-height: 0; }
+.warmrow .cell .vis { min-height: var(--wpic); } .checkrow .cell .vis { min-height: var(--wpic) !important; }
+.warmrow .big { font-size: 21pt; }
+.whead { display: flex; gap: 3mm; margin-top: 1mm; } .whead div { flex: 1; font: 700 10.5pt Lexend, sans-serif; color: #1f4e8c; padding: 0 1mm; }
+.checkrow .cell { min-height: 32mm; }
+.checkrow .cell .vis { height: 24mm; } body[data-level="2"] .checkrow .cell .vis { height: 20mm; }
+.choices .ch { border: 1.4px solid #9aa3ad; border-radius: 3mm; padding: 0.3mm 4mm; margin: 0 2mm; }
+.frame.hto { white-space: nowrap; font-size: 12.5pt; }
+/* pictures students write into (part-whole models) get more room */
+.cell .vis:has(svg[data-write]) { min-height: 36mm !important; } body[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: 30mm !important; }
+
+.exitblk .row .cell { min-height: 50mm; }
+body[data-level="1"] .cell .vis { min-height: 21mm; }
+body[data-level="1"] .exitblk .row .cell { min-height: 42mm; } body[data-level="1"] .cell .drawbox { min-height: 32mm; }
+body[data-level="1"] .support { margin: 0.5mm 0 1mm; }
+body[data-level="2"] .cell .vis { min-height: 17mm; }
+body[data-level="2"] .exitblk .row .cell { min-height: 36mm; } body[data-level="2"] .cell .drawbox { min-height: 26mm; }
+/* Teacher: the exit ticket is half a page (the other half is You Do practice), so its boxes keep their own size
+   and never stretch toward a full page */
+.exitblk .row .cell, body[data-level="1"] .exitblk .row .cell, body[data-level="2"] .exitblk .row .cell { min-height: 0; }
+.exitblk .cut, body[data-level="1"] .exitblk .cut, body[data-level="2"] .exitblk .cut { margin: 0.5mm 0 1mm; }
+.exitblk .bar.sec-exit { margin-top: 0.5mm; }
+body[data-level="2"] .row { margin-top: 1.6mm; } body[data-level="2"] .bar { margin-top: 2mm; }
+
+body[data-level="1"] .cut, body[data-level="2"] .cut { margin: 2mm 0; }
+body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line-height: 12mm; } body[data-level="1"] .gapfill { min-height: 3mm; }
+body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
+body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
+.remember { margin-top: 1mm; }
+/* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
+   5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
+   digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(var(--gr, 5) * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+  background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
+  background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(var(--grs, 4) * var(--sq) + 0.6mm); }
+/* page 1 too tall: t1 then t2 tighten page 1 only */
+.p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
+.p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
+.p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 3mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
+body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
+.bar { margin: 3mm 0 0; }
+.p1 .bar:first-of-type { margin-top: 2mm; }
+
+body { --bw: 16mm; --bh: 12.5mm; --fl: 13.5mm; --wl: 12.5mm; --sqg: 8mm; --db: 42mm; --fs: 1; --pic: 34mm; --wpic: 18mm; --k: 1; }
+body.g3 { --bw: 26mm; --bh: 12.5mm; --fl: 16mm; --wl: 15mm; --sqg: 9mm; --db: 50mm; --fs: 1.12; --pic: 32mm; --wpic: 18mm; }
+body.g2 { --bw: 26mm; --bh: 13.5mm; --fl: 17mm; --wl: 16mm; --sqg: 9.5mm; --db: 55mm; --fs: 1.2; --pic: 36mm; --wpic: 20mm; }
+body.g1 { --bw: 26mm; --bh: 15mm; --fl: 19mm; --wl: 18mm; --sqg: 10mm; --db: 60mm; --fs: 1.3; --pic: 40mm; --wpic: 22mm; }
+body.gk { --bw: 24mm; --bh: 17mm; --fl: 21mm; --wl: 20mm; --sqg: 10.5mm; --db: 68mm; --fs: 1.4; --pic: 44mm; --wpic: 24mm; }
+body.gpk { --bw: 24mm; --bh: 19mm; --fl: 23mm; --wl: 22mm; --sqg: 11mm; --db: 75mm; --fs: 1.5; --pic: 48mm; --wpic: 26mm; }
+body.g4[data-level="1"], body.g5[data-level="1"] { --pic: 30mm; --wpic: 16mm; } body.g4[data-level="2"], body.g5[data-level="2"] { --pic: 26mm; --wpic: 14mm; }
+body.g3[data-level] { --pic: 32mm; --wpic: 18mm; } body.g2[data-level] { --pic: 36mm; --wpic: 20mm; } body.g1[data-level] { --pic: 40mm; --wpic: 22mm; }
+body.gk[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk[data-level] { --pic: 48mm; --wpic: 26mm; }
+/* plan pages with pictures at a small natural size; they grow into the room left on each page afterwards (never adding pages) */
+body.gk div[data-level="1"], body.gk[data-level="1"] { --pic: 34mm; } body.gk div[data-level="2"], body.gk[data-level="2"] { --pic: 26mm; --wpic: 18mm; }
+body.g1 div[data-level="1"], body.g1[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
+body.g2 div[data-level="1"], body.g2[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
+body.g3 div[data-level="1"], body.g3[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; } .p1.t5 { --k: .58; } .p1.t5 .warmrow.w4 .cell:not(.calcA) { min-height: 0 !important; } .p1.t5 .checkrow .cell:not(.calcA) { min-height: 0 !important; }
+.box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
+.box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
+.frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
+.frame { line-height: calc(var(--fl) * var(--k)); }
+.wline { height: calc(var(--wl) * var(--k)); }
+.cell .drawbox { min-height: calc(var(--db) * var(--k)); }
+.gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k)); }
+.p1.t1 .gwrap .gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k) - 1mm); }
+.cell { font-size: calc(12.5pt * var(--fs) * var(--k)); }
+.cell .big, .cell.third .big { font-size: calc(18pt * var(--fs) * var(--k)); }
+.warmrow .big, .p1.t1 .warmrow .big, .p1.t2 .warmrow .big { font-size: calc(21pt * var(--fs) * var(--k)); }
+.cell .bigline { font-size: calc(17pt * var(--fs) * var(--k)); }
+.ch, .choices .ch, .p1.t2 .choices .ch, .p1.t3 .choices .ch { font-size: calc(20pt * var(--fs) * var(--k)); }
+.p1.t3 .checkrow .big { font-size: calc(15pt * var(--fs)); }
+/* fill the box (lessons/README.md): numbers, answer boxes, sentence frames, word chips and the hundred square
+   grow into the space they sit in */
+body.fillg .warmrow .big, body.fillg .checkrow .big { font-size: calc(26pt * var(--fs) * var(--k)); line-height: 1.25; margin: 1mm 0; }
+body.fillg .p1.t2 .warmrow .big, body.fillg .p1.t2 .checkrow .big { font-size: calc(23pt * var(--fs) * var(--k)); }
+body.fillg .p1.t3 .warmrow .big, body.fillg .p1.t3 .checkrow .big { font-size: calc(20pt * var(--fs) * var(--k)); }
+body.fillg .cell .big { font-size: calc(22pt * var(--fs) * var(--k)); }
+body.fillg .big .box, body.fillg .big .box.sm { width: 1.8em; height: 1.3em; vertical-align: middle; }
+body.fillg .cell > .frame { font-size: 1.2em; line-height: calc(var(--fl) * 1.25 * var(--k)); margin-top: auto; margin-bottom: auto; }
+body.fillg .cell > .frame .box { width: calc(var(--bw) * 1.3 * var(--k)); height: calc(var(--bh) * 1.25 * var(--k)); vertical-align: middle; }
+body.fillg .cell:has(> .frame) > .gapfill { flex-grow: 0; min-height: 1.5mm; }
+.checkrow .cell.wide2 { flex: 2 1 0; }
+body.fillg .remember .words { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+body.fillg .chip { flex: 1 1 auto; margin: 0; text-align: center; font-size: calc(11.5pt * var(--fs)); padding: 1mm 3mm; }
+body.fillg .rule { flex: 1 1 100%; font-size: calc(13pt * var(--fs)); margin-top: 1mm; }
+body.fillg .stem { flex: 1 1 100%; font-size: calc(12pt * var(--fs)); }
+body.fillg .support > div { flex: 1 1 0; width: auto !important; font-size: calc(12.5pt * var(--fs)); }
+body.fillg .support svg[data-hs] { height: 82mm; max-width: 62%; }
+body.fillg[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 56mm; } body.fillg[data-level="1"] .support svg[data-hs], div[data-level="1"] .support svg[data-hs] { height: 68mm; }
+/* answer lines (lessons/README.md "Design rules"): centered; a problem and its boxes stay on one line; numbers about
+   the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
+body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
+  line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+/* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
+   item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
+body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* but not in a .pwork column beside a picture (a flex: 1 1 0 item): there WeasyPrint resolves the 100% against half
+   the row (89 mm in a 77 mm column), so the frame stuck out of the cell and its lines sat off center */
+body.fillg .pwork > p.ans { min-width: 0; }
+/* a wrapped number sentence's last line in a warm-up box (fixed height): its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
+body.fillg .warmrow p.ans .u.wd.ns { padding-bottom: 0.1em; }
+body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans.tight { column-gap: 0.5em; } body.fillg p.ans.tight .u:not(.wd) { word-spacing: -0.12em; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
+body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
+body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
+body.fillg .cell .vis { text-align: center; }
+body.fillg .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin-left: 0.5mm; margin-right: 0.5mm; }
+.nline { position: relative; height: 13mm; margin: 1mm 3mm 2mm; border-bottom: 0.5mm solid #333; }
+.nline i { position: absolute; bottom: -2.2mm; width: 0; height: 4mm; border-left: 0.5mm solid #333; } .nline i + i { right: 0; }
+.nline i:first-child { left: 0; }
+.cell .vis > svg[data-write] { max-height: calc(var(--pic) * 1.25 * var(--k)) !important; }
+.cell .vis:has(svg[data-write]) { min-height: calc(var(--pic) * 1.4 * var(--k)) !important; }
+.cell .vis { min-height: calc(var(--pic) * var(--k)); }
+body.g4[data-level="1"] .wline, body.g5[data-level="1"] .wline { height: calc(var(--wl) - 1mm); }
+body.g4[data-level="2"] .wline, body.g5[data-level="2"] .wline { height: calc(var(--wl) - 2mm); }
+body.g4[data-level="1"] .frame, body.g5[data-level="1"] .frame { line-height: calc(var(--fl) - 1mm); }
+body.g4[data-level="2"] .frame, body.g5[data-level="2"] .frame { line-height: calc(var(--fl) - 2mm); }
+body.g4[data-level="1"] .cell .drawbox, body.g5[data-level="1"] .cell .drawbox { min-height: calc(var(--db) - 8mm); }
+body.g4[data-level="2"] .cell .drawbox, body.g5[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
+body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level] .frame { line-height: calc(var(--fl) * var(--k)); }
+body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
+/* ---- Tim's answers, 24 Nov evening ---- */
+/* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
+body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * var(--k)) !important; }
+.warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
+.warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
+.warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
+.warmrow.w4 .cell .vis { flex: 1 1 auto; min-height: calc(var(--wpic) * 1.2 * var(--k)); }
+.warmrow.w4 .cell .vis > img, .warmrow.w4 .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.warmrow.w4 .cell.hasgrid { display: flex; }
+.warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
+.warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwl > .vis { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); } .pw.pwl > .pwork { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); }
+.cell.sidel { display: flex; flex-direction: column; } .cell.sidel > .pw { flex: 1 1 auto; }
+.pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
+.pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
+.cell.stack > .vis { flex: 1 1 auto; }
+.cell.stack > .pw > .vis { flex: 1 1 0; min-width: 0; width: calc((100% - 4mm) / 2); }
+.cell.stack > .pw > .vis > svg, .cell.stack > .pw > .vis > img { max-width: 100%; height: auto; }
+.row > .cell.stack { min-width: 0; }
+.exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
+/* working grids fill the rest of their cell: down to the bottom edge and out to both sides (teacher, 24 Nov) */
+.row > .cell.hasgrid > .gridpad, .warmrow.w4 .cell.hasgrid > .gridpad { flex: 1 1 auto; align-self: stretch; height: auto !important;
+  min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
+body[data-level="1"] .row > .cell.hasgrid > .gridpad, body[data-level="2"] .row > .cell.hasgrid > .gridpad,
+div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
+/* page 1 step t1 and on: warm-up cells have 1.5 mm bottom padding, so their grid bleeds 1.5 mm (not 2.5) to the edge */
+.p1.t1 .warmrow .cell.hasgrid > .gridpad { margin-bottom: -1.5mm !important; }
+
+/* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
+.cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
+.cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
+.cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
+.row > .cell > .vis:only-of-type { flex: 1 1 auto; }
+.row > .cell > svg { max-width: 100%; }   /* a bare picture in the work never runs past its cell */
+/* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
+.cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
+.cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
+.cell.calcA .cband.ntag { padding-right: 2.5mm; }
+.cell.calcA .cband .stars { position: static; margin: 0 1mm 0 0; }
+.cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
+.cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
+.cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
+.cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
+.cell.calcA .chead .cpr { margin-top: 0.5mm; }
+.cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
+/* a stacked fraction in a calculation band: digits have no descenders, so its two lines sit closer (same type size) */
+.cell.calcA .cq .sfrac { line-height: .9; } .cell.calcA .cband:has(.sfrac) { padding-top: 0.8mm; padding-bottom: 0.3mm; } .cell.calcA .cband:has(.sfrac) .cq { margin-top: 0; }
+.cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
+.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.checkrow .cell.calcA { min-height: 0; }
+/* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
+p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
+.frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
+body.fillg .cell > .frame .box { min-width: calc(1.55 * max(var(--ah), var(--bh) * 1.25) * var(--k)); }
+body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
+/* request 10: digit strips (one square per digit, comma / point printed) */
+.box.dstrip, body.fillg p.ans .box.dstrip { display: inline-block; border: 0 !important; background: none; min-width: 0; padding: 0; margin: 0 0.15em;
+  vertical-align: middle; flex: none; box-sizing: content-box; white-space: nowrap; line-height: 0; font-size: 0; }
+.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 0.45mm solid #111; background: #fff; box-sizing: border-box;
+  vertical-align: top; }
+.dstrip .dc + .dc { margin-left: -0.45mm; }
+.dstrip .dsep { display: inline-block; width: 4.2mm; height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
+  font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.18); }
+/* Q6: an exit ticket taller than half a page is made a little smaller first */
+.exitblk.exsm { --k: .88; }
+
+/* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
+.qtxt { flex: none; }
+.checkrow .cell.vcell { display: flex; flex-direction: column; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: auto; align-self: stretch; box-sizing: border-box; margin-left: 0; margin-right: 0; }
+.warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
+.checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
+.checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
+.checkrow .cell .vis > img, .checkrow .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.cell > p.choices { flex: none; }
+/* choice boxes: at least the grade's box height, landscape (1.5 x as wide as tall) */
+.choices .ch, .pick { display: inline-block; min-height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); box-sizing: border-box;
+  line-height: calc(var(--ah) * var(--k) - 1mm); text-align: center; vertical-align: middle; }
+/* a word to circle never runs past its cell: narrow cells (a third of the row) give it slimmer side padding */
+.cell .pick { max-width: 100%; } .cell.third .pick, .cell.narrow .pick { padding-left: 2.5mm; padding-right: 2.5mm; margin-right: 1.5mm; }
+/* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
+.chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
+.chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
+.chip .arw i { color: #555; font-size: .85em; }
+.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; } .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }
+.bar.sec-ready { background: #6b7480; border-color: #6b7480; color: #fff; }
+.bar.sec-new { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
+.bar.sec-exam { background: #c0392b; border-color: #c0392b; color: #fff; }
+.bar.sec-explain { background: #1e8c80; border-color: #1e8c80; color: #fff; }
+.phead .hdr > div { white-space: nowrap; }
+.title { border-bottom-width: 3px !important; }
+.title .gchip { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #111; border-radius: 3mm; padding: 0.3mm 2.5mm;
+  margin-right: 2.5mm; vertical-align: middle; }
+.scorestrip { display: flex; justify-content: space-between; align-items: center; font: 10.5pt Andika, sans-serif; color: #333;
+  border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; margin-top: 0.5mm; }
+.scorestrip .sc { white-space: nowrap; margin-right: 4mm; } .scorestrip .sc b { font-family: Lexend, sans-serif; }
+.scorestrip .sbox { display: inline-block; width: 11mm; height: 7mm; border: 1.3px solid #333; vertical-align: middle; margin: 0 1mm; background: #fff; }
+.scorestrip .ra { font-size: 9.5pt; color: #555; }
+/* answer key */
+.kan { color: #c62828; font-weight: 700; font-family: Andika, sans-serif; display: block; position: absolute; left: 0; right: 0;
+  top: 50%; margin-top: -.55em; height: 1.1em; line-height: 1.1em; text-align: center; white-space: nowrap; font-size: .95em; }
+.box { position: relative; }
+.dstrip .dc { position: relative; }
+.dstrip .dc .kd { color: #c62828; font-weight: 700; font-family: Andika, sans-serif; position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+  text-align: center; line-height: var(--dsq); font-size: calc(var(--dsq) * .62); }
+.choices .ch.kc, .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 50%; color: #c62828; }
+.kcalc { display: block; color: #c62828; font: 700 15pt Andika, sans-serif; text-align: center; padding-top: 3mm; }
+.cell { position: relative; }
+.ktag { position: absolute; right: 2mm; bottom: 1.2mm; font: 700 7.5pt Andika, sans-serif; color: #c62828; background: #fff;
+  padding: 0 1mm; z-index: 2; }
+.knote { font: 8.5pt Andika, sans-serif; color: #c62828; text-align: center; margin-top: 1mm; }
+
+.bar.sec-grade { color: #111; border-width: 0; }
+.bar .gdot { display: inline-block; font: 700 9pt Lexend, sans-serif; margin-left: 3mm; color: #333; }
+.scorestrip .sc { margin-right: 2.2mm; } .scorestrip .sbox { width: 8mm; }
+
+.bar.sec-pre { background: #0F7C7A; border-color: #0F7C7A; color: #fff; }
+.bar.sec-pre .hint { color: #e6f4f3; }
+.title small { display: block; }
+.decide { font-size: 8.5pt !important; line-height: 1.3; color: #c62828; border: 1px dashed #c62828; border-radius: 2mm; padding: .6mm 2.5mm; margin: .6mm 0 1.2mm; }
+.dboxes { display: flex; width: max-content; margin: 2mm auto 1mm; flex-wrap: nowrap; align-items: stretch; gap: 0; white-space: nowrap;
+  border: 2.5px solid #222; border-radius: 1.6mm; background: #fff; }   /* one joined box per number (Option 2, Tim 4 Dec) */
+.dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 0; border-left: 2px dashed #888; background: transparent;
+  font: 700 calc(var(--bx) * .62) Andika, sans-serif; color: #c62828; width: var(--bx); height: var(--bx); box-sizing: border-box; }
+.dboxes .db:first-child { border-left: 0; }
+.dboxes .pu { width: 0; position: relative; overflow: visible; align-self: flex-end; font: 700 calc(var(--bx) * .5) Andika, sans-serif;
+  line-height: 1; transform: translate(-0.14em, 0.42em); z-index: 1; }
+.lch { display: flex; flex-direction: column; align-items: flex-start; gap: 2.5mm; margin: 8mm 0 1mm 2mm; }
+.lch .o { display: inline-flex; align-items: center; gap: 4mm; font: 400 20pt Andika, sans-serif; color: #111; white-space: nowrap; padding: 0 3mm 0 0; }
+.L { display: inline-flex; align-items: center; justify-content: center; width: 9mm; height: 9mm; border-radius: 50%; flex: none;
+  border: 1.4px solid #1f4e8c; color: #1f4e8c; background: #fff; font: 700 11pt Lexend, sans-serif; }
+.lch .o.right, .pch .o.right { outline: 0.9mm solid #c62828; outline-offset: 1mm; border-radius: 6mm; }
+.pch { display: flex; flex-direction: column; gap: 3mm; margin: 3mm 0 1mm; }
+.pch .o { display: flex; align-items: center; gap: 4mm; }
+.pch .o .L { width: 12mm; height: 12mm; font-size: 14pt; border-color: #222; color: #555; }
+.pch .pbox { border: 1.6px solid #777; border-radius: 4mm; padding: 2mm 4mm; }
+.pch .pbox svg { display: block; max-height: 22mm; max-width: 100%; width: auto; }
+.dboxes.in { display: inline-flex; margin: 0 1.5mm; vertical-align: middle; }
+.title small, .bar .hint, .bar, .decide, .knote, .kline { font-family: Lexend, Andika, sans-serif; }
+.bar .hint { font-size: 9pt; font-weight: 400; margin-left: 3mm; }
+.dboxes .pu { align-self: flex-end; }
+.core { position: relative; border: 1.2px solid #1f4e8c; padding: 0; margin: 0 0 2mm; break-inside: avoid; }
+.core img { display: block; width: 100%; }
+.core .nb { position: absolute; left: 1.2%; top: 0; width: 6.5mm; height: 6.5mm; margin-top: 2.6%; border-radius: 50%; background: #1f4e8c;
+  color: #fff; font: 700 10.5pt Lexend, sans-serif; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1.6mm #fff; }
+.core .kline { font: 10pt Andika, sans-serif; color: #c62828; padding: 1mm 3mm; border-top: 1px dashed #c62828; }
+.bar.sec-core { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
+.tw { font: 9.5pt Lexend, Andika, sans-serif; color: #222; margin: 1mm 0 2mm; }
+.tw h3 { font: 700 12pt Lexend, sans-serif; margin: 0 0 1.5mm; color: #0F7C7A; }
+.tw ul { margin: .5mm 0 1.5mm 5mm; padding: 0; } .tw p { margin: 1mm 0; }
+.twt { border-collapse: collapse; width: 100%; font-size: 8.5pt; } .twt th, .twt td { border: 0.7px solid #9aa3ad; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+.twt th { background: #e6f2f1; }
+.forteacher { font: 8pt Lexend, Andika, sans-serif; color: #333; border: 1px solid #0F7C7A; background: #f1f8f7; border-radius: 2mm; padding: .8mm 2.5mm; margin: .8mm 0 1.2mm; line-height: 1.35; }
+.forteacher.big { font-size: 10pt; color: #8a1c14; border-color: #c62828; background: #fff6f5; }
+.inpl { display: flex; justify-content: center; align-items: center; gap: 14mm; margin: 6mm 0 4mm; flex-wrap: nowrap; }
+.inpl .ip { font: 700 30pt Andika, sans-serif; color: #111; padding: 1mm 5mm; }
+.inpl .ip.sm { font-size: 20pt; }
+.inpl .ip.right { outline: 0.9mm solid #c62828; outline-offset: 0; border-radius: 50%; color: #c62828; }
+.psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
+</style></head><body class="fillg g4"><template id="headTpl"><div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div><div>Date: <span style="width:30mm">&nbsp;</span></div></div><div class="title" style="border-bottom-color:#0F7C7A"><span class="gchip" style="background:#C291B8">Grade 4</span>Negative Numbers: Preskills and unit questions · ANSWER KEY<small>Unit pre-assessment · Part 1: Preskills, Part 2: unit questions · about 10 minutes · G4.NBT.5 · Awsaj Academy</small></div></template><template id="footTpl"><span>Unit pre-assessment · Negative Numbers · Preskills (pilot) · Awsaj Academy</span></template><div id="pages"></div><div id="pool"><div class="blk"><div class="scorestrip"><span class="sc"><b>PS1</b> <span class="sbox"></span>/ 2</span><span class="sc"><b>PS2</b> <span class="sbox"></span>/ 2</span><span class="sc"><b>PS3</b> <span class="sbox"></span>/ 2</span><span class="sc"><b>Unit</b> <span class="sbox"></span>/ 3</span><span class="ra">Read every question aloud. Point, say or write.</span></div></div><div class="blk"><div class="forteacher big"><b>For the teacher.</b> For each PS: 2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.<br><b>PS1:</b> review lesson "1 less (to 10)". <b>PS2:</b> review lesson "Compare numbers to 100". <b>PS3:</b> review lesson "Number line to 1,000". <b>Unit:</b> Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment.</div></div><div class="blk grow"><div class="bar sec-pre">PS1: 1 less (to 10)<span class="hint">from PK4 · review lesson: 1 less (to 10)</span></div><div class="row"><div data-q="youdo-0" class="cell youdo full"><div class="qh"><span class="num">1</span><span class="ktag">K.CC.B.4</span><span class="prompt">Find 1 less than 8 on the track.</span></div><div class="vis"><svg data-wide="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 76" width="452" height="76" style="min-height:10.1mm"><rect x="4" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="41.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">5</text><rect x="78" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="115.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">6</text><rect x="152" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="189.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">7</text><rect x="226" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="263.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">8</text><circle cx="263.0" cy="38.0" r="28.56" fill="none" stroke="#2f6fd1" stroke-width="3"/><rect x="300" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="337.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">9</text><rect x="374" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="411.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">10</text></svg></div><div class="dboxes" style="--bx:1.20cm"><span class="db">7</span></div></div></div></div><div class="blk grow"><div class="row"><div data-q="youdo-1" class="cell youdo full"><div class="qh"><span class="num">2</span><span class="ktag">K.CC.B.4</span><span class="prompt">Find 1 less than 4 on the track.</span></div><div class="vis"><svg data-wide="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 76" width="452" height="76" style="min-height:10.1mm"><rect x="4" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="41.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">2</text><rect x="78" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="115.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">3</text><rect x="152" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="189.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">4</text><circle cx="189.0" cy="38.0" r="28.56" fill="none" stroke="#2f6fd1" stroke-width="3"/><rect x="226" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="263.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">5</text><rect x="300" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="337.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">6</text><rect x="374" y="4" width="74" height="68" fill="white" stroke="#222" stroke-width="2.2"/><text x="411.0" y="50.96" font-family="Andika, sans-serif" font-size="36" text-anchor="middle">7</text></svg></div><div class="dboxes" style="--bx:1.20cm"><span class="db">3</span></div></div></div></div><div class="blk grow"><div class="bar sec-pre">PS2: Compare numbers to 100<span class="hint">from Grade 1 · review lesson: Compare numbers to 100</span></div><div class="row"><div data-q="youdo-2" class="cell youdo"><div class="qh"><span class="num">3</span><span class="ktag">1.NBT.B.3</span><span class="prompt">Write &lt;, &gt; or = for 52 □ 25.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.0 136.0" width="342.0" height="136.0" style="min-height:24.5mm"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="4" y="4" width="64" height="32" fill="#fdeebd" stroke="#222" stroke-width="2"/><text x="36.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Tens</text><rect x="4" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="36.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">5</text><rect x="68" y="4" width="64" height="32" fill="#f8cfca" stroke="#222" stroke-width="2"/><text x="100.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Ones</text><rect x="68" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="100.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">2</text></g></g><g transform="translate(0,98) scale(1) translate(-0,-0)"><text x="68.0" y="30" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">52</text></g></g></g><g transform="translate(206,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="4" y="4" width="64" height="32" fill="#fdeebd" stroke="#222" stroke-width="2"/><text x="36.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Tens</text><rect x="4" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="36.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">2</text><rect x="68" y="4" width="64" height="32" fill="#f8cfca" stroke="#222" stroke-width="2"/><text x="100.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Ones</text><rect x="68" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="100.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">5</text></g></g><g transform="translate(0,98) scale(1) translate(-0,-0)"><text x="68.0" y="30" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">25</text></g></g></g></svg></div><div class="lch"><span class="o"><span class="L">A</span>&lt;</span><span class="o right"><span class="L">B</span>&gt;</span><span class="o"><span class="L">C</span>=</span></div></div><div data-q="youdo-3" class="cell youdo"><div class="qh"><span class="num">4</span><span class="ktag">1.NBT.B.3</span><span class="prompt">Write &lt;, &gt; or = for 38 □ 83.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.0 136.0" width="342.0" height="136.0" style="min-height:24.5mm"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="4" y="4" width="64" height="32" fill="#fdeebd" stroke="#222" stroke-width="2"/><text x="36.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Tens</text><rect x="4" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="36.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">3</text><rect x="68" y="4" width="64" height="32" fill="#f8cfca" stroke="#222" stroke-width="2"/><text x="100.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Ones</text><rect x="68" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="100.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">8</text></g></g><g transform="translate(0,98) scale(1) translate(-0,-0)"><text x="68.0" y="30" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">38</text></g></g></g><g transform="translate(206,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="4" y="4" width="64" height="32" fill="#fdeebd" stroke="#222" stroke-width="2"/><text x="36.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Tens</text><rect x="4" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="36.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">8</text><rect x="68" y="4" width="64" height="32" fill="#f8cfca" stroke="#222" stroke-width="2"/><text x="100.0" y="27" font-family="Andika, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Ones</text><rect x="68" y="36" width="64" height="50" fill="white" stroke="#222" stroke-width="2"/><text x="100.0" y="73.0" font-family="Andika, sans-serif" font-size="34" text-anchor="middle">3</text></g></g><g transform="translate(0,98) scale(1) translate(-0,-0)"><text x="68.0" y="30" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">83</text></g></g></g></svg></div><div class="lch"><span class="o right"><span class="L">A</span>&lt;</span><span class="o"><span class="L">B</span>&gt;</span><span class="o"><span class="L">C</span>=</span></div></div></div></div><div class="blk grow"><div class="bar sec-pre">PS3: Number line to 1,000<span class="hint">from Grade 2 · review lesson: Number line to 1,000</span></div><div class="row"><div data-q="youdo-4" class="cell youdo"><div class="qh"><span class="num">5</span><span class="ktag">2.MD.B.6 · 2.NBT.A.1</span><span class="prompt">Write the number the arrow points to.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 146" width="420" height="146"><line x1="32.56" y1="88" x2="387.44" y2="88" stroke="#222" stroke-width="3"/><line x1="48.6" y1="75" x2="48.6" y2="101" stroke="#222" stroke-width="2.8"/><line x1="80.8" y1="75" x2="80.8" y2="101" stroke="#222" stroke-width="2.8"/><line x1="113.1" y1="75" x2="113.1" y2="101" stroke="#222" stroke-width="2.8"/><line x1="145.4" y1="75" x2="145.4" y2="101" stroke="#222" stroke-width="2.8"/><line x1="177.7" y1="75" x2="177.7" y2="101" stroke="#222" stroke-width="2.8"/><line x1="210.0" y1="75" x2="210.0" y2="101" stroke="#222" stroke-width="2.8"/><line x1="242.3" y1="75" x2="242.3" y2="101" stroke="#222" stroke-width="2.8"/><line x1="274.6" y1="75" x2="274.6" y2="101" stroke="#222" stroke-width="2.8"/><line x1="306.9" y1="75" x2="306.9" y2="101" stroke="#222" stroke-width="2.8"/><line x1="339.2" y1="75" x2="339.2" y2="101" stroke="#222" stroke-width="2.8"/><line x1="371.4" y1="75" x2="371.4" y2="101" stroke="#222" stroke-width="2.8"/><text x="48.6" y="133" font-family="Andika, sans-serif" font-size="26" fill="#222" text-anchor="middle">0</text><text x="371.4" y="133" font-family="Andika, sans-serif" font-size="26" fill="#222" text-anchor="middle">1,000</text><line x1="242.3" y1="12" x2="242.3" y2="72" stroke="#e07b00" stroke-width="3.2"/><polygon points="234.3,66 250.3,66 242.3,80" fill="#e07b00"/></svg></div><div class="dboxes" style="--bx:1.20cm"><span class="db">6</span><span class="db">0</span><span class="db">0</span></div></div><div data-q="youdo-5" class="cell youdo"><div class="qh"><span class="num">6</span><span class="ktag">2.MD.B.6 · 2.NBT.A.1</span><span class="prompt">Write the number the arrow points to.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="420" height="148"><line x1="18.0" y1="88" x2="402.0" y2="88" stroke="#222" stroke-width="3"/><line x1="34.0" y1="75" x2="34.0" y2="101" stroke="#222" stroke-width="2.8"/><line x1="210.0" y1="75" x2="210.0" y2="101" stroke="#222" stroke-width="2.8"/><line x1="386.0" y1="75" x2="386.0" y2="101" stroke="#222" stroke-width="2.8"/><text x="34.0" y="135" font-family="Andika, sans-serif" font-size="28" fill="#222" text-anchor="middle">400</text><text x="386.0" y="135" font-family="Andika, sans-serif" font-size="28" fill="#222" text-anchor="middle">600</text><line x1="210.0" y1="12" x2="210.0" y2="72" stroke="#e07b00" stroke-width="3.2"/><polygon points="202.0,66 218.0,66 210.0,80" fill="#e07b00"/></svg></div><div class="dboxes" style="--bx:1.20cm"><span class="db">5</span><span class="db">0</span><span class="db">0</span></div></div></div></div><div class="blk grow"><div class="bar sec-core">Part 2: 3 unit questions<span class="hint">one per key idea</span></div><div class="decide"><b>3 of 3:</b> may already know this unit: check with the post-assessment and consider faster pacing (or going deeper). <b>2 of 3:</b> knows part of the unit: a starting point for growth (IEP goals); teach the unit. <b>0 or 1 of 3:</b> teach the unit; record the starting point.</div><div class="row"><div data-q="youdo-6" class="cell youdo"><div class="qh"><span class="num">7</span><span class="prompt">Read the temperature.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 137" width="600" height="137"><rect x="40" y="31.0" width="548" height="30" rx="15" fill="white" stroke="#222" stroke-width="3" data-cell="0"/><circle cx="40" cy="46" r="30" fill="#d62828" stroke="#222" stroke-width="3" data-cell="0"/><rect x="40" y="38.0" width="126.7" height="16" fill="#d62828" data-cell="0"/><circle cx="40" cy="46" r="22" fill="#d62828" data-cell="0"/><line x1="86.0" y1="61.0" x2="86.0" y2="87.0" stroke="#222" stroke-width="3"/><text x="86.0" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">−6</text><line x1="126.3" y1="61.0" x2="126.3" y2="77.0" stroke="#222" stroke-width="2"/><line x1="166.7" y1="61.0" x2="166.7" y2="87.0" stroke="#222" stroke-width="3"/><text x="166.7" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">−4</text><line x1="207.0" y1="61.0" x2="207.0" y2="77.0" stroke="#222" stroke-width="2"/><line x1="247.3" y1="61.0" x2="247.3" y2="87.0" stroke="#222" stroke-width="3"/><text x="247.3" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">−2</text><line x1="287.7" y1="61.0" x2="287.7" y2="77.0" stroke="#222" stroke-width="2"/><line x1="328.0" y1="61.0" x2="328.0" y2="87.0" stroke="#222" stroke-width="5"/><text x="328.0" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">0</text><line x1="368.3" y1="61.0" x2="368.3" y2="77.0" stroke="#222" stroke-width="2"/><line x1="408.7" y1="61.0" x2="408.7" y2="87.0" stroke="#222" stroke-width="3"/><text x="408.7" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">2</text><line x1="449.0" y1="61.0" x2="449.0" y2="77.0" stroke="#222" stroke-width="2"/><line x1="489.3" y1="61.0" x2="489.3" y2="87.0" stroke="#222" stroke-width="3"/><text x="489.3" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">4</text><line x1="529.7" y1="61.0" x2="529.7" y2="77.0" stroke="#222" stroke-width="2"/><line x1="570.0" y1="61.0" x2="570.0" y2="87.0" stroke="#222" stroke-width="3"/><text x="570.0" y="123.0" font-family="Andika, sans-serif" font-size="34" font-weight="700" fill="#222" text-anchor="middle">6</text><text x="594.0" y="23.0" font-family="Andika, sans-serif" font-size="27.200000000000003" font-weight="700" fill="#555" text-anchor="end">°C</text></svg></div><p class="frame"><span class="dboxes in" style="--bx:1.20cm"><span class="db">−</span><span class="db">4</span></span> °C</p><div class="knote">Answer: −4 °C · key idea: Understand negative numbers</div></div><div data-q="youdo-7" class="cell youdo"><div class="qh"><span class="num">8</span><span class="prompt">Write < or >.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 508 112" width="508" height="112"><line x1="14" y1="30" x2="490" y2="30" stroke="#222" stroke-width="3"/><polygon points="8,30 20,23 20,37" fill="#222"/><polygon points="496,30 484,23 484,37" fill="#222"/><line x1="30.0" y1="18" x2="30.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="30.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−6</text><line x1="104.0" y1="18" x2="104.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="104.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−5</text><circle data-cell="0" cx="104.0" cy="30" r="12.0" fill="#2f6fd1" stroke="#222" stroke-width="1.5"/><line x1="178.0" y1="18" x2="178.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="178.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−4</text><line x1="252.0" y1="18" x2="252.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="252.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−3</text><line x1="326.0" y1="18" x2="326.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="326.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−2</text><circle data-cell="0" cx="326.0" cy="30" r="12.0" fill="#2f6fd1" stroke="#222" stroke-width="1.5"/><line x1="400.0" y1="18" x2="400.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="400.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#222" text-anchor="middle">−1</text><line x1="474.0" y1="18" x2="474.0" y2="42" stroke="#222" stroke-width="2.6"/><text x="474.0" y="86.0" font-family="Andika, sans-serif" font-size="40" font-weight="700" fill="#222" text-anchor="middle">0</text></svg></div><p class="big">−5 <span class="dboxes in" style="--bx:1.20cm"><span class="db">&lt;</span></span> −2</p><div class="knote">Answer: −5 &lt; −2 · key idea: Compare negative numbers</div></div></div></div><div class="blk grow"><div class="row"><div data-q="youdo-8" class="cell youdo"><div class="qh"><span class="num">9</span><span class="prompt">Order from smallest to greatest (ascending).</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 78" width="430" height="78"><rect x="4" y="4" width="92" height="70" rx="10" fill="#fff8e1" stroke="#222" stroke-width="2.4" data-cell="0"/><text x="50.0" y="50.5" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle">−2</text><rect x="114" y="4" width="92" height="70" rx="10" fill="#fff8e1" stroke="#222" stroke-width="2.4" data-cell="0"/><text x="160.0" y="50.5" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle">4</text><rect x="224" y="4" width="92" height="70" rx="10" fill="#fff8e1" stroke="#222" stroke-width="2.4" data-cell="0"/><text x="270.0" y="50.5" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle">−8</text><rect x="334" y="4" width="92" height="70" rx="10" fill="#fff8e1" stroke="#222" stroke-width="2.4" data-cell="0"/><text x="380.0" y="50.5" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle">1</text></svg></div><p class="frame"><span class="dboxes in" style="--bx:1.20cm"><span class="db">−</span><span class="db">8</span></span> , <span class="dboxes in" style="--bx:1.20cm"><span class="db">−</span><span class="db">2</span></span> , <span class="dboxes in" style="--bx:1.20cm"><span class="db">1</span></span> , <span class="dboxes in" style="--bx:1.20cm"><span class="db">4</span></span></p><div class="knote">Answer: −8, −2, 1, 4 · key idea: Order negative numbers</div></div></div></div><div class="blk"><div class="tw"><h3>Teacher wording: how to give the short pre-assessment</h3><p><b>Launch</b></p><ul><li>Say: &quot;This is a short check. It helps me plan. Try your best. It is OK not to know yet.&quot;</li><li>Say: &quot;I will read every question. You can point, say or write.&quot;</li></ul><p><b>Routine</b></p><ul><li>Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.</li><li>Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.</li><li>About 10 minutes. No timer. No teaching during the assessment.</li></ul><p><b>Point, say or write.</b> Point, say or write: every answer counts. The adult may write what the student says or shows. The No-writing way for each question is in the table.</p><p><b>Recording.</b> Mark each question right or wrong. Write the Preskills score (right out of 2) for each preskill and the unit score (right out of 3). Enter the paper in the Google Form (&quot;Teacher entered paper copy&quot;).</p></div></div><div class="blk"><div class="tw"><table class="twt"><tr><th>#</th><th>Say (read aloud)</th><th>No-writing way</th><th>If stuck, say or show</th><th>Counts as right</th></tr><tr><td>1</td><td>Look at the number track. Find 8. What number is 1 less than 8?</td><td>Say the number, or show it with number cards or fingers; the adult writes it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;1 less (to 10)&quot; (review lesson review-cpv-1-less).</td><td>7, seven</td></tr><tr><td>2</td><td>Look at the number track. Find 4. What number is 1 less than 4?</td><td>Say the number, or show it with number cards or fingers; the adult writes it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;1 less (to 10)&quot; (review lesson review-cpv-1-less).</td><td>3, three</td></tr><tr><td>3</td><td>Is 52 less than, greater than, or equal to 25? Choose the sign.</td><td>Point to the answer (A, B or C) or say it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;Compare numbers to 100&quot; (review lesson review-cpv-compare-to-100).</td><td>&gt;, greater than, greater, more than, B</td></tr><tr><td>4</td><td>Is 38 less than, greater than, or equal to 83? Choose the sign.</td><td>Point to the answer (A, B or C) or say it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;Compare numbers to 100&quot; (review lesson review-cpv-compare-to-100).</td><td>&lt;, less than, less, fewer than, A</td></tr><tr><td>5</td><td>The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.</td><td>Say the number, or show it with number cards or fingers; the adult writes it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;Number line to 1,000&quot; (review lesson review-cpv-number-line-1000).</td><td>600, six hundred</td></tr><tr><td>6</td><td>The line goes from 400 to 600. The arrow is in the middle. Write the number.</td><td>Say the number, or show it with number cards or fingers; the adult writes it.</td><td>Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is &quot;Number line to 1,000&quot; (review lesson review-cpv-number-line-1000).</td><td>500, five hundred</td></tr><tr><td>7</td><td></td><td>Say it, or point or show it; the adult writes it.</td><td>Read it again. Do not teach now. Record what the student does (key idea: Understand negative numbers).</td><td>−4</td></tr><tr><td>8</td><td></td><td>Say it, or point or show it; the adult writes it.</td><td>Read it again. Do not teach now. Record what the student does (key idea: Compare negative numbers).</td><td>&lt;</td></tr><tr><td>9</td><td></td><td>Say it, or point or show it; the adult writes it.</td><td>Read it again. Do not teach now. Record what the student does (key idea: Order negative numbers).</td><td>−8; −2; 1; 4</td></tr></table></div></div><div class="blk"><div class="tw"><p><b>Going over answers.</b> Do not go over the answers with the class before the unit. The review lessons and the unit teach them.</p><p><b>What to do next</b></p><ul><li>For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.</li><li>Most of the class misses a preskill: teach its review lesson to the whole class.</li><li>Unit questions 3 of 3: may already know this unit; check with the post-assessment and consider faster pacing.</li></ul></div></div></div><script>
+window.addEventListener('load', () => document.fonts.ready.then(paginate));
+function paginate(){
+  const mm = v => v * 96 / 25.4;
+  const pool = document.getElementById('pool'), pages = document.getElementById('pages');
+  const HEAD = document.getElementById('headTpl').innerHTML, FOOT = document.getElementById('footTpl').innerHTML;
+  function newPage(){ const p = document.createElement('div'); p.className = 'page';
+    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
+    pages.appendChild(p); return p.querySelector('.pbody'); }
+  const blocks = [...pool.children];
+  // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
+  // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
+  // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  function unclipSvgs(root) {
+    root.querySelectorAll('svg').forEach(sv => {
+      if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
+      sv.dataset.unclip = '1';
+      const W = +sv.getAttribute('width') || 0, H = +sv.getAttribute('height') || 0;
+      const v = sv.viewBox && sv.viewBox.baseVal && sv.viewBox.baseVal.width ? sv.viewBox.baseVal : { x: 0, y: 0, width: W, height: H };
+      if (!v.width || !v.height) return;
+      const C = sv.getScreenCTM(); if (!C) return;
+      const inv = C.inverse(); let x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grow = false;
+      sv.querySelectorAll('rect, circle, ellipse, line, polyline, polygon, path, text, image, svg').forEach(el => {
+        if (el.closest('defs, clipPath, mask, pattern, marker, symbol, [clip-path], [mask]')) return;
+        if (el.parentElement.closest('svg') !== sv) return;      // inside a nested picture: the nested picture's box counts
+        const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+        const sw = el.tagName === 'text' ? 0 : 1;
+        [[r.left, r.top], [r.right, r.bottom]].forEach(([px, py], k) => {
+          const p = new DOMPoint(px, py).matrixTransform(inv);
+          if (k === 0) { if (p.x < x0 - 1) { x0 = p.x - 3 - sw; grow = true; } if (p.y < y0 - 1) { y0 = p.y - 3 - sw; grow = true; } }
+          else { if (p.x > x1 + 1) { x1 = p.x + 3 + sw; grow = true; } if (p.y > y1 + 1) { y1 = p.y + 3 + sw; grow = true; } }
+        });
+      });
+      if (!grow) return;
+      sv.setAttribute('viewBox', `${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1 - x0).toFixed(1)} ${(y1 - y0).toFixed(1)}`);
+      if (W && H) { sv.setAttribute('width', (W * (x1 - x0) / v.width).toFixed(1)); sv.setAttribute('height', (H * (y1 - y0) / v.height).toFixed(1)); }
+    });
+  }
+  unclipSvgs(document);
+  // Pack with the roomiest minimum sizes first; if that needs more than 4 pages, try tighter minimums
+  // (level 1, then 2). Writing boxes never shrink. Keep the level that gives the fewest pages.
+  function pack(level) {
+    document.body.dataset.level = level;
+    blocks.forEach(b => pool.appendChild(b)); pages.innerHTML = '';
+    let body = newPage();
+    const fits = () => body.scrollHeight <= body.clientHeight + 1;
+    for (const b of blocks) {
+      if (b.dataset.newpage === '1' && body.children.length) body = newPage();
+      body.appendChild(b);
+      // at most 6 problems on a practice page (SPED rule: 4-6 per page)
+      const nprob = body.querySelectorAll('.row:not(.warmrow):not(.checkrow) > .cell').length;
+      if ((!fits() || nprob > 6) && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
+    }
+    // a page that still overflows (page 1 cannot move its warm-up or check) counts as worse than any extra page
+    const over = [...document.querySelectorAll('.pbody')].some(b => b.scrollHeight > b.clientHeight + 2);
+    return document.querySelectorAll('.page').length + (over ? 100 : 0);
+  }
+  window.__pack = pack;
+  // page 1 (I can, warm-up, check) never moves: if it is too tall, tighten page 1 itself first (t1, then t2),
+  // so the other pages keep their full sizes
+  const p1 = blocks.find(b => b.classList.contains('p1'));
+  const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
+  pack(0);
+  for (const t of ['t1', 't2', 't3', 't4']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
+  let best = 0, bestN = pack(0);
+  for (const lv of [1, 2]) { if (bestN <= 1) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
+  if (+document.body.dataset.level !== best) pack(best);
+  // fill: every page grows its problems to the full height, then pictures grow into the room
+  document.querySelectorAll('.pbody').forEach(pb => pb.classList.add('fill'));
+  // grow each picture to fill its box, keeping its shape (pictures in a box share the room)
+  document.querySelectorAll('.cell .vis, .remember .vis').forEach(v => {
+    const els = [...v.querySelectorAll(':scope > img, :scope > svg')]; if (!els.length) return;
+    const room = v.clientHeight - 6, w = v.clientWidth - 6;
+    els.forEach(el => {
+      let ar;
+      if (el.tagName.toLowerCase() === 'img') ar = (el.naturalWidth || 1) / (el.naturalHeight || 1);
+      else { const vb = (el.getAttribute('viewBox') || '').split(/[ ,]+/).map(Number); ar = vb.length === 4 && vb[3] ? vb[2] / vb[3] : (el.clientWidth || 1) / (el.clientHeight || 1); }
+      const h = Math.max(20, Math.min(room, w / ar));
+      el.style.setProperty('max-height', 'none', 'important'); el.style.setProperty('max-width', 'none', 'important');
+      el.style.height = h + 'px'; el.style.width = (h * ar) + 'px';
+    });
+  });
+  const all = document.querySelectorAll('.page');
+  all.forEach((p, i) => p.querySelector('.pn').textContent = 'Page ' + (i + 1) + ' of ' + all.length);
+  // report: how full each page was before stretching (for the build log)
+  window.__report = { pages: all.length, level: best };
+  window.__done = true;
+}
+</script></body></html>

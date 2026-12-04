@@ -78,7 +78,7 @@ NEW = {
     'count-10-2': dict(mistakes={'8': 'skipped balls', '9': 'missed the last ball'}, def_module='pk_represent_9_and_10', source_problem='You Do 1',
                        prompt='How many balls? Circle the number.', kind='choice', choices=['8', '9', '10'], answer='10',
                        accept=['10', 'ten'], read_aloud='Count the balls. Touch each ball. How many balls? Circle the number.',
-                       picture='10 yellow balls in one straight row', render=dict(svg="line_of('ball', 10, s=48, gap=10)")),
+                       picture='10 yellow balls in 2 rows of 5', render=dict(svg="stack(line_of('ball', 5, s=60, gap=14), line_of('ball', 5, s=60, gap=14), gap=16)")),
     'compare-10-1': dict(mistakes={'top': 'chose the shorter row'}, def_module='pk_compare_numbers_to_10', source_problem='Exit ticket 1',
                          prompt='Circle the row with more.', kind='choice', choices=['top', 'bottom'], answer='bottom',
                          accept=['bottom', 'the bottom row', '9'], read_aloud='Look at the 2 rows of apples. Which row has more? Circle it.',

@@ -62,8 +62,9 @@ CSS = """
 .twt th { background: #e6f2f1; }
 .forteacher { font: 8pt Lexend, Andika, sans-serif; color: #333; border: 1px solid #0F7C7A; background: #f1f8f7; border-radius: 2mm; padding: .8mm 2.5mm; margin: .8mm 0 1.2mm; line-height: 1.35; }
 .forteacher.big { font-size: 10pt; color: #8a1c14; border-color: #c62828; background: #fff6f5; }
-.inpl { display: flex; justify-content: center; align-items: center; gap: 22mm; margin: 6mm 0 4mm; }
+.inpl { display: flex; justify-content: center; align-items: center; gap: 14mm; margin: 6mm 0 4mm; flex-wrap: nowrap; }
 .inpl .ip { font: 700 30pt Andika, sans-serif; color: #111; padding: 1mm 5mm; }
+.inpl .ip.sm { font-size: 20pt; }
 .inpl .ip.right { outline: 0.9mm solid #c62828; outline-offset: 0; border-radius: 50%; color: #c62828; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
@@ -91,8 +92,15 @@ def digits_html(ans, grade, key, inline=False):
     """one box per digit (commas printed between), the grade's box size, shrunk only to stay on one line (half cell).
     A part that is not a number (a sign such as <) gets one box of the same size."""
     a = ans.strip().replace(',', '')
+    neg = a[:1] in '−-' and a[1:].isdigit()
+    if neg: a = a[1:]
     if a.isdigit() and len(a) > 3: a = f'{int(a):,}'
     elif not a.isdigit(): a = ans.strip()
+    if neg:                                       # a negative number: the minus sign gets its own space (G4 negatives)
+        out = '<span class="db">' + ('−' if key else '') + '</span>' + ''.join(f'<span class="db">{ch if key else ""}</span>' for ch in a)
+        bx = min(BOX_CM[grade], 7.6 / max(1, len(a) + 1))
+        tag = 'span' if inline else 'div'
+        return f'<{tag} class="dboxes{" in" if inline else ""}" style="--bx:{bx:.2f}cm">{out}</{tag}>'
     if a.replace(',', '').isdigit():
         nd = sum(ch.isdigit() for ch in a)
         out = ''.join(f'<span class="db">{ch if key else ""}</span>' if ch.isdigit() else f'<span class="pu">{ch}</span>' for ch in a)
@@ -147,12 +155,14 @@ def picchoices_html(q, key):
     return f'<div class="pch">{o}</div>'
 
 
-INPLACE = re.compile(r'^Circle the (bigger|smaller|greater|row|set|number|word)\b')
+INPLACE = re.compile(r'^Circle the (bigger|smaller|greater|row|set|number|word|warmer|colder)\b')
 
 
 def inplace_html(q, key):
     """the choices ARE the question (Tim, 4 Dec): big, centered, side by side on one line, circled in place, no letters."""
-    o = ''.join(f'<span class="ip{" right" if key and c == q["answer"] else ""}">{H.escape(c)}</span>' for c in q['choices'])
+    strip = lambda c: re.sub(r'^\s*[A-Ea-e][:)]\s*', '', c)
+    small = ' sm' if max(len(strip(c)) for c in q['choices']) > 4 else ''
+    o = ''.join(f'<span class="ip{small}{" right" if key and c == q["answer"] else ""}">{H.escape(strip(c))}</span>' for c in q['choices'])
     return f'<div class="inpl">{o}</div>'
 
 
@@ -175,14 +185,17 @@ def build(t, L, d, key=False):
     g = t['grade']; G_ = SCALE[g] if g in SCALE else 'Grade 3'
     R2.GRADE = G_; R2.MSTEP_COMPACT = False
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
-    kind = 'Unit pre-assessment' if t['kind'] == 'unit' else 'Intervention rung pre-assessment'
-    title = f'{H.escape(t["name"])}: Preskills' + (' and unit questions' if t.get('core') else '')
+    post = t.get('mode') == 'post'
+    kind = ('Unit post-assessment' if post else 'Unit pre-assessment') if t['kind'] == 'unit' else 'Intervention rung pre-assessment'
+    part1 = 'Readiness checks' if t['label'] == 'RC' else 'Preskills'
+    title = (f'{H.escape(t["name"])}: unit assessment' if post else
+             f'{H.escape(t["name"])}: {part1}' + (' and unit questions' if t.get('core') else ''))
     chip = f'<span class="gchip" style="background:{RT.GRADE_COLOR[g]}">{SCALE[g]}</span>'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{TEAL}">{chip}{title}{" · ANSWER KEY" if key else ""}'
-            f'<small>{kind} · Part 1: Preskills{', Part 2: unit questions · about 10 minutes' if t.get('core') else ''} · {t["target"]} · Awsaj Academy</small></div>')
-    foot = f'<span>{kind} · {H.escape(t["name"])} · Preskills (pilot) · Awsaj Academy</span>'
+            f'<small>{kind} · ' + (f'{len(t["core"])} questions' if post else f'Part 1: {part1}' + (', Part 2: unit questions · about 10 minutes' if t.get('core') else '')) + f' · {t["target"]} · Awsaj Academy</small></div>')
+    foot = f'<span>{kind} · {H.escape(t["name"])} · {"pilot" if post else part1 + " (pilot)"} · Awsaj Academy</span>'
     blocks = []
 
     def blk(inner, grow=False):
@@ -190,15 +203,16 @@ def build(t, L, d, key=False):
         inner = RH.stack_fracs(R2.flatten_svgs(R2.flexcells(inner)))
         inner = ST._cap_minh(inner)
         blocks.append(f'<div class="blk{" grow" if grow else ""}">{inner}</div>')
-    sc = ''.join(f'<span class="sc"><b>PS{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
+    sc = ''.join(f'<span class="sc"><b>{t["label"]}{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
     if t.get('core'): sc += f'<span class="sc"><b>Unit</b> <span class="sbox"></span>/ {len(t["core"])}</span>'
     blk(f'<div class="scorestrip">{sc}<span class="ra">Read every question aloud. Point, say or write.</span></div>')
     # "For the teacher" box (Tim, 4 Dec): on the paper (small) and the key (larger), his decision rules word for word,
     # with the review lesson named for each PS
     if t['preskills']:
-        names = ' '.join(f'<b>PS{i + 1}:</b> review lesson "{H.escape(L[r["preskill"]]["title"])}".' for i, r in enumerate(t['preskills']))
-        unit = ' <b>Unit:</b> Unit questions show what is still to learn. No action needed.' if t.get('core') else ''
-        blk(f'<div class="forteacher{" big" if key else ""}"><b>For the teacher.</b> For each PS: {H.escape(d["ps_rule"])}<br>{names}{unit}</div>')
+        lab = t['label']
+        names = ' '.join(f'<b>{lab}{i + 1}:</b> review lesson "{H.escape(L[r["preskill"]]["title"])}".' for i, r in enumerate(t['preskills']))
+        unit = f' <b>Unit:</b> {H.escape(d["unit_line"])}' if t.get('core') else ''
+        blk(f'<div class="forteacher{" big" if key else ""}"><b>For the teacher.</b> For each {lab}: {H.escape(d["ps_rule"])}<br>{names}{unit}</div>')
     allits, n = [], 0
     for i, row in enumerate(t['preskills']):
         p = L[row['preskill']]
@@ -208,13 +222,15 @@ def build(t, L, d, key=False):
             ti = ST.to_test_item(it, n)
             w = work_for(q, g, key)
             if w is not None: ti['work'] = w; ti['_own'] = True
+            if g in ('PK', 'K') and not (q.get('render') or {}).get('picchoices'):
+                ti['wide'] = False; ti['svg'] = (ti.get('svg') or '').replace(' data-wide="1"', '')   # 2 cards a row
             if (q.get('render') or {}).get('picchoices'): ti['wide'] = True
             if (q.get('render') or {}).get('half'): ti['wide'] = False; ti['svg'] = (ti.get('svg') or '').replace(' data-wide="1"', '')
             cells.append(RT.item_cell(ti, n + 1, n, key, ' · '.join(q['ccss']) if key else '')); allits.append(ti); n += 1
         rs = RT.rows_of(cells, G_)
         if key and not all(x.get('_own') for x in allits): rs = [RT.fill_block(x, allits) for x in rs]
         hint = f'from {SCALE[p["grade"]]} · review lesson: {H.escape(p["title"])}' if key else '2 questions'
-        bar = f'<div class="bar sec-pre">PS{i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
+        bar = f'<div class="bar sec-pre">{t["label"]}{i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
         dec = ''
         if key:
             dec = ''
@@ -222,20 +238,31 @@ def build(t, L, d, key=False):
         for x in rs[1:]: blk(x, grow=True)
     core = t.get('core') or []
     if core:
-        bar = (f'<div class="bar sec-core">Part 2: {len(core)} unit questions<span class="hint">'
+        bar = (f'<div class="bar sec-core">{"Unit questions" if post else f"Part 2: {len(core)} unit questions"}<span class="hint">'
                f'{"one per key idea" if key else "Try your best. It is OK not to know yet."}</span></div>')
         dec = ''
-        if key:
+        if key and not post:
             L3 = d['core_rule']['lines']
             dec = ('<div class="decide">' + ' '.join(f'<b>{k} of 3:</b> {H.escape(v)}' for k, v in L3.items() if k in ('3', '2')) +
                    ' <b>0 or 1 of 3:</b> teach the unit; record the starting point.</div>')
-        REG = core_items(t['target'])
+        REG = {} if all(c.get('lesson') for c in core) else core_items(t['target'])
         cells = []
         for j, c in enumerate(core):
-            it = REG.get(c['id'])
+            if c.get('lesson'):                   # G4.NBT.5: straight from its lesson problem (decision 3)
+                LP = next(x for x in sys.modules['lessons'].LESSONS if x['id'] == c['lesson'])[c['sec']][c['i']]
+                it = dict(prompt=LP.get('prompt', ''), svg=LP.get('svg'), work=LP.get('work') or '', wide=LP.get('wide'),
+                          answer=c['answer'], answer_full=LP.get('a'), ccss=[], choices=[])
+                if '<span class="ch' in it['work']:
+                    it['choices'] = [re.sub('<[^>]+>', '', x) for x in re.findall(r'<span class="ch[^"]*">(.*?)</span>', it['work'])]
+                    it['answer'] = next((x for x in it['choices'] if x.split(':')[0].strip() == str(LP.get('a', '')).split(':')[0].strip()), it['choices'][-1])
+            else:
+                it = REG.get(c['id'])
             if not it: continue
             ti = dict(prompt=it['prompt'], svg=it.get('svg'), work=it.get('work') or '', wide=it.get('wide'), calc=it.get('calc'), h=it.get('h'))
-            parts = [x.strip() for x in str(c['answer']).split(';')]
+            if c.get('split'):                    # decision 5: the one-idea part of a 2-part question
+                ti['prompt'] = H.escape(c['split']['prompt'])
+                ti['work'] = digits_html(c['answer'], g, key) if c['split']['work'] == 'digits' else ''
+            parts = c['parts'] if c.get('parts') else [x.strip() for x in str(c['answer']).split(';')]
             w = ti['work']
             nb = len(BOX.findall(w))
             if nb and len(parts) != nb and len(re.split(r',\s+', str(c['answer']))) == nb:
@@ -244,8 +271,11 @@ def build(t, L, d, key=False):
             if BOX.search(w):
                 ti['work'] = boxes_in_work(w, parts, g, key)
             elif it.get('choices') and '<span class="ch' in w:
-                ti['work'] = choices_html(dict(choices=it['choices'], answer=it['answer']), key)
-            elif not w and c['kind'] == 'number' and not ('data-write' in (ti['svg'] or '')):
+                qd = dict(choices=it['choices'], answer=it['answer'], prompt=re.sub('<[^>]+>', '', it['prompt']), kind='choice')
+                ti['work'] = inplace_html(qd, key) if INPLACE.match(qd['prompt']) else choices_html(qd, key)
+            elif c.get('split'):
+                pass
+            elif not w and c['kind'] == 'number' and it.get('form_how') != 'paper' and not ('data-write' in (ti['svg'] or '')):
                 ti['work'] = digits_html(c['answer'], g, key)
             if key:
                 ti['work'] += (f'<div class="knote">Answer: {H.escape(it.get("answer_full") or c["answer"])} · key idea: {H.escape(c["key_idea"])}</div>')
@@ -256,8 +286,9 @@ def build(t, L, d, key=False):
     if key:
         T_ = d['teacher']
         li = lambda xs: ''.join(f'<li>{H.escape(x)}</li>' for x in xs)
-        blk(f'<div class="tw"><h3>Teacher wording: how to give the short pre-assessment</h3>'
-            f'<p><b>Launch</b></p><ul>{li(T_["launch"])}</ul><p><b>Routine</b></p><ul>{li(T_["routine"])}</ul>'
+        routine = [x for x in T_['routine'] if not (post and 'Part' in x)] + (['Read each question aloud. One question at a time.'] if post else [])
+        blk(f'<div class="tw"><h3>Teacher wording: how to give {"the unit assessment" if post else "the short pre-assessment"}</h3>'
+            f'<p><b>Launch</b></p><ul>{li(["Say: \"This shows what you learned in this unit. Try your best.\"", T_["launch"][1]] if post else T_["launch"])}</ul><p><b>Routine</b></p><ul>{li(routine)}</ul>'
             f'<p><b>Point, say or write.</b> {H.escape(T_["access"])}</p><p><b>Recording.</b> {H.escape(T_["recording"])}</p></div>')
         rows = []
         k = 0
@@ -273,7 +304,10 @@ def build(t, L, d, key=False):
                         f'<td>{H.escape(c["answer"])}</td></tr>')
         blk('<div class="tw"><table class="twt"><tr><th>#</th><th>Say (read aloud)</th><th>No-writing way</th><th>If stuck, say or show</th>'
             '<th>Counts as right</th></tr>' + ''.join(rows) + '</table></div>')
-        blk(f'<div class="tw"><p><b>Going over answers.</b> {H.escape(T_["going_over"])}</p><p><b>What to do next</b></p><ul>{li(T_["next"])}</ul></div>')
+        nxt = (['Record the score. Compare it with the unit questions on the pre-assessment: that is the growth (IEP goals).',
+                'Reteach any key idea most students missed.'] if post else T_['next'])
+        go = 'Go over the answers with the class: "Show me how you know." Use the number line.' if post else T_['going_over']
+        blk(f'<div class="tw"><p><b>Going over answers.</b> {H.escape(go)}</p><p><b>What to do next</b></p><ul>{li(nxt)}</ul></div>')
     style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + ST.CSS4 + CSS
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title><style>{style}</style></head>'
             f'<body class="fillg {R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
@@ -291,6 +325,11 @@ def main(argv):
             f = os.path.join(out, 'preskills-key.html' if key else 'preskills.html')
             open(f, 'w', encoding='utf-8').write(build(t, L, d, key))
             print('wrote', os.path.relpath(f, ROOT))
+            if t.get('post'):                     # G4.NBT.5 (decision 3): its full unit assessment, the post-assessment
+                tp = dict(t, mode='post', preskills=[], core=t['post'])
+                f = os.path.join(out, 'post-key.html' if key else 'post.html')
+                open(f, 'w', encoding='utf-8').write(build(tp, L, d, key))
+                print('wrote', os.path.relpath(f, ROOT))
 
 
 if __name__ == '__main__':

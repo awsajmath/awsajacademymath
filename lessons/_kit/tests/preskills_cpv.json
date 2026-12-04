@@ -1060,9 +1060,9 @@
       "K.CC.A.3",
       "K.CC.B.5"
      ],
-     "picture": "10 yellow balls in one straight row",
+     "picture": "10 yellow balls in 2 rows of 5",
      "render": {
-      "svg": "line_of('ball', 10, s=48, gap=10)"
+      "svg": "stack(line_of('ball', 5, s=60, gap=14), line_of('ball', 5, s=60, gap=14), gap=16)"
      },
      "def_module": "pk_represent_9_and_10",
      "source_lesson": {
