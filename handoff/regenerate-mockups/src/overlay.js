@@ -76,7 +76,7 @@
   }
   const mi = (k, t, s, cls) => `<div class="mi ${cls || ''}">${ic(k, 20)}<div>${t}${s ? `<small>${s}</small>` : ''}</div></div>`;
   const MENU = (hist) => `<div class="mh">New version of this problem</div>` +
-    mi('regen', 'Same', 'New numbers and story, same level', 'hl') + mi('down', 'Easier', 'Smaller numbers, more picture help') + mi('up', 'Harder', 'Bigger numbers, one more step') + '<hr>' +
+    mi('regen', 'Same', 'New numbers and story, same level', 'hl') + mi('down', 'Easier', 'Smaller numbers, more picture help') + mi('up', 'Harder', 'Bigger numbers, across a hundred') + '<hr>' +
     mi('bulb', 'Example', 'A twin problem, worked step by step') + mi('page', 'Practice page', 'A page of problems like this one') + '<hr>' +
     mi('back', 'Back', hist ? 'The version before (v6)' : 'No earlier version yet', hist ? '' : 'off') + mi('fwd', 'Forward', 'No later version yet', 'off') +
     mi('home', 'Original', hist ? "The lesson's own problem" : 'You are on it now', hist ? '' : 'off');
@@ -130,14 +130,14 @@
       ['Count the blocks.', '243', 'done'],
       ['10 more: add 1 ten.', '4 tens <span style="color:#888">→</span> <b style="color:' + O + '">5 tens</b>', 'now'],
       ['', '', 'todo'], ['', '', 'todo']];
-    const panel = `<div class="mk-steps" style="flex:0 0 600px;align-self:stretch;display:flex;flex-direction:column;background:#fbf8ff;border:4px solid #6A4C93;border-radius:14px;padding:18px 24px;box-sizing:border-box;font:400 34px Andika,sans-serif;color:#222">
+    const panel = `<div class="mk-steps" style="flex:0 0 700px;align-self:stretch;display:flex;flex-direction:column;background:#fbf8ff;border:4px solid #6A4C93;border-radius:14px;padding:18px 24px;box-sizing:border-box;font:400 34px Andika,sans-serif;color:#222">
       <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font:700 30px Lexend,sans-serif;color:#6A4C93">Show steps</span><span style="font:700 28px Lexend,sans-serif;color:#333;background:#efe7fa;border-radius:20px;padding:2px 16px">Step 2 of 4</span></div>
       <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-start;gap:0;margin-top:14px">` +
       steps.map((x, i) => {
         const now = x[2] === 'now', done = x[2] === 'done';
-        return `<div style="height:104px;display:grid;grid-template-columns:54px 1fr;column-gap:16px;align-items:center;border-radius:12px;padding:0 12px;${now ? 'background:#fff1e8;outline:4px solid ' + O + ';' : ''}${done ? 'opacity:.5;' : ''}">
-          <span style="width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 28px Lexend,sans-serif;${x[2] === 'todo' ? 'border:3px dashed #c9bfd9;color:#c9bfd9' : 'background:' + (now ? O : '#6A4C93') + ';color:#fff'}">${i + 1}</span>
-          <span style="line-height:1.15">${x[2] === 'todo' ? '<span style="display:block;border-bottom:3px dotted #ddd5ea;height:34px;width:85%"></span>' : `<b style="font-weight:700;${now ? 'color:' + O : ''}">${x[0]}</b><br><span style="font-size:30px">${x[1]}</span>`}</span></div>`;
+        return `<div style="height:96px;display:grid;grid-template-columns:50px 1fr 230px;column-gap:14px;align-items:center;border-radius:12px;padding:0 12px;${now ? 'background:#fff1e8;outline:4px solid ' + O + ';' : ''}${done ? 'opacity:.5;' : ''}">
+          <span style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 26px Lexend,sans-serif;${x[2] === 'todo' ? 'border:3px dashed #c9bfd9;color:#c9bfd9' : 'background:' + (now ? O : '#6A4C93') + ';color:#fff'}">${i + 1}</span>
+          ${x[2] === 'todo' ? '<span style="grid-column:2 / 4;display:block;border-bottom:3px dotted #ddd5ea;height:30px"></span>' : `<b style="font-weight:700;font-size:31px;white-space:nowrap;${now ? 'color:' + O : ''}">${x[0]}</b><span style="font-size:29px;white-space:nowrap;border-left:3px solid ${now ? O : '#cfc4e0'};padding-left:12px">${x[1]}</span>`}</div>`;
       }).join('') + `</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px">
         <span style="grid-column:1 / 3;display:flex;align-items:center;justify-content:center;gap:8px;background:#6A4C93;color:#fff;border-radius:14px;padding:14px 0;font:700 28px Lexend,sans-serif;white-space:nowrap">Next step${ic('fwd', 30, '#fff')}</span>
@@ -182,7 +182,7 @@
     const hdr = (key) => `<div style="background:#fff;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18);padding:12px 16px 10px;position:relative;font:400 13px Andika,sans-serif;color:#111">
       <div style="display:flex;gap:6px;align-items:flex-end">Name:<span style="flex:1;border-bottom:1.3px solid #222;height:12px"></span>Date:<span style="width:70px;border-bottom:1.3px solid #222;height:12px"></span></div>
       <div style="display:flex;justify-content:space-between;margin-top:6px;min-height:18px">${key ? '<span style="background:#C62828;color:#fff;border-radius:9px;padding:1px 8px;font:700 11px Lexend,sans-serif">Key</span>' : '<span></span>'}<span style="border:1.5px solid #B5651D;color:#B5651D;border-radius:9px;padding:1px 8px;font:700 11px Lexend,sans-serif">Retake version · v3</span></div>
-      <div style="text-align:center;font:700 15px Lexend,sans-serif;margin:2px 0 1px">Counting and place value: Unit assessment</div>
+      <div style="text-align:center;font:700 15px Lexend,sans-serif;margin:2px 0 1px">Place value: Unit assessment</div>
       <div style="text-align:center;color:#555;font-size:12px">Grade 2 · Post-assessment${key ? ' · Key for Retake version v3' : ''}</div>
       <div style="border-top:2px solid #222;margin-top:6px"></div>
       <div style="margin-top:7px;display:flex;gap:8px;align-items:center;font-size:14px"><span style="width:20px;height:20px;border-radius:50%;background:#1F4E8C;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 11px Lexend">3</span>Find 10 more than 618.
@@ -197,12 +197,12 @@
   }
   if (M === 'qf') {
     const O = '#D9731A';
-    const F = [['50 + 4', 2], ['30 + 9', 2], ['70 + 2', 2], ['7 + 6', 2], ['8 + 8', 2], ['15 − 7', 1]];
+    const F = [['46 + 10', 2], ['73 − 10', 2], ['58 + 10', 2], ['7 + 6', 2], ['8 + 8', 2], ['15 − 7', 1]];
     const bar = sec.querySelector('.bar'); bar.style.background = O; bar.querySelector('span').textContent = 'Warm-up';
     bar.querySelector('small').textContent = 'Find 1, 10 or 100 more or less · Warm-up';
     const box = n => `<span style="display:inline-flex;border:4px solid #111;border-radius:8px;background:#fff">${Array.from({ length: n }, (_, i) => `<i style="width:62px;height:74px;display:block;${i ? 'border-left:3px dashed #888' : ''}"></i>`).join('')}</span>`;
     sec.querySelector('.pp-body').innerHTML = `<div style="width:100%;height:100%;display:flex;flex-direction:column;gap:22px;font-family:Andika,sans-serif">
-      <div style="display:flex;align-items:center;justify-content:space-between;background:${O};color:#fff;border-radius:10px;padding:14px 24px;font:700 38px Lexend,sans-serif"><span>Quick facts <span style="font:400 26px Andika,sans-serif;opacity:.95;margin-left:14px">Step 6 + review · v12</span></span>
+      <div style="display:flex;align-items:center;justify-content:space-between;background:${O};color:#fff;border-radius:10px;padding:14px 24px;font:700 38px Lexend,sans-serif"><span>Quick facts <span style="font:400 26px Andika,sans-serif;opacity:.95;margin-left:14px">± 10s + review · v12</span></span>
         <span style="display:flex;align-items:center;gap:14px;font:400 34px Andika,sans-serif">✓ <span style="display:inline-block;width:76px;height:60px;background:#fff;border-radius:6px"></span> / 6 <span style="font:400 24px Andika;opacity:.9">(score reset)</span></span></div>
       <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px">${F.map((f, i) => `<div style="border:3px solid #1F4E8C;border-radius:10px;padding:14px 8px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;position:relative;min-width:0">
         <span style="align-self:flex-start;width:50px;height:50px;border-radius:50%;background:#1F4E8C;color:#fff;font:700 26px Lexend;display:flex;align-items:center;justify-content:center">${i + 1}</span>
@@ -212,11 +212,11 @@
           <span style="display:flex;align-items:center;gap:12px;background:${O};color:#fff;padding:14px 26px">${ic('regen', 34, '#fff')}Regenerate</span>
           <span id="mkqfa" style="display:flex;align-items:center;background:#fff3e8;color:${O};padding:0 16px;border-left:3px solid ${O}">${ic('chev', 34, O)}</span></span></div></div>`;
     const a = document.getElementById('mkqfa');
-    const row = (s, t, sub, on, cur) => `<div class="mi${cur ? ' hl' : ''}"><span style="flex:none;width:22px;color:#1F4E8C">${on ? ic('check', 18) : ''}</span><div><b style="font-weight:700">Step ${s}</b> · ${t}${sub ? `<small>${sub}</small>` : ''}</div></div>`;
-    const m = menu(`<div class="mh">Fluency step for Quick facts</div>` +
-      row(4, 'Tens and ones (40 + 7)', '', 0) + row(5, 'Add within 20 (8 + 7)', '', 0) +
-      row(6, 'Add and subtract within 20 (class level)', '', 1, 1) + row(7, 'Add tens (36 + 20)', '', 0) + row(8, 'Add within 100 (36 + 27)', '', 0) +
-      '<hr>' + `<div class="mi"><span style="flex:none;width:22px;color:#1F4E8C">${ic('check', 18)}</span><div>Mix in spaced review<small>3 of the 6 facts come from earlier steps</small></div></div>`, a, 'right');
+    const row = (wk, t, sub, on, cur) => `<div class="mi${cur ? ' hl' : ''}"><span style="flex:none;width:22px;color:#1F4E8C">${on ? ic('check', 18) : ''}</span><div>${t} <span style="font-weight:400;color:#667">· ${wk}</span>${sub ? `<small>${sub}</small>` : ''}</div></div>`;
+    const m = menu(`<div class="mh">Fluency step (Fluency Bee, Year 3)</div>` +
+      row('W02 to W04', '100: tens and ones', '', 0) + row('W04 to W05', 'Comparison to 100', '', 0) + row('W06', '± 1s', '', 0) +
+      row('W07, this week', '± 10s', 'The class fluency level (set once per class)', 1, 1) + row('W08', 'Add through 10s', '', 0) +
+      '<hr>' + `<div class="mi"><span style="flex:none;width:22px;color:#1F4E8C">${ic('check', 18)}</span><div>Mix in spaced review<small>3 of the 6 facts: last year's facts to 20</small></div></div>`, a, 'right');
     m.style.left = (R(a).right + 10) + 'px'; m.style.top = (R(a).top - 8) + 'px';
     setGuide('Say: "Quick facts. Write each answer." Then press Regenerate for a new row.', 'Quick facts: 6 facts. A new row has no repeats and the score starts again.', 'Warm-up · Quick facts');
     cap('<b>Quick facts:</b> Regenerate redraws the row; the small arrow picks the fluency step');

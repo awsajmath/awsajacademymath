@@ -57,7 +57,7 @@ paper('regen-new.json', L, 'Grade 2 · Counting and Place Value', 'review', 'Pra
       [item(1, 427, prompt='Omar makes 427 with blocks. Find 10 more than 427.',
             read_aloud='Say: "Omar makes 427 with blocks. Find 10 more than 427." Point to the blocks.')])
 paper('regen-example.json', L, 'Grade 2 · Counting and Place Value', 'review', 'Example', '#6A4C93', [item(1, 243)])
-paper('regen-assess.json', 'Counting and place value: Unit assessment', 'Grade 2 · Post-assessment', 'assessment', 'Question', '#1E8C80', [item(3, 352)])
+paper('regen-assess.json', 'Place value: Unit assessment', 'Grade 2 · Post-assessment', 'assessment', 'Question', '#1E8C80', [item(3, 352)])
 if __name__ == '__main__':
     open(os.path.join(OUT, 'blocks-243-glow.svg'), 'w').write(blocks(253, glow_rod=True))
     for n in (143, 361, 528, 607, 395, 794): open(os.path.join(OUT, f'blocks-{n}.svg'), 'w').write(blocks(n))

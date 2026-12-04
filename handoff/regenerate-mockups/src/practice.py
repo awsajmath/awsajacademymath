@@ -5,7 +5,7 @@ from gen import blocks
 OUT = sys.argv[1]
 CSS = open(os.path.join(os.path.dirname(__file__), 'paper.css')).read()
 # (start number, show blocks?, stars)
-P = [(43, True, 1), (126, True, 1), (261, True, 2), (507, False, 2), (94, False, 3), (693, False, 3)]
+P = [(43, True, 1), (126, True, 1), (261, True, 2), (507, True, 2), (94, False, 3), (693, False, 3)]
 for n, pic, st in P: assert len(str(n + 10)) in (2, 3)
 def jb(ans, nd, key, mm=15):
     d = str(ans) if key else ' ' * nd
