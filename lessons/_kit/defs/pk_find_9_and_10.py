@@ -108,10 +108,10 @@ L["guide"] = {
 <h4>Resources</h4><p>Ten frames and counters, a bead string, dominoes, picture cards of 9, 10 and not 9, two hoops, Ten Little Fingers and Ten Little Toes, a camera for the number hunt.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>9 on a ten frame: touch and count, one box empty.</li><li>A full ten frame: match it to 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says the next number after the last object:</b> “Stop when you touch the last one.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Sort 9 and not 9, sort 10 and not 10, a duck number hunt, then 9 beads on a bead string.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the top row of a ten frame is counted (1 to 5); children count on 6 to 10 and circle 10. Then sort 9 and not 9, sort 10 and not 10, a duck number hunt, then 9 beads on a bead string.</p>
 <h4>Watch for</h4><ul><li><b>Loses track in a mixed-up group:</b> “Put a counter on each one as you count.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
-<h4>Skip if overloaded</h4><p>Protect: count to 9 and 10 and say how many. Leave sorting cards (★★) and coloring 9 (★★★) until counting to 10 is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle the number). Leave the cookies, the ten frame that shows 9, sorting cards and coloring 9 (Extra Practice) until counting to 10 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child counts 9 strawberries: “There are 9 altogether.”</li><li>Child points to the picture that shows 10 (the full ten frame).</li></ul>
 <h4>Show call</h4><p>Show 9 counters on a ten frame. “Is it 10? How do you know?” (One box is empty.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -353,3 +353,77 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many strawberries on your fingers.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 strawberries (“nine”); the full ten frame shows 10', tool={'k': 'countmat', 'n': 9, 'kind': 'strawberry', 'layout': 'scatter'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs import _pk_a as _A  # noqa: E402
+
+
+def _tf_counted(n, k, s=62):
+    """a ten frame of n counters; the first k already counted (their numbers written on them, white on the counter)."""
+    t = tenframe(n, s=s)
+    nums = "".join(f'<text x="{4+(i%5)*s+s/2}" y="{4+(i//5)*s+s/2+s*0.15}" {_A._F} font-size="{s*0.42:.0f}" font-weight="700" fill="white" text-anchor="middle">{i+1}</text>'
+                   for i in range(k))
+    return t[:t.rfind("</svg>")] + nums + "</svg>"
+
+
+_CC = lambda pic: stack(pic, numcards([8, 9, 10], w=64, h=72, fs=50, gap=26, write=False), gap=22)
+_one = lambda sec, prob: finish({sec: [prob]})[sec][0]      # the lesson's own picture clean-up (finish) for a new problem
+# decision 7: a partly worked We Do 1 (the I Do 1 type, count the counters): the top row is counted 1 to 5, children count on 6 to 10 and circle 10
+add_problem(L, "wedo", _one("wedo", dict(prompt="Count the counters. Circle the number.", svg=_CC(_tf_counted(10, 5, s=86)),
+                                         a="10. “There are 10 altogether.”", notes="Partly worked: the top row is counted (1 to 5). Children count on: 6 to 10, and circle 10.")),
+            dict(intro="In this problem we finish the last step.", point="The top row is counted: 1 to 5. Count on the bottom row: 6, 7, 8, 9, 10. The frame is full: 10.",
+                 steps=["Read the numbers with me: 1 to 5.", "Touch the bottom row: 6, 7, 8, 9, 10.", "Children circle 10."],
+                 say="“The top row is counted: 5. Touch the next counter. What comes next? How many altogether?”", student="“There are 10 altogether.”",
+                 ell="Frame: “There are ___ altogether.”", tier2="Fill a real ten frame: 5 on top, then 5 below.",
+                 watch="Starting again at 1 on the bottom row. Response: “The top row is 5. Count on: 6, 7, 8, 9, 10.”",
+                 stuck="Reteach the prerequisite: count on from 5. Show 5 fingers, then lift the other hand's fingers: 6, 7, 8, 9, 10.", tools=[TF(10)]),
+            _S(["Fill a real ten frame with 10 counters.", "Count the top row with the class: 1 to 5.", "Children count on: 6 to 10. Find the card 10."],
+               ["Point to the numbers 1 to 5 on the top row.", "Point to the bottom row: 6 to 10. Circle 10."], "“5 and 5 more: 10. A full ten frame is 10.”",
+               [TF(10), _NC(8, 10)]),
+            best=[TF(10), RK(10), NC(8, 10)], tools=(bt.CT(10, rows=5), TF(10)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many counters.', choices=[8, 9, 10], answer=10,
+                          correct_when='Points to or taps 10: 10', tool={'k': 'tenframe', 'count': 10}),
+            at=0)
+
+
+def _count(prompt, pic, n, kind, intro, pl, at):
+    """a You Do ★ "Count the ___. Circle the number." (8, 9 or 10) with its note, support card, best tools and No writing way."""
+    tf = kind == "counter"
+    add_problem(L, "youdo", _one("youdo", dict(stars=1, prompt=prompt, svg=_CC(pic), a=str(n))),
+                dict(intro=intro, steps=["Count the top row: 5.", f"Count on: 6 to {n}.", f"Circle {n}."],
+                     point=f"★ Count {n} {pl}, one touch each, and find the number {n}." + (" 1 box is empty: 9." if tf and n == 9 else ""),
+                     ell=f"Frame: “There are {n} {pl}.”", tier2=f"Put a counter on each {kind}." if not tf else "Build it on a real ten frame.",
+                     tell="“The top row is 5. Count on.”", watch=f"Circling {19 - n}. Response: “Touch each one once. 5, then count on.”",
+                     stuck="Reteach the prerequisite: count on from 5. Show 5 fingers, then lift the other hand's fingers: 6, 7, 8, 9, 10.",
+                     tools=[TF(n), CT(n)]),
+                _S([f"Put a counter on each {kind}." if not tf else f"Build {n} on a real ten frame.", "Count the top row: 5. Count on."],
+                   ["Point to the top row: 5.", f"Count on: 6 to {n}. Circle {n}."], f"“5 and {n - 5} more: {n}.”", [TF(n), _NC(8, 10)]),
+                best=[TF(n), RK(n), NC(8, 10)] if tf else [CM(n, kind, "line"), TF(n), NC(8, 10)], tools=(bt.CT(n, rows=5), TF(n)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {pl}.', choices=[8, 9, 10], answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool={'k': 'tenframe', 'count': n} if tf else {'k': 'countmat', 'n': n, 'kind': kind, 'layout': 'line'}),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (count, then circle the number): new ten frame (9), apples (10) and ducks (9); the cookies (10) follow
+_count("Count the counters. Circle the number.", tenframe(9, s=56), 9, "counter", "In this problem we count the counters on the ten frame.", "counters", 0)
+_count("Count the apples. Circle the number.", tens_of("apple", 10, s=44, gap=10), 10, "apple", "In this problem we count the apples.", "apples", 1)
+_count("Count the ducks. Circle the number.", tens_of("duck", 9, s=44, gap=10), 9, "duck", "In this problem we count the ducks.", "ducks", 2)
+move(L, "youdo", 4, 3)               # the cookies (count, circle 10; tall on the sheet) go fourth: ★, Extra Practice
+set_stars(L["youdo"][4], 2)          # "Circle the ten frame that shows 9" (compare 3 ten frames) follows as ★★
+_O = "Reteach the prerequisite: one touch, one number. Move 10 counters into a ten frame, one at a time."
+_E = "Reteach the prerequisite: a full ten frame is 10; 1 empty box is 9. Fill a real ten frame, then take 1 away."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count to 8 with one touch each. Move 8 counters into a ten frame."),
+               (None, "Reteach the prerequisite: the full top row is 5. Fill it together: 1 to 5, then count on: 6, 7.")],
+    "ido": [(None, _E), (None, _E)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count a set, then say is it 9. Count 9 counters, then 8: “Is it 9?”"),
+             (None, "Reteach the prerequisite: 10 fingers is 10. Count your fingers, then a full ten frame."), (None, _O),
+             (None, "Reteach the prerequisite: 5 and some more. Count 5 red beads, then count on.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _O), (None, _E),
+              (None, "Reteach the prerequisite: 10 can look different. Count 10 fingers, then 10 counters."),
+              (None, "Reteach the prerequisite: count out and stop. Color 5 circles, then 7.")],
+    "exit": [("“Count the strawberries. Then point to the picture that shows 10.”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count, then circle the number" problems

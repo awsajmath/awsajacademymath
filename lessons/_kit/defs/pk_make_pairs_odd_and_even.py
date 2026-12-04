@@ -112,10 +112,10 @@ L["guide"] = {
 <h4>Resources</h4><p>Chalk or tape for a big floor ten frame, socks and shoes, cubes, a ten frame for each pair of children.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>6 children make 3 pairs: even.</li><li>1 more child: 7, one left over: odd.</li></ol>
 <h4>Watch for</h4><ul><li><b>Misses the one left over:</b> “Count the pairs. Who is left?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>8 children (even), 5 socks (odd), 6 shoes (even).</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: 2 pairs of socks are looped; children loop the last pair, find the sock left over and circle odd. Then 8 children (even), 5 socks (odd), 6 shoes (even).</p>
 <h4>Watch for</h4><ul><li><b>Groups of 3:</b> “Groups of 2 only. Move one.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes and a ten frame on each table.</p>
-<h4>Skip if overloaded</h4><p>Protect: make pairs and find the one left over. Leave the odd or even words (★★, ★★★) until pairing is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (draw a loop around each pair). Leave the sock with no partner and the odd or even words (Extra Practice) until pairing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, with real cubes)</h4><ul><li>Pair 6 cubes: “6 is even. Everyone has a partner.”</li><li>Add 1 more: 7. Pair again: “7 is odd. One is left over.”</li></ul>
 <h4>Show call</h4><p>Hold up 2 socks: a pair. Then 3 socks: “Is it a pair? What is left over?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -350,3 +350,78 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)', tool={'k': 'counters', 'n': 6, 'color': 'red', 'rows': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs._pk_b4 import PUR  # noqa: E402
+
+
+def _pairs_part(n, k, s=80, gap=26, pgap=60, cols=None):
+    """like the lesson's pairs_row: n socks set out in pairs, but only the first k pairs already have their loop."""
+    cols = cols or [RED, BLU, GRN, ORG, PUR]
+    body, x = "", 4
+    for p in range((n + 1) // 2):
+        m = 2 if 2 * p + 1 < n else 1
+        x0 = x
+        for j in range(m):
+            body += sock(x + s / 2, 14 + s / 2, s / 2, cols[p % len(cols)])
+            x += s + (8 if j == 0 else 0)
+        if p < k and m == 2:
+            body += f'<rect x="{x0-8}" y="2" width="{x-x0-8+16}" height="{s+24}" rx="20" fill="none" stroke="{BLU}" stroke-width="3"/>'
+        x += pgap - 8
+    return svg._svg(x - pgap + 12, s + 30, body)
+
+
+_SOX = lambda pairs: {"k": "objects", "items": [{"kind": "sock", "n": 2, "color": c} for c in pairs]}
+# decision 7: a partly worked We Do 1 (the I Do type, make pairs: odd or even?): 2 pairs are looped; children loop the last pair, find the one left over, circle odd
+add_problem(L, "wedo", dict(prompt="7 socks. Make pairs. Odd or even?", svg=stack(_pairs_part(7, 2, s=74), _oe(), gap=24),
+                            a="3 pairs and 1 left over: 7 is odd",
+                            notes="Partly worked: 2 pairs are looped. Children loop the last pair (green), see 1 sock left over and circle odd."),
+            dict(intro="In this problem we finish the last step.", point="2 pairs are looped. Loop the green pair: 3 pairs. The orange sock has no partner. One is left over: 7 is odd.",
+                 steps=["Point to the 2 loops: 2 pairs.", "A child loops the green pair: 3 pairs.", "Point to the orange sock: no partner. Children circle odd."],
+                 say="“2 pairs are done. Make the next pair. Does every sock have a partner?”", student="“7 is odd. One is left over.”",
+                 ell="Frame: “___ is odd. One is left over.”", tier2="Lay out 7 real socks. Join them 2 at a time.",
+                 watch="Circling even (counts the pairs, not the one left over). Response: “Is one sock alone? Then it is odd.”",
+                 stuck="Reteach the prerequisite: a pair is 2 that go together. Match 2 red socks, then 2 blue socks.", tools=[_P(7), _TF(7)]),
+            _S(["Put out 7 real socks. Make 2 pairs with the class.", "Children make the third pair.", "1 sock is left over: odd."],
+               ["Point to the 2 loops.", "Loop the green pair. Point to the orange sock. Circle odd."], "“3 pairs and 1 left over. 7 is odd.”", [_P(7), _TF(7)]),
+            best=[P(7), M(7, "sock"), bt.TF(7)], tools=(M(7, "sock"), P(7)),
+            nopencil=dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='odd',
+                          correct_when='Shows odd: 3 pairs and 1 left over: 7 is odd', tool={'k': 'counters', 'n': 7, 'color': 'red', 'rows': 2}),
+            at=0)
+
+
+def _loops(rows, cnames, at):
+    """a You Do ★ "Draw a loop around each pair." (socks, loops left to draw) with its note, support card, best tools and No writing way."""
+    n = sum(len(r) for r in rows)
+    add_problem(L, "youdo", dict(stars=1, prompt="Draw a loop around each pair.", svg=sock_rows(rows, s=70, loops=False),
+                                 a=f"{n} loops, each around 2 socks of one color"),
+                dict(intro="In this problem we loop the pairs.", steps=["Find 2 socks that match.", "Draw a loop around them.", "Do the next pair."],
+                     point="★ A pair is 2 that go together: 2 socks of one color.", ell="Frame: “These 2 socks are a pair.”", tier2="Match real socks first.",
+                     tell="“A pair is 2. Put 2 in each loop.”", watch="Looping 3 socks. Response: “A pair is 2. Which 2 match?”",
+                     stuck="Reteach the prerequisite: a pair is 2 that go together. Match 2 red socks, then 2 blue socks.", tools=[_SOX(cnames)]),
+                _S([f"Put out {2 * n} real socks: " + ", ".join(f"2 {c}" for c in cnames) + ".", "Put each sock with the one that matches."],
+                   ["Find 2 socks of one color.", "Draw a loop around them. Do the next color."], "“2 socks of one color make a pair.”", [_SOX(cnames)]),
+                best=[P(2 * n), M(2 * n, "sock")], tools=(M(2 * n, "sock"), P(2 * n)),
+                nopencil=dict(mode='point', prompt='Point to each pair.', correct_when=f'Points to or traces {n} loops, each around 2 socks of one color',
+                              tool={'k': 'counters', 'n': 2 * n, 'color': 'red', 'rows': 2}),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (draw a loop around each pair): 3 new ones in one row each (2, 3 and 4 pairs);
+# the lesson's own 3 pairs in 2 rows (★, taller on the sheet) follows on Extra Practice
+_loops([[[BLU, BLU], [RED, RED]]], ["blue", "red"], 0)
+_loops([[[ORG, ORG], [GRN, GRN], [BLU, BLU]]], ["orange", "green", "blue"], 1)
+_loops([[[GRN, GRN], [ORG, ORG], [RED, RED], [BLU, BLU]]], ["green", "orange", "red", "blue"], 2)
+set_stars(L["youdo"][4], 2)          # "Circle the sock with no partner" (the one left over) follows as ★★
+_PR = "Reteach the prerequisite: a pair is 2 that go together. Match 2 red socks, then 2 blue socks."
+_L1 = "Reteach the prerequisite: make pairs and look for one left over. 4 children hold hands in pairs, then 5."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: same and not the same. Hold up 2 red cubes and a blue cube: “Which 2 are the same?”")],
+    "ido": [(None, _L1), (None, _L1)],
+    "wedo": [(None, None), (None, _L1), (None, _PR), (None, _PR)],
+    "youdo": [(None, None), (None, None), (None, None), (None, _PR), (None, _L1), (None, _L1), (None, _L1)],
+    "exit": [("“Make pairs. Is one left over? Odd or even?” Then: “Add 1 more.”", _L1)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Draw a loop around each pair" problems

@@ -88,10 +88,10 @@ L["guide"] = {
 <h4>Resources</h4><p>A feely bag of objects that show 0 to 5, a bag of numerals 0 to 5, five frames and counters, shells or pebbles, Five Little Monkeys rhyme, I Spy Numbers (book).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Show 4: fingers, five frame, numeral.</li><li>Show 0: empty frame, closed hand, 0.</li><li>Say the stem each time.</li></ol>
 <h4>Watch for</h4><ul><li><b>Only one way:</b> “Show me 4 another way.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>The feely bag, the numeral bag with tasks, Five Little Monkeys on the five frame.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: 3 is shown on fingers and on the five frame; children find the numeral and circle 3. Then the feely bag, the numeral bag with tasks, Five Little Monkeys on the five frame.</p>
 <h4>Watch for</h4><ul><li><b>Counts the wrong thing (2 toys, not 4 legs):</b> “What are we counting?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Five frames and counters on the tables. Check every child's first ★ within 2 minutes.</p>
-<h4>Skip if overloaded</h4><p>Protect: show 3 on the five frame, match. Leave the drawing (★★★) for later.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (how many? circle the number). Leave drawing on the five frame, the matching, the 0 pictures and drawing 4 things (Extra Practice) for later.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, fingers, frame or card)</h4><ul><li>3 objects: “How many? Find the numeral.” 3.</li><li>An empty five frame: “What number is this?” 0.</li></ul>
 <h4>Show call</h4><p>“Show me 5 three ways.” Fingers, a full five frame, the 5 card.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
@@ -328,3 +328,59 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 (circle the 3)', tool={'k': 'countmat', 'n': 3, 'kind': 'apple', 'layout': 'line'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type, show a number in 3 ways): 3 is shown on fingers and on the five frame; children find the numeral 3
+add_problem(L, "wedo", dict(prompt="Show 3 in 3 ways. Circle the number.",
+                            svg=stack(side(hand(3, 140), fiveframe(3, s=66), gap=50), numcards([2, 3, 4], w=80, h=96, fs=66, gap=30, write=False), gap=30),
+                            a="3. “There are 3. I counted 3.”",
+                            notes="Partly worked: 3 is shown 2 ways, on fingers and on the five frame. Children count, find the numeral and circle 3."),
+            dict(intro="In this problem we finish the last step.", point="3 fingers and 3 counters are 2 ways to show 3. The numeral 3 is the third way.",
+                 steps=["Count the fingers with me: 1, 2, 3.", "Count the counters: 1, 2, 3.", "Children circle the numeral 3."],
+                 say="“Fingers show 3. The five frame shows 3. Which number shows 3? How do you know?”", student="“There are 3. I counted 3.”",
+                 ell="Frame: “There are ___. I counted ___.”", tier2="Hold up 3 fingers and put 3 real counters on a five frame first.",
+                 watch="Circling 4 (counts the empty boxes or the thumb). Response: “Count only the counters. 1, 2, 3.”",
+                 stuck="Reteach the prerequisite: match a numeral to an amount. Put numeral cards 1 to 5 by dot plates.",
+                 tools=[TF5(3), FG(3)]),
+            _S(["Hold up 3 fingers. Put 3 counters on a five frame.", "Count each: 3.", "Children find the numeral card 3."],
+               ["Point to the fingers and the counters: 3 and 3.", "Circle the 3 card."], "“3 fingers, 3 counters, the numeral 3. They all show 3.”", [TF5(3), FG(3)]),
+            best=[F5(3), FG(3), NC(0, 5)], tools=(FG(3), F5(3)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows 3.', choices=[2, 3, 4], answer=3,
+                          correct_when='Points to or taps 3: 3', tool={'k': 'tenframe', 'count': 3, 'five': True}),
+            at=0)
+
+
+def _howmany(pic, n, nums, what, tool, at):
+    """a You Do ★ "How many? Circle the number." (a five frame, fingers or dots, then numeral cards) with its note, support card, best tools and No writing way."""
+    add_problem(L, "youdo", dict(stars=1, prompt="How many? Circle the number.", svg=stack(pic, numcards(nums, w=70, h=84, fs=56, gap=24, write=False), gap=24), a=str(n)),
+                dict(intro=f"In this problem we count the {what} and find the number.", steps=[f"Touch and count the {what}.", f"Say the last number: {n}.", f"Circle {n}."],
+                     point=f"★ {n} {what} and the numeral {n} show the same number.", ell=f"Frame: “There are {n}. I counted {n}.”", tier2="Copy it with real counters or your fingers first.",
+                     tell="“Count, then find the number.”", watch=f"Circling a number next to {n}. Response: “Touch each one once. What did you say last?”",
+                     stuck="Reteach the prerequisite: match a numeral to an amount. Put numeral cards 1 to 5 by dot plates.", tools=[tool, NC5]),
+                _S([f"Show {n} with real counters or fingers.", "Count them.", f"Find the numeral card {n}."], [f"Point to each of the {what} and count.", "Circle the number you said last."],
+                   f"“There are {n}. The numeral {n} shows it too.”", [tool, NC5]),
+                best=[tool, NC(0, 5), bt.CT(n)], tools=(bt.CT(n), tool),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=nums, answer=n, correct_when=f'Points to or taps {n}: {n}', tool=tool),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (how many? circle the number: read a five frame, fingers or dots as a numeral, the We Do 1 last step).
+# "Draw 3 counters on the five frame" (a big write-in frame: only 1 such problem fits on the sheet) follows as ★★.
+_howmany(fiveframe(4, s=56), 4, [3, 4, 5], "counters", F5(4), 0)
+_howmany(hand(2, 110), 2, [1, 2, 3], "fingers", FG(2), 1)
+_howmany(dotcard(5, 110), 5, [4, 5, 0], "dots", {"k": "dotcards", "n": 5, "layout": "dice"}, 2)
+set_stars(L["youdo"][3], 2)          # "Draw 3 counters on the five frame." follows as ★★
+set_stars(L["youdo"][4], 2)          # "Match the same number." follows as ★★
+_NA = "Reteach the prerequisite: match a numeral to an amount. Put numeral cards 1 to 5 by dot plates."
+_OT = "Reteach the prerequisite: one touch, one number. Put counters on a five frame one at a time and count."
+fill_teacher(L, {
+    "prereq": [(None, _OT), (None, None)],
+    "ido": [(None, _NA), (None, "Reteach the prerequisite: zero means none. Take every counter off a five frame: “None. Zero.”")],
+    "wedo": [(None, None), (None, _OT), (None, _OT), (None, "Reteach the prerequisite: a full five frame is 5. Fill it, then take 1 off at a time.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _OT), (None, _NA),
+              (None, "Reteach the prerequisite: zero means none. Take every counter off a five frame: “None. Zero.”"), (None, _OT)],
+    "exit": [("“Count the apples. Circle the number.”", _NA)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Draw counters on the five frame" problems

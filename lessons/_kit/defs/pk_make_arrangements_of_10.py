@@ -118,10 +118,10 @@ L["guide"] = {
 <h4>Resources</h4><p>10 pom-poms or counters per pair, two trays, ten frames, loose parts (shells, buttons, conkers), the book Ten Black Dots.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>5 here and 5 here: 10 altogether.</li><li>Move the same 10 into a circle and recount: still 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks moving changes how many:</b> “Watch, I only moved them. Count again.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>7 and 3, 6 and 4, 9 and 1 in two trays; Ten Black Dots and the barrier game.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the first tray is counted (8); children count the second tray (2), count all of them and circle 10. Then 7 and 3, 6 and 4, 9 and 1 in two trays; Ten Black Dots and the barrier game.</p>
 <h4>Watch for</h4><ul><li><b>Counts one tray only:</b> “And these? Count them all: altogether.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Loose parts and a ten frame on the tables. Check every child's first ★ within 2 minutes.</p>
-<h4>Skip if overloaded</h4><p>Protect: count 10, see it stays 10 when moved, say the stem. Leave the ★★★ drawing until one arrangement is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count 2 trays, circle how many), say the stem. Leave the circle of pom-poms, the groups of 10 and the drawing (Extra Practice) until one arrangement is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>6 and 4 in two trays: “6 here and 4 here. 10 altogether.”</li><li>Move them into a circle: “How many now?” Still 10: “I just moved them.”</li></ul>
 <h4>Show call</h4><p>Make one arrangement of 10, then move some pieces in front of the class. “Is it still 10? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -389,3 +389,62 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='___ and ___. ___ altogether.', correct_when='Says it (or points while the adult says it): “6 here and 4 here. 10 altogether.” Still 10 when moved.', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_NC = lambda: numcards([8, 9, 10])
+# decision 7: a partly worked We Do 1 (the I Do 1 type, ___ here and ___ here, ___ altogether): the first tray is counted (8); children count the 2 and all 10
+add_problem(L, "wedo", dict(prompt="Count each part. Count all of them. Circle how many.",
+                            svg=stack(side(caption(pombox(["GBG", "BYB", "GY"], s=58), "8", fs=44), caption(pombox(["Y", "B"], s=58), "?", fs=44), gap=40), _NC(), gap=24),
+                            a="10. “8 here and 2 here. 10 altogether.”",
+                            notes="Partly worked: the first tray is counted (8). Children count the second tray: 2. Then they count all of them: 10, and circle 10."),
+            dict(intro="In this problem we finish the last step.", point="The first tray is counted: 8. The second tray has 2. Count all of them: 10. 8 and 2 is another way to make 10.",
+                 steps=["Read the first tray with me: 8.", "Count the second tray: 1, 2.", "Count all of them: 1 to 10. Children circle 10."],
+                 say="“8 here. How many here? How many altogether?”", student="“I can see 8 here and 2 here. There are 10 altogether.”",
+                 ell="Frame: “I can see ___ here and ___ here. There are ___ altogether.”", tier2="Put 8 and 2 real pom-poms in 2 trays. Move them into a ten frame.",
+                 watch="Saying 2 as the answer (counts only one tray). Response: “Count them all. Sweep both trays.”",
+                 stuck="Reteach the prerequisite: count 10 the same way twice. Count 10 cubes into a ten frame, then count again.",
+                 tools=[_TF(8), _PW(8, 2)]),
+            _S(["Put 8 pom-poms in one tray and 2 in the other.", "Count the first tray with the class: 8.", "Children count the 2, then all of them: 10."],
+               ["Point to the 8 under the first tray.", "Count the second tray: 2. Count all: 10. Circle 10."], "“8 here and 2 here. 10 altogether.”",
+               [_TF(8), _PW(8, 2)]),
+            best=P2(8, 2), tools=S2(8, 2),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many altogether.', choices=[8, 9, 10], answer=10,
+                          correct_when='Points to or taps 10: “8 here and 2 here. 10 altogether.”', tool={'k': 'tenframe', 'count': 8, 'count2': 2}),
+            at=0)
+
+
+def _trays(a, rows_a, b, rows_b, at):
+    """a You Do ★ "Count each tray. Circle how many." (a and b make 10), with its note, support card, best tools and No writing way."""
+    add_problem(L, "youdo", dict(stars=1, prompt="Count each tray. Circle how many.", svg=stack(_two(rows_a, rows_b, s=52), _NC(), gap=26), a="10"),
+                dict(intro=f"In this problem we count {a} and {b}.", steps=[f"Count the first tray: {a}.", f"Count the second tray: {b}.", "Count all of them: 10.", "Circle 10."],
+                     point=f"★ {a} here and {b} here: 10 altogether. Count them all.", ell="Frame: “I can see ___ here and ___ here. There are ___ altogether.”",
+                     tier2="Put a counter on each pom-pom, then move the counters into a ten frame.", tell="“Count them all, not just one tray.”",
+                     watch="Circling 8 or 9 (missed or skipped a pom-pom). Response: “Count both trays. Touch each one once.”",
+                     stuck="Reteach the prerequisite: count 10 the same way twice. Count 10 cubes into a ten frame, then count again.", tools=[_TF(a), _PW(a, b)]),
+                _S([f"Put {a} pom-poms in one tray and {b} in the other.", "Count each tray, then count all of them."], ["Count each tray.", "Count all of them. Circle the number."],
+                   f"“{a} here and {b} here. 10 altogether.”", [_TF(a), _PW(a, b)]),
+                best=P2(a, b), tools=S2(a, b),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many altogether.', choices=[8, 9, 10], answer=10,
+                              correct_when=f'Points to or taps 10: {a} and {b}, 10 altogether', tool={'k': 'tenframe', 'count': a, 'count2': b}),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (count 2 trays, circle how many): 5 and 5, then new 7 and 3 and 6 and 4
+_trays(7, ["GBY", "BYG", "G"], 3, ["B", "YG"], 1)
+_trays(6, ["YG", "BY", "GB"], 4, ["GB", "YG"], 2)
+set_stars(L["youdo"][3], 2)          # "Count the pom-poms in the circle" (still 10 when moved) follows as ★★
+_C10 = "Reteach the prerequisite: count 10 the same way twice. Count 10 cubes into a ten frame, then count again."
+_M = "Reteach the prerequisite: moving them does not change how many. Count 5 cubes, spread them out, count again: still 5."
+fill_teacher(L, {
+    "prereq": [(None, _C10), (None, None)],
+    "ido": [(None, _C10), (None, _M)],
+    "wedo": [(None, None), (None, _C10), (None, _C10), (None, _C10),
+             (None, "Reteach the prerequisite: count 10 in a pattern. Count 10 dots in 2 rows of 5, then in a line.")],
+    "youdo": [(None, _C10), (None, None), (None, None), (None, _M),
+              (None, "Reteach the prerequisite: 10 or not 10? Count 8 counters, then 10. “Is it 10?”"),
+              (None, "Reteach the prerequisite: count out and stop. Put down 10 counters, one at a time; stop at 10.")],
+    "exit": [("“What do you see? How many altogether? Now count again.”", _M)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count each tray. Circle how many." problems
