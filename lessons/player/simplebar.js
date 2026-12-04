@@ -1,5 +1,6 @@
 /* Simple toolbar (Tim, 4 Dec, Simplify item 3; mockup handoff/simplify/03-toolbar.png).
-   7 big labeled buttons: Back, Next, Pen, Eraser, Show answer, Tools, More. More opens one grouped menu (Writing, Lesson,
+   7 big labeled buttons: Back, Next, Pen, Eraser, Show answer, Tools, More, plus (Tim, 5 Dec) Full screen (a new tab)
+   and the Slides | PDF switch, always on the bar. More opens one grouped menu (Writing, Lesson,
    Other) with every other button of the old bar. A teacher can pin any More item onto the bar (the pin on its right);
    pins are remembered on this device (localStorage awsajPlayer:barPins); "Reset toolbar" puts back the 7.
    It works over both layouts (classic #bar and A+ #apbar): the old bar stays in the page, hidden, and each new button
@@ -54,12 +55,27 @@
   /* ---------------------------------------------------------------- the buttons */
   const inkSel = k => pick(`#apTeach [data-ink="${k}"]`, `#bar [data-tool="${k}"]`);
   const toggleInk = k => () => { const el = inkSel(k)(); if (isOn(el)) press(inkSel('point')()); else press(el); };
+  // Full screen (Tim, 5 Dec): the lesson opens full screen in a NEW tab (the tab asks for one tap: browsers only go
+  // full screen on a tap); always on the bar. The F key still makes this tab full screen.
+  function fullTab() {
+    const u = new URL(location.href); u.searchParams.set('fs', '1');
+    try { const c = P().nav; if (c && c.mode() === 'slides') u.hash = 'slide=' + (c.cur() + 1); } catch (e) { }
+    window.open(u.href, '_blank');
+  }
+  // Slides | PDF (Tim, 5 Dec): a two-way switch, always on the bar. PDF is the student sheet's pages inside the player
+  // (the Sheet view: the same pens and toolbar), never a new tab.
+  const viewBtn = v => v === 'pdf' ? pick('#apViews [data-v="sheet"]', '#modeSheet')() : pick('#apViews [data-v="slides"]', '#modeSlides')();
+  function setView(v) { if ((v === 'pdf') !== (mode() === 'sheet')) press(viewBtn(v)); }
   const CORE = [
+    { id: 'fs', label: 'Full screen', ic: 'maximize', run: fullTab, avail: () => true, title: 'Open the lesson full screen in a new tab' },
+    { id: 'view', special: 'seg' },
     { id: 'back', label: 'Back', ic: 'chevron-left', el: pick('#apPrev', '#prev'), title: 'Back (←)' },
     { id: 'count' },
     { id: 'next', label: 'Next', ic: 'chevron-right', el: pick('#apNext', '#next'), title: 'Next (→)', cls: 'go' },
     { id: 'pen', label: 'Pen', ic: 'pen-line', el: inkSel('pen'), run: toggleInk('pen'), title: 'Pen (P). Tap again for the pointer' },
     { id: 'eraser', label: 'Eraser', ic: 'eraser', el: inkSel('eraser'), run: toggleInk('eraser'), title: 'Eraser (E). Tap again for the pointer' },
+    // Magic color on the bar by default (Tim, 5 Dec, option A); taps open pictures and problems big until it is picked
+    { id: 'mgcolor', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture to color it (M). Tap again to stop' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer on this slide (A)', cls: 'ans',
       word: el => /hide/i.test((el && el.textContent) || '') ? 'Hide answer' : 'Show answer', icw: el => /hide/i.test((el && el.textContent) || '') ? 'eye-off' : 'eye' },
     { id: 'tools', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), title: 'Math tools for this problem and the tool library' }
@@ -71,12 +87,8 @@
     { id: 'colors', g: 'Writing', label: 'Color and size', ic: 'palette', special: 'colors', title: 'Pen color and pencil size ([ and ])' },
     { id: 'undo', g: 'Writing', label: 'Undo', ic: 'undo-2', el: pick('#apUndo', '#undo'), title: 'Undo (Ctrl+Z)' },
     { id: 'clear', g: 'Writing', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), title: 'Clear the ink on this slide or page' },
-    { id: 'mgcolor', g: 'Writing', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture to color it (M)' },
     { id: 'mganswer', g: 'Writing', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to show its answer' },
     // Lesson
-    { id: 'sheet', g: 'Lesson', label: 'Student sheet', ic: 'file-text', el: pick('#apViews [data-v="sheet"]', '#modeSheet'),
-      run: () => { const sh = mode() === 'sheet'; press(sh ? pick('#apViews [data-v="slides"]', '#modeSlides')() : pick('#apViews [data-v="sheet"]', '#modeSheet')()); },
-      active: () => mode() === 'sheet', word: () => mode() === 'sheet' ? 'Back to slides' : 'Student sheet', icw: () => mode() === 'sheet' ? 'presentation' : 'file-text', title: 'Slides or the student sheet (S)' },
     { id: 'pkup', g: 'Lesson', label: 'Last problem', ic: 'chevron-up', el: () => $('#pkUp'), title: 'Pick the last problem (↑)' },
     { id: 'pkdn', g: 'Lesson', label: 'Next problem', ic: 'chevron-down', el: () => $('#pkDn'), title: 'Pick the next problem (↓)' },
     { id: 'big', g: 'Lesson', label: 'Show problem big', ic: 'maximize-2', el: () => $('#pkBig'), title: 'Show the picked You Do problem big (Enter)' },
@@ -88,9 +100,7 @@
     { id: 'lesson', g: 'Lesson', label: 'Lesson menu', ic: 'menu', el: () => AP() ? $('#apLesson') : null, title: 'Lesson menu: this slide, the side deck, tools, print' },
     { id: 'tidy', g: 'Lesson', label: 'Tidy tools', ic: 'shrink', el: () => AP() ? $('#apbar [data-tidy]') : null, title: 'Bring every tool back into its tab' },
     // Other
-    { id: 'fs', g: 'Other', label: 'Full screen', ic: 'maximize', el: pick('#apHdrFs', '#fs'), title: 'Full screen (F)' },
     { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, the guide, the checklist' },
-    { id: 'pdf', g: 'Other', label: 'Open the PDF', ic: 'file-down', el: () => $('#pdfLink'), title: 'Open the blank student sheet PDF in a new tab' },
     { id: 'settings', g: 'Other', label: 'Settings', ic: 'settings', el: pick('#apSetB', '#dockCfg'), title: 'Settings' },
     { id: 'fb', g: 'Other', label: 'Feedback', ic: 'message-square', el: pick('#apFbB', '#fbBtn'), title: 'Feedback on this slide or page (K)' }
   ];
@@ -124,7 +134,14 @@
       bar.addEventListener('click', onBar); menu.addEventListener('click', onMenu);
     }
     let h = '<div class="sb-in">';
-    CORE.forEach(it => { h += it.id === 'count' ? '<span class="sb-count" id="sbCount"></span>' : btnHtml(it); if (it.id === 'next') h += '<span class="sb-gap"></span>'; });
+    const hasPdf = !!(window.LESSON || {}).sheet;
+    CORE.forEach(it => {
+      if (it.id === 'count') h += '<span class="sb-count" id="sbCount"></span>';
+      else if (it.id === 'view') h += `<span class="sb-seg" id="sbView" role="group" aria-label="Slides or PDF"><button type="button" data-v="slides" title="The slides">${icon('presentation')}<span class="sb-w">Slides</span></button>` +
+        `<button type="button" data-v="pdf" title="${hasPdf ? 'The student sheet (PDF) here in the player, with the same pens (S)' : 'This lesson has no student sheet yet'}"${hasPdf ? '' : ' disabled'}>${icon('file-text')}<span class="sb-w">PDF</span></button></span><span class="sb-gap"></span>`;
+      else h += btnHtml(it);
+      if (it.id === 'next') h += '<span class="sb-gap"></span>';
+    });
     // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
     root.classList.toggle('sb-pin-np', pins.includes('np'));
     pins.map(byId).filter(it => it && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
@@ -154,6 +171,7 @@
 
   /* ---------------------------------------------------------------- events */
   function onBar(e) {
+    const v = e.target.closest('#sbView [data-v]'); if (v) { if (!v.disabled) setView(v.dataset.v); later(); return; }
     const b = e.target.closest('[data-sb], #sbMoreBtn'); if (!b) return;
     if (b.id === 'sbMoreBtn') return openMenu(menu.hidden);
     const it = byId(b.dataset.sb); if (!it || b.disabled) return;
@@ -195,6 +213,7 @@
       if (ap) c.innerHTML = ap.innerHTML; else { const k = $('#count'); c.textContent = k ? k.textContent : ''; }
     }
     bar.querySelectorAll('[data-sb]').forEach(b => upd(b, byId(b.dataset.sb), true));
+    bar.querySelectorAll('#sbView [data-v]').forEach(b => { const on = (b.dataset.v === 'pdf') === (mode() === 'sheet'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
     if (menu && !menu.hidden) menu.querySelectorAll('[data-sb]').forEach(b => upd(b, byId(b.dataset.sb), false));
     // the old bar's height is the room the player leaves: sit exactly over it
     const old = AP() ? $('#apbar') : $('#bar');
@@ -217,10 +236,20 @@
     if (!bar) return;
     bar.classList.remove('tight', 'tighter');
     const inn = bar.querySelector('.sb-in'); if (!inn) return;
-    if (inn.scrollWidth > bar.clientWidth) bar.classList.add('tight');
-    if (inn.scrollWidth > bar.clientWidth) bar.classList.add('tighter');
+    const cs = getComputedStyle(bar), room = () => bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (inn.scrollWidth > room()) bar.classList.add('tight');
+    if (inn.scrollWidth > room()) bar.classList.add('tighter');
   }
   addEventListener('resize', () => { fitBar(); if (menu && !menu.hidden) placeMenu(); later(); });
+
+  // a tab opened by Full screen (?fs=1): one tap anywhere goes full screen (browsers need a tap for it)
+  function fsPrompt() {
+    if (!/[?&]fs=1\b/.test(location.search) || document.fullscreenElement) return;
+    const o = document.createElement('button'); o.type = 'button'; o.id = 'sbFsGo';
+    o.innerHTML = `${icon('maximize')}<b>Tap to go full screen</b><small>Esc leaves full screen. Close this tab to go back.</small>`;
+    const go = () => { o.remove(); const el = document.documentElement; try { (el.requestFullscreen || el.webkitRequestFullscreen).call(el); } catch (e) { } };
+    o.onclick = go; document.body.appendChild(o);
+  }
 
   /* ---------------------------------------------------------------- start once the player (and A+) is ready */
   let tries = 0;
@@ -228,7 +257,7 @@
     const p = window.AwsajPlayer, apWanted = root.classList.contains('aplus');
     const ready = p && p.nav && window.AwsajIcons && (!apWanted || (window.AwsajAplus && window.AwsajAplus.ready) || tries > 120);
     if (!ready && tries++ < 200) return setTimeout(wait, 50);
-    B.ready = true; build();
+    B.ready = true; build(); fsPrompt();
     const mo = new MutationObserver(later);
     ['#bar', '#apbar', '#aphdr', '#count', '#apPos'].forEach(s => { const el = $(s); if (el) mo.observe(el, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden', 'style', 'aria-pressed'] }); });
     new MutationObserver(later).observe(document.body, { attributes: true, attributeFilter: ['class'] });

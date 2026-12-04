@@ -31,19 +31,19 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
+   "ask": "What is 13 ÷ 4, with the remainder?",
    "look_for": {
     "right": "5: 3 remainder 1 · 6: True · 7: 5",
-    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
+    "mistake": "Writes 2 r 5: does not make all the groups of 4 it can."
    }
   },
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
+   "ask": "What is 13 ÷ 4, with the remainder?",
    "look_for": {
     "right": "5: 3 remainder 1 · 6: True · 7: 5",
-    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
+    "mistake": "Writes 2 r 5: does not make all the groups of 4 it can."
    }
   },
   {
@@ -70,12 +70,12 @@
    "ask": "What is 6,253 ÷ 4?",
    "look_for": {
     "right": "6,253 ÷ 4 = 1,563 r 1",
-    "mistake": "Forgets to exchange the remainders."
+    "mistake": "Writes 1,010 r 3: drops each remainder instead of exchanging it."
    }
   },
   {
    "n": 9,
-   "say": "The remainder must be less than 5.",
+   "say": "Look at Mo's remainder and compare it with the divisor.",
    "ask": "Is Mo right?",
    "look_for": {
     "right": "No. 4,628 ÷ 5 = 925 r 3",
@@ -97,7 +97,7 @@
    "ask": "What is 9,743 ÷ 6?",
    "look_for": {
     "right": "9,743 ÷ 6 = 1,623 r 5",
-    "mistake": "Forgets to exchange the remainder in one place."
+    "mistake": "Writes 1,100 r 3: drops each remainder instead of exchanging it."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 5,862 ÷ 5?",
    "look_for": {
     "right": "5,862 ÷ 5 = 1,172 r 2",
-    "mistake": "Forgets to exchange a remainder."
+    "mistake": "Writes 1,110 r 2: drops each remainder instead of exchanging it."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which numbers have a remainder of 1?",
    "look_for": {
     "right": "4,326, 6,781 and 3,551",
-    "mistake": "Circles 2,105: its remainder is 0."
+    "mistake": "Circles only 6,781 and 3,551: misses that a 6 in the ones also leaves 1."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Which number from 300 to 330 works?",
    "look_for": {
     "right": "303, 310, 317 or 324 (for example 303 ÷ 7 = 43 r 2)",
-    "mistake": "Writes 302: 300 is not a multiple of 7."
+    "mistake": "Writes 302: adds 2 to 300 without checking that 300 is a multiple of 7."
    }
   }
  ]

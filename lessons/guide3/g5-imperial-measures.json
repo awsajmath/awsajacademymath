@@ -7,7 +7,7 @@
    "ask": "How many ounces are in 1 pound?",
    "look_for": {
     "right": "16 ounces",
-    "mistake": "Saying 12 ounces."
+    "mistake": "Says 12: mixes up ounces in a pound with inches in a foot."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 2,450 ÷ 5?",
    "look_for": {
     "right": "1: 48 · 2: 16 · 3: 490 · 4: 100",
-    "mistake": "Writing 49 or 4,900."
+    "mistake": "Writes 49 for 3: forgets the 0 in the ones place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 16 × 3?",
    "look_for": {
     "right": "5: 60 · 6: 48 · 7: centimeter",
-    "mistake": "Writes 38 for B: writes the 8 from 6 × 3 = 18 but drops the 1 ten."
+    "mistake": "Writes 38 for 6: writes the 8 from 6 × 3 = 18 but drops the 1 ten."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which unit is metric?",
    "look_for": {
     "right": "5: 60 · 6: 48 · 7: centimeter",
-    "mistake": "Circles foot for C: mixes up metric units (10s and 100s) with imperial ones."
+    "mistake": "Circles foot for 7: thinks every length unit is metric."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many pints are in 1 gallon?",
    "look_for": {
     "right": "8 pints",
-    "mistake": "Saying 4 pints."
+    "mistake": "Says 16: mixes up pints in a gallon with ounces in a pound."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "2 pounds is 32 ounces.",
+   "say": "Change the pounds to ounces first.",
    "ask": "How many ounces in all?",
    "look_for": {
     "right": "36 ounces (32 + 4)",

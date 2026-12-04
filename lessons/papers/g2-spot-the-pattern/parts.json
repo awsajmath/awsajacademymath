@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-spot-the-pattern",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-spot-the-pattern/warmup-core.json",
+    "support": "lessons/papers/g2-spot-the-pattern/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-spot-the-pattern/homework-core.json",
+    "support": "lessons/papers/g2-spot-the-pattern/homework-support.json"
+   }
+  }
+ ]
+}

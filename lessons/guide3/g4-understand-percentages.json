@@ -34,7 +34,7 @@
    "ask": "How many small squares are shaded?",
    "look_for": {
     "right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )",
-    "mistake": "Counts one by one and loses track."
+    "mistake": "Writes 32 for box 5: swaps the full columns and the single squares."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "What percent is 1 full column?",
+   "ask": "What percent of the hundred square is shaded?",
    "look_for": {
-    "right": "10%: the whole square is 100%.",
-    "mistake": "Says 1%: counts the column as 1 square."
+    "right": "There are 37 parts out of a hundred shaded. This is 37%.",
+    "mistake": "Writes 4%: counts the columns, not the small squares."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How do we shade 74%?",
    "look_for": {
     "right": "7 columns and 4 squares.",
-    "mistake": "Shades 74 squares one by one."
+    "mistake": "Shades 4 columns and 7 squares: swaps the tens and the ones."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which bars show 50%?",
    "look_for": {
     "right": "d) the top and bottom bars",
-    "mistake": "Circles only the top bar."
+    "mistake": "Circles only the top bar: does not see that 1 of 2 parts is also half."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which bars show 50%?",
    "look_for": {
     "right": "d) the top and bottom bars",
-    "mistake": "Circles only the top bar."
+    "mistake": "Circles only the top bar: does not see that 1 of 2 parts is also half."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which pictures show 25%?",
    "look_for": {
     "right": "top and middle. Not the bottom (20%).",
-    "mistake": "Circles only one picture."
+    "mistake": "Circles only the middle picture: does not see that 1 of 4 parts is also 25%."
    }
   },
   {

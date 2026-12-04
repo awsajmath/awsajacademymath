@@ -3,6 +3,28 @@
 Rules, slide order and the checker: `handoff/guide3/README.md`. Run `PYTHONDONTWRITEBYTECODE=1 python3 lessons/guide3/check_guide3.py` (must show 0 failures) before every push.
 One section per grade; each grade's agent edits only its own section.
 
+## Hand read of every lesson (4 Dec, after the first draft)
+
+Every guide3 file has now been read by hand, slide by slide, against the slide text and (from PK4 on) a screenshot of each slide. Rules for the read: `/tmp` method notes, summarized in the commit messages ("Guide3 read <grade>: fix N lines ..."). Branches, in merge order: guide3-kg-read, guide3-read-2, guide3-read-3, guide3-sweep, guide3-read-pk, guide3-read-g1, guide3-read-g2, guide3-read-g5, guide3-read-g3, guide3-read-g4.
+
+| grade | lessons read | fields fixed | wrong (not just weak) | wrong per lesson |
+|---|---|---|---|---|
+| K | 119 | 3,236 | about 300 | 2.5 |
+| PK4 | 110 | 423 | 196 | 1.8 |
+| G1 | 128 | 900 | 329 | 2.6 |
+| G2 | 149 | 1,698 | 371 | 2.5 |
+| G3 | 144 | 647 | 173 | 1.2 |
+| G4 | 150 | 931 | 247 | 1.6 |
+| G5 | 135 | 1,222 | 226 (+ about 170 SAY give-aways) | 1.7 |
+
+Plus the scripted sweep (1,493 fields: bare "Writes N." mistakes and SAY lines that state the answer), 87 scripted Check-label fixes (A/B/C to 5/6/7) and 108 lines fixed after the checker fix below.
+
+What was wrong most often: the Let's learn slide (6) written for other numbers than its picture; SAY lines that give the answer; mistake lines whose number does not follow from their reason, or that are really the right answer; lines that describe a picture, choice or object not on the slide; stale lines on lessons re-rendered with one You Do problem per slide.
+
+Checker change: `check_guide3.py` now reads answers marked `class="answer inbox"` (re-rendered slides were not checked before). Run it after any lesson re-render. `sweep_guide3.py` lists SAY lines that give the answer and bare mistake lines.
+
+Lesson errors found (slides, not guide lines): `handoff/guide3/LESSON_ERRORS.md`. Tim's decisions recorded there: keep "tick", keep "brackets".
+
 ## Final (4 Dec): all grades done
 
 - **935 of 935 lessons, 19,372 slides** have hand-written lines (`--coverage`: PK4 110, K 119, G1 128, G2 149, G3 144, G4 150, G5 135).

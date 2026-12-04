@@ -89,6 +89,57 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g2-hundreds-tens-and-ones | 2, 4 | Answers show on the question slides. |
 | g2-understand-the-numerators-of-non-unit-fractions | 3 | Warm-up boxes 3 and 4 render very small. |
 
+### Added by the G5 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g5-numbers-to-10000000 | 23 | Asks why 5,020,000 "needs 2 zeros between the 5 and the 2" (it has one); the answer fits 5,002,000. |
+| g5-negative-numbers | 5 | Check answer box shows "2"; it should be −2. |
+| g5-multiply-fractions-by-integers | 7, 8 | I Do slides show only fraction bars; the problems (2/5 × 4, 2 1/5 × 3) are not written. |
+| g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form | 16, 18 | 1/1,000 renders as "1 over 1" with ",000" outside the bar (question and answer). |
+| g5-decimal-and-fraction-equivalents | 9 to 12, Exit | Working-line fractions lack a bar ("2 5 = [] 100"); answer text "125/1 ,000". |
+| g5-fractions-to-percentages | 10 | "[] 100" fraction has no bar. |
+| g5-proportion-problems | 6 | QR labels run together ("0.501.001.502.00"). |
+| g5-calculate-with-metric-measures | 6 | Bar label cut to "200 m"; should be "200 mL". |
+| g5-area-of-any-triangle | 21 | The "6 cm" height label sits on the slanted side, so it reads as a side length. |
+| g5-add-mixed-numbers | 22 | Bracketed working in the answer is garbled; the answer 3 1/10 is right. |
+| g5-add-and-subtract-decimals | 13 | You Do item 5 has no question text (23.42 − 1.06). |
+| g5-reason-from-known-facts | 6, Exit | The Learn picture (85 × 5 = 425, find 85 × 6) is the same problem as Exit card 2. |
+| g5-solve-1-step-equations | 5 | Stored answer is "3a", not "3a = 15". |
+| several G5 (multiplication-as-scaling 5, percentage-of-an-amount-one-step 5, the-first-quadrant 5, solve-1-step-equations 5, round-any-integer 3, numbers-to-1000000 15, area-of-a-parallelogram 13 and 14) | answers slides | Some answer boxes look blank in headless screenshots. Check in the player: may be a real gap or only revealed on click. |
+| g5-order-of-operations, g5-mixed-questions-with-fractions | | Slides say "brackets". Tim (4 Dec): keep "brackets"; no change. |
+
+### Added by the G3 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g3-11-times-table-and-division-facts | 12 | Answer says "110 and 121 do not repeat the digits", but both have two 1s. |
+| g3-multiply-by-100 | 18 | Second comparison (30 × 10 vs 3 × 100) does not render, but the answer still reads "= and =". |
+| g3-multiples-of-3 | 13, 14 | You Do problem 1 is blank (def has prompt="" and its calc does not show). |
+| g3-hours-minutes-and-seconds | 23 | The box for the word "shorter" is a 3-digit number box; hidden answer "1 2 0". |
+| g3-compare-decimals | 6 | Vocabulary shows "= &gt; means more" / "= &lt; means fewer" as literal text. |
+| g3-comparison-sum-and-difference | 5 | Box 7 answer ">" is in the HTML but does not show. |
+| g3-triangles | 13, 20 | "Draw on the grid", but no grid shows on the slide. |
+| g3-describe-translation-on-a-grid | 9, 19 | The two shapes have no A/B labels. |
+| g3-tenths-on-a-place-value-chart | 3 | Warm-up boxes 2 and 4 drawn tiny, no answer shown. |
+| g3-understand-the-numerators-of-non-unit-fractions | 20 | You Do answers pictures for problems 2 and 3 are tiny. |
+| k-addition-add-more | 13, 14, 17, 19 | First answer box shows the total, not the start ("6 + 4 = 6" for 2 + 4 = 6); hidden answers are right. |
+| k-number-bonds-within-10 | 11 | "Find 2 ways to make 4" shows "3 + 1 = 4" in both boxes. |
+
+Checker fix (4 Dec): check_guide3.py now reads answers marked `class="answer inbox"` (143 slides in 30 re-rendered lessons were unchecked); the 108 guide lines this exposed are fixed.
+
+### Added by the G4 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| 31 lessons K to G5 (list: `git grep -l -e '&amp;lt;' -e '&amp;gt;' -- 'lessons/*/index.html'`) | various | Comparison signs escaped twice: the slide shows literal "&lt;" / "&gt;" (e.g. g4-compare-fractions-less-than-1 6, g4-roman-numerals-to-1000 16 answer "&lt; (240 &lt; 260)", g3-compare-decimals 6). |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number | 18 | Extra Practice shows only "Use the column method." with no problem; the answer is 356 × 47 (3-digit by 2-digit). |
+| g4-decimals-up-to-2-decimal-places | 13 | You Do problem 1's chart is not shown. |
+| g4-recognise-equivalent-fractions | 4 | Box A "1/2 = []/6" is drawn twice. |
+| g4-compare-and-order-numbers-to-100000 | 15, You Do 3 | Overview shows "Write <, > or =." three times with no numbers; problem 3 (726,189 vs 725,189) is 6-digit in a "to 100,000" lesson. |
+| g4-percentages-as-decimals | 16 | Sign answer boxes are drawn as decimal-digit boxes (dashed dividers, point circles). |
+| g4-area-of-compound-shapes | 6 to 9, 21, Exit | Side labels overlap ("3 cm" on "6 cm"); slide 21's four calculations run together with no spacing. |
+| g4-multiply-a-mixed-number-by-an-integer (14), g4-subtract-fractions (14) | You Do | Item text wraps badly ("A / ribbon / is"). |
+| g4-subtract-from-a-mixed-number-breaking-the-whole (6), g4-compare-and-order-fractions-greater-than-1 (6), g4-draw-line-graphs (6, Exit 2), g4-line-plots-with-fractions (Exit) | | Pictures render very small. |
+| g4-numbers-to-100000, g4-decimals-up-to-2-decimal-places, g4-solve-problems-with-multiplication-and-division, g4-compare-and-order-numbers-to-100000, g4-measure-angles-up-to-180, g4-recognise-equivalent-fractions, g4-find-fractions-equivalent-to-a-non-unit-fraction, g4-draw-line-graphs | 4, 5 | Check boxes still labeled A, B, C (not renumbered to 5, 6, 7); the guide matches the slides. |
+
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
 |---|---|---|

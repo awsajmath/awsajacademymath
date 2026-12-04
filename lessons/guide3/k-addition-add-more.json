@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's find how many more.", "ask": "How many more?", "look_for": {"right": "3 more. 4 + 3 = 7", "mistake": "Writes 7 in the box: copies the now number."}},
   {"n": 13, "say": "Turn to page 3 and start at the star.", "ask": "How many frogs now?", "look_for": {"right": "6 frogs. 2 + 4 = 6", "mistake": "Writes 4 (only the new frogs)."}},
   {"n": 14, "say": "In this problem 5 children are on the bus.", "ask": "How many now?", "look_for": {"right": "7 children. 5 + 2 = 7", "mistake": "Counting all 7 from 1."}},
-  {"n": 15, "say": "1 more is the next number when you count.", "ask": "What is your answer?", "look_for": {"right": "1: 6 frogs. 2 + 4 = 6 · 2: 7 children. 5 + 2 = 7 · 3: 6 + 1 = 7 · 4: 7. 3 + 4 = 7 · 5: 9 coins. 4 + 5 = 9 · 6: 9. 6 + 3 = 9", "mistake": "Writing 6 + 1 = 6 or 8."}},
+  {"n": 15, "say": "1 more is the next number when you count.", "ask": "What is 1 more than 6?", "look_for": {"right": "6 + 1 = 7", "mistake": "Writes 6 + 1 = 6: does not add the 1 more."}},
   {"n": 16, "say": "In this problem we start on 3 and jump 4.", "ask": "What is your answer?", "look_for": {"right": "7. 3 + 4 = 7", "mistake": "Jumping from 0 and landing on 4."}},
   {"n": 17, "say": "Find Mo's coins first.", "ask": "How many coins now?", "look_for": {"right": "9 coins. 4 + 5 = 9", "mistake": "Writing 4 + 5 = 10 from losing count."}},
   {"n": 18, "say": "In this problem we start on 6 and jump 3.", "ask": "What is your answer?", "look_for": {"right": "9. 6 + 3 = 9", "mistake": "Counting 6 as the first jump, landing on 8."}},

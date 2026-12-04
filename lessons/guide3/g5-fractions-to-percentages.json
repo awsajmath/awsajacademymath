@@ -16,7 +16,7 @@
    "ask": "What is 25 × 4?",
    "look_for": {
     "right": "1: 100 · 2: 300 · 3: 7 · 4: 4,930",
-    "mistake": "Writing 90 or 1,000."
+    "mistake": "Writes 80 for 1: does 20 × 4 and forgets the 5 × 4."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What times 5 makes 100?",
    "look_for": {
     "right": "5: 20 · 6: 17% · 7: 6",
-    "mistake": "Writes 95 for A: finds 5 + 95 = 100 instead of multiplying."
+    "mistake": "Writes 95 for 5: finds 5 + 95 = 100 instead of multiplying."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many eighths are in 3 fourths?",
    "look_for": {
     "right": "5: 20 · 6: 17% · 7: 6",
-    "mistake": "Writes 3 for C: doubles the bottom but keeps the top the same."
+    "mistake": "Writes 3 for 7: doubles the bottom but keeps the top the same."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "3 tenths is 30 hundredths.",
+   "say": "Use the bar: the whole bar is 100%.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 3 tenths = 30 hundredths = 30%.",
-    "mistake": "Agreeing with 3%."
+    "mistake": "Says yes: makes the bottom 100 but does not change the top."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 7/10 as a percent?",
    "look_for": {
     "right": "True. False (70%). True.",
-    "mistake": "Saying true for 7%."
+    "mistake": "Says true for 7/10 = 7%: reads the top number as the percent."
    }
   },
   {

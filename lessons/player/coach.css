@@ -81,3 +81,6 @@ html.coach.coach-thin #coachChip{height:38px;margin-right:0}
 #coachPlan .cp-tot{flex:1}
 #coachPlan .cp-f button{height:38px;padding:0 12px;border-radius:9px;border:1px solid #c9ccd3;background:#fff;font:600 14px Lexend,sans-serif;cursor:pointer}
 #coachPlan .cp-f .go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}
+
+/* the toolbar's fold button sits at its right end: the buttons keep clear of it */
+html.coach #sbar{padding-right:64px}

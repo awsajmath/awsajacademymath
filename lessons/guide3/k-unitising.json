@@ -12,15 +12,11 @@
   {"n": 10, "say": "Each counter is worth 2.", "ask": "What is the total value?", "look_for": {"right": "6", "mistake": "Writes 3: counts the counters, not in 2s."}},
   {"n": 11, "say": "Each counter is worth 10.", "ask": "What is the total value?", "look_for": {"right": "30", "mistake": "Writes 3: counts the counters, not in 10s."}},
   {"n": 12, "say": "Tiny says the total is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. The total value is 8.", "mistake": "Circles True: counts the counters, not the value."}},
-  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "What is the value of the counter?", "look_for": {"right": "1: 2 · 2: 8", "mistake": "Writes 1 for the value: counts the counter, not the dots."}},
-  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 8", "mistake": "Writes 1 for the value: counts the counter, not the dots."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 10 · 3: 3 · 4: 8 · 5: 15 · 6: the 5 dh coin", "mistake": "Writes 1 for the value: counts the counter, not the dots."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 10 · 3: 3 · 4: 8 · 5: 15 · 6: the 5 dh coin", "mistake": "Writes 1 for the value: counts the counter, not the dots."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "What is the total value?", "look_for": {"right": "10", "mistake": "Writes 5: counts the counters, not in 2s."}},
-  {"n": 16, "say": "Let's count both rows of dots.", "ask": "What is the value of the counter?", "look_for": {"right": "10", "mistake": "Writes 5: counts only one row of dots."}},
-  {"n": 17, "say": "Each counter is worth 1.", "ask": "What is the total value?", "look_for": {"right": "3", "mistake": "Writes 1: says the value, not the total."}},
-  {"n": 18, "say": "Each counter is worth 5.", "ask": "What is the total value?", "look_for": {"right": "15", "mistake": "Writes 3: counts the counters, not in 5s."}},
-  {"n": 19, "say": "Let's match a counter to a coin.", "ask": "Which coin is the same as the counter?", "look_for": {"right": "the 5 dh coin", "mistake": "Circles the 1 dh coin: counts 1 counter."}},
-  {"n": 20, "say": "4 coins are worth 10 dirhams each.", "ask": "What is the total value?", "look_for": {"right": "40 dirhams", "mistake": "Writes 4: counts the coins, not in 10s."}},
-  {"n": 21, "say": "Let's find a total of 10.", "ask": "Which set has a total value of 10?", "look_for": {"right": "A (5, 10). B is 6.", "mistake": "Circles B (more counters)."}},
-  {"n": 22, "say": "Let's match a counter to a coin.", "ask": "Which coin is the same as the counter?", "look_for": {"right": "the 1 dh coin", "mistake": "Circles the 10 dh coin: picks the biggest."}},
-  {"n": 23, "say": "Tiny says the total is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. The total value is 8.", "mistake": "Circles True: counts the counters, not the value."}}
+  {"n": 16, "say": "Tiny says the total is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. The total value is 8.", "mistake": "Circles True: counts the counters, not the value."}},
+  {"n": 17, "say": "4 coins are worth 10 dirhams each.", "ask": "What is the total value?", "look_for": {"right": "40 dirhams", "mistake": "Writes 4: counts the coins, not in 10s."}},
+  {"n": 18, "say": "Let's find a total of 10.", "ask": "Which set has a total value of 10?", "look_for": {"right": "A (5, 10). B is 6.", "mistake": "Circles B (more counters)."}},
+  {"n": 19, "say": "Let's match a counter to a coin.", "ask": "Which coin is the same as the counter?", "look_for": {"right": "the 1 dh coin", "mistake": "Circles the 10 dh coin: picks the biggest."}}
  ]}

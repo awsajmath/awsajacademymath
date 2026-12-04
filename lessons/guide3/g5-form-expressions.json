@@ -25,7 +25,7 @@
    "ask": "What is the other angle on a straight line with 110°?",
    "look_for": {
     "right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°",
-    "mistake": "Taking from 90°."
+    "mistake": "Says 20°: uses 90° for a straight angle, not 180°."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 4 + 4 + 4 as 3 × something?",
    "look_for": {
     "right": "5: 17 · 6: 13 · 7: 4",
-    "mistake": "Writes 12 for C: gives the total, not the size of each group."
+    "mistake": "Writes 12 for 7: gives the total, not the size of each group."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "× 2 and + 2 give different outputs.",
+   "say": "Put the same input into both machines.",
    "ask": "Is 2x the same as x + 2?",
    "look_for": {
     "right": "2x and x + 2. They are not the same.",
-    "mistake": "Saying they are the same."
+    "mistake": "Says they are the same: tries only x = 2, where both give 4."
    }
   },
   {
@@ -133,12 +133,12 @@
    "ask": "What is 3a + a + a?",
    "look_for": {
     "right": "1: y + 5 · 2y · 2: 5a + 2",
-    "mistake": "Writing 3a + 2a + 2 = 7a."
+    "mistake": "Writes 7a for 2: adds the 2 ones to the a's."
    }
   },
   {
    "n": 16,
-   "say": "n + 3 is 1 cube and 3 ones.",
+   "say": "Build n + 3 and 3n with cubes.",
    "ask": "Is n + 3 the same as 3n?",
    "look_for": {
     "right": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.",
@@ -151,7 +151,7 @@
    "ask": "What is the perimeter?",
    "look_for": {
     "right": "a + b + a + b = 2a + 2b",
-    "mistake": "Writing ab or a + b."
+    "mistake": "Writes a + b: adds only the 2 labeled sides."
    }
   }
  ]

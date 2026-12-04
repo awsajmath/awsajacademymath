@@ -79,7 +79,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "120",
-    "mistake": "Writing 7.5 by dividing."
+    "mistake": "Writes 7.5: divides 30 by 4 instead of multiplying."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "50% of different totals gives different amounts.",
+   "say": "Look at the total for each class.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.",
@@ -124,7 +124,7 @@
    "ask": "How many chose chess?",
    "look_for": {
     "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: 32 (40% is 8 × 5%: 8 × 4)",
-    "mistake": "Reading the wrong part of the chart."
+    "mistake": "Writes 25 and 40 for 2: gives the percents, not the number of people."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "80 (5 × 16)",
-    "mistake": "Writing 3.2 by dividing."
+    "mistake": "Writes 3.2: divides 16 by 5 instead of multiplying."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which snacks have more than 50 children?",
    "look_for": {
     "right": "A (60) and C (70)",
-    "mistake": "Circling only C."
+    "mistake": "Circles only C: picks the biggest part and does not work out A."
    }
   },
   {

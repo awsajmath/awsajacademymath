@@ -24,7 +24,7 @@ WARM4 = [
     Wm(wq("Circle the word. The star is ___ the tree.", nc(route(3, 1, None, None, {(0, 0): "star", (2, 0): "tree"}, s=80))) + choices(["left of", "right of"]),
        "left of", "Is the star left of or right of the tree?", "Position", "last week"),
     Wm(wq("Count in 10s.", trk([10, 20, 30, None, None], cell=64, h=60, fs=30)), "40, 50", "Count in 10s: 10, 20, 30, ___, ___", "Count in 10s", "last term"),
-    Wm(wq("Circle the turn.", before_after("arrow", "up", "down", s=90)) + choices(["quarter", "half", "full"]), "half",
+    Wm(wq("Circle the turn.", before_after("arrow", "up", "down", s=120)) + choices(["quarter", "half", "full"]), "half",
        "The arrow turns from up to down. Quarter, half or full turn?", "Turns", "last week"),
 ]
 
@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=wq("How many squares does it move?", route(5, 1, (0, 0, "right"), [(1, 0), (2, 0), (3, 0)], s=64), "{B} squares"), a="3 squares",
              slide="How many squares does the token move?"),
-        dict(q=wq("Circle the turn.", before_after("arrow", "up", "right", cw=True, s=80)) + choices(["quarter", "half"]), a="quarter",
+        dict(q=wq("Circle the turn.", before_after("arrow", "up", "right", cw=True, s=120)) + choices(["quarter", "half"]), a="quarter",
              slide="The arrow turns clockwise from up to right. Is it a quarter turn or a half turn?"),
         dict(q=wq("Circle the arrow that points left.", facing_row(["right", "left"], s=80)) + choices(["A", "B"]), a="B",
              slide="Which arrow points left: A or B?"),
@@ -87,7 +87,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="A left turn is the same as a quarter turn ___. Circle the word.", svg=before_after("arrow", "up", "left", s=90),
              work=choices(["clockwise", "counterclockwise"]), a="counterclockwise"),
-        dict(wide=True, prompt="Trace the route. Complete the route to the star.", work=vis(W(route(4, 3, (0, 2, "up"), [(0, 1), (1, 1), (2, 1), (3, 1)], {(3, 1): "star"}, s=66))) + describe(), a="1 square forwards, turn right, 3 squares forwards"),
+        dict(wide=True, prompt="Trace the route. Complete the route to the star.", work=vis(W(route(4, 3, (0, 2, "up"), [(0, 1)], {(3, 1): "star"}, s=66))) + describe(), a="1 square forwards, turn right, 3 squares forwards"),
     ],
 )
 L["student_intro"] = "In this lesson we will describe a route. We count squares and say the turns."

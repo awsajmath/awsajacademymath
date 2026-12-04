@@ -25,7 +25,7 @@
    "ask": "What are the coordinates of point B?",
    "look_for": {
     "right": "1: 84 · 2: 24 · 3: (5, 1) · 4: 4.7",
-    "mistake": "Writing (1, 5)."
+    "mistake": "Writes (1, 5): reads up before across."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 2/5 in twentieths?",
    "look_for": {
     "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
-    "mistake": "Writes 2/20 for A: changes the denominator but not the numerator."
+    "mistake": "Item 5: writes 2/20: changes the denominator but not the numerator."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which is greater, 3/8 or 5/8?",
    "look_for": {
     "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
-    "mistake": "Thinking 3/8 is greater."
+    "mistake": "Writes 3/8 > 5/8: thinks the smaller numerator is greater."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which is greater, 8/12 or 9/12?",
    "look_for": {
     "right": "8/12 < 9/12 , so 2/3 < 3/4",
-    "mistake": "Saying 2/3 > 3/4."
+    "mistake": "Writes 2/3 > 3/4: thinks thirds are bigger parts, so 2/3 is greater."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Tiny compared only the numerators.",
+   "say": "Let's check Tiny's reason with the same denominator.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 2/3 = 8/12 and 7/12 < 8/12 .",
@@ -124,7 +124,7 @@
    "ask": "What is 1/2 in eighths?",
    "look_for": {
     "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12 , so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
-    "mistake": "Comparing numerators only."
+    "mistake": "Item 2: writes 2/5 < 3/10: compares only the numerators 2 and 3."
    }
   },
   {

@@ -16,7 +16,7 @@
    "ask": "What is 3,650 to the nearest thousand?",
    "look_for": {
     "right": "1: 72 · 2: 18 · 3: 4,000 · 4: 312",
-    "mistake": "Writing 3,000."
+    "mistake": "Writes 3,000: does not see that 650 is more than half of 1,000."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is half of 16?",
    "look_for": {
     "right": "5: 12 · 6: 1 · 7: 8",
-    "mistake": "Writes 32 for C: doubles 16 instead of halving it."
+    "mistake": "Writes 32 for 7: doubles 16 instead of halving it."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "say": "Draw a rectangle around the triangle to help you check.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
@@ -156,8 +156,8 @@
   },
   {
    "n": 18,
-   "say": "4 half squares make 2 full squares.",
-   "ask": "What is 3 + 2?",
+   "say": "Change the half squares into full squares first.",
+   "ask": "How many full squares do 4 half squares make?",
    "look_for": {
     "right": "3 + 2 = 5 square cm",
     "mistake": "Writes 7: counts the 4 half squares as 4 whole squares."
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Some squares are not cut in half.",
+   "say": "Look at how the sides cut the squares.",
    "ask": "About how big is the area?",
    "look_for": {
     "right": "About 15 square cm. Some squares are cut into parts that are not halves.",
-    "mistake": "Saying it is exact."
+    "mistake": "Says the area is exact: counts every cut part as a half square."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "say": "Draw a rectangle around the triangle to help you check.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",

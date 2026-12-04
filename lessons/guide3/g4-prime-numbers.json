@@ -52,7 +52,7 @@
    "ask": "Why is 5 a prime number?",
    "look_for": {
     "right": "Its only factors are 1 and 5.",
-    "mistake": "Says 1 is prime."
+    "mistake": "Says 6 is prime: finds only the 1 × 6 array."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Is 1 a prime number?",
    "look_for": {
     "right": "No. 1 has only one factor.",
-    "mistake": "Says 1 is prime."
+    "mistake": "Says 1 is prime: thinks \"1 and itself\" makes 2 factors."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Why is each number not prime?",
    "look_for": {
     "right": "126 and 2,378 are even. 175 ends in 5. 777 is a multiple of 3 or 7.",
-    "mistake": "Thinks big numbers cannot be checked."
+    "mistake": "Says 777 is prime: it is odd and does not end in 5."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the missing prime numbers?",
    "look_for": {
     "right": "17 and 23",
-    "mistake": "Writes 15: 3 × 5 = 15, so it is not prime."
+    "mistake": "Writes 15: thinks every odd number is prime, but 3 × 5 = 15."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is Kim's number?",
    "look_for": {
     "right": "23",
-    "mistake": "Picks 12: it is not prime."
+    "mistake": "Picks 12: it is 1 more than 11, but 12 is not prime."
    }
   }
  ]

@@ -5,6 +5,7 @@ with a write-in circle between them, two ten frames, statement cards and a 0 to 
 for SPED / ELL Kindergarten students. Year build yb18 (24 Nov): new design from the start."""
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, PH, choices, wq, Wm, nc, W,
                         towers, towers_sym, obj_rows, frames2, cards, track, group, wshapes, nl20)
+import svg
 from lessons import yes_no
 from defs._k_w09 import tfn
 from defs._w07_k import cmpc
@@ -12,7 +13,7 @@ from defs._w07_k import cmpc
 WARM4 = [
     Wm(wq("Count the balls.", group("ball", 7, s=44), "{B}"), "7", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the <b>circle</b>.", wshapes("square", "circle", "tri")), "the circle (in the middle)", "Circle the circle.", "Shape", "last term"),
-    Wm(wq("4 frogs. <b>1 more</b> frog comes. Write how many now.", group("frog", 4, s=44), "{B}"), "5",
+    Wm(wq("4 frogs. <b>1 more</b> frog comes. Write how many now.", svg.side_by_side(group("frog", 4, s=40, per=2), svg._svg(64, 56, '<text x="32" y="40" font-size="32" font-weight="700" text-anchor="middle" font-family="Andika,sans-serif" fill="#d62828">+1</text>'), group("frog", 1, s=40), gap=8), "{B}"), "5",
        "4 frogs. 1 more frog comes. How many now?", "1 more", "last month"),
     Wm(wq("Write the number the arrow is on.", nl20(arrow=13, lo=10, hi=20, unit=42, fs=26), "{B}"), "13", "What number is the arrow on?", "Number line", "last week"),
 ]

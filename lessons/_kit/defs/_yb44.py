@@ -16,6 +16,10 @@ def clk(h=None, m=0, r=100, minutes=False, halves=False, hands=True, hour_hand=T
     """an analog clock showing h:m. minutes=True writes 5, 10 ... 55 (and 0 at the top) outside the face.
     halves=True shades the right half green (past) and the left half orange (to), with the words.
     h None or hands=False: a blank face (center dot only) to draw the hands on (marked data-write)."""
+    if not minutes and not halves:                     # the one shared clock (Tim, 4 Dec)
+        from clock import clock_svg
+        return W(nc((clock_svg(h if h is not None else 12, m, size=max(200, 2 * r + 16), hands=bool(hands and h is not None),
+                              hour_hand=hour_hand, minute_hand=minute_hand).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1))))
     pad = 34 if minutes else 8
     top = 30 if halves else 0
     c, cy = r + pad, r + pad + top

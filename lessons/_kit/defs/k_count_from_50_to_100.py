@@ -71,8 +71,8 @@ L = dict(
              notes="ASK: 'Forwards or backwards?' Point down. Say together: '75, 74, 73, 72, 71, 70.' The numbers get smaller."),
     ],
     youdo=[
-        dict(stars=1, prompt="Amir counts forwards from 50. Write the next 3 numbers.", svg=trk([50, 51, 52, None, None, None], **T), a="53, 54, 55"),
-        dict(stars=1, prompt="Aisha counts backwards from 85. Write the next 3 numbers.", svg=trk([85, 84, 83, None, None, None], **T), a="82, 81, 80"),
+        dict(stars=1, prompt="Amir counts forwards from 50. Fill the 3 empty boxes.", svg=trk([50, 51, 52, None, None, None], **T), a="53, 54, 55"),
+        dict(stars=1, prompt="Aisha counts backwards from 85. Fill the 3 empty boxes.", svg=trk([85, 84, 83, None, None, None], **T), a="82, 81, 80"),
         dict(stars=1, prompt="Complete the number track.", svg=trk([65, 66, None, None, 69, 70], **T), a="67, 68"),
         dict(stars=2, prompt="Complete the number track.", svg=trk([80, None, None, None, 84, None, 86], **T), a="81, 82, 83, 85"),
         dict(stars=2, prompt="Count backwards. Complete the track.", svg=trk([95, 94, 93, None, None, None], **T), a="92, 91, 90"),

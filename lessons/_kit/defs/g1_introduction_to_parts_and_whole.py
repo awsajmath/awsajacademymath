@@ -13,6 +13,29 @@ import svg
 
 TF = choices(["True", "False"])
 BL, RD, GR, YE = "#2f6fd1", "#e04a3a", "#3f9b3a", "#f2b705"
+def car_pic():
+    """the car (the whole): the flat car picture, big (assets/pictures/automobile.svg)."""
+    import pictures
+    return svg._svg(240, 240, pictures.draw("automobile", 120, 120, 230))
+
+
+def pizza_pic():
+    """a whole pizza in 8 slices, with 1 slice pulled out a little (a slice is a part of the pizza)."""
+    import math
+    cx, cy, r = 130, 120, 100
+    b = ""
+    for i in range(8):
+        a0, a1 = math.radians(i * 45 - 90), math.radians(i * 45 - 45)
+        dx, dy = (14 * math.cos((a0 + a1) / 2), 14 * math.sin((a0 + a1) / 2)) if i == 1 else (0, 0)
+        x0, y0, x1, y1 = cx + dx + r * math.cos(a0), cy + dy + r * math.sin(a0), cx + dx + r * math.cos(a1), cy + dy + r * math.sin(a1)
+        b += (f'<path d="M{cx + dx:.1f} {cy + dy:.1f} L{x0:.1f} {y0:.1f} A{r} {r} 0 0 1 {x1:.1f} {y1:.1f} Z" fill="#f2c14e" stroke="#c98a2b" stroke-width="10" stroke-linejoin="round"/>'
+              f'<path d="M{cx + dx:.1f} {cy + dy:.1f} L{x0:.1f} {y0:.1f} A{r} {r} 0 0 1 {x1:.1f} {y1:.1f} Z" fill="none" stroke="#222" stroke-width="2.4" stroke-linejoin="round"/>')
+        for k in (0.45, 0.72):                      # 2 red toppings on each slice
+            am = (a0 + a1) / 2 + (0.18 if k > 0.5 else -0.15)
+            b += f'<circle cx="{cx + dx + k * r * math.cos(am):.1f}" cy="{cy + dy + k * r * math.sin(am):.1f}" r="8" fill="#c0392b" stroke="#222" stroke-width="1.5"/>'
+    return svg._svg(260, 240, b)
+
+
 PW = lambda w, p: {"k": "partwhole", "whole": w, "parts": p}
 BAR = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": p}
 CU = lambda n: {"k": "cube", "count": n}
@@ -34,9 +57,9 @@ L = dict(
         W(f'Count the vertices.{vis(poly(5, r=50))}{fr(BOX + " vertices")}', "5 vertices", "Count the vertices of the shape.", "Shape", "last week"),
     ],
     prereq=[
-        dict(q=f'Find the whole.{vis(svg.part_whole(10, [6, 4], r=26))}{fr(BOX)}', a="10", slide="Which number is the whole?"),
+        dict(q=f'Which number is the whole?{vis(svg.part_whole(10, [6, 4], r=26))}{fr(BOX)}', a="10", slide="Which number is the whole?"),
         dict(q=f'Put the cubes together. How many?{vis(cubes_row([(3, BL), (2, RD)], s=30, gap=24))}{fr(BOX)}', a="5", slide="3 cubes and 2 cubes. How many?"),
-        dict(q=f'Circle the word. A slice is a ___ of the pizza.{choices(["part", "whole"])}', a="part", slide="A slice is a part or the whole of the pizza?"),
+        dict(q=f'Circle the word. A slice is a ___ of the pizza.{vis(pizza_pic())}{choices(["part", "whole"])}', a="part", slide="A slice is a part or the whole of the pizza?"),
     ],
     intro=dict(
         vocab=[("whole", "all of it"), ("part", "a piece of the whole"), ("not a part", "not in the whole")],
@@ -56,7 +79,7 @@ L = dict(
         dict(prompt="The tree is the whole. Circle the parts of the tree.", svg=tree(),
              work=choices(["leaf", "trunk", "bird", "cloud"]), a="leaf, trunk",
              notes="Partners point: “Is it in the tree?” A bird flies away: not a part. A cloud is in the sky: not a part."),
-        dict(prompt="Find the whole.", svg=svg.part_whole(15, [9, 6], r=36), work=fr(f"The whole is {BOX}."),
+        dict(prompt="Which number is the whole?", svg=svg.part_whole(15, [9, 6], r=36), work=fr(f"The whole is {BOX}."),
              a="The whole is 15. The parts are 9 and 6.",
              notes="ASK: “Which circle is the whole?” (the big one, 15). “Which are the parts?” (9 and 6)."),
         dict(prompt="Tiny says 4 is the whole. Is Tiny right? Circle Yes or No.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
@@ -64,9 +87,9 @@ L = dict(
              notes="ASK: “Where is the whole on a bar model?” (on top). 20 is the whole. 4 and 16 are parts."),
     ],
     youdo=[
-        dict(stars=1, prompt="The car is the whole. Circle the parts of the car.", work=choices(["wheel", "door", "house", "window"]), a="wheel, door, window"),
+        dict(stars=1, prompt="The car is the whole. Circle the parts of the car.", svg=car_pic(), work=choices(["wheel", "door", "house", "window"]), a="wheel, door, window"),
         dict(stars=1, prompt="Circle the whole.", svg=svg.part_whole(9, [5, 4], r=34), work=choices(["9", "5", "4"]), a="9"),
-        dict(stars=1, prompt="Look at the bar model. Complete.", svg=svg.bar_model([7, 3], whole=10, unit=26, h=56, fs=28),
+        dict(stars=1, prompt="Look at the bar model. Which number is the whole?", svg=svg.bar_model([7, 3], whole=10, unit=26, h=56, fs=28),
              work=fr(f"The whole is {BOX}."), a="10"),
         dict(stars=2, prompt="Circle True or False.", work=big("The whole is all of it.") + TF, a="True"),
         dict(stars=2, prompt="Circle the greater part.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
@@ -79,9 +102,9 @@ L = dict(
              a="4 + 3 = 7 · 7 + 2 = 9 cubes"),
     ],
     exit=[
-        dict(prompt="Find the whole.", svg=svg.part_whole(7, [4, 3], r=26), work=fr(f"The whole is {BOX}."),
+        dict(prompt="Which number is the whole?", svg=svg.part_whole(7, [4, 3], r=26), work=fr(f"The whole is {BOX}."),
              a="The whole is 7. The parts are 4 and 3."),
-        dict(prompt="The house is the whole. Circle the parts.", work=choices(["roof", "door", "ball", "window"]), a="roof, door, window"),
+        dict(prompt="The house is the whole. Circle the parts.", svg=house(0.6), work=choices(["roof", "door", "ball", "window"]), a="roof, door, window"),
     ],
 )
 

@@ -81,7 +81,7 @@ L = dict(
              work=yes_no() + frame(f'Both sides are the {GAP}'), a="Yes. It is symmetrical because both sides are the same.",
              notes="Hold up a paper oval with a vertical line. SAY: 'Vertical means straight up and down.' Fold on the line. ASK: 'Do the halves land on top of each other?' (Yes.) SAY: 'This shape is symmetrical because both sides are the same.' Students repeat."),
         dict(prompt="Find the shapes with a vertical line of symmetry. Color the box.",
-             svg=pics([dict(p=RIGHT_TRI, fill="blue"), dict(p=CROSS, fill="orange", vline=1.5), dict(p=ISO, fill="green", vline=1)], size=100, per=3, box="side", gap=40),
+             svg=pics([dict(p=RIGHT_TRI, fill="blue"), dict(p=CROSS, fill="orange"), dict(p=ISO, fill="green")], size=100, per=3, box="side", gap=40),
              a="B and C (the cross and the triangle). A has no vertical line of symmetry.",
              notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
     ],

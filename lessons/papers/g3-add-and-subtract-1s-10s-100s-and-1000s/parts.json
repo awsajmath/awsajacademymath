@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-add-and-subtract-1s-10s-100s-and-1000s/warmup-core.json",
+    "support": "lessons/papers/g3-add-and-subtract-1s-10s-100s-and-1000s/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-add-and-subtract-1s-10s-100s-and-1000s/homework-core.json",
+    "support": "lessons/papers/g3-add-and-subtract-1s-10s-100s-and-1000s/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+# Coordinator progress (4 Dec, end of session)
+
+Main is the source of truth. Merge rule: merge a branch only after its tests pass on the merge (menus, lessonlist, paper_player, papers_land, home, guide_tabs, check_guide3 = 0, escape_scan, publish.py --check). Decisions are in `handoff/SPED_ELL_DECISIONS.md`.
+
+## On main today
+- Fluency ladders (Easier / Same / Harder levels), text-shrink step (152 more papers fit one page), parts.json for exit-only lessons (assessment-player).
+- Teacher guide: every grade PK to 5 hand-read; checker now checks one-problem You Do slides (guide3-read-g4).
+- Player: tap a problem or picture to see it big, PDF inside the player, Slides/PDF and Full screen always visible, pen menu no layout shift, Magic color fixed on the bar, off at open (player-requests).
+- G1 picture fixes, 8 G1 assessments re-made, 77 G1 guide files rewritten (picture-fixes).
+- Regen engine, strands, ops-algebra strand, 35 of 67 touch tools (earlier merges).
+- Mockups: step-by-step (A/B/C), multi-part steps (Tim picked B with A's tabs: `handoff/mockups/multistep/B-with-A-tabs.png`).
+
+## Branches waiting to merge (test first)
+| Branch | Session | State |
+|---|---|---|
+| lesson-errors-4 | session_013pHDnLrgmr4XPgYEuqJJep | G5/G2 fixes, double-escape fix + escape_scan_test, decimal-circle bug, brackets kept. Conflicts with G1 picture fixes in 3 G1 lessons; sent back to merge main. |
+| tools-frame | session_013pHDnPdFhyC1iDqyqTzWJi | All 67 tools: Clear, icons, tool follows problem + Next tool, Show steps rewrite. Full six-suite run in progress. Its aplus_test update fixes main's tool-placement failures. |
+| player-requests | session_013pHDnMoPbyPu11Bj1SGELn | Next: per-problem corner buttons (Easier/Same/Harder = regenerate, Practice, Feedback), then probsteps. Spec: `handoff/player-requests/PROBSTEPS_SPEC.md`. |
+| picture-fixes | session_013pHDnMiwiQbcm1jsfV6TfC | G1 merged; G2 next. Left: ~60 hold-up boards need nopencil.js fix; 31 small paper clocks. |
+| paper-pilot | session_013pHDnLusWSzzEaBohieenV | Joined digit boxes on warm-up slides: G2 done, G1 next, then G3-G5; K/PK4 after cpv lands. |
+| cpv-lesson-fixes | session_013pHDnMav1wtUnoFcyYNhhK | Merge main, re-render K/PK4, revert strand-measurement, guide3 0. |
+| cards-complete (simplify-home) | session_013pHDnPaMqEQHnXneJhkxDC | Lesson-specific no-writing-access cards done (cf1936a6b) but conflicts with main on ~160 cards files; sent back to merge main + rebuild_cards.py. Then 3 Stations mockups (Lesson / Small group instruction / Independent practice, each with script and routine). |
+| assessment-player | session_013pHDnNJfVYoTFtb2frRKa2 | Merged. Grid slides hook (render_html.py) waits for Tim to say "you may edit render_html.py and re-render the 12 grid lessons" IN that session. |
+| warmups-all | Tim's own session | Grade by grade warm-ups/homework; merge when tests pass. warmups-fitloop-2 is based on it. |
+
+## Still to do
+1. Step by step on every problem (probsteps): visuals and colors every step, fit in place / full screen pop-up / auto-scroll, sheet opens its slide, pen on steps, guide panel SAY/ASK/LOOK follows steps with its own arrows and bubbles (linked by default), multi-part = B with A's tabs.
+2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
+3. Calc grid fix on lesson sheets (render_sheet2.py `.cgrid`: whole cells, centered, no line on divider, scan test, re-render ~800 PDFs). Sent to lesson-errors.
+4. Restore the OLD domain page look (Tim prefers it; simplify-home).
+5. Stations / group rotation view for every lesson (pick a mockup first).
+5. Help pages for each tool and page (later, when things are final).
+6. Printed steps key: not decided.
+7. Tim: enable GitHub Pages (Settings > Pages > main, root) -> https://timjmills.github.io/awsajacademymath/ ; review the ops-algebra items PDF; Record Sheet changes (SHEET_CHANGES.md); Forms; PD "7 strands" wording; G4 Multiplication and Division post-assessment item 3 runs off the page; Drive upload at the end; Cloudflare deploy needs a token (Tim declined for now).
+8. render_site should call write_parts after writing exit.json (or run `land_papers.py --parts-only`).
+
+## How to start the next coordinator
+Read this file and SPED_ELL_DECISIONS.md, then message each session above for its head and test counts, and merge in this order: lesson-errors-4, tools-frame, player-requests, picture-fixes, paper-pilot, cpv-lesson-fixes, warmups-all.

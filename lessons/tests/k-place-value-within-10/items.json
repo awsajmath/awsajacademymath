@@ -176,7 +176,7 @@
       "level": "WARN",
       "where": "K.CC.1 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_backwards_within_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -230,6 +230,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 6 apples.",
        "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -269,6 +271,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -307,6 +311,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 2. Add 1 counter. What is the number after 2?",
        "form_prompt": "Start at 2. Add 1 counter. What is the number after 2? The number after 2 is ___ .",
        "form": "as on paper",
@@ -331,7 +337,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -346,6 +352,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 5 is ___ .",
        "form": "as on paper",
@@ -385,6 +393,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
        "form_prompt": "Count back from 5. Write the numbers.",
        "form": "as on paper",
@@ -392,8 +402,7 @@
        "choices": [],
        "answer": "4, 3, 2, 1, 0",
        "accept": [
-        "4, 3, 2, 1, 0",
-        "4; 3; 2; 1; 0"
+        "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
        "answer_full": "4, 3, 2, 1, 0",
@@ -422,6 +431,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -461,6 +472,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -485,7 +498,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -500,6 +513,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -525,7 +540,7 @@
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W04",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -549,6 +564,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 3 apples.",
        "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -588,6 +605,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -626,6 +645,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 3. Add 1 counter. What is the number after 3?",
        "form_prompt": "Start at 3. Add 1 counter. What is the number after 3? The number after 3 is ___ .",
        "form": "as on paper",
@@ -650,7 +671,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -665,6 +686,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 4 is ___ .",
        "form": "as on paper",
@@ -704,6 +727,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
        "form_prompt": "Write the missing numbers.",
        "form": "as on paper",
@@ -711,8 +736,7 @@
        "choices": [],
        "answer": "3, 1",
        "accept": [
-        "3, 1",
-        "3; 1"
+        "3, 1"
        ],
        "paper_answer": "3, 1",
        "answer_full": "3, 1",
@@ -729,7 +753,7 @@
         "title": "Count backwards within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "TRK"
        },
        "how": "as in the lesson, no number to change",
@@ -741,6 +765,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -780,6 +806,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -804,7 +832,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -819,6 +847,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -844,7 +874,7 @@
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W04",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -1009,7 +1039,7 @@
       "level": "WARN",
       "where": "K.CC.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_backwards_within_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1063,6 +1093,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 6 apples.",
        "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1102,6 +1134,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -1140,6 +1174,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 2. Add 1 counter. What is the number after 2?",
        "form_prompt": "Start at 2. Add 1 counter. What is the number after 2? The number after 2 is ___ .",
        "form": "as on paper",
@@ -1164,7 +1200,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -1179,6 +1215,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 5 is ___ .",
        "form": "as on paper",
@@ -1218,6 +1256,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
        "form_prompt": "Count back from 5. Write the numbers.",
        "form": "as on paper",
@@ -1225,8 +1265,7 @@
        "choices": [],
        "answer": "4, 3, 2, 1, 0",
        "accept": [
-        "4, 3, 2, 1, 0",
-        "4; 3; 2; 1; 0"
+        "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
        "answer_full": "4, 3, 2, 1, 0",
@@ -1255,6 +1294,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1294,6 +1335,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1318,7 +1361,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -1333,6 +1376,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1358,7 +1403,7 @@
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W05",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -1382,6 +1427,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 3 apples.",
        "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1421,6 +1468,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -1459,6 +1508,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 3. Add 1 counter. What is the number after 3?",
        "form_prompt": "Start at 3. Add 1 counter. What is the number after 3? The number after 3 is ___ .",
        "form": "as on paper",
@@ -1483,7 +1534,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -1498,6 +1549,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 4 is ___ .",
        "form": "as on paper",
@@ -1537,6 +1590,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
        "form_prompt": "Write the missing numbers.",
        "form": "as on paper",
@@ -1544,8 +1599,7 @@
        "choices": [],
        "answer": "3, 1",
        "accept": [
-        "3, 1",
-        "3; 1"
+        "3, 1"
        ],
        "paper_answer": "3, 1",
        "answer_full": "3, 1",
@@ -1562,7 +1616,7 @@
         "title": "Count backwards within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "TRK"
        },
        "how": "as in the lesson, no number to change",
@@ -1574,6 +1628,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the box with fewer balls.",
        "form_prompt": "Circle the box with fewer balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1613,6 +1669,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1637,7 +1695,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -1652,6 +1710,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1677,7 +1737,7 @@
         "title": "Order objects and numbers",
         "url": "/lessons/k-order-objects-and-numbers/",
         "week": "W05",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "CARDS"
        },
        "how": "numbers changed",
@@ -1813,7 +1873,7 @@
       "level": "WARN",
       "where": "K.CC.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_backwards_within_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1849,6 +1909,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 6 apples.",
        "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1888,6 +1950,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -1926,6 +1990,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 2. Add 1 counter. What is the number after 2?",
        "form_prompt": "Start at 2. Add 1 counter. What is the number after 2? The number after 2 is ___ .",
        "form": "as on paper",
@@ -1950,7 +2016,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -1965,6 +2031,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 5 is ___ .",
        "form": "as on paper",
@@ -2004,6 +2072,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
        "form_prompt": "Count back from 5. Write the numbers.",
        "form": "as on paper",
@@ -2011,8 +2081,7 @@
        "choices": [],
        "answer": "4, 3, 2, 1, 0",
        "accept": [
-        "4, 3, 2, 1, 0",
-        "4; 3; 2; 1; 0"
+        "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
        "answer_full": "4, 3, 2, 1, 0",
@@ -2041,6 +2110,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Draw 1 worm for each bird.",
        "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2080,6 +2151,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2104,7 +2177,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -2118,6 +2191,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "How many jumps from 1 to 3?",
        "form_prompt": "How many jumps from 1 to 3? ___ jumps",
        "form": "as on paper",
@@ -2142,7 +2217,7 @@
         "title": "The number line",
         "url": "/lessons/k-the-number-line/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": "KL"
        },
        "how": "numbers changed",
@@ -2166,6 +2241,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle 3 apples.",
        "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2205,6 +2282,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "How many counters? Write the number.",
        "form_prompt": "How many counters? Write the number.",
        "form": "as on paper",
@@ -2243,6 +2322,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "Start at 3. Add 1 counter. What is the number after 3?",
        "form_prompt": "Start at 3. Add 1 counter. What is the number after 3? The number after 3 is ___ .",
        "form": "as on paper",
@@ -2267,7 +2348,7 @@
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
         "week": "W02",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TEN"
        },
        "how": "numbers changed",
@@ -2282,6 +2363,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Draw 1 more counter. Write the number.",
        "form_prompt": "Draw 1 more counter. Write the number. 1 more than 4 is ___ .",
        "form": "as on paper",
@@ -2321,6 +2404,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
        "form_prompt": "Write the missing numbers.",
        "form": "as on paper",
@@ -2328,8 +2413,7 @@
        "choices": [],
        "answer": "3, 1",
        "accept": [
-        "3, 1",
-        "3; 1"
+        "3, 1"
        ],
        "paper_answer": "3, 1",
        "answer_full": "3, 1",
@@ -2346,7 +2430,7 @@
         "title": "Count backwards within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "TRK"
        },
        "how": "as in the lesson, no number to change",
@@ -2358,6 +2442,8 @@
        "ccss": [
         "K.CC.C.6"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
        "prompt": "Draw 1 worm for each bird.",
        "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2397,6 +2483,8 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the words.",
        "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2421,7 +2509,7 @@
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "towers_sym"
        },
        "how": "numbers changed",
@@ -2435,6 +2523,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "How many jumps from 1 to 4?",
        "form_prompt": "How many jumps from 1 to 4? ___ jumps",
        "form": "as on paper",
@@ -2459,7 +2549,7 @@
         "title": "The number line",
         "url": "/lessons/k-the-number-line/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": "KL"
        },
        "how": "numbers changed",

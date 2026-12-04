@@ -16,7 +16,7 @@
    "ask": "What is 46,382 rounded to the nearest 1,000?",
    "look_for": {
     "right": "1: 56 · 2: 24,456 · 3: 46,000 · 4: 20 cm",
-    "mistake": "Writes 47,000: rounds up when the hundreds digit is 3."
+    "mistake": "Writes 47,000: rounds up though the hundreds digit is only 3."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 46,382 rounded to the nearest 1,000?",
    "look_for": {
     "right": "1: 56 · 2: 24,456 · 3: 46,000 · 4: 20 cm",
-    "mistake": "Writes 47,000: rounds up when the hundreds digit is 3."
+    "mistake": "Writes 47,000: rounds up though the hundreds digit is only 3."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 26,584 + 13,201?",
    "look_for": {
     "right": "39,785 (no exchange)",
-    "mistake": "Starts on the left and mixes up the columns."
+    "mistake": "Writes 39,795: adds an exchange 1 to the tens, but 8 + 0 is only 8."
    }
   },
   {
@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Line up the digits by place value.",
-   "ask": "What is 17,654 + 2,935?",
+   "ask": "Is Tiny right that 17,654 + 2,935 = 47,004?",
    "look_for": {
     "right": "False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589.",
     "mistake": "Agrees with Tiny: does not line up the digits."
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
-    "mistake": "Forgets to add the exchanged 1 in the next column."
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
-    "mistake": "Forgets to add the exchanged 1 in the next column."
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
   {
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Check every exchange.",
-   "ask": "What is 46,375 + 28,519?",
+   "ask": "Is Kim right that 46,375 + 28,519 = 74,884?",
    "look_for": {
     "right": "False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
     "mistake": "Agrees with Kim: forgets the exchanged 1 ten."

@@ -1,6 +1,6 @@
 {"slug": "g3-multiply-and-divide-by-7",
  "slides": [
-  {"n": 1, "say": "Today we multiply and divide by 7 using 5s and 2s.", "ask": "How can we split 7?", "look_for": {"right": "7 = 5 + 2", "mistake": "Adds 5 + 2 to the product instead of 5 × and 2 ×."}},
+  {"n": 1, "say": "Today we multiply and divide by 7 using 5s and 2s.", "ask": "How can we split 7?", "look_for": {"right": "7 = 5 + 2", "mistake": "Adds 5 + 2 and does not multiply each part."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 5?", "look_for": {"right": "1: 30 · 2: 6:45 · 3: 9 · 4: 42", "mistake": "Writes 6:15 for 15 minutes after 6:30: counts on from 6:00."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is half of 18?", "look_for": {"right": "1: 30 · 2: 6:45 · 3: 9 · 4: 42", "mistake": "Writes 36 for half of 18: doubles instead of halves."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 4 × 5?", "look_for": {"right": "5: 20 · 6: 8 · 7: 3", "mistake": "Writes 15 in the box for 5 + 5 + 5 = ? × 5: gives the total."}},
@@ -18,7 +18,7 @@
   {"n": 16, "say": "Tiny says 7 × 4 = 5 × 4 + 2 = 22.", "ask": "Is Tiny right?", "look_for": {"right": "False: 5 × 4 + 2 × 4 = 20 + 8 = 28.", "mistake": "Circles True: adds 2, not 2 × 4."}},
   {"n": 17, "say": "Find 2 groups of 7, then 10 groups of 7.", "ask": "What is 10 × 7?", "look_for": {"right": "14; 70", "mistake": "Writes 17 for 10 × 7: adds."}},
   {"n": 18, "say": "Count in 7s along the line.", "ask": "What comes after 14?", "look_for": {"right": "21; 35", "mistake": "Writes 20 after 14: adds 6, not 7."}},
-  {"n": 19, "say": "Think of the times 7 fact for each number.", "ask": "What times 7 makes 63?", "look_for": {"right": "2; 9", "mistake": "Writes 8 for 63 ÷ 7: 8 × 7 is 56."}},
+  {"n": 19, "say": "Think of the times 7 fact for each number.", "ask": "What times 7 makes 63?", "look_for": {"right": "2; 9", "mistake": "Writes 8 for 63 ÷ 7: mixes up 7 × 8 = 56 with 7 × 9 = 63."}},
   {"n": 20, "say": "Split 7 into 5 + 2.", "ask": "Which choice multiplies both parts by 9?", "look_for": {"right": "b) 5 × 9 + 2 × 9", "mistake": "Circles a): adds 2, not 2 × 9."}},
   {"n": 21, "say": "Change Sara's 4 weeks into days first.", "ask": "Who is older?", "look_for": {"right": "28 days; Ali is older.", "mistake": "Says Sara: compares 4 and 30 in different units."}}
  ]}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-make-a-whole-with-tenths",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-make-a-whole-with-tenths/warmup-core.json",
+    "support": "lessons/papers/g3-make-a-whole-with-tenths/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-make-a-whole-with-tenths/homework-core.json",
+    "support": "lessons/papers/g3-make-a-whole-with-tenths/homework-support.json"
+   }
+  }
+ ]
+}

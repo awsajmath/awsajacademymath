@@ -16,7 +16,7 @@
    "ask": "What is 2 fifths × 3?",
    "look_for": {
     "right": "1: 8 · 2: 6 fifths = 1 and 1 fifth · 3: 14 · 4: 470",
-    "mistake": "Writing 6 fifteenths."
+    "mistake": "Writes 6 fifteenths for 2: multiplies the denominator by 3 too."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 6 sevenths shared between 2?",
    "look_for": {
     "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
-    "mistake": "Writing 3 fourteenths."
+    "mistake": "Says 3 fourteenths for 6: halves the top and also doubles the bottom."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
-    "mistake": "Writes 3/2 for C: puts the shaded parts over the unshaded parts."
+    "mistake": "Writes 3/2 for 7: puts the shaded parts over the unshaded parts."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The denominator stays the same.",
+   "say": "Tiny divides 8/16 by 4.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The denominator stays the same: 8/16 ÷ 4 = 2/16 .",
-    "mistake": "Agreeing with 2/4."
+    "mistake": "Says yes: divides the denominator 16 by 4 too."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 4/5 ÷ 2?",
    "look_for": {
     "right": "2/5",
-    "mistake": "Dividing the denominator too."
+    "mistake": "Writes 2/10 for 1: halves the top and also doubles the bottom."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "5 does not share into 3, so split every ninth.",
+   "say": "Ali cuts 5/9 of a pizza into 3 equal pieces.",
    "ask": "What fraction is each piece?",
    "look_for": {
     "right": "5/27 ( 5/9 ÷ 3: split every ninth into 3)",

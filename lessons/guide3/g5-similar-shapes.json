@@ -16,7 +16,7 @@
    "ask": "What is 360 − 90 − 90 − 100?",
    "look_for": {
     "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
-    "mistake": "Writing 4,600 for box 2."
+    "mistake": "Writes 4,600 for 2: rounds down, but 50 rounds up."
    }
   },
   {
@@ -88,13 +88,13 @@
    "ask": "Which rectangle has both sides × the same number?",
    "look_for": {
     "right": "B",
-    "mistake": "Choosing the rectangle with only one side changed."
+    "mistake": "Circles C: its length is × 2 but its width is × 3."
    }
   },
   {
    "n": 11,
-   "say": "Turning a shape does not change its sides.",
-   "ask": "Are both sides of A × 2?",
+   "say": "Let's match each side of A to a side of B.",
+   "ask": "Is every side of A × 2 in B?",
    "look_for": {
     "right": "False. 3 × 2 = 6 and 2 × 2 = 4. Every side × 2. Turning does not change it.",
     "mistake": "Saying True because B is turned."
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Adding is not the same as multiplying.",
+   "say": "Compare the matching sides of A and B.",
    "ask": "What is 4 × 2?",
    "look_for": {
     "right": "No. 2 was added to each side. 4 × 2 = 8, not 6.",
-    "mistake": "Saying Yes: 2 more on each side."
+    "mistake": "Says Yes: sees 2 added to each side and thinks that is similar."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "B is smaller, so the scale factor is a half.",
+   "say": "Compare the 6 cm side of A with the 3 cm side of B.",
    "ask": "What is half of 8 cm?",
    "look_for": {
     "right": "y = 4 cm, z = 5 cm",
@@ -159,7 +159,7 @@
    "say": "Every side of a square is the same length.",
    "ask": "If one side of a square is × 3, what are the others?",
    "look_for": {
-    "right": "Yes. same",
+    "right": "Yes. Every side is × the same number, so all squares are similar.",
     "mistake": "Saying No because squares have different sizes."
    }
   }

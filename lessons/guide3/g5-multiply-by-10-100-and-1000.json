@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "Use the Gattegno chart.",
-   "ask": "What is 0.5 × 100?",
+   "ask": "What are 0.3 × 10 and 0.5 × 100?",
    "look_for": {
     "right": "3 and 50",
     "mistake": "Writes 5: jumps up only 1 row on the chart, which is × 10."
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "10 × 10 is only 100.",
+   "say": "Work out each side first, then compare.",
    "ask": "Which sign goes in the box?",
    "look_for": {
     "right": "< (720 is less than 7,200)",
@@ -160,7 +160,7 @@
    "ask": "What is 0.4 × 100?",
    "look_for": {
     "right": "True. False (0.4 × 100 = 40). True.",
-    "mistake": "Saying true for 4."
+    "mistake": "Says true for 0.4 × 100 = 4: moves the digits only 1 place."
    }
   }
  ]

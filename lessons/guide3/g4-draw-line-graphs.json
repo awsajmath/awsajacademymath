@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "51 is a little above the 50 line.",
+   "say": "Look closely at where 51 goes on this scale.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 51 is a little above the 50 line.",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Time goes across, and the scale jumps are equal.",
+   "say": "Read each sentence, then circle True or False.",
    "ask": "Does time go on the vertical axis?",
    "look_for": {
     "right": "False. False. True.",
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Every jump on a scale is the same size.",
+   "say": "Look at the jump between each pair of numbers on Ali's scale.",
    "ask": "What did Ali miss?",
    "look_for": {
     "right": "Ali missed 30. The jumps must all be the same: 10s.",

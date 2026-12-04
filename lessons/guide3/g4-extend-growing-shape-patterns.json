@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Each step adds 1 square.",
+   "say": "Count each step and see what is added.",
    "ask": "How many squares are in step 4?",
    "look_for": {
     "right": "Step 4 has 5 squares (adds 1)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The number added grows by 1 each time.",
+   "say": "Count the new squares in each step.",
    "ask": "How many are added each step?",
    "look_for": {
     "right": "+ 2, then + 3, then + 4: step 4 has 10",
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Each step adds 2, so step 10 has 2 rows of 10.",
+   "say": "Find what each step adds, then think about step 10.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Each step adds 2: step 10 has 20 (2 rows of 10).",
-    "mistake": "Agrees with Tiny: adds 2 to step 10."
+    "mistake": "Agrees with Tiny: adds 2 to the step number."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 7 · 2: True, False, True · 3: 16 · 4: 9, 12, 15 · 5: b) 13 · 6: 13 · 7: Step 7 · 8: 15",
-    "mistake": "Adds the wrong number each step."
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 7 · 2: True, False, True · 3: 16 · 4: 9, 12, 15 · 5: b) 13 · 6: 13 · 7: Step 7 · 8: 15",
-    "mistake": "Adds the wrong number each step."
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
   {

@@ -1319,7 +1319,10 @@
       penPopRender();
     }
     function penPopRender() {
-      const m = curInk(), cl = $('#apTeach').getBoundingClientRect();
+      // the simple toolbar (simplebar.js): the menu floats over the stage's edge above the Pen button, and the slide does
+      // not move or shrink for it (Tim, 5 Dec)
+      const sbPen = root.classList.contains('sb') && $('#sbar [data-sb=pen]');
+      const m = curInk(), cl = (sbPen || $('#apTeach')).getBoundingClientRect();
       let html = '';
       if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen color"></button>`).join('');
       // pen size lives in ⚙ Settings (one place; [ and ] still change it)
@@ -1329,9 +1332,10 @@
       if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
       penPop.innerHTML = html;
       penPop.style.left = Math.max(8, cl.left) + 'px';
+      if (sbPen && penPop.offsetWidth) penPop.style.left = Math.max(8, Math.min(cl.left + cl.width / 2 - penPop.offsetWidth / 2, innerWidth - penPop.offsetWidth - 8)) + 'px';   // whole on screen
       const on = m !== 'point';
       penPop.classList.toggle('on', on);
-      const off = on ? PENOFF : 0;
+      const off = on && !sbPen ? PENOFF : 0;
       if (off !== penOff) { penOff = off; schedule(); }
     }
     penPop.addEventListener('click', e => {

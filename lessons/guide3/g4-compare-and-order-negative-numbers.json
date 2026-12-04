@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
-   "ask": "What is the missing number in 2 hours = ___ minutes?",
+   "ask": "How many minutes are in 2 hours?",
    "look_for": {
     "right": "1: 54 · 2: 120 · 3: 15 · 4: 623",
     "mistake": "Writes 200: thinks 1 hour is 100 minutes."
@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake in that box.",
-   "ask": "What is the missing number in 2 hours = ___ minutes?",
+   "ask": "How many minutes are in 2 hours?",
    "look_for": {
     "right": "1: 54 · 2: 120 · 3: 15 · 4: 623",
     "mistake": "Writes 200: thinks 1 hour is 100 minutes."
@@ -31,7 +31,7 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 1, 0, ___, −2?",
+   "ask": "What number goes between 0 and −2?",
    "look_for": {
     "right": "5: < · 6: −1 · 7: 53",
     "mistake": "Writes 1: forgets the numbers go down past 0."
@@ -40,7 +40,7 @@
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 1, 0, ___, −2?",
+   "ask": "What number goes between 0 and −2?",
    "look_for": {
     "right": "5: < · 6: −1 · 7: 53",
     "mistake": "Writes 1: forgets the numbers go down past 0."
@@ -79,7 +79,7 @@
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
     "right": "−5, −1, 0, 3",
-    "mistake": "Puts −1 before −5."
+    "mistake": "Puts −1 before −5: thinks −1 is less because 1 is less than 5."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "−10 is left of 0, and 5 is right of 0.",
+   "say": "Find −10 and 5 on the number line.",
    "ask": "Is −10 greater than 5?",
    "look_for": {
     "right": "False. −10 is left of 0, 5 is right of 0. −10 < 5.",
@@ -106,7 +106,7 @@
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
     "right": "6, 3, 0, −4, −7",
-    "mistake": "Puts −7 before −4."
+    "mistake": "Puts −7 before −4: thinks −7 is greater because 7 is greater than 4."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which numbers are less than −3?",
    "look_for": {
     "right": "−8 and −5",
-    "mistake": "Circles −1 or −3 too."
+    "mistake": "Circles −1: thinks −1 is less than −3 because 1 is less than 3."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
     "right": "5, −1, −3, −9",
-    "mistake": "Puts −9 before −1."
+    "mistake": "Puts −9 before −1: thinks −9 is greater because 9 is greater than 1."
    }
   },
   {

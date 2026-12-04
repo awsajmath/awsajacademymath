@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-thousands",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-thousands/warmup-core.json",
+    "support": "lessons/papers/g3-thousands/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-thousands/homework-core.json",
+    "support": "lessons/papers/g3-thousands/homework-support.json"
+   }
+  }
+ ]
+}

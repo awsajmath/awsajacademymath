@@ -12,6 +12,8 @@ Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg
 Added Dec 2026 (picture fixes): `school.svg` (kind `mapschool`) and `playground_slide.svg` (kind `mapslide`), the icons on the
 Explore mapping school map.
 
+Added for the Grade 1 picture fixes (Dec 2026): `automobile.svg` (kind `automobile`, a car).
+
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 
 ```

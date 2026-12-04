@@ -16,7 +16,7 @@
    "ask": "What is 7,350 to the nearest 1,000?",
    "look_for": {
     "right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000",
-    "mistake": "Writing 8,000."
+    "mistake": "Writes 8,000: looks at the 5 tens, not the 3 hundreds."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many meters are in 3 km?",
    "look_for": {
     "right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000",
-    "mistake": "Writing 300 m."
+    "mistake": "Writes 300 m: multiplies by 100, not 1,000."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What type of angle is it?",
    "look_for": {
     "right": "acute",
-    "mistake": "Calling it obtuse."
+    "mistake": "Circles obtuse: thinks long arms make a big angle."
    }
   },
   {
@@ -97,25 +97,25 @@
    "ask": "Which angles are obtuse?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling a reflex angle."
+    "mistake": "Circles D: thinks a right angle (90°) is obtuse."
    }
   },
   {
    "n": 12,
-   "say": "The angle is less than a right angle.",
+   "say": "Compare the angle with a right angle first.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Tiny read the wrong scale. The angle is acute: 40°.",
-    "mistake": "Agreeing with 140°."
+    "mistake": "Says true: reads the outer scale, not the one that starts at 0."
    }
   },
   {
    "n": 13,
-   "say": "91° is more than 90°.",
+   "say": "Remember that a right angle is exactly 90°.",
    "ask": "What type of angle is it?",
    "look_for": {
     "right": "obtuse (more than 90°)",
-    "mistake": "Calling it right."
+    "mistake": "Circles right: thinks 91° is close enough to 90°."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What type of angle is 89°?",
    "look_for": {
     "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: 360 − 70 = 290°",
-    "mistake": "Calling 89° right."
+    "mistake": "Circles right for 3: thinks 89° is close enough to 90°."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What type of angle is 122°?",
    "look_for": {
     "right": "1: obtuse · 2: 40",
-    "mistake": "Calling it reflex."
+    "mistake": "Writes 140 for 2: reads the outer scale, not the one that starts at 0."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which angles are acute?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling a right angle."
+    "mistake": "Circles B: does not compare each angle with a right angle first."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "90; scale (the angle is 40°)",
-    "mistake": "Agreeing with 140°."
+    "mistake": "Writes 180 in the first box: mixes up an acute angle with a straight line."
    }
   }
  ]

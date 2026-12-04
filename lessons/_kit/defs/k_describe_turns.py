@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Circle the turn.", svg=T_("left", 0.5), work=fr(QH), a="half turn"),
         dict(stars=1, prompt="Circle the turn.", svg=T_("down", 0.25), work=fr(QH), a="quarter turn"),
         dict(stars=1, prompt="Circle the turn.", svg=T_("right", 1), work=fr(HF), a="full turn"),
-        dict(stars=2, prompt="What turn is it?", svg=T_("up", 0.75), work=mc(["quarter turn", "half turn", "three-quarter turn"]),
+        dict(stars=2, wide=True, prompt="What turn is it?", svg=T_("up", 0.75), work=mc(["quarter turn", "half turn", "three-quarter turn"]),
              a="c) three-quarter turn"),
         dict(stars=2, prompt="The arrow turns. What turn is it?", svg=before_after("left", "right"), work=mc(MC3), a="b) half turn"),
         dict(stars=2, prompt="The arrow makes a half turn. Draw the end arrow.", svg=before_after("up", "down", write=True, vertical=True),
