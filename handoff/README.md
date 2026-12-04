@@ -67,6 +67,23 @@ There are 7 sessions, one per grade, titled "Picture audit PK4", "Picture audit 
   - the line plot header has a stray "=";
   - tap bubbles can cover Start again.
 
+## Usage limit hit, 4 Dec, about 03:40 UTC
+These agents were stopped mid-work. Their work in progress was committed as "WIP" and pushed:
+- `audit-assessments`
+- `checker-fixes`
+- `paper-pilot`
+- `tools-frame`
+
+The hand redraw in progress is in `handoff/mockups/hands/`. Check each WIP before merging.
+
+## Merged to main since
+- `lesson-list` (week by week);
+- `audit-cards` (037a07dfd).
+
+## New from Tim
+- **Lesson list:** give each unit its own color, so the page isn't all blue and teal.
+- **Tools:** put the less-used buttons behind a settings gear (see `TOOLS_PLAN.md`).
+
 ## Waiting on Tim (mockups done, recommendations)
 - **Choices: DECIDED by Tim (4 Dec).**
   - **Check problems:** option 3's blue letter circles, but no box around the numbers (as in option 4). Choices sit at the bottom of the card, leaving room in the middle to work the problem out. Always leave work room.

@@ -33,7 +33,16 @@ Teachers and students use the tools by hand on a large Promethean board. Every t
   - With reduced motion turned on, nothing loops; the steps are still tappable.
   - Steps come from the per-problem data, with the lesson guide's steps as a fallback.
 
-## Bug that triggered this
+## Tim, 4 Dec (later): too many buttons
+Looking at the times chart (Row −, Column −, Product ?, 10 | 12, Undo, Again, Answer), Tim felt there were too many buttons at once. Put the less-used ones behind **one big settings gear per tool**.
+- **Always visible:** the picture, plus Load this problem, Show answer, Show steps and Start again.
+- **Behind the gear:**
+  - tool options such as 10 | 12 and Five frame | Ten frame;
+  - Undo, pen, A− / A+;
+  - Feedback.
+- **The gear opens one large panel of big buttons on the tool,** not a small dropdown. It closes with one tap.
+
+
 On a ½ vs 5/10 fraction bar problem, loading the problem drew only the 5/10 bar, not the ½. Rule from now on: **Load this problem must encode the whole problem.** A test checks that every number and model in the problem appears in the loaded tool.
 
 ## Work
