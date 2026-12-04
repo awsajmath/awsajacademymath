@@ -12,14 +12,15 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
-  const W = 800, TRAY = 116, TB = 88, TP = 104, BIG = 112, SMALL = 74, MAX = 60;
+  const W = 800, TRAY = 116, TB = 92, TP = 106, BIG = 140, SMALL = 92, MAX = 60;
   const KW = { apple: 'apple', ball: 'ball', car: 'car', teddy: 'teddy', star: 'star', flower: 'flower', fish: 'fish', cup: 'cup', spoon: 'spoon', cube: 'cube', sock: 'sock', leaf: 'leaf' };
   const kindOf = k => KW[String(k || '').toLowerCase()] || 'ball';
   const colOf = (k, c) => W2.colHex(c) || W2.COLN[W2.KIND_COL[k] || 'red'];
   const HOOPS = [[208, 1], [592, 2]], HRX = 186, HRY = 150, HY = TRAY + 166;
   const nameP = k => k === 'teddy' ? 'Teddies' : k === 'fish' ? 'Fish' : k[0].toUpperCase() + k.slice(1) + 's';
-  // the drawing's height: the pictures, the hoops, and the room's shape (the mat fills the tool: fluid 'both')
-  const need = s => Math.max(TRAY + (s.hoops ? 340 : 260), ...s.it.map(it => it.y + it.z / 2 + 16));
+  // the drawing's height: the pictures, the hoops, and the room's shape (the mat fills the tool: fluid 'both'); with no
+  // hoops the mat is as short as one row of big pictures needs, so the pictures draw big (Tim, 4 Dec)
+  const need = s => Math.max(TRAY + (s.hoops ? 340 : BIG + 52), ...s.it.map(it => it.y + it.z / 2 + 16));
   const H = (s, rm) => { const n = need(s); return rm && rm.w > 60 && rm.h > 60 ? Math.round(Math.max(n, Math.min(TRAY + 640, W * rm.h / rm.w))) : n; };
   const inHoop = (s, it) => { if (!s.hoops) return 0; for (const [hx, h] of HOOPS) if (((it.x - hx) / HRX) ** 2 + ((it.y - HY) / HRY) ** 2 <= 1) return h; return 0; };
   function layout(s) { let x = 20, y = TRAY + 20, rowH = 0; s.it.forEach(it => { if (x + it.z > W - 20) { x = 20; y += rowH + 12; rowH = 0; } it.x = x + it.z / 2; it.y = y + it.z / 2; x += it.z + 12; rowH = Math.max(rowH, it.z); }); }
