@@ -69,7 +69,7 @@ L = dict(
              work=fr("{B} pencils"), a="12 (40 ÷ 4 = 10, 8 ÷ 4 = 2)", multistep=True),
         dict(stars=3, prompt="Omar and his 2 friends share 63 stickers equally. How many stickers does each child get?",
              work=fr("{B} stickers"), a="21 (3 children: 60 ÷ 3 = 20, 3 ÷ 3 = 1)", multistep=True),
-        dict(stars=3, prompt="Compare. Write <, > or =.", work=big("88 ÷ 4 {B} 66 ÷ 3"), a="= (both are 22)"),
+        dict(stars=3, prompt="Compare. Write &lt;, &gt; or =.", work=big("88 ÷ 4 {B} 66 ÷ 3"), a="= (both are 22)"),
     ],
     exit=[
         dict(wide=True, prompt="Find 64 ÷ 2. Divide each part.", svg=pwd(64, [60, 4], 2), a="30 + 2 = 32"),

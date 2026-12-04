@@ -1,0 +1,170 @@
+/* home/home.js: My class, Today and This week. Site colors only (var(--paper), var(--ink) ...), so the dark theme follows. */
+.hm-wrap{padding:18px 40px 0;background:var(--paper)}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;font-size:17px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap}
+.hm-btn.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hm-btn:disabled{opacity:.55;cursor:default}
+.hm-link-btn{font:inherit;font-size:16px;font-weight:600;background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:50px;min-width:56px;padding:0 6px}
+.hm-setupcard{display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:2px solid var(--ink);border-radius:18px;padding:16px 20px;background:var(--bg)}
+.hm-setupcard>div{flex:1 1 380px}
+.hm-setupcard h2{font-size:28px;margin:0 0 4px}
+.hm-setupcard p{font-size:17px;margin:0;color:var(--ink-2)}
+.hm-classline{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--ink-2)}
+.hm-classline b{color:var(--ink)}
+.hm-banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:10px 14px;border-radius:12px;background:#FFF4DC;color:#5A3D00;border:1px solid #E8D2A8;font-size:17px}
+.hm-banner>span{flex:1 1 300px}
+.hm-banner .hm-btn{min-height:44px;font-size:16px}
+/* the pacing chip that replaced the pacing tabs */
+.hm-pacechip{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;border:2px solid #0F7C7A;border-radius:999px;padding:2px 6px 2px 16px;font-size:16px;color:var(--ink);background:var(--paper)}
+.hm-pacechip button{font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:none;border:0;border-left:1px solid var(--line-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:50px;min-width:64px;padding:0 12px}
+/* the My class panel */
+.hm-scrim{position:fixed;inset:0;z-index:9994;background:rgba(20,16,12,.35)}
+.hm-panel{position:fixed;right:0;top:0;bottom:0;width:min(560px,100vw);z-index:9995;background:var(--paper);color:var(--ink);border-left:1px solid var(--line);box-shadow:-16px 0 40px rgba(20,16,12,.18);display:flex;flex-direction:column}
+.hm-ph{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.hm-ph>b{font-size:22px;flex:1}
+.hm-x{display:inline-grid;place-items:center;width:52px;height:50px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);cursor:pointer}
+.hm-pb{padding:4px 22px 12px;overflow:auto;flex:1}
+.hm-pf{padding:12px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end}
+.hm-sec{padding:12px 0 16px;border-bottom:1px solid var(--line)}
+.hm-sec h3{font-size:18px;margin:0 0 4px}
+.hm-sub{font-size:15px;color:var(--ink-2);margin:0 0 10px}
+.hm-grades{display:flex;gap:8px;flex-wrap:wrap}
+.hm-grades button{min-width:56px;height:56px;border-radius:12px;border:1px solid rgba(26,22,20,.3);font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+.hm-grades button[aria-pressed="true"]{outline:4px solid var(--ink);outline-offset:2px}
+.hm-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.hm-seg button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:60px;padding:8px 12px;border-radius:12px;border:2px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+.hm-seg button b{font-size:17px}
+.hm-seg button small{font-size:14px;color:var(--ink-2)}
+.hm-seg button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.hm-seg button[aria-pressed="true"] small{color:var(--paper)}
+.hm-iv{display:grid;gap:8px;margin-bottom:10px}
+.hm-iv label{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:10px;font-size:16px;font-weight:600}
+.hm-iv select{min-height:48px;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);padding:0 10px}
+.hm-checks{display:grid;gap:6px}
+.hm-checks button{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.hm-checks button i{flex:none;width:30px;height:30px;border-radius:8px;border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:18px}
+.hm-checks button[aria-checked="true"] i{background:var(--ink);color:var(--paper)}
+.hm-checks button span{display:flex;flex-direction:column}
+.hm-checks button b{font-size:16px}
+.hm-checks button small{font-size:14px;color:var(--ink-2)}
+.hm-link{display:block;width:100%;margin-top:8px;min-height:44px;font:inherit;font-size:14px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);padding:0 10px;box-sizing:border-box}
+@media (max-width:700px){.hm-wrap{padding:14px 16px 0}.hm-seg{grid-template-columns:1fr}}
+/* Today + This week (Simplify 1, mockup handoff/simplify/01-today.png) */
+#maToday{display:grid;gap:14px;padding-bottom:20px}
+.hm-head{display:flex;align-items:flex-end;gap:10px 24px;flex-wrap:wrap}
+.hm-head h2{font-size:36px;margin:0;line-height:1}
+.hm-head .hm-classline{margin:0 0 0 auto;flex-wrap:wrap}
+.hm-k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:0 0 6px}
+.hm-today{display:grid;grid-template-columns:150px 1fr;border:1px solid var(--line-2);border-radius:18px;overflow:hidden;background:var(--paper);box-shadow:0 2px 0 rgba(26,22,20,.08)}
+.hm-big{display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px}
+.hm-big span{font-size:84px;font-weight:800;line-height:.9;letter-spacing:-.03em}
+.hm-big small{font-size:15px;font-weight:700}
+.hm-main{padding:16px 22px 18px;min-width:0}
+.hm-pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.hm-pill{font-size:14.5px;font-weight:700;border:1px solid var(--line-2);border-radius:999px;padding:3px 12px;color:var(--ink);background:var(--paper)}
+.hm-pill.now{background:#F6C96A;border-color:#E0B04F;color:#1A1614}
+.hm-title{font-size:34px;line-height:1.1;margin:0 0 4px}
+.hm-sub2{font-size:16px;color:var(--ink-2);margin:0 0 12px}
+.hm-sub2 b{color:var(--ink)}
+.hm-acts{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.hm-teachcol{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.hm-teach{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:72px;min-width:200px;padding:0 30px;border-radius:16px;background:var(--ink);color:var(--paper);font-size:28px;font-weight:800;text-decoration:none;box-shadow:0 0 0 3px var(--yellow, #F6C96A)}
+.hm-none{display:inline-flex;align-items:center;min-height:72px;font-size:17px;color:var(--ink-2)}
+.hm-week{margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.hm-chips{display:flex;gap:8px;flex-wrap:wrap}
+.hm-chip{display:inline-flex;align-items:center;gap:6px;min-height:48px;max-width:100%;padding:4px 14px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;font-size:15.5px;cursor:pointer;text-align:left}
+.hm-chip[aria-pressed="true"]{border:2px solid var(--ink);background:var(--bg)}
+.hm-tag{font-size:13px;font-weight:700;background:#F6C96A;color:#1A1614;border-radius:999px;padding:1px 8px}
+@media (max-width:700px){.hm-today{grid-template-columns:1fr}.hm-big{flex-direction:row;align-items:center}.hm-big span{font-size:48px}.hm-title{font-size:26px}.hm-head .hm-classline{margin-left:0}}
+.hm-pill.pace{background:#DDF0EE;border-color:#8CC5C1;color:#0B5452}
+/* Assessments: This week by day, and the Assessment calendar (Simplify 5, mockup handoff/simplify/05-assessment-week.png) */
+.hm-assess{border:2px solid var(--ink);border-radius:16px;padding:12px 18px;background:var(--paper)}
+.hm-ahead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hm-ahead .hm-k{margin:0}
+.hm-ahead .hm-sub2{margin:0}
+.hm-ahead .hm-link-btn{margin-left:auto}
+.hm-assess ul,.hm-calwk ul{list-style:none;margin:6px 0 0;padding:0}
+.hm-arow{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.hm-arow:first-child{border-top:0}
+.hm-aday{font-size:18px}
+.hm-aname{display:flex;flex-direction:column;min-width:0}
+.hm-aname small{font-size:13.5px;color:var(--ink-2)}
+.hm-aname span{font-size:17px;font-weight:600}
+.hm-alinks{display:flex;gap:4px}
+.hm-alinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.hm-alinks small{font-size:14px;color:var(--ink-2)}
+.hm-cal{position:fixed;inset:0;z-index:9995;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+.hm-cal .hm-ph{background:var(--paper);flex-wrap:wrap}
+.hm-cal .hm-ph>b{flex:0 0 auto}
+.hm-cal .hm-ph>.hm-sub2{flex:1}
+.hm-calb{overflow:auto;padding:12px 40px 40px;display:grid;gap:8px;align-content:start}
+.hm-calwk{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.hm-calwk.now{border:2px solid var(--ink);box-shadow:0 0 0 3px #F6C96A}
+.hm-calwk .hm-sub2{margin:8px 0}
+.hm-calrail b{display:block;font-size:20px}
+.hm-calrail small{font-size:14px;color:var(--ink-2)}
+@media (max-width:700px){.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
+@media print{html.hm-cal-open body>*:not(#maCalHost){display:none!important}html.hm-cal-open .hm-cal{position:static}html.hm-cal-open .hm-calb{overflow:visible}html.hm-cal-open .hm-cal .hm-btn,html.hm-cal-open .hm-x{display:none}}
+/* Print today's pack (Simplify 4, mockup handoff/simplify/04-print-pack.png) */
+.hm-acts{flex-wrap:nowrap}
+.hm-pack{flex:0 1 480px;border:1px solid var(--line-2);border-radius:14px;padding:10px 14px 12px;background:var(--paper);display:flex;flex-direction:column;gap:6px}
+.hm-packh{display:flex;align-items:center;gap:8px;margin:0;font-size:18px}
+.hm-pack>.hm-sub2{margin:0 0 4px;font-size:14.5px}
+.hm-packparts{display:grid;gap:5px}
+.hm-packparts button{display:flex;align-items:center;gap:10px;min-height:48px;padding:3px 10px;border-radius:10px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.hm-packparts button[aria-checked="true"]{background:#FFF4DC;border-color:#E8D2A8;color:#1A1614}
+.hm-packparts button[aria-checked="true"] small{color:#4A3F35}
+.hm-packparts i{flex:none;width:28px;height:28px;border-radius:7px;border:2px solid currentColor;display:grid;place-items:center;font-style:normal;font-weight:800}
+.hm-packparts button[aria-checked="true"] i{background:#1A1614;color:#fff;border-color:#1A1614}
+.hm-packparts span{display:flex;flex-direction:column;line-height:1.15}
+.hm-packparts b{font-size:15.5px}
+.hm-packparts small{font-size:13.5px;color:var(--ink-2)}
+.hm-packgo{width:100%;margin-top:4px}
+.hm-pack .hm-link-btn{align-self:center}
+.hm-link-btn:disabled{opacity:.55;cursor:default}
+@media (max-width:900px){.hm-acts{flex-wrap:wrap}.hm-pack{margin-left:0;max-width:none}}
+/* Teach + Parts (Tim, 4 Dec: "Teach and Parts buttons") */
+.hm-tp{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.hm-partsbig{min-height:72px;font-size:22px;font-weight:800;padding:0 22px;border:2px solid var(--ink);border-radius:16px}
+.hm-chipw{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line-2);border-radius:14px;padding:3px;background:var(--paper);max-width:100%}
+.hm-chipw.on{border:2px solid var(--ink);background:var(--bg)}
+.hm-chipw .hm-chip{border:0;background:transparent}
+.hm-chipw .hm-chip[aria-pressed="true"]{border:0;background:transparent}
+.hm-chipacts{display:inline-flex;gap:4px}
+.hm-chipacts .ll-b{min-height:44px;padding:0 10px;font-size:15px;gap:6px}
+.hm-todayas{margin-top:12px;border:2px solid #B3261E;border-radius:12px;padding:6px 12px;background:var(--paper)}
+.hm-todayas .hm-k{margin:4px 0 0;color:#B3261E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-todayas .hm-k{color:#F28B82}}
+.hm-todayas ul{list-style:none;margin:0;padding:0}
+.hm-parts{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9995;width:min(820px,96vw);max-height:92vh;overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 20px 60px rgba(20,16,12,.35);padding-bottom:10px}
+.hm-pt{display:flex;flex-direction:column;flex:1;min-width:0}
+.hm-pt b{font-size:22px}
+.hm-pt small{font-size:15px;color:var(--ink-2)}
+.hm-plist{list-style:none;margin:0;padding:6px 18px}
+.hm-plist li{display:grid;grid-template-columns:1fr 104px 104px 104px;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.hm-plist li:first-child{border-top:0}
+.hm-pn{display:flex;flex-direction:column;min-width:0}
+.hm-pn b{font-size:18px}
+.hm-pn small{font-size:14px;color:var(--ink-2)}
+.hm-pb2{min-height:52px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.hm-pb2.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hm-pb2:disabled{opacity:.6;cursor:default}
+.hm-coming{display:grid;place-items:center;min-height:52px;font-size:15px;color:var(--ink-2);border:1px dashed var(--line-2);border-radius:12px}
+.hm-coming.wide{grid-column:2 / 5}
+@media (max-width:700px){.hm-plist li{grid-template-columns:repeat(3,1fr)}.hm-pn{grid-column:1 / 4}.hm-coming.wide{grid-column:1 / 4}.hm-chipw{flex-wrap:wrap}}
+/* the teacher's place: on track / behind / ahead, catch-up, Mark taught, due assessments (Tim, 4 Dec, "When a class falls behind") */
+.hm-track{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;font-size:15.5px;font-weight:600;color:var(--ink-2)}
+.hm-track.behind{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #B0500A;background:#FFF1E4;color:#6B3207;font:inherit;font-size:15.5px;font-weight:700;cursor:pointer}
+.hm-catch{border:1px solid var(--line-2);border-radius:14px;padding:10px 14px;margin:0 0 12px;background:var(--bg);display:grid;gap:10px}
+.hm-catch .hm-k{margin:0}
+.hm-csec{display:grid;gap:4px;justify-items:start}
+.hm-csec b{font-size:16.5px}
+.hm-csec .hm-sub2{margin:0}
+.hm-csec ul{margin:0;padding-left:20px;font-size:16px}
+.hm-csec small{color:var(--ink-2);font-size:14px}
+.hm-taught{min-height:50px;font-size:16px;margin-top:4px}
+.hm-tag.cal{background:var(--paper);border:1px solid var(--ink-2);color:var(--ink)}
+.hm-due{display:inline-block;font-size:12.5px;font-weight:800;background:#B3261E;color:#fff;border-radius:999px;padding:1px 7px;margin-right:6px;vertical-align:middle}
+.hm-arow.due .hm-aname span{color:#B3261E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-arow.due .hm-aname span{color:#F28B82}}
+.hm-arow{grid-template-columns:auto 1fr auto}
+.hm-aday{min-width:48px}
