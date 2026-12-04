@@ -42,3 +42,9 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 ## Show steps for every problem (Tim, from item 14)
 - Where an answer is revealed ("Show answer", "Show solution", "Show steps"), the solution is **worked step by step**: each click shows the next step, cleanly animated, for **all** problems, on slides and in tools.
 - This joins the tool frame work, which already has Show steps (tools-frame branch), and should reuse the same step engine.
+
+## Warm-up, homework and quiz delivery (Tim, 4 Dec)
+- **Weekly quizzes: each pacing gets its own quiz.** Standard, Priority and Essential each get a quiz built from the lessons that pacing taught that week. The 2 or 3 spaced review questions can be shared across pacings. They appear in the assessment strip for each week of each pacing tab.
+- **Warm-up and homework go with each lesson:** every lesson gets a **Warm-up** button and a **Homework** button (lesson page and lesson row). It is the same paper whatever the pacing, because a slower pacing just reaches the lesson later.
+- **Two levels per paper:** **Support** (more pictures, smaller numbers, fewer words) and **Core**. The teacher chooses per student. Keys for both.
+- Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
