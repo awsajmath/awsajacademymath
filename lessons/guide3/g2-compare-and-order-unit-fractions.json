@@ -34,7 +34,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "A: 1/4 · B: 5 kg > 2 kg · C: 6",
-    "mistake": "Writing 1 over 3: counting the parts not shaded."
+    "mistake": "Writes 1/3: counts the parts not shaded, not all 4 parts."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "More equal parts in the same whole make smaller parts.",
-   "ask": "Which is smaller, 1 sixth or 1 fifth?",
+   "ask": "Which is smaller, 1 fifth or 1 seventh?",
    "look_for": {
-    "right": "1 sixth",
-    "mistake": "Saying the greater denominator is the greater fraction."
+    "right": "1 seventh",
+    "mistake": "Says 1 fifth: thinks 1/7 is bigger because 7 is bigger."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which is greater, 1 fourth or 1 third?",
    "look_for": {
     "right": "1/4 < 1/3",
-    "mistake": "Saying the rule backwards."
+    "mistake": "Writes 1/4 > 1/3: thinks 4 is more, so 1 fourth is bigger."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "Which is greater, 1 half or 1 fourth?",
    "look_for": {
     "right": "1/2 > 1/4",
-    "mistake": "Shading the whole bar."
+    "mistake": "Writes 1/2 < 1/4: compares the denominators 2 and 4."
    }
   },
   {
    "n": 11,
-   "say": "Eighths are smaller parts than thirds.",
+   "say": "Tiny compares 1/8 and 1/3, so let's look at the bars.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1/8 < 1/3: eighths are smaller parts than thirds.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says True: thinks 8 is more than 3, so 1/8 is bigger."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which fraction is the greatest?",
    "look_for": {
     "right": "1/2, 1/4, 1/6, 1/10",
-    "mistake": "Starting with 1 tenth."
+    "mistake": "Starts with 1/10: orders the denominators, biggest first."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which is greater, 1 seventh or 1 eighth?",
    "look_for": {
     "right": "1/7 > 1/8 and 1/10 < 1/8",
-    "mistake": "Writing both signs the wrong way."
+    "mistake": "Writes 1/7 < 1/8: thinks 8 parts make bigger parts."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which fraction is the smallest?",
    "look_for": {
     "right": "1/9, 1/7, 1/5, 1/2",
-    "mistake": "Writing 1 half first."
+    "mistake": "Writes 1/2 first: thinks the smallest denominator makes the smallest fraction."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "Which fractions are less than 1 fourth?",
    "look_for": {
     "right": "1/6 and 1/10",
-    "mistake": "Circling 1 third."
+    "mistake": "Circles 1/3: thinks 3 is less than 4, so 1/3 is less."
    }
   },
   {
    "n": 18,
-   "say": "Tenths are smaller parts than sixths.",
+   "say": "Mo says 1/10 is greater than 1/6, so let's look at the bars.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths.",

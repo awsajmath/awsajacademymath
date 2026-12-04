@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fact families - addition facts",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Fact_families_addition_facts-exit-1",
+   "n": 1,
+   "prompt": "Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.",
+   "kind": "text",
+   "answer_line": "___ = ___ + ___\n___ = ___ + ___",
+   "read_aloud": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\"",
+   "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3",
+   "source_lesson": {
+    "title": "Fact families - addition facts",
+    "url": "lessons/k-fact-families-addition-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 = 6 + 1 and 7 = 1 + 6",
+   "answer_full": "7 = 6 + 1 and 7 = 1 + 6",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> = <span class=\"box\"></span> + <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> = <span class=\"box\"></span> + <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 2 facts for 6, 1 and 7 with the whole first.",
+    "ell": "Read the question aloud and point to the parts and the whole.",
+    "tier2": "Read aloud; let them draw a part-whole model first."
+   }
+  },
+  {
+   "id": "K_Fact_families_addition_facts-exit-2",
+   "n": 2,
+   "prompt": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.\"",
+   "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3",
+   "source_lesson": {
+    "title": "Fact families - addition facts",
+    "url": "lessons/k-fact-families-addition-facts/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 5 is the whole. 5 = 3 + 2",
+   "answer_full": "No. 5 is the whole. 5 = 3 + 2",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check 3 = 5 + 2.",
+    "ell": "Read “Is this right?” aloud; thumbs up or down before writing.",
+    "tier2": "Read aloud; let them point to the whole on the model first."
+   }
+  }
+ ]
+}

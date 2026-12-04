@@ -35,12 +35,12 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
   const b = await chromium.launch();
-  const ITEMS = formItems('lessons/tests/g5-algebra/items.json', 'standard', 'pre');
+  const ITEMS = formItems('lessons/tests/g5-operations-and-algebra/items.json', 'standard', 'pre');
   const N = ITEMS.length;
 
   for (const layout of ['aplus', 'classic']) {
     const L = `unit assessment, student view (${layout})`;
-    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf&layout=${layout}`);
+    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf&layout=${layout}`);
     ok(layout !== 'aplus' || await p.evaluate(() => document.documentElement.classList.contains('aplus')), `${L}: A+ layout is on`);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
@@ -74,7 +74,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
   { // key view (DESIGN_RULES 4b): Show steps one at a time (Next, Back, Start over, "Step k of n"); Show answer = the final answer only
     const L = 'unit assessment, key view';
-    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf&layout=aplus');
+    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf&layout=aplus');
     ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-kp').length), `${L}: the key view has Show steps`);
     await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200);
     for (const [i, it] of ITEMS.entries()) {

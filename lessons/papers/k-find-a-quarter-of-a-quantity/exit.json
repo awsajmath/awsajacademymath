@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a quarter of a quantity",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_a_quarter_of_a_quantity-exit-1",
+   "n": 1,
+   "prompt": "Share 16 into 4 equal groups.",
+   "kind": "number",
+   "answer_line": "A quarter of 16 is ___ .",
+   "read_aloud": "Say: \"Share 16 into 4 equal groups.\" Point to the picture.",
+   "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)",
+   "source_lesson": {
+    "title": "Find a quarter of a quantity",
+    "url": "lessons/k-find-a-quarter-of-a-quantity/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 498.0 218.0\" width=\"498.0\" height=\"218.0\"><svg x=\"0\" y=\"0\" width=\"322.0\" height=\"82.0\" viewBox=\"0 0 322 82\"><circle cx=\"21.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"21.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"21.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"61.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"141.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"181.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"221.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"261.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"301.0\" cy=\"61.0\" r=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"98.0\" width=\"498.0\" height=\"120.0\" viewBox=\"0 0 498 120\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"186\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"312\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"438\" cy=\"60\" r=\"54\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/></svg></svg>",
+   "work": "<p class=\"frame\">A quarter of 16 is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we share 16.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Find_a_quarter_of_a_quantity-exit-2",
+   "n": 2,
+   "prompt": "A quarter is 5. How many in all?",
+   "kind": "number",
+   "answer_line": "There are ___ in all.",
+   "read_aloud": "Say: \"A quarter is 5. How many in all?\" Point to the picture.",
+   "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)",
+   "source_lesson": {
+    "title": "Find a quarter of a quantity",
+    "url": "lessons/k-find-a-quarter-of-a-quantity/",
+    "problem": "Exit 2"
+   },
+   "answer": "20",
+   "answer_full": "20",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 128\" width=\"530\" height=\"128\"><circle cx=\"64\" cy=\"64\" r=\"58\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"32.0\" cy=\"48.0\" r=\"12.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"64.0\" cy=\"48.0\" r=\"12.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"96.0\" cy=\"48.0\" r=\"12.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"48.0\" cy=\"80.0\" r=\"12.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"80.0\" cy=\"80.0\" r=\"12.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"198\" cy=\"64\" r=\"58\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" stroke-dasharray=\"8 6\" data-cell=\"0\"/><text x=\"198.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#888\" text-anchor=\"middle\">?</text><circle cx=\"332\" cy=\"64\" r=\"58\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" stroke-dasharray=\"8 6\" data-cell=\"0\"/><text x=\"332.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#888\" text-anchor=\"middle\">?</text><circle cx=\"466\" cy=\"64\" r=\"58\" fill=\"white\" stroke=\"#888\" stroke-width=\"3\" stroke-dasharray=\"8 6\" data-cell=\"0\"/><text x=\"466.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#888\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> in all.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem a quarter is 5.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

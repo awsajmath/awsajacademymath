@@ -16,7 +16,7 @@
    "ask": "What is 1 tenth of 250?",
    "look_for": {
     "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
-    "mistake": "Writing 2.5 or 2,500."
+    "mistake": "Writes 2.5 for 2: divides 250 by 100, not by 10."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3/8 of 56?",
    "look_for": {
     "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
-    "mistake": "Writing 7, only 1 eighth."
+    "mistake": "Writes 7 for 5: finds 1/8 of 56 but does not multiply by 3."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "Is the blue part more or less than half?",
    "look_for": {
     "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
-    "mistake": "Saying more because 3 and 8 look big."
+    "mistake": "Says more for 7: thinks 3/8 is more than 1/2 because 8 is bigger."
    }
   },
   {
    "n": 6,
    "say": "Find the fraction of the circle, then the fraction of the total.",
-   "ask": "What is 3/5 of 30?",
+   "ask": "What fraction of the circle is blue?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 6, only 1 fifth."
+    "right": "3/5: 3 of the 5 equal sectors are blue.",
+    "mistake": "Says 3/2: compares the blue sectors with the other sectors, not the whole."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The same fraction of a bigger total is more.",
+   "say": "Find 3/8 of each school's total.",
    "ask": "Is the statement true?",
    "look_for": {
     "right": "False. A: 3/8 of 64 = 24. B: 3/8 of 96 = 36.",
@@ -142,7 +142,7 @@
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Circling c) without checking."
+    "mistake": "Circles c): but car and bike are each 1/8, the same."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What fraction have fewer than 3 TVs?",
    "look_for": {
     "right": "5/10 = 1/2",
-    "mistake": "Including 3 TVs."
+    "mistake": "Writes 9/10: counts the 3 TVs sector too."
    }
   },
   {

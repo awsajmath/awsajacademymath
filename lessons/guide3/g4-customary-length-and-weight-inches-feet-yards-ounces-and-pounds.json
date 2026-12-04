@@ -123,12 +123,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 80 ounces",
+    "right": "24",
     "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
    }
   },
   {
    "n": 15,
+   "say": "Count the feet in both yards.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writing 5 (2 + 3)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "1 pound is 16 ounces.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "64",
+    "mistake": "Writing 20 (4 + 16)."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the first row.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "60, 72, 84",
+    "mistake": "Writing 61, 62."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Start with 6 × 16.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "96, 112",
+    "mistake": "Writing 22 (6 + 16)."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Pounds to ounces: multiply by 16.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "80 ounces",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,16 +182,16 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the best estimate for the height of a door?",
    "look_for": {
-    "right": "1: b) 7 feet · 2: b) 4 pounds",
+    "right": "b) 7 feet",
     "mistake": "Picks a) 7 inches: does not picture the size of the unit."
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Change to the same unit before you compare.",
    "ask": "Which sign goes between 3 pounds and 50 ounces?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Each foot is 12 inches, so multiply by 12.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -164,12 +209,21 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Two steps: change the feet, then add the inches.",
    "ask": "How tall is Hamad in inches?",
    "look_for": {
     "right": "54 inches (4 × 12 = 48, 48 + 6 = 54)",
     "mistake": "Writes 48: forgets the 6 inches."
+   }
+  },
+  {
+   "n": 25,
+   "say": "In this problem all 4 choices say 4.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "b) 4 pounds",
+    "mistake": "Circling a) 4 ounces."
    }
   }
  ]

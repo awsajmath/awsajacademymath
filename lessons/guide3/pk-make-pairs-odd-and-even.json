@@ -10,7 +10,7 @@
   {"n": 8, "say": "I put 7 children in pairs.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over. 7 is odd.", "mistake": "Says even because there are lots."}},
   {"n": 9, "say": "Let's make pairs with 7 socks.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over: 7 is odd.", "mistake": "Says even: counts the pairs, not the one left over."}},
   {"n": 10, "say": "Let's put 8 children in pairs.", "ask": "How many pairs?", "look_for": {"right": "4 pairs. 8 is even.", "mistake": "Says 8 pairs: counts children, not pairs."}},
-  {"n": 11, "say": "Let's make pairs with 5 socks.", "ask": "Is 5 odd or even?", "look_for": {"right": "2 pairs and 1 left over: 5 is odd.", "mistake": "Misses the sock at the end with no partner."}},
+  {"n": 11, "say": "Let's make pairs with 5 socks.", "ask": "Is 5 odd or even?", "look_for": {"right": "2 pairs and 1 left over: 5 is odd.", "mistake": "Says even: misses the green sock with no partner."}},
   {"n": 12, "say": "Let's make pairs with 6 shoes.", "ask": "Is 6 odd or even?", "look_for": {"right": "3 pairs: 6 is even.", "mistake": "Says odd without looking for a shoe alone."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which 2 socks match?", "look_for": {"right": "1: 2 loops of 2 matching socks · 2: 3 loops of 2 matching socks · 3: 4 loops of 2 matching socks", "mistake": "Loops 3 socks together."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "How many pairs?", "look_for": {"right": "1: 2 loops of 2 matching socks · 2: 3 loops of 2 matching socks · 3: 4 loops of 2 matching socks", "mistake": "Loops 2 socks of different colors."}},

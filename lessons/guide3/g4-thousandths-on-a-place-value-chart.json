@@ -34,7 +34,7 @@
    "ask": "What number is on the chart?",
    "look_for": {
     "right": "5: 0.42 · 6: 10 · 7: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+    "mistake": "Writes 42 in box 5: leaves out the 0 ones and the point."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What number is on the chart?",
    "look_for": {
     "right": "5: 0.42 · 6: 10 · 7: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+    "mistake": "Writes 42 in box 5: leaves out the 0 ones and the point."
    }
   },
   {

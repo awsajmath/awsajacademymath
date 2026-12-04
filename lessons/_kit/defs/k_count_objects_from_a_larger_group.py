@@ -14,6 +14,19 @@ def row(kind, n, s=70, per=None, gap=14):
     return nc(group(kind, n, s=s, per=per or n, gap=gap))
 
 
+def ringed(kind, n, ring, s=70, gap=12):
+    """n pictures in one row with a red ring drawn round the pictures at the 1-based places in `ring`
+    (picture fixes, 4 Dec: shows what the character circled, so the claim can be checked)."""
+    import svg
+    from defs._cc_b1 import obj
+    body = "".join(obj(kind, 6 + s / 2 + i * (s + gap), 12 + s / 2, s * 0.9, None) for i in range(n))
+    a, b = min(ring) - 1, max(ring) - 1
+    x0, x1 = 6 + a * (s + gap) - 4, 6 + b * (s + gap) + s + 4
+    body += (f'<ellipse cx="{(x0 + x1) / 2}" cy="{12 + s / 2}" rx="{(x1 - x0) / 2}" ry="{s / 2 + 9}" fill="none" '
+             f'stroke="{RED}" stroke-width="4"/>')
+    return nc(svg._svg(12 + n * (s + gap) - gap, s + 24, body))
+
+
 R, Y, B, G = RED, YEL, BLU, GRN
 LAST = "The last number I said was {B}."
 
@@ -59,8 +72,9 @@ L = dict(
         dict(wide=True, prompt="Circle 3 apples. How many apples are not circled?", svg=row("apple", 8, s=70, per=8, gap=10),
              work=fr("{B} are not circled."), a="3 circled; 5 not circled",
              notes="Circle 3: 1, 2, 3. Then count the rest: 1 to 5. 5 are not circled."),
-        dict(wide=True, prompt="Tiny must circle 5 frogs. Tiny circles 1 frog. Circle True or False.", svg=row("frog", 7, s=70, per=7, gap=12),
-             work=TF, a="False. Circle a group of 5 frogs.",
+        dict(wide=True, prompt="Tiny must circle 5 frogs. Tiny circles 1 frog. Tiny says: “I am done.” Circle True or False.",
+             svg=ringed("frog", 7, [5], s=70, gap=12),
+             work=TF, a="False. Tiny circled only 1 frog. Circle a group of 5 frogs.",
              notes="“Circle 5” means a group of 5, not the 5th frog. Count 1 to 5 inside the ring."),
         dict(prompt="Count the bears. Write the number.", svg=row("bear", 6, s=62, per=3), work=fr("{B}"), a="6",
              notes="This is an assessment question. Touch each bear once. The last number is 6. Write 6."),
@@ -73,8 +87,8 @@ L = dict(
         dict(stars=2, wide=True, prompt="Circle 6 cars.", svg=row("car", 9, s=68, per=9, gap=8), work=fr(LAST), a="6 cars circled; 6"),
         dict(stars=3, wide=True, prompt="Circle 2 frogs. How many frogs are not circled?", svg=row("frog", 6, s=72, per=6, gap=14),
              work=fr("{B} are not circled."), a="2 circled; 4 not circled"),
-        dict(stars=3, wide=True, prompt="Noor must count out 4 cubes. Noor takes all the cubes. Circle True or False.",
-             svg=mixcubes([B] * 7, s=62), work=TF + fr("Noor needs {B} cubes."), a="False. Noor needs only 4 cubes."),
+        dict(stars=3, wide=True, prompt="Noor must count out 4 cubes. Noor takes all the cubes. Noor says: “I have 4 cubes.” Circle True or False.",
+             svg=mixcubes([B] * 7, s=62), work=TF + fr("Noor needs {B} cubes."), a="False. Noor has 7 cubes. Noor needs only 4 cubes."),
     ],
     exit=[
         dict(wide=True, prompt="Circle 5 apples.", svg=row("apple", 7, s=62, per=7, gap=10), work=fr(LAST), a="5 apples circled; 5"),

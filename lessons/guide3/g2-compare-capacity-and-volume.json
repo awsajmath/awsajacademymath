@@ -7,7 +7,7 @@
    "ask": "How many mL are in 1 L?",
    "look_for": {
     "right": "1,000 mL",
-    "mistake": "Reading the capacity as the volume."
+    "mistake": "Says 100 mL: mixes up liters with meters and centimeters."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which sign goes between A and B?",
    "look_for": {
     "right": "A > B (600 mL > 400 mL)",
-    "mistake": "Writing < for A and B."
+    "mistake": "Writes <: B's water looks higher, but B's scale only goes to 500."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which is more, half a liter or 400 mL?",
    "look_for": {
     "right": "1: 5 L > 200 mL · 2: half a liter, because half a liter is 500 mL",
-    "mistake": "Circling 400 mL."
+    "mistake": "2: says 400 mL: thinks half a liter is a small amount, not 500 mL."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which is the greatest volume?",
    "look_for": {
     "right": "b) 1 L",
-    "mistake": "Circling 800 mL."
+    "mistake": "Circles 800 mL: thinks 1 L is small because 1 is small."
    }
   },
   {

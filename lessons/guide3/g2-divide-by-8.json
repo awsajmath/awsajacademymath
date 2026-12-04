@@ -16,7 +16,7 @@
    "ask": "What is 20 ÷ 5?",
    "look_for": {
     "right": "1: 40 · 2: 4 · 3: 4 · 4: 92",
-    "mistake": "Writing 5 for 20 ÷ 5."
+    "mistake": "Writes 5 for box 2: copies the 5, not counting how many 5s make 20."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 8 + 8?",
    "look_for": {
     "right": "A: 24 · B: 3 · C: 16",
-    "mistake": "Writing 15 for 8 + 8."
+    "mistake": "Writes 15 for C: counts on from 8 and says 8 again."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The array has 5 rows of 8.",
+   "say": "Let's count the rows and the counters in each row.",
    "ask": "What is 40 ÷ 8?",
    "look_for": {
     "right": "5. 8.",
-    "mistake": "Mixing up the 2 answers."
+    "mistake": "Writes 8 for 40 ÷ 8: counts the counters in a row, not the rows."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How many boxes are there?",
    "look_for": {
     "right": "50 − 2 = 48; 48 ÷ 8 = 6 boxes",
-    "mistake": "Dividing 50."
+    "mistake": "Writes 50 ÷ 8: forgets to take away the 2 broken eggs first."
    }
   },
   {

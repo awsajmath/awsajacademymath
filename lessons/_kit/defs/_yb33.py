@@ -379,7 +379,8 @@ def n_sub(a, b, you=True, **kw):
 def _plural(D):
     names = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths",
              12: "twelfths"}
-    return names.get(D, f"{D}ths")
+    from defs._yb20 import den_word
+    return names.get(D) or den_word(D)
 
 
 def psub(a_, b, bars_=True, prompt=None, **kw):
@@ -513,7 +514,7 @@ def n_frac(a, b, op="+", you=True, **kw):
         pt += f" Simplify: ÷ {g} top and bottom, {res // g}/{D // g}."
         st.append(f"Simplify: ÷ {g}: {res // g}/{D // g}.")
     d = dict(intro=f"We find {A} {op} {B}.", point=pt, steps=number(st) if you else st,
-             ell=f"Frame: “I change both to {_plural(D) if D <= 12 else str(D) + 'ths'}.” Say the multiples aloud: “{a[1]}, {2 * a[1]}, {3 * a[1]} …”",
+             ell=f"Frame: “I change both to {_plural(D)}.” Say the multiples aloud: “{a[1]}, {2 * a[1]}, {3 * a[1]} …”",
              tier2=f"Fraction strips: lay {A} and {B} on strips cut in {D}; count the {_plural(D) if D <= 12 else 'parts'}." +
                    (" Give a multiplication chart for the lists." if not rel else ""),
              watch=(f"{'Adding' if op == '+' else 'Subtracting'} the denominators ({a[0] + b[0] if op == '+' else abs(a[0] - b[0])}/{a[1] + b[1] if op == '+' else abs(a[1] - b[1])}). "

@@ -7,7 +7,7 @@
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "60 minutes",
-    "mistake": "Writing 5:75 for 75 minutes after 5:00."
+    "mistake": "Says 100 minutes: thinks time works like hundreds."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Count on for the end time; count back for the start time.",
-   "ask": "What is 1 hour and 15 minutes in minutes?",
+   "ask": "What is the end time on the number line?",
    "look_for": {
-    "right": "75 minutes",
-    "mistake": "Writing 5:75 instead of 6:15."
+    "right": "8:08: 6:45 + 1 hour is 7:45, + 15 is 8:00, + 8 is 8:08.",
+    "mistake": "Says 7:68: adds 45 + 23 without stopping at 8:00."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "I count on 1 hour to 7:45, then 23 minutes past 8:00.",
+   "say": "I count on 1 hour to 7:45, then 15 to 8:00, then 8 more.",
    "ask": "When does the film end?",
    "look_for": {
     "right": "8:08 p.m.",
-    "mistake": "Writing 7:68."
+    "mistake": "Writes 7:68: adds 45 + 23 and does not stop at 8:00."
    }
   },
   {
@@ -88,12 +88,12 @@
    "ask": "What is the end time?",
    "look_for": {
     "right": "4:55 p.m.",
-    "mistake": "Writing 4:45."
+    "mistake": "Writes 4:45: writes the 45 minutes as the time."
    }
   },
   {
    "n": 11,
-   "say": "Count on 11 minutes to 12:00, then 41 more.",
+   "say": "Count on to 12:00 first, then count the minutes left.",
    "ask": "What time is 52 minutes after 11:49?",
    "look_for": {
     "right": "12:41 (11 minutes to 12:00, then 41 more)",
@@ -106,16 +106,16 @@
    "ask": "What is 75 minutes in hours and minutes?",
    "look_for": {
     "right": "1 hour and 15 minutes",
-    "mistake": "Writing 7 hours 5 minutes."
+    "mistake": "Writes 7 hours 5 minutes: splits the digits of 75."
    }
   },
   {
    "n": 13,
-   "say": "75 minutes is 1 hour and 15 minutes.",
+   "say": "Change 75 minutes into hours and minutes first.",
    "ask": "When does the show end?",
    "look_for": {
     "right": "False: 75 minutes = 1 hour and 15 minutes, so 6:15 p.m.",
-    "mistake": "Agreeing with 5:75."
+    "mistake": "Circles True: adds 75 to the minutes like a number."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "When does class end?",
    "look_for": {
     "right": "1: 9:45 a.m. · 2: 2:15 p.m. (30 + 15) · 3: 6:00 a.m. (7:10 back 1 hour is 6:10, back 10 minutes is 6:00)",
-    "mistake": "Writing 9:30."
+    "mistake": "1: writes 9:30: writes the 30 minutes as the time."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "When does science end?",
    "look_for": {
     "right": "1: 9:45 a.m. · 2: 2:15 p.m. (30 + 15) · 3: 6:00 a.m. (7:10 back 1 hour is 6:10, back 10 minutes is 6:00)",
-    "mistake": "Writing 1:75."
+    "mistake": "2: writes 1:75: adds 30 + 45 and does not stop at 2:00."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "When does football end?",
    "look_for": {
     "right": "1: 4:25 p.m. (20 + 25) · 2: 4:30 p.m.",
-    "mistake": "Writing 3:85."
+    "mistake": "1: writes 3:85: adds 40 + 45 and does not stop at 4:00."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is 75 minutes in hours and minutes?",
    "look_for": {
     "right": "1 hour and 15 minutes",
-    "mistake": "Writing 7 hours 5 minutes."
+    "mistake": "Writes 7 hours 5 minutes: splits the digits of 75."
    }
   },
   {
    "n": 18,
-   "say": "75 minutes is 1 hour and 15 minutes.",
+   "say": "Change 75 minutes into hours and minutes first.",
    "ask": "When does the show end?",
    "look_for": {
     "right": "False: 75 minutes = 1 hour and 15 minutes, so 6:15 p.m.",
-    "mistake": "Agreeing with 5:75."
+    "mistake": "Circles True: adds 75 to the minutes like a number."
    }
   },
   {
@@ -178,16 +178,16 @@
    "ask": "What is the end time?",
    "look_for": {
     "right": "b) 12:40",
-    "mistake": "Circling 1:40."
+    "mistake": "Circles 1:40: adds 1 hour as well as 40 minutes."
    }
   },
   {
    "n": 21,
-   "say": "Count on 10 minutes to 11:00, then 25 more.",
+   "say": "Count on to 11:00 first, then count the minutes left.",
    "ask": "What time is 35 minutes after 10:50?",
    "look_for": {
     "right": "11:25 (10 to 11:00, then 25 more)",
-    "mistake": "Writing 10:85."
+    "mistake": "Writes 10:85: adds 50 + 35 and does not stop at 11:00."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "90 minutes is 1 hour and 30 minutes.",
+   "say": "Change 90 minutes into hours and minutes first.",
    "ask": "Is Omar right?",
    "look_for": {
     "right": "Yes: 90 minutes = 60 + 30, so 1 hour and 30 minutes after 3:00 is 4:30",

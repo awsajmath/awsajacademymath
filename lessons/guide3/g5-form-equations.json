@@ -25,7 +25,7 @@
    "ask": "What is 4,862 to the nearest hundred?",
    "look_for": {
     "right": "1: 72 · 2: 4,900 · 3: 300 · 4: 7",
-    "mistake": "Writing 4,800."
+    "mistake": "Writes 4,800 for 2: rounds down, though the tens digit is 6."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is x + x + x?",
    "look_for": {
     "right": "5: 2x + 3 · 6: 3 · 7: 23",
-    "mistake": "Writes x³ for B: multiplies x 3 times instead of adding 3 lots of x."
+    "mistake": "Writes x³ for 6: multiplies x 3 times instead of adding 3 lots of x."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "2x + 3 = 11",
-    "mistake": "Writing x + 2 + 3 = 11."
+    "mistake": "Writes x + 2 + 3 = 11: reads 2 cubes as x + 2, not 2x."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "3a = 21",
-    "mistake": "Writing a + 3 = 21."
+    "mistake": "Writes a + 3 = 21: adds 3 instead of writing 3 lots of a."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "2n + 5 = 19",
-    "mistake": "Writing 2 + n + 5 = 19."
+    "mistake": "Writes 2 + n + 5 = 19: adds 2 instead of multiplying n by 2."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "3x = 18",
-    "mistake": "Writing x + 3 = 18."
+    "mistake": "Writes x + 3 = 18: adds 3 instead of writing 3 lots of x."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "2y + 4 = 20",
-    "mistake": "Writing y + 2 + 4 = 20."
+    "mistake": "Writes y + 2 + 4 = 20: reads the 2 y parts as y + 2, not 2y."
    }
   },
   {
    "n": 12,
-   "say": "x + 3 is x add 3.",
+   "say": "Tiny talks about x + 3 and 3 lots of x.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. x + 3 is x add 3. 3 lots of x is 3x.",
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "An equation has an = sign.",
+   "say": "Look at each one and find the equation.",
    "ask": "Which is an equation?",
    "look_for": {
     "right": "b) 2b + 9 = 15 (it has an = sign)",
-    "mistake": "Choosing a) 2b + 9."
+    "mistake": "Circles a) 2b + 9: it has a letter, but no = sign."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What equation do 4 cubes and 12 make?",
    "look_for": {
     "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
-    "mistake": "Writing c + 4 = 12."
+    "mistake": "Writes c + 4 = 12 for 1: adds 4 instead of writing 4 lots of c."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which are equations?",
    "look_for": {
     "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
-    "mistake": "Circling expressions with no = sign."
+    "mistake": "Circles b) a + 7 for 4: it has a letter, but no = sign."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What equation does the bar model show?",
    "look_for": {
     "right": "1: 5b = 35 · 2: 4m + 3 = 23",
-    "mistake": "Writing b + 5 = 35."
+    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 lots of b."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "5p + 3 = 18",
-    "mistake": "Writing 5 + p + 3 = 18."
+    "mistake": "Writes 5 + p + 3 = 18: adds 5 instead of writing 5 lots of p."
    }
   },
   {
    "n": 18,
-   "say": "Adding works in any order.",
+   "say": "Tiny writes the 3 first in the equation.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order.",

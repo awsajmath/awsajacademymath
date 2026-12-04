@@ -7,7 +7,7 @@
    "ask": "What do we call a shape with 5 straight sides?",
    "look_for": {
     "right": "A pentagon.",
-    "mistake": "Naming a shape by how it looks."
+    "mistake": "Says hexagon: mixes up the names for 5 and 6 sides."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Check it is closed with straight sides, then count the sides.",
-   "ask": "How many sides does a hexagon have?",
+   "ask": "How many straight sides does this shape have?",
    "look_for": {
-    "right": "6",
-    "mistake": "Naming a shape by how it looks."
+    "right": "5 sides, so it is a pentagon.",
+    "mistake": "Says 6: counts the first side again at the end."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the shape?",
    "look_for": {
     "right": "5 straight sides. It is a pentagon.",
-    "mistake": "Saying it is not a shape we know."
+    "mistake": "Says it is not a pentagon: thinks pentagons must look like a house."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many sides and vertices are there?",
    "look_for": {
     "right": "6 sides, 6 vertices",
-    "mistake": "Writing different numbers."
+    "mistake": "Writes 6 sides, 5 vertices: misses a corner while counting."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which shapes are pentagons?",
    "look_for": {
     "right": "A, C and E",
-    "mistake": "Circling only A."
+    "mistake": "Circles only A: misses the pentagons that look like a house or tilt."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What quadrilateral did you draw?",
    "look_for": {
     "right": "Any closed shape with 4 straight sides that are not all equal.",
-    "mistake": "Drawing a square."
+    "mistake": "Draws a square: misses the word not in the task."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Is this shape a triangle?",
    "look_for": {
     "right": "Yes. Straight.",
-    "mistake": "Circling No because it looks different."
+    "mistake": "Circles No: thinks a triangle must point up with equal sides."
    }
   }
  ]

@@ -3,8 +3,8 @@
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
    (handoff/assessment-player/PAPER_ITEM_FORMAT.md), writes the slides and window.LESSON in the lesson format, then
    loads the lesson player (player.js, nav.js; A+ is the default layout as in every lesson).
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf        the paper (items.json in the same folder)
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf    its key (the key view)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf        the paper (items.json in the same folder)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf    its key (the key view)
      lessons/paper/?src=<file.json>&form=standard/pre[&view=key]
    Student view: no answer is ever written into the page or window.LESSON (only fields the format marks for all are
    copied). Key view: the Answer button shows the answer one step at a time (Show answer), then hides it.

@@ -12,11 +12,11 @@
   {"n": 10, "say": "Take things out of the feely bag.", "ask": "How many cubes?", "look_for": {"right": "2. There are 2 cubes.", "mistake": "Counts the bag too."}},
   {"n": 11, "say": "Let's find 3 shells.", "ask": "How many shells?", "look_for": {"right": "3 shells.", "mistake": "Brings a handful without counting."}},
   {"n": 12, "say": "Show the monkeys on the five frame.", "ask": "How many monkeys now?", "look_for": {"right": "5, then 2, then 0.", "mistake": "Loses count as the monkeys go."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many counters?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5", "mistake": "Circles the number next to 4."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5", "mistake": "Circles 4 dots: misses one."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many counters?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5", "mistake": "1: Circles 5: counts the empty box too."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5", "mistake": "3: Circles 4: misses a dot."}},
   {"n": 15, "say": "Count the apples and find the number.", "ask": "How many apples?", "look_for": {"right": "3 (circle the 3)", "mistake": "Circles 4: counts one twice."}},
-  {"n": 16, "say": "Draw 3 counters on the five frame.", "ask": "How many boxes are empty?", "look_for": {"right": "3 counters in 3 boxes.", "mistake": "Draws 4 counters."}},
+  {"n": 16, "say": "Draw 3 counters on the five frame.", "ask": "How many counters will you draw?", "look_for": {"right": "3 counters in 3 boxes.", "mistake": "Draws 4 counters."}},
   {"n": 17, "say": "Count the counters, then match.", "ask": "Which number goes with the five frame?", "look_for": {"right": "The five frame of 2 to 2; 5 fingers to 5.", "mistake": "Counts the boxes, not the counters."}},
-  {"n": 18, "say": "Look at each picture.", "ask": "Which picture shows 0?", "look_for": {"right": "The empty five frame.", "mistake": "Circles 1 finger."}},
+  {"n": 18, "say": "Look at each picture.", "ask": "Which picture shows 0?", "look_for": {"right": "The empty five frame.", "mistake": "Circles the hand: thinks 1 finger is none."}},
   {"n": 19, "say": "Draw 4 things.", "ask": "How many did you draw?", "look_for": {"right": "4 things drawn.", "mistake": "Draws 5 things."}}
  ]}

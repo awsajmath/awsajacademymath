@@ -25,7 +25,7 @@
    "ask": "What is 3.6 × 10?",
    "look_for": {
     "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
-    "mistake": "Writing 3.60 for box 4."
+    "mistake": "Writes 3.60 for 4: adds a zero instead of moving the digits."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many hundredths are in 6 tenths?",
    "look_for": {
     "right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )",
-    "mistake": "Writing 2.3 for problem 6."
+    "mistake": "Writes 2.3 for 6: puts 23 hundredths in the ones and tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How do you write 23 out of 100 as a decimal?",
    "look_for": {
     "right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )",
-    "mistake": "Writing 6 for problem 7."
+    "mistake": "Writes 6 for 7: keeps the number of tenths, not hundredths."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many squares out of 100 are shaded?",
    "look_for": {
     "right": "49 parts. 49%.",
-    "mistake": "Counting a square twice."
+    "mistake": "Writes 50%: counts one square twice because they are not in order."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Tiny counts parts, not percent.",
+   "say": "Find what 1 part is worth first.",
    "ask": "How much is each of the 10 parts worth?",
    "look_for": {
     "right": "No. Each part is 10%: 60%.",
@@ -88,7 +88,7 @@
    "ask": "What is 100% − 38%?",
    "look_for": {
     "right": "38%. 62%.",
-    "mistake": "Writing 72% for not shaded."
+    "mistake": "Writes 72% for not shaded: does not regroup when taking 38 from 100."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 100% − 20%?",
    "look_for": {
     "right": "True. True. False (100% − 25% = 75%).",
-    "mistake": "Saying True for 100% − 20%."
+    "mistake": "Says true for 100% − 20%: does not see it makes 80%, not 75%."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 100% − 36%?",
    "look_for": {
     "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
-    "mistake": "Shading 36 columns, not 36 squares, for 2."
+    "mistake": "Writes 74% not shaded for 2: does not regroup when taking 36 from 100."
    }
   },
   {
@@ -142,13 +142,13 @@
    "ask": "What is 100% − 20%?",
    "look_for": {
     "right": "True. True. False (100% − 25% = 75%).",
-    "mistake": "Saying True for 100% − 20%."
+    "mistake": "Says true for 100% − 20%: does not see it makes 80%, not 75%."
    }
   },
   {
    "n": 17,
    "say": "Each part is 10%.",
-   "ask": "How many parts are shaded?",
+   "ask": "What percent is shaded?",
    "look_for": {
     "right": "90%",
     "mistake": "Writing 9%: counts the parts."
@@ -160,7 +160,7 @@
    "ask": "How many whole parts make 80%?",
    "look_for": {
     "right": "8 parts and half of the 9th part.",
-    "mistake": "Shading 8 parts and 5 small bits."
+    "mistake": "Shades 8 parts only: leaves out the extra 5%."
    }
   },
   {

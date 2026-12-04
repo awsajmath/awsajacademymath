@@ -34,7 +34,7 @@
    "ask": "What is 728 to the nearest 10?",
    "look_for": {
     "right": "5: 730 · 6: 800 · 7: 750",
-    "mistake": "Writes 720 in box A: does not check the halfway point."
+    "mistake": "Writes 720 in box 5: does not check the halfway point."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 728 to the nearest 10?",
    "look_for": {
     "right": "5: 730 · 6: 800 · 7: 750",
-    "mistake": "Writes 720 in box A: does not check the halfway point."
+    "mistake": "Writes 720 in box 5: does not check the halfway point."
    }
   },
   {

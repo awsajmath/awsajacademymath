@@ -11,14 +11,14 @@
   {"n": 9, "say": "Find the two numbers that make 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "6 + 5 + 4 = 15 crayons (6 + 4 = 10, 10 + 5 = 15)", "mistake": "Adds only the red and blue crayons, 11."}},
   {"n": 10, "say": "Make 10 first.", "ask": "Which two numbers make 10?", "look_for": {"right": "16 (7 + 3 = 10, 10 + 6 = 16)", "mistake": "Adds 7 + 6 first and gets 14 or 15."}},
   {"n": 11, "say": "Look for the bond to 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "4 + 8 + 2 = 14", "mistake": "Leaves out one number and writes 12."}},
-  {"n": 12, "say": "Add all 3 things Sara has.", "ask": "Which two numbers make 10?", "look_for": {"right": "3 + 5 + 7 = 15 (3 + 7 = 10, 10 + 5 = 15)", "mistake": "Adds only 2 of the numbers."}},
-  {"n": 13, "say": "Same numbers, same total.", "ask": "What is 4 + 3 + 6?", "look_for": {"right": "True. Same numbers, same total: 13.", "mistake": "Says False because the order is different."}},
+  {"n": 12, "say": "Add all 3 things Sara has.", "ask": "Which two numbers make 10?", "look_for": {"right": "3 + 5 + 7 = 15 (3 + 7 = 10, 10 + 5 = 15)", "mistake": "Writes 8: adds only the 3 pens and 5 pencils."}},
+  {"n": 13, "say": "Look at the numbers on each side of the equals sign.", "ask": "What is 4 + 3 + 6?", "look_for": {"right": "True. Same numbers, same total: 13.", "mistake": "Says False because the order is different."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which two numbers make 10 first?", "look_for": {"right": "1: 15 · 2: 14 · 3: True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Says True for 3 + 7 + 4 without adding."}},
-  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 3 + 7 + 4?", "look_for": {"right": "1: 15 · 2: 14 · 3: True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Adds only two of the numbers."}},
+  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 3 + 7 + 4?", "look_for": {"right": "1: 15 · 2: 14 · 3: True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Item 1: writes 13 for 2 + 5 + 8, adding only 5 + 8."}},
   {"n": 16, "say": "Show me what you learned today on your own.", "ask": "Which two numbers make 10?", "look_for": {"right": "1: 15 (8 + 2 = 10, 10 + 5 = 15) · 2: 7", "mistake": "Writes 13, adding only 8 + 5."}},
   {"n": 17, "say": "The 10 can be at the start or the end.", "ask": "Which two numbers make 10?", "look_for": {"right": "12", "mistake": "Writes 11, adding only 9 + 2."}},
   {"n": 18, "say": "Cross off each number you add.", "ask": "What is 6 + 4?", "look_for": {"right": "17", "mistake": "Adds 6 + 7 first and loses count."}},
   {"n": 19, "say": "14 is the whole, so find the missing part.", "ask": "What goes with 9 to make 14?", "look_for": {"right": "5", "mistake": "Writes 23, adding 9 and 14."}},
   {"n": 20, "say": "Write all 3 numbers first.", "ask": "Which two numbers make 10?", "look_for": {"right": "6 + 6 + 5 = 17 crayons", "mistake": "Adds only the red and blue crayons."}},
-  {"n": 21, "say": "Make 10 first, then find what is left.", "ask": "What goes with 10 to make 15?", "look_for": {"right": "9 + 1 + 5 = 15 (or 1 + 5 + 9, any order)", "mistake": "Picks 3 cards that do not add to 15."}}
+  {"n": 21, "say": "Make 10 first, then find what is left.", "ask": "What goes with 10 to make 15?", "look_for": {"right": "9 + 1 + 5 = 15 (or 1 + 5 + 9, any order)", "mistake": "Writes 9 + 1 + 4: makes 10, then takes any card, so it is 14."}}
  ]}

@@ -7,7 +7,7 @@
    "ask": "What is QR 5 − QR 2?",
    "look_for": {
     "right": "QR 3",
-    "mistake": "Adding the dirhams instead of subtracting."
+    "mistake": "Says QR 7: adds, not subtracts."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 100 − 35?",
    "look_for": {
     "right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 30",
-    "mistake": "Writing 75: forgetting the ones."
+    "mistake": "Writes 75: takes 3 tens to get 70, then adds the 5."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 100 − 40?",
    "look_for": {
     "right": "A: 60 · B: 100 dh · C: QR 4",
-    "mistake": "Writes 70 for A: counts 100 as a jump, so takes only 3 tens."
+    "mistake": "Writes 140 for A: adds 40, not takes it away."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 50 dh − 10 dh?",
    "look_for": {
     "right": "40 dh",
-    "mistake": "Adding the dirhams instead of subtracting."
+    "mistake": "Says 60 dh: adds the dirhams, not subtracts."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the difference?",
    "look_for": {
     "right": "QR 1 and 35 dh",
-    "mistake": "Writing QR 2 and 35 dh."
+    "mistake": "Writes QR 2 and 35 dh: counts QR 3 to QR 5 as QR 2."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is QR 8 − QR 5 and 75 dh?",
    "look_for": {
     "right": "QR 2 and 25 dh",
-    "mistake": "Writing QR 3 and 75 dh."
+    "mistake": "Writes QR 3 and 75 dh: subtracts the riyals and copies the 75 dh."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How much money is left?",
    "look_for": {
     "right": "QR 2 and 15 dh",
-    "mistake": "Adding the price."
+    "mistake": "Writes QR 7 and 45 dh: adds the price, not takes it away."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the answer in problem 1?",
    "look_for": {
     "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
-    "mistake": "Writing QR 11: adding."
+    "mistake": "1: writes QR 11 and 130 dh: adds, not subtracts."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How much money does Huda have left?",
    "look_for": {
     "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
-    "mistake": "Subtracting only one price."
+    "mistake": "3: writes QR 5 and 50 dh: takes away only the book."
    }
   },
   {
@@ -160,12 +160,12 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "QR 1 and 90 dh",
-    "mistake": "Circling QR 2 and 10 dh."
+    "mistake": "Circles QR 2 and 10 dh: does 60 − 50, not exchanges QR 1."
    }
   },
   {
    "n": 19,
-   "say": "QR 6 − QR 2 is QR 4, then take 40 dh.",
+   "say": "Work it out, then compare with QR 4 and 40 dh.",
    "ask": "Is it true?",
    "look_for": {
     "right": "False. QR 6 − QR 2 and 40 dh = QR 3 and 60 dh.",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "The amounts are close, so count on.",
+   "say": "Look at how close the two amounts are.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "15 dh. Count on: the amounts are close.",
@@ -187,7 +187,7 @@
    "ask": "How much is left?",
    "look_for": {
     "right": "QR 2 and 90 dh",
-    "mistake": "Writing QR 3 and 10 dh."
+    "mistake": "Writes QR 3 and 10 dh: does 90 − 80, not exchanges QR 1."
    }
   }
  ]

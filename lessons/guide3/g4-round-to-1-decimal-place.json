@@ -34,7 +34,7 @@
    "ask": "What number is at the arrow?",
    "look_for": {
     "right": "5: 4.15 · 6: Yes · 7: 5",
-    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+    "mistake": "Writes 4.5 in box 5: counts each mark as a tenth."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What number is at the arrow?",
    "look_for": {
     "right": "5: 4.15 · 6: Yes · 7: 5",
-    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+    "mistake": "Writes 4.5 in box 5: counts each mark as a tenth."
    }
   },
   {

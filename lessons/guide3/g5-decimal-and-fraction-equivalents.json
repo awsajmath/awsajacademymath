@@ -25,7 +25,7 @@
    "ask": "What is 47,362 to the nearest thousand?",
    "look_for": {
     "right": "1: 9 · 2: 35 · 3: 2,859 · 4: 47,000",
-    "mistake": "Writing 48,000."
+    "mistake": "Writes 48,000 for 4: rounds up, but the hundreds digit is only 3."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 2/5 in tenths?",
    "look_for": {
     "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
-    "mistake": "Writes 2/10 for B: changes the denominator but not the numerator."
+    "mistake": "Writes 2/10 for 6: changes the denominator but not the numerator."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "What is 1/2 as a decimal?",
    "look_for": {
     "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
-    "mistake": "Writes 1.2 for C: writes the 1 and the 2 of 1/2 as a decimal."
+    "mistake": "Writes 1.2 for 7: writes the 1 and the 2 of 1/2 as a decimal."
    }
   },
   {
    "n": 6,
    "say": "Make the denominator 10, 100 or 1,000, then read the decimal.",
-   "ask": "What is 9/100 as a decimal?",
+   "ask": "What decimal does the shaded grid show?",
    "look_for": {
-    "right": "0.09",
-    "mistake": "Writes 0.9: puts 9 hundredths in the tenths place."
+    "right": "40/100 = 0.4: 4 columns of 10 hundredths are shaded.",
+    "mistake": "Writes 0.04: reads 40 hundredths as 4 hundredths."
    }
   },
   {
@@ -105,13 +105,13 @@
    "say": "8 × 125 = 1,000.",
    "ask": "What is 1/8 as a decimal?",
    "look_for": {
-    "right": "× 125: 125/1 ,000 = 0.125",
+    "right": "× 125: 125 thousandths = 0.125",
     "mistake": "Writes 0.18: writes the 1 and the 8 of 1/8 as a decimal."
    }
   },
   {
    "n": 13,
-   "say": "3 hundredths has a 0 in the tenths place.",
+   "say": "Say 3/100 in words, then put the 3 in its place.",
    "ask": "Is 3/100 equal to 0.3?",
    "look_for": {
     "right": "No. 3 hundredths is 0.03.",
@@ -123,8 +123,8 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "How many hundredths are shaded?",
    "look_for": {
-    "right": "1: 23/100 = 0.23 · 2: 0.3. 0.09. 0.41. · 3: 60/100 = 0.6. 44/100 = 0.44. · 4: × 125: 375/1 ,000 = 0.375",
-    "mistake": "Writing 23/100 as 2.3."
+    "right": "1: 23/100 = 0.23 · 2: 0.3, 0.09, 0.41 · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125)",
+    "mistake": "Writes 2.3 for 1: puts 23 hundredths in the ones and tenths."
    }
   },
   {
@@ -132,7 +132,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 3/8 as a decimal?",
    "look_for": {
-    "right": "1: 23/100 = 0.23 · 2: 0.3. 0.09. 0.41. · 3: 60/100 = 0.6. 44/100 = 0.44. · 4: × 125: 375/1 ,000 = 0.375",
+    "right": "1: 23/100 = 0.23 · 2: 0.3, 0.09, 0.41 · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125)",
     "mistake": "Writes 0.38 for 4: writes the 3 and the 8 of 3/8 as a decimal."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 17/20 as a decimal?",
    "look_for": {
-    "right": "1: 85/100 = 0.85 · 2: 274/1 ,000 = 0.274",
+    "right": "1: 85/100 = 0.85 · 2: 0.274",
     "mistake": "Writes 0.17 for 1: reads 17 as hundredths without making 100 first."
    }
   },
@@ -150,8 +150,8 @@
    "say": "Read each decimal by its place.",
    "ask": "What is 0.07 as a fraction?",
    "look_for": {
-    "right": "7/10 . 7/100 .",
-    "mistake": "Writing 7/10 for 0.07."
+    "right": "7/10 and 7/100",
+    "mistake": "Writes 7/10 for 0.07: does not see the 0 in the tenths place."
    }
   },
   {
@@ -168,8 +168,8 @@
    "say": "Change each fraction to hundredths.",
    "ask": "Is 2/5 equal to 0.25?",
    "look_for": {
-    "right": "True. False ( 2/5 = 0.4). True ( 94/200 = 47/100 = 0.47).",
-    "mistake": "Saying true for 2/5 = 0.25."
+    "right": "True. False (2/5 = 0.4). True (94/200 = 47/100 = 0.47).",
+    "mistake": "Says true for 2/5 = 0.25: mixes it up with 1/4 = 0.25."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Change 3/5 into hundredths.",
    "ask": "Which is greater, 3/5 or 0.58?",
    "look_for": {
-    "right": "3/5 . 3/5 = 60/100 = 0.6, and 0.6 > 0.58.",
+    "right": "3/5 is greater: 3/5 = 60/100 = 0.6, and 0.6 > 0.58.",
     "mistake": "Choosing 0.58 because 58 > 3."
    }
   }

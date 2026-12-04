@@ -34,7 +34,7 @@
    "ask": "What number is XV?",
    "look_for": {
     "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
-    "mistake": "Circles 51 in box A: reads the letters the wrong way."
+    "mistake": "Circles 51 in box 5: reads the letters the wrong way."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What number is XV?",
    "look_for": {
     "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
-    "mistake": "Circles 51 in box A: reads the letters the wrong way."
+    "mistake": "Circles 51 in box 5: reads the letters the wrong way."
    }
   },
   {

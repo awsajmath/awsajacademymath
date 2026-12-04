@@ -156,6 +156,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The bucket side went down. Circle the word.",
        "form_prompt": "The bucket side went down. Circle the word.",
        "form": "as on paper",
@@ -193,6 +195,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The scale is level. Count the cubes.",
        "form_prompt": "The scale is level. Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -231,6 +235,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -270,6 +276,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
        "prompt": "Which can hold the most water? Circle.",
        "form_prompt": "Which can hold the most water? Circle.",
        "form": "as on paper",
@@ -310,6 +318,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Draw the water. Make the glass half full.",
        "form_prompt": "Draw the water. Make the glass half full. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -347,6 +357,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Count the full cups.",
        "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
@@ -385,6 +397,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
        "form": "as on paper",
@@ -433,6 +447,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle all the words for the melon.",
        "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -470,6 +486,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The scale is level. Count the cubes.",
        "form_prompt": "The scale is level. Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -508,6 +526,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -547,6 +567,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
        "prompt": "Circle the glass that is nearly full.",
        "form_prompt": "Circle the glass that is nearly full.",
        "form": "as on paper",
@@ -588,6 +610,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Glass A has ___ water than glass B. Circle the word.",
        "form_prompt": "Glass A has ___ water than glass B. Circle the word.",
        "form": "as on paper",
@@ -628,6 +652,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Count the full cups.",
        "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
@@ -666,6 +692,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
        "form": "as on paper",
@@ -792,6 +820,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The bucket side went down. Circle the word.",
        "form_prompt": "The bucket side went down. Circle the word.",
        "form": "as on paper",
@@ -829,6 +859,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The scale is level. Count the cubes.",
        "form_prompt": "The scale is level. Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -867,6 +899,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -907,6 +941,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Count the full cups.",
        "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
@@ -945,6 +981,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
        "form": "as on paper",
@@ -993,6 +1031,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle all the words for the melon.",
        "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1030,6 +1070,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The scale is level. Count the cubes.",
        "form_prompt": "The scale is level. Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -1068,6 +1110,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1108,6 +1152,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Count the full cups.",
        "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
@@ -1146,6 +1192,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
        "form": "as on paper",
@@ -1274,6 +1322,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The bucket side went down. Circle the word.",
        "form_prompt": "The bucket side went down. Circle the word.",
        "form": "as on paper",
@@ -1311,6 +1361,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle all the words for the melon.",
        "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1347,6 +1399,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1386,6 +1440,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -1424,6 +1480,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
        "form": "as on paper",
@@ -1462,6 +1520,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the container with the greater capacity.",
        "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",

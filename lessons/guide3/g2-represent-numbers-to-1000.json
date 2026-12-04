@@ -97,7 +97,7 @@
    "ask": "What do you circle?",
    "look_for": {
     "right": "Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons",
-    "mistake": "Circling 3 tens and 4 hundreds."
+    "mistake": "Circles 3 tens and 4 hundreds: swaps the hundreds and the tens."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which pieces are hidden?",
    "look_for": {
     "right": "1 hundred, 1 ten, 3 ones are hidden",
-    "mistake": "Writing 2 hundreds hidden."
+    "mistake": "Writes 2 hundreds hidden: copies the hundreds it can see."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "275",
-    "mistake": "Writes 2075: writes 200 and 75 side by side."
+    "mistake": "Writes 200705: writes the parts side by side."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What number is shown in problem 1?",
    "look_for": {
     "right": "1: 431 · 2: 529 · 3: 270 dates",
-    "mistake": "Writing 8: counting pieces."
+    "mistake": "1: writes 8: counts the pieces, not what they are worth."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "527",
-    "mistake": "Writes 50027: writes 500 and 27 side by side."
+    "mistake": "Writes 500207: writes the parts side by side."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What do you draw for 540?",
    "look_for": {
     "right": "5 hundreds, 4 tens, 0 ones",
-    "mistake": "Drawing 4 ones."
+    "mistake": "Draws 4 ones: puts the 4 in the ones place, not the tens."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "Which pieces are hidden?",
    "look_for": {
     "right": "2 hundreds, 2 tens, 2 ones are hidden",
-    "mistake": "Writing 0 tens hidden."
+    "mistake": "Writes 3 hundreds, 5 tens, 1 one: copies the pieces it can see."
    }
   },
   {
    "n": 20,
-   "say": "10 tens make 1 hundred.",
+   "say": "Count Aisha's rods, and make a hundred if you can.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "Yes. Aisha uses 10 tens for 1 hundred. Both make 222",
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "307 has 0 tens.",
+   "say": "Find what each digit in 307 is worth.",
    "ask": "How many tens do you draw for 307?",
    "look_for": {
     "right": "3 hundreds, 0 tens, 7 ones (0 tens)",
-    "mistake": "Drawing 7 tens."
+    "mistake": "Draws 7 tens: thinks the 7 is in the tens place."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "275",
-    "mistake": "Writes 2075: writes 200 and 75 side by side."
+    "mistake": "Writes 200705: writes the parts side by side."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "Which pieces are hidden?",
    "look_for": {
     "right": "1 hundred, 1 ten, 3 ones are hidden",
-    "mistake": "Writing 2 hundreds hidden."
+    "mistake": "Writes 2 hundreds hidden: copies the hundreds it can see."
    }
   }
  ]

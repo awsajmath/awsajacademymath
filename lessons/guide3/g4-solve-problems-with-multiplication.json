@@ -34,7 +34,7 @@
    "ask": "What is 100 × 35?",
    "look_for": {
     "right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×",
-    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
+    "mistake": "Writes 350 in box 5: multiplies by 10, not 100."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 100 × 35?",
    "look_for": {
     "right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×",
-    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
+    "mistake": "Writes 350 in box 5: multiplies by 10, not 100."
    }
   },
   {

@@ -16,7 +16,7 @@
    "ask": "What is 848 ÷ 4?",
    "look_for": {
     "right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²",
-    "mistake": "Writing 202 or 2,012."
+    "mistake": "Writes 202: puts 0 in the tens instead of 4 ÷ 4 = 1."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 356,812 to the nearest 1,000?",
    "look_for": {
     "right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²",
-    "mistake": "Writing 356,000."
+    "mistake": "Writes 356,000: rounds down though the hundreds digit is 8."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 13 × 40?",
    "look_for": {
     "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
-    "mistake": "Writing 52 or 5,200."
+    "mistake": "Item 6: writes 52: finds 13 × 4 and forgets the 0 for × 40."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 4,320 ÷ 32?",
    "look_for": {
     "right": "135",
-    "mistake": "Losing track of the remainder."
+    "mistake": "Writes 130: does not divide the 160 that is left."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 741 ÷ 13?",
    "look_for": {
     "right": "57",
-    "mistake": "Writing 56 by choosing the wrong multiple."
+    "mistake": "Writes 56 r 13: takes 78 from 91, not the biggest multiple, 91."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 578 ÷ 34?",
    "look_for": {
     "right": "17",
-    "mistake": "Writing 16 by choosing the wrong multiple."
+    "mistake": "Writes 16 r 34: takes 204 from 238, not the biggest multiple, 238."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which cards have the same answer?",
    "look_for": {
     "right": "a) and c): both are 78 (2,088 ÷ 24 = 87)",
-    "mistake": "Circling b) after a mistake in the division."
+    "mistake": "Circles b): reads 87 as the same as 78."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 2,924 ÷ 68?",
    "look_for": {
     "right": "43",
-    "mistake": "Writing 42 by choosing the wrong multiple."
+    "mistake": "Writes 42 r 68: takes 136 from 204, not the biggest multiple, 204."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 273 ÷ 13?",
    "look_for": {
     "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
-    "mistake": "Forgetting to bring down a digit."
+    "mistake": "Item 1: writes 2 r 1: divides 27 by 13 and forgets to bring down the 3."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 832 ÷ 16 equal to 52?",
    "look_for": {
     "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
-    "mistake": "Not checking with multiplication."
+    "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 714 ÷ 42?",
    "look_for": {
     "right": "1: 17 · 2: 18 (360 × 18 = 6,480)",
-    "mistake": "Writing 18 by choosing the wrong multiple."
+    "mistake": "Item 2: writes 16: thinks a bigger total needs a smaller divisor."
    }
   }
  ]

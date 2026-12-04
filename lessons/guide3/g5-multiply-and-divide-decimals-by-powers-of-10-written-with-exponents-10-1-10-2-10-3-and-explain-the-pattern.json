@@ -52,7 +52,7 @@
    "ask": "How many places do the digits move for × 10²?",
    "look_for": {
     "right": "2 places to the left.",
-    "mistake": "Adding 2 zeros after the decimal point: 4.600."
+    "mistake": "Says 2 places to the right: mixes up × and ÷."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each time, the digits move 1 more place to the left.",
+   "say": "Watch how far the digits move each time.",
    "ask": "What is 7.25 × 10³?",
    "look_for": {
     "right": "72.5, 725, 7,250. Each time the exponent goes up by 1, the digits move 1 more place left.",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Each time, the digits move 1 more place to the right.",
+   "say": "Watch how far the digits move each time.",
    "ask": "What is 450 ÷ 10³?",
    "look_for": {
     "right": "45, 4.5, 0.45. Each time the exponent goes up by 1, the digits move 1 more place right.",
@@ -178,7 +178,7 @@
    "ask": "Which is the smallest?",
    "look_for": {
     "right": "A = 650, B = 65, C = 6.5. Order: C, B, A.",
-    "mistake": "Ordering by the first digit only."
+    "mistake": "Orders B, A, C: judges by the starting numbers, not the answers."
    }
   },
   {

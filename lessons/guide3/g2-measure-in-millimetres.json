@@ -7,7 +7,7 @@
    "ask": "How many mm are in 1 cm?",
    "look_for": {
     "right": "10 mm",
-    "mistake": "Calling each small mark 1 cm."
+    "mistake": "Says 100 mm: mixes up mm in a cm with cm in a meter."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many sides does a hexagon have?",
    "look_for": {
     "right": "1: 55 · 2: 20 · 3: 6 · 4: 83",
-    "mistake": "Counting a side twice."
+    "mistake": "Says 7: counts the first side again at the end."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How long is the line?",
    "look_for": {
     "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "Reading 10: the last number."
+    "mistake": "A: writes 10: reads the last number on the ruler, not the line's end."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "4 cm is 40 mm.",
+   "say": "Each cm is 10 mm, so I count in 10s.",
    "ask": "How long is the green line in mm?",
    "look_for": {
     "right": "40 mm",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "60 mm, then 4 more.",
+   "say": "I count the 10s of mm, then the small marks.",
    "ask": "How long is the blue line in mm?",
    "look_for": {
     "right": "64 mm (60 mm and 4 more)",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "1 cm is 10 mm, then 5 more.",
+   "say": "I count to the 10 mark, then count the small marks.",
    "ask": "What length does arrow A point to?",
    "look_for": {
     "right": "15 mm",
@@ -97,16 +97,16 @@
    "ask": "What do arrows B and C point to?",
    "look_for": {
     "right": "B = 4 mm · C = 19 mm",
-    "mistake": "Writing 21 for C."
+    "mistake": "Writes 21 for C: counts one mark past 20, not one back."
    }
   },
   {
    "n": 12,
-   "say": "The line starts at 10 mm, not 0.",
+   "say": "Look at where the line starts on the ruler.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. It starts at 10 mm, not 0. It is 52 mm long.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: reads the end, 62, and forgets the line starts at 10."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the red line in mm?",
    "look_for": {
     "right": "1: 30 mm · 2: 50 mm · 3: 46 mm (40 mm and 6 more) · 4: 90 mm (9 tens of mm)",
-    "mistake": "Writing 3 for 30 mm."
+    "mistake": "1: writes 3: reads the cm number, not the mm."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many mm is 9 cm?",
    "look_for": {
     "right": "1: 30 mm · 2: 50 mm · 3: 46 mm (40 mm and 6 more) · 4: 90 mm (9 tens of mm)",
-    "mistake": "Writing 9 mm."
+    "mistake": "4: writes 9 mm: forgets 1 cm is 10 mm."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "The line starts at 10 mm, not 0.",
+   "say": "Look at where the line starts on the ruler.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. It starts at 10 mm, not 0. It is 52 mm long.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: reads the end, 62, and forgets the line starts at 10."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "1 cm is 10 mm.",
+   "say": "Look at the small marks and the cm marks on a ruler.",
    "ask": "Which is longer, 1 mm or 1 cm?",
    "look_for": {
     "right": "1 cm",
-    "mistake": "Circling 1 mm."
+    "mistake": "Circles 1 mm: mixes up mm and cm."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "4 cm is 40 mm.",
+   "say": "Change 4 cm to mm, then compare.",
    "ask": "Which line is longer?",
    "look_for": {
     "right": "They are the same (4 cm = 40 mm)",

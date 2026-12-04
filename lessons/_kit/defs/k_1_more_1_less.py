@@ -38,7 +38,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'1 more than 12?<div class="vis">{tfn(12, cell=24, frames=2)}</div><p class="big">{SBOX}</p>', a="13", slide="1 more than 12 is ___"),
-        dict(q=f'34. How many tens?<div class="vis">{nc(b10(34, s=10))}</div><p class="big">{SBOX}</p>', a="3 (3 tens and 4 ones)", slide="34: how many tens?"),
+        dict(q=f'34. How many tens?<div class="vis">{nc(b10(34, s=26, flat=True))}</div><p class="big">{SBOX}</p>', a="3 (3 tens and 4 ones)", slide="34: how many tens?"),
         dict(q=f'What comes after 29?<div class="vis">{trk([27, 28, 29, None], cell=46, h=46, fs=22)}</div>', a="30", slide="What comes after 29?"),
     ],
     intro=dict(
@@ -238,7 +238,7 @@ upgrade(L, {
 # ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
 from lessons import _gd as _lgd
 from defs._yb18 import gd as _G
-L["prereq"][1]["q"] = L["prereq"][1]["q"].replace(nc(b10(34, s=10)), nc(b10(34, s=15)))
+# picture fixes (4 Dec): the 34 base-ten picture is drawn flat at s=26 above (rods and cubes big enough to count)
 
 
 def _set(p, **upd):

@@ -32,7 +32,7 @@ L = dict(
     wrm="WRM Year 5 · Autumn Block 2 · Step 7",
     prereq=[
         dict(q=wq("Circle the greater number.") + choices(["361", "261"]), a="361", slide="Which is greater: 361 or 261?"),
-        dict(q=wq("Write <, > or =.") + cmp("47", "74"), a="<", slide="47 ___ 74"),
+        dict(q=wq("Write &lt;, &gt; or =.") + cmp("47", "74"), a="<", slide="47 ___ 74"),
         calc("45 + 30 =", "75", "Add tens", "check"),
     ],
     intro=dict(
@@ -46,7 +46,7 @@ L = dict(
         dict(wide=True, prompt="Which answer is greater? Circle.", svg=cbars([[("983", 983, "a"), ("410", 410, "b")], [("983", 983, "a"), ("510", 510, "b")]]),
              work=choices(["983 + 410", "983 + 510"]), a="983 + 510",
              notes="983 is in both. 510 is greater than 410, so the second bar is longer. No need to add."),
-        dict(prompt="Write <, > or =.", work=cmp("47 + 28", "37 + 28") + cmp("64 + 91", "91 + 64"), a=">; =",
+        dict(prompt="Write &lt;, &gt; or =.", work=cmp("47 + 28", "37 + 28") + cmp("64 + 91", "91 + 64"), a=">; =",
              notes="28 is in both: 47 > 37, so >. The same 2 numbers in a different order: =."),
         dict(wide=True, prompt="Which answer is greater? Circle.",
              svg=cbars([[("?", 573, "c"), ("410", 410, "x")], [("?", 473, "c"), ("510", 510, "x")]]),
@@ -54,7 +54,7 @@ L = dict(
              notes="Both start at 983. Take away more, less is left. 410 is less than 510, so 983 − 410 is greater."),
     ],
     wedo=[
-        dict(prompt="Write <, > or =.", work=cmp(f"651 {M} 286", f"651 {M} 283"), a="<",
+        dict(prompt="Write &lt;, &gt; or =.", work=cmp(f"651 {M} 286", f"651 {M} 283"), a="<",
              notes="Both start at 651. 286 is more than 283: more taken away, less left."),
         dict(prompt="Circle the calculation with the greatest answer.", work=mc(["9,825 + 4,126", "9,825 + 4,326", "9,925 + 4,126"]),
              a="b) 9,825 + 4,326 (200 more, not 100 more)"),
@@ -64,11 +64,11 @@ L = dict(
              work=choices(["478 + 218", "479 + 217", "477 + 217", "478 + 117"]), a="478 + 218 and 479 + 217"),
     ],
     youdo=[
-        dict(stars=1, prompt="Write <, > or =.", work=cmp("345 + 120", "345 + 150"), a="<"),
-        dict(stars=1, prompt="Write <, > or =.", work=cmp("72 + 19", "19 + 72"), a="="),
-        dict(stars=1, prompt="Write <, > or =.", work=cmp(f"800 {M} 250", f"800 {M} 350"), a=">"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=cmp("345 + 120", "345 + 150"), a="<"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=cmp("72 + 19", "19 + 72"), a="="),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=cmp(f"800 {M} 250", f"800 {M} 350"), a=">"),
         dict(stars=2, prompt="Circle the calculation with the greatest answer.", work=mc(["463 + 127", "563 + 127", "483 + 127"]), a="b) 563 + 127"),
-        dict(stars=2, prompt="Write <, > or =.", work=cmp(f"789 {M} 593", f"889 {M} 593"), a="<"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp(f"789 {M} 593", f"889 {M} 593"), a="<"),
         dict(stars=2, prompt=f"Circle all with an answer greater than 5,618 {M} 3,257.",
              work=choices([f"5,618 {M} 4,257", f"5,618 {M} 1,257", f"5,619 {M} 3,257", f"6,618 {M} 3,257"]),
              a=f"5,618 {M} 1,257, 5,619 {M} 3,257 and 6,618 {M} 3,257"),
@@ -78,7 +78,7 @@ L = dict(
              work=TF + fr("Take away more, and {B} is left."), a=f"False. 437 is more taken away, so less is left: 2,168 {M} 437 is less."),
     ],
     exit=[
-        dict(wide=True, prompt="Write <, > or =.", work=cmp(f"4,560 {M} 917", f"4,560 {M} 1,380"), a=">"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=cmp(f"4,560 {M} 917", f"4,560 {M} 1,380"), a=">"),
         dict(wide=True, prompt="Which answer is greater? Circle.", work=choices(["872 + 316", "872 + 416"]), a="872 + 416"),
     ],
 )
@@ -314,10 +314,10 @@ _sb(L, {
     ],
     "youdo": [
         [{"k": "compare", "a": 120, "b": 150}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [345, 120]}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [72, 19]}, {"k": "barbuilder", "story": "Write or =.", "target": {"mode": "partwhole", "whole": "?", "parts": [72, 19]}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [250, "?"]}, {"k": "compare", "a": 250, "b": 350}, {"k": "barbuilder", "story": "Write or =.", "target": {"mode": "partwhole", "whole": 800, "parts": [250, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [72, 19]}, {"k": "barbuilder", "story": "Write <, > or =.", "target": {"mode": "partwhole", "whole": "?", "parts": [72, 19]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [250, "?"]}, {"k": "compare", "a": 250, "b": 350}, {"k": "barbuilder", "story": "Write <, > or =.", "target": {"mode": "partwhole", "whole": 800, "parts": [250, "?"]}}],
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [127, 463]}, {"k": "compare", "a": 463, "b": 563}, {"k": "barbuilder", "story": "Circle the calculation with the greatest answer.", "target": {"mode": "partwhole", "whole": "?", "parts": [127, 463]}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 789, "parts": [593, "?"]}, {"k": "compare", "a": 789, "b": 889}, {"k": "barbuilder", "story": "Write or =.", "target": {"mode": "partwhole", "whole": 789, "parts": [593, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 789, "parts": [593, "?"]}, {"k": "compare", "a": 789, "b": 889}, {"k": "barbuilder", "story": "Write <, > or =.", "target": {"mode": "partwhole", "whole": 789, "parts": [593, "?"]}}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 5618, "parts": [3257, "?"]}, {"k": "numberline", "from": 2361, "to": 5618, "open": True, "jumps": [[5618, 2361, "−3257"]]}, {"k": "partwhole", "whole": 5618, "parts": [3257, "?"], "answer": 2361}],
         [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 40524}, {"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "labels": "ends", "marks": [40524]}, {"k": "partwhole", "whole": "?", "parts": [16853, 23671], "answer": 40524}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 2168, "parts": [437, "?"]}, {"k": "numberline", "from": 1731, "to": 2168, "open": True, "jumps": [[2168, 1731, "−437"]]}, {"k": "partwhole", "whole": 2168, "parts": [437, "?"], "answer": 1731}],

@@ -16,7 +16,7 @@
    "ask": "How many minutes are in half an hour?",
    "look_for": {
     "right": "1: 13 · 2: 30 · 3: > (452 is greater than 425) · 4: 405",
-    "mistake": "Writing 50 or 15 minutes for half an hour."
+    "mistake": "Writes 15 minutes: mixes up half an hour and a quarter of an hour."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 395 + 10?",
    "look_for": {
     "right": "1: 13 · 2: 30 · 3: > (452 is greater than 425) · 4: 405",
-    "mistake": "Writing 3105 or 305 for 395 + 10."
+    "mistake": "Writes 305: makes 10 tens but forgets the new hundred."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 23 + 14?",
    "look_for": {
     "right": "A: 13 · B: 4 · C: 37",
-    "mistake": "Adding the tens first and mixing up the digits."
+    "mistake": "Writes 64: adds 2 + 4 and 3 + 1, mixing tens and ones."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "6 + 8 = 14 ones, so we must exchange.",
+   "say": "Tiny says 256 + 128 = 374, so let's check the ones first.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 6 + 8 = 14 ones: exchange. Tens: 5 + 2 + 1 = 8. 256 + 128 = 384",
-    "mistake": "Agreeing with Tiny's 374."
+    "mistake": "Agrees with Tiny's 374: forgets to add the exchanged ten."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "8 + 7 = 15 ones, so Tiny needs an exchange.",
+   "say": "Tiny says 348 + 127 = 465, so add the ones first to check.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. Tiny did not add the exchanged ten. 348 + 127 = 475",
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Look at the ones: 8 + 3 is more than 10.",
+   "say": "Add the ones first, then decide if you need to exchange.",
    "ask": "What is 28 + 43?",
    "look_for": {
     "right": "71 · Yes: 8 + 3 = 11 ones",
-    "mistake": "Circling No exchange."
+    "mistake": "Writes 61 and circles No: forgets the exchanged ten."
    }
   }
  ]

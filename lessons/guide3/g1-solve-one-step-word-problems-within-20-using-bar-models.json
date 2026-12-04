@@ -8,7 +8,7 @@
   {"n": 6, "say": "Mark the missing number with a question mark.", "ask": "If a part is missing, do we add or take away?", "look_for": {"right": "We take away.", "mistake": "Adds when a part is missing."}},
   {"n": 7, "say": "In all means find the whole.", "ask": "What is 8 + 5?", "look_for": {"right": "8 + 5 = 13 pens", "mistake": "Writes 3, taking away."}},
   {"n": 8, "say": "15 is the whole, so take away.", "ask": "What is 15 − 6?", "look_for": {"right": "15 − 6 = 9 dates", "mistake": "Writes 21, adding."}},
-  {"n": 9, "say": "How many more is the gap.", "ask": "What is 12 − 7?", "look_for": {"right": "12 − 7 = 5 more stickers", "mistake": "Writes 19, adding."}},
+  {"n": 9, "say": "The gap between the bars shows how many more.", "ask": "What is 12 − 7?", "look_for": {"right": "12 − 7 = 5 more stickers", "mistake": "Writes 19, adding."}},
   {"n": 10, "say": "The whole is missing, so add.", "ask": "What is 9 + 7?", "look_for": {"right": "9 + 7 = 16 children", "mistake": "Writes 2, taking away."}},
   {"n": 11, "say": "14 is the whole.", "ask": "What is 14 − 5?", "look_for": {"right": "14 − 5 = 9 balloons", "mistake": "Writes 19, adding."}},
   {"n": 12, "say": "11 is the whole, so find the missing part.", "ask": "What goes with 6 to make 11?", "look_for": {"right": "6 + ? = 11 · ? = 5 books", "mistake": "Writes 17, adding."}},
@@ -19,7 +19,7 @@
   {"n": 17, "say": "Sam has more, so add.", "ask": "What is 10 + 4?", "look_for": {"right": "10 + 4 = 14 cars", "mistake": "Writes 6, taking away."}},
   {"n": 18, "say": "Start with 9, then count on 5.", "ask": "What is 9 + 5?", "look_for": {"right": "5 + 9 = 14 cubes", "mistake": "Writes 4, taking away."}},
   {"n": 19, "say": "Fewer is still the gap, so take away.", "ask": "What is 16 − 9?", "look_for": {"right": "16 − 9 = 7 fewer", "mistake": "Writes 25, adding."}},
-  {"n": 20, "say": "Parts go on the bottom and the whole goes on top.", "ask": "What is 7 + 8?", "look_for": {"right": "whole ?, parts 7 and 8 · 7 + 8 = 15 cars", "mistake": "Puts ? as a part."}},
-  {"n": 21, "say": "A part is missing, so take away.", "ask": "What is 18 − 9?", "look_for": {"right": "False. A part is missing, so subtract: 18 − 9 = 9 cookies.", "mistake": "Agrees with Tiny that it is 27."}},
+  {"n": 20, "say": "Parts go on the bottom and the whole goes on top.", "ask": "What is 7 + 8?", "look_for": {"right": "whole ?, parts 7 and 8 · 7 + 8 = 15 cars", "mistake": "Puts 15 in a part box, not ? on top as the whole."}},
+  {"n": 21, "say": "Look at where the question mark is in the bar model.", "ask": "What is 18 − 9?", "look_for": {"right": "False. A part is missing, so subtract: 18 − 9 = 9 cookies.", "mistake": "Agrees with Tiny that it is 27."}},
   {"n": 22, "say": "Cups break, so take away.", "ask": "What is 16 − 7?", "look_for": {"right": "16 − 7 = 9 cups", "mistake": "Writes 23, adding."}}
  ]}

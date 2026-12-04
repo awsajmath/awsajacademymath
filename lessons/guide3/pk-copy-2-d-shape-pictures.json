@@ -11,9 +11,9 @@
   {"n": 9, "say": "Look at the flower.", "ask": "What shapes can you see?", "look_for": {"right": "A circle in the middle, 6 triangles, a long thin rectangle.", "mistake": "Misses the stem."}},
   {"n": 10, "say": "Copy the flower on top of the outline.", "ask": "Which shape goes first?", "look_for": {"right": "The circle first, then the triangles, then the stem.", "mistake": "Puts triangles off the outline."}},
   {"n": 11, "say": "Let's copy the boat.", "ask": "Where does the triangle go?", "look_for": {"right": "Above the red shape, next to the mast.", "mistake": "Puts the sail under the boat."}},
-  {"n": 12, "say": "Look at my copy.", "ask": "Is my copy the same?", "look_for": {"right": "Not the same: the top triangle points down.", "mistake": "Says it is the same."}},
+  {"n": 12, "say": "Look at my copy.", "ask": "Is my copy the same?", "look_for": {"right": "Not the same: the top triangle points down.", "mistake": "Says it is the same: sees the shapes, not the turn."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which copy is the same?", "look_for": {"right": "1: the house on the right · 2: red bottom, brown mast, yellow sail · 3: the middle rocket", "mistake": "Circles the house with the square window."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Which rocket is the same?", "look_for": {"right": "1: the house on the right · 2: red bottom, brown mast, yellow sail · 3: the middle rocket", "mistake": "Circles the rocket with the turned tip."}},
-  {"n": 15, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the shapes in the wrong place."}},
+  {"n": 15, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the triangle under the square: wrong place."}},
   {"n": 16, "say": "Draw the missing shape.", "ask": "Where does the head go?", "look_for": {"right": "A circle for the head, at the top next to the body.", "mistake": "Draws the head at the bottom."}}
  ]}

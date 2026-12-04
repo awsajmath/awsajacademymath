@@ -1,6 +1,6 @@
-# Unit test alignment
+# Unit assessment alignment
 
-Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused test per unit in three versions, one per pacing; pre and post). Per unit and version: the lessons that pacing's calendar (index.html PACING) gives it in the unit by its test week, their week and codes, and the questions (pre / post number) made from each. Enrichment lessons are never tested. "sampled" = the 8-minute test has no question from that lesson; every on-grade standard is still on the test.
+Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused test per unit in three versions, one per pacing; pre and post). Per unit and version: the lessons that pacing's calendar (index.html PACING) gives it in the unit by its assessment week, their week and codes, and the questions (pre / post number) made from each. Enrichment lessons are never tested. "sampled" = the 8-minute test has no question from that lesson; every on-grade standard is still on the assessment.
 
 ## Summary by grade
 
@@ -8,11 +8,11 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 28 (4%) | 0 |
 | K | 11 | 66 | 412 | 182 (44%) | 0 |
-| G1 | 9 | 54 | 346 | 150 (43%) | 0 |
-| G2 | 10 | 60 | 406 | 166 (40%) | 0 |
-| G3 | 11 | 62 | 394 | 86 (21%) | 0 |
-| G4 | 13 | 74 | 499 | 168 (33%) | 0 |
-| G5 | 14 | 76 | 470 | 214 (45%) | 0 |
+| G1 | 9 | 54 | 348 | 150 (43%) | 0 |
+| G2 | 11 | 66 | 430 | 178 (41%) | 0 |
+| G3 | 12 | 68 | 430 | 90 (20%) | 0 |
+| G4 | 14 | 80 | 539 | 172 (31%) | 0 |
+| G5 | 14 | 76 | 480 | 202 (42%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
 
@@ -161,7 +161,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitize 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | 1 less | `PK_1_less` | W05 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
@@ -172,7 +172,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitize 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
@@ -183,7 +183,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitize 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
@@ -236,7 +236,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Subitize 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
 | Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
@@ -248,7 +248,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Subitize 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
 | Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
@@ -260,7 +260,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W07 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Subitize 4 and 5 | `PK_Subitise_4_and_5` | W07 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
 | Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
@@ -336,10 +336,10 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Subitize 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
 | Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
-| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Conceptual subitizing to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Priority pacing
 
@@ -349,10 +349,10 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Subitize 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
 | Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
-| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Conceptual subitizing to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Essential pacing
 
@@ -362,10 +362,10 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Subitize 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
 | Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
-| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Conceptual subitizing to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ## PK.MD.1 Mass & Capacity
 
@@ -419,7 +419,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Double to 8 (find a double) | `PK_Double_to_8_find_a_double` | W17 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Double to 8 (make a double) | `PK_Double_to_8_make_a_double` | W17 | K.OA.A.1 | sampled | sampled |
 | Combine 2 groups | `PK_Combine_2_groups` | W18 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Conceptual subitising | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Conceptual subitizing | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 - WARN ccss: PK.CC.5 Standard pre 3: K.CC.A.3: the lesson has no code; the unit's code
 - WARN ccss: PK.CC.5 Standard pre 3: K.CC.B.4: the lesson has no code; the unit's code
@@ -439,7 +439,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Double to 8 (find a double) | `PK_Double_to_8_find_a_double` | W17 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Double to 8 (make a double) | `PK_Double_to_8_make_a_double` | W17 | K.OA.A.1 | sampled | sampled |
 | Combine 2 groups | `PK_Combine_2_groups` | W18 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Conceptual subitising | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Conceptual subitizing | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 - WARN ccss: PK.CC.5 Priority pre 3: K.CC.A.3: the lesson has no code; the unit's code
 - WARN ccss: PK.CC.5 Priority pre 3: K.CC.B.4: the lesson has no code; the unit's code
@@ -533,7 +533,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 2 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 2 (You Do 1) |
 | Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
-| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W20 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Conceptual subitizing to 10 | `PK_Conceptual_subitising_to_10` | W20 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
 | Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
 | Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 4 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Make arrangements of 10 | `PK_Make_arrangements_of_10` | W22 | K.CC.B.5, K.OA.A.3 | 5 (K.CC.B.5, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
@@ -551,7 +551,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 2 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 2 (You Do 1) |
 | Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
-| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Conceptual subitizing to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
 | Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
 | Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 4 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Make arrangements of 10 | `PK_Make_arrangements_of_10` | W23 | K.CC.B.5, K.OA.A.3 | 5 (K.CC.B.5, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
@@ -569,7 +569,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
 | Represent 9 and 10 | `PK_Represent_9_and_10` | W21 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
-| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Conceptual subitizing to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
 | Composition to 10 | `PK_Composition_to_10` | W23 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W23 | K.OA.A.3, K.OA.A.4 | 6 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Make arrangements of 10 | `PK_Make_arrangements_of_10` | W24 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
@@ -1482,8 +1482,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 10 | 8 | 8 / 8 | 0 of 16 | W15 | 0 FAIL, 20 WARN |
-| Priority pacing | 7 | 6 | 6 / 6 | 0 of 12 | W15 | 0 FAIL, 15 WARN |
+| Standard pacing | 10 | 8 | 9 / 8 | 0 of 17 | W15 | 0 FAIL, 21 WARN |
+| Priority pacing | 7 | 6 | 7 / 6 | 0 of 13 | W15 | 0 FAIL, 16 WARN |
 | Essential pacing | 5 | 4 | 8 / 8 | 0 of 16 | W15 | 0 FAIL, 21 WARN |
 
 ### Standard pacing
@@ -1497,11 +1497,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Count faces on 3D shapes | `G1_Count_faces_on_3D_shapes` | W14 | 1.G.A.1, 2.G.A.1 | 4 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Count edges on 3D shapes | `G1_Count_edges_on_3D_shapes` | W14 | 1.G.A.1, 2.G.A.1 | 5 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Count vertices on 3D shapes | `G1_Count_vertices_on_3D_shapes` | W14 | 1.G.A.1, 2.G.A.1 | 6 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Sort 3D shapes | `G1_Sort_3D_shapes` | W14 | 1.G.A.1, K.G.B.4 | 7 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
-| Make patterns with 2D and 3D shapes | `G1_Make_patterns_with_2D_and_3D_shapes` | W15 | K.G.A.2 | 8 (K.G.A.2; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 8 (You Do 2) |
+| Sort 3D shapes | `G1_Sort_3D_shapes` | W14 | 1.G.A.1, K.G.B.4 | 7 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
+| Make patterns with 2D and 3D shapes | `G1_Make_patterns_with_2D_and_3D_shapes` | W15 | K.G.A.2 | 9 (K.G.A.2; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 8 (You Do 2) |
 | Recognize 2D and 3D shapes | `G1_Recognise_2D_and_3D_shapes` | W15 | 1.G.A.1 | sampled | sampled |
 
-- WARN ccss: G1.G.1 Standard pre 8: K.G.A.2 is below G1 (the lesson has no G1 code)
+- WARN ccss: G1.G.1 Standard pre 9: K.G.A.2 is below G1 (the lesson has no G1 code)
 - WARN ccss: G1.G.1 Standard post 8: K.G.A.2 is below G1 (the lesson has no G1 code)
 
 ### Priority pacing
@@ -1512,11 +1512,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Count vertices on 2D shapes | `G1_Count_vertices_on_2D_shapes` | W12 | 1.G.A.1 | 2 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Sort 2D shapes | `G1_Sort_2D_shapes` | W13 | 1.G.A.1, K.G.B.4 | 3 (1.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1) |
 | Count faces on 3D shapes | `G1_Count_faces_on_3D_shapes` | W13 | 1.G.A.1, 2.G.A.1 | 4 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Sort 3D shapes | `G1_Sort_3D_shapes` | W14 | 1.G.A.1, K.G.B.4 | 5 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Make patterns with 2D and 3D shapes | `G1_Make_patterns_with_2D_and_3D_shapes` | W14 | K.G.A.2 | 6 (K.G.A.2; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 6 (You Do 2) |
+| Sort 3D shapes | `G1_Sort_3D_shapes` | W14 | 1.G.A.1, K.G.B.4 | 5 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (1.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Make patterns with 2D and 3D shapes | `G1_Make_patterns_with_2D_and_3D_shapes` | W14 | K.G.A.2 | 7 (K.G.A.2; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 6 (You Do 2) |
 | Recognize 2D and 3D shapes | `G1_Recognise_2D_and_3D_shapes` | W15 | 1.G.A.1 | sampled | sampled |
 
-- WARN ccss: G1.G.1 Priority pre 6: K.G.A.2 is below G1 (the lesson has no G1 code)
+- WARN ccss: G1.G.1 Priority pre 7: K.G.A.2 is below G1 (the lesson has no G1 code)
 - WARN ccss: G1.G.1 Priority post 6: K.G.A.2 is below G1 (the lesson has no G1 code)
 
 ### Essential pacing
@@ -1968,57 +1968,51 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 11 | 8 | 8 / 8 | 4 of 16 | W12 | 0 FAIL, 15 WARN |
-| Priority pacing | 11 | 8 | 8 / 8 | 4 of 16 | W13 | 0 FAIL, 15 WARN |
-| Essential pacing | 11 | 8 | 8 / 8 | 4 of 16 | W13 | 0 FAIL, 15 WARN |
+| Standard pacing | 9 | 8 | 8 / 8 | 4 of 16 | W12 | 0 FAIL, 13 WARN |
+| Priority pacing | 9 | 8 | 8 / 8 | 4 of 16 | W12 | 0 FAIL, 13 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 4 of 16 | W12 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W10 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W10 | 2.OA.A.1 | 2 (2.OA.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W10 | 2.OA.C.4, 3.OA.A.1 | sampled | sampled |
-| Use arrays | `G2_Use_arrays` | W10 | 2.OA.C.4 | 3 (2.OA.C.4; You Do 2; numbers changed) | 3 (You Do 2) |
-| Multiples of 2 | `G2_Multiples_of_2` | W10 | 2.OA.C.3, 2.OA.C.4 | 4 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W11 | 2.NBT.A.2, 2.OA.C.4 | 5 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
-| Multiply by 3 | `G2_Multiply_by_3` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | sampled | sampled |
-| The 3 times table | `G2_The_3_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Multiply by 4 | `G2_Multiply_by_4` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
-| The 4 times-table | `G2_The_4_times_table` | W12 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W10 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Use arrays | `G2_Use_arrays` | W10 | 2.OA.C.4 | 2 (2.OA.C.4; You Do 2; numbers changed) | 2 (You Do 2) |
+| Multiples of 2 | `G2_Multiples_of_2` | W10 | 2.OA.C.3, 2.OA.C.4 | 3 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W10 | 2.NBT.A.2, 2.OA.C.4 | 4 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Multiply by 3 | `G2_Multiply_by_3` | W10 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 5 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| The 3 times table | `G2_The_3_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
+| Multiply by 4 | `G2_Multiply_by_4` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| The 4 times-table | `G2_The_4_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
 | Odd and even numbers | `G2_Odd_and_even_numbers` | W12 | 2.OA.C.3 | 8 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W09 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W09 | 2.OA.A.1 | 2 (2.OA.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W10 | 2.OA.C.4, 3.OA.A.1 | sampled | sampled |
-| Use arrays | `G2_Use_arrays` | W10 | 2.OA.C.4 | 3 (2.OA.C.4; You Do 2; numbers changed) | 3 (You Do 2) |
-| Multiples of 2 | `G2_Multiples_of_2` | W10 | 2.OA.C.3, 2.OA.C.4 | 4 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W11 | 2.NBT.A.2, 2.OA.C.4 | 5 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
-| Multiply by 3 | `G2_Multiply_by_3` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | sampled | sampled |
-| The 3 times table | `G2_The_3_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Multiply by 4 | `G2_Multiply_by_4` | W12 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
-| The 4 times-table | `G2_The_4_times_table` | W12 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
-| Odd and even numbers | `G2_Odd_and_even_numbers` | W13 | 2.OA.C.3 | 8 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W09 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Use arrays | `G2_Use_arrays` | W09 | 2.OA.C.4 | 2 (2.OA.C.4; You Do 2; numbers changed) | 2 (You Do 2) |
+| Multiples of 2 | `G2_Multiples_of_2` | W10 | 2.OA.C.3, 2.OA.C.4 | 3 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W10 | 2.NBT.A.2, 2.OA.C.4 | 4 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Multiply by 3 | `G2_Multiply_by_3` | W10 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 5 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| The 3 times table | `G2_The_3_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
+| Multiply by 4 | `G2_Multiply_by_4` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| The 4 times-table | `G2_The_4_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
+| Odd and even numbers | `G2_Odd_and_even_numbers` | W12 | 2.OA.C.3 | 8 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W09 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W09 | 2.OA.A.1 | 2 (2.OA.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W10 | 2.OA.C.4, 3.OA.A.1 | sampled | sampled |
-| Use arrays | `G2_Use_arrays` | W10 | 2.OA.C.4 | 3 (2.OA.C.4; You Do 2; numbers changed) | 3 (You Do 2) |
-| Multiples of 2 | `G2_Multiples_of_2` | W11 | 2.OA.C.3, 2.OA.C.4 | 4 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W11 | 2.NBT.A.2, 2.OA.C.4 | 5 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
-| Multiply by 3 | `G2_Multiply_by_3` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | sampled | sampled |
-| The 3 times table | `G2_The_3_times_table` | W12 | 2.OA.C.4, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Multiply by 4 | `G2_Multiply_by_4` | W12 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
-| The 4 times-table | `G2_The_4_times_table` | W13 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
-| Odd and even numbers | `G2_Odd_and_even_numbers` | W13 | 2.OA.C.3 | 8 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W09 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Use arrays | `G2_Use_arrays` | W09 | 2.OA.C.4 | 2 (2.OA.C.4; You Do 2; numbers changed) | 2 (You Do 2) |
+| Multiples of 2 | `G2_Multiples_of_2` | W10 | 2.OA.C.3, 2.OA.C.4 | 3 (2.OA.C.3, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Multiples of 5 and 10 | `G2_Multiples_of_5_and_10` | W10 | 2.NBT.A.2, 2.OA.C.4 | 4 (2.NBT.A.2, 2.OA.C.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Multiply by 3 | `G2_Multiply_by_3` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 5 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| The 3 times table | `G2_The_3_times_table` | W11 | 2.OA.C.4, 3.OA.C.7 | sampled | sampled |
+| Multiply by 4 | `G2_Multiply_by_4` | W11 | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | 6 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| The 4 times-table | `G2_The_4_times_table` | W12 | 2.OA.C.4, 3.OA.C.7 | 7 (2.OA.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
+| Odd and even numbers | `G2_Odd_and_even_numbers` | W12 | 2.OA.C.3 | 8 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
 
 ## G2.MD.1 Length and Perimeter
 
@@ -2265,13 +2259,42 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Right angles | `G2_Right_angles` | W30 | 2.G.A.1, 4.G.A.2 | 4 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
 | Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 
+## G2.OA.4 Operations and Algebra
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 2 | 2 | 4 / 4 | 4 of 8 | W30 | 0 FAIL, 7 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 4 of 8 | W30 | 0 FAIL, 7 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 4 of 8 | W30 | 0 FAIL, 7 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W29 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W30 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W29 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W30 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W29 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W30 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+
 ## G3.OA.1 Multiplication and Division A
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 12 | 8 | 8 / 8 | 0 of 16 | W05 | 0 FAIL, 20 WARN |
-| Priority pacing | 11 | 8 | 8 / 8 | 0 of 16 | W06 | 0 FAIL, 19 WARN |
-| Essential pacing | 10 | 8 | 8 / 8 | 2 of 16 | W06 | 0 FAIL, 16 WARN |
+| Standard pacing | 11 | 8 | 8 / 8 | 0 of 16 | W05 | 0 FAIL, 19 WARN |
+| Priority pacing | 10 | 8 | 8 / 8 | 2 of 16 | W05 | 0 FAIL, 16 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 0 of 16 | W06 | 0 FAIL, 17 WARN |
 
 ### Standard pacing
 
@@ -2285,10 +2308,9 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W03 | 3.OA.C.7, 3.OA.D.9 | 4 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
 | Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W03 | 3.OA.B.5, 3.OA.C.7 | 5 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 6 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W04 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (You Do 3) |
-| Multiply three numbers | `G3_Multiply_three_numbers` | W05 | 3.OA.B.5 | sampled | sampled |
-| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W05 | 3.OA.D.9, 3.OA.C.7 | 8 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W04 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
+| Multiply three numbers | `G3_Multiply_three_numbers` | W05 | 3.OA.B.5 | 8 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 
 ### Priority pacing
 
@@ -2297,37 +2319,35 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Multiples of 3 | `G3_Multiples_of_3` | W02 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
 | Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W02 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
 | 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 2 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W03 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
-| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 3 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1) |
-| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W04 | 3.OA.C.7, 3.OA.D.9 | 4 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
-| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W04 | 3.OA.B.5, 3.OA.C.7 | 5 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W04 | 3.OA.B.6, 3.OA.C.7 | 6 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W06 | 3.OA.D.9, 3.OA.C.7 | 8 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W03 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 3 (You Do 2) |
+| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
+| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W04 | 3.OA.C.7, 3.OA.D.9 | 5 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
+| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W04 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W04 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
+| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 8 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Multiples of 3 | `G3_Multiples_of_3` | W02 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
-| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W03 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
-| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 2 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W03 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 3 (You Do 2) |
+| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W03 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
+| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W03 | 3.OA.B.6, 3.OA.C.7 | 3 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W03 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
 | 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W04 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
 | Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W04 | 3.OA.B.5, 3.OA.C.7 | 5 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | 6 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W06 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (You Do 3) |
-| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W06 | 3.OA.D.9, 3.OA.C.7 | 8 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W05 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W06 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 8 (You Do 3) |
 
 ## G3.OA.2 Multiplication and Division B
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 9 | 8 | 8 / 8 | 8 of 16 | W07 | 0 FAIL, 9 WARN |
-| Priority pacing | 7 | 7 | 7 / 7 | 6 of 14 | W07 | 0 FAIL, 8 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 2 of 16 | W07 | 0 FAIL, 14 WARN |
+| Standard pacing | 6 | 6 | 6 / 6 | 6 of 12 | W06 | 0 FAIL, 6 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 8 of 16 | W06 | 0 FAIL, 8 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W06 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
@@ -2335,34 +2355,25 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Multiply by 1 and 0 | `G3_Multiply_by_1_and_0` | W04 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 1; numbers changed) | 1 (You Do 1) |
 | Divide a number by 1 and itself | `G3_Divide_a_number_by_1_and_itself` | W04 | 3.OA.B.5, 3.OA.B.6 | 2 (3.OA.B.5, 3.OA.B.6; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W05 | 3.OA.B.5 | 3 (3.OA.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
-| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W05 | 3.OA.D.9 | 4 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W06 | 3.OA.D.8 | sampled | sampled |
-| Factor pairs | `G3_Factor_pairs` | W06 | 3.OA.A.4, 4.OA.B.4 | 5 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| Use factor pairs | `G3_Use_factor_pairs` | W06 | 3.OA.B.5, 4.OA.B.4 | 6 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Correspondence problems | `G3_Correspondence_problems` | W06 | 3.OA.A.3, 3.OA.D.8 | 7 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
-| Efficient multiplication | `G3_Efficient_multiplication` | W07 | 3.OA.B.5 | 8 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Factor pairs | `G3_Factor_pairs` | W05 | 3.OA.A.4, 4.OA.B.4 | 3 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Use factor pairs | `G3_Use_factor_pairs` | W05 | 3.OA.B.5, 4.OA.B.4 | 4 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Correspondence problems | `G3_Correspondence_problems` | W05 | 3.OA.A.3, 3.OA.D.8 | 5 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Efficient multiplication | `G3_Efficient_multiplication` | W06 | 3.OA.B.5 | 6 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 1 and 0 | `G3_Multiply_by_1_and_0` | W05 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 1; numbers changed) | 1 (You Do 1) |
-| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W06 | 3.OA.B.5 | 2 (3.OA.B.5; You Do 2; numbers changed) | 2 (You Do 2) |
-| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W06 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
-| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W06 | 3.OA.D.8 | 4 (3.OA.D.8; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Factor pairs | `G3_Factor_pairs` | W07 | 3.OA.A.4, 4.OA.B.4 | 5 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| Use factor pairs | `G3_Use_factor_pairs` | W07 | 3.OA.B.5, 4.OA.B.4 | 6 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Correspondence problems | `G3_Correspondence_problems` | W07 | 3.OA.A.3, 3.OA.D.8 | 7 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
+| Multiply by 1 and 0 | `G3_Multiply_by_1_and_0` | W05 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 1; numbers changed); 2 (3.OA.B.5; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Factor pairs | `G3_Factor_pairs` | W06 | 3.OA.A.4, 4.OA.B.4 | 3 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change); 4 (3.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 5); 4 (You Do 1) |
+| Use factor pairs | `G3_Use_factor_pairs` | W06 | 3.OA.B.5, 4.OA.B.4 | 5 (3.OA.B.5; You Do 1; as in the lesson, no number to change); 6 (3.OA.B.5; You Do 2; as in the lesson, no number to change) | 5 (Exit ticket 1); 6 (Exit ticket 2) |
+| Correspondence problems | `G3_Correspondence_problems` | W06 | 3.OA.A.3, 3.OA.D.8 | 7 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed); 8 (3.OA.A.3, 3.OA.D.8; You Do 3; numbers changed) | 7 (Exit ticket 1); 8 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W06 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 2; numbers changed); 2 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 1) |
-| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W07 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change); 4 (3.OA.D.9; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
-| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W07 | 3.OA.D.8 | 5 (3.OA.D.8; You Do 1; as in the lesson, no number to change); 6 (3.OA.D.8; You Do 2; as in the lesson, no number to change) | 5 (Exit ticket 1); 6 (You Do 3) |
-| Factor pairs | `G3_Factor_pairs` | W07 | 3.OA.A.4, 4.OA.B.4 | 7 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change); 8 (3.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 5); 8 (You Do 1) |
+| Factor pairs | `G3_Factor_pairs` | W06 | 3.OA.A.4, 4.OA.B.4 | 1 (3.OA.A.4; Exit ticket 2; as in the lesson, no number to change); 2 (3.OA.A.4; Exit ticket 1; as in the lesson, no number to change); 3 (3.OA.A.4; You Do 5; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2); 3 (You Do 3) |
 
 ## G3.NF.1 Fractions
 
@@ -2712,6 +2723,41 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Triangles | `G3_Triangles` | W29 | 3.G.A.1 | 1 (3.G.A.1; You Do 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 2; as in the lesson, no number to change); 3 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 5); 2 (Exit ticket 2); 3 (You Do 3) |
 
+## G3.OA.4 Operations and Algebra
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 8 / 8 | 2 of 16 | W30 | 0 FAIL, 14 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 2 of 16 | W30 | 0 FAIL, 14 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 2 of 16 | W30 | 0 FAIL, 14 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W29 | 3.OA.D.9, 3.OA.C.7 | 1 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change); 2 (3.OA.D.9, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (Exit ticket 2) |
+| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W29 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change); 4 (3.OA.D.9; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W30 | 3.OA.B.5 | 5 (3.OA.B.5; You Do 2; numbers changed); 6 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 1) |
+| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W30 | 3.OA.D.8 | 7 (3.OA.D.8; You Do 1; as in the lesson, no number to change); 8 (3.OA.D.8; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1); 8 (You Do 3) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W29 | 3.OA.D.9, 3.OA.C.7 | 1 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change); 2 (3.OA.D.9, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (Exit ticket 2) |
+| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W29 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change); 4 (3.OA.D.9; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W30 | 3.OA.B.5 | 5 (3.OA.B.5; You Do 2; numbers changed); 6 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 1) |
+| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W30 | 3.OA.D.8 | 7 (3.OA.D.8; You Do 1; as in the lesson, no number to change); 8 (3.OA.D.8; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1); 8 (You Do 3) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W29 | 3.OA.D.9, 3.OA.C.7 | 1 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change); 2 (3.OA.D.9, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (Exit ticket 2) |
+| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W29 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change); 4 (3.OA.D.9; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W30 | 3.OA.B.5 | 5 (3.OA.B.5; You Do 2; numbers changed); 6 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 1) |
+| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W30 | 3.OA.D.8 | 7 (3.OA.D.8; You Do 1; as in the lesson, no number to change); 8 (3.OA.D.8; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1); 8 (You Do 3) |
+
 ## G4.NBT.1 Place Value
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
@@ -2867,43 +2913,35 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 12 | 8 | 9 / 8 | 8 of 17 | W11 | 0 FAIL, 13 WARN |
-| Priority pacing | 12 | 8 | 9 / 8 | 8 of 17 | W11 | 0 FAIL, 13 WARN |
-| Essential pacing | 11 | 8 | 9 / 8 | 10 of 17 | W11 | 0 FAIL, 10 WARN |
+| Standard pacing | 8 | 7 | 7 / 7 | 8 of 14 | W09 | 0 FAIL, 7 WARN |
+| Priority pacing | 8 | 7 | 7 / 7 | 8 of 14 | W09 | 0 FAIL, 7 WARN |
+| Essential pacing | 7 | 6 | 6 / 6 | 8 of 12 | W09 | 0 FAIL, 5 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 10, 100 and 1,000 | `G4_Multiply_by_10_100_and_1000` | W05 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
-| Divide by 10, 100 and 1,000 | `G4_Divide_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | 1 (4.NBT.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Multiply by 10, 100 and 1,000 | `G4_Multiply_by_10_100_and_1000` | W05 | 4.NBT.A.1, 5.NBT.A.2 | 1 (4.NBT.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Divide by 10, 100 and 1,000 | `G4_Divide_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Multiples | `G4_Multiples` | W08 | 4.OA.B.4 | sampled | sampled |
-| Factors | `G4_Factors` | W08 | 4.OA.B.4 | 2 (4.OA.B.4; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | sampled | sampled |
-| Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 3 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
-| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Factors | `G4_Factors` | W08 | 4.OA.B.4 | 3 (4.OA.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | 4 (4.OA.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 5) |
+| Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 5 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W09 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W09 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 10, 100 and 1,000 | `G4_Multiply_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
-| Divide by 10, 100 and 1,000 | `G4_Divide_by_10_100_and_1000` | W07 | 4.NBT.A.1, 5.NBT.A.2 | 1 (4.NBT.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Multiply by 10, 100 and 1,000 | `G4_Multiply_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | 1 (4.NBT.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Divide by 10, 100 and 1,000 | `G4_Divide_by_10_100_and_1000` | W07 | 4.NBT.A.1, 5.NBT.A.2 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Multiples | `G4_Multiples` | W08 | 4.OA.B.4 | sampled | sampled |
-| Factors | `G4_Factors` | W08 | 4.OA.B.4 | 2 (4.OA.B.4; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | sampled | sampled |
-| Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 3 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
-| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Factors | `G4_Factors` | W08 | 4.OA.B.4 | 3 (4.OA.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | 4 (4.OA.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 5) |
+| Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 5 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W09 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W09 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 
 ### Essential pacing
 
@@ -2912,14 +2950,10 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Multiply by 10, 100 and 1,000 | `G4_Multiply_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | 1 (4.NBT.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Divide by 10, 100 and 1,000 | `G4_Divide_by_10_100_and_1000` | W06 | 4.NBT.A.1, 5.NBT.A.2 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Multiples | `G4_Multiples` | W08 | 4.OA.B.4 | sampled | sampled |
-| Factors | `G4_Factors` | W08 | 4.OA.B.4 | sampled | sampled |
-| Prime numbers | `G4_Prime_numbers` | W08 | 4.OA.B.4 | 3 (4.OA.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 5) |
-| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W09 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Factors | `G4_Factors` | W08 | 4.OA.B.4 | 3 (4.OA.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Prime numbers | `G4_Prime_numbers` | W08 | 4.OA.B.4 | 4 (4.OA.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 5) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W09 | 4.OA.A.1 | 5 (4.OA.A.1; You Do 4; numbers changed) | 5 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W09 | 4.OA.A.2 | 6 (4.OA.A.2; You Do 1; numbers changed) | 6 (You Do 1) |
 
 ## G4.NF.1 Fractions A
 
@@ -3277,6 +3311,41 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 - WARN ccss: G4.MD.4 Standard post 2: 3.MD.A.2 is below G4 (the lesson has no G4 code)
 - WARN ccss: G4.MD.4 Standard post 3: 3.MD.A.2 is below G4 (the lesson has no G4 code)
 
+## G4.OA.3 Operations and Algebra
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 9 / 8 | 2 of 17 | W32 | 0 FAIL, 15 WARN |
+| Priority pacing | 4 | 4 | 9 / 8 | 2 of 17 | W32 | 0 FAIL, 15 WARN |
+| Essential pacing | 4 | 4 | 9 / 8 | 2 of 17 | W32 | 0 FAIL, 15 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W31 | 4.OA.C.5 | 1 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 2 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 3) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W31 | 4.OA.C.5 | 3 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 4 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 5 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 4) |
+| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W32 | 4.OA.C.5 | 6 (4.OA.C.5; Exit ticket 2; numbers changed); 7 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W32 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change); 9 (4.OA.A.3; You Do 2; as in the lesson, no number to change) | 7 (You Do 3); 8 (Exit ticket 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W31 | 4.OA.C.5 | 1 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 2 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 3) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W31 | 4.OA.C.5 | 3 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 4 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 5 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 4) |
+| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W32 | 4.OA.C.5 | 6 (4.OA.C.5; Exit ticket 2; numbers changed); 7 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W32 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change); 9 (4.OA.A.3; You Do 2; as in the lesson, no number to change) | 7 (You Do 3); 8 (Exit ticket 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W31 | 4.OA.C.5 | 1 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 2 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 3) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W31 | 4.OA.C.5 | 3 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 4 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 5 (4.OA.C.5; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 4) |
+| Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W32 | 4.OA.C.5 | 6 (4.OA.C.5; Exit ticket 2; numbers changed); 7 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W32 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change); 9 (4.OA.A.3; You Do 2; as in the lesson, no number to change) | 7 (You Do 3); 8 (Exit ticket 1) |
+
 ## G5.NBT.1 Place Value
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
@@ -3325,57 +3394,53 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 16 | 8 | 8 / 8 | 10 of 16 | W11 | 0 FAIL, 16 WARN |
-| Priority pacing | 16 | 8 | 8 / 8 | 10 of 16 | W11 | 0 FAIL, 16 WARN |
-| Essential pacing | 11 | 8 | 8 / 8 | 6 of 16 | W11 | 0 FAIL, 17 WARN |
+| Standard pacing | 14 | 8 | 8 / 8 | 4 of 16 | W10 | 0 FAIL, 20 WARN |
+| Priority pacing | 14 | 8 | 8 / 8 | 4 of 16 | W10 | 0 FAIL, 20 WARN |
+| Essential pacing | 10 | 8 | 8 / 8 | 6 of 16 | W10 | 0 FAIL, 16 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Add and subtract integers | `G5_Add_and_subtract_integers` | W02 | 4.NBT.B.4 | sampled | sampled |
-| Multiply up to a 4-digit number by a 2-digit number | `G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number` | W03 | 5.NBT.B.5 | sampled | sampled |
-| Solve problems with multiplication | `G5_Solve_problems_with_multiplication` | W03 | 5.NBT.B.5, 4.OA.A.3 | 1 (5.NBT.B.5; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Short division | `G5_Short_division` | W03 | 5.NBT.B.6 | sampled | sampled |
+| Multiply up to a 4-digit number by a 2-digit number | `G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number` | W03 | 5.NBT.B.5 | 1 (5.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Solve problems with multiplication | `G5_Solve_problems_with_multiplication` | W03 | 5.NBT.B.5, 4.OA.A.3 | sampled | sampled |
+| Short division | `G5_Short_division` | W03 | 5.NBT.B.6 | 2 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Division using factors | `G5_Division_using_factors` | W04 | 5.NBT.B.6, 3.OA.B.5 | sampled | sampled |
 | Introduction to long division | `G5_Introduction_to_long_division` | W04 | 5.NBT.B.6 | sampled | sampled |
-| Long division with remainders | `G5_Long_division_with_remainders` | W04 | 5.NBT.B.6 | sampled | sampled |
-| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 2 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| Reason from known facts | `G5_Reason_from_known_facts` | W05 | 5.NBT.B.5, 3.OA.B.5 | 3 (5.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 3) |
-| Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | 4 (5.NBT.A.2; You Do 1; numbers changed) | 4 (You Do 1) |
-| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W07 | 5.NBT.A.2, 5.NBT.B.7 | 5 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 5 (You Do 1) |
-| Mental calculations and estimation | `G5_Mental_calculations_and_estimation` | W10 | 5.OA.A.2, 4.NBT.A.3 | 6 (5.OA.A.2; You Do 4; numbers changed) | 6 (You Do 4) |
-| Rules of divisibility | `G5_Rules_of_divisibility` | W10 | 4.OA.B.4 | sampled | sampled |
-| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | 7 (4.OA.B.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Solve multi-step problems | `G5_Solve_multi_step_problems` | W11 | 4.OA.A.3 | sampled | sampled |
-| Order of operations | `G5_Order_of_operations` | W11 | 5.OA.A.1 | 8 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Long division with remainders | `G5_Long_division_with_remainders` | W04 | 5.NBT.B.6 | 3 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 4 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Reason from known facts | `G5_Reason_from_known_facts` | W05 | 5.NBT.B.5, 3.OA.B.5 | 5 (5.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 3) |
+| Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | sampled | sampled |
+| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W07 | 5.NBT.A.2, 5.NBT.B.7 | 6 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
+| Mental calculations and estimation | `G5_Mental_calculations_and_estimation` | W10 | 5.OA.A.2, 4.NBT.A.3 | 7 (5.OA.A.2; You Do 4; numbers changed) | 7 (You Do 4) |
+| Rules of divisibility | `G5_Rules_of_divisibility` | W10 | 4.OA.B.4 | 8 (4.OA.B.4; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 8 (Exit ticket 1) |
+| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | sampled | sampled |
 
-- WARN ccss: G5.NBT.2 Standard pre 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
-- WARN ccss: G5.NBT.2 Standard post 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Standard pre 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Standard post 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Add and subtract integers | `G5_Add_and_subtract_integers` | W03 | 4.NBT.B.4 | sampled | sampled |
-| Multiply up to a 4-digit number by a 2-digit number | `G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number` | W03 | 5.NBT.B.5 | sampled | sampled |
-| Solve problems with multiplication | `G5_Solve_problems_with_multiplication` | W03 | 5.NBT.B.5, 4.OA.A.3 | 1 (5.NBT.B.5; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Short division | `G5_Short_division` | W03 | 5.NBT.B.6 | sampled | sampled |
+| Multiply up to a 4-digit number by a 2-digit number | `G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number` | W03 | 5.NBT.B.5 | 1 (5.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Solve problems with multiplication | `G5_Solve_problems_with_multiplication` | W03 | 5.NBT.B.5, 4.OA.A.3 | sampled | sampled |
+| Short division | `G5_Short_division` | W03 | 5.NBT.B.6 | 2 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Division using factors | `G5_Division_using_factors` | W04 | 5.NBT.B.6, 3.OA.B.5 | sampled | sampled |
 | Introduction to long division | `G5_Introduction_to_long_division` | W04 | 5.NBT.B.6 | sampled | sampled |
-| Long division with remainders | `G5_Long_division_with_remainders` | W04 | 5.NBT.B.6 | sampled | sampled |
-| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 2 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| Reason from known facts | `G5_Reason_from_known_facts` | W05 | 5.NBT.B.5, 3.OA.B.5 | 3 (5.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 3) |
-| Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | 4 (5.NBT.A.2; You Do 1; numbers changed) | 4 (You Do 1) |
-| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W08 | 5.NBT.A.2, 5.NBT.B.7 | 5 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 5 (You Do 1) |
-| Mental calculations and estimation | `G5_Mental_calculations_and_estimation` | W09 | 5.OA.A.2, 4.NBT.A.3 | 6 (5.OA.A.2; You Do 4; numbers changed) | 6 (You Do 4) |
-| Rules of divisibility | `G5_Rules_of_divisibility` | W10 | 4.OA.B.4 | sampled | sampled |
-| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | 7 (4.OA.B.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Solve multi-step problems | `G5_Solve_multi_step_problems` | W10 | 4.OA.A.3 | sampled | sampled |
-| Order of operations | `G5_Order_of_operations` | W11 | 5.OA.A.1 | 8 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Long division with remainders | `G5_Long_division_with_remainders` | W04 | 5.NBT.B.6 | 3 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 4 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Reason from known facts | `G5_Reason_from_known_facts` | W05 | 5.NBT.B.5, 3.OA.B.5 | 5 (5.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 3) |
+| Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | sampled | sampled |
+| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W08 | 5.NBT.A.2, 5.NBT.B.7 | 6 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
+| Mental calculations and estimation | `G5_Mental_calculations_and_estimation` | W09 | 5.OA.A.2, 4.NBT.A.3 | 7 (5.OA.A.2; You Do 4; numbers changed) | 7 (You Do 4) |
+| Rules of divisibility | `G5_Rules_of_divisibility` | W10 | 4.OA.B.4 | 8 (4.OA.B.4; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 8 (Exit ticket 1) |
+| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | sampled | sampled |
 
-- WARN ccss: G5.NBT.2 Priority pre 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
-- WARN ccss: G5.NBT.2 Priority post 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Priority pre 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Priority post 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
 
 ### Essential pacing
 
@@ -3385,18 +3450,17 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Multiply up to a 4-digit number by a 2-digit number | `G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number` | W03 | 5.NBT.B.5 | sampled | sampled |
 | Solve problems with multiplication | `G5_Solve_problems_with_multiplication` | W04 | 5.NBT.B.5, 4.OA.A.3 | 2 (5.NBT.B.5; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Short division | `G5_Short_division` | W04 | 5.NBT.B.6 | 3 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Introduction to long division | `G5_Introduction_to_long_division` | W04 | 5.NBT.B.6 | sampled | sampled |
-| Long division with remainders | `G5_Long_division_with_remainders` | W05 | 5.NBT.B.6 | 4 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 5 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Introduction to long division | `G5_Introduction_to_long_division` | W04 | 5.NBT.B.6 | 4 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Long division with remainders | `G5_Long_division_with_remainders` | W05 | 5.NBT.B.6 | 5 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Solve problems with division | `G5_Solve_problems_with_division` | W05 | 5.NBT.B.6, 4.OA.A.3 | 6 (5.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 2) |
 | Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | sampled | sampled |
-| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W08 | 5.NBT.A.2, 5.NBT.B.7 | 6 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
-| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | 7 (4.OA.B.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Order of operations | `G5_Order_of_operations` | W10 | 5.OA.A.1 | 8 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+| Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W08 | 5.NBT.A.2, 5.NBT.B.7 | 7 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 7 (You Do 1) |
+| Primes to 100 | `G5_Primes_to_100` | W10 | 4.OA.B.4 | 8 (4.OA.B.4; You Do 3; numbers changed) | 8 (You Do 3) |
 
 - WARN ccss: G5.NBT.2 Essential pre 1: 4.NBT.B.4 is below G5 (the lesson has no G5 code)
-- WARN ccss: G5.NBT.2 Essential pre 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Essential pre 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
 - WARN ccss: G5.NBT.2 Essential post 1: 4.NBT.B.4 is below G5 (the lesson has no G5 code)
-- WARN ccss: G5.NBT.2 Essential post 7: 4.OA.B.4 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.NBT.2 Essential post 8: 4.OA.B.4 is below G5 (the lesson has no G5 code)
 
 ## G5.NBT.3 Decimals
 
@@ -3461,44 +3525,55 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Divide decimals by integers | `G5_Divide_decimals_by_integers` | W09 | 5.NBT.B.7 | 8 (5.NBT.B.7; You Do 4; numbers changed) | 8 (You Do 4) |
 | Divide by a decimal | `G5_Divide_by_a_decimal` | W09 | 5.NBT.B.7 | sampled | sampled |
 
-## G5.OA.2 Algebra
+## G5.OA.2 Operations and Algebra
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 6 | 6 | 6 / 6 | 8 of 12 | W13 | 0 FAIL, 4 WARN |
-| Priority pacing | 5 | 5 | 5 / 5 | 6 of 10 | W13 | 0 FAIL, 4 WARN |
-| Essential pacing | 5 | 5 | 5 / 5 | 6 of 10 | W13 | 0 FAIL, 4 WARN |
+| Standard pacing | 8 | 8 | 8 / 8 | 8 of 16 | W30 | 0 FAIL, 12 WARN |
+| Priority pacing | 7 | 7 | 7 / 7 | 6 of 14 | W30 | 0 FAIL, 12 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 6 of 12 | W30 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W11 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W11 | 5.OA.A.2 | 2 (5.OA.A.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| 1-step function machines | `G5_1_step_function_machines` | W12 | 5.OA.A.2 | 3 (5.OA.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
-| 2-step function machines | `G5_2_step_function_machines` | W12 | 5.OA.A.2 | 4 (5.OA.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
-| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W13 | 5.OA.B.3 | 5 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
-| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W13 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Solve multi-step problems | `G5_Solve_multi_step_problems` | W28 | 4.OA.A.3 | 1 (4.OA.A.3; You Do 5; as in the lesson, no number to change) | 1 (You Do 6) |
+| Order of operations | `G5_Order_of_operations` | W28 | 5.OA.A.1 | 2 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 3 (5.OA.A.1; You Do 1; numbers changed) | 3 (You Do 1) |
+| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W29 | 5.OA.A.2 | 4 (5.OA.A.2; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| 1-step function machines | `G5_1_step_function_machines` | W29 | 5.OA.A.2 | 5 (5.OA.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
+| 2-step function machines | `G5_2_step_function_machines` | W30 | 5.OA.A.2 | 6 (5.OA.A.2; You Do 5; numbers changed) | 6 (You Do 5) |
+| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W30 | 5.OA.B.3 | 7 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
+| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W30 | 5.OA.B.3 | 8 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 8 (You Do 1) |
+
+- WARN ccss: G5.OA.2 Standard pre 1: 4.OA.A.3 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.OA.2 Standard post 1: 4.OA.A.3 is below G5 (the lesson has no G5 code)
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W11 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W11 | 5.OA.A.2 | 2 (5.OA.A.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| 1-step function machines | `G5_1_step_function_machines` | W12 | 5.OA.A.2 | 3 (5.OA.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
-| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W13 | 5.OA.B.3 | 4 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W13 | 5.OA.B.3 | 5 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Solve multi-step problems | `G5_Solve_multi_step_problems` | W28 | 4.OA.A.3 | 1 (4.OA.A.3; You Do 5; as in the lesson, no number to change) | 1 (You Do 6) |
+| Order of operations | `G5_Order_of_operations` | W28 | 5.OA.A.1 | 2 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 3 (5.OA.A.1; You Do 1; numbers changed) | 3 (You Do 1) |
+| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W29 | 5.OA.A.2 | 4 (5.OA.A.2; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| 1-step function machines | `G5_1_step_function_machines` | W29 | 5.OA.A.2 | 5 (5.OA.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
+| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W30 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W30 | 5.OA.B.3 | 7 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
+
+- WARN ccss: G5.OA.2 Priority pre 1: 4.OA.A.3 is below G5 (the lesson has no G5 code)
+- WARN ccss: G5.OA.2 Priority post 1: 4.OA.A.3 is below G5 (the lesson has no G5 code)
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W11 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W11 | 5.OA.A.2 | 2 (5.OA.A.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| 1-step function machines | `G5_1_step_function_machines` | W12 | 5.OA.A.2 | 3 (5.OA.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
-| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W13 | 5.OA.B.3 | 4 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W13 | 5.OA.B.3 | 5 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Order of operations | `G5_Order_of_operations` | W28 | 5.OA.A.1 | 1 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 2 (5.OA.A.1; You Do 1; numbers changed) | 2 (You Do 1) |
+| Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W29 | 5.OA.A.2 | 3 (5.OA.A.2; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
+| 1-step function machines | `G5_1_step_function_machines` | W29 | 5.OA.A.2 | 4 (5.OA.A.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W30 | 5.OA.B.3 | 5 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W30 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ## G5.NF.1 Fractions A
 
@@ -3800,7 +3875,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Measure and classify angles | `G5_Measure_and_classify_angles` | W25 | 4.MD.C.5, 4.MD.C.6 | 1 (4.MD.C.5, 4.MD.C.6; Exit ticket 2; numbers changed); 2 (4.MD.C.5, 4.MD.C.6; You Do 2; numbers changed) | 1 (Exit ticket 2); 2 (You Do 2) |
 | Calculate angles | `G5_Calculate_angles` | W26 | 4.MD.C.7 | 3 (4.MD.C.7; You Do 1; numbers changed); 4 (4.MD.C.7; You Do 3; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 3) |
 | Draw shapes accurately | `G5_Draw_shapes_accurately` | W28 | 4.G.A.1, 4.MD.C.6 | 5 (4.G.A.1, 4.MD.C.6; You Do 3; numbers changed); 6 (4.G.A.1, 4.MD.C.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (Exit ticket 2) |
-| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 7 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 8 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 3) |
+| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 7 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 8 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 7) |
 
 - WARN ccss: G5.G.1 Standard pre 1: 4.MD.C.5 is below G5 (the lesson has no G5 code)
 - WARN ccss: G5.G.1 Standard pre 1: 4.MD.C.6 is below G5 (the lesson has no G5 code)
@@ -3829,7 +3904,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Measure and classify angles | `G5_Measure_and_classify_angles` | W27 | 4.MD.C.5, 4.MD.C.6 | 1 (4.MD.C.5, 4.MD.C.6; Exit ticket 2; numbers changed); 2 (4.MD.C.5, 4.MD.C.6; You Do 2; numbers changed) | 1 (Exit ticket 2); 2 (You Do 2) |
 | Calculate angles | `G5_Calculate_angles` | W27 | 4.MD.C.7 | 3 (4.MD.C.7; You Do 1; numbers changed); 4 (4.MD.C.7; You Do 3; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 3) |
-| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 5 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 6 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 5 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 6 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 7) |
 
 - WARN ccss: G5.G.1 Priority pre 1: 4.MD.C.5 is below G5 (the lesson has no G5 code)
 - WARN ccss: G5.G.1 Priority pre 1: 4.MD.C.6 is below G5 (the lesson has no G5 code)
@@ -3850,7 +3925,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Measure and classify angles | `G5_Measure_and_classify_angles` | W27 | 4.MD.C.5, 4.MD.C.6 | 1 (4.MD.C.5, 4.MD.C.6; Exit ticket 2; numbers changed); 2 (4.MD.C.5, 4.MD.C.6; You Do 2; numbers changed) | 1 (Exit ticket 2); 2 (You Do 2) |
 | Calculate angles | `G5_Calculate_angles` | W27 | 4.MD.C.7 | 3 (4.MD.C.7; You Do 1; numbers changed); 4 (4.MD.C.7; You Do 3; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 3) |
-| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 5 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 6 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W29 | 5.G.B.3, 5.G.B.4 | 5 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 6 (5.G.B.3, 5.G.B.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 7) |
 
 - WARN ccss: G5.G.1 Essential pre 1: 4.MD.C.5 is below G5 (the lesson has no G5 code)
 - WARN ccss: G5.G.1 Essential pre 1: 4.MD.C.6 is below G5 (the lesson has no G5 code)
@@ -3895,13 +3970,13 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 1 | 1 | 3 / 3 | 2 of 6 | W18 | 0 FAIL, 4 WARN |
+| Standard pacing | 1 | 1 | 3 / 3 | 2 of 6 | W29 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add or multiply? | `G5_Add_or_multiply` | W18 | 5.NF.B.5, 4.OA.A.2 | 1 (5.NF.B.5; You Do 3; numbers changed); 2 (5.NF.B.5; Exit ticket 1; as in the lesson, no number to change); 3 (5.NF.B.5; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 2); 3 (Exit ticket 2) |
+| Add or multiply? | `G5_Add_or_multiply` | W29 | 5.NF.B.5, 4.OA.A.2 | 1 (5.NF.B.5; You Do 3; numbers changed); 2 (5.NF.B.5; Exit ticket 1; as in the lesson, no number to change); 3 (5.NF.B.5; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 2); 3 (Exit ticket 2) |
 
 ## G5.OA.3 Projects & Taskmaster
 
@@ -3920,9 +3995,9 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 ---
 
-# Pilot pre-tests and diagnostic (render_test.py, 27 Nov)
+# Pilot pre-assessments and diagnostic (render_test.py, 27 Nov)
 
-Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim, 27 Nov). Per unit: each grade-level standard -> the on-grade lessons of the unit that teach it (lesson id, calendar week) -> the test items that assess it (pre / post / diag item number). Enrichment lessons (beyond the grade CCSS) are never teaching lessons here and never tested. Gaps both ways are listed under each table.
+Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim, 27 Nov). Per unit: each grade-level standard -> the on-grade lessons of the unit that teach it (lesson id, calendar week) -> the assessment items that assess it (pre / post / diag item number). Enrichment lessons (beyond the grade CCSS) are never teaching lessons here and never tested. Gaps both ways are listed under each table.
 
 ## K.CC.2 Place Value within 20 (W05-W07) - blueprint only, no test
 
@@ -3935,7 +4010,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.NBT.A.1 | yes | `K_Understand_10` (W18), `K_Understand_11_12_and_13` (W18), `K_Understand_14_15_and_16` (W18), `K_Understand_17_18_and_19` (W19), `K_Understand_20` (W19) | diag 1, diag 2, diag 3 |
 
 - Taught but not tested: K.CC.A.3, K.CC.B.4, K.CC.B.5, K.CC.C.7
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 
 ## K.NBT.1 Place Value within 50 (W19-W20)
 
@@ -3948,7 +4023,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.NBT.A.1 | yes | `K_Count_by_making_groups_of_tens` (W19), `K_Groups_of_tens_and_ones` (W20), `K_Partition_into_tens_and_ones` (W20) | pre 4, pre 5, post 4, post 6, post 7, post 8, diag 3 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: 1 more and 1 less (1 less) (not in K CCSS); tens and ones for 20-50 (1.NBT.B.2 (Grade 1)); Estimate on a number line to 50 (no K standard)
 
 ## K.NBT.2 Place Value within 100 (W20-W20)
@@ -3961,7 +4036,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.NBT.A.1 | yes | `K_Partition_into_tens_and_ones` (W20) | pre 2, pre 6, post 5, post 7, post 8 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: Compare numbers with the same number of tens; compare any two numbers (1.NBT.B.3 (Grade 1)); Partition 2-digit numbers above 20 into tens and ones (1.NBT.B.2 (Grade 1))
 
 ## G1.NBT.1 Place Value (W04-W08)
@@ -3973,31 +4048,31 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | 1.NBT.B.3 | yes | `G1_Compare_objects` (W07), `G1_Compare_numbers` (W07), `G1_Order_objects_and_numbers` (W08) | pre 10, post 7, post 10, diag 3 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: Write numbers to 100 in words (number names are not in 1.NBT (and add reading load))
 
 ## G2.NBT.1 Place Value (W01-W03)
 
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
-| 2.MD.B.6 | yes | `G2_Number_line_to_100` (W13), `G2_Number_line_to_1000` (W13), `G2_Estimate_on_a_number_line_to_1000` (W13) | - |
-| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Partition_numbers_to_100` (W01), `G2_Number_line_to_100` (W13), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W01), `G2_Partition_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W13), `G2_Estimate_on_a_number_line_to_1000` (W13) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
+| 2.MD.B.6 | yes | `G2_Number_line_to_100` (W12), `G2_Number_line_to_1000` (W12), `G2_Estimate_on_a_number_line_to_1000` (W12) | - |
+| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Partition_numbers_to_100` (W01), `G2_Number_line_to_100` (W12), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W01), `G2_Partition_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W12), `G2_Estimate_on_a_number_line_to_1000` (W12) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
 | 2.NBT.A.2 | yes | `G2_Count_in_50s` (W03) | pre 8, post 4 |
 | 2.NBT.A.3 | yes | `G2_Represent_numbers_to_1000` (W01), `G2_Partition_numbers_to_1000` (W02), `G2_Flexible_partitioning_of_numbers_to_1000` (W02), `G2_Read_write_numbers_to_1000` (W02) | pre 7, post 3, post 7 |
 | 2.NBT.A.4 | yes | `G2_Compare_numbers_to_1000` (W03), `G2_Order_numbers_to_1000` (W03) | pre 6, post 6, post 8, diag 2 |
 | 2.NBT.B.8 | yes | `G2_Find_1_10_or_100_more_or_less` (W02) | pre 9, post 5 |
 
 - Taught but not tested: 2.MD.B.6
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 
-## G3.NBT.1 Place Value (W11-W14)
+## G3.NBT.1 Place Value (W10-W13)
 
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
-| 3.NBT.A.1 | yes | `G3_Round_to_the_nearest_10` (W14), `G3_Round_to_the_nearest_100` (W14), `G3_Round_to_nearest_10_100_or_1000` (W14) | pre 4, pre 5, pre 6, pre 7, pre 8, pre 9, pre 10, pre 11, post 1, post 2, post 3, post 4, post 5, post 6, post 7, post 8, post 9, post 10, post 11, post 12, diag 1, diag 2, diag 3 |
+| 3.NBT.A.1 | yes | `G3_Round_to_the_nearest_10` (W13), `G3_Round_to_the_nearest_100` (W13), `G3_Round_to_nearest_10_100_or_1000` (W13) | pre 4, pre 5, pre 6, pre 7, pre 8, pre 9, pre 10, pre 11, post 1, post 2, post 3, post 4, post 5, post 6, post 7, post 8, post 9, post 10, post 11, post 12, diag 1, diag 2, diag 3 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: Thousands; represent, partition, compare and order numbers to 10,000; 1,000 more or less (4.NBT.A.2 (Grade 4)); Round to the nearest 1,000 (4.NBT.A.3 (Grade 4)); Roman numerals (not in CCSS); Negative numbers (6.NS.C.5-7 (Grade 6)); Represent, partition and number line to 1,000 (2.NBT (Grade 2): in the Ready part)
 
 ## G4.NBT.1 Place Value (W01-W03)
@@ -4011,7 +4086,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | 4.NBT.B.6 | yes | `G4_Multiply_divide_multiples_of_10_basic_facts` (W06) | post 11 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: Roman numerals to 1,000 (not in CCSS); Negative numbers (6.NS.C.5-7 (Grade 6))
 
 ## G5.NBT.1 Place Value (W01-W02)
@@ -4022,7 +4097,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | 5.NBT.A.2 | yes | `G5_Powers_of_10` (W01) | pre 7, pre 8, post 4, post 5, post 11, post 12, diag 2 |
 
 - Taught but not tested: none
-- Tested but not taught (no unit of the grade teaches it by the test week): none
+- Tested but not taught (no unit of the grade teaches it by the assessment week): none
 - Not tested on purpose: Negative numbers; compare and order negative integers (6.NS.C.5-7 (Grade 6): enrichment); Decimal digit values and powers of 10 with exponents (G5 NBT Q1 decimals, Q2) (taught W06-W07, after this unit: tested with G5.NBT.3)
 
 

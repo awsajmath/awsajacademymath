@@ -43,7 +43,7 @@
    "ask": "Which is longer, 1 m or 1 km?",
    "look_for": {
     "right": "5: kg · 6: 1 km · 7: 7 cm",
-    "mistake": "Choosing 1 m."
+    "mistake": "Says 1 m for 6: does not know that kilo means 1,000, so 1 km is 1,000 m."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Is mL a unit of length?",
    "look_for": {
     "right": "Length: mm, cm, m, km. Mass: g, kg, t. Capacity: mL, L.",
-    "mistake": "Putting mL with length."
+    "mistake": "Puts mL with length: sees the m and thinks it means meters."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "A glass holds a small amount.",
+   "say": "Think about how much water a glass holds.",
    "ask": "What unit is best?",
    "look_for": {
     "right": "mL (about 200 mL)",
@@ -84,29 +84,29 @@
   },
   {
    "n": 10,
-   "say": "A door is about 2 of one unit tall.",
+   "say": "Picture a classroom door next to a grown-up.",
    "ask": "Which estimate is best?",
    "look_for": {
     "right": "c) 2 m",
-    "mistake": "Choosing 2 cm."
+    "mistake": "Circles b) 2 cm: picks the unit without picturing how long 2 cm is."
    }
   },
   {
    "n": 11,
-   "say": "A km is far too long for a desk.",
+   "say": "Tiny wants to measure a desk in kilometers.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. A km is far too long. Use cm or m (about 120 cm).",
-    "mistake": "Agreeing with km."
+    "mistake": "Says yes: thinks a long thing needs the biggest unit."
    }
   },
   {
    "n": 12,
-   "say": "Capacity is the most a glass can hold.",
+   "say": "The glass has some water in it now.",
    "ask": "Is the capacity 150 mL?",
    "look_for": {
     "right": "True. False (150 mL is the volume of water in it now).",
-    "mistake": "Saying true for 150 mL."
+    "mistake": "Says true for 150 mL: mixes up the water in it now with the most it holds."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "About how long is a soccer field?",
    "look_for": {
     "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Agreeing with 100 km."
+    "mistake": "Says yes for 5: does not picture how far 100 km is."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "A gram is very light.",
+   "say": "Huan picks a unit for the mass of a car.",
    "ask": "Is Huan right?",
    "look_for": {
     "right": "No. A gram is very light, so the number is huge (about 1,000,000 g). Use t (about 1 t) or kg.",
-    "mistake": "Agreeing with grams."
+    "mistake": "Says yes: thinks the smallest unit is always the best one."
    }
   }
  ]

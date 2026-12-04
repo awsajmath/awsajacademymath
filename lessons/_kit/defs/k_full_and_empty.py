@@ -7,6 +7,8 @@ water. Year build yb52 (24 Nov)."""
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, choices, TF, wq, Wm, cube_scale, balance, glass,
                         eglass, word_glasses, glasses_ab, JUG, CT, SC, NT)
 from defs._yb38 import teen, domino
+from defs._yb52 import lab_glass
+import defs._k_picfix as _pf
 
 W4 = ["empty", "nearly empty", "nearly full", "full"]
 FOUR = choices(W4)
@@ -42,7 +44,7 @@ L = dict(
         stem="The glass is ___. The ___ has a greater capacity.",
     ),
     ido=[
-        dict(prompt="Which can hold more? Circle.", svg=glasses_ab([0, 0], ["bath", "bottle"], s=1.0), work=choices(["A", "B"]), a="A (the bath)",
+        dict(prompt="Which can hold more? Circle.", svg=_pf.nc(_pf.beside(lab_glass(0, "A", "bath", 1.4, 30), lab_glass(0, "B", "bottle", 0.62, 30), gap=80)), work=choices(["A", "B"]), a="A (the bath)",
              notes="The bath can hold much more water: it has a greater capacity."),
         dict(prompt="Circle the word.", svg=glass(1, "glass", 1.4), work=choices(["empty", "full"]), a="full",
              notes="The water goes right to the top: full."),
@@ -70,7 +72,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Which can hold the most water? Circle.", svg=glasses_ab([0, 0], ["cup", "bucket"], s=1.0), work=choices(["A", "B"]),
              a="B (the bucket)"),
-        dict(wide=True, prompt="Circle the glass that is nearly full.", svg=glasses_ab([1, 0.85, 0.15]), work=choices(["A", "B", "C"]), a="B"),
+        dict(wide=True, prompt="Circle the glass that is nearly full.", svg=glasses_ab([1.04, 0.8, 0.15]), work=choices(["A", "B", "C"]), a="B"),   # A full to the brim (picture fixes, 4 Dec)
     ],
 )
 L["student_intro"] = "In this lesson we will find which container holds more. We will say full, nearly full, nearly empty or empty."

@@ -9,7 +9,7 @@
   {"n": 7, "say": "I look in each bowl for fish.", "ask": "Which bowl has zero fish?", "look_for": {"right": "The empty bowl. There are zero fish.", "mistake": "Counts the water as a thing."}},
   {"n": 8, "say": "I look on each tree for apples.", "ask": "Which tree has zero apples?", "look_for": {"right": "The tree with no apples. There are zero apples.", "mistake": "Counts the leaves, not the apples."}},
   {"n": 9, "say": "One bowl has 2 fish.", "ask": "How many fish in the other bowl?", "look_for": {"right": "The empty bowl. There are zero fish.", "mistake": "Says nothing, but not the word zero."}},
-  {"n": 10, "say": "Let's count back: 3, 2, 1, 0.", "ask": "How many monkeys are left?", "look_for": {"right": "0 monkeys left. There are zero monkeys.", "mistake": "Stops at 1."}},
+  {"n": 10, "say": "Let's count back: 3, 2, 1, 0.", "ask": "How many counters are in the last frame?", "look_for": {"right": "0. The last frame has zero counters.", "mistake": "Stops at 1."}},
   {"n": 11, "say": "Count the dates on each plate.", "ask": "Which plate has zero?", "look_for": {"right": "The empty plate is zero dates. The other plate has 3.", "mistake": "Says none but does not say zero."}},
   {"n": 12, "say": "Sort: zero or not zero.", "ask": "Which ones show zero?", "look_for": {"right": "0: the empty five frame and the empty plate.", "mistake": "Puts the bowl with water and fish in 0."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which bowl has zero fish?", "look_for": {"right": "1: the empty bowl (on the right) · 2: the tree with no apples (on the left)", "mistake": "Circles the bowl with fish."}},
@@ -17,5 +17,5 @@
   {"n": 15, "say": "Find the picture that shows zero.", "ask": "Which picture shows zero?", "look_for": {"right": "The empty plate. There are zero dates.", "mistake": "Circles the full plate."}},
   {"n": 16, "say": "Look at each plate.", "ask": "Which plate has zero dates?", "look_for": {"right": "The empty plate (on the right).", "mistake": "Circles the plate with 3 dates."}},
   {"n": 17, "say": "Find the number that means none.", "ask": "Which one is 0?", "look_for": {"right": "0 (in the middle)", "mistake": "Circles 3: does not know 0 means none."}},
-  {"n": 18, "say": "Find every picture that shows zero.", "ask": "How many fingers are up on the fist?", "look_for": {"right": "The empty five frame and the closed hand.", "mistake": "Misses the closed hand."}}
+  {"n": 18, "say": "Find every picture that shows zero.", "ask": "Which pictures show zero?", "look_for": {"right": "The empty five frame and the closed hand.", "mistake": "Misses the closed hand."}}
  ]}

@@ -34,7 +34,7 @@
    "ask": "How many tens are in 47?",
    "look_for": {
     "right": "A: 4 tens · B: 15 · C: 60",
-    "mistake": "Writing 7 tens."
+    "mistake": "Says 7 tens: reads the ones digit, not the tens digit."
    }
   },
   {
@@ -48,11 +48,11 @@
   },
   {
    "n": 6,
-   "say": "53 has 5 tens and 3 ones, so the 5 is worth 50.",
+   "say": "Let's split 53 into tens and ones.",
    "ask": "What is the 5 in 53 worth?",
    "look_for": {
     "right": "50",
-    "mistake": "Writing 5 and 3 instead of 50 and 3."
+    "mistake": "Says 5: reads the digit, not its value."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 57 = 50 + what?",
    "look_for": {
     "right": "7 (57 = 50 + 7)",
-    "mistake": "Writing 5 for the tens part."
+    "mistake": "Writes 5: copies the tens digit, not the 7 ones."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the parts in problem 3?",
    "look_for": {
     "right": "1: 40 and 6 · 2: 70 and 2 · 3: 30 and 9",
-    "mistake": "Writing 3 for the tens part."
+    "mistake": "Writes 3 and 9 for 3: gives the digits, not 30 and 9."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 67 = 50 + what?",
    "look_for": {
     "right": "1: 6 tens 7 ones; 60 + 7 · 2: 17",
-    "mistake": "Writing 6 + 7."
+    "mistake": "Writes 7: keeps the old ones, but 50 + 7 is 57."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which is the same as 58?",
    "look_for": {
     "right": "b) 50 + 8",
-    "mistake": "Circling a) 5 + 8."
+    "mistake": "Circles a) 5 + 8: reads the digits, not 50 and 8."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 45 = 30 + what?",
    "look_for": {
     "right": "5; 15; 25",
-    "mistake": "Writing 5 every time."
+    "mistake": "Writes 5 every time: copies the ones digit and does not regroup."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "What do 1 ten and 16 ones make?",
    "look_for": {
     "right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones",
-    "mistake": "Saying 1 + 16 = 17."
+    "mistake": "Says 17: counts the ten as 1 one."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "Is 45 = 20 + 15 true?",
    "look_for": {
     "right": "True; False (35); True",
-    "mistake": "Circling True for 20 + 15."
+    "mistake": "Circles True for 45 = 20 + 15: sees the 5s match and does not add."
    }
   }
  ]

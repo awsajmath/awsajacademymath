@@ -114,8 +114,8 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "Is the angle in problem 1 acute or obtuse?",
    "look_for": {
-    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle",
-    "mistake": "Circling obtuse in problem 1."
+    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle, then any angle greater than a right angle",
+    "mistake": "Circles obtuse for 1: looks at the long arms, not the turn."
    }
   },
   {
@@ -123,8 +123,8 @@
    "say": "Let's check your You Do answers.",
    "ask": "Which is greater, an acute or an obtuse angle?",
    "look_for": {
-    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle",
-    "mistake": "Writing > for A and B."
+    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle, then any angle greater than a right angle",
+    "mistake": "Writes A > B for 2: thinks acute is the bigger angle."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which angles are obtuse?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling only C."
+    "mistake": "Circles only C: A is close to a right angle, so misses that it opens wider."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Do longer lines make a greater angle?",
    "look_for": {
     "right": "True. False (the turn is the same). True.",
-    "mistake": "Calling sentence 2 true."
+    "mistake": "Circles True for sentence 2: thinks longer lines make a greater angle."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
     "right": "B, D, A, C",
-    "mistake": "Putting D before B."
+    "mistake": "Puts D before B: both are acute, so does not check which opens wider."
    }
   }
  ]
