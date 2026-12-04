@@ -73,7 +73,7 @@ Notes:
 - g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 
 ## G4
-30 / 150 lessons done, 610 slides. Checker: 0 failures (--grade g4).
+40 / 150 lessons done, 794 slides. Checker: 0 failures (--grade g4).
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 
 ## G5
