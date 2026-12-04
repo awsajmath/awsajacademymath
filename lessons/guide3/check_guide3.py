@@ -48,8 +48,8 @@ NUMWORDS.update({"thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "s
 
 STOP = set("""the a an and or of to in on at is are be it its this that these those for with by as from what which
 how many much does do did you we i they he she his her their our your one ones there here than then so not no yes
-true false all each every both more less same answer about can will has have had was were look find circle write
-say show draw count put make side part parts""".split())
+true false all each every both more less same answer about can will has have had was were look find write
+say show draw count put make""".split())
 
 LEAD = ("yes", "no", "true", "false")
 
