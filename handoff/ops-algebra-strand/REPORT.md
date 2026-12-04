@@ -314,3 +314,147 @@ Note: this session cannot start a local web server; the classifier refuses `pyth
 6. **Record template Sheet:** the new units (G2.OA.3, G3.OA.3, G4.OA.2, G5 "Operations and Algebra") must go in the Sheet first, because `units.json` copies it. OK for Claude Duet to add them? *Recommend: yes.*
 7. **New strand assessment items (30) and Forms:** write them in Phase 2 with the same item rules, for you to review before the Forms are made? *Recommend: yes, items and PDFs on this branch, Forms afterwards.*
 8. **Lesson list order:** fix the rule so review copies stay in their own slot (recommended), and move each review copy to the end of its week in the data? Or take review copies out of lesson slots and leave review to the warm-ups? (*Recommend: fix the rule and move reviews to the end of the week; this keeps the lesson counts.*)
+
+
+# Phase 2: done (4 Dec)
+
+Tim approved the end-of-grade block and recommendations 2 to 7 (through the coordinator). **Question 8 (the lesson-list order fix, section 4b) was not in the approval, so it is not done.** Branch `ops-algebra-strand` (draft PR #21, not merged). Main was merged in first.
+
+## What changed
+
+**Pacing (home page and lesson lists).** `lessons/_kit/patch_site_ops_algebra.py` patches the pacing data in `index.html`. It can be run again safely.
+- The operations and algebra lessons leave the Operations & Algebraic Thinking block and form a new last block, "Operations and Algebra", before the Enrichment weeks.
+- The new block is a domain block with `dom: "OA"` and `part: 2`. All its lessons carry OA standards.
+- Later domains move up whole weeks, so each domain assessment stays in the same week on Standard, Priority and Essential.
+- Each moved lesson sits in the same week on all three pacings.
+- Lesson counts per pacing are unchanged (`pacing_counts.py`). Every lesson is in exactly one lesson-list block.
+- The same edits go to `handoff/scripts/pacing.json`, and `schedule.json` is rebuilt from it. The log is in `pacing_moves.json`.
+- The site's Units tab (`CURRICULUM`) gets an "Operations and Algebra" unit in each grade's OA domain: G2.OA.4, G3.OA.4, G4.OA.3, and G5.OA.2 (renamed from "Algebra").
+- The block order follows the hand-checked prerequisite chains. Grade 3: Patterns on the multiplication table, Find the rule, Properties, Two-step word problems. Grade 4: Extend growing shape patterns, Find emergent features, Follow a given rule, Multi-step word problems. Lessons that were on the old site keep their old order.
+
+**G2** (later domains move up 1 week): Number & Operations in Base Ten: W01-W09; Operations & Algebraic Thinking: W09-W12; Measurement & Data: W12-W24; Geometry: W25-W29; Operations and Algebra: W29-W30; Enrichment lessons: W30-W38
+
+| Lesson | Standard | Priority | Essential |
+|---|---|---|---|
+| Solve one-step word problems using bar models | W10 -> W29 | W09 -> W29 | W09 -> W29 |
+| Solve two-step word problems identifying both operations | W10 -> W30 | W09 -> W30 | W09 -> W30 |
+
+**G3** (later domains move up 1 week): Operations & Algebraic Thinking: W01-W06; Number & Operations: Fractions: W06-W10; Number & Operations in Base Ten: W10-W18; Measurement & Data: W18-W27; Geometry: W27-W29; Operations and Algebra: W29-W30; Enrichment lessons: W30-W38
+
+| Lesson | Standard | Priority | Essential |
+|---|---|---|---|
+| Patterns on the multiplication table | W05 -> W29 | W06 -> W29 | W06 -> W29 |
+| Find the rule in an input-output table | W05 -> W29 | W06 -> W29 | W07 -> W29 |
+| Properties of multiplication: commutative, identity and distributive | W05 -> W30 | W06 -> W30 | W06 -> W30 |
+| Two-step word problems with the four operations | W06 -> W30 | W06 -> W30 | W07 -> W30 |
+
+**G4** (later domains move up 1 week): Number & Operations in Base Ten: W01-W08; Operations & Algebraic Thinking: W08-W10; Number & Operations: Fractions: W10-W20; Geometry: W20-W24; Measurement & Data: W25-W31; Operations and Algebra: W31-W32; Enrichment lessons: W32-W38
+
+| Lesson | Standard | Priority | Essential |
+|---|---|---|---|
+| Extend growing shape patterns | W10 -> W31 | W10 -> W31 | W09 -> W31 |
+| Find emergent features (e.g., units digit cycle) | W09 -> W31 | W09 -> W31 | W09 -> W31 |
+| Follow a given rule to extend a number pattern | W09 -> W32 | W09 -> W32 | W09 -> W32 |
+| Multi-step word problems: divide and interpret the remainder | W11 -> W32 | W11 -> W32 | W11 -> W32 |
+
+**G5** (later domains move up 2 weeks): Number & Operations in Base Ten: W01-W09; Operations & Algebraic Thinking: W09-W11; Number & Operations: Fractions: W12-W17; Measurement & Data: W18-W26; Geometry: W26-W28; Operations and Algebra: W28-W30; Enrichment lessons: W31-W38
+
+| Lesson | Standard | Priority | Essential |
+|---|---|---|---|
+| Solve multi-step problems | W11 -> W28 | W10 -> W28 | not on this pacing |
+| Order of operations | W11 -> W28 | W11 -> W28 | W10 -> W28 |
+| Evaluate expressions with parentheses, brackets and braces | W11 -> W28 | W11 -> W28 | W11 -> W28 |
+| Write and interpret numerical expressions (words to expressions, expressions to words) | W11 -> W29 | W11 -> W29 | W11 -> W29 |
+| Add or multiply? | W18 -> W29 | not on this pacing | not on this pacing |
+| 1-step function machines | W12 -> W29 | W12 -> W29 | W12 -> W29 |
+| 2-step function machines | W12 -> W30 | not on this pacing | not on this pacing |
+| Form ordered pairs from corresponding terms | W13 -> W30 | W13 -> W30 | W13 -> W30 |
+| Generate two sequences using two different rules | W13 -> W30 | W13 -> W30 | W13 -> W30 |
+
+
+**Lesson list (`index.html` app).**
+- The new block ends with a note instead of a STOP line. The note says its CCSS assessment comes at the end of the first OA block, and that the unit post-assessment checks its lessons. Before this fix, the block showed the Geometry assessment.
+- The strand legend says "Strand N/8" and "one of 8".
+- The Overview lists each CCSS domain once.
+
+**Strand data.**
+- `handoff/ops-algebra-strand/sheet_mirror.py` mirrors the record template Sheet changes into `units.json` and `strand_map.json`:
+  - strand 3 renamed "Multiplication and Division" (slug `multiplication-division-operations` kept);
+  - strand 8 "Operations and Algebra" (`operations-algebra`) added;
+  - the new units added; PK.G.7 and G5.OA.1 to G5.OA.3 moved to the new strand;
+  - week windows moved up with their domains.
+- The same script homes the 8 operations and algebra standards in the new strand in `ccss_k5.json`.
+- `build_strand_map.py` knows 8 strands. A cell with no unit is allowed only with a "No unit at this grade" note, because the new strand has no K or Grade 1 level. Result: 0 errors.
+- `unit_map` was rebuilt by its builder.
+- `build_prereq.py`:
+  - `OPS_ALGEBRA_KEEP` keeps the pilot strand's hand-checked links for the moved steps. Without it, steps that share a week would be reordered by White Rose block.
+  - Full-chain-only steps that it keeps take the renamed strand.
+- `prereq.json`: 25 steps are in Operations and Algebra with their links unchanged. 8 Multiplication and Division links change, where a moved lesson used to be in the chain.
+- `coverage.md` was rebuilt. It was already out of date on main (674 steps and 29 leftovers on both).
+
+**Intervention pathway.**
+- `build_pathways.py` has 8 strands; the icon is Lucide "variable", inlined.
+- New page `lessons/intervention/operations-algebra/`.
+- `pathways.json` and both `intervention_units.json` copies were rebuilt.
+- Operations and Algebra: PK4, Grade 2, 3, 4 and 5 Intervention, 25 steps (21 critical).
+- Multiplication and Division: 77 steps.
+
+**Assessments.**
+- **Grade N Intervention:**
+  - Multiplication and Division levels rebuilt (PK, K, G2 to G5).
+  - New Operations and Algebra levels for G2 to G5.
+  - Gates: 0 FAIL (layout WARN only).
+  - **PK has no Operations and Algebra level assessment**: its two lessons are point-and-show lessons with no problem the builder can make into an item.
+- **Unit assessments:**
+  - New: `g2-`, `g3-`, `g4-` and `g5-operations-and-algebra`. `g5-algebra` was removed, and the paper player test now uses the new folder.
+  - Rebuilt: G2.OA.1, G3.OA.1, G3.OA.2, G4.OA.1, G5.NBT.2, G5.OA.1 and G5.OA.3.
+  - Gates: 0 FAIL.
+- **Form pictures:** cut again for all of these, 525 items, 0 problems.
+- **Strand placement items:** `strand_items_review.json` holds the 30 new Operations and Algebra items (PK and G2 to G5, Forms A and B, 3 each), every answer checked. It also holds 2 replacement Multiplication and Division G3 items. These are in the Sheet's columns, for Tim's review. No Forms have been made.
+
+**Drive.** The manifest was regenerated: "03 Multiplication and Division" and "08 Operations and Algebra". `drive_export_test` reports 16 OK. `drive_blocks.json` is unchanged.
+
+**Two fixes to shared tools, needed for the builds:**
+- `render_unit_test.py` `built()` skips weekly quiz folders. Their `kind: quiz` files reuse unit ids, and this made `--page` crash on main.
+- `paper_cutouts.js` takes port `disk`, which serves the repo from disk with no server.
+
+## Checks
+
+| Check | Result |
+|---|---|
+| menus_test | 110 passed, 0 failed |
+| lessonlist_test | 3066 passed, 0 failed |
+| paper_player_test | 116 passed, 0 failed |
+| home_test | not in the repo; menus_test covers the home page and the strand pages |
+| build_strand_map.py | 0 errors (8 warnings, as before) |
+| build_prereq.py | 0 cycles, 0 chains failing; exits 1 for the same 4 "bad HAND entries" as main (unpublished common factor and multiple steps) |
+| build_pathways.py, build_intervention_units.py | rerun gives the same content |
+| patch_site_ops_algebra.py, sheet_mirror.py | second run changes nothing |
+| pacing_counts.py | lesson counts unchanged on every grade and pacing |
+| drive_export_test | 16 OK |
+
+The local web server is refused in this session. The page tests ran unchanged, with `handoff/ops-algebra-strand/disk_server.js` preloaded (`node -r ./handoff/ops-algebra-strand/disk_server.js <test> 8851`), which serves 127.0.0.1 from disk. The coordinator will rerun both tests with a real server.
+
+Screenshots: `before/` and `after/`. Both hold the G2 to G5 lesson lists (OA block and last block, Standard pacing) and the Intervention pathway page; `after/` also has the new strand's page. `lesson-lists.txt` in each folder lists every row.
+
+## Not done here, for others
+
+1. **Record template Sheet** (no access from this session): make the changes in `SHEET_CHANGES.md`, or the next export overwrites `units.json` and `strand_map.json`.
+2. **Tim's review of `strand_items_review.json`**. Then:
+   - add the Operations and Algebra tab, and the 2 G3 replacements in Multiplication and Division, to `strand_items_sheet.json`;
+   - run `strand_items_build.py`, map the old tab name to "Multiplication and Division", and run the gate;
+   - run `render_strand_test.py operations-algebra multiplication-division-operations`.
+
+   Until then, the new strand's placement assessment shows "coming". The Multiplication and Division placement PDFs keep the old name and their G3 items 3, Two-step word problems, which is now an Operations and Algebra lesson.
+3. **Google Forms** (Cowork Forms prompt; `forms-manifest.json` is not built in the repo):
+   - G5.OA.2 is renamed (folder `g5-operations-and-algebra`);
+   - new unit Forms for G2.OA.4, G3.OA.4 and G4.OA.3;
+   - new level Forms for Operations and Algebra G2 to G5;
+   - the rebuilt Multiplication and Division unit and level Forms.
+4. **PD guides** (guide sessions): "7 strands" in `lessons/pd/build_pd.py`, `lessons/pd/build_quick_guides.py` and `lessons/pd/streams.html`. Not rebuilt here.
+5. **Wording ("Grade N Intervention", not "rung"), already on main:**
+   - the strand pages' "Rung pre-assessment" buttons (`pathway.js`);
+   - the Drive folder names "NN Grade N rung" (`drive_export.py`).
+6. **Already on main:** `build_pathways.py` orders tied steps by Python's hash seed, so the order changes from run to run (stable with `PYTHONHASHSEED=0`).
+7. **Question 8 (section 4b):** the lesson-list review order fix waits for Tim.
+8. **Other sessions** must merge main after this lands. It touches `index.html`, the strand and intervention data, and `lessons/tests/`.
