@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check what we know.", "ask": "Why is 20 × 3 equal to 60?", "look_for": {"right": "5: 20 · 6: 60 · 7: 72", "mistake": "Writes 612 for 60 + 12: puts the numbers side by side."}},
   {"n": 6, "say": "Partition the number, multiply each part, then add the parts.", "ask": "How do we partition 24?", "look_for": {"right": "24 = 20 + 4, then 20 × 3 and 4 × 3.", "mistake": "Multiplies only the ones and forgets the tens."}},
   {"n": 7, "say": "I make 3 groups of 24 with base 10.", "ask": "How many tens and ones in all?", "look_for": {"right": "24 × 3 = 60 + 12 = 72", "mistake": "Writes 6 + 12 = 18: counts 6 tens as 6."}},
-  {"n": 8, "say": "I jump 30 for each ten in 42, then 6 more.", "ask": "Where does the last jump land?", "look_for": {"right": "126: 30 + 30 + 30 + 30 + 6", "mistake": "Makes 3 jumps of 10: uses the 3, not the 4 tens in 42."}},
+  {"n": 8, "say": "I jump 30 for each ten in 42, then 6 more.", "ask": "Where does the last jump land?", "look_for": {"right": "126: 30 + 30 + 30 + 30 + 6", "mistake": "Makes 3 jumps of 30 and gets 96: uses the 3, not the 4 tens in 42."}},
   {"n": 9, "say": "Let's make 4 groups of 23 with base 10.", "ask": "What are 8 tens worth?", "look_for": {"right": "23 × 4 = 80 + 12 = 92", "mistake": "Writes 8 + 12 = 20: counts 8 tens as 8."}},
   {"n": 10, "say": "Class 4 jumps 60 for each ten in 34.", "ask": "How many jumps of 60?", "look_for": {"right": "204", "mistake": "Makes 4 jumps of 60: uses the ones digit, not 3 tens."}},
   {"n": 11, "say": "Let's check Tiny's number line for 34 × 7.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 34 has 3 tens, so 3 jumps of 70, then 28: 238.", "mistake": "Says yes: does not count the tens in 34."}},
@@ -20,6 +20,6 @@
   {"n": 18, "say": "Make 4 groups of 13 with base 10.", "ask": "What are 4 tens worth?", "look_for": {"right": "13 × 4 = 40 + 12 = 52", "mistake": "Writes 4 + 12 = 16: counts 4 tens as 4."}},
   {"n": 19, "say": "Partition 21 into 20 and 1.", "ask": "What is 20 × 4?", "look_for": {"right": "21 × 4 = 80 + 4 = 84", "mistake": "Writes 24: adds 20 + 4 instead of 20 × 4."}},
   {"n": 20, "say": "Multiply 30 by 7, then 1 by 7.", "ask": "What is 30 × 7?", "look_for": {"right": "210 + 7 = 217", "mistake": "Writes 21 + 7 = 28: counts 21 tens as 21."}},
-  {"n": 21, "say": "Partition 36 into 30 and 6.", "ask": "What is 90 + 18?", "look_for": {"right": "36 × 3 = 90 + 18 = 108", "mistake": "Writes 98: does not regroup when adding 90 + 18."}},
+  {"n": 21, "say": "Partition 36 into 30 and 6.", "ask": "What is 90 + 18?", "look_for": {"right": "36 × 3 = 90 + 18 = 108", "mistake": "Writes 98: adds only the 8 ones of 18 to 90."}},
   {"n": 22, "say": "Omar says 35 × 4 = 12 + 20 = 32.", "ask": "Is Omar correct?", "look_for": {"right": "No: 30 × 4 = 120 and 5 × 4 = 20, so 35 × 4 = 140.", "mistake": "Says yes: thinks the 3 in 35 is worth 3."}}
  ]}
