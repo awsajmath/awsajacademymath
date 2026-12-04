@@ -177,4 +177,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - K practice sheets: allow a 5th page, as in G1 to G5.
 - PK4 and K: use "in all" everywhere (not "altogether").
 - PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
-- Base-ten size (Tim, 4 Dec): layout C (handoff/tools-frame/base10-layout-c.png). Tools that need room widen the Guide panel to half the screen, with the buttons in a column beside the picture; it stays a tab. The same goes for any tool whose picture sits small.
+- Tool size (Tim, 4 Dec): layout B (handoff/tools-frame/base10-layout-b.png). A tool that needs room opens beside the slide with its own header, and the Guide panel collapses to its icon strip on the right. The picture (blocks, dots) must fill the tool area. Tim first said C, then chose B from the screenshot.
