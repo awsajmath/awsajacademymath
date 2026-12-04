@@ -1,0 +1,22 @@
+{"slug": "pk-doubles-to-10-find-a-double",
+ "slides": [
+  {"n": 1, "say": "Today we find a double.", "ask": "What does a double have?", "look_for": {"right": "The same number on each side.", "mistake": "Calls 3 and 4 a double: they are close."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 4, 5, 6?", "look_for": {"right": "1: 7 · 2: the full cup · 3: the pink one · 4: 10", "mistake": "Says 5: goes back."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What are 6 and 4 in all?", "look_for": {"right": "1: 7 · 2: the full cup · 3: the pink one · 4: 10", "mistake": "Circles 6 or 4: one part only."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many fingers?", "look_for": {"right": "A: 4 · B: 4", "mistake": "Counts the thumb that is down."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is double 2?", "look_for": {"right": "A: 4 · B: 4", "mistake": "Circles 3: 2 and 1 more."}},
+  {"n": 6, "say": "A double has the same on each side.", "ask": "Is 3 and 4 a double?", "look_for": {"right": "No: the sides are different.", "mistake": "Says yes: the numbers are close."}},
+  {"n": 7, "say": "Let's sing: double 5 is 10.", "ask": "What is double 5?", "look_for": {"right": "I have found double 5. Double 5 is 10.", "mistake": "Shows 5 and 4 fingers."}},
+  {"n": 8, "say": "Let's sing: double 4 is 8.", "ask": "What is double 4?", "look_for": {"right": "I have found double 4. Double 4 is 8.", "mistake": "Says 9: counts a folded thumb."}},
+  {"n": 9, "say": "Show 2 fingers on each hand.", "ask": "What is double 2?", "look_for": {"right": "2 and 2: 4. Double 2 is 4.", "mistake": "Shows 3 on the other hand."}},
+  {"n": 10, "say": "Let's sing: double 3 is 6.", "ask": "What is double 3?", "look_for": {"right": "I have found double 3. Double 3 is 6.", "mistake": "Says 4: 3 and 1 more."}},
+  {"n": 11, "say": "Look at the ladybug wings.", "ask": "Where is the double?", "look_for": {"right": "2 spots and 2 spots. Double 2 is 4.", "mistake": "Counts one wing only."}},
+  {"n": 12, "say": "Compare the sides.", "ask": "Double or not a double?", "look_for": {"right": "3 and 3 is a double; 3 and 4 is not.", "mistake": "Calls 3 and 4 a double."}},
+  {"n": 13, "say": "Find a partner with the same number shape.", "ask": "Which card makes a double?", "look_for": {"right": "The 4 card. Double 4 is 8.", "mistake": "Pairs 4 with 5."}},
+  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What is double 3?", "look_for": {"right": "1: 6 · 2: 8 · 3: 10", "mistake": "Circles 4: 3 and 1 more."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What is double 5?", "look_for": {"right": "1: 6 · 2: 8 · 3: 10", "mistake": "Circles 8 for double 5."}},
+  {"n": 16, "say": "Show double 4, then find the double card.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8; 2 and 2 is a double.", "mistake": "Shows 4 and 1 more."}},
+  {"n": 17, "say": "Look at the ladybugs.", "ask": "Which one is a double?", "look_for": {"right": "The ladybug with 3 and 3 (on the left).", "mistake": "Circles the one with more spots."}},
+  {"n": 18, "say": "Find every double.", "ask": "Which ones are doubles?", "look_for": {"right": "1 and 1, and 5 and 5.", "mistake": "Circles 2 and 3: does not check both sides are the same."}},
+  {"n": 19, "say": "Find 2 cards that make a double.", "ask": "Which 2 cards are the same?", "look_for": {"right": "The two 5 cards: double 5 is 10.", "mistake": "Circles 2 and 3: thinks close numbers make a double."}}
+ ]}

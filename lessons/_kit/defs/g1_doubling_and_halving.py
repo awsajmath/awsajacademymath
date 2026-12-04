@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="Max says half of 12 is 10. Is Max correct? Circle Yes or No.",
              svg=svg.stack(svg.speech("Max", "Half of 12 is 10.", 200), tframes(12), gap=10),
              work=yes_no() + eq("12 ÷ 2 = {B}"), a="No. Max took away 2. Half of 12 = 6"),
-        dict(stars=2, prompt="Complete.", svg=pair(tframes(16), halves(16, r=11, gap=28), "halve", v=True),
+        dict(stars=2, prompt="Complete.", svg=pair(tframes(16), halves(16, r=11, gap=28, show=False), "halve", write=True, v=True),
              work=eqs("16 ÷ 2 = {B}"), a="8"),
         dict(stars=2, wide=True, prompt="Double 3. Then double 30.", svg=pair(rods(3, s=16), rods(6, s=16), "double", write=True),
              work=eq("3 + 3 = {B}{SP}30 + 30 = {B}"), a="6 · 60"),
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Halving odd numbers. Calling unequal parts “half”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, tens and ones, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add a number to itself: 5 + 5.</li><li>Count in 2s.</li><li>Are the 2 parts equal?</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot add a number to itself or see equal parts, run the TA pre-teach first: build 4 and 4 on a ten frame; split 8 cubes into 2 equal towers.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot add a number to itself or see equal parts, run the instructional assistant pre-teach first: build 4 and 4 on a ten frame; split 8 cubes into 2 equal towers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>equal parts</b> = parts that are the same</li></ul>
 <h4>Teacher words</h4><ul><li>“Does this show doubling? How do you know?”</li><li>“Doubling is the same amount again. Is that adding 2?”</li><li>“Are the 2 parts equal? Then it is half.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stems: choral, partner, on your own.</p>""",

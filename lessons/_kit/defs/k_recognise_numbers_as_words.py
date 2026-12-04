@@ -70,7 +70,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will read number words. We match each word to its numeral."
 
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 5 · Recognise numbers as words"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 5 · Recognize numbers as words"
 L["guide_url"] = "https://drive.google.com/file/d/1j8MrRVF3j0ZRddkH2VaJs3ycRfNAIkl6/view"
 L["guide"] = guide(
     one="Each numeral 0 to 10 has a number word; dots, numeral and word are 3 names for the same number: “The word for ___ is ___.”",

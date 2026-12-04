@@ -1,0 +1,257 @@
+{
+ "slug": "g4-partition-numbers-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to partition numbers to 1,000,000 in different ways.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to partition numbers to 1,000,000 in different ways.",
+    "mistake": "Writes the digits, not their values: writes 2 + 1 + 6 + 7 for 21,067."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 1,000 more than 256,301?",
+   "look_for": {
+    "right": "1: 56 · 2: 257,301 · 3: 220 · 4: 54,309",
+    "mistake": "Writes 256,401: adds to the hundreds."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 1,000 more than 256,301?",
+   "look_for": {
+    "right": "1: 56 · 2: 257,301 · 3: 220 · 4: 54,309",
+    "mistake": "Writes 256,401: adds to the hundreds."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the 3 worth in 231,465?",
+   "look_for": {
+    "right": "5: 30,000 · 6: 789 · 7: 1,000",
+    "mistake": "Writes 3,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the 3 worth in 231,465?",
+   "look_for": {
+    "right": "5: 30,000 · 6: 789 · 7: 1,000",
+    "mistake": "Writes 3,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we partition a number?",
+   "look_for": {
+    "right": "Write the value of each digit and join them with +.",
+    "mistake": "Writes 2 + 1 + 6 + 7 for 21,067: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read the value of each column.",
+   "ask": "How do you partition 21,067?",
+   "look_for": {
+    "right": "20,000 + 1,000 + 60 + 7",
+    "mistake": "Writes 2 + 1 + 6 + 7: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 8,
+   "say": "One part for each digit that is not 0.",
+   "ask": "What are the parts?",
+   "look_for": {
+    "right": "200,000, 4,000, 500, 30, 9",
+    "mistake": "Writes 20,000 for the 2: counts the columns wrong."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I exchange 1 thousand for 10 hundreds and keep the total the same.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "1,300",
+    "mistake": "Writes 300: forgets the exchanged thousand."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look at the tens and the ones columns.",
+   "ask": "What are the last 2 parts?",
+   "look_for": {
+    "right": "30,000 + 7,000 + 200 + 50 + 4",
+    "mistake": "Writes 5 and 4: gives the digits."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write the value of each digit.",
+   "ask": "What is 134,923 in expanded form?",
+   "look_for": {
+    "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
+    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Read the thousands group, say thousand, then the rest.",
+   "ask": "What is 134,923 in words?",
+   "look_for": {
+    "right": "one hundred thirty-four thousand, nine hundred twenty-three",
+    "mistake": "Writes one three four, digit by digit."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Put each value in its own column.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "82,163",
+    "mistake": "Writes 802,163: adds a column."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Add Aisha's parts.",
+   "ask": "Is Aisha right?",
+   "look_for": {
+    "right": "False. 40,000 + 5,000 + 600 + 20 + 7",
+    "mistake": "Agrees with Aisha: sees the same digits."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How do you partition 438,390?",
+   "look_for": {
+    "right": "1: 400,000 + 30,000 + 8,000 + 300 + 90 · 2: 70,509",
+    "mistake": "Writes 40,000 for the 4: counts the places wrong."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write the value of each digit.",
+   "ask": "What is 134,923 in expanded form?",
+   "look_for": {
+    "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
+    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 19,
+   "say": "An empty column needs a 0.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "645,207",
+    "mistake": "Writes 64,527: leaves out the 0."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count the columns from the right.",
+   "ask": "What is the 4 worth in 45,627?",
+   "look_for": {
+    "right": "40,000",
+    "mistake": "Writes 4,000: counts the columns wrong."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check that the parts add to the whole.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "170,000",
+    "mistake": "Writes 70,000: sees the 7 and forgets that 600,000 − 500,000 leaves 100,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The total must stay 35,462.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "1,400",
+    "mistake": "Writes 400: forgets the exchanged thousand."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Skip the 0 columns.",
+   "ask": "What is 408,056 in expanded form?",
+   "look_for": {
+    "right": "400,000 + 8,000 + 50 + 6",
+    "mistake": "Writes 40,000 for the 4: counts the columns wrong."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Add each option.",
+   "ask": "Which is equal to 63,205?",
+   "look_for": {
+    "right": "a) 60,000 + 3,000 + 200 + 5",
+    "mistake": "Circles c): thinks the 6 in 63,205 is worth 6,000, not 60,000."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Say it aloud first.",
+   "ask": "What is 26,045 in words?",
+   "look_for": {
+    "right": "twenty-six thousand, forty-five",
+    "mistake": "Writes twenty-six thousand, zero hundred forty-five: says the 0 out loud."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Add Aisha's parts.",
+   "ask": "Is Aisha right?",
+   "look_for": {
+    "right": "False. 40,000 + 5,000 + 600 + 20 + 7",
+    "mistake": "Agrees with Aisha: sees the same digits."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Put each value in its own column.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "82,163",
+    "mistake": "Writes 802,163: adds a column."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Read the thousands group, say thousand, then the rest.",
+   "ask": "What is 134,923 in words?",
+   "look_for": {
+    "right": "one hundred thirty-four thousand, nine hundred twenty-three",
+    "mistake": "Writes one three four, digit by digit."
+   }
+  }
+ ]
+}

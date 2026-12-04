@@ -35,7 +35,7 @@ L = dict(
     warm_domains=["Add", "Place value", "Shapes", "Subtract"],
     prereq=[
         dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, None], cell=60, h=50, fs=24)}</div>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
-        dict(q=f'10 more.<div class="vis">{trk([60, None], cell=80, h=56, fs=28)}</div>', a="70", slide="10 more than 60 is ___"),
+        dict(q=f'Write 10 more than 60.<div class="vis">{trk([60, None], cell=80, h=56, fs=28)}</div>', a="70", slide="10 more than 60 is ___"),
         dict(q=f'Count the intervals.<div class="vis">{nl(0, 50, 5, labels="ends", W=220, fs=30)}</div><p class="big">{BOX}</p>', a="5",
              slide="Count the intervals (gaps) from 0 to 50."),
     ],
@@ -227,12 +227,13 @@ for p, g in zip(L["exit"], [
         watch="Circling 50. Note it for tomorrow."),
 ]): p["guide"] = g
 
+from defs._yb15 import poly as _poly  # noqa: E402
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 L["warm4"] = [
     dict(q='<p class="big">7 + 3 =</p>', a="10", slide="7 + 3 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="5 tens 2 ones (52)",
          slide="Count the tens and ones. ___ tens ___ ones", strand="Place value", when="last week", calc=False),
-    dict(q=f'Circle the shape with <b>6</b> sides.{choices(["triangle", "hexagon"])}', a="hexagon", slide="Circle the shape with 6 sides: triangle or hexagon.",
+    dict(q=f'Circle the shape with <b>6</b> sides.<div class="vis">{svg.side_by_side(_poly(3, r=48, fill="#f9d77e"), _poly(6, r=48, fill="#cfe3f7"), gap=60)}</div>{choices(["triangle", "hexagon"])}', a="hexagon", slide="Circle the shape with 6 sides: triangle or hexagon.",
          strand="Shape", when="last term", calc=False),
     dict(q='<p class="big">15 − 7 =</p>', a="8", slide="15 − 7 = ___", strand="Subtract", when="last month", calc=True),
 ]
@@ -448,7 +449,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [89, 90, 91], 'answer': 90, 'card': 'number'}], correct_when='Says 40, 50, 70, 80 and 90 (or holds up the cards): 40, 50 · 70, 80, 90', tool={'k': 'numberline', 'from': 20, 'to': 100, 'step': 10, 'labels': [20, 30, 60, 100]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The arrows show ___ and ....', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': 'The arrows show 30 and ___.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 30 and 80 (or holds up the cards): 30 and 80', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [30, 80]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The line starts at 40. The arrow is on 70.', tool={'k': 'numberline', 'from': 40, 'to': 100, 'step': 10, 'labels': [40, 100], 'marks': [{'at': 70, 'show': '?'}], 'answer': 70}),
-        dict(mode='build', prompt='Put counters on the number line to show 40 and 70.', correct_when='Builds it: 40: the 4th mark after 0. 70: the 7th mark after 0.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 100], 'marks': [40, 70]}),
+        dict(mode='build', prompt='Put counters on the number line to show 40 and 70.', correct_when='Builds it: 40: the 4th mark after 0. 70: the 7th mark after 0.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 100]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': 'Show the 6th missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': 'Show the 7th missing number.', 'choices': [89, 90, 91], 'answer': 90, 'card': 'number'}], correct_when='Says 10, 30 · 50, 60, 70, 80, 90 (or holds up the cards): 10, 30 · 50, 60, 70, 80, 90', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 20, 40, 100]}),
@@ -456,7 +457,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[89, 90, 91], answer=90, correct_when='Points to or taps 90: 90', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 100], 'marks': [{'at': 90, 'show': '?'}], 'answer': 90}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 40, 50, 60, 70 and 80 (or holds up the cards): 40, 50, 60, 70, 80', tool={'k': 'numberline', 'from': 30, 'to': 90, 'step': 10, 'labels': [30, 90]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[49, 50, 51], answer=50, correct_when='Points to or taps 50: 50', tool={'k': 'numberline', 'from': 10, 'to': 70, 'step': 10, 'labels': [10, 70], 'marks': [{'at': 50, 'show': '?'}], 'answer': 50}),
-        dict(mode='build', prompt='Put counters on the number line to show 20, 50 and 90.', correct_when='Builds it: 20: the 2nd mark. 50: the middle mark. 90: the 9th mark.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 100], 'marks': [20, 50, 90]}),
+        dict(mode='build', prompt='Put counters on the number line to show 20, 50 and 90.', correct_when='Builds it: 20: the 2nd mark. 50: the middle mark. 90: the 9th mark.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 100]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Count on in 10s: 60, 70, 80. It ends at 80.', tool={'k': 'numberline', 'from': 30, 'to': 80, 'step': 10, 'labels': [30, 40, 50]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The line ends at 60. The arrow is on 30.', tool={'k': 'numberline', 'from': 0, 'to': 60, 'step': 10, 'labels': [0, 60], 'marks': [{'at': 30, 'show': '?'}], 'answer': 30}),
     ],

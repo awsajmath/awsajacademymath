@@ -74,7 +74,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 1 · Measure in metres and centimetres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 1 · Measure in meters and centimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1QSPdzx44XTmJ9PK6lBMsO63wL30SuQwT/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Line the object up with 0 and read the end to the nearest centimeter; for long things use a meter stick and write ___ m and ___ cm: “The ___ is ___ cm long.”</p>

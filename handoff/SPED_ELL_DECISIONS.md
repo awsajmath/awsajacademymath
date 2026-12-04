@@ -38,6 +38,11 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 - **Practice page** button: a full printable page of just that problem type. Alternatively, list every problem type in the lesson; the teacher prints them **in sections** or **mixed**.
 - **Start with problems that are easy to generate** (numbers, pictures, models). Do word problems and other complex types later, from a checked bank of 12 to 15 versions each (Tim, 29 Nov).
 - Pilot on Counting and Place Value first, the same strand as the other pilots.
+- Regenerate engine answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Hide the Easier button on a problem that is already the easiest kind (no gray-out, no same-level problem).
+  - Counting pictures use the lessons' own objects (pencils, fish, apples ...) from a checked picture set, not only counters, cubes, stars and balls.
+  - Trust the matching rules (lessons/regen/coverage.py) and turn the corner buttons on with no review pass first; run a report-first audit of the matches and fix the wrong ones from it.
+  - Not built yet: wiring the engine into the player (the corner button and the Practice part). Plan: handoff/regen-engine/REPORT.md, "Integration plan".
 
 ## Show steps for every problem (Tim, from item 14)
 - Where an answer is revealed ("Show answer", "Show solution", "Show steps"), the solution is **worked step by step**: each click shows the next step, cleanly animated, for **all** problems, on slides and in tools.
@@ -146,6 +151,12 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Drive layout (Tim, 4 Dec)
 - Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+- Drive export answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Keep the existing Year folders (Reception, Year 1 to Year 6); add the US grade in brackets to folders we create, e.g. "Year 2 (Grade 1)". Existing folders cannot be renamed.
+  - Before uploading, read the real Block folder names in each Year folder on Drive (read only), fix lessons/_kit/drive_blocks.json, then re-run drive_export.py --check and the unit checks.
+  - Lessons with no White Rose footer (68) go in a new "90 Awsaj custom lessons" folder in each Year folder.
+  - Each Intervention pathway folder gets Drive shortcuts to its assessments and keys; the files stay in Training/Assessments 2026-27.
+- Rename "rung" (Tim, 4 Dec): everywhere teachers or students see it (site, pathway pages, assessments, keys, Drive folder names, reports), "rung" becomes "Grade N Intervention", and its assessment "Grade N Intervention assessment". Code and file names can follow later. One session does it, because other sessions own those files.
 
 ## Tool window placement (Tim, 4 Dec)
 - Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
@@ -181,10 +192,125 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Base-ten blocks (Tim, 4 Dec): keep the tens upright but make the rods and cubes wider and chunkier so they fill the tool. They look too plain: 3 style mockups for Tim to choose from. Each tool's layout is fitted to its model type (tall, wide or grid) and to the problem type where it matters, for the best fit.
 
 ## Decimal answers and place-value shifts (Tim, 4 Dec)
-- Decimal answers in joined boxes: a small blank circle sits between every pair of digit spaces, and the student fills the one where the point goes. On the key the right circle is filled red; on slides the Answer step fills it. Decimal points in given numbers are printed big and bold. Whole-number answers keep comma marks, with no circles.
+- Decimal answers in joined boxes (circles must be BIG: diameter at least 40% of the digit height; the key fills it solid red; the decimal point on place value charts about 3x today's size): a blank circle sits between every pair of digit spaces, and the student fills the one where the point goes. On the key the right circle is filled red; on slides the Answer step fills it. Decimal points in given numbers are printed big and bold. Whole-number answers keep comma marks, with no circles.
 - Every place-value shift (×/÷ 10, 100, 1,000) uses the hops (variant 1b), never the old diagonal arrows: assessments, keys, sheets and slides.
 - G5 FDP rung key faults to fix everywhere: "1 tens" must be singular; Answer notes must read clearly; readable column headings and counter labels; the footer must not touch the page number; shorter titles.
 - Base-ten style (Tim, 4 Dec): A, the slide look (handoff/tools-frame/base10-style-a.png): bright yellow tens and red ones with 3D faces, matching the slides and paper, used wherever the tools draw base-ten pieces. Layout per model type: tall models with the controls beside, wide models with the controls under, grids and arrays square.
 
 ## Picture fixes (Tim, 4 Dec)
 - The picture audit is done (3,546 rows; branch picture-audit-all). Fix now, grade by grade, PK4 first. Any picture where you can't tell what the object is counts as misleading. Order: wrong, then misleading, then cosmetic. Every picture must be clearly recognizable, named in the words, and show the math (e.g. objects on a balance for heavier and lighter; no third figure between the choices). Before/after screenshots after each grade. Session: picture audits (session_013pHDnM4DJcYiH5ifWqzeCt), branch picture-fixes.
+- Commas in joined boxes (Tim, 4 Dec): as big as the decimal circles. Each comma is bold, at least 40% of the digit height, on the baseline between digit spaces, on paper, keys and slides.
+
+## Simplify (Tim, 4 Dec; mockups in handoff/simplify/)
+- 1. Today card: home opens on Today + This week, for BOTH the grade-level pathway and the intervention pathway. Pacing is saved for each. The teacher's setup also saves which assessments are included or not: strand, unit, intervention, weekly quiz, CCSS domain assessments. Today/This week then shows only the included ones.
+- 2. Guide: SAY, ASK, LOOK FOR per slide, plus a "More" button. An options menu lets each teacher pin anything else to always show (e.g. Best tools), remembered on the device.
+- 3. Toolbar: 7 big labeled buttons (Back, Next, Pen, Eraser, Show answer, Tools, More). A teacher can pin any extra button from More onto the bar; remembered.
+- 4. Print: "Print today's pack" as one PDF; the parts in it are set once and can be changed right there. "Print this week's pack" uses the same setting.
+- 5. Assessments: a "This week" list by day (only the types the teacher included), plus a full-year assessment calendar page.
+- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim chose option B (handoff/simplify/06-part-bar-B-chosen.png): a LESSON track with the 5 parts and a dot per slide ("slide 2 of 4" on the current part), plus separate pills for Homework, Practice and Assessment ("Today", with slide counts) that open their own decks. Slide stays full size.
+- 7. One problem per slide, large and centered, except fluency sets (quick facts) stay together on one slide, each big, in a grid.
+- 8. One look per manipulative everywhere (slides, sheets, assessments, tools): base-ten style A, counters, ten frames, place value counters, number lines, fraction bars. A shared style guide is made first.
+- 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
+- 10. Class setup (grade, pacing per pathway, assessments included) is saved on the device, with a "Copy my setup link" to restore it on another device. No logins, no student data.
+- Supports in the Guide (Tim, 4 Dec; handoff/simplify/supports/supports-ABC.png): option C, set by group. No support pills or "Additional supports" tab. The teacher's groups (ELL, Tier 2-3) are set once (in Class setup); under LOOK FOR the Guide shows one line per group by itself, with "Your groups: ... (change)". "No writing access" stays a one-tap switch (always on view for PK4 to Grade 2). The top (best) tool buttons go at the VERY TOP of the Guide panel, above SAY.
+- No writing access switch (Tim, 4 Dec): when a teacher turns it OFF, the switch disappears from the Guide into Settings, with a short note where it went ("No writing access is off. Turn it back on in Settings."). The choice is remembered for future lessons (saved on the device).
+- Teach and Parts buttons (Tim, 4 Dec): on the Today card AND on every lesson (this week's or any other, chips and lesson rows), two buttons: Teach (opens the slides at once) and Parts beside it. Parts opens a pop-up listing Warm-up, Lesson, Exit ticket, Homework, Practice and Assessment (when there is one that day); each row has Slides, PDF and Print. The Today card also shows the day's assessments.
+- Stems: off on grid slides (warm-up, check, exit) (Tim, 4 Dec).
+- Teacher screen (Tim, 4 Dec; handoff/simplify/screen/A-pk4.png): layout A, the Coach panel: part bar on top, slide large on the left, Guide panel on the right (tool buttons, SAY, ASK, LOOK FOR, supports), 7-button toolbar at the bottom, top bar Back, title, Print. The panels are RESIZABLE (drag the edge between slide and Guide; the slide refits) and COLLAPSIBLE (the Guide panel and the bottom toolbar can each collapse to a small handle and come back with one tap). Sizes and collapsed states are remembered on the device.
+- Pacing timer (Tim, 4 Dec): the Coach panel gets the pacing timer from mockup C (handoff/simplify/screen/screen-ABC.png): a timer for the current part ("We Do 5:48 of 10 min") and the whole lesson ("24:10 of 45 min"), set from what the teacher plans to go through (which parts, and minutes per part; sensible defaults per grade). It shows ahead/behind gently. Remembered on the device.
+- Thin top (Tim, 4 Dec): in layout A the top bar can also collapse into a thin strip, like screen option B, if the teacher wants it. The thin strip keeps Back and the part bar track; one tap expands it. Remembered on the device.
+- Timer place (Tim, 4 Dec): the pacing timer is a small chip in the top bar, top right next to Print ("We Do 5:48 / 10" with a thin progress line); tap for the lesson total, Pause and Plan. It stays visible when the top is thin.
+
+## Regenerate round 2 (Tim, 4 Dec)
+- Rounding problems draw a number line, like the lessons.
+- Problems that ask students to circle or point get a "circle the answer" form (tap to circle on screen, pencil circle on paper).
+- Missing counting objects (pom-poms, beads and others) are drawn first in our own style; Tim sees a picture sheet before they are used.
+- Mixed numbers in answer keys read "2 3/4" (meta.answerText); treated as a bug fix.
+
+## Fluency: full 12 × 12 facts (Tim, 4 Dec)
+- Grade 4 and Grade 5 fluency sequences each cover ALL multiplication facts up to 12 × 12 during the year, after the addition and subtraction facts, with spaced review.
+- Grade 5 also covers ALL the matching division facts (from the 12 × 12 table), written three ways (÷ sign, fraction bar, long-division bracket).
+- The times-table facts start in Grade 3 (Tim): after addition and subtraction facts, G3 begins the multiplication facts and their matching division facts (within 100), working toward 12 × 12.
+- Grade 2 starts the 2, 5 and 10 times tables (equal groups and skip counting, then the facts), after its addition and subtraction facts (Tim).
+- A coverage check lists every fact per grade and fails if one is missing.
+
+## Clock size (Tim, 4 Dec)
+- Analog clocks are too small on the papers. Every clock (lessons, warm-ups, homework, practice) is at least 3.5 cm across on paper and fills at least 60% of its space; the numbers are large and never hidden by the hands; the hour hand is thick and clearly shorter. One shared clock drawing everywhere.
+
+## Mixed skills in Quick facts (Tim, 4 Dec)
+- The Quick facts row and homework Facts mix this week's fluency facts with rotating mental number skills (+10, +100, bonds, rounding, x10 and so on), like Mr Barton's Plenty in 20. Design: handoff/warmups-all/MIXED_SKILLS.md.
+
+## Fluency is interleaved, not blocked (Tim, 4 Dec)
+- Keep the content and times-table plan, but do NOT do addition and subtraction first in any grade. From week 1, every Quick facts row and homework Facts section mixes operations (add and subtract facts, the grade's times tables, rotating mental skills), with new facts in small sets and older ones spaced back (interleaving and spaced retrieval). G4 and G5 still assume nothing and grow every operation in parallel to the full 12 x 12 (G5 also every division fact).
+
+## Operations and algebra back to the end of each grade; 8th strand (Tim, 4 Dec)
+- Move the operations lessons and units, with any algebra, back to the end of each grade, as they were before the resequence (they had been moved next to Multiplication and Division).
+- They become an 8th and final strand in the Intervention pathway.
+- Report first (branch ops-algebra-strand, handoff/ops-algebra-strand/REPORT.md); Tim approves the list before data changes.
+
+## When a class falls behind (Tim, 4 Dec)
+- Catch-up per teacher only (no shared school calendar). Today follows the last lesson the teacher taught (a Taught mark), per pathway. If behind the calendar, a gentle "N lessons behind" opens suggestions: lessons safe to combine or skip (those Priority/Essential pacing leave out), a one-tap switch to Priority pacing, or jump to the calendar lesson. This week and assessments follow the teacher's position; the calendar's assessment shows as due.
+
+## Intervention tracker for grade-level teachers (Tim, 4 Dec; mockups first)
+- A grade-level class runs an intervention strand only while the grade-level units it follows are taught. Grade-level teachers with an intervention group see a tracker: day N of M, the level assessment day, the end date and the day they rejoin grade level. Intervention-only teachers do not get it (My class: "I teach: Grade level / Grade level with an intervention group / Intervention only").
+- Start level is set per strand (Grade 1, 2, 3 ... Intervention, usually from the pre-assessment), with a per-strand "Include prerequisite lessons" switch. The dates are worked out from start level + prerequisites + pacing.
+- Groups move through several levels within one grade-level unit (levels differ in size: e.g. 2 lessons, then 8, inside a 7-lesson unit). The plan flows level to level, with each level's assessment placed; the rest carries into the strand's next unit, or the group rejoins grade level at the class grade. The teacher can "Move up now" or hold.
+- If the plan runs past the unit, it says so and offers: skip prerequisites, start a level higher, carry into the next unit, or switch to Priority pacing, each with new dates.
+
+## Slide language help switches (Tim, 4 Dec)
+- Two switches: "I can" and "Say it", each on or off, in More and pinnable. "Say it" starts on when My class has an ELL group, off otherwise, then follows the teacher's choice (remembered on the device). No stems on grid slides.
+
+- Approved (Tim, 4 Dec, after the report): a new last block "Operations and Algebra" before Enrichment (21 lessons: PK 2, G2 2, G3 4, G4 4, G5 9; earlier versions never had them at the end, Tim chose the end anyway). Lesson in/out list as recommended; G1 equal-sign lessons stay in Addition and Subtraction (no K or G1 level); G5 "Add or multiply?" joins, Projects stays last in the new strand; the OA domain assessment stays after Multiplication and Division; strand 3 renamed "Multiplication and Division" (slug kept); new units go in the record template Sheet first; 30 new strand placement items reviewed by Tim before Forms.
+- Update (Tim, 4 Dec): clocks bigger, at least 4.5 cm on paper and 70% of their space on slides. Blue hour hand (short, thick), red minute hand (long), matching the clock tool (Tim confirmed); they still differ by length and thickness in grayscale. One shared clock drawing (picture-fixes).
+- Review lessons (Tim, 4 Dec): a review copy keeps its own slot labeled Review, moves to the last slot of its week, and never counts as a unit lesson (fixes the jumbled weeks; lesson counts unchanged).
+
+## Intervention tracker look (Tim, 4 Dec)
+- Tim likes **B (the slim strip under Today)** best, but found all three mockups (A, B, C on branch simplify-home, handoff/simplify-home/intervention-tracker/) confusing.
+- Next: make B much simpler before building. One plain line, for example "Grade 2 Intervention: day 4 of 6. Assessment Tue 15 Dec. Back with the class Wed 16 Dec." The levels, prerequisites and over-run choices go behind a tap, and only show when the group is behind. Show Tim 3 simple versions of B first; build nothing until he picks.
+
+## Keep the paperclips on the pacing guides (Tim, 4 Dec)
+- Every lesson on the pacing guides (Weekly Pacing, lesson lists) keeps its paperclip: the hover panel with the original White Rose papers and the other resources (Twinkl, IXL, MW4K, prerequisites). New pages (Today, This week, Parts) must not replace it.
+- Any change that moves lessons (the Operations and Algebra move, review lessons going last in the week) must keep each lesson's own paperclip: it follows the lesson, not the slot.
+- Checked on main 4 Dec: G3 Weekly Pacing shows the clips. Each branch that touches the pacing guides adds a test: every lesson row on Weekly Pacing has its clip, and a moved lesson's clip still opens its own files.
+
+## Small grids, graphs and charts on cards (Tim, 4 Dec)
+- Picked **C with the question on the left** (mockup: `handoff/mockups/coord-grid/C-question-left.png`).
+- The question sits in a left column with the answer boxes under it; the grid takes the full card height on the right.
+- The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
+- The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
+- Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.
+- **Picked (Tim, 4 Dec): B2**, the one plain line plus 6 small day dots (today ringed, the assessment day red). Mockup: branch simplify-home, `handoff/simplify-home/intervention-tracker/simple/B2-line-and-dots.png`. Build it, with the paperclip on Today's lesson.
+
+## Practice engine (regen-strands round 3 questions, Tim, 4 Dec)
+1. G5 factor pairs: keep the fixed rows with "Some rows may be empty." (no "write 0").
+2. PK "First 4 ducks. Now 1." change problems: regenerate them with counters (`addsub_change`).
+3. Two-part problems ("Find 10 less and 10 more than 32"): **C, one card with one number line**, the start number in the middle, a -10 hop and a +10 hop, the answer boxes where each hop lands (mockup `handoff/mockups/coord-grid/two-part-problems.png`). Use the same idea for other two-part problems where one picture shows both parts.
+4. Long number sentences on small cards: an addition or subtraction with big numbers (like 4,527 + 1,386) is **written as column addition or subtraction** (in grades that have learned the column method); other long lines **wrap** onto a second line, only between boxes, never splitting a number.
+
+## Fluency level switch on warm-ups and homework (Tim, 4 Dec)
+- Each warm-up and homework paper in the player has three buttons for its fluency row: **Easier, Same, Harder**.
+- Each press moves one more level: press Easier twice for 2 levels back, three times for 3, and so on (Harder the same way, forward). Same goes back to the lesson's own level.
+- The fluency progression must have **at least 15 levels** per grade, and each level is a **mix** of facts and skills (interleaved, as decided), not one fact family.
+- Only the fluency row changes; the rest of the page stays. The choice is remembered for that class.
+- The same buttons work in the player too (the warm-up or homework shown on the board), not only before printing.
+
+## Step by step (Tim, 4 Dec)
+- **In the tools:** Show steps highlights one part at a time and says the running result (money: first coin "25", then "+10, 35", ...). All tools work this way.
+- **On the problem itself (slide card and PDF):** picked **C** (mockups `handoff/mockups/step-by-step/`): each Next highlights the next part on the card and a number line under it grows hop by hop, with the spoken/written line ("10 more. 35 and 10 is 45.") and Back / Step N of M / Next. Use the number line where the problem is about counting on, adding or money; other problems highlight their parts with the running result.
+- **Tools follow the problem:** with a tool open, choosing a new problem switches the tool to that problem's first best tool and loads it; a small "next tool" button cycles through that problem's best tools.
+- **Tap a picture to see it big** (lightbox, pen still works); tap the problem card to make the problem big.
+- **No sound button:** written notes for each step only.
+- **All problems (Tim, 4 Dec, later):** "step by step demonstration (atomisation of steps) done with visuals and explanation for all problems". Each step is one small idea with a visual (hop, highlighted digit or box, column step, bar model, circled group, clock hand, coin total) and a written note. Owner: simplify-player (`lessons/player/probsteps.js`).
+- **Fast facts and small problems:** step by step works there too; when the problem area is too small, Steps opens that problem full screen to play the steps, and closing returns to the same spot.
+- **Fit rule:** steps play on the problem if they fit, otherwise in a full screen pop-up; if they are still too tall, the view scrolls, and each Next auto-scrolls the current step into view.
+- **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
+- **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
+- **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+
+## Help pages (Tim, 4 Dec, later)
+- Build a help page for each tool and for each page of the site, once things are close to final. Not started.
+
+## Station rotation (Tim, 4 Dec, idea, not built)
+- Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
+- **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
+- Next: 3 mockups of a lesson "Stations" view for Tim to pick.

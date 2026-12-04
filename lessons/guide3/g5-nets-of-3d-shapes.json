@@ -1,0 +1,203 @@
+{
+ "slug": "g5-nets-of-3d-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we match nets to 3D shapes.",
+   "ask": "What is a net?",
+   "look_for": {
+    "right": "A flat shape that folds to make a 3D shape.",
+    "mistake": "Thinking any 6 squares make a cube."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1/4 of 80?",
+   "look_for": {
+    "right": "1: 8 · 2: 20 · 3: 23 · 4: 6",
+    "mistake": "Writes 320: multiplies 80 by 4 instead of sharing 80 into 4 parts."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the mean of 4, 6 and 8?",
+   "look_for": {
+    "right": "1: 8 · 2: 20 · 3: 23 · 4: 6",
+    "mistake": "Adding and not dividing: 18."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many faces does a cube have?",
+   "look_for": {
+    "right": "5: 6 · 6: triangular prism · 7: square",
+    "mistake": "Says 8: counts the corners (vertices), not the faces."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What shape are the faces of a cube?",
+   "look_for": {
+    "right": "5: 6 · 6: triangular prism · 7: square",
+    "mistake": "Saying cube, the name of the 3D shape."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count the faces, name them, then fold the net in your head.",
+   "ask": "How many faces does a cube net have?",
+   "look_for": {
+    "right": "6 squares.",
+    "mistake": "Says 4: counts only the row of squares across the middle."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Fold each net in your head.",
+   "ask": "Which nets fold to make a cube?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circling a net where 2 faces overlap."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the rectangles and the triangles.",
+   "ask": "What shape does this net make?",
+   "look_for": {
+    "right": "triangular prism (3 rectangles and 2 triangles)",
+    "mistake": "Circles square-based pyramid: sees the triangles and does not count the rectangles."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A cube has 6 faces.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. A cube has 6 faces. The net has only 5 squares.",
+    "mistake": "Saying true without counting."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the squares and the triangles in the net.",
+   "ask": "What shape does this net make?",
+   "look_for": {
+    "right": "b) square-based pyramid",
+    "mistake": "Circles triangular prism: sees triangles and does not look at the square."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the faces.",
+   "ask": "What shape does the net make?",
+   "look_for": {
+    "right": "6 faces; cuboid",
+    "mistake": "Choosing cube because there are 6 faces."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Fold each net in your head.",
+   "ask": "Which are nets of a cube?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circling a net with faces that overlap."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The 2 squares are the ends.",
+   "ask": "What shape does it make?",
+   "look_for": {
+    "right": "b) cuboid",
+    "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many faces are in the net?",
+   "look_for": {
+    "right": "1: 6 · 2: B and C · 3: False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
+    "mistake": "Counting a face twice."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "1: 6 · 2: B and C · 3: False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
+    "mistake": "Saying true without counting the triangles."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many squares are in the net of a cube?",
+   "look_for": {
+    "right": "1: 6 · 2: b) cuboid",
+    "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The 2 squares are the ends.",
+   "ask": "What shape does it make?",
+   "look_for": {
+    "right": "b) cuboid",
+    "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the faces and name their shapes.",
+   "ask": "What shape does this net make?",
+   "look_for": {
+    "right": "a) triangular-based pyramid",
+    "mistake": "Circles triangular prism: sees triangles but there are no rectangles."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the faces.",
+   "ask": "What shape does this net make?",
+   "look_for": {
+    "right": "b) cuboid",
+    "mistake": "Chooses cube: does not see that 4 faces are long rectangles, not squares."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Picture a triangular prism and count each kind of face.",
+   "ask": "How many rectangles and triangles?",
+   "look_for": {
+    "right": "3 rectangles and 2 triangles",
+    "mistake": "Saying 2 rectangles and 3 triangles."
+   }
+  },
+  {
+   "n": 21,
+   "say": "There is 1 square and there are 4 triangles.",
+   "ask": "Which shape is it?",
+   "look_for": {
+    "right": "B (square-based pyramid)",
+    "mistake": "Circles C: sees triangles but C has rectangles, not 1 square."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Fold it in your head to check.",
+   "ask": "Can you draw a different cube net?",
+   "look_for": {
+    "right": "any cube net, for example 4 squares in a row with 1 above the first and 1 below the last",
+    "mistake": "Drawing 6 squares in a row."
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-compare-and-order-any-integers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-any-integers/warmup-core.json",
+    "support": "lessons/papers/g5-compare-and-order-any-integers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-any-integers/homework-core.json",
+    "support": "lessons/papers/g5-compare-and-order-any-integers/homework-support.json"
+   }
+  }
+ ]
+}

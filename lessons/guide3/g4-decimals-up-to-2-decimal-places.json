@@ -1,0 +1,185 @@
+{
+ "slug": "g4-decimals-up-to-2-decimal-places",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to read, write and partition numbers with tenths and hundredths.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to read, write and partition numbers with tenths and hundredths.",
+    "mistake": "Leaves out the 0 placeholder: writes 7 ones and 2 hundredths as 7.2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 406 − 258?",
+   "look_for": {
+    "right": "1: 56 · 2: > (1 third is bigger than 1 fifth) · 3: 140 · 4: 148",
+    "mistake": "Writes 252: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 406 − 258?",
+   "look_for": {
+    "right": "1: 56 · 2: > (1 third is bigger than 1 fifth) · 3: 140 · 4: 148",
+    "mistake": "Writes 252: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 7 tenths as a decimal?",
+   "look_for": {
+    "right": "A: 3/10 · B: 1 · C: 0.7",
+    "mistake": "Writes 0.07: puts the 7 in the hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 7 tenths as a decimal?",
+   "look_for": {
+    "right": "A: 3/10 · B: 1 · C: 0.7",
+    "mistake": "Writes 0.07: puts the 7 in the hundredths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many hundredths make 1 tenth?",
+   "look_for": {
+    "right": "10 hundredths.",
+    "mistake": "Says 100: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 7,
+   "say": "A full column is 10 hundredths, which is 1 tenth.",
+   "ask": "How much is shaded as a decimal?",
+   "look_for": {
+    "right": "3 tenths and 5 hundredths. 0.35.",
+    "mistake": "Writes 0.53: swaps the tenths and the hundredths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The tenths column is empty, so we write 0.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "4, 0, 6. 4.06.",
+    "mistake": "Writes 4.6: leaves out the 0."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Let's change 80 hundredths into tenths.",
+   "ask": "How many tenths and hundredths are in 0.83?",
+   "look_for": {
+    "right": "3. 8 tenths and 3 hundredths.",
+    "mistake": "Writes 80 tenths: does not change 80 hundredths into 8 tenths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "We use only 7 tenths, so find where the other tenth goes.",
+   "ask": "How many hundredths go with 7 tenths?",
+   "look_for": {
+    "right": "13. 13 hundredths.",
+    "mistake": "Writes 3: forgets the tenth that became hundredths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's put each digit in its column on the chart.",
+   "ask": "What is 7 ones and 2 hundredths?",
+   "look_for": {
+    "right": "No. There are 0 tenths: 7.02.",
+    "mistake": "Agrees with Tiny: writes 7.2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the point and look one place to the right.",
+   "ask": "Which number has 5 in the tenths?",
+   "look_for": {
+    "right": "c) 0.53",
+    "mistake": "Picks b) 5.3: there the 5 is in the ones."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 0 ones, 5 tenths and 6 hundredths?",
+   "look_for": {
+    "right": "1: 0.56 · 2: 0.07 (7 hundredths)",
+    "mistake": "Writes 0.65: puts the digits in the wrong columns."
+   }
+  },
+  {
+   "n": 16,
+   "say": "No full column means 0 tenths.",
+   "ask": "What is the shaded part as a decimal?",
+   "look_for": {
+    "right": "8 hundredths. 0.08.",
+    "mistake": "Writes 0.8: puts the 8 in the tenths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look at the column of each digit, not the order.",
+   "ask": "What is 6 hundredths and 8 tenths?",
+   "look_for": {
+    "right": "0.35. 0.86.",
+    "mistake": "Writes 0.68: writes the digits in the order they are said."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the point first, then count the columns.",
+   "ask": "What is the value of the 4 in 8.04?",
+   "look_for": {
+    "right": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
+    "mistake": "Says 4 tenths: counts the wrong column."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A 0 at the end does not change the value.",
+   "ask": "Is 3 tenths equal to 0.03?",
+   "look_for": {
+    "right": "True. False (3 tenths = 0.3). True.",
+    "mistake": "Says True: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look at the column, not the order of the digits.",
+   "ask": "Does 5.08 have 8 tenths?",
+   "look_for": {
+    "right": "No. The 8 is in the hundredths column: 8 hundredths. 5.08 has 0 tenths.",
+    "mistake": "Agrees with Huan: thinks the 8 is in the tenths."
+   }
+  }
+ ]
+}

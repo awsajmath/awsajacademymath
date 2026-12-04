@@ -1,0 +1,19 @@
+{"slug": "pk-my-day-and-night",
+ "slides": [
+  {"n": 1, "say": "Today we talk about the day and the night.", "ask": "What do you do at night?", "look_for": {"right": "At night, I go to sleep.", "mistake": "Mixes up day and night things."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: the square (on the right) · 3: the second picture · 4: the full bottle (on the left)", "mistake": "Touches a dot twice and says 5."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the cat in the box?", "look_for": {"right": "1: 4 · 2: the square (on the right) · 3: the second picture · 4: the full bottle (on the left)", "mistake": "Circles the empty bottle for full."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which sky is night?", "look_for": {"right": "A: the dark sky with the moon · B: the child sitting up", "mistake": "Circles the sky with the sun."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which child is awake?", "look_for": {"right": "A: the dark sky with the moon · B: the child sitting up", "mistake": "Circles the sleeping child."}},
+  {"n": 6, "say": "We do some things in the day, some at night.", "ask": "What do you do in the day?", "look_for": {"right": "In the day, I go to school.", "mistake": "Says sleep is a day thing."}},
+  {"n": 7, "say": "It is morning and the sun is up.", "ask": "What do I do in the morning?", "look_for": {"right": "In the morning, I wake up.", "mistake": "Says night, but the sun is up."}},
+  {"n": 8, "say": "It is night and the moon is up.", "ask": "What do I do at night?", "look_for": {"right": "At night, I go to sleep.", "mistake": "Says day, but it is dark."}},
+  {"n": 9, "say": "Let's sort the cards: day or night.", "ask": "When do we put on pajamas?", "look_for": {"right": "Day: school, breakfast, playing. Night: pajamas, bed, bedtime story.", "mistake": "Puts the book in day: does not think of a bedtime story."}},
+  {"n": 10, "say": "Let's put the 2 cards in order.", "ask": "What do we do first?", "look_for": {"right": "First I wake up, then I go to school.", "mistake": "Puts school first."}},
+  {"n": 11, "say": "Let's count the sleeps until the party.", "ask": "How many sleeps?", "look_for": {"right": "3 sleeps.", "mistake": "Counts the days already gone."}},
+  {"n": 12, "say": "Do the problems on page 2.", "ask": "What do we do at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Circles the school for night."}},
+  {"n": 13, "say": "Let's check our answers.", "ask": "Is school in the day or at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Draws both lines to the same sky."}},
+  {"n": 14, "say": "Find the things we do at night.", "ask": "What do we do at night?", "look_for": {"right": "The pajamas and the bed.", "mistake": "Circles only one night picture."}},
+  {"n": 15, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed: mixes up day and night."}},
+  {"n": 16, "say": "Draw what you do at night.", "ask": "What do you do at night?", "look_for": {"right": "A night picture: sleeping, pajamas or a story.", "mistake": "Draws a day thing, like school."}}
+ ]}

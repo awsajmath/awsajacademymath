@@ -18,12 +18,20 @@ LANE_SWAP = [("tree", .2, .3, 80), ("house", .48, .32, 90), ("sheep", .78, .3, 7
 SCHOOL = [("tree", .2, .3, 80), ("house", .48, .3, 96), ("ducks", .74, .74, 120)]
 
 
+def _fit(items, W, H):
+    """the item sizes are for a 420 x 280 scene: scale them with a smaller scene, so a small map or model keeps the
+    same spacing as the big one and nothing overlaps (picture fixes, 4 Dec: the tree stood in the pond, the pond
+    covered the house)."""
+    k = min(1, W / 420 * 1.08, H / 280 * 1.08)
+    return [(n, fx, fy, *([s * k] if s is not None else []), *rest) for n, fx, fy, s, *rest in [tuple(t) + (None,) * (4 - len(t)) for t in items]]
+
+
 def _map(items, W=420, H=280, **k):
-    return scene(items, W, H, style="map", **k)
+    return scene(_fit(items, W, H), W, H, style="map", **k)
 
 
 def _model(items, W=420, H=280, **k):
-    return scene(items, W, H, style="model", **k)
+    return scene(_fit(items, W, H), W, H, style="model", **k)
 
 
 def MAPG(items, cols=8, rows=5, goal=None):
@@ -103,9 +111,10 @@ L = dict(
              a="a tree drawn next to the house, at the top (as on the map)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find the house on the map. 2. Find it on the model.",
+        # picture fixes (4 Dec): one paper task to circle (it was 2 oral steps); saying where it is stays in the note
+        dict(wide=True, prompt="Circle the house on the map and the model.",
              svg=side(caption(_map(SCHOOL, W=260, H=160), "map", fs=22), caption(_model(SCHOOL, W=260, H=160), "model", fs=22), gap=40), work="",
-             a="points to the house on both; “The house is next to the tree.”"),
+             a="the house on the map and the house on the model; “The house is next to the tree.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -139,7 +148,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Wants an exact copy:</b> “It only needs the same place. A block can be the tree.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the map and the model. Keep real toys and a tray on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find it on the map, put it in the same place on the model. Leave the ★★★ drawing until matching is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child points to the house on the map, then on the model.</li><li>Child says: “The house is next to the tree.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child circles the house on the map, then on the model.</li><li>Child says: “The house is next to the tree.”</li></ul>
 <h4>Show call</h4><p>Hold the map beside a child's model. “Point to the sheep on the map. Now on your model. Are they in the same place?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I have made a ___.” “The ___ is next to the ___.”</p><h4>Support</h4><p>A map drawn on big paper so children can put real toys on it before they draw.</p>
@@ -236,7 +245,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the house on the map and on the model.",
-        steps=["Point to the house on the map.", "Point to the house on the model.", "Say: “The house is next to the tree.”"],
+        steps=["Circle the house on the map.", "Circle the house on the model.", "Say: “The house is next to the tree.”"],
         tools=[MAPG(SCHOOL)],
         point="Match a thing on a map to the model and say where it is.", reveals="Matches the house on both and uses “next to”. Note who names it but cannot say where.",
         ell="Frame: “The ___ is next to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
@@ -397,6 +406,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use a counter on the map to show the tree on the model.', correct_when='Builds it: a tree drawn next to the house, at the top (as on the map)', tool={'k': 'gridmap', 'cols': 6, 'rows': 4, 'items': [[1, 2, 'house'], [3, 2, 'tree'], [4, 0, 'pond']], 'start': [0, 0], 'mode': 'arrows'}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the house on the map.', correct_when='Points to points to the house on both; “The house is next to the tree.”', tool={'k': 'gridmap', 'cols': 8, 'rows': 5, 'items': [[1, 3, 'tree'], [3, 3, 'house'], [5, 1, 'ducks']], 'start': [0, 0], 'mode': 'arrows'}),
+        dict(mode='point', prompt='Point to the house on the map.', correct_when='Points to the house on the map, then on the model; “The house is next to the tree.”', tool={'k': 'gridmap', 'cols': 8, 'rows': 5, 'items': [[1, 3, 'tree'], [3, 3, 'house'], [5, 1, 'ducks']], 'start': [0, 0], 'mode': 'arrows'}),
     ],
 })

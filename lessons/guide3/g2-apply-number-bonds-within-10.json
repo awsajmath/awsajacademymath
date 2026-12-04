@@ -1,0 +1,203 @@
+{
+ "slug": "g2-apply-number-bonds-within-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use a number bond we know to add tens and hundreds.",
+   "ask": "If 6 + 2 = 8, what is 60 + 20?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Writing 8 for 60 + 20."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3 × 5?",
+   "look_for": {
+    "right": "1: 15 · 2: 26 dirhams · 3: fourths · 4: odd (1 dot has no pair)",
+    "mistake": "Writing 8 for 3 × 5: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Is 7 odd or even?",
+   "look_for": {
+    "right": "1: 15 · 2: 26 dirhams · 3: fourths · 4: odd (1 dot has no pair)",
+    "mistake": "Circling even for 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 10 − 7?",
+   "look_for": {
+    "right": "A: 3 · B: 3 · C: 40",
+    "mistake": "Writing 17 for 10 − 7: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How much is 4 tens?",
+   "look_for": {
+    "right": "A: 3 · B: 3 · C: 40",
+    "mistake": "Writing 4 for 4 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "6 + 2 = 8, so 6 tens + 2 tens = 8 tens.",
+   "ask": "What is 6 tens + 2 tens?",
+   "look_for": {
+    "right": "8 tens, which is 80.",
+    "mistake": "Writing 8, not 80."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We know 5 + 2 = 7, so let's count the tens.",
+   "ask": "What is 50 + 20?",
+   "look_for": {
+    "right": "7 tens = 70",
+    "mistake": "Writes 7: forgets that 7 tens is 70."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I use 2 + 4 = 6 for the tens and the hundreds.",
+   "ask": "What is 20 + 40?",
+   "look_for": {
+    "right": "60 · 600 · 20 + 40 = 60",
+    "mistake": "Writes 600 for 20 + 40: reads the hundreds model, not the tens."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use 3 + 1 = 4 to help with the hundreds.",
+   "ask": "What is 300 + 100?",
+   "look_for": {
+    "right": "400",
+    "mistake": "Writes 4000: writes all the zeros from 300 and 100."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use 9 − 2 = 7 to help with the tens.",
+   "ask": "What is 90 − 20?",
+   "look_for": {
+    "right": "7 · 70",
+    "mistake": "Writes 7 for 90 − 20: forgets that the answer is 7 tens."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use 4 + 5 to help with the hundreds.",
+   "ask": "How many pencils does Kim have now?",
+   "look_for": {
+    "right": "900 pencils (4 + 5 = 9, so 400 + 500 = 900)",
+    "mistake": "Writes 9 pencils: forgets that 4 + 5 here is 4 hundreds + 5 hundreds."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Use a bond you know to find the missing part.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 170: adds 100 and 70 instead of finding the missing part."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 4 tens + 3 tens?",
+   "look_for": {
+    "right": "1: 70 (4 tens + 3 tens = 7 tens) · 2: 40 · 70 · 3: Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)",
+    "mistake": "Writing 7 for 40 + 30."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What are 3 additions that make 70?",
+   "look_for": {
+    "right": "1: 70 (4 tens + 3 tens = 7 tens) · 2: 40 · 70 · 3: Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)",
+    "mistake": "Writing 35 + 35, which is not tens."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 700 + 200?",
+   "look_for": {
+    "right": "900",
+    "mistake": "Writes 9: forgets that 7 + 2 here is 7 hundreds + 2 hundreds."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use a bond you know to find the missing part.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 170: adds 100 and 70 instead of finding the missing part."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count the hundreds in each group, then add them.",
+   "ask": "What is 200 + 500?",
+   "look_for": {
+    "right": "700 (2 hundreds + 5 hundreds = 7 hundreds)",
+    "mistake": "Writing 7 for 200 + 500."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Use 8 − 5 = 3 to help with the tens and the hundreds.",
+   "ask": "What is 800 − 500?",
+   "look_for": {
+    "right": "30 · 300",
+    "mistake": "Writing 3 for 800 − 500."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use a bond to 6 to make 60.",
+   "ask": "What addition makes 60?",
+   "look_for": {
+    "right": "20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)",
+    "mistake": "Writes 20 − 60: takes the big number from the small number."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Use a bond you know to find each missing number.",
+   "ask": "What is the missing number in ___ + 300 = 700?",
+   "look_for": {
+    "right": "400 · 300",
+    "mistake": "Writing 4 for ___ + 300 = 700."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the boys first, then add the girls.",
+   "ask": "How many children are there altogether?",
+   "look_for": {
+    "right": "Boys 500. Altogether 400 + 500 = 900",
+    "mistake": "Answering 500: only the boys."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look at the 5 and think about ones and tens.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3 + 5 = 8, so 30 + 50 = 80",
+    "mistake": "Circles Yes: does not see that 5 is 5 ones, so 30 + 5 = 35."
+   }
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "g5-end-of-year-investigation-projects",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use our math to plan real projects.",
+   "ask": "What are the steps of an investigation?",
+   "look_for": {
+    "right": "Ask a question, collect data, organize it, find the answer, explain.",
+    "mistake": "Collecting data with no question."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 25 × 4?",
+   "look_for": {
+    "right": "1: 100 · 2: 15 · 3: 12 cm³ · 4: 2,654",
+    "mistake": "Writes 80 for 1: does 20 × 4 and forgets the 5 × 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 5,000 − 2,346?",
+   "look_for": {
+    "right": "1: 100 · 2: 15 · 3: 12 cm³ · 4: 2,654",
+    "mistake": "Writing 3,346 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is QR 2.50 × 4?",
+   "look_for": {
+    "right": "5: QR 10 · 6: 15 · 7: 1/4",
+    "mistake": "Writes QR 8.50 for 5: multiplies only the 2 by 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What fraction is 6 out of 24?",
+   "look_for": {
+    "right": "5: QR 10 · 6: 15 · 7: 1/4",
+    "mistake": "Writes 6/18 for 7: puts the part over the rest, not over the whole 24."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Ask a question, collect data, organize it, and explain.",
+   "ask": "How many students chose football?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Reading the wrong row of the table."
+   }
+  },
+  {
+   "n": 7,
+   "say": "24 students each get 1 juice at QR 2.50.",
+   "ask": "What is 24 × 2.50?",
+   "look_for": {
+    "right": "QR 60 (24 × 2.50)",
+    "mistake": "Writes QR 48: multiplies 24 × 2 and forgets the 50 dirhams."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find what is left, then divide by the pizza price.",
+   "ask": "How many pizzas can we buy?",
+   "look_for": {
+    "right": "4 (200 − 60 = 140; 140 ÷ 35 = 4)",
+    "mistake": "Dividing 200 by 35."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Volume is length × width × height.",
+   "ask": "Which 3 numbers multiply to 24?",
+   "look_for": {
+    "right": "for example 2 × 3 × 4 and 1 × 4 × 6",
+    "mistake": "Adding the 3 numbers to make 24."
+   }
+  },
+  {
+   "n": 10,
+   "say": "12 out of 24 chose football.",
+   "ask": "What fraction is that?",
+   "look_for": {
+    "right": "1/2 (12 out of 24 is a half)",
+    "mistake": "Writes 12/12: puts the part over the rest, not over the whole 24."
+   }
+  },
+  {
+   "n": 11,
+   "say": "6 out of 24 chose basketball.",
+   "ask": "What fraction is that?",
+   "look_for": {
+    "right": "1/4 (6 out of 24 is a quarter)",
+    "mistake": "Writes 6/18: puts the part over the rest, not over the whole 24."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the biggest number in the table.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Football has the most: 12 students.",
+    "mistake": "Agreeing because swimming sounds popular."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the tallest and shortest seedlings on the line plot.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "b) 3/4 inch (1 − 1/4 = 3/4)",
+    "mistake": "Choosing the tallest height, not the difference."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the area of a 6 m by 4 m bed?",
+   "look_for": {
+    "right": "1: 24 m² · 2: 20 m · 3: QR 300 · 4: 8 · 5: 20 cm (+3, +4, +5, +6: week 4 is 14, week 5 is 20)",
+    "mistake": "Writing 20 m², the perimeter."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How tall is the plant in week 5?",
+   "look_for": {
+    "right": "1: 24 m² · 2: 20 m · 3: QR 300 · 4: 8 · 5: 20 cm (+3, +4, +5, +6: week 4 is 14, week 5 is 20)",
+    "mistake": "Adding 3 every week."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What fraction is 5 out of 20?",
+   "look_for": {
+    "right": "1: 30 cm³ · 2: 1/4",
+    "mistake": "Writes 5/15 for 2: puts the part over the rest, not over the whole 20."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Multiply the price by 8.",
+   "ask": "What is QR 4.50 × 8?",
+   "look_for": {
+    "right": "QR 36",
+    "mistake": "Writes QR 32.40: writes 0.50 × 8 as 0.40, not 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add the costs, then subtract from QR 350.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "Yes. QR 14 is left (300 + 36 = 336; 350 − 336 = 14)",
+    "mistake": "Subtracting only the fence: QR 50."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find pairs that make 24 and check the fence.",
+   "ask": "Which bed has the shortest fence?",
+   "look_for": {
+    "right": "4 m × 6 m (perimeter 20 m; 3 × 8 is 22 m, 2 × 12 is 28 m, 1 × 24 is 50 m)",
+    "mistake": "Choosing 1 × 24 because it is long and thin."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "g2-right-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find right angles.",
+   "ask": "What is a right angle?",
+   "look_for": {
+    "right": "A quarter turn: a square corner.",
+    "mistake": "Thinking only L shapes count."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 36 + 42?",
+   "look_for": {
+    "right": "1: 30 · 2: E · 3: 31 · 4: 78",
+    "mistake": "Writing 87: swapping the digits."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 54 − 23?",
+   "look_for": {
+    "right": "1: 30 · 2: E · 3: 31 · 4: 78",
+    "mistake": "Writing 77: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What do 4 quarter turns make?",
+   "look_for": {
+    "right": "A: full · B: 4 · C: half",
+    "mistake": "Says half for A: counts 2 quarters, not all 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What do 2 quarter turns make?",
+   "look_for": {
+    "right": "A: full · B: 4 · C: half",
+    "mistake": "Says full for C: thinks any 2 turns go all the way round."
+   }
+  },
+  {
+   "n": 6,
+   "say": "A right angle is a square corner; check it with the checker.",
+   "ask": "Is the turned angle still a right angle?",
+   "look_for": {
+    "right": "Yes: it is still a square corner, and the checker fits.",
+    "mistake": "Thinking only L shapes count."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Put the checker on the corner and see if it fits.",
+   "ask": "Is this a right angle?",
+   "look_for": {
+    "right": "Yes. It is turned, but the checker fits.",
+    "mistake": "Saying no because it is tilted."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Think of a quarter turn, then a full turn.",
+   "ask": "How many right angles are in a full turn?",
+   "look_for": {
+    "right": "1. 4.",
+    "mistake": "Writes 2 for a full turn: mixes it up with a half turn."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Check each corner with the checker.",
+   "ask": "How many right angles does the rectangle have?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 2: counts only the bottom corners."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check each angle with the checker.",
+   "ask": "Which are right angles?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Misses C: thinks a turned angle is not a right angle."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check each corner with the checker.",
+   "ask": "How many right angles does the shape have?",
+   "look_for": {
+    "right": "2 (the 2 bottom corners)",
+    "mistake": "Writes 5: counts every corner, not only the square ones."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Put the checker on the corner of the turned angle.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. It is still a quarter turn. The checker fits.",
+    "mistake": "Circles Yes: thinks a turned angle is not a right angle."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Is the angle in problem 1 a right angle?",
+   "look_for": {
+    "right": "1: Yes · 2: No. It is smaller than a right angle. · 3: 4 · 4: Any, e.g. a house shape or a trapezoid with 2 square corners.",
+    "mistake": "Circles No for 1: the angle is turned, so it does not look square."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many right angles does the square have?",
+   "look_for": {
+    "right": "1: Yes · 2: No. It is smaller than a right angle. · 3: 4 · 4: Any, e.g. a house shape or a trapezoid with 2 square corners.",
+    "mistake": "Writes 2 for 3: counts only the bottom corners."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many right angles are in a full turn?",
+   "look_for": {
+    "right": "1. 4.",
+    "mistake": "Writing 2 for a full turn."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each angle with the checker.",
+   "ask": "Which are right angles?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Misses C: thinks a turned angle is not a right angle."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check each corner with the checker.",
+   "ask": "How many right angles does the triangle have?",
+   "look_for": {
+    "right": "1",
+    "mistake": "Writes 3: thinks every corner of a triangle is a right angle."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Read each sentence and think about quarter turns.",
+   "ask": "Is the third sentence true?",
+   "look_for": {
+    "right": "True. True. False (it is still a right angle).",
+    "mistake": "Circles True for sentence 3: thinks turning changes the angle."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change each turn into right angles, then add.",
+   "ask": "How many right angles did Sam turn?",
+   "look_for": {
+    "right": "A quarter turn is 1 right angle, a half turn is 2: 3 in all.",
+    "mistake": "Writes 2: counts the half turn but forgets the quarter turn."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Put the checker on the corner.",
+   "ask": "Is this a right angle?",
+   "look_for": {
+    "right": "Yes. The checker fits. It is a quarter turn.",
+    "mistake": "Says no: the angle is turned, so it does not look square."
+   }
+  }
+ ]
+}

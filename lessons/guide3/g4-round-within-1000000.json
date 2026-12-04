@@ -1,0 +1,230 @@
+{
+ "slug": "g4-round-within-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we round numbers to 1,000,000 to the nearest 10 up to 100,000.",
+   "ask": "How do we round 704,872 to the nearest 100,000?",
+   "look_for": {
+    "right": "It is before halfway, 750,000, so it rounds to 700,000.",
+    "mistake": "Says 800,000: looks at the 7, not the ten thousands digit 0."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "How many grams are in 3 kg?",
+   "look_for": {
+    "right": "1: 3,000 · 2: 613 · 3: 470,980 · 4: 56",
+    "mistake": "Writes 300 in box 1: thinks a kilogram is 100 grams."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "How many grams are in 3 kg?",
+   "look_for": {
+    "right": "1: 3,000 · 2: 613 · 3: 470,980 · 4: 56",
+    "mistake": "Writes 300 in box 1: thinks a kilogram is 100 grams."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 23,000 to the nearest 10,000?",
+   "look_for": {
+    "right": "5: 20,000 · 6: 500,000 · 7: 25,000",
+    "mistake": "Writes 30,000 in box 5: always rounds up."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 23,000 to the nearest 10,000?",
+   "look_for": {
+    "right": "5: 20,000 · 6: 500,000 · 7: 25,000",
+    "mistake": "Writes 30,000 in box 5: always rounds up."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is halfway between 700,000 and 800,000?",
+   "look_for": {
+    "right": "750,000",
+    "mistake": "Says 75,000: drops a 0."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Check if 370,000 is past halfway.",
+   "ask": "What does 370,000 round to?",
+   "look_for": {
+    "right": "400,000",
+    "mistake": "Writes 300,000: does not check halfway."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look 1 column to the right: the ten thousands.",
+   "ask": "What does 350,931 round to?",
+   "look_for": {
+    "right": "400,000",
+    "mistake": "Looks at the 3 and writes 300,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Halfway is 650,000.",
+   "ask": "What does 620,000 round to?",
+   "look_for": {
+    "right": "600,000",
+    "mistake": "Writes 700,000: always rounds up."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find halfway between 700,000 and 800,000.",
+   "ask": "What does 704,872 round to?",
+   "look_for": {
+    "right": "700,000",
+    "mistake": "Writes 800,000: always rounds up."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look one column to the right for each place.",
+   "ask": "What is 547,639 to each place?",
+   "look_for": {
+    "right": "547,600; 548,000; 550,000; 500,000",
+    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
+   }
+  },
+  {
+   "n": 12,
+   "say": "A number rounded to 1,000 ends in 000.",
+   "ask": "What does 82,519 round to?",
+   "look_for": {
+    "right": "b) 83,000",
+    "mistake": "Circles c) 82,500: keeps the hundreds digit."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check if 8 boxes are enough.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Amir needs 9 boxes.",
+    "mistake": "Circles True: rounds 84 down to 80."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 362,815 to the nearest 100,000 and 10,000?",
+   "look_for": {
+    "right": "1: 400,000; 360,000 · 2: 765,000",
+    "mistake": "Writes 300,000 for the nearest 100,000: looks at the 3, not the 6."
+   }
+  },
+  {
+   "n": 17,
+   "say": "5 or more goes to the next multiple.",
+   "ask": "What do 64,500 and 185,000 round to?",
+   "look_for": {
+    "right": "60,000; 190,000",
+    "mistake": "Writes 180,000: rounds halfway down."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "What do 612,000 and 450,000 round to?",
+   "look_for": {
+    "right": "600,000; 500,000",
+    "mistake": "Writes 400,000 for 450,000: rounds halfway down."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look one column to the right for each place.",
+   "ask": "What is 432,442 to each place?",
+   "look_for": {
+    "right": "432,400; 432,000; 430,000; 400,000",
+    "mistake": "Writes 433,000: rounds up every time."
+   }
+  },
+  {
+   "n": 20,
+   "say": "350,000 is halfway, so it rounds up.",
+   "ask": "Which number rounds to 300,000?",
+   "look_for": {
+    "right": "c) 275,600",
+    "mistake": "Circles d) 350,000: thinks halfway rounds down."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the digit that decides each one.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "True; False (800,000)",
+    "mistake": "Circles True for both because of the 9s."
+   }
+  },
+  {
+   "n": 22,
+   "say": "650,000 rounds to 700,000.",
+   "ask": "What are the smallest and greatest numbers?",
+   "look_for": {
+    "right": "550,000; 649,999",
+    "mistake": "Writes 650,000 as the greatest: forgets that halfway rounds up."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Check if 8 boxes are enough.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Amir needs 9 boxes.",
+    "mistake": "Circles True: rounds 84 down to 80."
+   }
+  },
+  {
+   "n": 24,
+   "say": "A number rounded to 1,000 ends in 000.",
+   "ask": "What does 82,519 round to?",
+   "look_for": {
+    "right": "b) 83,000",
+    "mistake": "Circles c) 82,500: keeps the hundreds digit."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Check if 8 boxes are enough.",
+   "ask": "How many boxes does the cafe need?",
+   "look_for": {
+    "right": "96; 108; 9 boxes",
+    "mistake": "Writes 8 boxes: rounds 100 eggs down, but 96 eggs are not enough."
+   }
+  }
+ ]
+}

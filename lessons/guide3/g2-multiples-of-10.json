@@ -1,0 +1,221 @@
+{
+ "slug": "g2-multiples-of-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find multiples of 10 and multiply by 10.",
+   "ask": "How do you know a number is a multiple of 10?",
+   "look_for": {
+    "right": "It ends in 0.",
+    "mistake": "Thinking any number with a 0 in it is a multiple of 10."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 63 + 20?",
+   "look_for": {
+    "right": "1: 83 · 2: 12 · 3: 8 · 4: 30",
+    "mistake": "Writing 65: adding 2 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Half past 7 is 7 and what?",
+   "look_for": {
+    "right": "1: 83 · 2: 12 · 3: 8 · 4: 30",
+    "mistake": "Writes 7:6: reads the 6 the minute hand points to, not 30 minutes."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many is 7 tens?",
+   "look_for": {
+    "right": "A: 70 · B: 30, 50 · C: 10",
+    "mistake": "Writes 7 for A: counts the tens but not their value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many ones are in 1 ten?",
+   "look_for": {
+    "right": "A: 70 · B: 30, 50 · C: 10",
+    "mistake": "Writes 1 for C: thinks 1 ten is 1 one."
+   }
+  },
+  {
+   "n": 6,
+   "say": "A multiple of 10 is made of only tens and ends in 0.",
+   "ask": "What is 3 × 10?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Thinking any number with a 0 in it is a multiple of 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each box has 10 eggs, so we count in 10s.",
+   "ask": "How many eggs are in 3 boxes?",
+   "look_for": {
+    "right": "10 · 20 · 30. 10, 20 and 30 are multiples of 10",
+    "mistake": "Counting every egg in ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "10 tens and 6 tens make 16 tens.",
+   "ask": "What is 16 × 10?",
+   "look_for": {
+    "right": "100 · 60 · 160",
+    "mistake": "Writes 60: uses only the 6 tens and forgets the 10 tens."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A multiple of 10 ends in 0.",
+   "ask": "Is 501 a multiple of 10?",
+   "look_for": {
+    "right": "Multiples of 10: 30, 200, 90. Not: 1, 501, 89",
+    "mistake": "Putting 501 in multiples because it has a 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on in 10s from the first number.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "70, 90, 110",
+    "mistake": "Writes 200 after 100: jumps to the next hundred, not 10 more."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each jump on this line is 10.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "100, 110, 120, 130",
+    "mistake": "Writing 91, 92: counting in 1s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "10 tens and 8 tens make 18 tens.",
+   "ask": "What is 18 × 10?",
+   "look_for": {
+    "right": "100 · 80 · 180",
+    "mistake": "Writes 80: forgets to add the 10 tens."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find how many 10s make 40.",
+   "ask": "How many packs are there?",
+   "look_for": {
+    "right": "10 × 4 = 40. 4 packs",
+    "mistake": "Writes 40 packs: gives the number of pencils, not packs."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What are the missing numbers on the track?",
+   "look_for": {
+    "right": "1: 220, 240, 250 · 2: 100 · 100 · 70 · 270 · 3: 23 · 58",
+    "mistake": "Writes 211 after 210 for 1: counts in 1s, not 10s."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is 27 × 10?",
+   "look_for": {
+    "right": "1: 220, 240, 250 · 2: 100 · 100 · 70 · 270 · 3: 23 · 58",
+    "mistake": "Writes 207 for 2: puts the 0 between the digits, not at the end."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 24 × 10?",
+   "look_for": {
+    "right": "240 · 24 tens is 240",
+    "mistake": "Writes 48: adds 24 + 24, not 24 tens."
+   }
+  },
+  {
+   "n": 17,
+   "say": "6 notes of 10 dh is 6 tens.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "60 dh",
+    "mistake": "Writes 6 dh: counts the notes, not their value."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A multiple of 10 ends in 0.",
+   "ask": "Which numbers are multiples of 10?",
+   "look_for": {
+    "right": "50, 700, 120, 510",
+    "mistake": "Circles 302: sees a 0 but not at the end."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each jump on this line is 10.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "330, 350, 370",
+    "mistake": "Writes 303: counts each jump as 1, not 10."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Times 10 makes each digit 10 times bigger.",
+   "ask": "What is 42 × 10?",
+   "look_for": {
+    "right": "420 · 350 · 280",
+    "mistake": "Writes 402 for 42 × 10: puts the 0 in the middle."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find how many 10s make 120.",
+   "ask": "How many weeks does Omar save?",
+   "look_for": {
+    "right": "10 × 12 = 120. 12 weeks",
+    "mistake": "Writes 120: gives the money, not the number of weeks."
+   }
+  },
+  {
+   "n": 22,
+   "say": "A multiple of 10 ends in 0.",
+   "ask": "Which numbers are multiples of 10?",
+   "look_for": {
+    "right": "70 and 300. They end in 0 (they are made of only tens)",
+    "mistake": "Circles 806: sees a 0 but not at the end."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find how many 10s make 40.",
+   "ask": "How many packs are there?",
+   "look_for": {
+    "right": "10 × 4 = 40. 4 packs",
+    "mistake": "Writes 40 packs: gives the number of pencils, not packs."
+   }
+  },
+  {
+   "n": 24,
+   "say": "10 tens and 8 tens make 18 tens.",
+   "ask": "What is 18 × 10?",
+   "look_for": {
+    "right": "100 · 80 · 180",
+    "mistake": "Writes 80: forgets to add the 10 tens."
+   }
+  }
+ ]
+}

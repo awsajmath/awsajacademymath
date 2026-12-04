@@ -1,0 +1,185 @@
+{
+ "slug": "g2-solve-shorter-by-problems-using-bar-models",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use a bar model to find how much shorter.",
+   "ask": "How do we find how much shorter?",
+   "look_for": {
+    "right": "Longer − shorter.",
+    "mistake": "Subtracting every time we read \"shorter\"."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 85 − 37?",
+   "look_for": {
+    "right": "1: 75 dirhams · 2: 60 · 3: 600 · 4: 48",
+    "mistake": "Writing 52: taking 5 from 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Which number is the arrow at?",
+   "look_for": {
+    "right": "1: 75 dirhams · 2: 60 · 3: 600 · 4: 48",
+    "mistake": "Writes 6 for box 3: reads the label without the hundreds."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 50 − 30?",
+   "look_for": {
+    "right": "A: 20 · B: 14 cm · C: 4",
+    "mistake": "Writing 80: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How big is the gap between 6 and 10?",
+   "look_for": {
+    "right": "A: 20 · B: 14 cm · C: 4",
+    "mistake": "Writing 16: adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Draw a bar for each length; the gap is the difference.",
+   "ask": "How much shorter is bar A than bar B?",
+   "look_for": {
+    "right": "9: 30 − 21 = 9, so A is 9 shorter than B.",
+    "mistake": "Says 51: adds 21 and 30, not finds the gap."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the gap: 18 − 11.",
+   "ask": "How much shorter is the crayon?",
+   "look_for": {
+    "right": "18 − 11 = ? · ? = 7 cm",
+    "mistake": "Writing 29: adding."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The string is 40 take away 12.",
+   "ask": "How long is the string?",
+   "look_for": {
+    "right": "40 − 12 = ? · ? = 28 inches",
+    "mistake": "Writing 52: adding."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the gap: 8 − 3.",
+   "ask": "How much shorter is the crayon?",
+   "look_for": {
+    "right": "8 − 3 = ? · ? = 5 inches",
+    "mistake": "Writing 3: the crayon's length."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Draw the two bars and find the gap.",
+   "ask": "How much shorter is Hamad's ribbon?",
+   "look_for": {
+    "right": "43 − 27 = ? · ? = 16 cm",
+    "mistake": "Writing 70: adding."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Draw the two bars and find the gap.",
+   "ask": "How much shorter is the eraser?",
+   "look_for": {
+    "right": "7 − 3 = ? · ? = 4 inches",
+    "mistake": "Writes 3: gives the eraser's length, not the difference."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The straw is shorter than the 35 cm stick.",
+   "ask": "How long is the straw?",
+   "look_for": {
+    "right": "35 − 14 = ? · ? = 21 cm",
+    "mistake": "Writing 49: adding."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The shorter bar is the strip, 55.",
+   "ask": "How much shorter is the strip?",
+   "look_for": {
+    "right": "Bars: strip 55, board 90 · 90 − 55 = ? · ? = 35 cm",
+    "mistake": "Writes 45: counts on from 55 to 100, not to 90."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How much shorter is the eraser?",
+   "look_for": {
+    "right": "1: 12 − 5 = ? · ? = 7 cm · 2: 6 − 4 = ? · ? = 2 inches · 3: 83 − 46 = ? · ? = 37 inches · 4: 52 + 16 = ? · ? = 68 cm",
+    "mistake": "Writing 17: adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How long is the blue ribbon?",
+   "look_for": {
+    "right": "1: 12 − 5 = ? · ? = 7 cm · 2: 6 − 4 = ? · ? = 2 inches · 3: 83 − 46 = ? · ? = 37 inches · 4: 52 + 16 = ? · ? = 68 cm",
+    "mistake": "Writing 36: subtracting."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How much shorter is the black rope?",
+   "look_for": {
+    "right": "1: 71 − 36 = ? · ? = 35 inches · 2: 58 − 24 = ? · ? = 34 cm",
+    "mistake": "Writing 107: adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Draw the two bars and find the gap.",
+   "ask": "How much shorter is the blue ribbon?",
+   "look_for": {
+    "right": "70 − 40 = ? · ? = 30 cm",
+    "mistake": "Writing 110: adding."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The bench is shorter than the table, which is 64 inches.",
+   "ask": "How long is the bench?",
+   "look_for": {
+    "right": "64 − 25 = ? · ? = 39 inches",
+    "mistake": "Writing 89: adding."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The shorter bar is the card, 38.",
+   "ask": "How much shorter is the card?",
+   "look_for": {
+    "right": "Bars: card 38, poster 75 · 75 − 38 = ? · ? = 37 cm",
+    "mistake": "Writes 43: takes 5 from 8 in the ones, not regrouping."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Only the crayon and the pencil matter.",
+   "ask": "How much shorter is the crayon than the pencil?",
+   "look_for": {
+    "right": "Bars: crayon 9, pencil 19 · 19 − 9 = ? · ? = 10 cm (the marker is not needed)",
+    "mistake": "Writes 5: uses the marker, 19 − 14, not the crayon."
+   }
+  }
+ ]
+}

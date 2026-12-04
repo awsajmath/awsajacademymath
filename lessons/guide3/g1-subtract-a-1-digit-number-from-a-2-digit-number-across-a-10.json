@@ -1,0 +1,19 @@
+{"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+ "slides": [
+  {"n": 1, "say": "Today we take away by jumping back to the ten first.", "ask": "What is 35 − 5?", "look_for": {"right": "30. We land on the ten.", "mistake": "Writes 40, jumping on."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 9 − 3?", "look_for": {"right": "1: 6 · 2: the circle · 3: 30 dirhams · 4: 15", "mistake": "Box 3: writes 2 dirhams: counts the 2 coins, not their value."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 8 + 7?", "look_for": {"right": "1: 6 · 2: the circle · 3: 30 dirhams · 4: 15", "mistake": "Box 2: circles a shape with corners."}},
+  {"n": 4, "say": "Show me what you already know about taking away.", "ask": "What goes with 6 to make 8?", "look_for": {"right": "A: 34 · B: 2 · C: 10", "mistake": "A: circles 46, adding."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 15 − 5?", "look_for": {"right": "A: 34 · B: 2 · C: 10", "mistake": "B: writes 14, adding."}},
+  {"n": 6, "say": "Split the number, jump back to the ten, then take the rest.", "ask": "What is 35 − 7?", "look_for": {"right": "28. 35 − 5 = 30, 30 − 2 = 28.", "mistake": "Writes 32, taking 5 from 7."}},
+  {"n": 7, "say": "Stop at 40 first.", "ask": "What is 45 − 5?", "look_for": {"right": "8 = 5 and 3 · 45 − 5 = 40 · 40 − 3 = 37", "mistake": "Writes 43, taking 5 from 8."}},
+  {"n": 8, "say": "Not enough ones, so exchange 1 ten for 10 ones.", "ask": "What is 13 − 7?", "look_for": {"right": "13 − 7 = 6, so 23 − 7 = 16.", "mistake": "Writes 24, taking 3 from 7."}},
+  {"n": 9, "say": "43 back to 40 is 3.", "ask": "What is 43 − 3?", "look_for": {"right": "7 = 3 and 4 · 43 − 3 = 40 · 40 − 4 = 36", "mistake": "Writes 44, taking 3 from 7."}},
+  {"n": 10, "say": "Jump back to the ten first, then take away the rest.", "ask": "What is 32 − 2?", "look_for": {"right": "30 · 27", "mistake": "Writes 37 for 32 − 5, jumping on."}},
+  {"n": 11, "say": "Start at 1 star and go as far as you can.", "ask": "What is 34 − 4?", "look_for": {"right": "1: 20 · 15 · 2: Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27 · 3: No. Tiny took 4 from 7. 34 − 4 = 30, 30 − 3 = 27.", "mistake": "For 3 stars, agrees with Tiny that it is 33."}},
+  {"n": 12, "say": "Mark your own work with a colored pen.", "ask": "What is 11 − 4?", "look_for": {"right": "1: 20 · 15 · 2: Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27 · 3: No. Tiny took 4 from 7. 34 − 4 = 30, 30 − 3 = 27.", "mistake": "Writes 33 for 31 − 4, taking 1 from 4."}},
+  {"n": 13, "say": "Show me what you learned today on your own.", "ask": "What is 36 − 6?", "look_for": {"right": "8 = 6 and 2 · 36 − 6 = 30 · 30 − 2 = 28", "mistake": "Writes 32, taking 6 from 8."}},
+  {"n": 14, "say": "First get to 10, then take away the rest.", "ask": "What is 12 − 2?", "look_for": {"right": "9 = 2 and 7 · 12 − 2 = 10 · 10 − 7 = 3", "mistake": "Writes 7: gives the other part of 9, not 10 − 7."}},
+  {"n": 15, "say": "Jump back to the ten first each time.", "ask": "What is 31 − 7?", "look_for": {"right": "24 · 55 · 24 · 65", "mistake": "Writes 36 for 31 − 7, taking 1 from 7."}},
+  {"n": 16, "say": "Choose a way and say why.", "ask": "What is 46 − 6?", "look_for": {"right": "46 − 9 = 37 (46 − 6 = 40, 40 − 3 = 37)", "mistake": "Writes 43, taking 6 from 9."}}
+ ]}

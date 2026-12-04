@@ -102,30 +102,30 @@ L = dict(
         dict(prompt="Mo has 4 apples. Kim has 1 more than Mo. Find how many Kim has.",
              svg=labels_only(who_has([("Mo", many("apple", 4)), ("Kim", "?")], lw=80)), work=add(4, 1), a="4 + 1 = 5. Kim has 5 apples.",
              notes="SAY: “1 more means add 1.” Draw Mo's 4 apples again for Kim, then 1 more. Count: 5. Write 4 + 1 = 5."),
-        dict(prompt="Use the number line. Complete the addition.", svg=nlj(4, 2, rings=(4,), write=False), work=add(4, 2), a="4 + 2 = 6",
+        dict(wide=True, prompt="Use the number line. Complete the addition.", svg=nlj(4, 2, rings=(4,), write=False), work=add(4, 2), a="4 + 2 = 6",
              notes="Circle 4. Jump forward 1: 5. Jump forward 1 more: 6. “Do not count 4. Jump, then say the number.” 4 + 2 = 6."),
-        dict(prompt="Use the number line. Complete the subtraction.", svg=nlj(6, -2, rings=(6,)), work=sub(6, 2), a=f"6 {M} 2 = 4",
+        dict(wide=True, prompt="Use the number line. Complete the subtraction.", svg=nlj(6, -2, rings=(6,)), work=sub(6, 2), a=f"6 {M} 2 = 4",
              notes="Circle 6. Jump back 1: 5. Jump back 1 more: 4. “Subtract means jump back.” 6 − 2 = 4."),
     ],
     wedo=[
         dict(prompt="Ron has 7 candies. Mo has 2 fewer than Ron. Find how many Mo has.",
              svg=labels_only(who_has([("Ron", many("sweet", 7)), ("Mo", "?")], lw=80, per=4)), work=sub(7, 2), a=f"7 {M} 2 = 5. Mo has 5 candies.",
              notes="ASK: “Fewer: does Mo have more or less? So add or subtract?” Partners jump back 2 from 7 on a number line: 5."),
-        dict(prompt="Complete both. What do you notice?", svg=svg.stack(nlj(9, -1, rings=(9,), write=False), nlj(6, 2, rings=(6,), write=False), gap=14),
+        dict(wide=True, prompt="Complete both. What do you notice?", svg=svg.stack(nlj(9, -1, rings=(9,), write=False), nlj(6, 2, rings=(6,), write=False), gap=14),
              work=sub(9, 1) + add(6, 2), a=f"9 {M} 1 = 8 and 6 + 2 = 8. Both land on 8.",
              notes="ASK: “Where does each one land?” Both on 8. “Different jumps, same number.” Point: one jumps back, one jumps forward."),
-        dict(prompt="Kim says 5 − 2 = 4. True or false?", svg=nlj(rings=(5,)), work=TF + sub(5, 2), a=f"False. 5 {M} 2 = 3. Kim counted the 5.",
+        dict(wide=True, prompt="Kim says 5 − 2 = 4. True or false?", svg=nlj(rings=(5,)), work=TF + sub(5, 2), a=f"False. 5 {M} 2 = 3. Kim counted the 5.",
              notes="Kim said “5, 4” and counted the start. Jump first: 1 jump to 4, 2 jumps to 3. 5 − 2 = 3."),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the number line. Complete the addition.", svg=nlj(3, 1, rings=(3,), write=False), work=add(3, 1), a="3 + 1 = 4"),
-        dict(stars=1, prompt="Use the number line. Complete the subtraction.", svg=nlj(7, -1, rings=(7,)), work=sub(7, 1), a=f"7 {M} 1 = 6"),
+        dict(wide=True, stars=1, prompt="Use the number line. Complete the addition.", svg=nlj(3, 1, rings=(3,), write=False), work=add(3, 1), a="3 + 1 = 4"),
+        dict(wide=True, stars=1, prompt="Use the number line. Complete the subtraction.", svg=nlj(7, -1, rings=(7,)), work=sub(7, 1), a=f"7 {M} 1 = 6"),
         dict(stars=1, prompt="Sam has 5 apples. Jo has 2 more. Find how many Jo has.", svg=labels_only(who_has([("Sam", many("apple", 5)), ("Jo", "?")], lw=80, per=3)),
              work=add(5, 2), a="5 + 2 = 7. Jo has 7 apples."),
-        dict(stars=2, prompt="Circle 8. Draw 2 jumps back.", svg=nlj(), work=sub(8, 2), a=f"8 {M} 2 = 6"),
-        dict(stars=2, prompt="Circle 2. Draw 2 jumps forward.", svg=nlj(), work=add(2, 2), a="2 + 2 = 4"),
+        dict(wide=True, stars=2, prompt="Circle 8. Draw 2 jumps back.", svg=nlj(), work=sub(8, 2), a=f"8 {M} 2 = 6"),
+        dict(wide=True, stars=2, prompt="Circle 2. Draw 2 jumps forward.", svg=nlj(), work=add(2, 2), a="2 + 2 = 4"),
         dict(stars=2, prompt="Write the answer.", work=add(1, 2) + sub(5, 1) + add(0, 2) + sub(3, 2), a=f"1 + 2 = 3 · 5 {M} 1 = 4 · 0 + 2 = 2 · 3 {M} 2 = 1"),
-        dict(stars=3, prompt="Tiny: “1 less than my number is 6.” Find Tiny's number.", svg=nlj(rings=(6,)), work=sub("{B}", 1, 6), a=f"7. 7 {M} 1 = 6"),
+        dict(wide=True, stars=3, prompt="Tiny: “1 less than my number is 6.” Find Tiny's number.", svg=nlj(rings=(6,)), work=sub("{B}", 1, 6), a=f"7. 7 {M} 1 = 6"),
         dict(stars=3, multistep=True, prompt="Ned has 8 carrots. Ned eats 1. Then Ned eats 1 more. Find how many are left.",
              svg=nlj(rings=(8,)), work=sub(8, 1) + sub("{B}", 1), a=f"8 {M} 1 = 7 · 7 {M} 1 = 6. Ned has 6 carrots left."),
     ],
@@ -148,7 +148,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Numbers over 10; counting the start number as a jump (5 − 2 = 4).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), count to 50 (last term), compare (last month), number bonds (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 more than 6 is 7.</li><li>Count backwards: 8, 7, 6, 5.</li><li>Fewer means less: the row of 3 has fewer.</li></ul>
-<div class="dnm"><b>Gate:</b> if 1 more and 1 less are not secure, stay here. Run the TA pre-teach: build a number on a ten frame, take 1 away, say “1 less than ___ is ___.”</div>""",
+<div class="dnm"><b>Gate:</b> if 1 more and 1 less are not secure, stay here. Run the instructional assistant pre-teach: build a number on a ten frame, take 1 away, say “1 less than ___ is ___.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = add: jump forward</li><li><b>fewer / less</b> = subtract: jump back</li><li><b>number line</b> = numbers in order on a line</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it more or fewer? So do we add or subtract?”</li><li>“Start at ___. Jump forward or back?”</li><li>“Jump, then say the number you land on.”</li></ul>
 <h4>Routine</h4><p>Read the word, choose add or subtract, circle the start, jump, say the stem, write the sentence.</p>""",
@@ -158,7 +158,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds for “fewer”:</b> “Fewer: is the answer bigger or smaller?”</li><li><b>Counts the start (Kim):</b> “Jump first, then say the number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number line and a ten frame on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: more is add and jump forward; fewer is subtract and jump back. Leave the ★★★ problems until the jumps are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + 1 = 3, 4 − 2 = 2, 3 − 3 = 0, 3 + 2 = 5: quick facts with no pictures (the test format).</li><li>Ben has 2 fewer than 9: 9 − 2 = 7. Shows: fewer means subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + 1 = 3, 4 − 2 = 2, 3 − 3 = 0, 3 + 2 = 5: quick facts with no pictures (the assessment format).</li><li>Ben has 2 fewer than 9: 9 − 2 = 7. Shows: fewer means subtract.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 10 line. “Prove 8 − 1 lands on the same number as 5 + 2.” Both land on 7.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“2 more than ___ is ___.” “2 fewer than ___ is ___.” “I start on ___. I jump ___. I land on ___.”</p><h4>Support</h4><p>A floor number line, a number track, a ten frame and counters.</p>""",
@@ -178,7 +178,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the row with fewer.", tools=[{"k": "counters", "n": 8, "rows": 5}], steps=["Look at both rows.", "Match the counters 1 to 1.", "Circle the row with fewer."],
         point="Fewer means less: not as many.", say="“Which row has fewer?”", ell="Teach “fewer” with 2 hands: one big pile, one small pile.",
         tier2="Line up real counters in 2 rows and match them.", watch="Circling the longer row. Response: “Fewer is the smaller amount.”",
-        stuck="Gate: if 1 more / 1 less is not secure, run the TA pre-teach (ten frame, take 1 away) first."),
+        stuck="Gate: if 1 more / 1 less is not secure, run the instructional assistant pre-teach (ten frame, take 1 away) first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: more, fewer, number line.",
                        point="Add 1 or 2: jump forward. Subtract 1 or 2: jump back. Each jump is 1, so 2 jumps is 2 more or 2 fewer.",
@@ -238,7 +238,7 @@ for p, g in zip(L["youdo"], [
         steps=["Read the first number.", "+ means jump forward. − means jump back.", "Jump in your head (or on fingers).", "Write the answer."],
         point="★★ Quick facts within 5, written across: the jumps are the same idea without the picture.", tell="“Look at the sign first: + or −.”",
         ell="Read each fact aloud: “4 plus 1 is ___.”", tier2="Give a 0 to 5 number track to point on.",
-        watch=f"Adding for 5 {M} 1. Response: “Look at the sign. − means jump back.”", reveals="Fluency within 5 (CCSS test format)."),
+        watch=f"Adding for 5 {M} 1. Response: “Look at the sign. − means jump back.”", reveals="Fluency within 5 (CCSS assessment format)."),
     _gd(intro="In this problem we find Tiny's number.", tools=[NL(6, 1)], steps=["1 less than Tiny's number is 6.", "So Tiny's number is 1 more than 6.", "Jump forward 1: 7."],
         point="★★★ Work backwards: 1 less got to 6, so the start is 1 more than 6.", tell="“Check: 7 − 1 = 6?”", ell="Frame: “Tiny's number is ___.”",
         tier2="Try numbers: start on 7, jump back 1. Do you land on 6?", watch="Writing 5. Response: “Check it: 5 − 1 is 4, not 6.”",
@@ -250,7 +250,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write quick facts with no pictures.", tools=[{"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all"}], steps=["Look at the sign.", "Jump forward for +, back for −.", "Write each answer."],
-        point="Fluency within 5 (the test format).", reveals=f"3, 2, 0, 5. 3 {M} 3 = 0: take all away, none left.", ell="Read the facts aloud once.",
+        point="Fluency within 5 (the assessment format).", reveals=f"3, 2, 0, 5. 3 {M} 3 = 0: take all away, none left.", ell="Read the facts aloud once.",
         tier2="Read aloud; no other help.", watch="Adding for − facts. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem Ben has 2 fewer candies than Jo.", tools=[NL(9, -2)], steps=["Fewer means subtract.", "Circle 9. Jump back 2.", "Write 7."],
         point="Fewer means subtract.", reveals="7. Students who write 11 added for “fewer”.", ell="Read the task aloud once.",

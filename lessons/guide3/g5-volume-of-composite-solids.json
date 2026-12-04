@@ -1,0 +1,158 @@
+{
+ "slug": "g5-volume-of-composite-solids",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the volume of a solid made of 2 rectangular prisms.",
+   "ask": "How do we find the volume of an L-shaped solid?",
+   "look_for": {
+    "right": "Split it into 2 prisms, find each volume, then add.",
+    "mistake": "Multiplies the longest sides as if it is one box."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3/4 of 20?",
+   "look_for": {
+    "right": "1: 54 · 2: 15 · 3: > · 4: 3,525",
+    "mistake": "Writing 5 for box 2: finds only 1/4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which is greater, 0.9 or 0.85?",
+   "look_for": {
+    "right": "1: 54 · 2: 15 · 3: > · 4: 3,525",
+    "mistake": "Writes < for 3: thinks 0.85 is bigger because 85 > 9."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4 × 3 × 2?",
+   "look_for": {
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 9 cm³ for problem 6: adds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 5 × 2 × 6?",
+   "look_for": {
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 13 for problem 7: adds."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split the solid, find each prism, then add.",
+   "ask": "How many prisms make this solid?",
+   "look_for": {
+    "right": "2 prisms, A and B.",
+    "mistake": "Counts the whole solid as one box."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count A, then count B.",
+   "ask": "How many cubes are in A?",
+   "look_for": {
+    "right": "Total: 16 cubes (A: 12, B: 4)",
+    "mistake": "Writes 8: counts only the front cubes, not the back row."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find A and B, then add.",
+   "ask": "What is 3 × 4 × 5?",
+   "look_for": {
+    "right": "Total: 60 + 32 = 92 cm³",
+    "mistake": "Writes 140: uses A's height of 5 cm for B too."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count A, then count B.",
+   "ask": "How many cubes are in B?",
+   "look_for": {
+    "right": "Total: 18 cubes (A: 12, B: 6)",
+    "mistake": "Writes 9: counts only the front cubes, not the back row."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find A and B, then add.",
+   "ask": "What is 5 × 3 × 2?",
+   "look_for": {
+    "right": "Total: 54 cm³ (A: 24, B: 30)",
+    "mistake": "Writes 84: uses A's height of 4 cm for B too."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find A and B, then add.",
+   "ask": "What is 2 × 3 × 2?",
+   "look_for": {
+    "right": "Total: 42 cm³ (A: 30, B: 12)",
+    "mistake": "Writes 360: multiplies all 6 lengths instead of adding 2 volumes."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The stage is 2 blocks, so add them.",
+   "ask": "What is 6 × 3 × 1?",
+   "look_for": {
+    "right": "Total: 27 m³ (A: 18, B: 9)",
+    "mistake": "Writing 18 m³: finds only block A."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "What is the volume of A in 2?",
+   "look_for": {
+    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: 24 + 18 = 42 cm³",
+    "mistake": "Using 5 cm for the top prism in 6: forgets 5 − 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How tall is the top prism in 6?",
+   "look_for": {
+    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: 24 + 18 = 42 cm³",
+    "mistake": "Writing 8 cm³ for 3: finds only one prism."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the volume of B in 1?",
+   "look_for": {
+    "right": "1: Total: 24 + 8 = 32 cm³ · 2: Total: 30 + 18 = 48 cm³",
+    "mistake": "Writing 60 for 2: does 5 × 3 × 4 as one box."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find A and B, then add.",
+   "ask": "What is 5 × 2 × 2?",
+   "look_for": {
+    "right": "Total: 44 cm³ (A: 24, B: 20)",
+    "mistake": "Writing 24 cm³: finds only A."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Omar used one big box.",
+   "ask": "What is 4 × 3 × 5?",
+   "look_for": {
+    "right": "78 cm³ (A: 4 × 3 × 5 = 60, B: 3 × 3 × 2 = 18)",
+    "mistake": "Writes 60 cm³: finds only the tall prism A."
+   }
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "g4-read-and-interpret-tables",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read tables and use the data to solve problems.",
+   "ask": "How do we find a number in a table?",
+   "look_for": {
+    "right": "Find the row, find the column, and read where they meet.",
+    "mistake": "Mixes up rows and columns."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 604 − 275?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 cm · 3: obtuse · 4: 329",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 604 − 275?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 cm · 3: obtuse · 4: 329",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many children chose banana?",
+   "look_for": {
+    "right": "5: 12 · 6: 18 · 7: 72",
+    "mistake": "Writes 8 in box 5: reads the top row."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many children chose banana?",
+   "look_for": {
+    "right": "5: 12 · 6: 18 · 7: 72",
+    "mistake": "Writes 8 in box 5: reads the top row."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many swimmers were there on Friday?",
+   "look_for": {
+    "right": "62: I find the Fri row and read across.",
+    "mistake": "Writes 37 or 41: reads the row above or below Fri."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Put your finger on the Thursday row.",
+   "ask": "How many people swim on Thursday?",
+   "look_for": {
+    "right": "37 people",
+    "mistake": "Reads 18: uses the Tuesday row."
+   }
+  },
+  {
+   "n": 8,
+   "say": "103 is the total for Friday and Saturday.",
+   "ask": "How many people swim on Friday?",
+   "look_for": {
+    "right": "62 people",
+    "mistake": "Adds 103 + 41: thinks 103 is one day."
+   }
+  },
+  {
+   "n": 9,
+   "say": "More means we find the difference.",
+   "ask": "How many more Grade 4 children chose Running?",
+   "look_for": {
+    "right": "8 more children",
+    "mistake": "Adds 11 + 3 = 14."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add both grades for each sport.",
+   "ask": "Which sport is the most popular?",
+   "look_for": {
+    "right": "Swimming (32 + 14 = 46)",
+    "mistake": "Circles Basketball: reads only Grade 4, where 23 is the biggest."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Tick each number as you add it.",
+   "ask": "How many Grade 2 children are there?",
+   "look_for": {
+    "right": "58 children",
+    "mistake": "Writes 55: misses the 3 for Running."
+   }
+  },
+  {
+   "n": 12,
+   "say": "In a race, the smallest time wins.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Rami wins with 8 seconds.",
+    "mistake": "Circles True: thinks the biggest number wins."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Add the 4 days we know, then take that from 145.",
+   "ask": "How many lunches on Thursday?",
+   "look_for": {
+    "right": "51 lunches",
+    "mistake": "Writes 239: adds 145 + 94 instead of subtracting."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How many books on Tuesday?",
+   "look_for": {
+    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "mistake": "Reads the Monday row: writes 21."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many books on Tuesday?",
+   "look_for": {
+    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "mistake": "Reads the Monday row: writes 21."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many more children chose blue than red?",
+   "look_for": {
+    "right": "14 more children",
+    "mistake": "Adds 17 + 3 = 20."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the greatest number in the Books column.",
+   "ask": "Which day has the most books?",
+   "look_for": {
+    "right": "d) Thursday",
+    "mistake": "Circles Wednesday: does not check every number."
+   }
+  },
+  {
+   "n": 18,
+   "say": "More means subtract.",
+   "ask": "How many more books on Thursday than on Sunday?",
+   "look_for": {
+    "right": "16 more books",
+    "mistake": "Adds 30 + 14 = 44."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check the boys and girls in every class.",
+   "ask": "Which classes have more girls than boys?",
+   "look_for": {
+    "right": "4A and 4C",
+    "mistake": "Circles 4B: reads the Boys column as the Girls column."
+   }
+  },
+  {
+   "n": 20,
+   "say": "More than 3 means 4 or more.",
+   "ask": "How many children saw more than 3 birds?",
+   "look_for": {
+    "right": "5 children",
+    "mistake": "Writes 8: counts the 3 row too."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Read the last row carefully.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "It could be more: we do not know the exact number.",
+    "mistake": "Agrees with Tiny: reads the last row as exactly 5."
+   }
+  },
+  {
+   "n": 22,
+   "say": "In a race, the smallest time wins.",
+   "ask": "Who won the 50 m run?",
+   "look_for": {
+    "right": "Rami (8 seconds)",
+    "mistake": "Circles Omar: picks the biggest number."
+   }
+  }
+ ]
+}

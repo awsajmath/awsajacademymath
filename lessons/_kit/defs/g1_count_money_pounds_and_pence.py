@@ -132,7 +132,7 @@ attach(L, {
         N("In this problem we sort and count.", "Riyals 11, dirhams 75.", ["Riyals: 10, 11.", "Dirhams: 50, 75.", "QR 11 and 75 dh."], "Partner says the stem.",
           "Sort into 2 trays.", "Writing 86. Response: “Sort first.”", tools=[CO((10, 1), (50, 25))]),
         N("In this problem the money is written.", "Find the QR words first, then the dh words.", ["Riyals: QR 10, QR 5: QR 15.", "Dirhams: 25, 35, 36.", "QR 15 and 36 dh."],
-          "Read the list; point to each QR.", "Lay real money for the list.", "Writing 51. Response: “Which are riyals?”", reveals="Reads a written list (test format).",
+          "Read the list; point to each QR.", "Lay real money for the list.", "Writing 51. Response: “Which are riyals?”", reveals="Reads a written list (assessment format).",
           tools=[CO((10, 5), (25, 10, 1))]),
         N("In this problem a note is missing.", "The riyals make QR 15; QR 10 and QR 5 make 15.", ["Look at the riyals: QR 15.", "10 + ? = 15.", "QR 5."],
           "Frame: “The missing note is ___.”", "Use a part-whole: 15 is the whole, 10 is a part.", "Writing QR 15. Response: “What goes with 10 to make 15?”",
@@ -276,7 +276,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['40 dh', '41 dh', '42 dh'], answer='41 dh', correct_when='Points to or taps 41 dh: 41 dh', tool={'k': 'coins', 'bills': [], 'coins': [25, 10, 5, 1]}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 15', 'QR 16', 'QR 17'], answer='QR 16', correct_when='Points to or taps QR 16: QR 16', tool={'k': 'coins', 'bills': [10, 5, 1], 'coins': []}),
-        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 4', 'QR 5', 'QR 6'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'bills': [5], 'coins': [5]}),
+        dict(mode='tap', card='word', prompt='Point to the riyals.', choices=['QR 5', '5 dh'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'bills': [5], 'coins': [5]}),
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'QR ___ and ... dh.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'QR 6 and ___ dh.', 'choices': [20, 21, 22], 'answer': 21, 'card': 'number'}], correct_when='Says 6 and 21 (or holds up the cards): QR 6 and 21 dh', tool={'k': 'coins', 'bills': [5, 1], 'coins': [10, 10, 1]}),

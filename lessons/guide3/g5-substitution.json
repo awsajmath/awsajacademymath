@@ -1,0 +1,167 @@
+{
+ "slug": "g5-substitution",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we put a number in place of a letter and find the value.",
+   "ask": "If a = 5, what is 3a + 1?",
+   "look_for": {
+    "right": "3 × 5 + 1 = 16",
+    "mistake": "Reads 3a as 35 and writes 36."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "For every 1 red bead there are 4 blue: how many blue for 3 red?",
+   "look_for": {
+    "right": "1: 48 · 2: 12 · 3: 35 cm² · 4: 0.35",
+    "mistake": "Writing 7 for box 2: adds 3 + 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How do you write 35 hundredths?",
+   "look_for": {
+    "right": "1: 48 · 2: 12 · 3: 35 cm² · 4: 0.35",
+    "mistake": "Item 4: writes 3.5: puts the 3 in the ones place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What does 4x mean?",
+   "look_for": {
+    "right": "5: 15 · 6: b) 4 × x · 7: 16",
+    "mistake": "Item 6: circles 44: puts the 4 and the x side by side."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 3 × 5 + 1?",
+   "look_for": {
+    "right": "5: 15 · 6: b) 4 × x · 7: 16",
+    "mistake": "Writing 18 for problem 7: does 5 + 1 first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Cover the letter and write its value, then calculate.",
+   "ask": "What does 3a mean?",
+   "look_for": {
+    "right": "3 × a",
+    "mistake": "Thinks 3a means 3 + a."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Put 5 in place of a.",
+   "ask": "What is 2a + 1 when a = 5?",
+   "look_for": {
+    "right": "11",
+    "mistake": "Writing 26: reads 2a as 25."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Put 10 in place of x.",
+   "ask": "What is 2 × 10 + 1?",
+   "look_for": {
+    "right": "14; 21",
+    "mistake": "Writing 13 for 2x + 1: does 2 + 10 + 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 3t and 4g, then add.",
+   "ask": "What is 4 × 6?",
+   "look_for": {
+    "right": "15; 24; 39",
+    "mistake": "Writing 18: does 3 + 5 + 4 + 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Put 4 in place of a.",
+   "ask": "What is 3 × 4?",
+   "look_for": {
+    "right": "12; 13",
+    "mistake": "Writing 35: reads 3a as 34."
+   }
+  },
+  {
+   "n": 11,
+   "say": "5a means 5 × a.",
+   "ask": "What is 5 × 10?",
+   "look_for": {
+    "right": "5 · 25 · 50",
+    "mistake": "Writing 51 for a = 1: reads 5a as 51."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's check what 2a means.",
+   "ask": "What is 2 × 5?",
+   "look_for": {
+    "right": "10 · False: 2 times 5 is 10, not 25",
+    "mistake": "Saying True: puts 2 and 5 side by side."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find 2m first.",
+   "ask": "What is 2 × 6?",
+   "look_for": {
+    "right": "a) 8 (20 − 12)",
+    "mistake": "Choosing c) 12: stops at 2m."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 4 × 6?",
+   "look_for": {
+    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 17 · 35 · 5: 2y, y + 8 and 24 − y (y × y = 64) · 6: 5 · 9 · 41",
+    "mistake": "Writing 46 for 2: reads 4a as 46."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is y × y when y = 8?",
+   "look_for": {
+    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 17 · 35 · 5: 2y, y + 8 and 24 − y (y × y = 64) · 6: 5 · 9 · 41",
+    "mistake": "Circling y × y for 5: thinks it is 8 + 8."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 2 × 12?",
+   "look_for": {
+    "right": "1: 12; 13 · 2: 24; 19",
+    "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find 2p, then add q.",
+   "ask": "What is 2 × 7?",
+   "look_for": {
+    "right": "17 (14 + 3)",
+    "mistake": "Writing 75: reads 2p as 72."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check Tiny's value for a against the problem.",
+   "ask": "What is 3 × 4 + 1?",
+   "look_for": {
+    "right": "13 · False: the value of a is given as 4",
+    "mistake": "Saying True: thinks a letter is always 1."
+   }
+  }
+ ]
+}

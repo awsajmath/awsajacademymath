@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="Teaching one fixed method. The column method for simple calculations like 7 − 0.5.",
     strands=["multiply facts (fluency)", "subtract (last week)", "rounding (last month)", "add (last term)"],
     checks=["2.3 = 2 + 0.3.", "6 + 3.4 = 9.4.", "10 − 0.5 = 9.5."],
-    gate="if counting on and back on a number line is not secure, do 6 + 3.4 on a blank line first: jump 3, then 0.4 (TA pre-teach).",
+    gate="if counting on and back on a number line is not secure, do 6 + 3.4 on a blank line first: jump 3, then 0.4 (instructional assistant pre-teach).",
     vocab=[("mental", "done in your head"), ("number line", "numbers at points on a line"), ("column method", "line up the places; start with the smallest")],
     words=["“What do you notice about the numbers?”", "“Which method fits these numbers?”", "“Is it close to a whole?”",
            "“Jump the ones first, then the tenths.”"],

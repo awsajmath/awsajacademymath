@@ -80,7 +80,7 @@ L = dict(
         dict(stars=1, prompt="Complete the number line.", svg=ones(0, 10, (2, 5, 9)), a="2, 5, 9"),
         dict(stars=1, prompt="Complete the number line.", svg=ones(50, 60, (52, 55, 59)), a="52, 55, 59"),
         dict(stars=1, prompt="Complete the number line.", svg=ones(90, 100, (92, 93, 95, 99)), a="92, 93, 95, 99"),
-        dict(stars=2, prompt="Complete the number line.", svg=nl(63, 73, 10, labels=[63, 64, 65, 73], boxes=(67, 70, 72), W=600, fs=26), a="67, 70, 72"),
+        dict(stars=2, prompt="Complete the number line.", svg=nl(63, 73, 10, labels=[63, 64, 65, 66, 68, 69, 71, 73], boxes=(67, 70, 72), W=600, fs=26), a="67, 70, 72"),
         dict(stars=2, prompt="Complete the number line in 10s.", svg=tens(miss=(30, 50, 70, 90)), a="30, 50, 70, 90"),
         dict(stars=2, prompt="Write the number at each arrow.", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(72, None), (77, None)], W=600, fs=24), a="72, 77"),
         dict(stars=3, prompt="Match each number to an arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(28, "C"), (65, "A"), (92, "B")], W=600, fs=22),

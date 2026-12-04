@@ -5,7 +5,7 @@ number line in jumps of 10, plates for sharing, plain dirham coins (Qatari money
 Separate from G3_Divide_by_10 (a different lesson for Grade 3; slug g1-divide-by-10)."""
 import svg
 from lessons import BOX, SBOX, coins_svg, _gd
-from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, array, DRAW, RED, GRN, YEL, BLUE
+from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, share_start, array, DRAW, RED, GRN, YEL, BLUE
 from defs.g1_recognise_equal_groups import grp, rod_row, tens_rows, nline10, TF, EG
 
 _F = 'font-family="Andika, sans-serif"'
@@ -44,10 +44,10 @@ L = dict(
         stem="There are ___ altogether. There are 10 in each group. There are ___ groups. ___ ÷ 10 = ___.",
     ),
     ido=[
-        dict(prompt="40 sweets. 10 go in each jar. How many jars?", svg=tens_rows(4, r=10, gap=26),
+        dict(prompt="40 candies. 10 go in each jar. How many jars?", svg=tens_rows(4, r=10, gap=26),
              work=eq("{B} groups of 10") + eq("40 ÷ 10 = {B}"), a="4 groups of 10 · 40 ÷ 10 = 4 jars",
              notes="DO: Ring each row of 10: 'One jar, two, three, four.' SAY: '40 in groups of 10 makes 4 groups. 40 ÷ 10 = 4. ÷ means divide.'"),
-        dict(prompt="30 cookies. Share them between 10 plates.", svg=plates(10, 3, r=9, per_row=5),
+        dict(prompt="30 cookies. Share them between 10 plates.", svg=share_start(30, 10, r=9, per_row=5),
              work=eq("{B} on each plate") + eq("30 ÷ 10 = {B}"), a="3 on each plate · 30 ÷ 10 = 3",
              notes="THINK ALOUD: 'Give 1 to each plate: that is 10. Again: 20. Again: 30. Each plate has 3.' SAY: '30 shared between 10 is 3 each. 30 ÷ 10 = 3.'"),
     ],
@@ -109,7 +109,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> (÷) = split into equal groups</li><li><b>equal groups</b> = the same number in each</li><li><b>ten</b> = a group of 10</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 10?”</li><li>“There are ___ tens in ___.”</li><li>“I know ___ × 10 = ___, so ___ ÷ 10 = ___.”</li></ul>
 <h4>Routine</h4><p>Make groups of 10, count the groups, write the division, check with × 10.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Grouping: 40 sweets in jars of 10 is 4 jars.</li><li>Sharing: 30 cookies between 10 plates is 3 each.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Grouping: 40 candies in jars of 10 is 4 jars.</li><li>Sharing: 30 cookies between 10 plates is 3 each.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writes 40 or 10:</b> “How many GROUPS? Count the rings.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A counts in 10s; B counts the groups (rods, jumps, rows). Swap.</p>
 <h4>Watch for</h4><ul><li><b>Counts the jumps' numbers, not the jumps:</b> touch each jump: 1, 2, 3.</li><li><b>Mixes up × and ÷:</b> “× finds the total; ÷ finds the groups.”</li></ul>""",
@@ -143,7 +143,7 @@ guides(L, "prereq", [
         ell="Frame: “60 = ___ tens.”", tier2="Count 6 tens rods.", watch="Writing 60. Response: “How many rods?”"),
 ])
 guides(L, "ido", [
-    _gd(intro="In this problem we put 40 sweets in jars of 10.", steps=["10 in each jar: ring each row of 10.", "Count the rings: 4.", "4 groups of 10.", "40 ÷ 10 = 4 jars."],
+    _gd(intro="In this problem we put 40 candies in jars of 10.", steps=["10 in each jar: ring each row of 10.", "Count the rings: 4.", "4 groups of 10.", "40 ÷ 10 = 4 jars."],
         tools=[GRP(40), EG(4, 10)], point="Grouping: 40 ÷ 10 asks how many groups of 10 make 40.", say="“40 in groups of 10 makes 4 groups.”",
         student="“There are 40 altogether. There are 10 in each group. There are 4 groups.”", ell="Show ÷ and say “divide” together.",
         tier2="Real counters: make groups of 10, then count the groups.", watch="Writing 10 (the group size). Response: “How many GROUPS? Count the rings.”"),
@@ -184,18 +184,18 @@ guides(L, "youdo", [
         tools=[{"k": "bundles", "tens": 2, "ones": 0}, {"k": "bundles", "tens": 6, "ones": 0}], point="★★ Work back with × 10.",
         tell="“Think: 2 tens is what number?”", ell="Frame: “2 tens is ___.”", tier2="Build 2 rods, then 6 rods.", watch="Writing 2 or 12. Response: “2 groups of 10 is?”"),
     _gd(intro="In this problem we choose the answer to 100 ÷ 10.", steps=["1. How many tens in 100?", "2. Count in 10s: 10 tens.", "3. Circle 10."],
-        tools=[NL(100)], point="★★ Test format: choose 1 of 4. 100 is 10 tens.", tell="“Count the jumps of 10 to 100.”",
+        tools=[NL(100)], point="★★ Assessment format: choose 1 of 4. 100 is 10 tens.", tell="“Count the jumps of 10 to 100.”",
         ell="Read each choice aloud.", tier2="Use a 0 to 100 number line.", watch="Circling 1 or 90. Response: “Count the tens in 100.”"),
     _gd(intro="In this problem Sam has 80 dh with one 20 dh coin.", steps=["1. Take away the 20 dh coin: 80 − 20 = 60.", "2. 60 in 10 dh coins: 60 ÷ 10 = 6.", "3. Write 6 coins on the grid."],
         tools=[{"k": "coins", "coins": [20, 10, 10, 10, 10, 10, 10]}, GRP(60)], point="★★ Two steps: subtract the 20 first, then divide by 10.",
         tell="“Two steps. First take away the 20. Then find the 10s.”", ell="Pre-teach “the rest”. Frame: “Sam has ___ coins of 10 dh.”",
         tier2="Real coins: one 20 and tens to make 80.", watch="Writing 8 (80 ÷ 10). Response: “Did you take away the 20 dh coin first?”"),
     _gd(intro="In this problem we circle all that equal 3.", steps=["1. 30 ÷ 10 = 3. 2. 40 ÷ 10 = 4.", "3. 1 + 2 = 3. 4. 10 ÷ 10 = 1.", "5. Circle 2 answers."],
-        tools=[{"k": "bundles", "tens": 3, "ones": 0}], point="★★★ Test format: “circle all”. Work out every one.",
+        tools=[{"k": "bundles", "tens": 3, "ones": 0}], point="★★★ Assessment format: “circle all”. Work out every one.",
         tell="“There may be more than one answer. Check all 4.”", ell="Pre-teach “circle all”.", tier2="Work out one at a time; cover the others.",
         watch="Circling only 30 ÷ 10. Response: “Check 1 + 2 too.”", reveals="Checks each expression. Skip if overloaded."),
     _gd(intro="In this problem we check if 100 ÷ 10 = 20 ÷ 2.", steps=["1. 100 ÷ 10 = 10.", "2. 20 ÷ 2 = 10.", "3. Both 10: True."],
-        tools=[GRP(100), {"k": "equalgroups", "groups": 2, "each": 10, "total": 20}], point="★★★ Test format: true or false with an explanation. = means the same value on both sides.",
+        tools=[GRP(100), {"k": "equalgroups", "groups": 2, "each": 10, "total": 20}], point="★★★ Assessment format: true or false with an explanation. = means the same value on both sides.",
         tell="“Work out each side. Same? Then true.”", ell="Frame: “It is true because both are ___.”", tier2="Use rods for 100 and 20.",
         watch="Saying False because the numbers look different. Response: “Work out each side.”", reveals="Reads = as “the same value”. Skip if overloaded."),
 ])
@@ -229,7 +229,7 @@ add_support(L, {
         S(["Make 60 with rods.", "Count the rods: 6."], ["Draw 6 rods.", "Count in 10s: 60."], "“60 is 6 tens.”", [BUN(60), _J10(60)]),
     ],
     "ido": [
-        S(["Count 40 cubes (sweets).", "Put 10 in each cup (jar).", "Count the cups: 4."], ["Draw jars of 10.", "Count in 10s to 40. Count the jars: 4."],
+        S(["Count 40 cubes (candies).", "Put 10 in each cup (jar).", "Count the cups: 4."], ["Draw jars of 10.", "Count in 10s to 40. Count the jars: 4."],
           "“How many groups of 10 in 40? 4.”", [EQG(4, 10, "sweets", 40), _GRP(40)]),
         S(["Put out 10 paper plates.", "Deal 30 counters one at a time onto the plates.", "Count 1 plate: 3."], ["Draw 10 plates.", "Draw 1 dot on each, again and again, until 30."],
           "“Share equally. Each plate gets 3.”", [EQG(10, 3, "cookies", 30), _SHR(30)]),

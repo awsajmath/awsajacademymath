@@ -1,0 +1,185 @@
+{
+ "slug": "g2-roman-numerals-to-12",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write Roman numerals from I to XII.",
+   "ask": "What is X?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Says 5: mixes up X and V."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 56 + 37?",
+   "look_for": {
+    "right": "1: 12 · 2: 85 dirhams · 3: 16 cm · 4: 93",
+    "mistake": "Writes 813 for box 4: writes 13 ones without making a new ten."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is the perimeter of the 5 cm by 3 cm rectangle?",
+   "look_for": {
+    "right": "1: 12 · 2: 85 dirhams · 3: 16 cm · 4: 93",
+    "mistake": "Writes 8 cm for box 3: adds only 2 sides, 5 + 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "A: 4 o’clock · B: half past 2 · C: 9",
+    "mistake": "Says 12 o'clock for A: reads the minute hand as the hour."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 1 less than 10?",
+   "look_for": {
+    "right": "A: 4 o’clock · B: half past 2 · C: 9",
+    "mistake": "Writes 11 for C: counts on 1, not back."
+   }
+  },
+  {
+   "n": 6,
+   "say": "A small letter after adds; a small letter before takes away.",
+   "ask": "What is IV?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Mixing up IV and VI."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I, II, III, then IV is 1 before 5.",
+   "ask": "What numbers do I to VI show?",
+   "look_for": {
+    "right": "1, 2, 3, 4, 5, 6",
+    "mistake": "Writing 6 for IV."
+   }
+  },
+  {
+   "n": 8,
+   "say": "IV is 5 − 1, and VI is 5 + 1.",
+   "ask": "What is VI?",
+   "look_for": {
+    "right": "4 · 6",
+    "mistake": "Mixing up IV and VI."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The hour hand points to III.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "3 o’clock",
+    "mistake": "Says 12 o'clock: reads the minute hand on XII as the hour."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look where the I is: before or after the X.",
+   "ask": "What numbers do VII to XII show?",
+   "look_for": {
+    "right": "7, 8, 9, 10, 11, 12",
+    "mistake": "Writes 11 for IX: adds the I instead of taking it away."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use I, V and X to write each number.",
+   "ask": "How do we write 2, 3 and 10 in Roman numerals?",
+   "look_for": {
+    "right": "II, III, X",
+    "mistake": "Writes IIIIIIIIII for 10: does not use X."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Think about whether 9 is 1 more or 1 less than 10.",
+   "ask": "Which Roman numeral is 9?",
+   "look_for": {
+    "right": "IX",
+    "mistake": "Circles XI: thinks the I can go before or after the X."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look at the minute hand first, then the hour hand.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "half past 7",
+    "mistake": "Circles 7 o'clock: looks only at the hour hand."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What numbers are in problem 1?",
+   "look_for": {
+    "right": "1: 2, 5, 10 · 2: 8 · 3: 9 o’clock · 4: IV, VI, XI · 5: False · 4 = IV",
+    "mistake": "Writes 11 for II: reads the 2 Is as 1 and 1 side by side."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is IIII the right way to write 4?",
+   "look_for": {
+    "right": "1: 2, 5, 10 · 2: 8 · 3: 9 o’clock · 4: IV, VI, XI · 5: False · 4 = IV",
+    "mistake": "Circles True for 5: thinks 4 is 4 Is, like 3 is III."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is IX?",
+   "look_for": {
+    "right": "9 · 11",
+    "mistake": "Writes 11 for IX: adds the I instead of taking it away."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count along the number line, then write each numeral.",
+   "ask": "What are the missing Roman numerals?",
+   "look_for": {
+    "right": "IV and VI",
+    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the minute hand first, then the hour hand.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "half past 11",
+    "mistake": "Circles half past 12: reads the hour the hand is going to."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Draw the minute hand first, then the hour hand.",
+   "ask": "Where does the hour hand go?",
+   "look_for": {
+    "right": "Minute hand to VI. Hour hand halfway between IV and V.",
+    "mistake": "Putting the hour hand exactly on IV."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Think about which numbers are 1 before and 1 after V.",
+   "ask": "What is 4 in Roman numerals?",
+   "look_for": {
+    "right": "IV · VI",
+    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
+   }
+  }
+ ]
+}

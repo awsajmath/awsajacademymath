@@ -1,0 +1,203 @@
+{
+ "slug": "g5-fraction-line-plots",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and make line plots with fractions.",
+   "ask": "What does each X on a line plot show?",
+   "look_for": {
+    "right": "One piece of data.",
+    "mistake": "Thinking each X shows the number on the line."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2/3 of 12?",
+   "look_for": {
+    "right": "1: 56 · 2: 16 cubes · 3: 8 · 4: 7,000",
+    "mistake": "Writes 4 for 3: finds 1/3 of 12 but does not multiply by 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 6,750 to the nearest thousand?",
+   "look_for": {
+    "right": "1: 56 · 2: 16 cubes · 3: 8 · 4: 7,000",
+    "mistake": "Writes 6,000 for 4: rounds down, but 750 is more than 500."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/4 + 1/4 + 1/4?",
+   "look_for": {
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
+    "mistake": "Writes 3/12 for 6: adds the tops and adds the bottoms."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many eighths make 1/2?",
+   "look_for": {
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
+    "mistake": "Writes 2 for 7: thinks the 2 in 1/2 means 2 eighths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count the X's above a fraction to find how many.",
+   "ask": "How many cups hold 1/2 liter?",
+   "look_for": {
+    "right": "3 cups",
+    "mistake": "Reading the fraction as the number of cups."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the X's above 2.",
+   "ask": "How many crayons are 2 inches?",
+   "look_for": {
+    "right": "3 crayons",
+    "mistake": "Writes 9: counts all the X's, not just the ones above 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Draw one X for each leaf.",
+   "ask": "How many X's go above 3/4?",
+   "look_for": {
+    "right": "1/4 : 1 X · 1/2 : 2 X · 3/4 : 3 X · 1: 1 X",
+    "mistake": "Drawing one X for each different length only."
+   }
+  },
+  {
+   "n": 9,
+   "say": "3 cups each hold 1/2 liter.",
+   "ask": "What is 3 × 1/2?",
+   "look_for": {
+    "right": "3 × 1/2 = 1 1/2 liters",
+    "mistake": "Writes 3/6: multiplies the top and the bottom by 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the X's above 5/8.",
+   "ask": "How many ribbons are 5/8 inch?",
+   "look_for": {
+    "right": "3 ribbons",
+    "mistake": "Writes 9: counts all the X's, not just the ones above 5/8."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Draw one X for each plant.",
+   "ask": "How many X's go above 1 1/2?",
+   "look_for": {
+    "right": "1/2 : 1 X · 1: 2 X · 1 1/2 : 3 X · 2: 1 X",
+    "mistake": "Draws the 1 1/2 X's above 1/2: reads only the fraction part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the heaviest and the lightest bag.",
+   "ask": "What is 1 1/2 − 1/2?",
+   "look_for": {
+    "right": "1 1/2 − 1/2 = 1 kg",
+    "mistake": "Writes 1/2: uses the columns with the most X's, 3/4 and 1 1/4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count the X's above 1/4, then multiply.",
+   "ask": "What is 4 × 1/4?",
+   "look_for": {
+    "right": "4 × 1/4 = 1 liter",
+    "mistake": "Writes 4/16: multiplies the top and the bottom by 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many strips are 1 inch?",
+   "look_for": {
+    "right": "1: 3 strips · 2: 1 3/4 − 3/4 = 1 inch · 3: 1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
+    "mistake": "Counts all the X's in 1, not just the ones above 1 inch."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the total water in all 6 cups?",
+   "look_for": {
+    "right": "1: 3 strips · 2: 1 3/4 − 3/4 = 1 inch · 3: 1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
+    "mistake": "Counting the cups: 6 liters."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many strings are 3/4 inch?",
+   "look_for": {
+    "right": "3 strings",
+    "mistake": "Writes 7: counts all the X's, not just the ones above 3/4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each X is one day.",
+   "ask": "How many days are there?",
+   "look_for": {
+    "right": "7 days",
+    "mistake": "Adding the fractions instead of counting."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Draw one X for each pencil.",
+   "ask": "How many X's go above 1 1/2?",
+   "look_for": {
+    "right": "1/2 : 2 X · 1: 1 X · 1 1/2 : 3 X",
+    "mistake": "Putting 1 1/2 at 1/2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the X's above 1/2, then multiply.",
+   "ask": "What is 4 × 1/2?",
+   "look_for": {
+    "right": "4 × 1/2 = 2 kg",
+    "mistake": "Writes 4/8 kg: multiplies the top and the bottom by 4."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count both columns and subtract.",
+   "ask": "How many more are 3/8 inch?",
+   "look_for": {
+    "right": "4 − 2 = 2 more",
+    "mistake": "Writes 6: adds 4 + 2 instead of subtracting."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the total, then share it by 8.",
+   "ask": "How much water goes in each beaker?",
+   "look_for": {
+    "right": "Total: 1/2 + 2 + 1 1/2 = 4 liters. 4 ÷ 8 = 1/2 liter in each beaker.",
+    "mistake": "Writing 4 liters for each beaker."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the longest and the shortest lace.",
+   "ask": "What is 1 3/4 − 1/4?",
+   "look_for": {
+    "right": "1 3/4 − 1/4 = 1 1/2 feet",
+    "mistake": "Writes 1 3/4 feet: gives the longest lace, not the difference."
+   }
+  }
+ ]
+}

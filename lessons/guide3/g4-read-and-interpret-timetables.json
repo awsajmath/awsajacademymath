@@ -1,0 +1,194 @@
+{
+ "slug": "g4-read-and-interpret-timetables",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a timetable and find how long a trip takes.",
+   "ask": "How do we follow one bus on a timetable?",
+   "look_for": {
+    "right": "Read down its column.",
+    "mistake": "Reads across a row: that is one stop, not one bus."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 36 cm · 3: acute · 4: 3:40 p.m.",
+    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 36 cm · 3: acute · 4: 3:40 p.m.",
+    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How long is it from 8:15 to 8:50?",
+   "look_for": {
+    "right": "5: 60 · 6: 35 · 7: Break",
+    "mistake": "Writes 100 in box 5: thinks an hour is 100 minutes."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How long is it from 8:15 to 8:50?",
+   "look_for": {
+    "right": "5: 60 · 6: 35 · 7: Break",
+    "mistake": "Writes 100 in box 5: thinks an hour is 100 minutes."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "When does the 13:30 bus arrive at the Library?",
+   "look_for": {
+    "right": "14:35: I read down the 13:30 column.",
+    "mistake": "Reads across the Library row."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Stay in the 12:30 column.",
+   "ask": "When does the bus arrive at the Pool?",
+   "look_for": {
+    "right": "13:03",
+    "mistake": "Reads 14:03 or 15:03: moves to another column."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The next bus comes after 13:55.",
+   "ask": "Which bus does Huda take, and when does it arrive?",
+   "look_for": {
+    "right": "14:20; 14:35",
+    "mistake": "Picks 13:20: that bus has already gone."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count on to the hour, then to 15:35.",
+   "ask": "How long does the trip take?",
+   "look_for": {
+    "right": "58 minutes",
+    "mistake": "Subtracts like numbers: writes 98."
+   }
+  },
+  {
+   "n": 10,
+   "say": "A dash means the train does not stop.",
+   "ask": "Which train does not stop at Souq Road?",
+   "look_for": {
+    "right": "b) 08:30",
+    "mistake": "Circles a) 08:10: does not look for the dash."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Stay in the column of the 10:01 train.",
+   "ask": "When does it arrive at the Museum?",
+   "look_for": {
+    "right": "10:36",
+    "mistake": "Reads 09:16: moves to another column."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count on 1 hour, then the minutes.",
+   "ask": "How long does the trip to the Museum take?",
+   "look_for": {
+    "right": "1 hour 6 minutes",
+    "mistake": "Writes 106 minutes: subtracts like numbers."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find how long each trip takes.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
+    "mistake": "Compares only the end times."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "When does the 13:30 bus arrive at the Health center?",
+   "look_for": {
+    "right": "14:20",
+    "mistake": "Writes 13:20: reads the 12:30 column, not the 13:30 column."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count on from 10:22 to 10:53.",
+   "ask": "How long is the trip from the Park?",
+   "look_for": {
+    "right": "31 minutes",
+    "mistake": "Writes 32: counts both 10:22 and 10:53 as minutes."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A dash means the train does not stop there.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "False; True",
+    "mistake": "Circles True for both: misses the dash."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look for the dashes in the 08:30 column.",
+   "ask": "Why is the 08:30 train faster?",
+   "look_for": {
+    "right": "It skips 2 stations: 1 hour 19 minutes, not 1 hour 23 minutes.",
+    "mistake": "Says it is faster because it leaves later."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count on 2 hours to 14:15, then the minutes.",
+   "ask": "How long does the trip take?",
+   "look_for": {
+    "right": "2 hours 16 minutes",
+    "mistake": "Subtracts like numbers and writes 216 minutes."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find how long each trip takes.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
+    "mistake": "Compares only the end times."
+   }
+  }
+ ]
+}

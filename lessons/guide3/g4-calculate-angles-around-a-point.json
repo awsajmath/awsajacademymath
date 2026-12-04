@@ -1,0 +1,158 @@
+{
+ "slug": "g4-calculate-angles-around-a-point",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find a missing angle around a point.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find a missing angle around a point.",
+    "mistake": "Uses 180° instead of 360° around a point."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the perimeter of a 9 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 26 · 3: 7 · 4: 354",
+    "mistake": "Writes 13: adds 9 + 4 and does not double it."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the perimeter of a 9 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 26 · 3: 7 · 4: 354",
+    "mistake": "Writes 13: adds 9 + 4 and does not double it."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which angle goes with 70° on a straight line?",
+   "look_for": {
+    "right": "5: 360 · 6: 110 · 7: 230",
+    "mistake": "Writes 290: uses 360°, not 180°."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which angle goes with 70° on a straight line?",
+   "look_for": {
+    "right": "5: 360 · 6: 110 · 7: 230",
+    "mistake": "Writes 290: uses 360°, not 180°."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do angles around a point add up to?",
+   "look_for": {
+    "right": "360°",
+    "mistake": "Says 180°: mixes it up with a straight line."
+   }
+  },
+  {
+   "n": 7,
+   "say": "All the angles around a point make 360°.",
+   "ask": "What is angle x?",
+   "look_for": {
+    "right": "230",
+    "mistake": "Writes 50: takes 130 from 180°, not from 360°."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add the 2 angles first, then subtract from 360°.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "66 (137 + 157 = 294; 360 − 294 = 66)",
+    "mistake": "Writes 223: takes only 137 from 360°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "3 equal angles share 360°.",
+   "ask": "What is angle x?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writes 60: divides 180 by 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Subtract the known angle from 360°.",
+   "ask": "What is angle y?",
+   "look_for": {
+    "right": "285",
+    "mistake": "Writes 105: takes 75 from 180°, not from 360°."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add the 3 angles first, then subtract from 360°.",
+   "ask": "What is angle x?",
+   "look_for": {
+    "right": "70 (100 + 80 + 110 = 290; 360 − 290 = 70)",
+    "mistake": "Writes 180: adds only 100 + 80, then takes it from 360°."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The 2 parts make the whole 155° angle.",
+   "ask": "What is the missing angle?",
+   "look_for": {
+    "right": "80 (155 − 75 = 80)",
+    "mistake": "Writes 285: takes 75 from 360°, not from 155°."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Read what Tiny says, then check it with our rule.",
+   "ask": "What is angle x?",
+   "look_for": {
+    "right": "False. Tiny used 180°. 360 − 130 = 230, so x is 230°.",
+    "mistake": "Agrees with Tiny: uses 180°."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 70 − 30 = 40 · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 190 + 65 + 48 = 303; 360 − 303 = 57",
+    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 70 − 30 = 40 · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 190 + 65 + 48 = 303; 360 − 303 = 57",
+    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is angle x in problem 1?",
+   "look_for": {
+    "right": "1: 180 · 2: 150",
+    "mistake": "2: Writes 245: takes only 115 from 360°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The same letter means the same size, so halve what is left.",
+   "ask": "What is angle c?",
+   "look_for": {
+    "right": "140 is left, so each c = 70.",
+    "mistake": "Writes 140: forgets there are 2 angles marked c."
+   }
+  }
+ ]
+}

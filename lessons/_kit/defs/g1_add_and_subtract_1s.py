@@ -112,7 +112,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: ones, tens and count
 attach(L, {
     "prereq": [
         N("In this problem we read base 10.", "3 tens is 30, 4 ones is 4: 34.", ["Count the rods in 10s.", "Count on the ones."], "Frame: “3 tens and 4 ones is 34.”",
-          "Real base 10.", "Writing 7. Response: “A rod is 10.”", stuck="Gate: if tens and ones are not secure, run the TA pre-teach first.", tools=[B10_T(34)]),
+          "Real base 10.", "Writing 7. Response: “A rod is 10.”", stuck="Gate: if tens and ones are not secure, run the instructional assistant pre-teach first.", tools=[B10_T(34)]),
         N("In this problem we find 1 more.", "The next number after 25 is 26.", ["Find 25.", "Step on 1."], "Frame: “1 more than 25 is 26.”",
           "Add 1 ones cube to 25.", "Writing 35. Response: “1 more, not 10 more.”", tools=[NT_T(20, 30)]),
         N("In this problem we find 1 less.", "The number before 38 is 37.", ["Find 38.", "Step back 1."], "Frame: “1 less than 38 is 37.”",
@@ -381,7 +381,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '83 + 5 = ___.', 'choices': [87, 88, 89], 'answer': 88, 'card': 'number'}, {'prompt': '53 + 5 = ___.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}], correct_when='Says 88 and 58 (or holds up the cards): 88; 58', tool={'k': 'base10', 'a': 83, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'marks': [19]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48', tool={'k': 'base10', 'a': 43, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 23 + 1 = 24. Only the ones change.', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': 'ends', 'jumps': [[23, 24, '+1']]}),
+        dict(mode='hold_up', card='word', prompt='Tiny says 23 + 1 = 33: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 23 + 1 = 24. Only the ones change.', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': 'ends', 'jumps': [[23, 24, '+1']]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'marks': [42]}),
@@ -390,7 +390,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[64, 65, 66], answer=65, correct_when='Shows 65 (the number cards): 65', tool={'k': 'base10', 'a': 69, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show the next number with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'marks': [5]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[94, 67, 61, 34], answer=67, correct_when='Points to or taps 67: b) 67', tool={'k': 'numberline', 'from': 60, 'to': 70, 'step': 1, 'marks': [64]}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True; False (71); True', tool={'k': 'base10', 'a': 47, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='word', prompt='Show true or false for each one, one at a time.', steps=[{'prompt': '2 + 47 = 49: true or false?', 'choices': ['true', 'false'], 'answer': 'true', 'card': 'word'}, {'prompt': '74 − 3 = 44: true or false?', 'choices': ['true', 'false'], 'answer': 'false', 'card': 'word'}, {'prompt': '4 + 5 = 9, so 54 + 5 = 59: true or false?', 'choices': ['true', 'false'], 'answer': 'true', 'card': 'word'}], choices=['true', 'false'], answer='true', correct_when='Shows true: True; False (71); True', tool={'k': 'base10', 'a': 47, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Start at ___., Count on ___.', correct_when='Says Start at 47. Count on 2: 48, 49. 2 + 47 = 49. (or holds up the cards): Start at 47. Count on 2: 48, 49. ...', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'jumps': [[47, 48, '+1'], [48, 49, '+1']]}),
     ],
     "exit": [

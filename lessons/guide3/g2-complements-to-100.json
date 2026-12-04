@@ -1,0 +1,203 @@
+{
+ "slug": "g2-complements-to-100",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the number that adds to a 2-digit number to make 100.",
+   "ask": "What is the complement of 60 to make 100?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Says 4: gives the tens digit, not the number 40."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 + 6?",
+   "look_for": {
+    "right": "1: 15 · 2: 3 quarters · 3: 342 · 4: 36",
+    "mistake": "Writes 14: counts on from 9 and counts the 9 too."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 63 − 27?",
+   "look_for": {
+    "right": "1: 15 · 2: 3 quarters · 3: 342 · 4: 36",
+    "mistake": "Writing 44: taking 3 from 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 40 + ___ = 100?",
+   "look_for": {
+    "right": "A: 6 · B: 60 · C: 90",
+    "mistake": "Writes 6 for B: uses 4 + 6 = 10, not 4 tens + 6 tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 70 + 20?",
+   "look_for": {
+    "right": "A: 6 · B: 60 · C: 90",
+    "mistake": "Writes 72 for C: adds 2 ones, not 2 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count on to the next ten, then count on in tens to 100.",
+   "ask": "What is the next ten after 23?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Says 24: gives the next number, not the next ten."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count on 7 to 30, then 70 to 100, so 7 + 70 = 77.",
+   "ask": "How many squares are not shaded?",
+   "look_for": {
+    "right": "23 + 7 = 30 · 30 + 70 = 100 · 7 + 70 = 77 · 23 and 77 are complements to 100",
+    "mistake": "Writing 87: making the tens add to 10."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I jump 8 to 60, then 40 to 100.",
+   "ask": "What is the complement of 52?",
+   "look_for": {
+    "right": "52 + 8 = 60 · 60 + 40 = 100 · 8 + 40 = 48",
+    "mistake": "Writes 58: makes the tens add to 10, not 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The ones make 10, so the tens must make 9.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Says yes: sees the ones make 10 and stops checking."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on to 40 first, then to 100.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "34 + 6 = 40 · 40 + 60 = 100 · 66",
+    "mistake": "Writing 76: making the tens add to 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add each pair and check if it makes 100.",
+   "ask": "Do 64 and 46 make 100?",
+   "look_for": {
+    "right": "Yes · No (110) · Yes · No (110)",
+    "mistake": "Circles Yes for 64 + 46: checks only that the ones make 10."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Jump 1 to 20, then 80 to 100.",
+   "ask": "What is the complement of 19?",
+   "look_for": {
+    "right": "+1 to 20 · +80 to 100 · 81",
+    "mistake": "Writes 91: makes the tens add to 10, not 9."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count the coins, then count on to 100.",
+   "ask": "How much more does Noor need?",
+   "look_for": {
+    "right": "62 dirhams · 62 + 38 = 100 · 38 dirhams more",
+    "mistake": "Writes 48: makes the tens add to 10, not 9."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the other part if one part is 41?",
+   "look_for": {
+    "right": "1: 59 · 2: 58 + 2 = 60 · 60 + 40 = 100 · 42 · 3: 86 + 16 (102) · 47 + 43 (90) · 55 + 55 (110)",
+    "mistake": "Writing 69: making the tens add to 10."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which pairs are NOT complements to 100?",
+   "look_for": {
+    "right": "1: 59 · 2: 58 + 2 = 60 · 60 + 40 = 100 · 42 · 3: 86 + 16 (102) · 47 + 43 (90) · 55 + 55 (110)",
+    "mistake": "Missing 86 + 16, which makes 102."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 46 + ___ = 100?",
+   "look_for": {
+    "right": "1: 54 · 2: No (18 + 92 = 110) · 18 + 82 = 100",
+    "mistake": "Writing 64: making the tens add to 10."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count on to the next ten, then to 100.",
+   "ask": "What is 28 + ___ = 100?",
+   "look_for": {
+    "right": "72",
+    "mistake": "Writing 82: making the tens add to 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count on to the next ten, then to 100.",
+   "ask": "What is 65 + ___ = 100?",
+   "look_for": {
+    "right": "35 · 83",
+    "mistake": "Writes 45 for 65: makes the tens add to 10, not 9."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count on from 73 to 100.",
+   "ask": "How many seats are empty?",
+   "look_for": {
+    "right": "27 seats",
+    "mistake": "Writing 37: making the tens add to 10."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The ones make 10, so the tens must make 9.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No (42 + 68 = 110) · 42 + 58 = 100",
+    "mistake": "Says yes: sees the ones make 10 and stops checking."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look for the ones that make 10, then check the tens.",
+   "ask": "Which two pairs make 100?",
+   "look_for": {
+    "right": "37 + 63 = 100 · 45 + 55 = 100 (64 is left)",
+    "mistake": "Pairing 37 and 64, which makes 101."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count the coins, then count on to 100.",
+   "ask": "How much more does Noor need?",
+   "look_for": {
+    "right": "62 dirhams · 62 + 38 = 100 · 38 dirhams more",
+    "mistake": "Writes 48: makes the tens add to 10, not 9."
+   }
+  }
+ ]
+}

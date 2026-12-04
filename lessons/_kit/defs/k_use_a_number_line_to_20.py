@@ -182,7 +182,7 @@ attach(L, {
         N("In this problem we read an arrow.", "From 10, count the marks: 11, 12, 13.", ["Finger on 10.", "Count 3 marks.", "13."],
           "Frame: “The arrow points to ___.”", "Write the numbers on the marks.", "Writing 12. Response: “Count the marks, not the gaps.”",
           tell="“Start at 10.”", tools=[NT(10, 20, marks=[13])]),
-        N("In this problem we count more crayons.", "Count the first row: 10. Then 11, 12, 13, 14.", ["Count the row of 10.", "Count on: 14.", "Write 14."],
+        N("In this problem we count more crayons.", "The first 2 rows make 10: 5, 10. Then 11, 12, 13, 14.", ["Count the first 2 rows: 5, 10.", "Count on: 11, 12, 13, 14.", "Write 14."],
           "Frame: “There are ___ crayons.”", "Cross out each crayon as you count.", "Writing 41. Response: “1 ten and 4 ones: 14.”",
           tell="“Count on from 10.”", tools=[{"k": "counters", "n": 14}]),
         N("In this problem we find 1 less.", "19, then 1 jump back: 18.", ["Find 19.", "Jump back 1.", "Write 18."], "Frame: “1 less than 19 is ___.”",

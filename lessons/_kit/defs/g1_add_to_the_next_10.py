@@ -59,7 +59,7 @@ L = dict(
              notes="SAY: 'The box is first now. It still asks: what goes with 26 to make 30?' Draw the jump 26 to 30. 'Bond for 6 is 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=30, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
+        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=46, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
         dict(stars=1, prompt="Draw ones to make the next 10.", svg=_w(b10(64, s=12)), work=eq("64 + {B} = 70"), a="6"),
         dict(stars=1, prompt="Write the next 10.", work=eqs("27 → {B}", "16 → {B}", "45 → {B}", "81 → {B}"), a="30 · 20 · 50 · 90"),
         dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=60, write=True), work=eq("32 + {B} = 40"), a="8"),
@@ -86,7 +86,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting on in ones. Adding past the ten (next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: tens and ones, time, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 7 + 3.</li><li>Ones in a 2-digit number: 57 has 7 ones.</li><li>The next 10 after 43 is 50.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 4 + ___ = 10 on a ten frame, then 14 + ___ = 20.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the instructional assistant pre-teach: 4 + ___ = 10 on a ten frame, then 14 + ___ = 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>next 10</b> = the multiple of 10 just after the number</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li></ul>
 <h4>Teacher words</h4><ul><li>“How many ones? What is the bond to 10?”</li><li>“What is the next 10?”</li><li>“What is the same? What is different?”</li></ul>
 <h4>Routine</h4><p>Read the ones, say the bond, land on the ten, write it.</p>""",
@@ -104,7 +104,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds to 10 on a ten frame.", say="“Count the empty squares.”", ell="Frame: “7 and 3 make 10.”", tier2="Put counters in the empty squares.",
-        watch="Writing 17. Response: “7 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),
+        watch="Writing 17. Response: “7 and what make 10?”", stuck="Gate: if bonds are slow, run the instructional assistant pre-teach first."),
     _gd(point="Ones in a 2-digit number.", say="“How many ones in 57?”", ell="Point to the ones digit: “ones.”", tier2="Build 57 with base 10; point to the cubes.",
         watch="Writing 5. Response: “5 is the tens. Which digit is ones?”"),
     _gd(point="The next multiple of 10.", say="“Next 10 after 43?”", ell="Teach “next”.", tier2="Count on a number line to the ten.",
@@ -163,7 +163,7 @@ from defs._yb22 import fix_prompts  # noqa: E402
 from lessons import BOX  # noqa: E402
 
 L["youdo"][5] = dict(stars=2, prompt="Circle the number that makes the next 10.", work=f'<p class="big">64 + {SBOX} = 70</p>' + mc([4, 6, 16]),
-    a="b) 6", guide=_gd(intro="In this problem we choose the number that makes the next 10. Tests ask it this way.",
+    a="b) 6", guide=_gd(intro="In this problem we choose the number that makes the next 10. Assessments ask it this way.",
         steps=["Look at the ones: 64 has 4 ones.", "The bond to 10 for 4 is 6.", "64 + 6 = 70.", "Circle b) 6."],
         tools=[{"k": "numberline", "from": 60, "to": 70, "jumps": [[64, 70, "+?"]]}, {"k": "bundles", "tens": 6, "ones": 4}],
         point="The next 10 needs the bond to 10 for the ones digit.", ell="Read each choice aloud. Frame: “The bond to 10 for 4 is ___.”",

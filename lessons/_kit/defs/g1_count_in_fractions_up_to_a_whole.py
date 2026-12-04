@@ -94,7 +94,7 @@ L["guide"] = guide(
     avoid="Changing the bottom number as you count (1/4, 2/5, 3/6). Fractions bigger than 1 (not in this lesson).",
     strands=["subtraction (fluency)", "fractions (last week)", "counting (last month)", "number line (last term)"],
     checks=["1/4 of a bar is shaded.", "A circle in 3 equal parts.", "2/2 shaded is 1 whole."],
-    gate="if a student cannot name a unit fraction, stop: run the TA pre-teach (fold a strip into 4, shade 1 part at a time).",
+    gate="if a student cannot name a unit fraction, stop: run the instructional assistant pre-teach (fold a strip into 4, shade 1 part at a time).",
     vocab=[("whole", "all the parts"), ("quarter", "1 of 4 equal parts"), ("numerator", "the top number")],
     words=["“How many equal parts? That is the bottom number.”", "“How many are shaded now?”", "“1 more part. What is the next fraction?”", "“When do we reach 1 whole?”"],
     routine="Shade 1 more part, say the fraction, write it, check: is it 1 whole yet?",
@@ -128,7 +128,7 @@ attach(L, {
           tools=[{"k": "shapes2d", "shape": "circle"}]),
         N("In this problem we check for 1 whole.", "Both parts shaded: the whole bar. 2/2 is 1 whole.", ["Look: are all parts shaded?", "Yes.", "Circle yes."],
           "Frame: “All the parts are shaded.”", "Cover the bar with 2 paper halves.", "Circling no (sees 2 parts). Response: “Is any part white?”",
-          stuck="Gate: if unit fractions are not secure, run the TA pre-teach first.", tools=[FB(2, 2)]),
+          stuck="Gate: if unit fractions are not secure, run the instructional assistant pre-teach first.", tools=[FB(2, 2)]),
     ],
     "ido": [
         N("In this problem we count in quarters.", "The bottom stays 4; the top counts shaded parts 0 to 4. 4/4 is 1 whole.",

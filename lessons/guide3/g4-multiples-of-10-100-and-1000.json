@@ -1,0 +1,176 @@
+{
+ "slug": "g4-multiples-of-10-100-and-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to multiply and divide by multiples of 10, 100 and 1,000 in two steps.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply and divide by multiples of 10, 100 and 1,000 in two steps.",
+    "mistake": "Multiplies in a division step: does ÷ 10 then × 7 for ÷ 70."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6,482 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 834 · 3: 6,500 · 4: 24 square cm",
+    "mistake": "Writes 6,400: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 6,482 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 834 · 3: 6,500 · 4: 24 square cm",
+    "mistake": "Writes 6,400: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 480 ÷ 10?",
+   "look_for": {
+    "right": "5: 240 · 6: 48 · 7: 24",
+    "mistake": "Writes 4,800: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 480 ÷ 10?",
+   "look_for": {
+    "right": "5: 240 · 6: 48 · 7: 24",
+    "mistake": "Writes 4,800: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we multiply by 20?",
+   "look_for": {
+    "right": "Multiply by 2, then by 10.",
+    "mistake": "Multiplies by 2, then adds 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Split 20 into 2 × 10.",
+   "ask": "What is 342 × 20?",
+   "look_for": {
+    "right": "342 × 2 = 684, 684 × 10 = 6,840",
+    "mistake": "Writes 684: forgets to multiply by 10."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split 300 into 3 × 100.",
+   "ask": "What is 14 × 300?",
+   "look_for": {
+    "right": "14 × 100 = 1,400, 1,400 × 3 = 4,200",
+    "mistake": "Writes 420: multiplies by 30, not 300."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Dividing means both steps divide.",
+   "ask": "What is 5,600 ÷ 80?",
+   "look_for": {
+    "right": "5,600 ÷ 10 = 560, 560 ÷ 8 = 70",
+    "mistake": "Writes 700: divides by 8 only."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply by 2, then multiply by 10.",
+   "ask": "What is 12 × 20?",
+   "look_for": {
+    "right": "24, then 240",
+    "mistake": "Writes 24: forgets to multiply by 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "600 is 6 × 100.",
+   "ask": "What is 12 × 600?",
+   "look_for": {
+    "right": "1,200, then 7,200",
+    "mistake": "Writes 720: multiplies by 60."
+   }
+  },
+  {
+   "n": 12,
+   "say": "200 is 2 × 100, so divide by 100, then by 2.",
+   "ask": "What is 6,400 ÷ 200?",
+   "look_for": {
+    "right": "64, then 32",
+    "mistake": "Writes 64: stops after the first step."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Both steps of a division must divide.",
+   "ask": "Who is right?",
+   "look_for": {
+    "right": "Brett: 50. Jack multiplied by 7 instead of dividing.",
+    "mistake": "Picks Jack: does not see he multiplied by 7."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the 2 steps for 4,200 ÷ 70?",
+   "look_for": {
+    "right": "1: 1,300, then 3,900 · 2: 420, then 60",
+    "mistake": "Writes 2,940 for 4,200 ÷ 70: divides by 10, then multiplies by 7."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Start from 126 each time.",
+   "ask": "What are 42 × 30, 42 × 300 and 420 × 3?",
+   "look_for": {
+    "right": "1,260 · 12,600 · 1,260",
+    "mistake": "Writes 12,600 for 420 × 3: adds a 0 too many."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each one with a fact, then count the zeros.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "False (1,800). True. True.",
+    "mistake": "Says True for 60 × 30 = 180: forgets a 0."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Do the division ones in two division steps.",
+   "ask": "Which answer goes with each calculation?",
+   "look_for": {
+    "right": "8 × 40 = 320 · 3,200 ÷ 80 = 40 · 4 × 800 = 3,200 · 32,000 ÷ 40 = 800",
+    "mistake": "Matches 3,200 ÷ 80 to 400: divides by 8 and forgets to divide by 10."
+   }
+  }
+ ]
+}

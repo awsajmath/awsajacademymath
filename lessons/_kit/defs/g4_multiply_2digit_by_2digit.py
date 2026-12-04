@@ -234,7 +234,7 @@ L["youdo"][7]["guide"] = _gd(point="★★★ The same method with a 3-digit num
     steps="1. 356 × 7 = 2,492. 2. Write 0 in the ones. 356 × 4 tens = 14,240. 3. Add: 2,492 + 14,240 = 16,732.",
     tell="“Estimate first: 400 × 50 = 20,000. Your answer should be near.”", ell="Frame: “First I multiply 356 by 7. Then by 4 tens.”",
     tier2="Line the digits up on the squares, one digit in each square.",
-    watch="No placeholder 0 (answer 3,916). Response: “4 means 4 tens: write the 0 first.”", reveals="Extends the column method (Grade 5 test item).")
+    watch="No placeholder 0 (answer 3,916). Response: “4 means 4 tens: write the 0 first.”", reveals="Extends the column method (Grade 5 assessment item).")
 # Exit 2: explain why (test format)
 L["exit"][1] = dict(wide=True, prompt="Kim says 47 × 63 = 423. Estimate. Explain why Kim is wrong.",
                     work=FR(f'50 × 60 = {BOX}') + lines(2), a="50 × 60 = 3,000, so 423 is far too small. Kim did not write the placeholder 0 for the 6 tens. 47 × 63 = 2,961")

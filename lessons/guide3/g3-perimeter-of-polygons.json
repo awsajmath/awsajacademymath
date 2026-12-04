@@ -1,0 +1,22 @@
+{"slug": "g3-perimeter-of-polygons",
+ "slides": [
+  {"n": 1, "say": "Today we find the perimeter of a polygon and a missing side.", "ask": "How do we find a perimeter?", "look_for": {"right": "Add every side once, all the way around.", "mistake": "Skips a side or counts one side twice."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 8?", "look_for": {"right": "1: 48 · 2: 100 · 3: Yes · 4: 604", "mistake": "Writes 594 for 356 + 248: does not exchange 10 tens for 1 hundred."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many cm are in 1 m?", "look_for": {"right": "1: 48 · 2: 100 · 3: Yes · 4: 604", "mistake": "Writes 10 cm in 1 m: mixes it up with 10 mm in 1 cm."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 6 + 7 + 4?", "look_for": {"right": "5: 17 · 6: 3 · 7: the distance all the way around", "mistake": "Picks the space inside for perimeter."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 40 − 37?", "look_for": {"right": "5: 17 · 6: 3 · 7: the distance all the way around", "mistake": "Writes 17 for 40 − 37: takes 0 from 7 instead of exchanging."}},
+  {"n": 6, "say": "Start at the top, go around once, and add every side once.", "ask": "What is 3 + 10 + 6 + 10?", "look_for": {"right": "29 cm", "mistake": "Adds only the sides with different numbers: 3 + 6 + 10 = 19."}},
+  {"n": 7, "say": "A regular polygon has all sides and all angles equal.", "ask": "Which shape is regular?", "look_for": {"right": "B (the square)", "mistake": "Picks A: all its sides are equal, but its angles are not."}},
+  {"n": 8, "say": "I start at the top and add every side once.", "ask": "What is 3 + 10 + 6 + 10?", "look_for": {"right": "3 + 10 + 6 + 10 = 29 cm", "mistake": "Writes 19 cm: counts the 10 cm side once."}},
+  {"n": 9, "say": "I add the sides I know, then take that from 38.", "ask": "What is 38 − 34?", "look_for": {"right": "38 − 34 = 4 cm", "mistake": "Writes 34 cm: stops after adding the sides."}},
+  {"n": 10, "say": "Let's add the 5 sides of the pentagon.", "ask": "What is 6 + 6 + 4 + 8 + 4?", "look_for": {"right": "6 + 6 + 4 + 8 + 4 = 28 cm", "mistake": "Writes 18 cm: adds each number once."}},
+  {"n": 11, "say": "A regular hexagon has 6 equal sides.", "ask": "What is 6 × 5?", "look_for": {"right": "30 cm (6 × 5)", "mistake": "Writes 5 cm: gives one side only."}},
+  {"n": 12, "say": "Let's take the 2 lengths from 30 cm.", "ask": "What is 12 ÷ 2?", "look_for": {"right": "Width 6 cm", "mistake": "Writes 12 cm: forgets to halve."}},
+  {"n": 13, "say": "Turn to page 4 and start at one star.", "ask": "What is 5 + 7 + 7?", "look_for": {"right": "1: 19 cm · 2: c) 45 cm · 3: 39 cm · 4: 3 cm", "mistake": "Circles a) 9 cm: gives one side of the pentagon."}},
+  {"n": 14, "say": "Let's check your answers.", "ask": "How did you find the missing side?", "look_for": {"right": "1: 19 cm · 2: c) 45 cm · 3: 39 cm · 4: 3 cm", "mistake": "Writes 23 cm for 3: adds 12 + 4 + 7 and skips the marked sides."}},
+  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 6 + 8 + 8?", "look_for": {"right": "1: 22 cm · 2: 5 cm", "mistake": "Writes 10 cm for the width: forgets to halve."}},
+  {"n": 16, "say": "An irregular polygon has sides or angles that are not equal.", "ask": "Which shape is irregular?", "look_for": {"right": "B (the angles are not equal)", "mistake": "Looks only at the sides, not the angles."}},
+  {"n": 17, "say": "Add 47 and 28 in columns, then double.", "ask": "What is 75 + 75?", "look_for": {"right": "47 + 28 = 75; 75 + 75 = 150 cm", "mistake": "Writes 75 cm: forgets to double."}},
+  {"n": 18, "say": "Tiny says this shape is regular because all its sides are equal.", "ask": "Are the angles equal too?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
+  {"n": 19, "say": "Find the perimeter, then the fence that is left.", "ask": "What is 40 − 30?", "look_for": {"right": "6 × 5 = 30 m; 40 − 30 = 10 m", "mistake": "Writes 30 m: stops at the perimeter."}}
+ ]}

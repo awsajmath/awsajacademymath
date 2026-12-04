@@ -1,0 +1,185 @@
+{
+ "slug": "g2-equivalent-lengths-metres-and-centimetres",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we change meters to centimeters and back.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "100 cm",
+    "mistake": "Says 10 cm: mixes up cm in a meter with mm in a cm."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "How many mm are in 1 cm?",
+   "look_for": {
+    "right": "1: 7 · 2: 10 · 3: 75 · 4: 600",
+    "mistake": "Writing 17 for 12 − 5: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 45 + 30?",
+   "look_for": {
+    "right": "1: 7 · 2: 10 · 3: 75 · 4: 600",
+    "mistake": "Writing 48: adding 3 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "A: 100 · B: 45 · C: 400",
+    "mistake": "Writes 10 for A: mixes up cm in a meter with mm in a cm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 4 × 100?",
+   "look_for": {
+    "right": "A: 100 · B: 45 · C: 400",
+    "mistake": "Writes 40 for C: multiplies by 10, not 100."
+   }
+  },
+  {
+   "n": 6,
+   "say": "To change m to cm, multiply by 100; cm to m, divide by 100.",
+   "ask": "How many cm is 3 m?",
+   "look_for": {
+    "right": "300 cm",
+    "mistake": "Says 30 cm: thinks 1 m is 10 cm, not 100 cm."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each bar is 1 m, which is 100 cm.",
+   "ask": "How many cm is 3 m?",
+   "look_for": {
+    "right": "300 cm",
+    "mistake": "Writes 30: thinks 1 m is 10 cm, not 100 cm."
+   }
+  },
+  {
+   "n": 8,
+   "say": "100 cm make 1 m, so let's count the 100s to 700 cm.",
+   "ask": "How many m is 700 cm?",
+   "look_for": {
+    "right": "7 m",
+    "mistake": "Writes 70: divides 700 by 10, not by 100."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Let's split 316 cm into 300 cm and 16 cm.",
+   "ask": "What is 316 cm in m and cm?",
+   "look_for": {
+    "right": "3 m 16 cm",
+    "mistake": "Writes 31 m 6 cm: splits after the tens, not the hundreds."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each bar is 1 m, which is 100 cm.",
+   "ask": "How many cm is 4 m?",
+   "look_for": {
+    "right": "400 cm",
+    "mistake": "Writes 40: thinks 1 m is 10 cm, not 100 cm."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Half a meter is 50 cm.",
+   "ask": "How many cm is 1 m 50 cm?",
+   "look_for": {
+    "right": "150 cm",
+    "mistake": "Writes 105: writes half a meter as 5 cm, not 50 cm."
+   }
+  },
+  {
+   "n": 12,
+   "say": "2 m is 200 cm, then add 45 cm.",
+   "ask": "How many cm is 2 m 45 cm?",
+   "look_for": {
+    "right": "245 cm",
+    "mistake": "Writes 2,045: puts 2 and 45 side by side with a 0 between."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1 m is 100 cm.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 5 m = 500 cm",
+    "mistake": "Says Yes: thinks 1 m is 10 cm, so 5 m is 50 cm."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many cm is 6 m?",
+   "look_for": {
+    "right": "1: 200 · 400 · 2: 600 · 3: 420 · 4: 200 cm and 1 m 100 cm",
+    "mistake": "Writing 20 and 40 on the number line."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which ones equal 2 m?",
+   "look_for": {
+    "right": "1: 200 · 400 · 2: 600 · 3: 420 · 4: 200 cm and 1 m 100 cm",
+    "mistake": "Circles 20 cm for 4: thinks 2 m is 20 cm."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 265 cm in m and cm?",
+   "look_for": {
+    "right": "1: 900 cm · 2: 2 m 65 cm",
+    "mistake": "Writes 90 for 1: uses 10 cm for each meter, not 100 cm."
+   }
+  },
+  {
+   "n": 17,
+   "say": "100 cm make 1 m.",
+   "ask": "How many m is 500 cm?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 50: divides 500 by 10, not by 100."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the whole meters in 380 cm, then the cm left over.",
+   "ask": "What is 380 cm in m and cm?",
+   "look_for": {
+    "right": "3 m 80 cm",
+    "mistake": "Writes 38 m: divides by 10, not by 100."
+   }
+  },
+  {
+   "n": 19,
+   "say": "1 m is 100 cm, then add 5 cm.",
+   "ask": "Is 1 m 5 cm = 150 cm true?",
+   "look_for": {
+    "right": "False. 1 m 5 cm = 105 cm",
+    "mistake": "Circling True: reading 5 as 50."
+   }
+  },
+  {
+   "n": 20,
+   "say": "3 m is 300 cm, so take 120 from 300.",
+   "ask": "How many cm are left?",
+   "look_for": {
+    "right": "3 m = 300 cm · 300 − 120 = 180 cm",
+    "mistake": "Takes 120 from 3: does not change 3 m to 300 cm first."
+   }
+  }
+ ]
+}

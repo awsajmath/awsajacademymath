@@ -4,7 +4,7 @@ Sources: WRM Year 2 Autumn Block 2 (Addition and subtraction) Step 6 teaching sl
 add the rest (8 + 5 = 8 + 2 + 3 = 10 + 3 = 13). Models: two ten frames, a number line with 2 jumps, a part-whole split.
 CCSS test type added (OA test Q9): “9 + 7 is the same as 10 + ___”. Test formats practised: column addition, 4-option
 multiple choice, "circle all that apply", True / False, "Explain". Simplified for Grade 1 (SPED / ELL). Year build yb73."""
-from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, wq, Wm, calc, mc, tf_rows, nlj, frames, cg,
+from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, wq, Wm, calc, mc, tf_rows, nlj, frames, frames_start, cg,
                         lines, NL_T, PW_T, TF_T, COL_T)
 
 MK = ("{a} + {{B}} = 10", "10 + {{B}} = {{B}}")
@@ -44,13 +44,13 @@ L = dict(
              work=frs("4 = 1 + {B}", "9 + 4 = {B}"), a="3; 13", notes="9 needs 1 to make 10. 4 is 1 and 3. 10 + 3 = 13."),
     ],
     wedo=[
-        dict(prompt="Find 7 + 6. Fill the ten frame first.", svg=frames(7, 6), work=mk(7), a="3; 3; 13"),
+        dict(prompt="Find 7 + 6. Fill the ten frame first.", svg=frames_start(7, 6), work=mk(7), a="3; 3; 13"),
         dict(prompt="Complete the sentence.", work=big("9 + 7 is the same as 10 + {B}") + big("8 + 6 is the same as 10 + {B}"), a="6; 4"),
         dict(prompt="Circle True or False.", work=tf_rows("8 + 6 = 10 + 5", "9 + 3 = 10 + 2"), a="False: 8 + 6 = 10 + 4. True."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 9 + 3. Fill the ten frame first.", svg=frames(9, 3), work=mk(9), a="1; 2; 12"),
-        dict(stars=1, prompt="Find 6 + 5. Fill the ten frame first.", svg=frames(6, 5), work=mk(6), a="4; 1; 11"),
+        dict(stars=1, prompt="Find 9 + 3. Fill the ten frame first.", svg=frames_start(9, 3), work=mk(9), a="1; 2; 12"),
+        dict(stars=1, prompt="Find 6 + 5. Fill the ten frame first.", svg=frames_start(6, 5), work=mk(6), a="4; 1; 11"),
         dict(stars=1, prompt="Complete.", svg=nlj(8, 15, [(8, 10, "+2"), (10, 15, "+5")], w=400, fs=34), work=fr("8 + 7 = {B}"), a="15"),
         dict(stars=2, prompt="Complete the sentence.", work=big("7 + 5 is the same as 10 + {B}") + big("9 + 8 is the same as 10 + {B}"), a="2; 7"),
         dict(stars=2, prompt="Add. Make 10 to help.", svg=cg([" 9", " 5", "??"], n=2, lines=(1,), op={1: "+"}, cw=70, rh=70, fs=46),
@@ -76,7 +76,7 @@ L["guide"] = guide(
     avoid="Counting on in 1s on fingers; splitting the number the wrong way (8 + 5 as 4 + 1).",
     strands=["doubles (fluency)", "number bonds to 10 (last week)", "place value (last month)", "subtract (last term)"],
     checks=["6 + 4 = 10.", "10 + 3 = 13.", "5 = 2 + 3."],
-    gate="if a student does not know the bonds to 10, run the TA pre-teach first with a ten frame.",
+    gate="if a student does not know the bonds to 10, run the instructional assistant pre-teach first with a ten frame.",
     vocab=[("make 10", "fill a ten frame: 10 in all"), ("number bond", "2 numbers that make a number"), ("partition", "split a number into parts")],
     words=["“How many more to make 10?”", "“How many are left?”", "“Why is 10 + 3 easy?”"],
     routine="Fill the frame → say the bond → count what is left → 10 + the rest.",
@@ -110,7 +110,7 @@ attach(L, {
           "Frame: “10 + 3 = ___.”", "A full frame and 3 more.", "Writing 103. Response: “10 and 3 is 13.”", tools=[TF_T(10, 3)]),
         N("In this problem we partition 5.", "5 is 2 and 3: the parts make the whole.", ["Start at 2.", "Count on to 5: 3.", "Write 3."],
           "Frame: “5 is 2 and ___.”", "5 cubes; break off 2.", "Writing 7. Response: “The parts make 5.”",
-          stuck="Gate: if bonds to 10 are not secure, run the TA pre-teach.", tools=[PW_T(5, [2, "?"])]),
+          stuck="Gate: if bonds to 10 are not secure, run the instructional assistant pre-teach.", tools=[PW_T(5, [2, "?"])]),
     ],
     "ido": [
         N("In this problem we fill the ten frame.", "8 needs 2 more to fill the frame. Then 3 are left. 10 and 3 is 13.",
@@ -355,20 +355,20 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '7 + ___ = 10.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '10 + ___ = ...', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '10 + 3 = ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}], correct_when='Says 3, 3 and 13 (or holds up the cards): 3; 3; 13', tool={'k': 'tenframe', 'count': 7, 'count2': 6}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '9 + 7 is the same as 10 + ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '8 + 6 is the same as 10 + ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 6 and 4 (or holds up the cards): 6; 4', tool={'k': 'tenframe', 'count': 9, 'count2': 7}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False: 8 + 6 = 10 + 4. True.', tool={'k': 'tenframe', 'count': 8, 'count2': 6}),
+        dict(mode='hold_up', card='word', prompt='Show true or false for each one, one at a time.', steps=[{'prompt': '8 + 6 = 10 + 5: true or false?', 'choices': ['true', 'false'], 'answer': 'false', 'card': 'word'}, {'prompt': '9 + 3 = 10 + 2: true or false?', 'choices': ['true', 'false'], 'answer': 'true', 'card': 'word'}], choices=['true', 'false'], answer='false', correct_when='Shows false: False: 8 + 6 = 10 + 4. True.', tool={'k': 'tenframe', 'count': 8, 'count2': 6}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '9 + ___ = 10.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '10 + ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '10 + 2 = ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 1, 2 and 12 (or holds up the cards): 1; 2; 12', tool={'k': 'tenframe', 'count': 9, 'count2': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '6 + ___ = 10.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '10 + ___ = ...', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '10 + 1 = ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says 4, 1 and 11 (or holds up the cards): 4; 1; 11', tool={'k': 'tenframe', 'count': 6, 'count2': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 8, 'count2': 7}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '7 + 5 is the same as 10 + ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '9 + 8 is the same as 10 + ___.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}], correct_when='Says 2 and 7 (or holds up the cards): 2; 7', tool={'k': 'tenframe', 'count': 7, 'count2': 5}),
-        dict(mode='build', prompt='Make 10 to help, using straw bundles.', correct_when='Builds it: 14', tool={'k': 'bundles', 'tens': 1, 'ones': 4}),
+        dict(mode='build', prompt='Make 10 to help, using straw bundles.', correct_when='Builds it: 14', tool={'k': 'bundles', 'tens': 0, 'ones': 9}),
         dict(mode='tap', card='word', prompt='Point to all that make 13.', choices=['9 + 4', '8 + 5', '7 + 5', '6 + 7'], answers=['9 + 4', '8 + 5', '6 + 7'], correct_when='Points to a), b) and d). 7 + 5 = 12.', tool={'k': 'tenframe', 'count': 9, 'count2': 4}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='9 + 5 = ___, ___ + 2 = ___', correct_when='Says 14, 14, 2, 16 and 16 (or holds up the cards): 14; 14 + 2 = 16. 16 cars.', tool={'k': 'tenframe', 'count': 9, 'count2': 5}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='9 + 6 = ___, 10 + 5 = ___', correct_when='Says 15; 15. 10 + 5 is easier: 10 and 5 is 15. They are the same. (or holds up the cards): 15; 15. 10 + 5 is ...', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
     ],
     "exit": [
-        dict(mode='build', prompt='Make 10 to add 8 + 5, using counters on the ten frame.', correct_when='Builds it: 2; 3; 13', tool={'k': 'tenframe', 'count': 8, 'count2': 5}),
+        dict(mode='build', prompt='Make 10 to add 8 + 5, using counters on the ten frame.', correct_when='Builds it: 2; 3; 13', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'tenframe', 'count': 9, 'count2': 7}),
     ],
 })

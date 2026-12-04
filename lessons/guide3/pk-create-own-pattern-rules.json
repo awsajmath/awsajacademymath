@@ -1,0 +1,20 @@
+{"slug": "pk-create-own-pattern-rules",
+ "slides": [
+  {"n": 1, "say": "Today we make a pattern with our own rule.", "ask": "What is a rule?", "look_for": {"right": "What I choose to repeat.", "mistake": "Makes a random line with no rule."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: the first ladybug · 3: the second picture · 4: the melon", "mistake": "Counts a star twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: 6 · 2: the first ladybug · 3: the second picture · 4: the melon", "mistake": "Circles 3 and 2: not the same."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What is the repeat?", "look_for": {"right": "A: the red, red, blue card · B: the stick", "mistake": "Circles red, blue: misses a red."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What comes next: stone, stick, stone?", "look_for": {"right": "A: the red, red, blue card · B: the stick", "mistake": "Circles the stone: repeats the last one."}},
+  {"n": 6, "say": "I choose a rule and do it again and again.", "ask": "What does finish mean?", "look_for": {"right": "Make it to the end.", "mistake": "Stops after one go of the rule."}},
+  {"n": 7, "say": "Look at the puppet's pattern.", "ask": "What is the rule?", "look_for": {"right": "The rule is green, blue, red.", "mistake": "Says green, blue: misses red."}},
+  {"n": 8, "say": "My rule is stick, stone, stone.", "ask": "Is it a pattern?", "look_for": {"right": "Yes: stick, stone, stone, again and again.", "mistake": "Puts stick, stone, stick."}},
+  {"n": 9, "say": "The bracelet rule is red, red, blue.", "ask": "What are the last 3 beads?", "look_for": {"right": "Red, red, blue (the last 3 beads).", "mistake": "Adds blue next."}},
+  {"n": 10, "say": "The puppet stopped after 1 go.", "ask": "Is it a pattern?", "look_for": {"right": "Not yet. Do the rule again: cup, cup, spoon.", "mistake": "Says yes, it is a pattern."}},
+  {"n": 11, "say": "The pattern goes around a plate.", "ask": "What is the rule?", "look_for": {"right": "Red, yellow (or yellow, red: start anywhere).", "mistake": "Thinks it is wrong to start at yellow."}},
+  {"n": 12, "say": "Guess my rule.", "ask": "What is my rule?", "look_for": {"right": "Palm, palm, camel.", "mistake": "Says palm, camel: misses a palm."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "What comes after blue?", "look_for": {"right": "1: blue, yellow around the plate · 2: the same 2-color rule in all 3 boxes", "mistake": "Colors two blues together."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Is your rule the same in each box?", "look_for": {"right": "1: blue, yellow around the plate · 2: the same 2-color rule in all 3 boxes", "mistake": "Uses different colors in each box."}},
+  {"n": 15, "say": "Color a necklace with your rule.", "ask": "What is your rule?", "look_for": {"right": "Any rule repeated, like red, red, blue 3 times.", "mistake": "Colors the beads with no rule that repeats."}},
+  {"n": 16, "say": "The rule is star, flower.", "ask": "Which line has this rule?", "look_for": {"right": "The top line (star, flower, star, flower).", "mistake": "Circles star, star, flower, flower."}},
+  {"n": 17, "say": "Choose 3 colors and color your rule 2 times.", "ask": "Is the order the same each time?", "look_for": {"right": "The same 3-color rule in both boxes.", "mistake": "Changes the order in the second box."}}
+ ]}

@@ -1,0 +1,221 @@
+{
+ "slug": "g4-compare-and-order-numbers-to-100000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare and order numbers to 100,000.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare and order numbers to 100,000.",
+    "mistake": "Compares the first digits without counting the digits: says 9,345 > 34,975."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 700 − 250?",
+   "look_for": {
+    "right": "1: 48 · 2: 1,000 · 3: 450 · 4: 4",
+    "mistake": "Writes 550: takes the smaller digit from the bigger in the tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 700 − 250?",
+   "look_for": {
+    "right": "1: 48 · 2: 1,000 · 3: 450 · 4: 4",
+    "mistake": "Writes 550: takes the smaller digit from the bigger in the tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which sign goes between 3,562 and 3,526?",
+   "look_for": {
+    "right": "A: > · B: 7,345 · C: 5,000",
+    "mistake": "Writes <: compares the ones, 2 and 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which sign goes between 3,562 and 3,526?",
+   "look_for": {
+    "right": "A: > · B: 7,345 · C: 5,000",
+    "mistake": "Writes <: compares the ones, 2 and 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which column do we look at first?",
+   "look_for": {
+    "right": "The greatest column, on the left.",
+    "mistake": "Looks at the ones first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start at the greatest column and find the first one that is different.",
+   "ask": "Which sign goes between 22,566 and 22,421?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes =: sees the same first digits and stops."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the digits first: 21,253 has 5 digits.",
+   "ask": "Which sign goes between 7,996 and 21,253?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: thinks 7,996 is greater because 7 is greater than 2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The number with the fewest digits is the smallest.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "321, 2,213, 2,302, 3,210",
+    "mistake": "Puts 321 last: looks at the first digit only."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The tens are the first column that is different.",
+   "ask": "Which sign goes between 53,418 and 53,472?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: compares the ones, 8 and 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the first column that is different.",
+   "ask": "Which sign goes between 81,227 and 80,999?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes <: thinks more 9s make a bigger number."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Descending means greatest first.",
+   "ask": "What is the order from greatest to smallest?",
+   "look_for": {
+    "right": "11,022, 5,122, 5,109, 99",
+    "mistake": "Writes 99 first: mixes up greatest to smallest with smallest to greatest."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Line up the ones and count the digits.",
+   "ask": "Is 9,345 greater than 34,975?",
+   "look_for": {
+    "right": "False. 34,975 has 5 digits, 9,345 has 4. 34,975 is greater.",
+    "mistake": "Agrees with Hamad: compares 9 and 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Numbers get greater to the right on the number line.",
+   "ask": "Which number is greater?",
+   "look_for": {
+    "right": "b) B: 38,890",
+    "mistake": "Circles A: reads the number line the wrong way."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: < · 2: < · 3: >",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: < · 2: < · 3: >",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which sign goes between 418,532 and 418,352?",
+   "look_for": {
+    "right": "1: > · 2: 908, 972, 9,000, 90,000",
+    "mistake": "Writes <: compares the tens, 3 and 5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Line up the ones and count the digits.",
+   "ask": "Is 9,345 greater than 34,975?",
+   "look_for": {
+    "right": "False. 34,975 has 5 digits, 9,345 has 4. 34,975 is greater.",
+    "mistake": "Agrees with Hamad: compares 9 and 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Numbers get greater to the right on the number line.",
+   "ask": "Which number is greater?",
+   "look_for": {
+    "right": "b) B: 38,890",
+    "mistake": "Circles A: reads the number line the wrong way."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count the digits, then compare column by column.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "6,241, 62,401, 62,410, 64,210",
+    "mistake": "Puts 6,241 in the middle: does not count the digits."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the value of each side first.",
+   "ask": "Which sign goes between 4,000 + 10,000 and 13,000?",
+   "look_for": {
+    "right": "> (14,000 > 13,000)",
+    "mistake": "Writes <: compares 4,000 and 13,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "There may be more than 1 answer.",
+   "ask": "Which numbers are greater than 50,500?",
+   "look_for": {
+    "right": "55,000 and 51,000",
+    "mistake": "Circles 50,499: thinks more 9s make a bigger number."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The hundreds column decides.",
+   "ask": "Which digits make it true?",
+   "look_for": {
+    "right": "0, 1, 2 or 3 (not 4 to 9)",
+    "mistake": "Writes 4: it makes the two numbers equal."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find the first column that is different.",
+   "ask": "Is 32,011 greater than 31,520?",
+   "look_for": {
+    "right": "True. Same ten thousands; thousands 2 > 1.",
+    "mistake": "Circles False: compares the hundreds, 0 and 5."
+   }
+  }
+ ]
+}

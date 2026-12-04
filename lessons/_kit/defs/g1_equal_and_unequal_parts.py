@@ -29,7 +29,7 @@ L = dict(
     wrm="WRM Year 2 · Summer Block 1 · Step 2",
     prereq=[
         dict(q=wq("Are the groups equal? Circle yes or no.", plates([3, 3, 3], per=2, s=34), None) + yes_no(), a="yes (3 on each plate)", slide="Are the groups equal? Circle yes or no."),
-        dict(q=wq("Count the sweets on each plate.", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="Count the sweets on each plate."),
+        dict(q=wq("Count the candies on each plate.", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="Count the candies on each plate."),
         dict(q=wq("Circle the 2 towers that are equal.", towers(3, 5, 3)), a="the 1st and 3rd towers (3 cubes each)", slide="Circle the 2 towers that are equal."),
     ],
     intro=dict(
@@ -39,7 +39,7 @@ L = dict(
         stem="There are ___ equal parts. The parts are unequal because they are not the same size.",
     ),
     ido=[
-        dict(prompt="1. Count the groups. 2. Count the sweets in each group.", svg=plates([3, 3, 3, 3], kind="sweet", per=2, s=40),
+        dict(prompt="1. Count the groups. 2. Count the candies in each group.", svg=plates([3, 3, 3, 3], kind="sweet", per=2, s=40),
              work=frs("{S} groups", "{S} in each"), a="4 equal groups. 3 in each group.",
              notes="Count each plate: 3, 3, 3, 3. Every group has 3, so the groups are equal. Say: “There are 4 equal groups.”"),
         dict(prompt="1. Circle equal or unequal. 2. Count the parts.", svg=square_grid(2, 2, shaded=(0,)),
@@ -68,7 +68,7 @@ L = dict(
              a="A and C"),
         dict(stars=1, prompt="Count the equal parts.", svg=rect_parts([1, 1], shaded=(0,), w=200, h=100), work=fr("{S} parts"), a="2"),
         dict(stars=1, prompt="Count the equal parts.", svg=poly_parts(5), work=fr("{S} parts"), a="5"),
-        dict(stars=2, prompt="1. Count the groups. 2. Count the sweets in each group.", svg=plates([2, 2, 2], kind="sweet", per=1, s=40), work=frs("{S} groups", "{S} in each"), a="3 equal groups. Each group has 2."),
+        dict(stars=2, prompt="1. Count the groups. 2. Count the candies in each group.", svg=plates([2, 2, 2], kind="sweet", per=1, s=40), work=frs("{S} groups", "{S} in each"), a="3 equal groups. Each group has 2."),
         dict(stars=2, prompt="Circle the shape with equal parts.", svg=labeled([circle_parts([150, 90, 120], r=50), circle_parts([90, 90, 90, 90], r=50), circle_parts([200, 160], r=50)]),
              a="B"),
         dict(stars=2, prompt="The bread is cut into 3 parts. Circle equal or unequal.", svg=rect_parts([3, 1, 2], w=260, h=70), work=fr(YN),
@@ -96,7 +96,7 @@ L["guide"] = guide(
     avoid="Fraction words (half, quarter) and 1/2: they come in the next steps. Calling parts equal just because there are several.",
     strands=["addition (fluency)", "length (last term)", "place value (last month)", "number line (last week)"],
     checks=["3, 3, 3 on the plates: equal groups.", "4 on each plate.", "2 towers of 3 are equal."],
-    gate="if equal groups is not secure, stay with groups (plates and counters) before parts of shapes. Run the TA pre-teach.",
+    gate="if equal groups is not secure, stay with groups (plates and counters) before parts of shapes. Run the instructional assistant pre-teach.",
     vocab=[("equal parts", "the same size"), ("unequal parts", "not the same size"), ("whole", "all of the shape")],
     words=["“Are the parts equal or unequal? How do you know?”", "“Does this part fit exactly on that part?”",
            "“They look different. Are they the same size?”", "“Split it into 2 equal parts. Show me another way.”"],
@@ -128,7 +128,7 @@ attach(L, {
     "prereq": [
         N("In this problem we check if the groups are equal.", "Groups are equal when each group has the same number.",
           ["Count each plate: 3, 3, 3.", "All the same? Yes.", "Circle yes."], "Frame: “The groups are equal. Each has 3.”",
-          "Put real counters on 3 paper plates.", "Circling no because the sweets are in different places. Response: “Count each plate. Same number?”",
+          "Put real counters on 3 paper plates.", "Circling no because the candies are in different places. Response: “Count each plate. Same number?”",
           tools=[{"k": "equalgroups", "groups": 3, "each": 3, "item": "sweets"}]),
         N("In this problem we count how many on each plate.", "Equal groups have the same number in each group.",
           ["Count the first plate: 4.", "Count the second plate: 4.", "Write 4."], "Frame: “There are 4 on each plate.”",
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we find 2 towers that are equal.", "Equal means the same: the same number of cubes.",
           ["Count each tower: 3, 5, 3.", "Find 2 the same: 3 and 3.", "Circle them."], "Hands level for “equal”.",
           "Build the towers with real cubes and stand them together.", "Circling the tallest tower. Response: “Equal means the same. Which 2 are the same?”",
-          stuck="Gate: if “equal” is not secure, run the TA pre-teach before the lesson.", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}]),
+          stuck="Gate: if “equal” is not secure, run the instructional assistant pre-teach before the lesson.", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}]),
     ],
     "ido": [
         N("In this problem we check if 4 plates are equal groups.", "Each plate has 3, so every group is the same: equal groups.",
@@ -204,9 +204,9 @@ attach(L, {
           ["Draw 1 line, not on the middle.", "Check: is one part bigger?", "Yes: the parts are unequal."], "Frame: “The parts are unequal.”",
           "Fold a paper square NOT in half and open it.", "Drawing a line on the middle (equal). Response: “Do the parts fit? Make one bigger.”",
           tell="“Make one part big and one part small.”", reveals="Can make unequal parts on purpose. Skip if overloaded.", tools=[T_SQ, {"k": "grid", "cols": 4, "rows": 4}]),
-        N("In this problem we check Tiny's idea.", "The sweets are in different places, but each plate has 4: the groups are equal.",
+        N("In this problem we check Tiny's idea.", "The candies are in different places, but each plate has 4: the groups are equal.",
           ["Count the first plate: 4.", "Count the second plate: 4.", "Same number: equal.", "Circle no."],
-          "Frame: “Tiny is wrong. Each group has 4.”", "Move the sweets into the same shape to see they match.",
+          "Frame: “Tiny is wrong. Each group has 4.”", "Move the candies into the same shape to see they match.",
           "Agreeing with Tiny. Response: “Count each plate. Is it the same number?”", tell="“Count. Do not judge by looks.”",
           reveals="Judges equal by amount, not looks. Skip if overloaded.", tools=[{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}]),
     ],
@@ -424,7 +424,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 in each group (6 and 6).', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['equal', 'unequal'], answer='equal', correct_when='Shows equal: Equal. 4 equal parts.', tool={'k': 'shapes2d', 'shape': 'square'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 equal parts.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 3}),
-        dict(mode='build', prompt='Fold a paper rectangle to split it into 2 equal parts.', correct_when='Builds it: One line down the middle, across the middle, or corner to corner.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
+        dict(mode='build', prompt='Fold a paper rectangle to split it into 2 equal parts.', correct_when='Builds it: One line down the middle, across the middle, or corner to corner.', tool={'k': 'shapes2d', 'shape': 'rectangle'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shapes with equal parts.', correct_when='Points to A and C', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
@@ -437,7 +437,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Each group has 4. The groups are equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
     ],
     "exit": [
-        dict(mode='build', prompt='Fold a paper square to split it into 2 equal parts.', correct_when='Builds it: A line down the middle, across the middle or corner to corner.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
+        dict(mode='build', prompt='Fold a paper square to split it into 2 equal parts.', correct_when='Builds it: A line down the middle, across the middle or corner to corner.', tool={'k': 'shapes2d', 'shape': 'square'}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['equal', 'unequal'], answer='unequal', correct_when='Shows unequal: Unequal. The parts are different sizes.', tool={'k': 'shapes2d', 'shape': 'rectangle'}),
     ],
 })

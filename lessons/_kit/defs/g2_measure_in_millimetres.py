@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 2 · Measure in millimetres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 2 · Measure in millimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1YmZks_MgPIZdxsvEuV7cuYVTYHLzW9ov/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Each centimeter is split into 10 equal millimeter intervals, so we count the 10s and then the extra 1s: “The line is ___ mm long.” “1 mm is smaller than 1 cm.”</p>

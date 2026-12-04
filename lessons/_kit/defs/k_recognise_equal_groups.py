@@ -85,7 +85,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 4 · Recognise equal groups"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 4 · Recognize equal groups"
 L["guide_url"] = "https://drive.google.com/file/d/1yhau654DbqlsE4qQo_uFPTIsZZfIWhAh/view"
 L["guide"] = guide(
     one="Groups are equal when each group has the same number of objects, even if they look different: “There are ___ equal groups of ___.”",

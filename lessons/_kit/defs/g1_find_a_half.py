@@ -2,7 +2,7 @@
 Sources: WRM Y2 Summer Block 1 (Fractions) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counters shared onto 2 plates, a bar in 2 equal
 parts, arrays split by a dashed line, shapes in 2 equal parts, big and uncluttered for SPED / ELL Grade 1 students.
-Test formats added (CCSS Geometry test, 1.G.A.3): "How much is shaded?" word multiple choice, circle all, explain why.
+Assessment formats added (CCSS Geometry test, 1.G.A.3): "How much is shaded?" word multiple choice, circle all, explain why.
 Year build yb36 (24 Nov)."""
 import svg
 from lessons import yes_no
@@ -46,9 +46,9 @@ L = dict(
         stem="There are ___ altogether. I share into 2 equal groups. Half of ___ is ___.",
     ),
     ido=[
-        dict(prompt="Share 8 sweets into 2 equal groups. Find half of 8.", svg=plates([4, 4], ring=(0,), kind="sweet", s=36),
+        dict(prompt="Share 8 candies into 2 equal groups. Find half of 8.", svg=plates([4, 4], ring=(0,), kind="sweet", s=36),
              work=frs("{B} altogether", "{B} in each group", f"{H} of 8 = {{B}}"), a="8 altogether, 4 in each group. Half of 8 is 4.",
-             notes="DO: Deal 8 sweets one at a time onto 2 plates. SAY: “One for this group, one for that group.” Point to ONE plate: “Half of 8 is 4.”"),
+             notes="DO: Deal 8 candies one at a time onto 2 plates. SAY: “One for this group, one for that group.” Point to ONE plate: “Half of 8 is 4.”"),
         dict(prompt="Find half of 10. Use the bar.", svg=cbar(2, fill=[5, 5], whole=10, r=13),
              work=big(f"{H} of 10 = {{B}}"), a="5",
              notes="SAY: “The whole is 10. The bar has 2 equal parts.” Count one part: 5. “Half of 10 is 5.”"),
@@ -63,15 +63,15 @@ L = dict(
              notes="Deal 7 counters onto 2 plates: 3 and 4. ASK: “Equal groups?” (No, 1 is left over.)"),
         dict(prompt="Color half of the rectangle.", svg=rect_parts([1, 1], w=260, h=120, write=True), a="Color 1 of the 2 equal parts.",
              notes="ASK: “How many equal parts?” (2.) “Half is 1 of the 2 equal parts.” Color 1 part."),
-        dict(prompt="How much is shaded? Circle.", svg=pie(2, 1, r=62), work=mc("one quarter", "two quarters", "one half", "one whole"),
-             a="C. one half", notes="Test format: read all 4 choices aloud. ASK: “How many equal parts? How many shaded?” (2 and 1: one half.)"),
+        dict(prompt="How much is shaded? Circle.", svg=pie(2, 1, r=62), work=mc("one quarter", "one third", "one half", "one whole"),
+             a="C. one half", notes="Assessment format: read all 4 choices aloud. ASK: “How many equal parts? How many shaded?” (2 and 1: one half.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find half of 6.", svg=plates([3, 3], ring=(0,), r=15), work=big(f"{H} of 6 = {{B}}"), a="3"),
-        dict(stars=1, prompt="Find half of 10.", svg=cbar(2, fill=[5, 5], r=13), work=big(f"{H} of 10 = {{B}}"), a="5"),
+        dict(stars=1, prompt="Find half of 6.", svg=svg.stack(loose(6, per=6, r=15), plates([0, 0], empty=True), gap=16), work=big(f"{H} of 6 = {{B}}"), a="3"),
+        dict(stars=1, prompt="Find half of 10.", svg=svg.stack(loose(10, per=10, r=13), W(cbar(2, r=13, bw=150)), gap=16), work=big(f"{H} of 10 = {{B}}"), a="5"),
         dict(stars=1, prompt="How much is shaded? Circle.", svg=bar_parts(2, 1, w=260, h=90), work=mc("one whole", "one half", "one quarter"),
              a="B. one half"),
-        dict(stars=2, prompt="Find half of 16.", svg=array(2, 8, split="v", r=13, gap=8), work=big(f"{H} of 16 = {{B}}"), a="8"),
+        dict(stars=2, prompt="Find half of 16.", svg=W(array(2, 8, r=13, gap=8)), work=big(f"{H} of 16 = {{B}}"), a="8"),
         dict(stars=2, prompt="Find half of 20. Write the number in each part.", svg=W(numbar(2, whole=20, w=320)), work=big(f"{H} of 20 = {{B}}"),
              a="10 (10 in each part)"),
         dict(stars=2, prompt="Circle all the shapes with half shaded.", wide=True,
@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Odd numbers as “find a half” questions (only to say “1 is left over”). Quarters (next lessons). Division symbols.",
     strands=["addition (fluency)", "shape (last term)", "add tens (last month)", "equal parts (last week)"],
     checks=["A circle with 1 of 2 equal parts shaded: yes, 1 half.", "6 counters on 2 plates: 3 and 3.", "3 and 4: not equal."],
-    gate="if a student cannot make 2 equal groups, they cannot find a half. Run the TA pre-teach first: share 8 bean bags into 2 hoops, then other even amounts.",
+    gate="if a student cannot make 2 equal groups, they cannot find a half. Run the instructional assistant pre-teach first: share 8 bean bags into 2 hoops, then other even amounts.",
     vocab=[("half", "1 of 2 equal parts or groups"), ("equal groups", "the same number in each group"), ("share", "give out one at a time")],
     words=["“To find half, share into how many equal groups?”", "“One for this group, one for that group.”",
            "“How many in ONE group? That is half.”", "“Half of 8 is 4: 4 and 4 make 8.”"],
@@ -140,16 +140,16 @@ attach(L, {
           ["Draw 1 counter on each plate.", "Keep going: one here, one there.", "Stop at 6. Count each plate: 3 and 3."],
           "Frame: “3 on each plate. The groups are equal.”", "Give 6 real counters and 2 plates.",
           "Drawing 6 on each plate. Response: “6 altogether. Share them.”", tools=[EG(2, 3), CT(6)],
-          stuck="Gate: if equal sharing is not secure, run the TA pre-teach (bean bags into 2 hoops)."),
+          stuck="Gate: if equal sharing is not secure, run the instructional assistant pre-teach (bean bags into 2 hoops)."),
         N("In this problem we check if 2 groups are equal.", "3 and 4 are not the same number, so the groups are not equal.",
           ["Count plate 1: 3.", "Count plate 2: 4.", "Same? No. Circle no."], "Frame: “The groups are not equal.”",
           "Line up the counters in 2 rows to match one to one.", "Circling yes because there are 2 groups. Response: “Count each group.”",
           tools=[CT(7)]),
     ],
     "ido": [
-        N("In this problem we share 8 sweets into 2 equal groups.", "Dealing one at a time makes the groups equal; 1 group of 4 is half of 8.",
-          ["Count the sweets: 8 altogether.", "Deal one at a time onto 2 plates.", "Count 1 plate: 4.", "Say “Half of 8 is 4.”"],
-          "Point to the whole, then to 1 plate. Frame: “Half of 8 is 4.”", "Deal real sweets or counters onto 2 plates.",
+        N("In this problem we share 8 candies into 2 equal groups.", "Dealing one at a time makes the groups equal; 1 group of 4 is half of 8.",
+          ["Count the candies: 8 altogether.", "Deal one at a time onto 2 plates.", "Count 1 plate: 4.", "Say “Half of 8 is 4.”"],
+          "Point to the whole, then to 1 plate. Frame: “Half of 8 is 4.”", "Deal real candies or counters onto 2 plates.",
           "Writing 8 (both plates). Response: “Half is ONE group.”", say="“To find half, share into how many equal groups?”",
           student="“There are 8 altogether. I share into 2 equal groups. Half of 8 is 4.”", tools=[EG(2, 4, "sweets"), CT(8)]),
         N("In this problem we use a bar to find half of 10.", "The bar is the whole, 10, cut into 2 equal parts: each part is half, 5.",
@@ -381,7 +381,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is a half shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: yes', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
-        dict(mode='build', prompt='Put 6 counters on 2 plates, then make the groups equal.', correct_when='Builds it: 3 on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),
+        dict(mode='build', prompt='Put 6 counters on 2 plates, then make the groups equal.', correct_when='Builds it: 3 on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': '?', 'total': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: no (3 and 4)', tool={'k': 'counters', 'n': 7}),
     ],
     "ido": [
@@ -392,8 +392,8 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can 7 be shared into 2 equal groups?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 and 4: 1 is left over.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),
-        dict(mode='build', prompt='Use fraction strips to show half of the rectangle.', correct_when='Builds it: Color 1 of the 2 equal parts.', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
-        dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '2 quarters', '1 half', '1 whole'], answer='1 half', correct_when='Points to or taps 1 half: C. one half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
+        dict(mode='build', prompt='Use fraction strips to show half of the rectangle.', correct_when='Builds it: Color 1 of the 2 equal parts.', tool={'k': 'fractionbar', 'den': 2, 'shaded': 0}),
+        dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '1 third', '1 half', '1 whole'], answer='1 half', correct_when='Points to or taps 1 half: C. one half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),

@@ -1,0 +1,149 @@
+{
+ "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to follow a rule to find the next numbers in a pattern.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to follow a rule to find the next numbers in a pattern.",
+    "mistake": "Changes the jump part way: writes 5, 10, 15, 21."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4,682 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 48 · 2: 20 cm · 3: 5,000 · 4: 8:45",
+    "mistake": "Writes 4,000: rounds down when the hundreds digit is 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 4,682 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 48 · 2: 20 cm · 3: 5,000 · 4: 8:45",
+    "mistake": "Writes 4,000: rounds down when the hundreds digit is 6."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the next 2 numbers?",
+   "look_for": {
+    "right": "5: 25, 30 · 6: 53 · 7: 52",
+    "mistake": "Writes 21, 22: counts in 1s."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What are the next 2 numbers?",
+   "look_for": {
+    "right": "5: 25, 30 · 6: 53 · 7: 52",
+    "mistake": "Writes 21, 22: counts in 1s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do after we write the pattern?",
+   "look_for": {
+    "right": "Check that the jump is the same every time.",
+    "mistake": "Does not check the jumps."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Add 2 each time.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "6, 8, 10, 12, 14, 16",
+    "mistake": "Writes 11, 12, 13 after 10: adds 1, not 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Subtract 4 each time.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "71, 67, 63, 59, 55",
+    "mistake": "Writes 75, 79: adds 4 instead of subtracting."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Times 2 means double.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "3, 6, 12, 24, 48",
+    "mistake": "Adds 2: writes 5, 7, 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Hop 8, then write the number.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "18, 26, 34, 42, 50, 58",
+    "mistake": "Writes 25: adds 7, not 8."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Only the tens digit changes.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "30, 20",
+    "mistake": "Writes 39 after 40: subtracts 1, not 10."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find what happens each time.",
+   "ask": "What is the rule?",
+   "look_for": {
+    "right": "Rule: subtract 2. 19, 17",
+    "mistake": "Writes add 2: does not see that the numbers get smaller."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check each jump against the rule.",
+   "ask": "Which jump is wrong?",
+   "look_for": {
+    "right": "The jump from 15 to 21 is + 6. The 4th number should be 20.",
+    "mistake": "Agrees with Tiny: does not check the last jump."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the next numbers?",
+   "look_for": {
+    "right": "1: 15, 21, 27, 33 · 2: Subtract 4. 34",
+    "mistake": "Adds 5, not 6, after the first jump."
+   }
+  }
+ ]
+}

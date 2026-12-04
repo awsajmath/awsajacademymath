@@ -1,0 +1,149 @@
+{
+ "slug": "g5-long-division-with-remainders",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use long division with remainders.",
+   "ask": "What must a remainder be?",
+   "look_for": {
+    "right": "Less than the number we divide by.",
+    "mistake": "Leaving a remainder bigger than the divisor."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 936 ÷ 4?",
+   "look_for": {
+    "right": "1: 108 · 2: 234 · 3: 40,000 · 4: 38 cm",
+    "mistake": "Writes 231 r 2: forgets to carry the 1 from 13 ÷ 4 into the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the 4 worth in 2,048,300?",
+   "look_for": {
+    "right": "1: 108 · 2: 234 · 3: 40,000 · 4: 38 cm",
+    "mistake": "Says 4,000 for 3: miscounts the places in 2,048,300."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 13 ÷ 4?",
+   "look_for": {
+    "right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40",
+    "mistake": "Writes 3 for 6: drops the 1 counter left over."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 800 ÷ 20?",
+   "look_for": {
+    "right": "5: 48, 64, 80, 96, 112, 128 · 6: 3 r 1 · 7: 40",
+    "mistake": "Writes 400: divides 800 by 2, not by 20."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Divide, multiply, subtract, bring down, and check the remainder.",
+   "ask": "When do we round up the answer?",
+   "look_for": {
+    "right": "When we need 1 more group for the leftovers.",
+    "mistake": "Always dropping the remainder."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Use the multiples of 16.",
+   "ask": "What is 359 ÷ 16?",
+   "look_for": {
+    "right": "22 r 7",
+    "mistake": "Writes 21 r 23: stops at 16 × 21 = 336, but 23 is more than 16."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Every person needs a seat.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "15 r 5, so 16 tables",
+    "mistake": "Writing 15 and leaving 5 people standing."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Only full bags count.",
+   "ask": "How many full bags?",
+   "look_for": {
+    "right": "14 r 4, so 14 full bags",
+    "mistake": "Rounding up to 15 bags."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use the multiples of 14.",
+   "ask": "What is 764 ÷ 14?",
+   "look_for": {
+    "right": "54 r 8",
+    "mistake": "Writes 53 r 22: stops at 14 × 53 = 742, but 22 is more than 14."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at Tiny's remainder and the divisor.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False: 19 is greater than 17, so divide once more. 835 ÷ 17 = 49 r 2.",
+    "mistake": "Circles True: does not compare the remainder 19 with 17."
+   }
+  },
+  {
+   "n": 12,
+   "say": "All the cupcakes need a box.",
+   "ask": "How many boxes are needed?",
+   "look_for": {
+    "right": "c) 26 (380 ÷ 15 = 25 r 5: round up)",
+    "mistake": "Circles a) 25: leaves the 5 extra cupcakes with no box."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Use the multiples of 18, and write a digit for every step.",
+   "ask": "What is 1,840 ÷ 18?",
+   "look_for": {
+    "right": "102 r 4",
+    "mistake": "Writing 12 r 4 and missing the 0."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "What is 760 ÷ 15?",
+   "look_for": {
+    "right": "1: 50 r 10 · 2: 63 r 1 · 3: a) 5 and b) 11 (a remainder must be less than 12) · 4: 43 r 0 (it divides exactly) · 5: 34 tables (404 ÷ 12 = 33 r 8: round up) · 6: 27 full bags (650 ÷ 24 = 27 r 2: round down) · 7: QR 528 (650 ÷ 15 = 43 r 5, so 44 packs; 44 × 12 = 528) · 8: 32 (1,571 − 3 = 1,568; 1,568 ÷ 49 = 32)",
+    "mistake": "Writing 5 r 10 and missing the 0."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which remainders are possible when we divide by 12?",
+   "look_for": {
+    "right": "1: 50 r 10 · 2: 63 r 1 · 3: a) 5 and b) 11 (a remainder must be less than 12) · 4: 43 r 0 (it divides exactly) · 5: 34 tables (404 ÷ 12 = 33 r 8: round up) · 6: 27 full bags (650 ÷ 24 = 27 r 2: round down) · 7: QR 528 (650 ÷ 15 = 43 r 5, so 44 packs; 44 × 12 = 528) · 8: 32 (1,571 − 3 = 1,568; 1,568 ÷ 49 = 32)",
+    "mistake": "Circles 12: forgets that 12 left over makes 1 more group of 12."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many boxes are needed for 500 cookies?",
+   "look_for": {
+    "right": "1: 46 r 6 · 2: 28 boxes (500 ÷ 18 = 27 r 14: round up)",
+    "mistake": "Writing 27 and leaving cookies out."
+   }
+  }
+ ]
+}

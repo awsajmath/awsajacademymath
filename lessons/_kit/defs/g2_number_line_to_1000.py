@@ -87,7 +87,7 @@ L["guide_url"] = guide_url("G2", 1, 10)
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The value of each interval depends on the start, the end and how many intervals there are: “The start is ___. The end is ___. There are ___ intervals. Each interval is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the marks. Not every line counts in 100s: 50s, 10s, 20s and 1s too. Label the marks first.</div>
-<h4>Key model</h4><p>One number line, start and end labelled; label every mark before placing a number.</p>
+<h4>Key model</h4><p>One number line, start and end labeled; label every mark before placing a number.</p>
 <h4>Avoid</h4><p>Estimating positions (next step): here every value is exact.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, doubling, arrays, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a 0 to 100 line in 10s.</li><li>Count in 100s.</li><li>Count in 50s.</li></ul>

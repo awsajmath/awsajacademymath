@@ -104,7 +104,7 @@ L["guide"] = guide(
     stuck="Give the shape with every side labeled; then remove one label at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Colored pencils for ticking sides. Grid areas: write each step.",
     skip="Protect: label every side, add once, write the unit. Leave ★★★ 8 (mixed units) for fast finishers.",
-    exits=["7 cm by 4 cm: 22 cm. Adds all 4 sides and writes the unit.", "Octagon, 8 sides of 5 inches: 40 inches (the CCSS test item type)."],
+    exits=["7 cm by 4 cm: 22 cm. Adds all 4 sides and writes the unit.", "Octagon, 8 sides of 5 inches: 40 inches (the CCSS assessment item type)."],
     show="Show Rosie's “6 + 4 = 10”. “What did Rosie forget? What is the perimeter?”",
     stems="“Opposite sides are equal.” “The missing side is ___ cm because ___.” “The perimeter is ___ cm.”",
     support="Shape cards with labeled sides, colored pencils for ticks, rulers, squared paper.")
@@ -183,7 +183,7 @@ attach(L, {
         N("In this problem we find the perimeter of a rectangle.", "7 + 4 + 7 + 4 = 22 cm.", "Read it aloud.", "Allow labeling the sides.",
           "Writing 11. Note it; reteach all 4 sides.", reveals="Adds all 4 sides and writes the unit."),
         N("In this problem we find the perimeter of an octagon.", "8 equal sides of 5 inches: 40 inches.", "Read it aloud. Point to “8 equal sides”.",
-          "Allow counting in 5s on fingers.", "Writing 5 or 13. Note it; reteach equal sides.", reveals="Uses equal sides (the CCSS test format)."),
+          "Allow counting in 5s on fingers.", "Writing 5 or 13. Note it; reteach equal sides.", reveals="Uses equal sides (the CCSS assessment format)."),
     ],
 })
 

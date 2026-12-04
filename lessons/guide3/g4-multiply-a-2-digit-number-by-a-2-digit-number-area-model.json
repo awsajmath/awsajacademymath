@@ -1,0 +1,167 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to multiply 2 two-digit numbers with an area model.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply 2 two-digit numbers with an area model.",
+    "mistake": "Multiplies only the tens and the ones: writes 23 × 57 = 20 × 50 + 3 × 7."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 46 × 3?",
+   "look_for": {
+    "right": "1: 42 · 2: 138 · 3: 4,400 · 4: 424",
+    "mistake": "Writes 128: forgets the exchanged ten."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 46 × 3?",
+   "look_for": {
+    "right": "1: 42 · 2: 138 · 3: 4,400 · 4: 424",
+    "mistake": "Writes 128: forgets the exchanged ten."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 30 × 40?",
+   "look_for": {
+    "right": "5: 390 · 6: 1,200 · 7: 6",
+    "mistake": "Writes 120: forgets a 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 30 × 40?",
+   "look_for": {
+    "right": "5: 390 · 6: 1,200 · 7: 6",
+    "mistake": "Writes 120: forgets a 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many parts does the area model have?",
+   "look_for": {
+    "right": "4 parts: multiply in each part, then add.",
+    "mistake": "Writes 230 for 26 × 15: multiplies only 20 × 10 and 6 × 5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "12 is 10 and 2.",
+   "ask": "What is 12 × 5?",
+   "look_for": {
+    "right": "50 + 10 = 60",
+    "mistake": "Writes 52: adds 50 + 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split both numbers into tens and ones.",
+   "ask": "What is 26 × 15?",
+   "look_for": {
+    "right": "200 + 60 + 100 + 30 = 390",
+    "mistake": "Writes 230: multiplies only 20 × 10 and 6 × 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply in all 4 parts, then add.",
+   "ask": "What is 14 × 21?",
+   "look_for": {
+    "right": "200 + 80 + 10 + 4 = 294",
+    "mistake": "Writes 214: leaves out 4 × 20 = 80."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply in all 4 parts, then add.",
+   "ask": "What is 42 × 32?",
+   "look_for": {
+    "right": "1,200 + 60 + 80 + 4 = 1,344",
+    "mistake": "Writes 1,204: leaves out 2 parts."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Multiply in all 4 parts, then add.",
+   "ask": "What is 34 × 23?",
+   "look_for": {
+    "right": "600 + 90 + 80 + 12 = 782",
+    "mistake": "Writes 612: leaves out 2 parts."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Draw the area model for 23 × 57 and check each part.",
+   "ask": "Is Eva right?",
+   "look_for": {
+    "right": "False. Eva missed 20 × 7 and 3 × 50. 1,000 + 140 + 150 + 21 = 1,311.",
+    "mistake": "Agrees with Eva: uses only 2 parts."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Split both numbers, then multiply in 4 parts.",
+   "ask": "What is 32 × 46?",
+   "look_for": {
+    "right": "1,472 (1,200 + 180 + 80 + 12)",
+    "mistake": "Writes 1,212: leaves out 2 parts."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 26 × 31?",
+   "look_for": {
+    "right": "1: 600 + 180 + 20 + 6 = 806 · 2: a) 30 × 6 and 4 × 20",
+    "mistake": "Writes 606: leaves out 20 × 1 and 6 × 30."
+   }
+  },
+  {
+   "n": 17,
+   "say": "First estimate: 40 × 30 = 1,200.",
+   "ask": "What is 38 × 27?",
+   "look_for": {
+    "right": "1,026 (600 + 160 + 210 + 56)",
+    "mistake": "Writes 656: leaves out 2 parts."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply, multiply, then add.",
+   "ask": "How much does the class pay?",
+   "look_for": {
+    "right": "QR 576 (15 × 24 = 360; 12 × 18 = 216; 360 + 216 = 576)",
+    "mistake": "Stops after the tickets: writes QR 360."
+   }
+  }
+ ]
+}

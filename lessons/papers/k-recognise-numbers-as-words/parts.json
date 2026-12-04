@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-recognise-numbers-as-words",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-recognise-numbers-as-words/warmup-core.json",
+    "support": "lessons/papers/k-recognise-numbers-as-words/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-recognise-numbers-as-words/homework-core.json",
+    "support": "lessons/papers/k-recognise-numbers-as-words/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"slug": "pk-give-instructions-to-build",
+ "slides": [
+  {"n": 1, "say": "Today we tell a friend where to put things.", "ask": "What words tell where a thing goes?", "look_for": {"right": "Next to, on top of, under, inside.", "mistake": "Says there or here and points."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which pencil is longer?", "look_for": {"right": "1: 6 · 2: the blue pencil (on top) · 3: 3 and 3 (the left domino) · 4: 3 and 3 (on top)", "mistake": "Circles the red pencil for longer."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which plates are fair?", "look_for": {"right": "1: 6 · 2: the blue pencil (on top) · 3: 3 and 3 (the left domino) · 4: 3 and 3 (on top)", "mistake": "Circles 4 and 2: does not count each plate."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which cat is under the table?", "look_for": {"right": "A: the second picture (the cat is under the table) · B: the tower on the right (blue, red, yellow)", "mistake": "Circles the cat on the table."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What color is the bottom cube?", "look_for": {"right": "A: the second picture (the cat is under the table) · B: the tower on the right (blue, red, yellow)", "mistake": "Picks the same colors in the wrong order."}},
+  {"n": 6, "say": "Say the position word, because your friend cannot see.", "ask": "Where did you put the hay?", "look_for": {"right": "I have put the hay next to the fence.", "mistake": "Points and says there, with no position word."}},
+  {"n": 7, "say": "I tell the builder where the hay goes.", "ask": "Where is the hay?", "look_for": {"right": "The builder puts the hay next to the fence.", "mistake": "Puts the hay inside the fence, not next to it."}},
+  {"n": 8, "say": "I tell the builder where the cow goes.", "ask": "Where is the cow?", "look_for": {"right": "The builder puts the cow under the tree.", "mistake": "Puts the cow next to the tree."}},
+  {"n": 9, "say": "Tell the builder where the sheep goes.", "ask": "Where does the sheep go?", "look_for": {"right": "The sheep goes inside the fence.", "mistake": "Points over the screen, with no position word."}},
+  {"n": 10, "say": "Tell the builder where the hen goes.", "ask": "Where does the hen go?", "look_for": {"right": "The hen goes on top of the hay.", "mistake": "Says near the hay: the builder puts the hen next to it."}},
+  {"n": 11, "say": "Look at the cow on each farm.", "ask": "Are the farms the same?", "look_for": {"right": "Different: the cow is next to the tree, not under it.", "mistake": "Says the same after a quick look."}},
+  {"n": 12, "say": "Listen to each step and build my tower.", "ask": "What goes on top of the blue?", "look_for": {"right": "Blue at the bottom, red on the blue, yellow on the red.", "mistake": "Guesses ahead before the next step."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which cow is under the tree?", "look_for": {"right": "1: the top picture (the cow is under the tree) · 2: the bottom picture (the dog is in front of the hay)", "mistake": "Circles the cow next to the tree."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which dog is in front of the hay?", "look_for": {"right": "1: the top picture (the cow is under the tree) · 2: the bottom picture (the dog is in front of the hay)", "mistake": "Circles the dog behind: it looks higher."}},
+  {"n": 15, "say": "Tell me where the sheep goes, then place the hen.", "ask": "Where does the sheep go?", "look_for": {"right": "An instruction like: Put the sheep inside the fence.", "mistake": "Says there, with no position word."}},
+  {"n": 16, "say": "Draw a hen on top of the hay.", "ask": "Where is the hen?", "look_for": {"right": "A hen drawn on top of the hay.", "mistake": "Draws the hen next to the hay."}},
+  {"n": 17, "say": "Compare the 2 farms.", "ask": "What is different?", "look_for": {"right": "The hen: on top of the hay, then in front of it.", "mistake": "Circles the cow, but it is under the tree on both."}}
+ ]}

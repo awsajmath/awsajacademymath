@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/warmup-core.json",
+    "support": "lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/homework-core.json",
+    "support": "lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/homework-support.json"
+   }
+  }
+ ]
+}

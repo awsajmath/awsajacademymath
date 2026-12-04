@@ -1,0 +1,203 @@
+{
+ "slug": "g4-area-of-compound-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the area of a compound shape.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the area of a compound shape.",
+    "mistake": "Multiplies the two longest sides: treats the shape as one big rectangle."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is a rectangle a regular polygon?",
+   "look_for": {
+    "right": "1: 56 · 2: no · 3: 5/8 · 4: 20 cm",
+    "mistake": "Says yes: thinks a rectangle has all sides equal."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is a rectangle a regular polygon?",
+   "look_for": {
+    "right": "1: 56 · 2: no · 3: 5/8 · 4: 20 cm",
+    "mistake": "Says yes: thinks a rectangle has all sides equal."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the area of a 5 by 3 rectangle on a cm grid?",
+   "look_for": {
+    "right": "5: 15 cm² · 6: 42 · 7: 36 m²",
+    "mistake": "Writes 16 cm: finds the perimeter, not the area."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the area of a 5 by 3 rectangle on a cm grid?",
+   "look_for": {
+    "right": "5: 15 cm² · 6: 42 · 7: 36 m²",
+    "mistake": "Writes 16 cm: finds the perimeter, not the area."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find the area of a compound shape?",
+   "look_for": {
+    "right": "Split it into 2 rectangles, find each area, then add.",
+    "mistake": "Writes 64 cm²: multiplies 8 × 8 as if it is one big rectangle."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Split the shape into A and B, then add the 2 areas.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "A 16, B 30, total 46 cm²",
+    "mistake": "Writes 64 cm²: multiplies 8 × 8 as if it is one big rectangle."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split it a new way and check the total.",
+   "ask": "Is the area the same?",
+   "look_for": {
+    "right": "A 6, B 40, total 46 cm²: the same",
+    "mistake": "Thinks a new split gives a new area."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the whole rectangle, then take away the cut-out.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "48 − 12 = 36 m²",
+    "mistake": "Writes 60 m²: adds the cut-out."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the squares, or split and multiply.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "18 cm²",
+    "mistake": "Writes 20 cm²: counts the stem as 4 rows, so 2 squares are counted twice."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split the L shape into 2 rectangles.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "54 m²",
+    "mistake": "Writes 90 m²: multiplies 10 × 9 as if it is one big rectangle."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the missing side first, then find the area.",
+   "ask": "What are the missing length and the area?",
+   "look_for": {
+    "right": "4 cm; 33 cm²",
+    "mistake": "Writes 49 cm²: multiplies 7 × 7 and forgets the missing corner."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the calculation that splits the shape into 2 rectangles.",
+   "ask": "Which calculation finds the area?",
+   "look_for": {
+    "right": "a) 4 × 9 + 6 × 3",
+    "mistake": "Picks c) 10 × 9: treats the shape as one big rectangle."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: A 24, B 12, total 36 cm² · 2: False. A corner is missing. The area is 16 + 30 = 46 cm². · 3: 96 − 12 = 84 m²",
+    "mistake": "2: circles True: multiplies 8 × 8 and does not see the missing corner."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: A 24, B 12, total 36 cm² · 2: False. A corner is missing. The area is 16 + 30 = 46 cm². · 3: 96 − 12 = 84 m²",
+    "mistake": "2: circles True: multiplies 8 × 8 and does not see the missing corner."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the area of the shape in problem 1?",
+   "look_for": {
+    "right": "1: 46 cm² · 2: 36 m²",
+    "mistake": "1: writes 64 cm²: multiplies 8 × 8 and forgets the missing corner."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the calculation that splits the shape into 2 rectangles.",
+   "ask": "Which calculation finds the area?",
+   "look_for": {
+    "right": "a) 4 × 9 + 6 × 3",
+    "mistake": "Picks c) 10 × 9: treats the shape as one big rectangle."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Split, multiply and add, then count to check.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "16 cm²",
+    "mistake": "Counts only the squares around the edge."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the whole area, then take away the cut-out.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "70 − 12 = 58 m²",
+    "mistake": "Writes 82 m²: adds the cut-out."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the missing side first.",
+   "ask": "What are the missing length and the area?",
+   "look_for": {
+    "right": "4 cm; 51 cm²",
+    "mistake": "Writes ? = 3 cm: copies the 3 cm side, but ? is 9 − 5 = 4."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work out each one and circle all that give 36.",
+   "ask": "Which calculations give the area?",
+   "look_for": {
+    "right": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5 (all 36)",
+    "mistake": "Circles 7 × 8: treats the shape as one rectangle."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Plan 2 rectangles first.",
+   "ask": "How can you make a shape with an area of 20 squares?",
+   "look_for": {
+    "right": "any rectilinear shape of 20 squares (e.g. 4 × 4 + 2 × 2)",
+    "mistake": "Draws 1 rectangle, not a compound shape."
+   }
+  }
+ ]
+}

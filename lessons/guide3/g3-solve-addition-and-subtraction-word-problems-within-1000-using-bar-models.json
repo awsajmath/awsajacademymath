@@ -1,0 +1,23 @@
+{"slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+ "slides": [
+  {"n": 1, "say": "Today we draw a bar model to solve add and subtract word problems.", "ask": "When do we subtract?", "look_for": {"right": "When we know the whole and one part.", "mistake": "Adds every number in the story without drawing the bar."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 8?", "look_for": {"right": "1: 70 · 2: 56 · 3: 600 · 4: multiply by 4: 16", "mistake": "Writes add 4 for the rule in box 4: looks only at 8 to 12."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 400 + 200?", "look_for": {"right": "1: 70 · 2: 56 · 3: 600 · 4: multiply by 4: 16", "mistake": "Rounds 398 to 300: rounds down every time."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 200 more than 345?", "look_for": {"right": "5: 545 · 6: 350 · 7: 70", "mistake": "Writes 365 for problem 5: adds 20, not 200."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 250 less than 600?", "look_for": {"right": "5: 545 · 6: 350 · 7: 70", "mistake": "Writes 450 for problem 6: takes 150, not 250."}},
+  {"n": 6, "say": "Draw the bar, write what you know, and mark the unknown.", "ask": "Do we know the parts or the whole?", "look_for": {"right": "The parts, 268 and 245, so we add to find the whole.", "mistake": "Subtracts because the bar has 2 numbers."}},
+  {"n": 7, "say": "I know both parts, so I add.", "ask": "What is 268 + 245?", "look_for": {"right": "268 + 245 = 513 children", "mistake": "Writes 413: forgets the new hundred."}},
+  {"n": 8, "say": "I know the whole and a part, so I subtract.", "ask": "What is 520 − 185?", "look_for": {"right": "520 − 185 = 335 bottles", "mistake": "Writes 705: adds instead of subtracts."}},
+  {"n": 9, "say": "I draw 2 bars to find how many more.", "ask": "What is 450 − 280?", "look_for": {"right": "450 − 280 = 170 more pages", "mistake": "Writes 730: adds the two bars."}},
+  {"n": 10, "say": "The library gets more books, so let's add.", "ask": "What is 376 + 158?", "look_for": {"right": "376 + 158 = 534 books", "mistake": "Writes 424: forgets to exchange."}},
+  {"n": 11, "say": "We know the whole and one part.", "ask": "What is 800 − 345?", "look_for": {"right": "800 − 345 = 455 white chickens", "mistake": "Writes 1,145: adds instead of subtracts."}},
+  {"n": 12, "say": "Let's draw 2 bars to compare the ropes.", "ask": "What is 625 − 390?", "look_for": {"right": "625 − 390 = 235 cm", "mistake": "Writes 1,015 cm: adds the two ropes."}},
+  {"n": 13, "say": "Omar says 412 + 297 = 609; let's round to check.", "ask": "What is 400 + 300?", "look_for": {"right": "About 700, so 609 does not make sense; 412 + 297 = 709.", "mistake": "Says it makes sense: does not estimate first."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "Do we add or subtract in problem 1?", "look_for": {"right": "1: 377 cars · 2: 440 seats · 3: 220 more · 4: 126 seats · 5: 187 pens", "mistake": "Writes 274 for 304 − 178: takes the smaller digit from the bigger."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How did you solve problem 5?", "look_for": {"right": "1: 377 cars · 2: 440 seats · 3: 220 more · 4: 126 seats · 5: 187 pens", "mistake": "Writes 322 for 5: takes away only Monday's pens."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Do we add or subtract to find the children?", "look_for": {"right": "1: 663 books · 2: 375 children", "mistake": "Writes 1,145 for 2: adds 760 + 385."}},
+  {"n": 17, "say": "Omar says 412 + 297 = 609; let's round to check.", "ask": "What is 400 + 300?", "look_for": {"right": "About 700, so 609 does not make sense; 412 + 297 = 709.", "mistake": "Says it makes sense: does not estimate first."}},
+  {"n": 18, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
+  {"n": 19, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
+  {"n": 20, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
+ ]}

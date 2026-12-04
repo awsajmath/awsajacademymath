@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting the numbers instead of the jumps; jumping forwards.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count to 50 (last month), number line to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count backwards: 8, 7, 6, 5.</li><li>Find a number on a number line: circle 6.</li><li>Take away by crossing out: 7 cross out 2 leaves 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting backwards from 10 is shaky, practice it on a number track first (TA pre-teach), then the number line.</div>""",
+<div class="dnm"><b>Gate:</b> if counting backwards from 10 is shaky, practice it on a number track first (instructional assistant pre-teach), then the number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>count back</b> = jump back 1 each time</li><li><b>take away (−)</b> = some go away</li></ul>
 <h4>Teacher words</h4><ul><li>“Where do we start? Circle it.”</li><li>“How many jumps back?”</li><li>“Jump, then say the number you land on.”</li><li>“What number do you land on?”</li></ul>
 <h4>Routine</h4><p>Circle, jump, say, write. Act it out: students walk back along a floor number line.</p>""",

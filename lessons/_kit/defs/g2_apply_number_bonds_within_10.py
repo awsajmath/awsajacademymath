@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Column methods and exchanging. This is mental, related facts only. Avoid the trick “just add a zero”: say “6 tens is 60”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), money (last term), fractions (last month), odd and even (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10 (10 − 7).</li><li>Missing part in a part-whole model.</li><li>4 tens = 40.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not recalled, stay here. Run the TA pre-teach (ten frame, all bonds to 10) before using tens.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not recalled, stay here. Run the instructional assistant pre-teach (ten frame, all bonds to 10) before using tens.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number bond</b> = 2 parts that make a whole</li><li><b>tens</b> = groups of 10</li><li><b>hundreds</b> = groups of 100</li></ul>
 <h4>Teacher words</h4><ul><li>“What fact do you already know?”</li><li>“The digits are the same. What has changed?”</li><li>“If you know 4 + 2 = 6, what is 40 + 20? How do you know?”</li></ul>
 <h4>Routine</h4><p>Know it, build it in ones, change the unit, say it, write it.</p>""",
@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “7 and ___ make 10.”",
         tier2="Fill a ten frame with 10 counters. Take 7 off. Count the ones left.",
         watch="Answering 17 (adding). Response: “Minus means take away. Show 10. Take 7 away.”",
-        stuck="Gate: if bonds to 10 are not recalled, run the TA pre-teach first."),
+        stuck="Gate: if bonds to 10 are not recalled, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find a missing part. The whole is 8.",
         steps=["Point to the whole: 8.", "Point to the part: 5.", "5 and what make 8? Write 3."],
         tools=[{"k": "partwhole", "whole": 8, "parts": [5, "?"]}, {"k": "counters", "n": 8}],

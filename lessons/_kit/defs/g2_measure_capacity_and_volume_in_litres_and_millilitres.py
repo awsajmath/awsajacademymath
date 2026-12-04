@@ -83,7 +83,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will read jugs in liters and milliliters. We find what 1 interval is worth."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, grid paper for box 3 and a kg and g chart for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 8 · Measure capacity and volume in litres and millilitres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 8 · Measure capacity and volume in liters and milliliters"
 L["guide_url"] = "https://drive.google.com/file/d/1vQ7IUscq3DFVmijBTyEawa6-HjwT-Z44/view"
 L["guide"] = guide(
     one="A jug scale is a number line: 1 L = 1,000 mL, so we find what 1 interval is worth, then read the level: “There are ___ intervals; each is ___ mL; the volume is ___ L and ___ mL.”",

@@ -69,7 +69,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number.", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
-        dict(wide=True, prompt="Tiny says the number is 14. What is the number?", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
+        dict(wide=True, prompt="Tiny says the number is 14. Is Tiny right? What is the number?", svg=B10(8, 6), work=yes_no() + eq("The number is {B}."), a="No. 86 (8 tens and 6 ones)"),
     ],
 )
 
@@ -82,7 +82,7 @@ L["warm4"] = [
     W('Count in 5s.' + eq("10, 15, {S}"), "20", "Count in 5s: 10, 15, ___", "Counting", "last week"),
 ]
 
-L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognize tens and ones"
 L["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
 L["guide"] = dict(_ls.G1["guide"])
 L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), length (last term), count on (last month), count in 5s (last week).</p>"""

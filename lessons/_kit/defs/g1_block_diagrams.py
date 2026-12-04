@@ -3,6 +3,7 @@ Sources: WRM Y2 Summer Block 3 (Statistics) Step 3 teaching slides, worksheet, a
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: block diagrams with a scale up the side (each block
 is 1), empty columns to shade from a table or a tally chart, big and uncluttered for SPED / ELL Grade 1 students.
 Test formats added: circle all, explain why, how many in all and how many more (1.MD.C.4). Year build yb36 (24 Nov)."""
+import svg
 from lessons import yes_no
 from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, blocks)
 
@@ -51,8 +52,8 @@ L = dict(
         dict(prompt="Find how many more like yellow than red.", svg=COL, work=big("{B} more"), a="11 − 5 = 6 more",
              notes="Count the gap from the top of red (5) up to the top of yellow (11): 6."),
         dict(prompt="Shade the block diagram. Use the table.",
-             svg=blocks(["football", "tennis", "running"], [None, None, None], top=10, cw=110, lab_fs=20),
-             work=vis(dtable(["Sport", "Children"], [["football", 8], ["tennis", 5], ["running", 2]], widths=[170, 150])),
+             svg=svg.side_by_side(dtable(["Sport", "Children"], [["football", 8], ["tennis", 5], ["running", 2]], widths=[170, 150]),
+                                  blocks(["football", "tennis", "running"], [None, None, None], top=10, cw=110, lab_fs=20), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              a="football 8, tennis 5, running 2 blocks", notes="SAY: “Find 8 on the scale first. Then shade up to it.”"),
     ],
     youdo=[
@@ -61,8 +62,8 @@ L = dict(
         dict(stars=1, prompt="Shade 4 blocks for red.", svg=blocks(["red"], [None], top=6, cw=110, bh=32, fs=24), a="4 blocks shaded"),
         dict(stars=2, prompt="Find how many more chose a dog than a cat.", svg=PET, work=big("{B} more"), a="8 − 6 = 2 more"),
         dict(stars=2, prompt="Shade the block diagram. Use the tally chart.",
-             svg=blocks(["scissors", "eraser", "pen"], [None, None, None], top=10, cw=110, lab_fs=20),
-             work=vis(dtable(["Item", "Tally"], [["scissors", ("t", 4)], ["eraser", ("t", 9)], ["pen", ("t", 6)]], widths=[160, 200])),
+             svg=svg.side_by_side(dtable(["Item", "Tally"], [["scissors", ("t", 4)], ["eraser", ("t", 9)], ["pen", ("t", 6)]], widths=[160, 200]),
+                                  blocks(["scissors", "eraser", "pen"], [None, None, None], top=10, cw=110, lab_fs=20), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              a="scissors 4, eraser 9, pen 6 blocks"),
         dict(stars=2, prompt="Circle all the pets chosen by more than 5 children.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="cat and dog"),
         dict(stars=3, prompt="Find how many children chose a cat, a dog or a bird. Write the number.", svg=PET, work=True, a="6 + 8 + 5 = 19 children"),
@@ -88,7 +89,7 @@ L["guide"] = guide(
     avoid="Counting grid lines. Pictograms where 1 picture is many (a later grade).",
     strands=["addition (fluency)", "data (last week)", "subtraction (last month)", "doubles (last term)"],
     checks=["A column of 6 blocks.", "The tallest tower.", "9 − 7 = 2."],
-    gate="the lesson rests on 1 block is 1. If that is not secure, run the TA pre-teach: count blocks with a finger, then read the scale.",
+    gate="the lesson rests on 1 block is 1. If that is not secure, run the instructional assistant pre-teach: count blocks with a finger, then read the scale.",
     vocab=[("block diagram", "columns of blocks: 1 block is 1"), ("scale", "the numbers up the side"), ("column", "the blocks for one thing")],
     words=["“Each block is 1. Point to the top of the column. Read across to the scale.”", "“Which column is tallest? So which is most popular?”",
            "“How many more? Look at the gap between the 2 columns.”", "“Find the number on the scale first, then shade up to it.”"],
@@ -122,7 +123,7 @@ attach(L, {
     "prereq": [
         N("In this problem we count the shaded blocks.", "Each block is 1, so 6 blocks is 6.", ["Touch each block.", "Count: 6."], "Frame: “There are 6 blocks.”",
           "Build the column with 6 cubes.", "Writing 7 (counting a line). Response: “Count the blocks.”", tools=[{"k": "barchart", "cats": ["A"], "vals": [6], "step": 1, "max": 8}, CT(6)],
-          stuck="Gate: if 1 block is 1 is not secure, run the TA pre-teach first."),
+          stuck="Gate: if 1 block is 1 is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we find the tallest tower.", "The tallest has the most blocks: B, 7.", ["Look at the tops.", "B is highest.", "Circle B."],
           "Frame: “B is the tallest.”", "Build 3 cube towers.", "Circling A (first). Response: “Which top is highest?”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}, CT(7)]),
         N("In this problem we subtract 7 from 9.", "9 − 7: count on from 7 to 9: 2.", ["Start at 7.", "Count on: 8, 9.", "2 jumps: 2."],

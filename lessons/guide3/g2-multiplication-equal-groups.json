@@ -1,0 +1,194 @@
+{
+ "slug": "g2-multiplication-equal-groups",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we make and describe equal groups.",
+   "ask": "What does equal groups mean?",
+   "look_for": {
+    "right": "The same number in each group.",
+    "mistake": "Counting the groups, not the things inside."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 57 + 36?",
+   "look_for": {
+    "right": "1: 46 · 2: 93 · 3: 10:30 · 4: 65 dirhams",
+    "mistake": "Writing 813: not exchanging."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "1: 46 · 2: 93 · 3: 10:30 · 4: 65 dirhams",
+    "mistake": "Writing 4: counting the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Are the groups equal or not equal?",
+   "look_for": {
+    "right": "A: 6 · B: not equal (4, 4 and 3) · C: the same",
+    "mistake": "Saying equal because there are 3 plates."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Does equal mean the same or different?",
+   "look_for": {
+    "right": "A: 6 · B: not equal (4, 4 and 3) · C: the same",
+    "mistake": "Says different for C: mixes up equal and not equal."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count each group to check they are the same.",
+   "ask": "What do we say for 3 plates of 5?",
+   "look_for": {
+    "right": "3 equal groups of 5.",
+    "mistake": "Counting the groups, not the things inside."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count the plates, then the counters on each plate.",
+   "ask": "How many are there altogether?",
+   "look_for": {
+    "right": "3 equal groups of 5. 15 altogether",
+    "mistake": "Saying 3: counting plates, not counters."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I count the dice, then the dots on each one.",
+   "ask": "How many dots are there altogether?",
+   "look_for": {
+    "right": "5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20",
+    "mistake": "Writes 5 + 4 = 9: adds the dice and the dots on one dice."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Color does not matter, only the number in each group.",
+   "ask": "Which pictures show equal groups?",
+   "look_for": {
+    "right": "A and C (A: 2 and 2, color does not matter. C: 4, 4, 4)",
+    "mistake": "Saying different colors make it not equal."
+   }
+  },
+  {
+   "n": 10,
+   "say": "4 groups of 5 is not the same as 5 groups of 4.",
+   "ask": "Which picture shows 4 groups of 5?",
+   "look_for": {
+    "right": "4 groups of 5: middle. 4 groups of 4: bottom. 5 groups of 4: top",
+    "mistake": "Mixing up 4 groups of 5 and 5 groups of 4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Give 1 to each group, again and again.",
+   "ask": "How many go in each group?",
+   "look_for": {
+    "right": "4 in each group",
+    "mistake": "Making unequal groups like 5, 4 and 3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the bags, then the counters in each bag.",
+   "ask": "How many are there altogether?",
+   "look_for": {
+    "right": "4 equal groups of 3. 3 + 3 + 3 + 3 = 12",
+    "mistake": "Writing 3 + 4 = 7: adding the two numbers."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How do you describe the groups in problem 1?",
+   "look_for": {
+    "right": "1: 4 equal groups of 3 · 2: 4 equal groups of 5 · 3: 2 coins in each group · 4: a) 0 (5 groups of 0 is 0)",
+    "mistake": "1: writes 12 in the first box: gives the total, not the groups."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many are on 5 plates of 0?",
+   "look_for": {
+    "right": "1: 4 equal groups of 3 · 2: 4 equal groups of 5 · 3: 2 coins in each group · 4: a) 0 (5 groups of 0 is 0)",
+    "mistake": "Circling 5: the number of groups."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many are there altogether?",
+   "look_for": {
+    "right": "3 in each circle · 12 altogether",
+    "mistake": "Writing 4: the groups, not the total."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Count the bags, then the counters in each bag.",
+   "ask": "How many are there altogether?",
+   "look_for": {
+    "right": "4 equal groups of 3. 3 + 3 + 3 + 3 = 12",
+    "mistake": "Writing 3 + 4 = 7: adding the two numbers."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count each group to check they are the same.",
+   "ask": "Is B equal or not equal?",
+   "look_for": {
+    "right": "A equal. B not equal",
+    "mistake": "Circling equal for B because it has 3 plates."
+   }
+  },
+  {
+   "n": 18,
+   "say": "3 groups of 4 has 4 in each group.",
+   "ask": "Which picture shows 3 groups of 4?",
+   "look_for": {
+    "right": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
+    "mistake": "Matching 3 groups of 4 to 4 groups of 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each group of 2 is one column.",
+   "ask": "What is 2 + 2 + 2 + 2?",
+   "look_for": {
+    "right": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+    "mistake": "Circles 2 rows of 4: makes groups of 4, not groups of 2."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Compare 3 in each group with 4 in each group.",
+   "ask": "How many more counters did you draw?",
+   "look_for": {
+    "right": "1 more in each row: 5 more counters (15 to 20)",
+    "mistake": "Writing 1: one counter in total."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the counters in each group of A and B.",
+   "ask": "Is B equal or not equal?",
+   "look_for": {
+    "right": "A equal. B not equal: each group needs the same number",
+    "mistake": "Calling B equal because it has 3 plates."
+   }
+  }
+ ]
+}

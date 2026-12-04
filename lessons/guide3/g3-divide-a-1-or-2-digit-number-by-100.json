@@ -1,0 +1,20 @@
+{"slug": "g3-divide-a-1-or-2-digit-number-by-100",
+ "slides": [
+  {"n": 1, "say": "Today we divide by 100: every digit moves two places to the right.", "ask": "What is 8 ÷ 100?", "look_for": {"right": "0.08, 8 hundredths.", "mistake": "Says 0.8: moves the digit only 1 place."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 3?", "look_for": {"right": "1: 24 · 2: 0.6 · 3: 2,873 · 4: 100 cm", "mistake": "Writes 60 for 6 ÷ 10: moves the digit left."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many centimeters are in 1 meter?", "look_for": {"right": "1: 24 · 2: 0.6 · 3: 2,873 · 4: 100 cm", "mistake": "Writes 3,133 for box 3: takes the small digit from the big one."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 4 ÷ 10?", "look_for": {"right": "5: 4 · 6: 0.4 · 7: 0.07", "mistake": "Writes 0.7 for 7 hundredths: puts the 7 in the tenths."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many places after the point are hundredths?", "look_for": {"right": "5: 4 · 6: 0.4 · 7: 0.07", "mistake": "Writes 40 for 4 ÷ 10: makes it bigger."}},
+  {"n": 6, "say": "Dividing by 100 is dividing by 10 two times.", "ask": "How many places do the digits move?", "look_for": {"right": "2 places to the right.", "mistake": "Moves the digits only 1 place."}},
+  {"n": 7, "say": "I divide 8 by 10, then by 10 again.", "ask": "What is 0.8 ÷ 10?", "look_for": {"right": "8 ÷ 100 = 0.08", "mistake": "Stops at 0.8: divides by 10 only once."}},
+  {"n": 8, "say": "The 3 tens become 3 tenths, and the 2 ones become 2 hundredths.", "ask": "Where does the 2 go?", "look_for": {"right": "0.32", "mistake": "Writes 3.2: moves the digits only 1 place."}},
+  {"n": 9, "say": "Tiny says 48 ÷ 100 = 40.08.", "ask": "Did Tiny move every digit?", "look_for": {"right": "No, every digit moves 2 places: 0.48", "mistake": "Says yes: moves only the 8."}},
+  {"n": 10, "say": "Move the 9 two places to the right.", "ask": "Where do the 9 tens go?", "look_for": {"right": "0.9 (0.90)", "mistake": "Writes 9: divides by 10, not 100."}},
+  {"n": 11, "say": "Now divide by 100 on page 4.", "ask": "What is 5 ÷ 100?", "look_for": {"right": "1: 0.05 · 2: 50 and 29 · 3: 40 ÷ 100, 4 ÷ 10 and 0.40", "mistake": "Writes 0.5 for 5 ÷ 100: moves only 1 place."}},
+  {"n": 12, "say": "Let's check your answers.", "ask": "Why is 4 ÷ 100 not 0.4?", "look_for": {"right": "1: 0.05 · 2: 50 and 29 · 3: 40 ÷ 100, 4 ÷ 10 and 0.40", "mistake": "Writes 5 for ___ ÷ 100 = 0.5: moves the digit only 1 place."}},
+  {"n": 13, "say": "Do the exit ticket on your own.", "ask": "What number divided by 100 is 0.5?", "look_for": {"right": "1: 0.45 · 2: 50", "mistake": "Writes 4.5 for 45 ÷ 100: moves only 1 place."}},
+  {"n": 14, "say": "Move every digit of 64 two places right.", "ask": "Where does the 6 go?", "look_for": {"right": "0.64", "mistake": "Writes 6.4: moves only 1 place."}},
+  {"n": 15, "say": "Divide 86 by 100, then find the match.", "ask": "How many places do the digits move?", "look_for": {"right": "b) 0.86", "mistake": "Circles a) 8.6: divides by 10."}},
+  {"n": 16, "say": "Check each number sentence.", "ask": "How many places did the 4 and 5 move?", "look_for": {"right": "True, False (45 ÷ 100 = 0.45), True", "mistake": "Circles True for 45 ÷ 100 = 4.5: moves the digits only 1 place."}},
+  {"n": 17, "say": "Add the dirhams, then divide by 100 for riyals.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "23 + 35 = 58 dh; 58 ÷ 100 = 0.58, so QR 0.58", "mistake": "Writes QR 58: does not divide by 100."}}
+ ]}

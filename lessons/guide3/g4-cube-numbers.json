@@ -1,0 +1,212 @@
+{
+ "slug": "g4-cube-numbers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find cube numbers: a number × itself × itself.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find cube numbers: a number × itself × itself.",
+    "mistake": "Thinks 5³ means 5 × 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 squared?",
+   "look_for": {
+    "right": "1: 56 · 2: 36 · 3: 791 · 4: 5",
+    "mistake": "Writes 12: thinks squared means × 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 6 squared?",
+   "look_for": {
+    "right": "1: 56 · 2: 36 · 3: 791 · 4: 5",
+    "mistake": "Writes 12: thinks squared means × 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 squared?",
+   "look_for": {
+    "right": "5: 9 · 6: 36 · 7: 64",
+    "mistake": "Writes 6: multiplies 3 × 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 3 squared?",
+   "look_for": {
+    "right": "5: 9 · 6: 36 · 7: 64",
+    "mistake": "Writes 6: multiplies 3 × 2."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What does 4³ mean?",
+   "look_for": {
+    "right": "4 × 4 × 4 = 64.",
+    "mistake": "Says 4 × 3 = 12."
+   }
+  },
+  {
+   "n": 7,
+   "say": "A cube has the same number of small cubes along each edge.",
+   "ask": "How many small cubes make the big cube?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Thinks 6 small cubes can make a cube."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count 1 layer, then multiply by the 4 layers.",
+   "ask": "What is 4³?",
+   "look_for": {
+    "right": "16; 64",
+    "mistake": "Writes 12: multiplies 4 × 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 8 × 8 first, then multiply that answer by 8 again.",
+   "ask": "What is 8³?",
+   "look_for": {
+    "right": "64; 512",
+    "mistake": "Writes 24: multiplies 8 × 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "1 layer is 3 × 3, and there are 3 layers.",
+   "ask": "What is 3³?",
+   "look_for": {
+    "right": "9; 27",
+    "mistake": "Writes 9: stops after 1 layer."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Think about what the small 3 in 5³ tells us to do.",
+   "ask": "Is Tiny right that 5³ = 15?",
+   "look_for": {
+    "right": "False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125.",
+    "mistake": "Agrees with Tiny: writes 15."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Think about what the small 3 in 2³ tells us to do.",
+   "ask": "Which is the same as 2³?",
+   "look_for": {
+    "right": "c) 2 × 2 × 2",
+    "mistake": "Picks a) 2 × 3."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find 3² and 2³, then compare.",
+   "ask": "Which sign goes between 3² and 2³?",
+   "look_for": {
+    "right": "> (9 > 8)",
+    "mistake": "Writes =: thinks 3 × 2 and 2 × 3 are the same here."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "9 cubes; 27 cubes",
+    "mistake": "Writes 9 cubes for all 3 layers: counts only the top layer."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Multiply, do not add.",
+   "ask": "What is 1³?",
+   "look_for": {
+    "right": "1 (1 is a cube number)",
+    "mistake": "Writes 3: multiplies 1 × 3."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use your first answer in the next step.",
+   "ask": "What is 5³ in 2 steps?",
+   "look_for": {
+    "right": "25; 125",
+    "mistake": "Writes 15: multiplies 5 × 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "2 steps: 6 × 6, then × 6.",
+   "ask": "What is 6³ in 2 steps?",
+   "look_for": {
+    "right": "36; 216",
+    "mistake": "Writes 1,296: multiplies 36 × 36, not 36 × 6."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Make a list of cube numbers first.",
+   "ask": "Which numbers are cube numbers?",
+   "look_for": {
+    "right": "a) 8 and c) 27",
+    "mistake": "Circles 9 and 36: mixes up square numbers and cube numbers."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check both numbers.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27.",
+    "mistake": "Circles True: thinks 3³ means 3 × 3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 9 cubes; 27 cubes · 2: 1 (1 is a cube number) · 3: 25; 125 · 4: 36; 216 · 5: a) 8 and c) 27 · 6: False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27.",
+    "mistake": "Multiplies by 3: thinks 5³ = 15."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 7³?",
+   "look_for": {
+    "right": "1: 49; 49 × 7 = 343; 343 · 2: False. 4³ = 64",
+    "mistake": "Writes 21: multiplies 7 × 3."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count 1 layer, then all the layers.",
+   "ask": "How many small cubes are in the box?",
+   "look_for": {
+    "right": "125 (5 × 5 = 25, 25 × 5 = 125)",
+    "mistake": "Writes 25: counts only 1 layer."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Guess a number, then check it.",
+   "ask": "What number cubed is 1,000?",
+   "look_for": {
+    "right": "10 (10 × 10 × 10 = 1,000)",
+    "mistake": "Writes 333: divides 1,000 by 3."
+   }
+  }
+ ]
+}

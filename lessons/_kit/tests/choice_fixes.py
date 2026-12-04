@@ -113,6 +113,17 @@ def split_odd_even(d, mod):
     return [a, b]
 
 
+SHAPE_LETTER = re.compile(r'(<text\b[^>]*font-weight="700"[^>]*>)([A-H])(</text>)')
+
+
+def number_shapes(svg):
+    """the bold letter over each shape (A, B, C) becomes its number (1, 2, 3), so a part whose answer choices are
+    lettered A, B, C does not reuse the letters for the shapes (G1 split question 8, Tim, 4 Dec)."""
+    out, n = SHAPE_LETTER.subn(lambda m: m.group(1) + str(ord(m.group(2)) - 64) + m.group(3), svg)
+    assert n, 'no shape letters to number'
+    return out
+
+
 def split_odd_one_out(words):
     """G1 (Tim, 4 Dec): "Circle the odd one out. It is the only one with a ___." -> circle the odd one out (the letters),
     then "It is the only one with a ___." with a choice of words."""
@@ -122,6 +133,7 @@ def split_odd_one_out(words):
         ch = '<p class="choices">' + ''.join(f'<span class="ch">{x}</span>' for x in words) + '</p>'
         b = dict(d, prompt='Look at the odd one out. It is the only one with a ___. Circle.', work=ch,
                  a=re.search(r'only one with an? ([a-z ]+)', _plain(d.get('a'))).group(1).strip())
+        if isinstance(d.get('svg'), str): b['svg'] = number_shapes(d['svg'])   # Tim, 4 Dec: shapes 1, 2, 3; choices A, B, C
         return [a, b]
     return f
 

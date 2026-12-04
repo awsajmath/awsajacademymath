@@ -26,7 +26,8 @@ L = dict(
     id="PK_Conceptual_subitising_to_5", warm_h=30, check_h=46,
     tools=["counters", "dots", "tenframe"],
     grade="PK4",
-    title="Conceptual subitising to 5",
+    title="Conceptual subitizing to 5",
+    slug="pk-conceptual-subitising-to-5",  # old title "Conceptual subitising to 5" (UK spelling): the slug keeps the live URL
     ican="I can see 2 small groups and say how many in all.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 1 · Step 8",
@@ -77,7 +78,7 @@ L = dict(
         dict(stars=3, prompt="Draw 2 red dots and 2 blue dots.", svg=_w(frame(dplate(0, s=210), pad=6)), a="2 red and 2 blue dots; 4 in all"),
     ],
     exit=[
-        dict(wide=True, prompt="Show what you see.", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
+        dict(wide=True, prompt="Look at the plate. Say: “I see ___ and ___. There are ___.”", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
              a="“I see 1 and 4. There are 5 in all.” Moved: still 5."),
     ],
 )
@@ -91,7 +92,7 @@ L["warm4"] = [
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 L["student_intro"] = "In this lesson we will see small groups and say how many in all."
 
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 1 · Step 8 · Conceptual subitising to 5"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 1 · Step 8 · Conceptual subitizing to 5"
 L["guide_url"] = "https://drive.google.com/file/d/1EHS1CQG7MukWgGSsykY3qVkLZPy0CaYe/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We see 2 small groups inside a set and put them together without counting: “I see ___ and ___. There are ___ in all.”</p>

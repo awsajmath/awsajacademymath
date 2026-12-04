@@ -1,0 +1,140 @@
+{
+ "slug": "g4-square-numbers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find square numbers and use the ² sign.",
+   "ask": "What does 4² mean?",
+   "look_for": {
+    "right": "4 × 4 = 16",
+    "mistake": "Reads 4² as 4 × 2 = 8."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 × 8?",
+   "look_for": {
+    "right": "1: 48 · 2: 8 · 3: 16 · 4: 4,600",
+    "mistake": "Writes 46 or 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 6 × 8?",
+   "look_for": {
+    "right": "1: 48 · 2: 8 · 3: 16 · 4: 4,600",
+    "mistake": "Writes 46 or 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 6 × 6?",
+   "look_for": {
+    "right": "5: 36 · 6: 9 · 7: 16",
+    "mistake": "Writes 12 in box 5: adds 6 + 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 6 × 6?",
+   "look_for": {
+    "right": "5: 36 · 6: 9 · 7: 16",
+    "mistake": "Writes 12 in box 5: adds 6 + 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Why is 16 a square number?",
+   "look_for": {
+    "right": "4 × 4 = 16: its array is a square.",
+    "mistake": "Reads 4² as 4 × 2: gets 8, not 16."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The small 2 means times itself.",
+   "ask": "What is 3²?",
+   "look_for": {
+    "right": "9; 9",
+    "mistake": "Writes 3² = 6: multiplies by 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Check if any array has the same rows and columns.",
+   "ask": "Is 12 a square number?",
+   "look_for": {
+    "right": "No. 12 makes only rectangles.",
+    "mistake": "Says Yes because 3 × 4 = 12."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5² is 5 times itself.",
+   "ask": "What is 5²?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Writes 10: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check if each number is a number times itself.",
+   "ask": "Which numbers are square numbers?",
+   "look_for": {
+    "right": "a) 16 and c) 25",
+    "mistake": "Circles 20: thinks even numbers are square."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The small 2 means 4 × 4.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 4² = 16.",
+    "mistake": "Agrees with Tiny: 4 × 2 = 8."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Is 25 a square number?",
+   "look_for": {
+    "right": "1: 5 × 5 = 5². Yes. · 2: 6 × 6 = 36. Tiny did 6 × 2.",
+    "mistake": "Agrees with Tiny: reads 6² as 6 × 2 = 12."
+   }
+  },
+  {
+   "n": 15,
+   "say": "A square number uses the same number twice.",
+   "ask": "Why is 16 a square number?",
+   "look_for": {
+    "right": "4 × 4 = 16: 4 rows of 4 make a square.",
+    "mistake": "Writes 2 × 8: that array is a rectangle."
+   }
+  }
+ ]
+}

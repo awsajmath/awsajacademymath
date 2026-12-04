@@ -1,0 +1,22 @@
+{"slug": "pk-make-pairs-odd-and-even",
+ "slides": [
+  {"n": 1, "say": "Today we make pairs and find odd and even.", "ask": "What is a pair?", "look_for": {"right": "A pair is 2 together.", "mistake": "Thinks a pair can be 3."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 6 · 2: 7 · 3: the mug · 4: the teddy on the right", "mistake": "Counts a finger twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one holds less?", "look_for": {"right": "1: 6 · 2: 7 · 3: the mug · 4: the teddy on the right", "mistake": "Circles the bigger one for less."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many children?", "look_for": {"right": "A: 6 · B: the 2 red socks (first and last)", "mistake": "Misses a child and says 5."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which socks match?", "look_for": {"right": "A: 6 · B: the 2 red socks (first and last)", "mistake": "Circles the blue sock."}},
+  {"n": 6, "say": "None left over is even; one left over is odd.", "ask": "When is a number odd?", "look_for": {"right": "When one is left over.", "mistake": "Thinks a big number is always even."}},
+  {"n": 7, "say": "I put 6 children in pairs.", "ask": "Is 6 odd or even?", "look_for": {"right": "3 pairs. 6 is even. Everyone has a partner.", "mistake": "Makes a group of 3, not a pair."}},
+  {"n": 8, "say": "I put 7 children in pairs.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over. 7 is odd.", "mistake": "Says even because there are lots."}},
+  {"n": 9, "say": "Let's make pairs with 7 socks.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over: 7 is odd.", "mistake": "Says even: counts the pairs, not the one left over."}},
+  {"n": 10, "say": "Let's put 8 children in pairs.", "ask": "How many pairs?", "look_for": {"right": "4 pairs. 8 is even.", "mistake": "Says 8 pairs: counts children, not pairs."}},
+  {"n": 11, "say": "Let's make pairs with 5 socks.", "ask": "Is 5 odd or even?", "look_for": {"right": "2 pairs and 1 left over: 5 is odd.", "mistake": "Says even: misses the green sock with no partner."}},
+  {"n": 12, "say": "Let's make pairs with 6 shoes.", "ask": "Is 6 odd or even?", "look_for": {"right": "3 pairs: 6 is even.", "mistake": "Says odd without looking for a shoe alone."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which 2 socks match?", "look_for": {"right": "1: 2 loops of 2 matching socks · 2: 3 loops of 2 matching socks · 3: 4 loops of 2 matching socks", "mistake": "Loops 3 socks together."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "How many pairs?", "look_for": {"right": "1: 2 loops of 2 matching socks · 2: 3 loops of 2 matching socks · 3: 4 loops of 2 matching socks", "mistake": "Loops 2 socks of different colors."}},
+  {"n": 15, "say": "Pair 6 cubes, then add 1 more.", "ask": "Is 7 odd or even?", "look_for": {"right": "6 is even (3 pairs); 7 is odd.", "mistake": "Says odd or even without making pairs."}},
+  {"n": 16, "say": "Draw a loop around each pair.", "ask": "How many pairs?", "look_for": {"right": "3 loops of 2 matching socks.", "mistake": "Loops 3 socks together."}},
+  {"n": 17, "say": "Look for the sock that is alone.", "ask": "Which sock has no partner?", "look_for": {"right": "The green sock (it has no partner).", "mistake": "Circles a sock that has a pair."}},
+  {"n": 18, "say": "Make pairs with the 7 cubes.", "ask": "Odd or even?", "look_for": {"right": "Odd: 3 pairs and 1 left over.", "mistake": "Circles even: does not find the cube alone."}},
+  {"n": 19, "say": "Join the apples in pairs.", "ask": "Odd or even?", "look_for": {"right": "4 pairs: even.", "mistake": "Joins one apple twice."}}
+ ]}

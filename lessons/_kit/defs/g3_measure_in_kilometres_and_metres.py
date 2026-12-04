@@ -75,7 +75,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure long distances in kilometers. 1 kilometer is 1,000 meters."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, shape cards for box 3 and base 10 blocks for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 1 · Measure in kilometres and metres"
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 1 · Measure in kilometers and meters"
 L["guide"] = guide(
     one="A kilometer is a unit for long distances and 1 km = 1,000 m, so a length like 4 km 800 m is 4 km and 800 m together: “1 kilometer is 1,000 meters. This distance is ___ km and ___ m.”",
     dnm="1 km = 1,000 m (not 100). Compare the km first, then the m: 2 km 50 m is longer than 1 km 750 m.",
@@ -83,7 +83,7 @@ L["guide"] = guide(
     avoid="Comparing only the meters (50 m &lt; 750 m); 1 km = 100 m; perimeter (later steps); customary units.",
     strands=["multiply (fluency)", "divide by 10 (last week)", "shape (last month)", "add 3-digit numbers (last term)"],
     checks=["1 m = 100 cm.", "1,000 − 300 = 700.", "A pencil is measured in cm."],
-    gate="if 1 m = 100 cm is not secure, measure with a meter stick first (TA pre-teach).",
+    gate="if 1 m = 100 cm is not secure, measure with a meter stick first (instructional assistant pre-teach).",
     vocab=[("kilometer (km)", "1 km = 1,000 m"), ("meter (m)", "1 m = 100 cm"), ("distance", "how far it is")],
     words=["“1 kilometer is 1,000 meters.”", "“How many whole km? How many m more?”", "“Compare the km first.”"],
     routine="Say the fact, split the km and the m, convert, compare km first, check it makes sense.",

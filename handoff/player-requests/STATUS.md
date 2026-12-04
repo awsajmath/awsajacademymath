@@ -1,0 +1,36 @@
+# player-requests: STATUS (Tim's player requests, 5 Dec)
+
+Branch `player-requests`, from origin/main after simplify-player landed.
+
+## Done
+1. **Tap a problem -> it shows big** (`player.js` openPop): on any slide with several problems (warm-up, check, exit,
+   answers, You Do) a tap on a problem opens it in the big view, with Back / Next / Close (Esc), its own ink, the Guide
+   following it. Before, only the You Do list did this. Screenshots `1-tap-big-*.png`.
+2. **PDF inside the player**: the bar's PDF switch shows the student sheet's pages in the stage, with the same toolbar
+   and pens (the player's sheet view: sheet.html, or sheet.pdf drawn page by page when a lesson has no sheet.html).
+   "Open the PDF" in a new tab is gone from More. Screenshots `2-pdf-in-player-*.png`.
+3. **Always on the bar**: a Slides | PDF two-way switch and Full screen, next to the 7 buttons (Full screen, Slides |
+   PDF, Back, Next, Pen, Eraser, Show answer, Tools, More). Fits 1366 px in both layouts. Screenshots `3-bar-*.png`.
+4. **Full screen opens the lesson in a NEW tab**, at the same slide (?fs=1). Browsers only allow full screen after a tap,
+   so the new tab shows "Tap to go full screen" over the lesson; one tap and it is full screen. The F key still makes the
+   current tab full screen. Screenshots `4-fullscreen-new-tab-*.png`.
+
+5. **Tap a picture -> the picture big** (`player.js` openPicture): a picture on a slide (e.g. the coins in G1 The 5
+   times table warm-up) opens big (up to 6x) in the same big view; the pen draws on it with its own ink; Close, Esc or
+   a tap outside closes it. A tap elsewhere in the problem box shows the whole problem big. Off while Magic color or
+   Magic answer is on. Screenshots `5-tap-picture-big-*.png`.
+6. **The pen menu does not move the slide** (`aplus.js`): with the simple toolbar the A+ pen menu floats over the stage
+   edge above the Pen button (kept on screen) and no longer shrinks the slide. Screenshot `6-pen-menu-no-shift-g2-aplus.png`.
+   Test `player_requests_test.js`: the stage rect is identical before / after the pen menu and More, both layouts.
+
+7. **Magic color on the bar by default** (Tim picked A): a fixed toolbar button after Eraser (no longer in More). Off
+   when a lesson opens, so taps open pictures and problems big; when on, a tap colors instead. Fixed on the way: Magic
+   color's tap handler did not know the new toolbar, so a second tap on the button could not turn it off (magic.js).
+
+## Tests
+See the coordinator message (head commit) for the numbers.
+
+## Question for Tim
+- PDF view: it shows the sheet's pages from sheet.html (the same pages as sheet.pdf, with the problem map, so the Guide
+  and the tools follow the problem). Recommend keeping that; the PDF file itself is only drawn when there is no
+  sheet.html.

@@ -8,6 +8,14 @@ from lessons import yes_no
 from defs._yb31 import (gd, N, attach, finish_warm, guide, vis, big, fr, pick, choices, wq, Wm, nc, W, done,
                         prow, shape, lens)
 from defs._yb18 import labeled
+
+_prow = prow
+
+
+def prow(items, blanks=0, s=70, gap=14):
+    """picture fixes (4 Dec): the empty boxes to draw in have well rounded corners and a soft fill, so a blank does not
+    look like a square in the pattern (the next shape is not given away)."""
+    return _prow(items, blanks=blanks, s=s, gap=gap).replace('rx="6" fill="white"', f'rx="{round(s * 0.28)}" fill="#f4f6f8"')
 from defs._yb14_b import hstack
 from defs._yb01 import group
 
@@ -61,7 +69,7 @@ L = dict(
              a="square, circle",
              notes="Say it: “circle, square, circle, square, circle ...” “The next shape is a square. Then a circle.” Draw them in the boxes."),
         dict(prompt="Which 2 shapes come next? Circle A, B or C.",
-             svg=prow([CU, PY, SP, CU], blanks=2, s=56), work=vis(opts([PY, SP], [CU, PY], [SP, CU], s=44)) + choices(["A", "B", "C"]),
+             svg=nc(__import__("svg").stack(prow([CU, PY, SP, CU], blanks=2, s=56), opts([PY, SP], [CU, PY], [SP, CU], s=44), gap=34)), work=choices(["A", "B", "C"]),
              a="A (pyramid, sphere)",
              notes="Say the 3D pattern: “cube, pyramid, sphere.” It repeats. “After the cube comes a pyramid, then a sphere.” A fits."),
     ],
@@ -115,7 +123,7 @@ L["guide"] = guide(
     avoid="Calling any row a pattern. Changing two things at once (shape and color) at first.",
     strands=["counting (fluency)", "length (last week)", "count on (last month)", "3D shapes (last term)"],
     checks=["Pick the 3D shape (pyramid, not triangle).", "Name a cube.", "up, down, up, down: next is up."],
-    gate="if a child cannot name circle, square, triangle, cube and sphere, stop. TA pre-teach: hold up real shapes and name each; build a red, yellow, red, yellow counter row.",
+    gate="if a child cannot name circle, square, triangle, cube and sphere, stop. instructional assistant pre-teach: hold up real shapes and name each; build a red, yellow, red, yellow counter row.",
     vocab=[("pattern", "shapes in an order"), ("repeat", "do it again"), ("next", "comes after")],
     words=["“Say the shapes with me.”", "“Which shapes repeat?”", "“Ring the part that repeats.”", "“What comes next? How do you know?”"],
     routine="Say it → ring the repeating part → say what comes next → draw or circle it.",
@@ -144,7 +152,7 @@ attach(L, {
         N("In this problem we find the 3D shape.", "A 3D shape is solid. We can hold it. A 2D shape is flat.",
           ["A is flat: a triangle.", "B is solid: a pyramid.", "Circle B."], "Gesture: flat hand for 2D, cupped hands for 3D.", "Real triangle and pyramid to hold.",
           "Circling A. Response: “Can you hold it like a ball? Which one is solid?”", tools=[S3("square pyramid")],
-          stuck="Gate: if shape names are not secure, run the TA pre-teach first."),
+          stuck="Gate: if shape names are not secure, run the instructional assistant pre-teach first."),
         N("In this problem we name a 3D shape.", "A cube has 6 square faces.", ["Look at the faces: squares.", "It is a cube.", "Circle cube."],
           "Read the 3 names aloud with the teacher.", "Hold a real cube.", "Circling sphere. Response: “Can it roll? A sphere rolls.”", tools=[S3("cube")]),
         N("In this problem we say what comes next.", "up, down repeats, so after down comes up.",

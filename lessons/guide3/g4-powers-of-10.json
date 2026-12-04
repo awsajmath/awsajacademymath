@@ -1,0 +1,212 @@
+{
+ "slug": "g4-powers-of-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see how a digit changes when it moves 1 place.",
+   "ask": "What is 10 times the size of 6?",
+   "look_for": {
+    "right": "60: the digit moves 1 place left.",
+    "mistake": "Says 16: thinks 10 times means 10 more."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 48 ÷ 6?",
+   "look_for": {
+    "right": "1: 8 · 2: 35 · 3: 24 · 4: 4",
+    "mistake": "Writes 7 or 9 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 48 ÷ 6?",
+   "look_for": {
+    "right": "1: 8 · 2: 35 · 3: 24 · 4: 4",
+    "mistake": "Writes 7 or 9 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many ones make 1 ten?",
+   "look_for": {
+    "right": "5: 10 · 6: 60 · 7: H",
+    "mistake": "Writes 1 in box 5: mixes up ones and tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many ones make 1 ten?",
+   "look_for": {
+    "right": "5: 10 · 6: 60 · 7: H",
+    "mistake": "Writes 1 in box 5: mixes up ones and tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is one-tenth the size of 60?",
+   "look_for": {
+    "right": "6: every digit moves 1 place right.",
+    "mistake": "Says 50: takes away 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Every digit moves 1 place left for each × 10.",
+   "ask": "What is 513 × 10, and 513 × 100?",
+   "look_for": {
+    "right": "5,130; 51,300",
+    "mistake": "Writes 5,013: puts the 0 in the middle."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each row up is 10 times the size.",
+   "ask": "What is 1 row up and 3 rows up from 6?",
+   "look_for": {
+    "right": "60; 6,000",
+    "mistake": "Writes 7: moves across the row, not up."
+   }
+  },
+  {
+   "n": 9,
+   "say": "× 100 moves every digit 2 places left.",
+   "ask": "What is 100 times the size of 361?",
+   "look_for": {
+    "right": "36,100",
+    "mistake": "Writes 3,610: moves only 1 place."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each hundred is 10 tens.",
+   "ask": "How many tens are in 200 and in 1,000?",
+   "look_for": {
+    "right": "20; 100",
+    "mistake": "Writes 2: counts the hundreds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at how far each digit moves.",
+   "ask": "How many times the size of 43 is 430?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writes 387: finds how many more."
+   }
+  },
+  {
+   "n": 12,
+   "say": "One-tenth the size moves every digit 1 place right.",
+   "ask": "What is one-tenth the size of 430?",
+   "look_for": {
+    "right": "43",
+    "mistake": "Writes 4,300: multiplies by 10 instead of dividing."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work out 6 × 10 × 10 first.",
+   "ask": "Is Hamad right?",
+   "look_for": {
+    "right": "False. 6 × 10 × 10 = 600",
+    "mistake": "Circles True: thinks × 10 twice is × 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 10 times the size of 274?",
+   "look_for": {
+    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 times the size of 274?",
+   "look_for": {
+    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many tens are in 2,000?",
+   "look_for": {
+    "right": "1: 200 · 2: 83",
+    "mistake": "Writes 2 or 20: counts thousands or hundreds."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each thousand is 10 hundreds.",
+   "ask": "How many hundreds are in 2,000 and in 5,200?",
+   "look_for": {
+    "right": "20; 52",
+    "mistake": "Writes 2 and 2: counts only the thousands."
+   }
+  },
+  {
+   "n": 18,
+   "say": "One-tenth the size moves each digit 1 place right.",
+   "ask": "What is one-tenth the size of 7,200?",
+   "look_for": {
+    "right": "720",
+    "mistake": "Writes 72: moves 2 places."
+   }
+  },
+  {
+   "n": 19,
+   "say": "100 times the size moves 2 places left.",
+   "ask": "Which number is 100 times the size of 35?",
+   "look_for": {
+    "right": "b) 3,500",
+    "mistake": "Circles a) 350: moves only 1 place."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The 5 in 3,452 is worth 50.",
+   "ask": "Which number has a 5 worth 500?",
+   "look_for": {
+    "right": "a) 2,561",
+    "mistake": "Circles c) 5,123: that 5 is worth 100 times as much."
+   }
+  },
+  {
+   "n": 21,
+   "say": "10 times the size moves 1 place left.",
+   "ask": "Which numbers are 10 times the size?",
+   "look_for": {
+    "right": "80, 150 and 1,200",
+    "mistake": "Circles 18: thinks 10 more is 10 times."
+   }
+  },
+  {
+   "n": 22,
+   "say": "30 boxes of 100 is 30 × 100.",
+   "ask": "How many pencils does the school buy?",
+   "look_for": {
+    "right": "3,000 pencils",
+    "mistake": "Writes 130: adds 100 + 30."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Work out both, then compare.",
+   "ask": "Why is 4 × 10 × 10 not 4 × 20?",
+   "look_for": {
+    "right": "400 and 80. × 10 twice is × 100.",
+    "mistake": "Says they are the same: thinks × 10 twice is × 20."
+   }
+  }
+ ]
+}

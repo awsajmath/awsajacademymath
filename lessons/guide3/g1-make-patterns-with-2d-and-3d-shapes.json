@@ -1,0 +1,23 @@
+{"slug": "g1-make-patterns-with-2d-and-3d-shapes",
+ "slides": [
+  {"n": 1, "say": "Today we find the repeating part of a pattern and say what comes next.", "ask": "What is the repeating part of up, down, up, down?", "look_for": {"right": "Up, down.", "mistake": "Says the whole row is the repeating part."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 32 + 40?", "look_for": {"right": "1: 6 · 2: 18 · 3: 26 · 4: 72", "mistake": "Box 3: writes 62, swapping the digits."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 10 − 4?", "look_for": {"right": "1: 6 · 2: 18 · 3: 26 · 4: 72", "mistake": "Box 2: writes 17, counting in 1s."}},
+  {"n": 4, "say": "Show me what you already know about shapes.", "ask": "What comes next after up, down, up, down?", "look_for": {"right": "A: A · B: B · C: up", "mistake": "B: circles the cylinder for the cone."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "Which one is the cone?", "look_for": {"right": "A: A · B: B · C: up", "mistake": "A: picks the 3D shape for the 2D shape."}},
+  {"n": 6, "say": "Find the repeating part, then say what comes next.", "ask": "What comes after circle, triangle, circle?", "look_for": {"right": "Triangle. The pattern goes circle, triangle.", "mistake": "Says circle: repeats the last shape."}},
+  {"n": 7, "say": "Circle the part that repeats.", "ask": "What is the repeating part?", "look_for": {"right": "repeating part: square, circle · next: circle", "mistake": "Circles the whole row."}},
+  {"n": 8, "say": "Count how many shapes repeat.", "ask": "How many shapes are in the repeating part?", "look_for": {"right": "cuboid", "mistake": "Circles cone: repeats the last shape."}},
+  {"n": 9, "say": "Touch and count to the 4th shape.", "ask": "What is the 4th shape?", "look_for": {"right": "cube", "mistake": "Circles sphere: counts from the right end."}},
+  {"n": 10, "say": "Say the pattern out loud.", "ask": "What comes after the rectangle?", "look_for": {"right": "square, triangle", "mistake": "Draws triangle, square: swaps the order."}},
+  {"n": 11, "say": "Check each shape in the pattern.", "ask": "Is shape E a cone?", "look_for": {"right": "E: a pyramid, not a cone.", "mistake": "Circles B: mixes up the cone and the pyramid."}},
+  {"n": 12, "say": "Look at the sizes in the pattern.", "ask": "What comes after small, small?", "look_for": {"right": "big circle", "mistake": "Circles small circle: repeats the last size."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What comes next?", "look_for": {"right": "1: rectangle · 2: sphere · 3: circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Counts to the 10th and loses count."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "Which shapes are in the even places?", "look_for": {"right": "1: rectangle · 2: sphere · 3: circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Writes hexagon for the 10th shape."}},
+  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What comes next?", "look_for": {"right": "1: circle · 2: cone (positions 1, 4, 7, 10 are cones)", "mistake": "Counts to the 10th and loses count."}},
+  {"n": 16, "say": "Point to each solid as you say it.", "ask": "What comes after the sphere?", "look_for": {"right": "cube", "mistake": "Circles sphere, repeating the last shape."}},
+  {"n": 17, "say": "Find where the pattern starts again.", "ask": "What is the repeating part?", "look_for": {"right": "triangle, triangle, square", "mistake": "Circles only triangle, square."}},
+  {"n": 18, "say": "Look at which way the triangle points.", "ask": "Which way does the next triangle point?", "look_for": {"right": "a triangle pointing down", "mistake": "Draws the triangle pointing up."}},
+  {"n": 19, "say": "All are squares, so look at the color.", "ask": "What color comes next?", "look_for": {"right": "blue", "mistake": "Circles red, repeating the last color."}},
+  {"n": 20, "say": "Check the whole row, not just the start.", "ask": "Which row goes cylinder, pyramid, pyramid?", "look_for": {"right": "B", "mistake": "Picks a row that only starts right."}}
+ ]}

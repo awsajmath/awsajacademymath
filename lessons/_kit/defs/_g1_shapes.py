@@ -12,8 +12,8 @@ from defs.g1_count_sides_on_2d_shapes import (reg, turn, star, FILLS, ORANGE, _F
 RED = "#d62828"
 INK = "#222"
 GRIDC = "#aab6c2"
-GAP = '<span style="display:inline-block;min-width:30mm;border-bottom:1.5px solid #222"></span>'
-GAPS = '<span style="display:inline-block;min-width:16mm;border-bottom:1.5px solid #222"></span>'
+GAP = '________'           # a writing line the slides keep too (an empty styled span was dropped on the slides: "A has [ ] sides")
+GAPS = '____'
 
 # extra outlines
 RIGHT_TRI = [(0, 0), (0, 2), (2, 2)]

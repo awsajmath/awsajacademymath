@@ -8,7 +8,7 @@
 //  - home, Intervention pathway: the switch ("Grade level pathway" | "Intervention pathway"), the strand assessment banner, the 7 final
 //    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, draft note), each lesson link a real
 //    lesson folder; the pathway and the strand are remembered after a reload
-//  - the static pages /lessons/intervention/ (7 strands) and /lessons/intervention/<slug>/ (one ladder)
+//  - the static pages /lessons/intervention/ (8 strands) and /lessons/intervention/<slug>/ (one ladder)
 //  - My Teaching with a mocked signed-in account (Tim, lead, Grade 5, admin): Opens on my week, Sign out, Whole-school view
 //    and the Feedback inbox only inside "My settings"; ONE link to lessons/feedback.html on the site and only there;
 //    catch-up chips >= 44 px; "Open lesson" buttons
@@ -27,8 +27,9 @@ if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 let passes = 0, fails = 0; const failList = [];
 const ok = (c, m) => { if (c) passes++; else { fails++; failList.push(m); console.log('  FAIL', m); } };
 const ME = { id: 't1', name: 'Tim', grade: 'G5', role: 'lead', isAdmin: true };
-const STRANDS = [['counting-place-value', 'Counting and Place Value'], ['addition-subtraction', 'Addition and Subtraction'], ['multiplication-division-operations', 'Multiplication, Division, Operations'],
-  ['fractions-decimals-percentages', 'Fractions, Decimals and Percentages'], ['measurement', 'Measurement'], ['geometry', 'Geometry'], ['statistics-data', 'Statistics and Data']];
+const STRANDS = [['counting-place-value', 'Counting and Place Value'], ['addition-subtraction', 'Addition and Subtraction'], ['multiplication-division-operations', 'Multiplication and Division'],
+  ['fractions-decimals-percentages', 'Fractions, Decimals and Percentages'], ['measurement', 'Measurement'], ['geometry', 'Geometry'], ['statistics-data', 'Statistics and Data'],
+  ['operations-algebra', 'Operations and Algebra']];   // 8th strand (Tim, 4 Dec)
 
 async function open(b, W, H, o = {}) {
   const ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: o.theme || 'light' });
@@ -130,7 +131,7 @@ async function site(b, W, H) {
   await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
   ok(await p.evaluate(() => /Give the strand assessment at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed|pre-test/i.test(document.body.innerText)), `${L}: the strand assessment banner, no "to be confirmed", no "pre-test"`);
   const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
-  ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the 7 strands, names and slugs ${JSON.stringify(names)}`);
+  ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the ${STRANDS.length} strands, names and slugs ${JSON.stringify(names)}`);
   await inv(p, `${L} intervention`);
   await shot(p, `site-intervention-${W}`);
   await p.click('#maStrands [data-strand=fractions-decimals-percentages]'); await p.waitForSelector('#maStrand');
@@ -148,7 +149,7 @@ async function site(b, W, H) {
   // the data: 7 final strands, rungs PK..G5, real lessons of the rung's grade, core first
   const pw = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/pathways.json'), 'utf8'));
   const ix = {}; JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/index.json'), 'utf8')).lessons.forEach(l => { ix[l.id] = l; });
-  ok(!pw.draft && pw.strands.map(s => s.id + '=' + s.name).join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: pathways.json: final (not draft), the 7 strands`);
+  ok(!pw.draft && pw.strands.map(s => s.id + '=' + s.name).join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: pathways.json: final (not draft), the ${STRANDS.length} strands`);
   const bad = [];
   pw.strands.forEach(s => s.rungs.forEach((r, ri) => {
     if (ri && GO.indexOf(r.grade) <= GO.indexOf(s.rungs[ri - 1].grade)) bad.push(s.id + ' rung order ' + r.grade);
@@ -171,7 +172,7 @@ async function site(b, W, H) {
   await inv(p, `${L} reload`);
   // ---- the static pages
   await p.goto(BASE + 'lessons/intervention/'); await p.waitForSelector('.pw-tile', { timeout: 10000 });
-  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand assessment/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
+  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === n.split('|').length && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand assessment/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the ${STRANDS.length} strands with the banner`);
   await inv(p, `${L} intervention page`);
   await shot(p, `page-intervention-${W}`);
   await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });

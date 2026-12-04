@@ -1,0 +1,20 @@
+{"slug": "pk-identify-and-name-circles-and-triangles",
+ "slides": [
+  {"n": 1, "say": "Today we find and name circles and triangles.", "ask": "How many corners does a triangle have?", "look_for": {"right": "A triangle has 3 corners.", "mistake": "Thinks a circle has corners too."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 2?", "look_for": {"right": "1: 3 · 2: the middle bottle · 3: 2 · 4: the dog", "mistake": "Counts a duck twice and circles 3."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one is heavier?", "look_for": {"right": "1: 3 · 2: the middle bottle · 3: 2 · 4: the dog", "mistake": "Circles the side that is up."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which 2 are the same?", "look_for": {"right": "A: the 2 stars · B: 3", "mistake": "Circles the ball with a star."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many dots?", "look_for": {"right": "A: the 2 stars · B: 3", "mistake": "Touches a dot twice and says 4."}},
+  {"n": 6, "say": "A circle is round; a triangle has 3 corners.", "ask": "How do you know it is a circle?", "look_for": {"right": "It is round, with no corners.", "mistake": "Names shapes by color, not by sides and corners."}},
+  {"n": 7, "say": "This shape is a circle.", "ask": "How do you know?", "look_for": {"right": "This shape is a circle. I know because it is round.", "mistake": "Calls it a ball, but a ball is solid."}},
+  {"n": 8, "say": "This shape is a triangle.", "ask": "How many corners?", "look_for": {"right": "A triangle: 3 straight sides and 3 corners.", "mistake": "Touches a corner twice and says 4."}},
+  {"n": 9, "say": "Look at the mouse.", "ask": "Where is a circle?", "look_for": {"right": "The ears and the nose are circles.", "mistake": "Points to the face, but it has corners."}},
+  {"n": 10, "say": "Look at the mouse again.", "ask": "Where is a triangle?", "look_for": {"right": "The face is a triangle, point down.", "mistake": "Says it is not a triangle because it points down."}},
+  {"n": 11, "say": "Look at the sun.", "ask": "Where is the circle?", "look_for": {"right": "The middle of the sun is a circle; the rays are triangles.", "mistake": "Calls the rays circles."}},
+  {"n": 12, "say": "Feel in the bag for a triangle.", "ask": "How do you know it is a triangle?", "look_for": {"right": "A triangle: I can feel 3 corners.", "mistake": "Guesses without feeling the corners."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which shapes are triangles?", "look_for": {"right": "1: the 1st and 3rd shapes · 2: the 3 circles colored", "mistake": "Misses the upside-down triangle."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "How many circles did you color?", "look_for": {"right": "1: the 1st and 3rd shapes · 2: the 3 circles colored", "mistake": "Colors only the big circle."}},
+  {"n": 15, "say": "Find the triangle and say how you know.", "ask": "How do you know it is a triangle?", "look_for": {"right": "The middle shape: it has 3 straight sides and 3 corners.", "mistake": "Picks a circle: thinks a triangle that points down is not one."}},
+  {"n": 16, "say": "Trace the circle slowly.", "ask": "Does a circle have corners?", "look_for": {"right": "The circle traced, round with no corners.", "mistake": "Makes corners as it traces."}},
+  {"n": 17, "say": "Draw a triangle.", "ask": "How many corners will you draw?", "look_for": {"right": "A triangle with 3 straight sides and 3 corners.", "mistake": "Draws curved sides."}}
+ ]}

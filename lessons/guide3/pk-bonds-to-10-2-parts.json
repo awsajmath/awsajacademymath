@@ -1,0 +1,23 @@
+{"slug": "pk-bonds-to-10-2-parts",
+ "slides": [
+  {"n": 1, "say": "Today we find 2 parts that make 10.", "ask": "What 2 parts make 10?", "look_for": {"right": "6 and 4 make 10.", "mistake": "Gives 2 parts that make 9 or 11."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: the sprout · 3: the square · 4: 9", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is 8 and 1 more?", "look_for": {"right": "1: 5 · 2: the sprout · 3: the square · 4: 9", "mistake": "Circles 8: does not count the new one."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which 2 plates make 6?", "look_for": {"right": "A: 4 and 2 · B: 10", "mistake": "Picks 4 and 1: that makes 5."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Is the ten frame full?", "look_for": {"right": "A: 4 and 2 · B: 10", "mistake": "Circles 9: misses one counter."}},
+  {"n": 6, "say": "Two parts make 10.", "ask": "How do we see a bond to 10?", "look_for": {"right": "A full ten frame in 2 colors.", "mistake": "Thinks the whole changes when the parts change."}},
+  {"n": 7, "say": "2 children share 10 strawberries.", "ask": "What are the 2 parts?", "look_for": {"right": "10 strawberries: 6 and 4 are a bond to 10.", "mistake": "Counts one plate only and says 6."}},
+  {"n": 8, "say": "Let's share them a different way.", "ask": "What are the 2 parts now?", "look_for": {"right": "8 and 2 are a bond to 10.", "mistake": "Says 7 and 2: misses a strawberry on the big plate."}},
+  {"n": 9, "say": "7 strawberries are on one plate.", "ask": "How many on the other plate?", "look_for": {"right": "7 and 3 are a bond to 10.", "mistake": "Says 10: counts both plates."}},
+  {"n": 10, "say": "Now find another way to make 10.", "ask": "5 and what make 10?", "look_for": {"right": "5 and 5 are a bond to 10.", "mistake": "Says 10: counts all the strawberries."}},
+  {"n": 11, "say": "3 strawberries are on one plate.", "ask": "3 and what make 10?", "look_for": {"right": "3 and 7 are a bond to 10.", "mistake": "Says 3: copies the part on the first plate."}},
+  {"n": 12, "say": "Count the gaps in the egg box.", "ask": "How many more make 10?", "look_for": {"right": "4 more: 6 and 4 are a bond to 10.", "mistake": "Says 6: counts the pom poms, not the gaps."}},
+  {"n": 13, "say": "10 cars go in 2 car parks.", "ask": "How many in each car park?", "look_for": {"right": "9 and 1 are a bond to 10.", "mistake": "Says 8 and 1: misses a car in the big car park."}},
+  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many counters do you draw?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn", "mistake": "Draws 6 in box 1: copies the counters already there."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Is the ten frame full?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn", "mistake": "Draws too many, so some are outside the frame."}},
+  {"n": 16, "say": "Show 2 parts of 10, then finish 8.", "ask": "8 and what make 10?", "look_for": {"right": "1: two parts that make 10, like 6 and 4 · 2: 2. 8 and 2 make 10.", "mistake": "Writes 8: copies the part that is shown."}},
+  {"n": 17, "say": "Count the 4 counters, then draw more to make 10.", "ask": "How many counters do you draw?", "look_for": {"right": "6 counters drawn; the ten frame is full.", "mistake": "Draws 4: copies the counters already in the frame."}},
+  {"n": 18, "say": "Count the gaps.", "ask": "How many more make 10?", "look_for": {"right": "2.", "mistake": "Circles 1: misses one of the 2 gaps."}},
+  {"n": 19, "say": "Match the parts that make 10.", "ask": "7 and what make 10?", "look_for": {"right": "7 to 3; 4 to 6.", "mistake": "Joins 7 to 6: that makes 13."}},
+  {"n": 20, "say": "Color the ten frame in 2 colors.", "ask": "What are your 2 parts?", "look_for": {"right": "Any two-color split of 10, like 7 and 3.", "mistake": "Colors all 10 boxes in 1 color: shows no parts."}}
+ ]}

@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Fraction notation (1/4) and numerator / denominator: Grade 3 (3.NF.A.1). Parts other than halves, thirds and quarters. Counting past 1 whole.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: tens, subtract 2-digit numbers, money in dirhams, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equal parts: No.</li><li>Count the equal parts: 4.</li><li>1 of 2 equal parts is a half.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count the equal parts of a bar, run the TA pre-teach (shade 1 quarter at a time up to 4 quarters).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count the equal parts of a bar, run the instructional assistant pre-teach (shade 1 quarter at a time up to 4 quarters).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all the parts together</li><li><b>equal parts</b> = the same size</li><li><b>halves, thirds, quarters</b> = 2, 3 or 4 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts? Are they all shaded?”</li><li>“How many more parts make the whole?”</li><li>“How many quarters make 1 whole?”</li></ul>
 <h4>Routine</h4><p>Check equal parts, count all the parts, count the shaded parts, decide: 1 whole or not yet?</p>""",

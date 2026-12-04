@@ -45,7 +45,7 @@ L = dict(
     ido=[
         dict(prompt="Read the volume.", svg=B10(80), work=VOL, a="80 mL",
              notes="The lines go up in 10. The water is on the 80 line. The volume is 80 mL."),
-        dict(prompt="Read the volume.", svg=B10(45), work=VOL, a="45 mL",
+        dict(prompt="Read the volume.", svg=B5(45), work=VOL, a="45 mL",
              notes="The water is between 40 and 50. It is halfway. Halfway between 40 and 50 is 45 mL."),
         dict(prompt="Read the volume.", svg=B5(35), work=VOL, a="35 mL",
              notes="Now there is a line between each number. 2 jumps make 10, so each line is 5. 30, then 35."),
@@ -76,7 +76,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure liquid in milliliters. We read the scale on a beaker."
 finish_warm(L, WARM4, "Give cubes for box 1, 5 rods and 2 cubes for box 2, a number line for box 3 and ten rods for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in millilitres"
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in milliliters"
 L["guide_url"] = "https://drive.google.com/file/d/1whQ1SJZMkCo18lZLC1_us1myaFEGai8m/view"
 L["guide"] = guide(
     one="The volume of a liquid is read on the scale of a beaker in milliliters (mL): find the interval, then read the level: “Each line is worth ___. The volume is ___ mL.”",

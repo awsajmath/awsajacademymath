@@ -1,0 +1,20 @@
+{"slug": "g3-divide-by-100",
+ "slides": [
+  {"n": 1, "say": "Today we divide by 100: every digit moves 2 places to the right.", "ask": "How many hundreds are in 700?", "look_for": {"right": "7 hundreds, so 700 ÷ 100 = 7.", "mistake": "Says 70: moves the digits only 1 place."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 47 + 38?", "look_for": {"right": "1: 85 · 2: 3,750 · 3: 3 and 4 · 4: 5 sides", "mistake": "Picks 5 and 2 for box 3: adds to 7, not multiplies to 12."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 3 and 4 a factor pair of 12?", "look_for": {"right": "1: 85 · 2: 3,750 · 3: 3 and 4 · 4: 5 sides", "mistake": "Writes 4,250 for 5,000 − 1,250: takes the small digit from the big one."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many hundreds are in 1,000?", "look_for": {"right": "5: 10 · 6: 30 · 7: 8", "mistake": "Writes 3 for 300 ÷ 10: moves 2 places."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many hundreds are in 800?", "look_for": {"right": "5: 10 · 6: 30 · 7: 8", "mistake": "Writes 80 for problem 7: counts tens, not hundreds."}},
+  {"n": 6, "say": "To divide by 100, count the hundreds; digits move 2 places right.", "ask": "What is ÷ 100 the same as?", "look_for": {"right": "÷ 10, then ÷ 10 again.", "mistake": "Writes 430 for 4,300 ÷ 100: moves the digits only 1 place."}},
+  {"n": 7, "say": "I count the counters of 100 in 700.", "ask": "How many groups of 100 make 700?", "look_for": {"right": "7 hundreds, so 700 ÷ 100 = 7.", "mistake": "Writes 70: divides by 10."}},
+  {"n": 8, "say": "I exchange each thousand for 10 hundreds.", "ask": "How many hundreds are in 2,100?", "look_for": {"right": "2,100 ÷ 100 = 21", "mistake": "Writes 2: counts only the thousands."}},
+  {"n": 9, "say": "Every digit of 4,300 moves 2 places right.", "ask": "How many places do the digits move?", "look_for": {"right": "43", "mistake": "Writes 430: moves only 1 place."}},
+  {"n": 10, "say": "There are 900 dates in boxes of 100.", "ask": "How many hundreds are in 900?", "look_for": {"right": "9 boxes", "mistake": "Says 90 boxes: divides by 10."}},
+  {"n": 11, "say": "100 dirhams make QR 1.", "ask": "How many hundreds are in 600?", "look_for": {"right": "6: Noor has QR 6.", "mistake": "Writes QR 60: divides by 10."}},
+  {"n": 12, "say": "Tiny wants to multiply 1,600 by 100 to find the missing number.", "ask": "What is the inverse of × 100?", "look_for": {"right": "No, use the inverse: 1,600 ÷ 100 = 16.", "mistake": "Says yes: multiplies when the number is missing."}},
+  {"n": 13, "say": "Now divide by 100 on page 3.", "ask": "What is 500 ÷ 100?", "look_for": {"right": "1: 5 · 2: b) 80 · 3: 13 · 4: True, False (3,000 ÷ 100 = 30), True · 5: 25 · 6: 5,200 and 18 · 7: No, 7,000 ÷ 100 = 70", "mistake": "Circles c) 800 for 8,000 ÷ 100: moves 1 place."}},
+  {"n": 14, "say": "Let's check your answers.", "ask": "Why is Ali wrong about 7,000 ÷ 100?", "look_for": {"right": "1: 5 · 2: b) 80 · 3: 13 · 4: True, False (3,000 ÷ 100 = 30), True · 5: 25 · 6: 5,200 and 18 · 7: No, 7,000 ÷ 100 = 70", "mistake": "Writes 3 or 103 for box 3: forgets the thousand is 10 hundreds."}},
+  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "Why is 600 ÷ 100 smaller than 600 ÷ 10?", "look_for": {"right": "1: 23 · 2: 60 and 6: ÷ 10 moves 1 place, ÷ 100 moves 2 places", "mistake": "Writes 60 for both: moves 1 place each time."}},
+  {"n": 16, "say": "Tiny wants to multiply 1,600 by 100 to find the missing number.", "ask": "What is the inverse of × 100?", "look_for": {"right": "No, use the inverse: 1,600 ÷ 100 = 16.", "mistake": "Says yes: multiplies when the number is missing."}},
+  {"n": 17, "say": "Change each number of points to gems, then add.", "ask": "How many gems is 4,300 points?", "look_for": {"right": "43 + 8 = 51 gems", "mistake": "Adds the points and stops at 5,100."}}
+ ]}

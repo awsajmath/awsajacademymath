@@ -1,0 +1,248 @@
+{
+ "slug": "g4-number-line-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to read and place numbers on a number line to 1,000,000.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to read and place numbers on a number line to 1,000,000.",
+    "mistake": "Divides by the number of marks, not the spaces: finds the wrong interval."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 100 more than 83,950?",
+   "look_for": {
+    "right": "1: 63 · 2: 84,050 · 3: 950 · 4: 9",
+    "mistake": "Writes 83,050: does not exchange 10 hundreds for 1 thousand."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 100 more than 83,950?",
+   "look_for": {
+    "right": "1: 63 · 2: 84,050 · 3: 950 · 4: 9",
+    "mistake": "Writes 83,050: does not exchange 10 hundreds for 1 thousand."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1,000,000 ÷ 10?",
+   "look_for": {
+    "right": "5: 10,000 · 6: 5,000 · 7: 100,000",
+    "mistake": "Writes 10,000: moves the digits 2 places."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 1,000,000 ÷ 10?",
+   "look_for": {
+    "right": "5: 10,000 · 6: 5,000 · 7: 100,000",
+    "mistake": "Writes 10,000: moves the digits 2 places."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find the value of each interval?",
+   "look_for": {
+    "right": "Find the difference, count the spaces, then divide.",
+    "mistake": "Counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the spaces, not the marks.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Divides by 11: counts the marks."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the difference between the ends first.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "20,000; 260,000",
+    "mistake": "Writes 230,000: counts each space as 10,000, not 20,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "There are 5 spaces, so divide by 5.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "2,000; 64,000",
+    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each space is 50,000, so count up to the arrow.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "300,000",
+    "mistake": "Writes 6 or 60,000: counts the spaces only."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the difference between the ends, then count the spaces.",
+   "ask": "What numbers go on the marks?",
+   "look_for": {
+    "right": "250; 4,250, 4,500, 4,750",
+    "mistake": "Writes 4,100 and 4,200: counts in 100s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the midpoint, then see if the arrow is near it.",
+   "ask": "About what number is at the arrow?",
+   "look_for": {
+    "right": "about 35,000",
+    "mistake": "Writes 30,000: reads the mark, not the space."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count the spaces with your finger.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
+    "mistake": "Agrees with Tiny: counts the marks."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Find the difference between the numbers, then halve it.",
+   "ask": "What is the midpoint of 400,000 and 500,000?",
+   "look_for": {
+    "right": "b) 450,000",
+    "mistake": "Circles 400,500: halves the wrong place."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
+    "mistake": "Counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
+    "mistake": "Counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "20,000",
+    "mistake": "Writes 16,000: divides 80,000 by the 5 marks, not the 4 spaces."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the midpoint, then see if the arrow is near it.",
+   "ask": "About what number is at the arrow?",
+   "look_for": {
+    "right": "about 35,000",
+    "mistake": "Writes 30,000: reads the mark, not the space."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the spaces from 500,000.",
+   "ask": "What numbers go on the marks?",
+   "look_for": {
+    "right": "530,000 and 570,000",
+    "mistake": "Writes 503,000: counts in 1,000s."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count the spaces, not the marks.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "250,000; 750,000",
+    "mistake": "Divides by 5: counts the marks."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Label the marks first.",
+   "ask": "Where does 550,000 go?",
+   "look_for": {
+    "right": "Arrow halfway between 500,000 and 600,000",
+    "mistake": "Puts the arrow on 500,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the nearest mark.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 280,000",
+    "mistake": "Circles 250,000: picks the midpoint."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Halve the difference.",
+   "ask": "Is Noor right?",
+   "look_for": {
+    "right": "False. 1,500",
+    "mistake": "Writes 1,050: halves the wrong place."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count up in 20,000s, one for each space.",
+   "ask": "What is the end point?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Writes 120,000: counts 6 marks."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find one interval first.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "53,000",
+    "mistake": "Writes 80,000: counts each space as 10,000, not 1,000."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find the difference between the numbers, then halve it.",
+   "ask": "What is the midpoint of 400,000 and 500,000?",
+   "look_for": {
+    "right": "b) 450,000",
+    "mistake": "Circles 400,500: halves the wrong place."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Count the spaces with your finger.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
+    "mistake": "Agrees with Tiny: counts the marks."
+   }
+  }
+ ]
+}

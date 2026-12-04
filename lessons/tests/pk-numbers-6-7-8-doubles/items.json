@@ -113,7 +113,7 @@
     },
     {
      "id": "PK_Conceptual_subitising",
-     "title": "Conceptual subitising",
+     "title": "Conceptual subitizing",
      "week": "W18",
      "codes": [
       "K.CC.B.5",
@@ -250,8 +250,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -260,10 +260,10 @@
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -324,8 +324,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
-       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Make pairs. Circle odd or even.",
+       "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -333,11 +333,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "6 is even",
-       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "paper_answer": "even",
+       "answer_full": "even (6: 3 pairs, everyone has a partner)",
        "points": 1,
-       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -458,7 +458,7 @@
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/paper/PK_CC_5-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising",
-        "title": "Conceptual subitising",
+        "title": "Conceptual subitizing",
         "url": "/lessons/pk-conceptual-subitising/",
         "week": "W18",
         "problem": "Exit ticket 1",
@@ -690,7 +690,7 @@
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/paper/PK_CC_5-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising",
-        "title": "Conceptual subitising",
+        "title": "Conceptual subitizing",
         "url": "/lessons/pk-conceptual-subitising/",
         "week": "W18",
         "problem": "You Do 1",
@@ -792,7 +792,7 @@
     },
     {
      "id": "PK_Conceptual_subitising",
-     "title": "Conceptual subitising",
+     "title": "Conceptual subitizing",
      "week": "W18",
      "codes": [
       "K.CC.B.5",
@@ -929,8 +929,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -939,10 +939,10 @@
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1003,8 +1003,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
-       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Make pairs. Circle odd or even.",
+       "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1012,11 +1012,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "6 is even",
-       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "paper_answer": "even",
+       "answer_full": "even (6: 3 pairs, everyone has a partner)",
        "points": 1,
-       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1137,7 +1137,7 @@
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/paper/PK_CC_5-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising",
-        "title": "Conceptual subitising",
+        "title": "Conceptual subitizing",
         "url": "/lessons/pk-conceptual-subitising/",
         "week": "W18",
         "problem": "Exit ticket 1",
@@ -1369,7 +1369,7 @@
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/paper/PK_CC_5-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising",
-        "title": "Conceptual subitising",
+        "title": "Conceptual subitizing",
         "url": "/lessons/pk-conceptual-subitising/",
         "week": "W18",
         "problem": "You Do 1",
@@ -1577,8 +1577,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1587,10 +1587,10 @@
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1687,8 +1687,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
-       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Make pairs. Circle odd or even.",
+       "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1696,11 +1696,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "6 is even",
-       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "paper_answer": "even",
+       "answer_full": "even (6: 3 pairs, everyone has a partner)",
        "points": 1,
-       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

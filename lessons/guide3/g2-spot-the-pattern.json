@@ -1,0 +1,203 @@
+{
+ "slug": "g2-spot-the-pattern",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we spot which digit changes when we add 1s, 10s or 100s.",
+   "ask": "When we add 20, which digit changes?",
+   "look_for": {
+    "right": "The tens digit.",
+    "mistake": "Putting 20 in the ones."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 52 + 4?",
+   "look_for": {
+    "right": "1: 70 · 2: 56 · 3: 60 · 4: 60 dirhams",
+    "mistake": "Writing 92: adding to the tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What part goes with 30 to make 90?",
+   "look_for": {
+    "right": "1: 70 · 2: 56 · 3: 60 · 4: 60 dirhams",
+    "mistake": "Writing 120: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 800 − 300?",
+   "look_for": {
+    "right": "A: 60 · B: 500 · C: 70",
+    "mistake": "Writes 5 for B: does 8 − 3 and forgets the hundreds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 20 more than 50?",
+   "look_for": {
+    "right": "A: 60 · B: 500 · C: 70",
+    "mistake": "Writes 52 for C: adds 2 ones, not 2 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "1s change the ones, 10s the tens, 100s the hundreds.",
+   "ask": "When we add 20 to 444, which digit changes?",
+   "look_for": {
+    "right": "The tens digit: 444 + 20 = 464.",
+    "mistake": "Says the ones: puts the 2 tens in the ones and writes 446."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Only one digit changes each time.",
+   "ask": "What is 444 + 20?",
+   "look_for": {
+    "right": "446 · 464 · 644",
+    "mistake": "Writes 446 for 444 + 20: adds 2 ones, not 2 tens."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Only one digit changes each time.",
+   "ask": "What is 666 − 20?",
+   "look_for": {
+    "right": "664 · 646 · 466",
+    "mistake": "Writes 664 for 666 − 20: takes away 2 ones, not 2 tens."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The machine adds 50, so the tens change.",
+   "ask": "What comes out of the machine?",
+   "look_for": {
+    "right": "281",
+    "mistake": "Writing 236: adding 5 ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Compare 315 and 335 digit by digit.",
+   "ask": "Which digit changed?",
+   "look_for": {
+    "right": "tens",
+    "mistake": "Circles ones: thinks adding always changes the ones."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The machine adds 50, so the tens change.",
+   "ask": "What comes out of the machine?",
+   "look_for": {
+    "right": "367",
+    "mistake": "Writes 322: adds 5 ones, not 5 tens."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Work back: take away 50.",
+   "ask": "What number went in?",
+   "look_for": {
+    "right": "845 (895 − 50)",
+    "mistake": "Writes 945: adds 50 instead of working back."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Subtract the ones, then the tens, then the hundreds.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "728",
+    "mistake": "Writes 746: lines up the 2 under the ones, not the tens."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 222 + 600?",
+   "look_for": {
+    "right": "1: 228 · 282 · 822 · 2: 738 · 2 · 409 · 3: 782 · 762 · 769",
+    "mistake": "1: writes 228 for 222 + 60: adds 6 ones, not 6 tens."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Where do you end after the 3 steps?",
+   "look_for": {
+    "right": "1: 228 · 282 · 822 · 2: 738 · 2 · 409 · 3: 782 · 762 · 769",
+    "mistake": "3: starts from 482 at each step, not from the last answer."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which digit changed?",
+   "look_for": {
+    "right": "1: tens · 2: 445 (495 − 50)",
+    "mistake": "Circles ones for 1: thinks adding always changes the ones."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Subtract the ones, then the tens, then the hundreds.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "728",
+    "mistake": "Writes 746: lines up the 2 under the ones, not the tens."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Only one digit changes each time.",
+   "ask": "What is 777 − 40?",
+   "look_for": {
+    "right": "773 · 737 · 377",
+    "mistake": "Writes 773 for 777 − 40: takes away 4 ones, not 4 tens."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add the ones, then the tens, then the hundreds.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "435",
+    "mistake": "Writes 408: lines up the 3 under the ones, not the tens."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Adding tens changes only the tens digit.",
+   "ask": "Which sums change only the tens digit?",
+   "look_for": {
+    "right": "a) 382 and d) 664",
+    "mistake": "Circles only a): misses d), where 614 + 50 changes only the tens."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look at which place the 3 in 30 is in.",
+   "ask": "What is 548 + 30?",
+   "look_for": {
+    "right": "False · 578 (30 is 3 tens, so the tens digit changes)",
+    "mistake": "Circles True: adds 3 hundreds, not 3 tens."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Add 200, then 20, then 2.",
+   "ask": "What comes out of the machine?",
+   "look_for": {
+    "right": "676 · 696 · 698",
+    "mistake": "Writes 478 for the first step: adds 2 ones, not 2 hundreds."
+   }
+  }
+ ]
+}

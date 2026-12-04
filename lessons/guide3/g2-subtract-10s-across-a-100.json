@@ -1,0 +1,194 @@
+{
+ "slug": "g2-subtract-10s-across-a-100",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we subtract 10s across a 100 by jumping to the hundred first.",
+   "ask": "What is 430 − 80?",
+   "look_for": {
+    "right": "350",
+    "mistake": "Writes 422: takes away 8 ones instead of 8 tens."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 38 + 50?",
+   "look_for": {
+    "right": "1: 7 · 2: 88 · 3: 90 dirhams · 4: 60",
+    "mistake": "Writing 43: adding 5 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What comes next: 90, 80, 70?",
+   "look_for": {
+    "right": "1: 7 · 2: 88 · 3: 90 dirhams · 4: 60",
+    "mistake": "Writes 69 for box 4: counts back in 1s, not 10s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes next: 320, 310?",
+   "look_for": {
+    "right": "A: 300, 290 · B: 60 · C: 50",
+    "mistake": "Writes 300, 200 for A: counts back in 100s after 300."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 100 − 40?",
+   "look_for": {
+    "right": "A: 300, 290 · B: 60 · C: 50",
+    "mistake": "Writes 6 for B: counts 6 tens but writes 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Jump back to the hundred, then take away the rest.",
+   "ask": "What is 430 − 80?",
+   "look_for": {
+    "right": "350: back 30 to 400, then back 50 to 350.",
+    "mistake": "Writes 422: takes away 8 ones instead of 8 tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "330 back 3 tens is 300, then 3 more tens.",
+   "ask": "What is 330 − 60?",
+   "look_for": {
+    "right": "270",
+    "mistake": "Writes 300: stops at the hundred and forgets the other 3 tens."
+   }
+  },
+  {
+   "n": 8,
+   "say": "80 is 30 and 50: jump to 400, then back 50.",
+   "ask": "What is 430 − 80?",
+   "look_for": {
+    "right": "80 = 30 + 50 · 430 − 30 = 400 · 400 − 50 = 350",
+    "mistake": "Writes 450: jumps back 30 to 400, then forward 50."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Jump back to the hundred first, then take away the rest.",
+   "ask": "What is 247 − 70?",
+   "look_for": {
+    "right": "−40 to 207 · −30 to 177 · 177",
+    "mistake": "Writes 170: jumps to 200 and takes away the 7 ones too."
+   }
+  },
+  {
+   "n": 10,
+   "say": "It crosses when there are not enough tens.",
+   "ask": "Which ones cross a hundred?",
+   "look_for": {
+    "right": "420 − 50 and 610 − 20",
+    "mistake": "Circles 450 − 30: does not check if there are enough tens."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count back from 530 to 470.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 30: sees one jump of 30 and stops."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's check which digit Nijah changed.",
+   "ask": "Is Nijah right?",
+   "look_for": {
+    "right": "No. Nijah took away 5 ones. 728 − 50 = 678",
+    "mistake": "Circles Yes: takes away 5 ones like Nijah, not 5 tens."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 340 − 60?",
+   "look_for": {
+    "right": "1: 490 · 2: −40 to 300 · −20 to 280 · 280 · 3: −10 to 605 · −40 to 565 · 565 · 4: 520 has only 2 tens. We take away 7 tens, so we go past 500.",
+    "mistake": "Writes 300 for 2: stops at the hundred and forgets the last 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is 615 − 50?",
+   "look_for": {
+    "right": "1: 490 · 2: −40 to 300 · −20 to 280 · 280 · 3: −10 to 605 · −40 to 565 · 565 · 4: 520 has only 2 tens. We take away 7 tens, so we go past 500.",
+    "mistake": "Writes 610 for 3: takes away 5 ones, not 5 tens."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 436 − 70?",
+   "look_for": {
+    "right": "−30 to 406 · −40 to 366 · 366",
+    "mistake": "Writes 360: jumps to 400 and takes away the 6 ones too."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's check which digit Nijah changed.",
+   "ask": "Is Nijah right?",
+   "look_for": {
+    "right": "No. Nijah took away 5 ones. 728 − 50 = 678",
+    "mistake": "Circles Yes: takes away 5 ones like Nijah, not 5 tens."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Jump back to the hundred first, then take away the rest.",
+   "ask": "What is 210 − 30?",
+   "look_for": {
+    "right": "180",
+    "mistake": "Writes 280: takes away 3 tens but does not change the hundreds."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count back 20 from 403 in 10s.",
+   "ask": "Is 403 − 20 = 383 true?",
+   "look_for": {
+    "right": "True: 403 − 20 = 383",
+    "mistake": "Circles False: takes away 2 ones and gets 401."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work back: add 60 to 462.",
+   "ask": "What is the missing digit?",
+   "look_for": {
+    "right": "2 (522 − 60 = 462)",
+    "mistake": "Circles 0: thinks a hundred crossing leaves 0 tens."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Take away 40, then take away 50.",
+   "ask": "How many pens are left?",
+   "look_for": {
+    "right": "325 − 40 = 285 · 285 − 50 = 235 pens",
+    "mistake": "Writes 285: takes away only the 40 pens from Sunday."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work out 260 − 90, then look at each digit.",
+   "ask": "Which digits changed?",
+   "look_for": {
+    "right": "170 · the tens and the hundreds",
+    "mistake": "Circles only the tens: misses that 2 hundreds became 1."
+   }
+  }
+ ]
+}

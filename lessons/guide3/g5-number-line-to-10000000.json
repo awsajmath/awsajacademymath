@@ -1,0 +1,248 @@
+{
+ "slug": "g5-number-line-to-10000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read number lines up to 10,000,000.",
+   "ask": "How do we find the value of each interval?",
+   "look_for": {
+    "right": "Find the difference and divide by the number of intervals.",
+    "mistake": "Counting the marks, not the spaces."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many minutes are in 5 hours?",
+   "look_for": {
+    "right": "1: 64 · 2: 300 · 3: 2,449 · 4: 120°",
+    "mistake": "Writes 500: thinks an hour has 100 minutes, not 60."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,108 − 1,659?",
+   "look_for": {
+    "right": "1: 64 · 2: 300 · 3: 2,449 · 4: 120°",
+    "mistake": "Writing 3,551 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10,000,000 ÷ 10?",
+   "look_for": {
+    "right": "5: 1,000,000 · 6: 500,000 · 7: 100,000",
+    "mistake": "Writes 100,000 for 5: takes off 2 zeros, not 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 1,000,000 ÷ 2?",
+   "look_for": {
+    "right": "5: 1,000,000 · 6: 500,000 · 7: 100,000",
+    "mistake": "Writes 50,000: halves 10 and also takes off a zero."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find the difference, then divide by the number of intervals.",
+   "ask": "How many intervals are between 0 and 10,000,000?",
+   "look_for": {
+    "right": "10 intervals of 1,000,000.",
+    "mistake": "Counting the 11 marks as intervals."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Divide 10,000,000 by 10.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "1,000,000",
+    "mistake": "Writes 100,000: takes off 2 zeros when dividing by 10."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Divide 1,000,000 by 10.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "100,000; 700,000",
+    "mistake": "Writes 7,000,000: uses 1,000,000 for each interval, not 100,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "There are 5 intervals.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "2,000,000; 6,000,000",
+    "mistake": "Using 1,000,000 for each interval: 3,000,000."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each interval is 200,000.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "600,000",
+    "mistake": "Reading 3 intervals as 300,000."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The difference is 5,000,000 in 4 intervals.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "1,250,000; 6,250,000, 7,500,000, 8,750,000",
+    "mistake": "Writes 1,000,000: divides by the 5 marks, not the 4 intervals."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the midpoint of the line first.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "1,500,000",
+    "mistake": "Writes 1,050,000: thinks halfway adds 50,000, not 500,000."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's find halfway between 3,000,000 and 4,000,000.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 3,500,000",
+    "mistake": "Says true: thinks halfway adds 50,000, not 500,000."
+   }
+  },
+  {
+   "n": 14,
+   "say": "10,000,000 ÷ 5 = 2,000,000.",
+   "ask": "Is the arrow at 7,500,000?",
+   "look_for": {
+    "right": "b) No, 8,000,000",
+    "mistake": "Chooses a): guesses 7,500,000 and does not find that each part is 2,000,000."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Where does the first arrow point?",
+   "look_for": {
+    "right": "1: 4,000,000 · 2: 100,000; 300,000 · 3: 2,000,000; 4,000,000",
+    "mistake": "Counting the marks, not the intervals."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "1: 4,000,000 · 2: 100,000; 300,000 · 3: 2,000,000; 4,000,000",
+    "mistake": "Using 1,000,000 for every line."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "2,000,000",
+    "mistake": "Writing 1,000,000 by dividing by 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the midpoint of the line first.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "1,500,000",
+    "mistake": "Writes 1,050,000: thinks halfway adds 50,000, not 500,000."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The difference is 1,000,000 in 10 intervals.",
+   "ask": "What are the 2 marks?",
+   "look_for": {
+    "right": "2,200,000 and 2,600,000",
+    "mistake": "Writes 2,020,000 and 2,060,000: thinks each interval is 10,000."
+   }
+  },
+  {
+   "n": 20,
+   "say": "There are 4 intervals.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "2,500,000; 7,500,000",
+    "mistake": "Writes 6,000,000: uses 2,000,000 for each interval, not 2,500,000."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find 4,000,000 and 5,000,000 on the line first.",
+   "ask": "Where do you draw the arrow?",
+   "look_for": {
+    "right": "Halfway between 4,000,000 and 5,000,000",
+    "mistake": "Draws it at 4,000,000: leaves out the 500,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each interval is worth 100,000.",
+   "ask": "Which estimate is best?",
+   "look_for": {
+    "right": "c) 6,800,000",
+    "mistake": "Chooses b): guesses the middle without counting the intervals."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Read A and B, then subtract.",
+   "ask": "What is B − A?",
+   "look_for": {
+    "right": "A = 2,000,000; B = 5,500,000; B − A = 3,500,000",
+    "mistake": "Writing 7,500,000 by adding."
+   }
+  },
+  {
+   "n": 24,
+   "say": "The end is the same distance past 6,000,000.",
+   "ask": "What is the end?",
+   "look_for": {
+    "right": "8,000,000",
+    "mistake": "Writing 10,000,000 by adding the 2 numbers."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find the difference, then halve it.",
+   "ask": "What is the midpoint?",
+   "look_for": {
+    "right": "3,500,000",
+    "mistake": "Writes 3,050,000: thinks halfway adds 50,000, not 500,000."
+   }
+  },
+  {
+   "n": 26,
+   "say": "10,000,000 ÷ 5 = 2,000,000.",
+   "ask": "Is the arrow at 7,500,000?",
+   "look_for": {
+    "right": "b) No, 8,000,000",
+    "mistake": "Chooses a): guesses 7,500,000 and does not find that each part is 2,000,000."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's find halfway between 3,000,000 and 4,000,000.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 3,500,000",
+    "mistake": "Says true: thinks halfway adds 50,000, not 500,000."
+   }
+  }
+ ]
+}

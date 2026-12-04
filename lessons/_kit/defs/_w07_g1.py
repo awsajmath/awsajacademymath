@@ -100,6 +100,8 @@ def cube_towers(step, k, s=18, nums=True, col=BLUE):
 # ---------------------------------------------------------------- warm-up pictures
 def clock(h, m=0, r=54):
     """an analog clock showing h:m (m = 0 or 30)."""
+    from clock import clock_svg                           # the one shared clock (Tim, 4 Dec)
+    return (clock_svg(h, m, size=max(200, 2 * r + 16)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1))
     c = r + 6
     body = (f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="#222" stroke-width="3"/>')
     for k in range(1, 13):

@@ -1,0 +1,185 @@
+{
+ "slug": "g2-calculate-perimeter",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the perimeter: we add every side once.",
+   "ask": "What is perimeter?",
+   "look_for": {
+    "right": "The distance all the way around a shape.",
+    "mistake": "Saying perimeter is the space inside."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "How many cm is 40 mm?",
+   "look_for": {
+    "right": "1: 18 · 2: 4 cm · 3: 70 cm · 4: 20",
+    "mistake": "Writes 40 cm for box 2: does not change mm to cm."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is half of 40?",
+   "look_for": {
+    "right": "1: 18 · 2: 4 cm · 3: 70 cm · 4: 20",
+    "mistake": "Writing 80: doubling, not halving."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many cm is 30 mm?",
+   "look_for": {
+    "right": "A: 3 cm · B: 14 · C: equal",
+    "mistake": "Writes 300 cm for A: multiplies by 10 instead of dividing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Are opposite sides of a rectangle equal?",
+   "look_for": {
+    "right": "A: 3 cm · B: 14 · C: equal",
+    "mistake": "Circles not equal for C: compares a long side with a short side."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Label every side, then add each side once.",
+   "ask": "What do we know about opposite sides of a rectangle?",
+   "look_for": {
+    "right": "They are equal.",
+    "mistake": "Says 7 cm and 3 cm are equal: picks 2 sides that touch."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I add all 4 sides: 7 + 3 + 7 + 3.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "20 cm (or 7 + 7 = 14, 3 + 3 = 6, 14 + 6 = 20)",
+    "mistake": "Writing 10: adding only 2 sides."
+   }
+  },
+  {
+   "n": 8,
+   "say": "30 mm is 3 cm, so I add 3 four times.",
+   "ask": "What is the perimeter in cm?",
+   "look_for": {
+    "right": "3 cm. 12 cm.",
+    "mistake": "Writes 120 cm: adds 30 four times but does not change mm to cm."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I put a dot on each side as I add it.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "2 + 3 + 4 + 2 + 6 + 5 = 22 cm",
+    "mistake": "Writes 20 cm: misses the 2 cm side."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Label the sides first, then add all 4.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "16 cm (6 + 2 + 6 + 2)",
+    "mistake": "Writing 8: adding only 2 sides."
+   }
+  },
+  {
+   "n": 11,
+   "say": "A rectangle has 4 sides, so we add 4 numbers.",
+   "ask": "Who is right, Rosie or Eva?",
+   "look_for": {
+    "right": "Eva. Rosie added only 2 sides. 6 + 4 + 6 + 4 = 20 cm.",
+    "mistake": "Chooses Rosie: adds only the 2 labeled sides, not all 4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "An octagon has 8 sides, so we add 4 eight times.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "32 inches (4 + 4 + 4 + 4 + 4 + 4 + 4 + 4, or 8 × 4)",
+    "mistake": "Writes 16 inches: adds only 4 sides, like a square."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Add the two long sides, then share what is left between the short sides.",
+   "ask": "What is side a?",
+   "look_for": {
+    "right": "6 + 6 = 12. 18 − 12 = 6. 6 = 3 + 3, so a = 3 cm.",
+    "mistake": "Writes 12 cm: takes away only one 6 cm side."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 16 cm (5 + 3 + 5 + 3) · 2: 26 · 3: 3 + 3 + 4 + 2 + 7 + 5 = 24 cm · 4: 8 + 8 = 16. 24 − 16 = 8. Half of 8 is 4. It is 4 cm wide.",
+    "mistake": "Writes 8 cm for 1: adds only 2 sides, 5 + 3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How wide is the rectangle in problem 4?",
+   "look_for": {
+    "right": "1: 16 cm (5 + 3 + 5 + 3) · 2: 26 · 3: 3 + 3 + 4 + 2 + 7 + 5 = 24 cm · 4: 8 + 8 = 16. 24 − 16 = 8. Half of 8 is 4. It is 4 cm wide.",
+    "mistake": "Writes 16 cm for 4: takes away only one 8 cm side."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is the perimeter of a 7 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 22 cm (7 + 4 + 7 + 4) · 2: 40 inches (8 × 5)",
+    "mistake": "Writing 11: adding only 2 sides."
+   }
+  },
+  {
+   "n": 17,
+   "say": "All 4 sides are 7 m.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "28 m (7 + 7 + 7 + 7)",
+    "mistake": "Writes 14 m: adds only 2 sides, 7 + 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A pentagon has 5 equal sides.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "30 cm (6 + 6 + 6 + 6 + 6)",
+    "mistake": "Writing 24: adding only 4 sides."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the perimeter of each shape, then compare with 16 cm.",
+   "ask": "Which shapes have a perimeter of 16 cm?",
+   "look_for": {
+    "right": "b) and c) (a is 20 cm, d is 12 cm)",
+    "mistake": "Circles only b): misses that 6 cm by 2 cm is also 16 cm."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Change mm to cm first, then add all 4 sides.",
+   "ask": "What is the perimeter in cm?",
+   "look_for": {
+    "right": "20 mm = 2 cm. 5 + 2 + 5 + 2 = 14 cm.",
+    "mistake": "Writing 50: adding 5 + 20 + 5 + 20."
+   }
+  }
+ ]
+}

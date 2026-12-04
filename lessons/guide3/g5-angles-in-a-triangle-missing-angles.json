@@ -1,0 +1,194 @@
+{
+ "slug": "g5-angles-in-a-triangle-missing-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find missing angles in steps and give a reason for each step.",
+   "ask": "What is an angle fact?",
+   "look_for": {
+    "right": "A rule we know, like angles on a straight line add to 180°.",
+    "mistake": "Measuring with a protractor instead of using a fact."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the mean of 2, 4, 6 and 8?",
+   "look_for": {
+    "right": "1: 48 · 2: 5 · 3: 30 cubic cm · 4: 6 tenths",
+    "mistake": "Adding and not dividing: 20."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the volume of a 5 cm by 2 cm by 3 cm cuboid?",
+   "look_for": {
+    "right": "1: 48 · 2: 5 · 3: 30 cubic cm · 4: 6 tenths",
+    "mistake": "Adding the sides: 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 180 − 137?",
+   "look_for": {
+    "right": "5: 43° · 6: 71° · 7: 60°",
+    "mistake": "Taking 137 from 360: 223°."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Why is a = 71°?",
+   "look_for": {
+    "right": "5: 43° · 6: 71° · 7: 60°",
+    "mistake": "Writing 109°, using the straight line fact."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find an angle you can get in one step, then use it for the next.",
+   "ask": "What reason do we write?",
+   "look_for": {
+    "right": "The angle fact we used, like \"angles in a triangle add to 180°\".",
+    "mistake": "Writing only the number with no reason."
+   }
+  },
+  {
+   "n": 7,
+   "say": "First use the straight line, then the triangle.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "b = 180 − 130 = 50° (straight line); c = 180 − 60 − 50 = 70° (triangle)",
+    "mistake": "Finding c first without knowing b."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Angle a is vertically opposite 50°.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "a = 50° (vertically opposite); b = 180 − 90 − 50 = 40° (triangle)",
+    "mistake": "Writing a = 130° from the straight line fact."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the straight line first to find b.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "b = 40° (straight line); c = 180 − 90 − 40 = 50° (triangle)",
+    "mistake": "Forgetting the right angle when finding c."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look for the angle you can find in one step.",
+   "ask": "Which fact finds b first?",
+   "look_for": {
+    "right": "a) angles on a straight line (b = 55°)",
+    "mistake": "Choosing the triangle fact before b is known."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use the straight line, then the triangle.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "b = 45°; c = 70°",
+    "mistake": "Writing c = 115° by forgetting b."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find a first, then use the triangle to find b.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "a = 70° (vertically opposite); b = 180 − 60 − 70 = 50°",
+    "mistake": "Writes a = 110°: uses the straight line fact."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check Tiny's number and Tiny's reason.",
+   "ask": "Which fact gives b?",
+   "look_for": {
+    "right": "False. b is 50°, but the reason is angles on a straight line.",
+    "mistake": "Saying true because 50° is right."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which angle can you find first?",
+   "look_for": {
+    "right": "1: b = 60° · 2: a = 75° (vertically opposite) · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
+    "mistake": "Item 3: writes c = 130°: does 180 − 50 and leaves out b."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What reason goes with a = 75°?",
+   "look_for": {
+    "right": "1: b = 60° · 2: a = 75° (vertically opposite) · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
+    "mistake": "Writing \"triangle\" as the reason for every step."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is d?",
+   "look_for": {
+    "right": "d = 43°; line",
+    "mistake": "Writing 137°, or 223° from 360."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add 40 and 85, then subtract from 180.",
+   "ask": "What is c?",
+   "look_for": {
+    "right": "c = 55°",
+    "mistake": "Writing 125°, the sum."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find a first, then use the triangle to find b.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "a = 65°; b = 25°",
+    "mistake": "Forgetting the right angle and writing b = 115°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look at the two lines that make angle a.",
+   "ask": "Which reason goes with a?",
+   "look_for": {
+    "right": "b) vertically opposite angles are equal",
+    "mistake": "Choosing the straight line fact."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find b first, then c.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. b = 45°, so c = 180 − 65 − 45 = 70°.",
+    "mistake": "Agreeing with 50° without checking b."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find a first, then use the triangle to find b.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "a = 40°; b = 50°",
+    "mistake": "Writing b = 140° from the straight line."
+   }
+  }
+ ]
+}

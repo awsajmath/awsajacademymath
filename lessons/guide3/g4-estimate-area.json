@@ -1,0 +1,176 @@
+{
+ "slug": "g4-estimate-area",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to estimate the area of a curved shape by counting squares.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to estimate the area of a curved shape by counting squares.",
+    "mistake": "Counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 2/3 in sixths?",
+   "look_for": {
+    "right": "1: 56 · 2: 734 · 3: 350 · 4: 4",
+    "mistake": "Writes 2: does not double the top number."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 2/3 in sixths?",
+   "look_for": {
+    "right": "1: 56 · 2: 734 · 3: 350 · 4: 4",
+    "mistake": "Writes 2: does not double the top number."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
+    "mistake": "5: writes 10 cm²: counts the sides around the edge, not the squares inside."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the area of the shape?",
+   "look_for": {
+    "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
+    "mistake": "5: writes 10 cm²: counts the sides around the edge, not the squares inside."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do with part squares?",
+   "look_for": {
+    "right": "Put part squares together to make whole squares.",
+    "mistake": "Counts every part square as 1 whole square."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the whole squares, then put part squares together.",
+   "ask": "About what is the area?",
+   "look_for": {
+    "right": "10 whole squares. Area about 17 cm² (accept 15 to 19).",
+    "mistake": "Writes 10 cm²: counts only the whole squares and leaves out the part squares."
+   }
+  },
+  {
+   "n": 8,
+   "say": "2 half squares make 1 whole square.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 whole squares. 4 half squares = 2 whole squares. Area = 8 cm².",
+    "mistake": "Writes 10: counts each half square as 1 whole."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each square stands for 100 m².",
+   "ask": "About what is the area of the field?",
+   "look_for": {
+    "right": "about 27 squares, so about 2,700 m² (accept 2,500 to 2,900)",
+    "mistake": "Writes 27 m²: forgets that 1 square is 100 m²."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the whole squares, then the part squares.",
+   "ask": "About what is the area?",
+   "look_for": {
+    "right": "Area about 20 cm² (accept 18 to 22).",
+    "mistake": "Counts every part square as 1 whole square."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the whole squares, then put the part squares together.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Only 4 squares are whole. The part squares make about 8 more. Area about 12 cm² (accept 11 to 13).",
+    "mistake": "Agrees with Tiny: counts every square the shape touches."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the whole squares first, then add the parts.",
+   "ask": "What is the best estimate for the area?",
+   "look_for": {
+    "right": "b) 10 cm²",
+    "mistake": "Picks c) 20 cm²: counts all the squares in the grid, not just the shape."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "About what is the area?",
+   "look_for": {
+    "right": "Area about 11 cm² (accept 9 to 13).",
+    "mistake": "Counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Estimate both islands, then compare the numbers.",
+   "ask": "Which island has the greater area?",
+   "look_for": {
+    "right": "A about 12 cm² (accept 10 to 14). B about 20 cm² (accept 18 to 22). B has the greater area.",
+    "mistake": "Picks the longer island without counting the squares."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Picture the grid for each sentence.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "True. False (put part squares together). True.",
+    "mistake": "Says True to counting every square as whole."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the squares, then multiply by 100.",
+   "ask": "What is the area of the park?",
+   "look_for": {
+    "right": "14 × 100 = 1,400. The park is about 1,400 m².",
+    "mistake": "Writes 14 m²: forgets that 1 square is 100 m²."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each square stands for 100 m².",
+   "ask": "About what is the area of the lake?",
+   "look_for": {
+    "right": "about 23 squares, so about 2,300 m² (accept 2,100 to 2,500)",
+    "mistake": "Writes 23 m²: forgets to multiply by 100."
+   }
+  }
+ ]
+}

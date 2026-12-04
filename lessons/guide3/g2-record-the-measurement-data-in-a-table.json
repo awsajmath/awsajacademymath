@@ -1,0 +1,194 @@
+{
+ "slug": "g2-record-the-measurement-data-in-a-table",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we measure objects and write the lengths in a table.",
+   "ask": "Where does each length go in the table?",
+   "look_for": {
+    "right": "In the object's own row.",
+    "mistake": "Writing the number in the wrong row."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 65 − 40?",
+   "look_for": {
+    "right": "1: 31 dirhams · 2: 40 · 3: 35 · 4: 25",
+    "mistake": "Writing 61: taking 4 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 5 × 7?",
+   "look_for": {
+    "right": "1: 31 dirhams · 2: 40 · 3: 35 · 4: 25",
+    "mistake": "Writing 12: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many toys does Noor have?",
+   "look_for": {
+    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "mistake": "Writing 4: reading Ali's row."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How long is the marker to the nearest inch?",
+   "look_for": {
+    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "mistake": "Writing 3: the mark before."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Measure each object, find its row, then write the length.",
+   "ask": "How long is the crayon in the table?",
+   "look_for": {
+    "right": "3 inches",
+    "mistake": "Says 6: reads the pencil's row, not the crayon's row."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Measure from 0, then write it in that object's row.",
+   "ask": "How long is the pencil?",
+   "look_for": {
+    "right": "A pencil 6 · B crayon 3 · C eraser 2",
+    "mistake": "Writing the length in the Object column."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look for the biggest number in the length column.",
+   "ask": "Which object is the longest?",
+   "look_for": {
+    "right": "pencil (6 inches)",
+    "mistake": "Circles eraser: picks the smallest number, not the biggest."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count only the children who wrote 9.",
+   "ask": "How many children wrote 9 inches?",
+   "look_for": {
+    "right": "3 children",
+    "mistake": "Writing 4: all the children."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Measure from 0, then write it in that object's row.",
+   "ask": "How long is the stick?",
+   "look_for": {
+    "right": "A ribbon 8 · B stick 5 · C glue 7",
+    "mistake": "Writing 4 for B: the mark before."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look for the smallest number in the length column.",
+   "ask": "Who has the shortest pencil?",
+   "look_for": {
+    "right": "Ali (4 inches)",
+    "mistake": "Circling Sara: the biggest."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the rows that say 7.",
+   "ask": "How many pencils are 7 inches long?",
+   "look_for": {
+    "right": "2 pencils",
+    "mistake": "Writing 7: the length."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count each length and cross it off as you go.",
+   "ask": "How many are 6 inches?",
+   "look_for": {
+    "right": "4: 1 · 5: 1 · 6: 3",
+    "mistake": "Writes 2 for 6: misses one of the three 6s."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How long is the straw?",
+   "look_for": {
+    "right": "1: A straw 4 · B crayon 3 · 2: ribbon (10 cm) · 3: A 4 · B 7 · C 9 · 4: 24 inches (3 children)",
+    "mistake": "Writes 3 for A: copies the crayon's length into the straw's row."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "What length do most children write?",
+   "look_for": {
+    "right": "1: A straw 4 · B crayon 3 · 2: ribbon (10 cm) · 3: A 4 · B 7 · C 9 · 4: 24 inches (3 children)",
+    "mistake": "Writing 25: the biggest."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How long is the crayon?",
+   "look_for": {
+    "right": "A pencil 5 · B crayon 4",
+    "mistake": "Writes 3 for B: reads the mark before, not the nearest inch."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the marker's row, then read across.",
+   "ask": "How long is the marker?",
+   "look_for": {
+    "right": "5 inches",
+    "mistake": "Writing 7: the first row."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count each length and cross it off as you go.",
+   "ask": "How many are 3 inches?",
+   "look_for": {
+    "right": "3: 3 · 4: 1 · 5: 1",
+    "mistake": "Writes 2 for 3 inches: misses one of the three 3s."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find both lengths in the table, then take away.",
+   "ask": "How much longer is Mariam's ribbon?",
+   "look_for": {
+    "right": "2 inches (8 − 6)",
+    "mistake": "Writes 14: adds 8 and 6 instead of taking away."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find both lengths in the table, then take away.",
+   "ask": "How much shorter is the crayon?",
+   "look_for": {
+    "right": "3 inches (7 − 4)",
+    "mistake": "Writes 11: adds 7 and 4 instead of taking away."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look for the smallest number in the length column.",
+   "ask": "Which object is the shortest?",
+   "look_for": {
+    "right": "key (3 inches)",
+    "mistake": "Circles brush: picks the biggest number, not the smallest."
+   }
+  }
+ ]
+}

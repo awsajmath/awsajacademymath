@@ -85,7 +85,7 @@ L["guide"] = guide(
     avoid="Always changing to improper fractions (big numbers, more mistakes). Subtracting the denominators.",
     strands=["multiply facts (fluency)", "subtract facts (fluency)", "area (earlier grade)", "multiply 2 digits by 1 digit (last term)"],
     checks=["4 − 1 = 3.", "7/8 − 1/4 = 5/8.", "Break a whole: 2 1/6 = 1 7/6."],
-    gate="if students cannot break a whole in 2 1/6 − 4/6 (yesterday), run the TA pre-teach on bars before two mixed numbers.",
+    gate="if students cannot break a whole in 2 1/6 − 4/6 (yesterday), run the instructional assistant pre-teach on bars before two mixed numbers.",
     vocab=[("mixed number", "a whole number and a fraction"), ("partition", "split a number into parts"), ("difference", "the answer to a subtraction")],
     words=["“Can we subtract the wholes and the parts on their own?”", "“Are the denominators the same?”",
            "“Is the first fraction big enough? Break a whole or not?”", "“Which way is easier here?”"],
@@ -99,7 +99,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: no-break subtraction with the same denominator, then one break on bars. Leave the ribbon and “circle all” (★★★) for later.",
     exits=["3 3/5 − 1 8/15 = 2 1/15. Shows: partitions and makes the same denominator, no break.",
-           "3 1/4 − 2 3/4 = 2/4. Shows: breaks a whole (test format: mixed minus mixed with a break)."],
+           "3 1/4 − 2 3/4 = 2/4. Shows: breaks a whole (assessment format: mixed minus mixed with a break)."],
     show="Show Kim's work: 4 3/7 − 2 11/14 = 2 5/14. “What mistake has Kim made?” (She took the parts the wrong way. Break a whole: 1 9/14.)",
     stems="“I subtract the wholes: ___. I subtract the parts: ___.” · “There are not enough ___, so I break 1 whole.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, mini whiteboards, a multiplication chart.",
@@ -124,7 +124,7 @@ finish(L, {
         n_gen("We break 1 whole of 2 1/6.", "1 whole = 6/6. 2 1/6 = 1 + 6/6 + 1/6 = 1 7/6. The value is the same.",
               ["Take 1 whole from the 2.", "1 whole = 6/6.", "6/6 + 1/6 = 7/6.", "Write 1 7/6."], "Frame: “1 whole = ___ sixths.”",
               "Bars: swap 1 whole bar for 6 sixths.", "Writing 1 1/6. Response: “Where did the whole go?”", [tools_mx(2, 1, 6)], you=False,
-              stuck="Gate: if breaking a whole is not secure, run the TA pre-teach first."),
+              stuck="Gate: if breaking a whole is not secure, run the instructional assistant pre-teach first."),
     ],
     "ido": [
         n_sub(M(4, 2, 3), M(1, 4, 9), you=False, say="“2/3 = 6/9. Wholes: 4 − 1 = 3. Parts: 6/9 − 4/9 = 2/9.”", student="“The answer is 3 2/9.”"),
@@ -157,12 +157,12 @@ finish(L, {
         n_gen("We circle all the subtractions that break a whole.", "Compare the first fraction with the second in the same denominator: A 1/5 &lt; 3/5 (break), B 7/8 &gt; 3/8, C 1/4 &lt; 2/4 (break), D 5/6 &gt; 2/6.",
               ["A: 1/5 and 3/5: break.", "B: 7/8 and 3/8: no break.", "C: 1/2 = 2/4, and 1/4 &lt; 2/4: break.", "D: 1/3 = 2/6, and 5/6 &gt; 2/6: no break.", "Circle A and C."],
               "Frame: “___ breaks a whole because ___ is less than ___.”", "Strips for each pair of fraction parts.",
-              "Circling only one (test: “all that apply” can be more than 1). Response: “Check every one.”", [tools_fl([4, 5, 6, 8])],
-              tell="“There can be more than 1 answer.”", reveals="Decides when to break the whole (test format: circle all that apply)."),
+              "Circling only one (in an assessment, “all that apply” can be more than 1). Response: “Check every one.”", [tools_fl([4, 5, 6, 8])],
+              tell="“There can be more than 1 answer.”", reveals="Decides when to break the whole (assessment format: circle all that apply)."),
     ],
     "exit": [
         n_sub(M(3, 3, 5), M(1, 8, 15), you=False, reveals="Partitions and makes the same denominator, no break."),
-        n_sub(M(3, 1, 4), M(2, 3, 4), you=False, reveals="Breaks a whole (CCSS test format): 2/4."),
+        n_sub(M(3, 1, 4), M(2, 3, 4), you=False, reveals="Breaks a whole (CCSS assessment format): 2/4."),
     ],
 })
 

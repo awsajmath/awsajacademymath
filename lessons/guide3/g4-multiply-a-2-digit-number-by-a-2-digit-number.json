@@ -1,0 +1,176 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to multiply a 2-digit number by a 2-digit number using the column method.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply a 2-digit number by a 2-digit number using the column method.",
+    "mistake": "Forgets the 0 placeholder in the tens row: says 28 × 41 = 140."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "How long is it from 3:40 to 4:15?",
+   "look_for": {
+    "right": "1: 63 · 2: 35 minutes · 3: 6,750 · 4: QR 1.60",
+    "mistake": "Writes 75 minutes: subtracts the numbers like whole numbers."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "How long is it from 3:40 to 4:15?",
+   "look_for": {
+    "right": "1: 63 · 2: 35 minutes · 3: 6,750 · 4: QR 1.60",
+    "mistake": "Writes 75 minutes: subtracts the numbers like whole numbers."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 47 × 3?",
+   "look_for": {
+    "right": "5: 210 · 6: 141 · 7: 644",
+    "mistake": "Writes 121: forgets the exchanged 2 tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 47 × 3?",
+   "look_for": {
+    "right": "5: 210 · 6: 141 · 7: 644",
+    "mistake": "Writes 121: forgets the exchanged 2 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we write before we multiply by the tens?",
+   "look_for": {
+    "right": "A 0 placeholder in the ones column.",
+    "mistake": "Forgets the 0 and writes the tens row too small."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The 2 in 21 is 2 tens, so the second row is 32 × 20.",
+   "ask": "What is 32 × 21?",
+   "look_for": {
+    "right": "32 × 1 = 32, 32 × 20 = 640, 32 + 640 = 672",
+    "mistake": "Writes 96: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Estimate first: 30 × 40 is 1,200.",
+   "ask": "Is Sam right?",
+   "look_for": {
+    "right": "No. Estimate 30 × 40 = 1,200. Sam forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
+    "mistake": "Agrees with Sam: does not estimate."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5 × 3 is 15: write 5 and exchange 1.",
+   "ask": "What is 35 × 23?",
+   "look_for": {
+    "right": "Estimate 40 × 20 = 800. 35 × 3 = 105, 35 × 20 = 700, 105 + 700 = 805",
+    "mistake": "Forgets to exchange: writes 75 for 35 × 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Start with 52 × 6.",
+   "ask": "What are the missing digits?",
+   "look_for": {
+    "right": "312, 520, 832: the missing digits are 1, 2 and 3",
+    "mistake": "Writes 302 for 52 × 6: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 45 × 32?",
+   "look_for": {
+    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 23 × 14?",
+   "look_for": {
+    "right": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+    "mistake": "Writes 115: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Fill every box, then add.",
+   "ask": "What is 31 × 12?",
+   "look_for": {
+    "right": "300 + 10 + 60 + 2 = 372",
+    "mistake": "Writes 302: multiplies only tens by tens and ones by ones."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Ones row, then the 0, then the tens row, then add.",
+   "ask": "What is 24 × 12?",
+   "look_for": {
+    "right": "48 + 240 = 288",
+    "mistake": "Writes 72: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check your answer against the estimate.",
+   "ask": "What is 67 × 24?",
+   "look_for": {
+    "right": "268 + 1,340 = 1,608",
+    "mistake": "Writes 248 for 67 × 4: forgets to exchange in the ones row."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check each partial product.",
+   "ask": "What is Tiny's mistake?",
+   "look_for": {
+    "right": "Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
+    "mistake": "Says the mistake is in 720: does not check 36 × 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Estimate first: 400 × 50 is 20,000.",
+   "ask": "What is 356 × 47?",
+   "look_for": {
+    "right": "356 × 7 = 2,492. 356 × 40 = 14,240. 2,492 + 14,240 = 16,732",
+    "mistake": "Writes 3,916: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Estimate first: 50 × 60 is 3,000.",
+   "ask": "Why is Kim wrong?",
+   "look_for": {
+    "right": "No. 50 × 60 = 3,000, so 423 is far too small. Kim forgot the 0 placeholder. 47 × 63 = 2,961",
+    "mistake": "Agrees with Kim: does not estimate."
+   }
+  }
+ ]
+}

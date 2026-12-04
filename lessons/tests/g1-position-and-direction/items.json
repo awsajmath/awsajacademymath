@@ -86,7 +86,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -105,6 +105,12 @@
       "where": "G1.G.3 Standard pre 3",
       "rule": "ccss",
       "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_movement as the lesson has it"
      },
      {
       "level": "WARN",
@@ -153,6 +159,12 @@
       "where": "G1.G.3 Standard post 3",
       "rule": "ccss",
       "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Describe_movement as the lesson has it"
      },
      {
       "level": "WARN",
@@ -280,22 +292,22 @@
        ],
        "review": true,
        "ccss_label": "Review · K.G.A.1",
-       "prompt": "The counter moves to the star. How many squares down?",
-       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "prompt": "The counter moves to the star. Circle the direction.",
+       "form_prompt": "The counter moves to the star. Circle the direction.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "right",
        "accept": [
-        "4"
+        "right"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "right",
+       "answer_full": "right",
        "points": 1,
-       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The counter moves to the star. Circle the direction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. Circle the direction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ squares down",
+       "answer_line": "3 squares left right",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-3.png",
@@ -304,13 +316,11 @@
         "title": "Describe movement",
         "url": "/lessons/g1-describe-movement/",
         "week": "W19",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-standard-pre-4",
@@ -410,12 +420,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "quarter",
+       "answer": "2",
        "accept": [
-        "quarter",
-        "quarter turn",
-        "a quarter turn",
-        "a quarter"
+        "2"
        ],
        "paper_answer": "quarter; the next half circle turned once more",
        "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
@@ -539,12 +546,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "3",
        "accept": [
-        "5"
+        "3"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
        "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
@@ -561,10 +568,8 @@
         "problem": "You Do 2",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-standard-post-4",
@@ -732,7 +737,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 22,
+    "warn": 26,
     "findings": [
      {
       "level": "WARN",
@@ -772,9 +777,21 @@
      },
      {
       "level": "WARN",
+      "where": "G1.G.3 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_movement as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.G.3 Priority pre 6",
       "rule": "ccss",
       "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Describe_movement as the lesson has it"
      },
      {
       "level": "WARN",
@@ -838,9 +855,21 @@
      },
      {
       "level": "WARN",
+      "where": "G1.G.3 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Describe_movement as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.G.3 Priority post 6",
       "rule": "ccss",
       "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Describe_movement as the lesson has it"
      },
      {
       "level": "WARN",
@@ -873,7 +902,7 @@
      "name": "Pre-test",
      "paper": "g1-position-and-direction/priority-pre.pdf",
      "key": "g1-position-and-direction/priority-pre-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1041,22 +1070,22 @@
        ],
        "review": true,
        "ccss_label": "Review · K.G.A.1",
-       "prompt": "The counter moves to the star. How many squares down?",
-       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "prompt": "The counter moves to the star. Circle the direction.",
+       "form_prompt": "The counter moves to the star. Circle the direction.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "right",
        "accept": [
-        "4"
+        "right"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "right",
+       "answer_full": "right",
        "points": 1,
-       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The counter moves to the star. Circle the direction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. Circle the direction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ squares down",
+       "answer_line": "3 squares left right",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-5.png",
@@ -1065,13 +1094,11 @@
         "title": "Describe movement",
         "url": "/lessons/g1-describe-movement/",
         "week": "W20",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-priority-pre-6",
@@ -1081,23 +1108,22 @@
        ],
        "review": true,
        "ccss_label": "Review · K.G.A.1",
-       "prompt": "The counter moves to the star. Complete the moves.",
-       "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 3",
+       "answer": "3",
        "accept": [
-        "5; 3",
-        "5, 3"
+        "3"
        ],
-       "paper_answer": "3 squares right",
-       "answer_full": "5 squares up; 3 squares right",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ squares up ___ squares right",
+       "answer_line": "___ squares down",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-6.png",
@@ -1106,14 +1132,11 @@
         "title": "Describe movement",
         "url": "/lessons/g1-describe-movement/",
         "week": "W20",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "3": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-priority-pre-7",
@@ -1373,22 +1396,22 @@
        ],
        "review": true,
        "ccss_label": "Review · K.G.A.1",
-       "prompt": "The counter moves to the star. How many squares down?",
-       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "prompt": "Move the counter 2 squares to the left. Draw a dot where it stops.",
+       "form_prompt": "Move the counter 2 squares to the left. Draw a dot where it stops.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "a dot 2 squares to the left",
        "accept": [
-        "5"
+        "a dot 2 squares to the left"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "a dot 2 squares to the left",
+       "answer_full": "a dot 2 squares to the left",
        "points": 1,
-       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Move the counter 2 squares to the left. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Move the counter 2 squares to the left. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ squares down",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-5.png",
@@ -1397,13 +1420,11 @@
         "title": "Describe movement",
         "url": "/lessons/g1-describe-movement/",
         "week": "W20",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-priority-post-6",
@@ -1413,23 +1434,22 @@
        ],
        "review": true,
        "ccss_label": "Review · K.G.A.1",
-       "prompt": "The counter moves to the star. Complete the moves.",
-       "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4; 3",
+       "answer": "a dot 3 squares to the right",
        "accept": [
-        "4; 3",
-        "4, 3"
+        "a dot 3 squares to the right"
        ],
-       "paper_answer": "3 squares right",
-       "answer_full": "4 squares up; 3 squares right",
+       "paper_answer": "a dot 3 squares to the right",
+       "answer_full": "a dot 3 squares to the right",
        "points": 1,
-       "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ squares up ___ squares right",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-6.png",
@@ -1438,14 +1458,11 @@
         "title": "Describe movement",
         "url": "/lessons/g1-describe-movement/",
         "week": "W20",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_G_3-priority-post-7",
@@ -1497,13 +1514,13 @@
        "review": true,
        "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the arrow points right",
        "accept": [
-        "1"
+        "the arrow points right"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",
@@ -2142,13 +2159,13 @@
        "review": true,
        "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the arrow points right",
        "accept": [
-        "1"
+        "the arrow points right"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",

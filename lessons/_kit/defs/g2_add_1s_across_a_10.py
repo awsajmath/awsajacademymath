@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="Counting on in 1s on fingers; the column method (not yet); “only the ones change”.",
     strands=["number bonds to 10 (fluency)", "add 1s (last week)", "place value (last month)", "money (last term)"],
     checks=["27 + 3 = 30.", "8 = 3 + 5.", "40 + 6 = 46."],
-    gate="if a student cannot find the bond to the next 10 (27 + ___ = 30), run the TA pre-teach first with ten frames.",
+    gate="if a student cannot find the bond to the next 10 (27 + ___ = 30), run the instructional assistant pre-teach first with ten frames.",
     vocab=[("partition", "split a number into parts"), ("multiple of 10", "10, 20, 30, 40 ..."), ("number line", "a line with numbers in order")],
     words=["“How many to the next 10?”", "“How many are left to add?”", "“Which digits change? Why?”"],
     routine="Find the next 10 → split the ones → jump to the 10 → jump the rest → say the answer.",
@@ -120,7 +120,7 @@ attach(L, {
           "Frame: “8 is 3 and ___.”", "8 cubes; break off 3.", "Writing 11. Response: “The parts make 8.”", tools=[PW_T(8, [3, "?"])]),
         N("In this problem we add a ten and ones.", "40 + 6 is 4 tens and 6 ones: 46.", ["4 tens is 40.", "6 ones.", "46."],
           "Frame: “40 + 6 = ___.”", "Rods and cubes.", "Writing 10. Response: “40 is 4 tens. Add 6 ones.”",
-          stuck="Gate: if bonds to 10 are not secure, run the TA pre-teach.", tools=[BU_T(4, 6)]),
+          stuck="Gate: if bonds to 10 are not secure, run the instructional assistant pre-teach.", tools=[BU_T(4, 6)]),
     ],
     "ido": [
         N("In this problem we add 7 to 25 with base 10.", "The 5 ones and 5 new ones make a new ten, so 25 becomes 30. The 2 cubes left make 32.",

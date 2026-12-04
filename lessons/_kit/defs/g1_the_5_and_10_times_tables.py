@@ -84,7 +84,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Rows of 5 beside rows of 10 (same counters); two number tracks; a sorting table.</p>
 <h4>Avoid</h4><p>“Add a zero” for × 10. Long lists to learn by heart with no picture.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s.</li><li>3 × 5 = 15.</li><li>4 × 10 = 40 with rods.</li></ul>
-<div class="dnm"><b>Gate:</b> if the 5 times-table is shaky, run the TA pre-teach: 10 hands, count in 5s, pair hands to count in 10s.</div>""",
+<div class="dnm"><b>Gate:</b> if the 5 times-table is shaky, run the instructional assistant pre-teach: 10 hands, count in 5s, pair hands to count in 10s.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>times-table</b> = count in equal groups</li><li><b>multiple</b> = a number in a times-table</li><li><b>double</b> = 2 times as many</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you notice?”</li><li>“Is ___ in the 5 times-table? The 10 times-table? Both?”</li><li>“Did you need to work it out?”</li></ul>
 <h4>Routine</h4><p>Count in 5s and 10s side by side; say the link: “2 fives make 1 ten.”</p>""",
@@ -104,7 +104,7 @@ for p, g in zip(L["prereq"], [
         point="Count in 10s.", say="“10, 20, 30, ___.”", ell="Stretch “for-TY”.", tier2="Count rods.", watch="Circling 31. Response: “10 more, not 1 more.”"),
     _gd(intro="In this problem we find 3 × 5.", steps=["3 groups of 5.", "5, 10, 15."], tools=[NL(5, 3)],
         point="The 5 times-table.", say="“3 groups of 5.”", ell="Read × as “groups of”.", tier2="3 hands.", watch="Writing 8. Response: “3 groups OF 5.”",
-        stuck="Gate: if the 5 times-table is shaky, run the TA pre-teach first."),
+        stuck="Gate: if the 5 times-table is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find 4 × 10 with rods.", steps=["Each rod is 10.", "10, 20, 30, 40."], tools=[{"k": "bundles", "tens": 4, "ones": 0}],
         point="The 10 times-table: 4 tens is 40.", say="“4 groups of 10.”", ell="Frame: “4 × 10 = ___.”", tier2="Touch each rod.", watch="Writing 14. Response: “4 tens.”"),
 ]): p["guide"] = g
@@ -144,13 +144,13 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we circle the multiples of 10.", steps=["Read each number.", "Ends in 0? Circle it."], tools=[H10],
         point="★ Multiples of 10 end in 0.", ell="Frame: “___ ends in 0.”", tier2="Hundred square with the 10s column shaded.", tell="“Look at the last digit.”",
         watch="Circling 15 or 55. Response: “Does it end in 0?”"),
-    _gd(intro="In this problem we circle all the multiples of 5. Tests ask it this way.", steps=["Read each number.", "Ends in 0 or 5? Circle it.", "Check every number."], tools=[H5],
+    _gd(intro="In this problem we circle all the multiples of 5. Assessments ask it this way.", steps=["Read each number.", "Ends in 0 or 5? Circle it.", "Check every number."], tools=[H5],
         point="★★ Multiples of 5 end in 0 or 5.", ell="Teach “all”: every one.", tier2="Hundred square with the 5s shaded.", tell="“There is more than one.”",
         watch="Missing 30 or 50. Response: “0 is a 5s ending too.”"),
     _gd(intro="In this problem we find missing numbers.", steps=["2 × 5 = 10 = 1 × 10.", "5 × 10 = 50 = 10 × 5."], tools=[MC(5), MC(10)],
         point="★★ Fives and tens are linked.", ell="Read = as “is the same as”.", tier2="Find the side you know first.", tell="“Find the answer you know. Then match it.”",
         watch="Writing 2 for ___ × 10 = 2 × 5. Response: “2 × 5 is 10. How many tens?”"),
-    _gd(intro="In this problem we choose the number in both tables. Tests ask it this way.", steps=["25 and 45 end in 5: 5s only.", "40 ends in 0: both.", "Circle b)."], tools=[H5],
+    _gd(intro="In this problem we choose the number in both tables. Assessments ask it this way.", steps=["25 and 45 end in 5: 5s only.", "40 ends in 0: both.", "Circle b)."], tools=[H5],
         point="★★ Only multiples of 10 are in both.", ell="Read each choice aloud.", tier2="Check each on the hundred square.", tell="“Look at the last digit.”",
         watch="Circling 25. Response: “Is 25 in the 10s?”"),
     _gd(intro="In this problem we solve a money story in steps.", steps=["Pens: 3 × 5 = 15 dh.", "Books: 2 × 10 = 20 dh.", "Total: 15 + 20 = 35 dh."],
@@ -278,7 +278,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___: ...s only.', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}, {'prompt': '35: ___s only.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '___: both.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': '___: ...s only.', 'choices': [64, 65, 66], 'answer': 65, 'card': 'number'}, {'prompt': '65: ___s only.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'No number is in the ___s only.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 35: 5s only · 80: both · 65: 5s only. No number is in the 10s only. (or holds up the cards): 35: 5s only ...', tool={'k': 'hundred', 'end': 100, 'multiples': 5}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '2 × 10 = ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '4 × 5 = ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says 20, 20, 4 and 2 (or holds up the cards): 20 · 20: 4 fives make 2 tens.', tool={'k': 'multchart', 'col': 5, 'upTo': 12}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: < (6 fives is less than 6 tens)', tool={'k': 'multchart', 'col': 5, 'upTo': 12}),
-        dict(mode='hold_up', card='fingers', prompt='3 × 10 = ___ × 5. Show the missing number on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'numberline', 'from': 0, 'to': 30, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5']]}),
+        dict(mode='hold_up', card='fingers', prompt='Show the missing number in 3 × 10 = ___ × 5 on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'numberline', 'from': 0, 'to': 30, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5']]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '4 × 10 = ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': '___ dirhams.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}], correct_when='Says 40 and 40 (or holds up the cards): 40 · 40 dirhams', tool={'k': 'coins', 'coins': [10, 10, 10, 10]}),
@@ -292,6 +292,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '7 × 5 = ___.', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}, {'prompt': '7 × 10 = ___.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says 35 and 70 (or holds up the cards): 35 · 70', tool={'k': 'multchart', 'col': 5, 'upTo': 12}),
-        dict(mode='hold_up', card='fingers', prompt='4 × 10 = ___ × 5. Show the missing number on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5'], [35, 40, '+5']]}),
+        dict(mode='hold_up', card='fingers', prompt='Show the missing number in 4 × 10 = ___ × 5 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5'], [35, 40, '+5']]}),
     ],
 })

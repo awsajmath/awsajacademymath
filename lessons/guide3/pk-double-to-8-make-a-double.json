@@ -1,0 +1,21 @@
+{"slug": "pk-double-to-8-make-a-double",
+ "slides": [
+  {"n": 1, "say": "Today we make a double.", "ask": "How do we make a double?", "look_for": {"right": "Make the same again.", "mistake": "Adds 1 more, not the same again."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many ducks?", "look_for": {"right": "1: 5 · 2: the bottom pair · 3: the glass on the right · 4: the ball", "mistake": "Counts a duck twice and says 6."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which socks are a pair?", "look_for": {"right": "1: 5 · 2: the bottom pair · 3: the glass on the right · 4: the ball", "mistake": "Circles the red and blue socks."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Double or not double?", "look_for": {"right": "A: double: 2 and 2 · B: the middle group (3 cubes)", "mistake": "Circles thumbs down."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which group has 3 cubes?", "look_for": {"right": "A: double: 2 and 2 · B: the middle group (3 cubes)", "mistake": "Circles the group of 4."}},
+  {"n": 6, "say": "To make a double, make the same again.", "ask": "What is double 1?", "look_for": {"right": "Double 1 is 2.", "mistake": "Says double 1 is 1."}},
+  {"n": 7, "say": "I put 1 strawberry in the doubling pot.", "ask": "What comes out?", "look_for": {"right": "2 strawberries. Double 1 is 2.", "mistake": "Thinks 1 comes out."}},
+  {"n": 8, "say": "I put 4 dots in the doubling pot.", "ask": "What comes out?", "look_for": {"right": "2 dice of 4: 8 dots. Double 4 is 8.", "mistake": "Thinks 5 comes out: 1 more."}},
+  {"n": 9, "say": "Put 2 dots in the doubling pot.", "ask": "What comes out?", "look_for": {"right": "2 dots and 2 dots: 4. Double 2 is 4.", "mistake": "Says 3: 1 more, not double."}},
+  {"n": 10, "say": "Put 3 cubes in the doubling pot.", "ask": "What comes out?", "look_for": {"right": "6 cubes: 3 and 3. Double 3 is 6.", "mistake": "Says 3: shows the same 3 cubes, not double."}},
+  {"n": 11, "say": "Put 2 apples in the doubling pot.", "ask": "What comes out?", "look_for": {"right": "4 apples. Double 2 is 4.", "mistake": "Says 3: 1 more, not double."}},
+  {"n": 12, "say": "Make the double on the ten frame.", "ask": "How many go in the bottom row?", "look_for": {"right": "3 more in the bottom row: 6.", "mistake": "Puts 4 in the bottom row."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "What is double 2?", "look_for": {"right": "1: 2 apples drawn: double 2 is 4 · 2: 3 counters drawn: 6", "mistake": "Draws 1 or 3 apples."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "1: 2 apples drawn: double 2 is 4 · 2: 3 counters drawn: 6", "mistake": "Fills the whole bottom row."}},
+  {"n": 15, "say": "Make the double and count all.", "ask": "What is double 4?", "look_for": {"right": "4 more in the bottom row: double 4 is 8.", "mistake": "Adds 1, not the same again."}},
+  {"n": 16, "say": "Draw the same again.", "ask": "What is double 4?", "look_for": {"right": "4 strawberries drawn: double 4 is 8.", "mistake": "Draws 5: 1 more."}},
+  {"n": 17, "say": "Put 4 in the pot.", "ask": "What comes out?", "look_for": {"right": "8 (double 4 is 8).", "mistake": "Circles 7: counts 4 and 3, not 4 and 4."}},
+  {"n": 18, "say": "Make the ladybug wings the same.", "ask": "How many spots will you draw?", "look_for": {"right": "3 spots on the other wing: double 3 is 6.", "mistake": "Draws 2 spots: the wings are not the same."}}
+ ]}

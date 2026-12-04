@@ -77,7 +77,7 @@ L["guide"] = guide(
     avoid="Adding two mixed numbers (next lesson). Adding the denominators. Adding a whole number to the numerator.",
     strands=["multiply facts", "number patterns", "area by counting squares", "subtract 3-digit numbers"],
     checks=["Partition: 2 1/3 = 2 + 1/3.", "Add the same denominator: 1/5 + 3/5.", "Equivalent fractions: 1/5 = 2/10."],
-    gate="if adding fractions with the same denominator is not secure, add 2 + 1/4, then 2 1/4 + 2/4 on bars first (TA pre-teach).",
+    gate="if adding fractions with the same denominator is not secure, add 2 + 1/4, then 2 1/4 + 2/4 on bars first (instructional assistant pre-teach).",
     vocab=[("mixed number", "a whole number and a fraction: 2 3/5"), ("whole", "1 full shape, bar or amount"),
            ("denominator", "the bottom number: the equal parts in 1 whole")],
     words=["“Partition the mixed number. What is the whole? What is the fraction?”", "“Add the whole numbers first. Then add the fraction.”",

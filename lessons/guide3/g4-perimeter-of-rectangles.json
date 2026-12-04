@@ -1,0 +1,194 @@
+{
+ "slug": "g4-perimeter-of-rectangles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the perimeter of a rectangle by adding all 4 sides.",
+   "ask": "How many sides do we add for a rectangle?",
+   "look_for": {
+    "right": "4 sides: the 2 lengths and the 2 widths.",
+    "mistake": "Adds only the 2 sides with labels."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 530 − 147?",
+   "look_for": {
+    "right": "1: 54 · 2: 90 · 3: 750 · 4: 383",
+    "mistake": "Writes 417 in box 4: takes the small digit from the big one in each place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 530 − 147?",
+   "look_for": {
+    "right": "1: 54 · 2: 90 · 3: 750 · 4: 383",
+    "mistake": "Writes 417 in box 4: takes the small digit from the big one in each place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How long is the blue line?",
+   "look_for": {
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box 5: counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How long is the blue line?",
+   "look_for": {
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box 5: counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which sides of a rectangle are equal?",
+   "look_for": {
+    "right": "The opposite sides are equal, so I add all 4.",
+    "mistake": "Adds only 2 sides: writes 6 + 4 = 10 cm."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Walk around the rectangle and add all 4 sides.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "26 cm",
+    "mistake": "Writes 13: adds only 8 + 5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We can add 4 sides or double each side.",
+   "ask": "What is the perimeter both ways?",
+   "look_for": {
+    "right": "30 cm both ways",
+    "mistake": "Writes 2 × 12 + 3 = 27: forgets the second short side."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A square has 4 equal sides, so we multiply by 4.",
+   "ask": "What is the perimeter of the square?",
+   "look_for": {
+    "right": "28 cm",
+    "mistake": "Writes 14: uses only 2 sides."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Label the 2 missing sides, then add all 4.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "24 cm",
+    "mistake": "Writes 12: adds only 10 + 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "All 4 sides of a square are 9 m.",
+   "ask": "What is the perimeter of the square?",
+   "look_for": {
+    "right": "36 m",
+    "mistake": "Writes 18: uses only 2 sides."
+   }
+  },
+  {
+   "n": 12,
+   "say": "There are 2 lengths and 2 widths in the perimeter.",
+   "ask": "What is the width?",
+   "look_for": {
+    "right": "3 cm",
+    "mistake": "Writes 16: takes away only 1 length."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work out each perimeter, then circle True or False.",
+   "ask": "Which ones are true?",
+   "look_for": {
+    "right": "True · False (12 cm) · True",
+    "mistake": "Marks the second True: adds only 4 + 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 18 cm · 2: 9 + 3 + 9 + 3 = 24 cm · 3: 100 ÷ 4 = 25 mm",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 18 cm · 2: 9 + 3 + 9 + 3 = 24 cm · 3: 100 ÷ 4 = 25 mm",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the perimeter of the 7 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 22 cm · 2: 9 cm",
+    "mistake": "Writes 11 or 28: adds 2 sides or finds the area."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A square has 4 equal sides.",
+   "ask": "What is the perimeter of the square?",
+   "look_for": {
+    "right": "20 cm",
+    "mistake": "Writes 10: uses only 2 sides."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add all 4 sides of the rectangle.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "12 cm",
+    "mistake": "Writes 8: multiplies 4 × 2 for the area."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Label the 2 missing sides first.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "38 m",
+    "mistake": "Writes 19: adds only 15 + 4."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find each perimeter before you circle.",
+   "ask": "Which rectangles have a perimeter of 20 cm?",
+   "look_for": {
+    "right": "a), b) and c)",
+    "mistake": "Circles only a): stops after the first one."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The length and the width must add to 9 cm.",
+   "ask": "What 2 rectangles did you draw?",
+   "look_for": {
+    "right": "Any 2 of: 8 by 1, 7 by 2, 6 by 3, 5 by 4",
+    "mistake": "Makes length + width = 18: forgets the other 2 sides."
+   }
+  }
+ ]
+}

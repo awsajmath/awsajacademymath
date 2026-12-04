@@ -1,0 +1,23 @@
+{"slug": "pk-match-objects",
+ "slides": [
+  {"n": 1, "say": "Today we find a match.", "ask": "When do 2 things match?", "look_for": {"right": "When they are the same.", "mistake": "Says match for things that are only a bit alike."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which ball is red?", "look_for": {"right": "1: the red ball (middle) · 2: the circle (right) · 3: 2 · 4: the big teddy (on the right)", "mistake": "Circles the small teddy for big."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many dots?", "look_for": {"right": "1: the red ball (middle) · 2: the circle (right) · 3: 2 · 4: the big teddy (on the right)", "mistake": "Touches a dot twice and says 3."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one is the cow?", "look_for": {"right": "A: I can see a cow. · B: the same", "mistake": "Circles the sheep: it looks like the cow."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Are the buttons the same?", "look_for": {"right": "A: I can see a cow. · B: the same", "mistake": "Says different for 2 buttons that are the same."}},
+  {"n": 6, "say": "Two things match when they are the same.", "ask": "Do the 2 frogs match?", "look_for": {"right": "Yes: the frogs are the same.", "mistake": "Says the frog and the car match."}},
+  {"n": 7, "say": "I find the match for the cow.", "ask": "Which one is the same?", "look_for": {"right": "The cow. The cow matches the cow.", "mistake": "Touches the frog because it is an animal too."}},
+  {"n": 8, "say": "I find the match for the frog.", "ask": "Why is it the same?", "look_for": {"right": "The frog matches the frog.", "mistake": "Touches the cow because it is an animal too."}},
+  {"n": 9, "say": "Let's find the match for the duck.", "ask": "Which one is the duck?", "look_for": {"right": "The duck (third). The duck matches the duck.", "mistake": "Keeps going past the duck to the button."}},
+  {"n": 10, "say": "Let's find the match for the button.", "ask": "Which one matches?", "look_for": {"right": "The button (first). The button matches the button.", "mistake": "Touches the frog: it is round like the button."}},
+  {"n": 11, "say": "Let's find the match for the pencil.", "ask": "How do you know it matches?", "look_for": {"right": "The pencil (third). The pencil matches the pencil.", "mistake": "Says it matches but cannot say why."}},
+  {"n": 12, "say": "Take one thing out of the feely bag.", "ask": "Which one is the same?", "look_for": {"right": "Each object is matched to the same object in the line.", "mistake": "Picks a near match, like a spoon for a fork."}},
+  {"n": 13, "say": "Look at the cars.", "ask": "Which one does not match?", "look_for": {"right": "The blue car (third). It is different.", "mistake": "Points to a red car."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "Which one matches the car?", "look_for": {"right": "1: the car (left) · 2: the ball (middle) · 3: the fish (right)", "mistake": "Circles a different picture: does not look at the top one."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which one matches the fish?", "look_for": {"right": "1: the car (left) · 2: the ball (middle) · 3: the fish (right)", "mistake": "Circles a different picture: does not look at the top one."}},
+  {"n": 16, "say": "Find the match and say it.", "ask": "What matches the pencil?", "look_for": {"right": "The pencil (middle). The pencil matches the pencil.", "mistake": "Points to the teddy: does not look for the same object."}},
+  {"n": 17, "say": "Here is a duck.", "ask": "Which one is the same?", "look_for": {"right": "The duck (middle).", "mistake": "Circles the fish because it is an animal too."}},
+  {"n": 18, "say": "Match the same pictures with a line.", "ask": "Where is the other ball?", "look_for": {"right": "Ball to ball, cat to cat, apple to apple.", "mistake": "Joins straight across, not the same picture."}},
+  {"n": 19, "say": "Here is a red apple.", "ask": "Which apple is the same?", "look_for": {"right": "The red apple (middle).", "mistake": "Circles the green apple: same shape, not same color."}},
+  {"n": 20, "say": "Look at the stars.", "ask": "Which one does not match?", "look_for": {"right": "The blue star (last).", "mistake": "Circles a yellow star."}}
+ ]}

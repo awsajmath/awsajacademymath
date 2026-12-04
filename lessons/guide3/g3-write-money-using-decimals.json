@@ -1,0 +1,23 @@
+{"slug": "g3-write-money-using-decimals",
+ "slides": [
+  {"n": 1, "say": "Today we write money in riyals with a decimal point.", "ask": "How do we write QR 3 and 45 dh?", "look_for": {"right": "QR 3.45", "mistake": "Writes QR 345 or QR 3.045."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 9?", "look_for": {"right": "1: 54 · 2: 0.7 · 3: 60 · 4: 350", "mistake": "Rounds 345 to 340: thinks 5 ones round down."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How do we write 7 tenths?", "look_for": {"right": "1: 54 · 2: 0.7 · 3: 60 · 4: 350", "mistake": "Writes 100 minutes in 1 hour: thinks time goes in hundreds like money."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "5: 100 · 6: 0.45 · 7: 0.32", "mistake": "Writes 0.23 for problem 7: swaps tenths and hundredths."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How do we write 45 hundredths?", "look_for": {"right": "5: 100 · 6: 0.45 · 7: 0.32", "mistake": "Writes 4.5 for problem 6: puts the 4 in the ones."}},
+  {"n": 6, "say": "Riyals go before the point; dirhams fill the 2 places after it.", "ask": "How many places come after the point?", "look_for": {"right": "2 places: QR 3 and 45 dh = QR 3.45.", "mistake": "Writes 1 place for dirhams: QR 3.4."}},
+  {"n": 7, "say": "I count the riyals, then the dirham coins.", "ask": "How many dirhams are the coins?", "look_for": {"right": "QR 3 and 45 dh = QR 3.45", "mistake": "Writes QR 3.3: counts the coins, not their value."}},
+  {"n": 8, "say": "Each small square is 1 dirham.", "ask": "How many hundredths are shaded?", "look_for": {"right": "45 dh = QR 0.45", "mistake": "Writes QR 45: puts the dirhams before the point."}},
+  {"n": 9, "say": "5 dh is 5 hundredths, so it needs a 0 first.", "ask": "What goes in the tenths place?", "look_for": {"right": "QR 2.05", "mistake": "Writes QR 2.5: leaves out the 0."}},
+  {"n": 10, "say": "Let's count the notes, then the coins.", "ask": "How many dirhams are the coins?", "look_for": {"right": "QR 15.90", "mistake": "Writes QR 15.09: puts 90 dh in the wrong places."}},
+  {"n": 11, "say": "Let's write 60 dh and 6 dh after the point.", "ask": "How is 60 dh different from 6 dh?", "look_for": {"right": "QR 8.60 and QR 8.06", "mistake": "Writes QR 8.6 for 6 dh: leaves out the 0."}},
+  {"n": 12, "say": "The line goes from QR 0 to QR 1.", "ask": "How many dirhams is the arrow?", "look_for": {"right": "QR 0.70 (70 dh)", "mistake": "Writes QR 0.07: counts each jump as 1 dh."}},
+  {"n": 13, "say": "Mo says QR 1 and 1 dh is QR 1.1.", "ask": "Is 1 dh a tenth or a hundredth?", "look_for": {"right": "False: 1 dh is 1 hundredth, so it is QR 1.01.", "mistake": "Says true: puts the 1 dh in the tenths."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "How do we write QR 12 and 9 dh?", "look_for": {"right": "1: QR 6.62 · 2: QR 4.38, QR 12.09 · 3: b) QR 7.40 · 4: QR 6.25", "mistake": "Picks a) QR 7.04 for 3: puts 40 dh in the hundredths."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How much does Ahmed have at first?", "look_for": {"right": "1: QR 6.62 · 2: QR 4.38, QR 12.09 · 3: b) QR 7.40 · 4: QR 6.25", "mistake": "Writes QR 12.9 for 2: leaves out the 0."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How do we write 4 dh?", "look_for": {"right": "1: QR 6.30 · 2: QR 9.04", "mistake": "Writes QR 9.4 for 2: leaves out the 0."}},
+  {"n": 17, "say": "Each small square is 1 dh.", "ask": "How many squares are shaded?", "look_for": {"right": "QR 0.76", "mistake": "Writes QR 76: puts the dirhams before the point."}},
+  {"n": 18, "say": "Find every way to show 25 dirhams.", "ask": "Is QR 25 the same as 25 dh?", "look_for": {"right": "a) and b)", "mistake": "Circles c) QR 25: mixes up riyals and dirhams."}},
+  {"n": 19, "say": "Show QR 6 with notes and 46 dh with coins.", "ask": "Which coins make 46 dh?", "look_for": {"right": "For example QR 5 + QR 1 + 0.25 + 0.10 + 0.10 + 0.01", "mistake": "Uses coins that make 64 dh: swaps the digits."}},
+  {"n": 20, "say": "Tiny says 3 coins make exactly QR 1.50.", "ask": "Which coin can you use 3 times?", "look_for": {"right": "True: 0.50 + 0.50 + 0.50 = QR 1.50.", "mistake": "Says false: thinks you need a QR 1 note."}}
+ ]}

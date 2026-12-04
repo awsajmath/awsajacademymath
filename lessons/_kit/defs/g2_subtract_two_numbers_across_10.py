@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Exchanging across a 100 (a later step). “Borrow”: say “exchange”. Making both numbers with counters. Taking the smaller digit from the bigger one (1 − 5 done as 5 − 1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Fluency (subtract within 20), fractions, count in 50s, add across a 10.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>11 ones − 5 ones = 6 ones.</li><li>Regroup: 562 = 500 + 50 + 12.</li><li>Column subtraction with no exchange: 234 − 123 = 111.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot see 562 as 500 + 50 + 12, rebuild it on part-whole models first. Until 1 ten can be read as 10 ones, “exchange” has nothing to mean. TA pre-teach: 62 − 18 with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot see 562 as 500 + 50 + 12, rebuild it on part-whole models first. Until 1 ten can be read as 10 ones, “exchange” has nothing to mean. instructional assistant pre-teach: 62 − 18 with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>not enough</b> = too few ones to take away</li><li><b>column method</b> = line up ones under ones, then subtract</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you take ___ ones from ___ ones?”</li><li>“Do you need to make an exchange? How do you know?”</li><li>“Show the exchange with counters and in the column.”</li></ul>
 <h4>Routine</h4><p>Read it, make the top number, check the ones, exchange, subtract ones then tens then hundreds, read the answer back.</p>""",

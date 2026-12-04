@@ -112,8 +112,9 @@ def letter_row(pics, gap=36, fs=30):
     return _wr(svg._svg(round(x - gap + 4), round(H + fs + 16), body))
 
 
-def groups(g, each, ring=0, r=13, per_row=None, color=RED, pad=10, gap=18, gcols=None):
-    """g equal groups of counters, each group in its own box; the first `ring` groups get an orange ring."""
+def groups(g, each, ring=0, r=13, per_row=None, color=RED, pad=10, gap=18, gcols=None, empty=False):
+    """g equal groups of counters, each group in its own box; the first `ring` groups get an orange ring.
+    empty=True: the boxes only (room for `each` counters), to share counters into."""
     per_row = per_row or min(each, 3 if each in (3, 6, 9) else (2 if each in (2, 4) else 5))
     rows = math.ceil(each / per_row)
     sp = 2 * r + 8
@@ -127,11 +128,17 @@ def groups(g, each, ring=0, r=13, per_row=None, color=RED, pad=10, gap=18, gcols
         body += f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="12" fill="#f6f6f6" stroke="#999" stroke-width="2"/>'
         if gi < ring:
             body += f'<rect x="{x-4}" y="{y-4}" width="{bw+8}" height="{bh+8}" rx="15" fill="none" stroke="{RING}" stroke-width="4"/>'
-        for j in range(each):
+        for j in range(0 if empty else each):
             cx = x + pad + r + (j % per_row) * sp
             cy = y + pad + r + (j // per_row) * sp
             body += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}" stroke="{INK}" stroke-width="1.6"/>'
     return svg._svg(12 + gcols * bw + (gcols - 1) * gap, 12 + grows * bh + (grows - 1) * gap, body)
+
+
+def to_share(g, each, r=13, per_row=None, gcols=None, color=RED):
+    """g * each loose counters on top, then g empty boxes to share them into (the picture does not give the answer)."""
+    n = g * each
+    return stack(svg.dots(n, per_row=min(n, 10), r=r, gap=2 * r + 8), groups(g, each, r=r, per_row=per_row, gcols=gcols, color=color, empty=True))
 
 
 def stack(*pics, gap=14):
@@ -217,7 +224,7 @@ L = dict(
         dict(prompt="2/4 of the square is shaded. Circle the fraction that is the same amount.", svg=diag_square(2, s=150),
              work=choices(["1/4", "1/2"]), a="1/2",
              notes="ASK: 'How many equal parts? How many shaded?' (4, 2). 'Which fraction is the same amount as 2/4?'"),
-        dict(prompt="Find 2/4 of 16.", svg=groups(4, 4, r=14, color=YEL),
+        dict(prompt="Find 2/4 of 16.", svg=to_share(4, 4, r=14, color=YEL),
              work=eq("2/4 of 16 = {B}"), a="8",
              notes="SAY: '16 in 4 equal groups. 2 quarters: take 2 groups.' Count: 4, 8. ASK: 'What is 1/2 of 16?' (8, the same)."),
         dict(prompt="Tiny says: “2/4 is more than 1/2. It has more parts.” Is Tiny right? Circle.",
@@ -233,26 +240,26 @@ L = dict(
         dict(stars=1, prompt="1. Color 1/2 of the first circle. 2. Color 2/4 of the second circle.",
              svg=two_pies((2, 0, None), (4, 0, None), r=60, gap=40, write=True),
              work=choices(["same amount", "not the same"]), a="1 part and 2 parts colored: the same amount."),
-        dict(stars=2, prompt="Find 1/2 of 12.", svg=groups(2, 6, r=13, color=RED), work=eq("{B}"), a="6"),
-        dict(stars=2, prompt="Find 2/4 of 12.", svg=groups(4, 3, r=15, per_row=3, color=RED, gcols=2), work=eq("{B}"), a="6 (the same as 1/2 of 12)"),
+        dict(stars=2, prompt="Find 1/2 of 12.", svg=to_share(2, 6, r=13), work=eq("{B}"), a="6"),
+        dict(stars=2, prompt="Find 2/4 of 12.", svg=to_share(4, 3, r=15, per_row=3, gcols=2), work=eq("{B}"), a="6 (the same as 1/2 of 12)"),
         dict(stars=2, prompt="Complete. Use the bars.", svg=two_bars((2, 1, (1, 2)), (4, 2, None), w=300, h=52),
              work=eq('1/2 = <span class="sfrac fbox"><span class="fn">{B}</span><span class="fd">4</span></span>'), a="2"),
         dict(stars=3, prompt="Color 2/4 of the bar. This bar has 2 equal parts.", svg=bar(2, 0, w=220, h=100, write=True),
              a="Color 1 part (1 half). 2 quarters is the same amount as 1 half."),
-        dict(stars=3, prompt="Find 2/4 of 8 dirhams.", svg=coins_svg([[1, 1], [1, 1], [1, 1], [1, 1]], sep=40, grade="Grade 1"),
+        dict(stars=3, prompt="Find 2/4 of 8 dirhams.", svg=coins_svg([1, 1, 1, 1, 1, 1, 1, 1], grade="Grade 1"),
              work=eq("{B} dirhams"), a="4 dirhams"),
     ],
     exit=[
         dict(wide=True, prompt="1. Color 1/2 of the top bar. 2. Color 2/4 of the bottom bar.",
              svg=two_bars((2, 0, (1, 2)), (4, 0, (2, 4)), w=380, h=58, line=False, write=True),
              work=choices(["same amount", "not the same"]), a="Same amount: 1/2 is equivalent to 2/4."),
-        dict(wide=True, prompt="Find 1/2 of 20. Find 2/4 of 20.", svg=groups(4, 5, r=13, per_row=3, color=YEL),
+        dict(wide=True, prompt="Find 1/2 of 20. Find 2/4 of 20.", svg=to_share(4, 5, r=13, per_row=3, color=YEL),
              work=eq("1/2 of 20 = {B}&nbsp;&nbsp;&nbsp; 2/4 of 20 = {B}"), a="10 and 10: the same."),
     ],
 )
 
 # ---------- Guide D (Y2 Sum B1 Step 12), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 12 · Recognise the equivalence of a half and two-quarters"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 12 · Recognize the equivalence of a half and two-quarters"
 L["guide_url"] = "https://drive.google.com/file/d/1ugv5ZINaEGLFgGqBp8_tz-4_orMlNFa0/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Cut the same whole into 2 or into 4 equal parts: 1 half and 2 quarters cover the same amount: “1/2 is equivalent to 2/4. They are the same amount.”</p>

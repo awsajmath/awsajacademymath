@@ -1,0 +1,176 @@
+{
+ "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply a 3-digit number by a 2-digit number: the ones row, the tens row, then add.",
+    "mistake": "Forgets the 0 placeholder in the tens row: says 132 × 21 = 396."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "How many degrees do angles on a straight line add to?",
+   "look_for": {
+    "right": "1: 56 · 2: 12 · 3: 180 · 4: 20",
+    "mistake": "Writes 90 for box 3: mixes up a straight line and a right angle."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "How many degrees do angles on a straight line add to?",
+   "look_for": {
+    "right": "1: 56 · 2: 12 · 3: 180 · 4: 20",
+    "mistake": "Writes 90 for box 3: mixes up a straight line and a right angle."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 369 + 2,460?",
+   "look_for": {
+    "right": "5: 369 · 6: 480 · 7: 2,829",
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 369 + 2,460?",
+   "look_for": {
+    "right": "5: 369 · 6: 480 · 7: 2,829",
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do after the ones row?",
+   "look_for": {
+    "right": "Write a 0 placeholder, then multiply by the tens.",
+    "mistake": "Forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The 2 in 23 is 2 tens, so we write a 0 first.",
+   "ask": "What is 123 × 23?",
+   "look_for": {
+    "right": "369 + 2,460 = 2,829",
+    "mistake": "Writes 615: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Estimate first: 300 × 30 is 9,000.",
+   "ask": "What is 326 × 32?",
+   "look_for": {
+    "right": "9,000; 652 + 9,780 = 10,432",
+    "mistake": "Writes 1,630: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Ones row, then the 0, then the tens row.",
+   "ask": "What is 214 × 32?",
+   "look_for": {
+    "right": "428; 6,420; 6,848",
+    "mistake": "Writes 1,070: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Think about the 2 rows in the column method.",
+   "ask": "Is the sentence true?",
+   "look_for": {
+    "right": "True: the ones row plus the tens row.",
+    "mistake": "Says False: thinks 516 × 40 is not part of it."
+   }
+  },
+  {
+   "n": 11,
+   "say": "21 is 1 one and 2 tens.",
+   "ask": "Is Brett right?",
+   "look_for": {
+    "right": "False. Brett forgot the 0: 132 + 2,640 = 2,772.",
+    "mistake": "Agrees with Brett: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 112 × 23?",
+   "look_for": {
+    "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 231 × 13?",
+   "look_for": {
+    "right": "693; 2,310; 3,003",
+    "mistake": "Writes 924: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Estimate first: 300 × 10 is 3,000.",
+   "ask": "What is 321 × 13?",
+   "look_for": {
+    "right": "4,173",
+    "mistake": "Writes 1,284: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Estimate both products first.",
+   "ask": "Which sign goes between them?",
+   "look_for": {
+    "right": "< (4,344 < 7,056)",
+    "mistake": "Writes >: compares 181 and 112."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Area is length × width.",
+   "ask": "What is the area of the field?",
+   "look_for": {
+    "right": "9,344 square meters",
+    "mistake": "Writes 201: adds 128 + 73 instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the value of the 2 in 23.",
+   "ask": "Why do we write a 0?",
+   "look_for": {
+    "right": "690; 6,900. We multiply by 2 TENS, so the answer is tens: the 0 holds the ones place.",
+    "mistake": "Says we just add a 0, with no reason."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Write the 0 before the tens row.",
+   "ask": "What is 214 × 21?",
+   "look_for": {
+    "right": "4,494",
+    "mistake": "Writes 642: forgets the 0 placeholder."
+   }
+  }
+ ]
+}

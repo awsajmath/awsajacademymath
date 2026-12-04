@@ -1,0 +1,176 @@
+{
+ "slug": "g4-problem-solving-with-coordinates",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use coordinates we know to find missing coordinates.",
+   "ask": "How can we find a missing vertex?",
+   "look_for": {
+    "right": "Use the vertices level with it and above or below it.",
+    "mistake": "Counts squares on a sketch that is not to scale."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 × 6?",
+   "look_for": {
+    "right": "1: 54 · 2: 4,900 · 3: 20 cm · 4: 852",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 9 × 6?",
+   "look_for": {
+    "right": "1: 54 · 2: 4,900 · 3: 20 cm · 4: 852",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the y-coordinate of (6, 8)?",
+   "look_for": {
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box 5: reads x, not y."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the y-coordinate of (6, 8)?",
+   "look_for": {
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box 5: reads x, not y."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is the same on a horizontal side?",
+   "look_for": {
+    "right": "The y-coordinates are the same.",
+    "mistake": "Says the x-coordinates are the same."
+   }
+  },
+  {
+   "n": 7,
+   "say": "D is level with (2, 5) and below (6, 8).",
+   "ask": "What are the coordinates of D?",
+   "look_for": {
+    "right": "D (6, 5)",
+    "mistake": "Writes (5, 6): swaps x and y."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each vertex shares 1 coordinate with each known vertex.",
+   "ask": "What are A and B?",
+   "look_for": {
+    "right": "A (12, 6), B (4, 10)",
+    "mistake": "Writes A (6, 12): swaps x and y."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the difference between the coordinates.",
+   "ask": "What are the length and the width?",
+   "look_for": {
+    "right": "length 7, width 3",
+    "mistake": "Adds the coordinates: writes 13."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use the x and y of the 2 known vertices.",
+   "ask": "What are A and B?",
+   "look_for": {
+    "right": "A (12, 10), B (4, 2)",
+    "mistake": "Writes A (10, 12): swaps x and y."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at where B is, compared with (2, 8).",
+   "ask": "Which card could be B?",
+   "look_for": {
+    "right": "B (2, 1)",
+    "mistake": "Picks (1, 7): does not keep the same x."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at which vertex M is below and which vertex it is level with.",
+   "ask": "What are the coordinates of M?",
+   "look_for": {
+    "right": "M (2, 1)",
+    "mistake": "Writes (6, 4): takes x from (6, 1) and y from (2, 4), the wrong way round."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Plot some points where x + y = 6.",
+   "ask": "Who is right?",
+   "look_for": {
+    "right": "Omar is right: x + y = 6 makes a diagonal line.",
+    "mistake": "Picks Sara because (6, 0) is on the x-axis."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What are the other 3 vertices in problem 1?",
+   "look_for": {
+    "right": "1: (2, 4), (2, 2), (9, 2) · 2: (6, 7) and (2, 3) · 3: P (12, 3), Q (5, 5) · 4: A (2, 14), B (12, 2), C (7, 5) · 5: M (6, 4) · 6: 6 by 4: (7, 1), (7, 5), (1, 5)",
+    "mistake": "Writes (4, 2) for (2, 4) in problem 1: swaps x and y."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the other 3 vertices in problem 1?",
+   "look_for": {
+    "right": "1: (2, 4), (2, 2), (9, 2) · 2: (6, 7) and (2, 3) · 3: P (12, 3), Q (5, 5) · 4: A (2, 14), B (12, 2), C (7, 5) · 5: M (6, 4) · 6: 6 by 4: (7, 1), (7, 5), (1, 5)",
+    "mistake": "Writes (4, 2) for (2, 4) in problem 1: swaps x and y."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the 4th vertex?",
+   "look_for": {
+    "right": "(1, 5)",
+    "mistake": "Writes (5, 1): swaps x and y."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the width first, then the length.",
+   "ask": "What are X and Y?",
+   "look_for": {
+    "right": "X (12, 3), Y (12, 1)",
+    "mistake": "Writes X (9, 3): forgets to start at 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at where C is, compared with (2, 8).",
+   "ask": "Which card could be C?",
+   "look_for": {
+    "right": "(8, 8)",
+    "mistake": "Picks (2, 10): that point is above, not level."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Start at (2, 2) and add 4 each way.",
+   "ask": "What is the top right vertex?",
+   "look_for": {
+    "right": "(6, 6)",
+    "mistake": "Writes (4, 4): does not start at (2, 2)."
+   }
+  }
+ ]
+}

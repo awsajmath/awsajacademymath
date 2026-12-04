@@ -90,7 +90,7 @@ L["guide"] = guide(
     avoid="Remainders. The consecutive numbers investigation. Saying ÷ 3 means “take away 3”.",
     strands=["multiply (last week)", "count in 3s (last month)", "subtract facts (fluency)", "add tens (last term)"],
     checks=["6 × 3 = 18.", "Multiples of 3: 6 and 15.", "12 cubes in rings of 3: 4 groups."],
-    gate="if the 3 times table and counting in 3s are not secure, stay here. Count groups of 3 cubes aloud: 3, 6, 9 (TA pre-teach).",
+    gate="if the 3 times table and counting in 3s are not secure, stay here. Count groups of 3 cubes aloud: 3, 6, 9 (instructional assistant pre-teach).",
     vocab=[("divide", "split into equal groups: ÷"), ("share", "split into 3 equal groups"), ("group", "make groups of 3")],
     words=["“Are we sharing or grouping?”", "“How many in each group?”", "“How many groups of 3?”", "“Which 3 times fact helps?”"],
     routine="Act it out, draw it, then write ___ ÷ 3 = ___ and check with the 3 times table.",

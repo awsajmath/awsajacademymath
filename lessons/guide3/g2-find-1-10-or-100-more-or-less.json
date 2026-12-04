@@ -1,0 +1,203 @@
+{
+ "slug": "g2-find-1-10-or-100-more-or-less",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find 1, 10 or 100 more or less than a number.",
+   "ask": "Which digit changes when we add 10?",
+   "look_for": {
+    "right": "The tens digit.",
+    "mistake": "Changing the ones digit for 10 more."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 + 8?",
+   "look_for": {
+    "right": "1: 14 · 2: 9 o’clock · 3: 60 dirhams · 4: 33",
+    "mistake": "Writes 13 for box 1: counts 6 as the first number when counting on."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 83 − 50?",
+   "look_for": {
+    "right": "1: 14 · 2: 9 o’clock · 3: 60 dirhams · 4: 33",
+    "mistake": "Writing 78: taking 5 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 1 more than 49?",
+   "look_for": {
+    "right": "A: 50 · B: 60 · C: 241",
+    "mistake": "Writes 410 for A: writes 4 tens and 10 ones without exchanging."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 10 less than 70?",
+   "look_for": {
+    "right": "A: 50 · B: 60 · C: 241",
+    "mistake": "Writing 69: taking 1, not 10."
+   }
+  },
+  {
+   "n": 6,
+   "say": "1 more changes the ones, 10 more the tens, 100 more the hundreds.",
+   "ask": "Which digit changes when we find 10 more than 132?",
+   "look_for": {
+    "right": "The tens digit: 132 becomes 142.",
+    "mistake": "Says the ones digit: thinks 10 more changes the ones, like 1 more."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each time I start again from 132.",
+   "ask": "What is 100 more than 132?",
+   "look_for": {
+    "right": "142 · 232",
+    "mistake": "Writes 242 for 100 more: adds 100 to 142, not to 132."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Less means take away.",
+   "ask": "What is 10 less than 354?",
+   "look_for": {
+    "right": "353 · 344",
+    "mistake": "Writes 355 and 364: adds instead of taking away."
+   }
+  },
+  {
+   "n": 9,
+   "say": "9 ones and 1 more one make a new ten.",
+   "ask": "What is 1 more than 239?",
+   "look_for": {
+    "right": "240",
+    "mistake": "Writes 2310: writes 3 tens and 10 ones without exchanging."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add 1 ten: 4 tens become 5 tens.",
+   "ask": "What is 10 more than 245?",
+   "look_for": {
+    "right": "255",
+    "mistake": "Writes 345: adds 1 hundred, not 1 ten."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add 1 ten to the tens digit.",
+   "ask": "What is 10 more than 461?",
+   "look_for": {
+    "right": "471",
+    "mistake": "Writing 462: adding 1 one."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Take 1 hundred from the hundreds digit.",
+   "ask": "What is 100 less than 586?",
+   "look_for": {
+    "right": "486",
+    "mistake": "Writing 576: taking 1 ten."
+   }
+  },
+  {
+   "n": 13,
+   "say": "There are 0 tens, so we exchange 1 hundred for 10 tens.",
+   "ask": "What is 10 less than 208?",
+   "look_for": {
+    "right": "198",
+    "mistake": "Writes 108: takes away 1 hundred, not 1 ten."
+   }
+  },
+  {
+   "n": 14,
+   "say": "There are 0 ones, so we exchange.",
+   "ask": "What is 1 less than 400?",
+   "look_for": {
+    "right": "399",
+    "mistake": "Writes 390: takes away 1 ten, not 1 one."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 1 more than 325?",
+   "look_for": {
+    "right": "1: 326 · 2: 537 · 3: 462",
+    "mistake": "Writes 335 for 1: adds 1 ten, not 1 one."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is 100 more than 362?",
+   "look_for": {
+    "right": "1: 326 · 2: 537 · 3: 462",
+    "mistake": "Writes 372 for 3: adds 1 ten, not 1 hundred."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 10 less than 109?",
+   "look_for": {
+    "right": "1: 99 · 2: 698 · ones",
+    "mistake": "Writes 9 for 1: takes away 1 hundred, not 1 ten."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1 more makes a new ten, and then a new hundred.",
+   "ask": "What is 1 more than 299?",
+   "look_for": {
+    "right": "300",
+    "mistake": "Writes 2910: writes 9 tens and 10 ones without exchanging."
+   }
+  },
+  {
+   "n": 19,
+   "say": "There are 0 tens, so we exchange 1 hundred.",
+   "ask": "What is 10 less than 504?",
+   "look_for": {
+    "right": "494",
+    "mistake": "Writes 404: takes away 1 hundred, not 1 ten."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add 100, then look at which digit changes.",
+   "ask": "What is 100 more than 718?",
+   "look_for": {
+    "right": "818 · hundreds",
+    "mistake": "Writes 728: adds 1 ten, not 1 hundred."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work backwards: take 10 from 297.",
+   "ask": "What number is 10 less than 297?",
+   "look_for": {
+    "right": "287",
+    "mistake": "Writing 307: adding 10."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find 1 more than 459, then check Tiny's number.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No · 460",
+    "mistake": "Circles Yes: does not see that 10 ones make a new ten."
+   }
+  }
+ ]
+}

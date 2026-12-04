@@ -103,7 +103,7 @@ L = dict(
         dict(wide=True, prompt="How many edges?", svg=mh(solid("prism", 160, "purple"), 32),
              work=edges("triangular prism"), a="A triangular prism has 9 edges."),
         dict(wide=True, prompt="True or false? All 3D shapes have an even number of edges.",
-             svg=solids(["cube", "prism"], 110, ["yellow", "green"], letters=False, label_text=["12 edges", "9 edges"]),
+             svg=solids(["cube", "prism"], 110, ["yellow", "green"], letters=False, label_text=["cube", "triangular prism"]),
              work=choices(["True", "False"]), a="False. A triangular prism has 9 edges. 9 is odd."),
     ],
 )
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The false rule “edges = double the faces”: a square-based pyramid has 5 faces and 8 edges. Vertices of 3D shapes come in the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard: add (fluency), vertices of a hexagon, tens and ones, count in 10s. 4 minutes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count faces: a cuboid has 6.</li><li>Name a 3D shape: cone.</li><li>Face or curved surface: the cylinder has a curved surface.</li></ul>
-<div class="dnm"><b>Gate:</b> an edge is where 2 faces meet, so counting faces must be secure. If not, run the TA pre-teach first: “How many faces does a cuboid have? How do you know?”</div>""",
+<div class="dnm"><b>Gate:</b> an edge is where 2 faces meet, so counting faces must be secure. If not, run the instructional assistant pre-teach first: “How many faces does a cuboid have? How do you know?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>edge</b> = where 2 faces meet</li><li><b>face</b> = a flat surface</li><li><b>vertex</b> = a corner point</li></ul>
 <h4>Teacher words</h4><ul><li>“Run your finger along an edge. 2 faces meet here.”</li><li>“Start at the top and work down.”</li><li>“Put a sticker on each edge you count.”</li><li>“Turn the shape. Are there edges you can not see?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
@@ -145,7 +145,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="Count the faces of a cuboid.", point="Count faces: a cuboid has 6. Edges are where these faces meet.", say="“Touch each face once. How many?”",
         ell="Frame: “A cuboid has ___ faces.”", tier2="Hold a real box. Put a sticker on each face.",
         watch="Writing 3 (only the faces in the picture). Response: “Turn it. Where are the others?”",
-        stuck="Gate: if face counting is not secure, run the TA pre-teach before the lesson."),
+        stuck="Gate: if face counting is not secure, run the instructional assistant pre-teach before the lesson."),
     _gd(intro="Find the cone.", point="Name 3D shapes: a cone has 1 circle face and a point.", say="“Which is a cone? How do you know?”",
         ell="Forced choice: point to A and B as you say “cone”.", tier2="Hold a real cone and a real cylinder.",
         watch="Choosing the cylinder. Response: “Which one has a point at the top?”"),

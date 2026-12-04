@@ -1,0 +1,212 @@
+{
+ "slug": "g2-the-4-times-table",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we count in 4s and use the 4 times-table.",
+   "ask": "What comes after 4, 8, 12?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Writes 13 or 14: counts on in 1s or 2s."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 8 + 9?",
+   "look_for": {
+    "right": "1: 17 · 2: 5 sides · 3: 50 dirhams · 4: 47",
+    "mistake": "Writes 53 for box 4: takes 2 from 5, not 5 from 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many dirhams are there in box 3?",
+   "look_for": {
+    "right": "1: 17 · 2: 5 sides · 3: 50 dirhams · 4: 47",
+    "mistake": "Writes 4 for box 3: counts the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes after 12 when we count in 4s?",
+   "look_for": {
+    "right": "A: 16 · B: 12 · C: 12",
+    "mistake": "Writes 8 for B: adds 6 + 2, not 6 groups of 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many counters are in 3 rows of 4?",
+   "look_for": {
+    "right": "A: 16 · B: 12 · C: 12",
+    "mistake": "Writes 7 for C: adds 3 + 4, not 3 rows of 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "4 is double 2, so × 4 is double × 2.",
+   "ask": "If 3 × 2 = 6, what is 3 × 4?",
+   "look_for": {
+    "right": "12, because double 6 is 12.",
+    "mistake": "Doubles once and stops: says 6."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Let's count the rows and the counters in each row.",
+   "ask": "What 4 facts match the array?",
+   "look_for": {
+    "right": "4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, 32 ÷ 8 = 4",
+    "mistake": "Writes only one fact."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 6 × 2 first, then double it.",
+   "ask": "What is 6 × 4?",
+   "look_for": {
+    "right": "6 × 2 = 12, so 6 × 4 = 24",
+    "mistake": "Stops at 12: doubles only once."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Add 4 each time.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "16, 20, 28, 36, 44",
+    "mistake": "Writes 14 after 12: counts in 2s."
+   }
+  },
+  {
+   "n": 10,
+   "say": "There are 7 plates with 4 apples on each.",
+   "ask": "How many apples are there?",
+   "look_for": {
+    "right": "7 × 4 = 28",
+    "mistake": "Writes 11: adds 7 + 4, not 7 groups of 4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's count the rows and the counters in each row.",
+   "ask": "What 4 facts match the array?",
+   "look_for": {
+    "right": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4",
+    "mistake": "Writes 4 ÷ 24: does not start with the total."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find 11 × 2 first, then double it.",
+   "ask": "What is 11 × 4?",
+   "look_for": {
+    "right": "11 × 2 = 22, so 11 × 4 = 44",
+    "mistake": "Writes 33: adds 11 again."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many counters in problem 1?",
+   "look_for": {
+    "right": "1: 5 × 4 = 20 · 2: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4 · 3: = · < · >",
+    "mistake": "Writes 5 or 4 for problem 1: not the total."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is more, 15 × 4 or 17 × 4?",
+   "look_for": {
+    "right": "1: 5 × 4 = 20 · 2: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4 · 3: = · < · >",
+    "mistake": "Writes = for 15 × 4 and 17 × 4: sees × 4 in both and stops."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What × fact and ÷ fact match 4 rows of 7?",
+   "look_for": {
+    "right": "4 × 7 = 28 · 28 ÷ 4 = 7",
+    "mistake": "Writes 4 ÷ 28: does not start with the total."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Count on in 4s from each number.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "12, 20, 28",
+    "mistake": "Writes 18 after 16: counts on 2, not 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count in 4s for each fact.",
+   "ask": "What is 10 × 4?",
+   "look_for": {
+    "right": "8 · 20 · 40",
+    "mistake": "Writes 14 for 10 × 4: adds."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find 9 × 2 first, then double it.",
+   "ask": "What is 9 × 4?",
+   "look_for": {
+    "right": "9 × 2 = 18, so 9 × 4 = 36",
+    "mistake": "Stops at 18: doubles only once."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Ask how many 4s make each number.",
+   "ask": "What number times 4 makes 48?",
+   "look_for": {
+    "right": "7 · 12 · 6",
+    "mistake": "Writes 44 for 4 × ___ = 48: subtracts."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Let's check Teddy's doubling.",
+   "ask": "Is Teddy correct?",
+   "look_for": {
+    "right": "No. 3 × 4 = 12",
+    "mistake": "Says Yes: sees 3 × 2 = 6 is right and does not double again."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find 8 × 2 first, then double it.",
+   "ask": "What is 8 × 4?",
+   "look_for": {
+    "right": "8 × 2 = 16, so 8 × 4 = 32",
+    "mistake": "Writes 16 for 8 × 4: doubles only once."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find 11 × 2 first, then double it.",
+   "ask": "What is 11 × 4?",
+   "look_for": {
+    "right": "11 × 2 = 22, so 11 × 4 = 44",
+    "mistake": "Writes 33: adds 11 again."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Let's count the rows and the counters in each row.",
+   "ask": "What 4 facts match the array?",
+   "look_for": {
+    "right": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4",
+    "mistake": "Writes 4 ÷ 24: does not start with the total."
+   }
+  }
+ ]
+}

@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Making the tens add to 10 as well as the ones. Counting on in ones all the way to 100.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, mass, data, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds to 10: 4 + 6 = 10.</li><li>Multiples of 10 to 100: 40 + 60 = 100.</li><li>Add tens: 70 + 20 = 90.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not quick, practice them with a ten frame first. Every complement to 100 uses one. TA pre-teach: 23 + 77 on a hundred square.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not quick, practice them with a ten frame first. Every complement to 100 uses one. instructional assistant pre-teach: 23 + 77 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>complement</b> = the number that makes 100</li><li><b>next ten</b> = the next number that ends in 0</li><li><b>count on</b> = jump forward to 100</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next ten?”</li><li>“How many tens to 100?”</li><li>“Do the ones make 10? Do the tens make 9?”</li></ul>
 <h4>Routine</h4><p>Start at the number, jump to the next ten, jump in tens to 100, add the two jumps, check with ones and tens.</p>""",

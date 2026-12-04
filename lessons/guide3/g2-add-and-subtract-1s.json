@@ -1,0 +1,194 @@
+{
+ "slug": "g2-add-and-subtract-1s",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add and subtract 1s: only the ones digit changes.",
+   "ask": "What is 125 + 2?",
+   "look_for": {
+    "right": "127",
+    "mistake": "Adding the 2 to the tens."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 400 + 70 + 3?",
+   "look_for": {
+    "right": "1: 9 · 2: 473 · 3: 40 dirhams · 4: 17",
+    "mistake": "Writes 40073 for box 2: writes the parts side by side, not 473."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Start at 12 and count on 5: where do you end?",
+   "look_for": {
+    "right": "1: 9 · 2: 473 · 3: 40 dirhams · 4: 17",
+    "mistake": "Counting 12 as a jump and ending on 16."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 34 + 2?",
+   "look_for": {
+    "right": "A: 36 · B: 43 · C: 526",
+    "mistake": "Writes 54 for A: adds 2 tens, not 2 ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 46 − 3?",
+   "look_for": {
+    "right": "A: 36 · B: 43 · C: 526",
+    "mistake": "Writes 16 for B: takes away 3 tens, not 3 ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "To add or subtract 1s, change only the ones digit.",
+   "ask": "Which column changes when we add 1s?",
+   "look_for": {
+    "right": "The ones column.",
+    "mistake": "Adding the ones to the tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I know 5 + 2 = 7, so let's use it for 125 + 2.",
+   "ask": "What is 125 + 2?",
+   "look_for": {
+    "right": "27 · 127",
+    "mistake": "Writes 145: adds 2 tens, not 2 ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Let's add 3 ones to the ones column.",
+   "ask": "What is 421 + 3?",
+   "look_for": {
+    "right": "424 · the ones column changes",
+    "mistake": "Writes 451: adds 3 tens, not 3 ones."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Let's take 2 ones away from the ones column.",
+   "ask": "What is 344 − 2?",
+   "look_for": {
+    "right": "342 · the ones column changes",
+    "mistake": "Writes 324: takes away 2 tens, not 2 ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Let's take away 2 ones, then check what Tiny wrote.",
+   "ask": "Is Tiny right that 532 − 2 = 53?",
+   "look_for": {
+    "right": "False · 532 − 2 = 530 (0 ones still fills the ones column)",
+    "mistake": "Circles True: thinks 0 ones means no digit, so writes 53."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start at 475 and count on 4 jumps.",
+   "ask": "Where do you end?",
+   "look_for": {
+    "right": "479",
+    "mistake": "Counting 475 as 1 and ending on 478."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Add the ones in the ones column.",
+   "ask": "What is 243 + 5?",
+   "look_for": {
+    "right": "248",
+    "mistake": "Writes 743: puts the 5 under the hundreds, not the ones."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look at the ones digit to see what changed.",
+   "ask": "What is the missing number in 645 − ___ = 641?",
+   "look_for": {
+    "right": "4 · 5",
+    "mistake": "Writes 641 in the box: copies the answer, not the change."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 352 + 4?",
+   "look_for": {
+    "right": "1: 356 · 2: 765 · 3: 279 · 310 · 628 · 4: 529 · 529 − 2 = 527 books",
+    "mistake": "Writes 392 for 352 + 4: adds 4 tens, not 4 ones."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many books does the school have now?",
+   "look_for": {
+    "right": "1: 356 · 2: 765 · 3: 279 · 310 · 628 · 4: 529 · 529 − 2 = 527 books",
+    "mistake": "Doing only step 1 and writing 529."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 461 − 1?",
+   "look_for": {
+    "right": "1: 636 · 852 · 2: b) 460",
+    "mistake": "Circles a) 46: thinks taking 1 away drops the ones digit."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look at the ones digit to see what changed.",
+   "ask": "What is the missing number in 645 − ___ = 641?",
+   "look_for": {
+    "right": "4 · 5",
+    "mistake": "Writes 641 in the box: copies the answer, not the change."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Take away the ones in the ones column.",
+   "ask": "What is 589 − 6?",
+   "look_for": {
+    "right": "583",
+    "mistake": "Writes 529: takes the 6 from the tens, not the ones."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count back 5 from 486: 485, 484, 483, 482, 481.",
+   "ask": "Where do you end?",
+   "look_for": {
+    "right": "481",
+    "mistake": "Ending on 482 by counting 486."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check each one: only the ones digit should change.",
+   "ask": "Which number sentences are true?",
+   "look_for": {
+    "right": "a) and c)",
+    "mistake": "Circles d) too: thinks 532 − 2 = 53 because 2 − 2 is nothing."
+   }
+  },
+  {
+   "n": 21,
+   "say": "A number that ends in 0 plus 5 ends in 5.",
+   "ask": "Was Omar's number odd or even?",
+   "look_for": {
+    "right": "even · it ends in 0, because 0 + 5 = 5",
+    "mistake": "Saying odd because 5 is odd."
+   }
+  }
+ ]
+}

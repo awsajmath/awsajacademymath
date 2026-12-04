@@ -1,0 +1,20 @@
+{"slug": "pk-how-many-did-i-add",
+ "slides": [
+  {"n": 1, "say": "Today we find how many were added.", "ask": "What does added mean?", "look_for": {"right": "Added means we put more in.", "mistake": "Thinks added means how many in all."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many cubes?", "look_for": {"right": "1: 6 · 2: the brick · 3: 16 (10 and 6) · 4: 30", "mistake": "Counts every cube from 1 and loses count."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 29?", "look_for": {"right": "1: 6 · 2: the brick · 3: 16 (10 and 6) · 4: 30", "mistake": "Circles 20: mixes up the tens."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many now?", "look_for": {"right": "A: 9 · B: 7", "mistake": "Circles 3: counts only the more."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What comes after 6?", "look_for": {"right": "A: 9 · B: 7", "mistake": "Circles 1: starts again, not counting on."}},
+  {"n": 6, "say": "The yellow counters show how many were added.", "ask": "Which counters were added?", "look_for": {"right": "The yellow counters were added.", "mistake": "Counts all the counters, not the yellow ones."}},
+  {"n": 7, "say": "First 1 marble, now 4 marbles.", "ask": "How many were added?", "look_for": {"right": "3. First there was 1. Now there are 4.", "mistake": "Says 4: that is how many now."}},
+  {"n": 8, "say": "First 4 marbles, now 6; start at 4.", "ask": "How many were added?", "look_for": {"right": "2. 2 were added.", "mistake": "Counts all from 1, not on from 4."}},
+  {"n": 9, "say": "First 6, now 9.", "ask": "How many were added?", "look_for": {"right": "3", "mistake": "Says 9: that is how many now."}},
+  {"n": 10, "say": "First 9, now 10.", "ask": "How many were added?", "look_for": {"right": "1. 1 was added.", "mistake": "Says 10: that is how many now."}},
+  {"n": 11, "say": "First 5 cubes, now 8; count on.", "ask": "How many did I add?", "look_for": {"right": "3. I added 3.", "mistake": "Says 8, not counting on 6, 7, 8."}},
+  {"n": 12, "say": "First 3 in the boat, now 5.", "ask": "How many got in?", "look_for": {"right": "2 got in.", "mistake": "Says 5: that is everyone now."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many yellow counters?", "look_for": {"right": "1: 2 (in the middle) · 2: 2 counters colored yellow: 2 were added", "mistake": "Circles 7: counts all, not only the yellow."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "How many did you color to make 8?", "look_for": {"right": "1: 2 (in the middle) · 2: 2 counters colored yellow: 2 were added", "mistake": "Colors all the boxes, not stopping at 8."}},
+  {"n": 15, "say": "Add yellow counters to make 7.", "ask": "How many did you add?", "look_for": {"right": "3 were added.", "mistake": "Says 7: that is how many now."}},
+  {"n": 16, "say": "First 3 cubes, now 5.", "ask": "How many were added?", "look_for": {"right": "2 (on the left)", "mistake": "Circles 5: that is how many now."}},
+  {"n": 17, "say": "There are 4 ducks; draw more to make 7.", "ask": "How many ducks did you draw?", "look_for": {"right": "3 ducks drawn: 3 were added.", "mistake": "Draws 7 more ducks."}}
+ ]}

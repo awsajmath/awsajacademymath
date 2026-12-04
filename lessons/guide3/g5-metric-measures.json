@@ -1,0 +1,167 @@
+{
+ "slug": "g5-metric-measures",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose the best metric unit.",
+   "ask": "Which units measure mass?",
+   "look_for": {
+    "right": "g, kg and t.",
+    "mistake": "Using cm or mL for mass."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 34 × 26?",
+   "look_for": {
+    "right": "1: 72 · 2: 4 · 3: 45 · 4: 884",
+    "mistake": "Writing 680 by forgetting the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,500 ÷ 100?",
+   "look_for": {
+    "right": "1: 72 · 2: 4 · 3: 45 · 4: 884",
+    "mistake": "Writes 450: divides by 10, not 100, so moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is a unit of mass?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Chooses mL: mixes up capacity (how much it holds) with mass (how heavy)."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is longer, 1 m or 1 km?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Says 1 m for 6: does not know that kilo means 1,000, so 1 km is 1,000 m."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Small things use small units, big things use big units.",
+   "ask": "What unit is best for a glass of water?",
+   "look_for": {
+    "right": "mL",
+    "mistake": "Chooses L: thinks a glass holds a liter, but a liter is a big bottle."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Sort each unit into length, mass or capacity.",
+   "ask": "Is mL a unit of length?",
+   "look_for": {
+    "right": "Length: mm, cm, m, km. Mass: g, kg, t. Capacity: mL, L.",
+    "mistake": "Puts mL with length: sees the m and thinks it means meters."
+   }
+  },
+  {
+   "n": 8,
+   "say": "A car is very heavy.",
+   "ask": "What unit is best for a car?",
+   "look_for": {
+    "right": "car: t. apple: g. bag of rice: kg.",
+    "mistake": "Chooses kg: knows a car is heavy but forgets the bigger unit, the ton (t)."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Think about how much water a glass holds.",
+   "ask": "What unit is best?",
+   "look_for": {
+    "right": "mL (about 200 mL)",
+    "mistake": "Chooses L: thinks a glass holds a liter, but a liter fills about 5 glasses."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Picture a classroom door next to a grown-up.",
+   "ask": "Which estimate is best?",
+   "look_for": {
+    "right": "c) 2 m",
+    "mistake": "Circles b) 2 cm: picks the unit without picturing how long 2 cm is."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Tiny wants to measure a desk in kilometers.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. A km is far too long. Use cm or m (about 120 cm).",
+    "mistake": "Says yes: thinks a long thing needs the biggest unit."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The glass has some water in it now.",
+   "ask": "Is the capacity 150 mL?",
+   "look_for": {
+    "right": "True. False (150 mL is the volume of water in it now).",
+    "mistake": "Says true for 150 mL: mixes up the water in it now with the most it holds."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which units measure length?",
+   "look_for": {
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
+    "mistake": "Circles mL too: sees the m and thinks it means meters."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how long is a soccer field?",
+   "look_for": {
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
+    "mistake": "Says yes for 5: does not picture how far 100 km is."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What unit is best for a soccer field?",
+   "look_for": {
+    "right": "1: mL · 2: m (about 100 m). A km is 1,000 m: too long.",
+    "mistake": "Chooses km: thinks a big field needs the biggest unit, but 1 km is 1,000 m."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Think about each object.",
+   "ask": "Is a door about 2 km tall?",
+   "look_for": {
+    "right": "True. False (about 2 m). True.",
+    "mistake": "Says true: thinks 2 km is short, like 2 m."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Match each object to a unit.",
+   "ask": "What unit is best for a road?",
+   "look_for": {
+    "right": "km. kg. L. m.",
+    "mistake": "Choosing m for the road."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Huan picks a unit for the mass of a car.",
+   "ask": "Is Huan right?",
+   "look_for": {
+    "right": "No. A gram is very light, so the number is huge (about 1,000,000 g). Use t (about 1 t) or kg.",
+    "mistake": "Says yes: thinks the smallest unit is always the best one."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"slug": "g3-add-fractions-and-mixed-numbers",
+ "slides": [
+  {"n": 1, "say": "Today we add a fraction to a whole number or a mixed number.", "ask": "What is a mixed number?", "look_for": {"right": "A whole number and a fraction, like 1 and 2 fifths.", "mistake": "Thinks a mixed number is 2 fractions."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 6?", "look_for": {"right": "1: QR 7 · 2: 42 · 3: 604 · 4: 19 dates", "mistake": "Writes QR 3 for the money: counts the notes, not their value."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many dates are left?", "look_for": {"right": "1: QR 7 · 2: 42 · 3: 604 · 4: 19 dates", "mistake": "Writes 24 dates: stops after step 1."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 2 fifths + 2 fifths?", "look_for": {"right": "5: 3 and 2 fifths · 6: 4 fifths · 7: 1 and 2 fifths", "mistake": "Writes 4 tenths: adds the denominators."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "5: 3 and 2 fifths · 6: 4 fifths · 7: 1 and 2 fifths", "mistake": "Writes 1 and 7 fifths for 7 fifths: does not take out the whole."}},
+  {"n": 6, "say": "Keep the whole number and add only the fractions.", "ask": "What is 1 and 2 sixths + 3 sixths?", "look_for": {"right": "1 and 5 sixths", "mistake": "Adds the whole number to the numerator."}},
+  {"n": 7, "say": "I add 1 whole bar and 2 fifths.", "ask": "Is the 1 a whole or a fifth?", "look_for": {"right": "1 and 2 fifths", "mistake": "Writes 3 fifths: adds the 1 to the numerator."}},
+  {"n": 8, "say": "I keep the whole and add the sevenths.", "ask": "What is 3 sevenths + 3 sevenths?", "look_for": {"right": "1 and 6 sevenths", "mistake": "Writes 6 fourteenths: adds the denominators."}},
+  {"n": 9, "say": "I jump to 3 first, then jump the rest.", "ask": "How many eighths take us to 3?", "look_for": {"right": "3 and 3 eighths", "mistake": "Leaves 2 and 11 eighths: does not make the next whole."}},
+  {"n": 10, "say": "Keep the 3 wholes and add the eighths.", "ask": "What is 3 eighths + 2 eighths?", "look_for": {"right": "3 and 5 eighths", "mistake": "Adds 3 to the numerator and writes 8 eighths."}},
+  {"n": 11, "say": "Find the total, then circle it.", "ask": "Are the parts still fifths?", "look_for": {"right": "a) 1 and 4 fifths", "mistake": "Circles c: adds the denominators to get tenths."}},
+  {"n": 12, "say": "Split 6 sevenths to jump to 2 first.", "ask": "How many sevenths take 1 and 4 sevenths to 2?", "look_for": {"right": "3 sevenths and 3 sevenths. The total is 2 and 3 sevenths.", "mistake": "Writes 1 and 10 sevenths: does not make the next whole."}},
+  {"n": 13, "say": "Whitney says 1 and 4 ninths + 2 ninths = 7 ninths.", "ask": "Is the 1 a whole or a ninth?", "look_for": {"right": "No. The total is 1 and 6 ninths.", "mistake": "Agrees with Whitney: adds the whole number to the numerator."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 2 + 3 fourths?", "look_for": {"right": "1: 1 and 6 eighths · 2: True. False. True. · 3: 2 and 3 fourths · 4: 6 and 3 tenths · 5: 2 and 3 sixths km", "mistake": "Writes 5 fourths for 2 + 3 fourths: adds the 2 to the numerator."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is Tiny's 5 and 13 tenths not finished?", "look_for": {"right": "1: 1 and 6 eighths · 2: True. False. True. · 3: 2 and 3 fourths · 4: 6 and 3 tenths · 5: 2 and 3 sixths km", "mistake": "Writes 5 and 3 tenths: drops the new whole from 13 tenths."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 4 fifths + 3 fifths?", "look_for": {"right": "1: 2 and 2 fifths · 2: 2 and 9 tenths", "mistake": "Writes 1 and 7 fifths: does not make a new whole."}},
+  {"n": 17, "say": "Whitney says 1 and 4 ninths + 2 ninths = 7 ninths.", "ask": "Is the 1 a whole or a ninth?", "look_for": {"right": "No. The total is 1 and 6 ninths.", "mistake": "Agrees with Whitney: adds the whole number to the numerator."}},
+  {"n": 18, "say": "Find the total, then circle it.", "ask": "Do 8 sixths make a whole?", "look_for": {"right": "b) 5 and 2 sixths", "mistake": "Circles c: loses the new whole from 8 sixths."}},
+  {"n": 19, "say": "Shade 2 whole bars, then add the eighths.", "ask": "What is 4 eighths + 3 eighths?", "look_for": {"right": "2 and 7 eighths", "mistake": "Shades 4 parts in each whole bar."}},
+  {"n": 20, "say": "Start on 1 and 7 ninths and jump to 2 first.", "ask": "How many ninths take us to 2?", "look_for": {"right": "2 and 3 ninths", "mistake": "Starts the jumps at 0 or at 1."}}
+ ]}

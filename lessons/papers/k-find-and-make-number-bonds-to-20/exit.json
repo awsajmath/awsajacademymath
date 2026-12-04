@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find and make number bonds to 20",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_and_make_number_bonds_to_20-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "15 and ___ make 20.",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Find and make number bonds to 20",
+    "url": "lessons/k-find-and-make-number-bonds-to-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 206\" width=\"238\" height=\"206\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"27.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"50\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"73.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"96\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"119.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"142\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"165.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"188\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"211.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"27.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"50\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"73.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"96\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"119.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"142\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"165.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"188\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"211.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"110\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"27.0\" cy=\"133.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"50\" y=\"110\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"73.0\" cy=\"133.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"96\" y=\"110\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"119.0\" cy=\"133.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"142\" y=\"110\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"165.0\" cy=\"133.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"188\" y=\"110\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"211.0\" cy=\"133.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"156\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"50\" y=\"156\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"96\" y=\"156\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"142\" y=\"156\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"188\" y=\"156\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">15 and <span class=\"box\"></span> make 20.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we make 20.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  },
+  {
+   "id": "K_Find_and_make_number_bonds_to_20-exit-2",
+   "n": 2,
+   "prompt": "Complete the bar model.",
+   "kind": "number",
+   "answer_line": "8 and ___ make 20.",
+   "read_aloud": "Say: \"Complete the bar model.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Find and make number bonds to 20",
+    "url": "lessons/k-find-and-make-number-bonds-to-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "12",
+   "answer_full": "12",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 168\" width=\"308\" height=\"168\"><rect x=\"4.0\" y=\"4.0\" width=\"300.0\" height=\"80\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"0\"/><text x=\"154.0\" y=\"57.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><rect x=\"4.0\" y=\"84.0\" width=\"120.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"0\"/><text x=\"64.0\" y=\"137.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"124.0\" y=\"84.0\" width=\"180.0\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"frame\">8 and <span class=\"box\"></span> make 20.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we complete a bar model.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  }
+ ]
+}

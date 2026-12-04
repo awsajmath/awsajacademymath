@@ -174,7 +174,7 @@ attach(L, {
           tell="“The same in each means divide.”", tools=[SH(75, 5)]),
         N("In this problem we find the hidden number of girls.", "Huda and her 3 friends are 4 girls. 92 ÷ 4: 80 and 12. 20 + 3 = 23.",
           ["Count: Huda + 3 = 4.", "92 = 80 + 12.", "20 + 3 = 23."], "Frame: “There are ___ girls.”", "Draw 4 stick people.",
-          "Dividing by 3. Response: “Count Huda too.”", tell="“Count Huda too.”", tools=[SH(92, 4)], reveals="Finds the hidden divisor (test format)."),
+          "Dividing by 3. Response: “Count Huda too.”", tell="“Count Huda too.”", tools=[SH(92, 4)], reveals="Finds the hidden divisor (assessment format)."),
         N("In this problem we improve Jack's method.", "70 and 5 are not multiples of 3. 60 and 15 are: 20 + 5 = 25.", ["Test 70 and 5: no.", "Use 60 and 15.", "20 + 5 = 25."],
           "Frame: “A better way is ___ and ___ because ___.”", "Count in 3s to 15.", "Writing 70 and 5. Response: “Does 5 divide by 3?”",
           tell="“Both parts must be in the 3 times table.”", reveals="Explains the flexible partition.", tools=[PW(75, [60, 15])]),

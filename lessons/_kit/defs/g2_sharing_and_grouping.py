@@ -113,7 +113,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Circle groups of 4. How many groups?", svg=cubes(20, per_row=10), work=DIV(20, 4), a="5"),
-        dict(wide=True, prompt="Share 15 sweets equally into 3 bags. How many sweets in each bag?", work=DIV(15, 3), a="5"),
+        dict(wide=True, prompt="Share 15 candies equally into 3 bags. How many candies in each bag?", work=DIV(15, 3), a="5"),
     ],
 )
 L["student_intro"] = "In this lesson we will divide by sharing into equal groups and by making groups of the same size."
@@ -128,7 +128,7 @@ L["guide"] = guide(
     avoid="Calling every division “sharing”. Unequal groups. Remainders and short division (not taught yet).",
     strands=["multiplication (fluency)", "counting (last month)", "multiplication (last week)", "addition (last term)"],
     checks=["Count in 2s: 8, 10.", "3, 3 and 2: not equal.", "5 × 3 = 15."],
-    gate="if “equal groups” and counting in 2s, 5s and 10s are not secure, run the TA pre-teach: group 15 into 5s with counters, write 15 ÷ 5 = 3.",
+    gate="if “equal groups” and counting in 2s, 5s and 10s are not secure, run the instructional assistant pre-teach: group 15 into 5s with counters, write 15 ÷ 5 = 3.",
     vocab=[("share", "split equally into a number of groups"), ("group", "make groups of the same size"), ("divide", "÷: split into equal groups")],
     words=["“How many altogether? How many groups? How many in each?”", "“Are we sharing into groups, or making groups of 5?”",
            "“The division is the same. What does each number mean here?”", "“Show it on the bar model: whole on top, equal parts below.”"],
@@ -165,7 +165,7 @@ attach(L, {
           "Touch and count each group.", "Saying equal (sees 3 groups). Response: “Count each one.”", tools=[EG(3, 3)]),
         N("In this problem we use the 5 times-table.", "3 groups of 5 is 15.", ["Count in 5s 3 times.", "5, 10, 15.", "15."],
           "Frame: “5 × 3 = 15.”", "Use 3 hands of 5 fingers.", "Writing 8 (adds). Response: “3 groups of 5.”",
-          stuck="Gate: if equal groups are not secure, run the TA pre-teach first.", tools=[EG(3, 5)]),
+          stuck="Gate: if equal groups are not secure, run the instructional assistant pre-teach first.", tools=[EG(3, 5)]),
     ],
     "ido": [
         N("In this problem we share 15 counters.", "Sharing: we know there are 5 groups. Deal 1 at a time until all 15 are used: 3 in each.",
@@ -219,7 +219,7 @@ attach(L, {
     "exit": [
         N("In this problem we circle groups of 4.", "5 groups.", ["Circle 4 at a time.", "Count the circles: 5."], "Read the question aloud.", "Read aloud.",
           "Writing 20. Note it; do not correct now.", reveals="Divides by grouping."),
-        N("In this problem we share sweets.", "5 in each bag.", ["Share 15 into 3.", "5 each."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we share candies.", "5 in each bag.", ["Share 15 into 3.", "5 each."], "Read the question aloud.", "Read aloud.",
           "Writing 12 (15 − 3). Note it for tomorrow.", reveals="Divides by sharing."),
     ],
 })

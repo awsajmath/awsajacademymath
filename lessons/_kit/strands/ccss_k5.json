@@ -1,5 +1,5 @@
 {
- "about": "Common Core State Standards for Mathematics, Kindergarten to Grade 5: every cluster, standard and lettered sub-standard (official codes; short wording is a summary, not the official text). strand = the 7-strand home of the standard (Tim's strands, HANDOFF_STREAMS section 2). Sub-standards take their standard's strand. Standards whose strand choice needs Tim's eye carry a note.",
+ "about": "Common Core State Standards for Mathematics, Kindergarten to Grade 5: every cluster, standard and lettered sub-standard (official codes; short wording is a summary, not the official text). strand = the 8-strand home of the standard (Tim's strands, HANDOFF_STREAMS section 2; Operations and Algebra added 4 Dec). Sub-standards take their standard's strand. Standards whose strand choice needs Tim's eye carry a note.",
  "source": "CCSS-M (corestandards.org), codes in the Grade.Domain.Cluster.Standard[.Sub] form",
  "clusters": [
   {
@@ -920,8 +920,8 @@
    "domain": "OA",
    "cluster": "2.OA.C",
    "text": "Determine whether a group of objects has an odd or even number",
-   "strand": "Multiplication, Division, Operations",
-   "note": "Odd and even: Multiplication, Division, Operations (foundations for multiplication)."
+   "strand": "Multiplication and Division",
+   "note": "Odd and even: Multiplication and Division (foundations for multiplication)."
   },
   {
    "code": "2.OA.C.4",
@@ -930,7 +930,7 @@
    "domain": "OA",
    "cluster": "2.OA.C",
    "text": "Use addition to find the total in a rectangular array",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "2.NBT.A.1",
@@ -1158,7 +1158,7 @@
    "domain": "OA",
    "cluster": "3.OA.A",
    "text": "Interpret products of whole numbers",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.A.2",
@@ -1167,7 +1167,7 @@
    "domain": "OA",
    "cluster": "3.OA.A",
    "text": "Interpret whole-number quotients",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.A.3",
@@ -1176,7 +1176,7 @@
    "domain": "OA",
    "cluster": "3.OA.A",
    "text": "Use multiplication and division within 100 to solve word problems",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.A.4",
@@ -1185,7 +1185,7 @@
    "domain": "OA",
    "cluster": "3.OA.A",
    "text": "Find the unknown number in a multiplication or division equation",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.B.5",
@@ -1194,7 +1194,7 @@
    "domain": "OA",
    "cluster": "3.OA.B",
    "text": "Apply properties of operations as strategies to multiply and divide",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "3.OA.B.6",
@@ -1203,7 +1203,7 @@
    "domain": "OA",
    "cluster": "3.OA.B",
    "text": "Understand division as an unknown-factor problem",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.C.7",
@@ -1212,7 +1212,7 @@
    "domain": "OA",
    "cluster": "3.OA.C",
    "text": "Fluently multiply and divide within 100",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "3.OA.D.8",
@@ -1221,7 +1221,7 @@
    "domain": "OA",
    "cluster": "3.OA.D",
    "text": "Solve two-step word problems using the four operations",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "3.OA.D.9",
@@ -1230,7 +1230,7 @@
    "domain": "OA",
    "cluster": "3.OA.D",
    "text": "Identify arithmetic patterns and explain them",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "3.NBT.A.1",
@@ -1257,8 +1257,8 @@
    "domain": "NBT",
    "cluster": "3.NBT.A",
    "text": "Multiply one-digit numbers by multiples of 10",
-   "strand": "Multiplication, Division, Operations",
-   "note": "Multiply by multiples of 10: Multiplication, Division, Operations."
+   "strand": "Multiplication and Division",
+   "note": "Multiply by multiples of 10: Multiplication and Division."
   },
   {
    "code": "3.NF.A.1",
@@ -1494,7 +1494,7 @@
    "domain": "OA",
    "cluster": "4.OA.A",
    "text": "Interpret a multiplication equation as a comparison",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "4.OA.A.2",
@@ -1503,7 +1503,7 @@
    "domain": "OA",
    "cluster": "4.OA.A",
    "text": "Multiply or divide to solve multiplicative comparison word problems",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "4.OA.A.3",
@@ -1512,7 +1512,7 @@
    "domain": "OA",
    "cluster": "4.OA.A",
    "text": "Solve multistep word problems using the four operations",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "4.OA.B.4",
@@ -1521,7 +1521,7 @@
    "domain": "OA",
    "cluster": "4.OA.B",
    "text": "Find factor pairs; recognize multiples; prime and composite numbers",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "4.OA.C.5",
@@ -1530,7 +1530,7 @@
    "domain": "OA",
    "cluster": "4.OA.C",
    "text": "Generate a number or shape pattern that follows a given rule",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "4.NBT.A.1",
@@ -1575,7 +1575,7 @@
    "domain": "NBT",
    "cluster": "4.NBT.B",
    "text": "Multiply up to four digits by one digit, and two two-digit numbers",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "4.NBT.B.6",
@@ -1584,7 +1584,7 @@
    "domain": "NBT",
    "cluster": "4.NBT.B",
    "text": "Divide up to four-digit dividends by one-digit divisors",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "4.NF.A.1",
@@ -1830,7 +1830,7 @@
    "domain": "OA",
    "cluster": "5.OA.A",
    "text": "Use parentheses, brackets or braces in numerical expressions",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "5.OA.A.2",
@@ -1839,7 +1839,7 @@
    "domain": "OA",
    "cluster": "5.OA.A",
    "text": "Write simple expressions and interpret them without evaluating",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "5.OA.B.3",
@@ -1848,7 +1848,7 @@
    "domain": "OA",
    "cluster": "5.OA.B",
    "text": "Generate two numerical patterns from two rules; graph the ordered pairs",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Operations and Algebra"
   },
   {
    "code": "5.NBT.A.1",
@@ -1913,7 +1913,7 @@
    "domain": "NBT",
    "cluster": "5.NBT.B",
    "text": "Fluently multiply multi-digit whole numbers using the standard algorithm",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "5.NBT.B.6",
@@ -1922,7 +1922,7 @@
    "domain": "NBT",
    "cluster": "5.NBT.B",
    "text": "Find whole-number quotients with up to four-digit dividends and two-digit divisors",
-   "strand": "Multiplication, Division, Operations"
+   "strand": "Multiplication and Division"
   },
   {
    "code": "5.NBT.B.7",

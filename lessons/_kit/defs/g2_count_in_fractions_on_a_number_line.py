@@ -78,7 +78,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Starting the count at 1 on the first mark. Counting past 1.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, subtract 2-digit numbers, money in dirhams, halves.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>4 quarters make 1 whole.</li><li>3/4 shaded.</li><li>Count on in equal steps: 8, 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say “4 quarters make 1 whole”, fold a strip into quarters and count the parts first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say “4 quarters make 1 whole”, fold a strip into quarters and count the parts first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = say the next number</li><li><b>count back</b> = say the number before</li><li><b>halfway</b> = the middle</li></ul>
 <h4>Teacher words</h4><ul><li>“Where does the line start? Where does it end?”</li><li>“How many equal intervals from 0 to 1?”</li><li>“What fraction comes next? What comes before?”</li><li>“Is it left or right of halfway?”</li></ul>
 <h4>Routine</h4><p>Start at 0, find 1, count the jumps (the denominator), count on and back.</p>""",

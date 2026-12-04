@@ -91,7 +91,7 @@ L = dict(
         dict(wide=True, prompt="Write two multiplications for the array: 4 rows of 10.",
              work=vis(arr(4, 10, r=10, gap=27, color=BLUE)) + mult() + mult(), a="4 × 10 = 40 and 10 × 4 = 40"),
         dict(wide=True, prompt="Can you make 5 equal rows with 12 counters? Circle why.",
-             work=vis(scatter(12, w=300, h=100)) + yes_no() + picks("The rows are not equal.", "The rows are equal."), a="No: the rows would not be equal (2 rows of 5 is 10, 3 rows of 5 is 15)"),
+             work=vis(scatter(12, w=300, h=100)) + yes_no() + picks("The rows are not equal.", "The rows are equal."), a="No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)"),
     ],
 )
 
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rushing to the × fact before saying the repeated addition. Saying the two facts give different totals.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, place value, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equal groups: 4 groups of 2.</li><li>Repeated addition: 5 + 5 + 5.</li><li>Row or column?</li></ul>
-<div class="dnm"><b>Gate:</b> if “groups of” and repeated addition are not secure, stay here. Run the TA pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
+<div class="dnm"><b>Gate:</b> if “groups of” and repeated addition are not secure, stay here. Run the instructional assistant pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔</li><li><b>column</b> = goes down ↕</li><li><b>array</b> = equal rows and equal columns</li></ul>
 <h4>Teacher words</h4><ul><li>“How many rows? How many in each row?”</li><li>“Now look at the columns: how many, how many in each?”</li><li>“Write it as an addition, then as a multiplication.”</li><li>“What do you notice about 3 × 5 and 5 × 3?”</li></ul>
 <h4>Routine</h4><p>Build it, point and count, say the two facts, write them. Gesture: sweep across for a row, down for a column.</p>""",
@@ -276,7 +276,7 @@ upgrade(L, {
         ("In this problem we read the rows of an array.", None, [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
         ("In this problem we read the columns of an array.", None, [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
         ("In this problem we write both additions and both multiplications.", None, [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}]),
-        ("In this problem we draw an array for 3 + 3 + 3 + 3 + 3 = 15.", "Each 3 in the addition is one row of the array (CCSS test format: an array from a repeated addition).", [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}]),
+        ("In this problem we draw an array for 3 + 3 + 3 + 3 + 3 = 15.", "Each 3 in the addition is one row of the array (CCSS assessment format: an array from a repeated addition).", [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}]),
         ("In this problem we draw an array for 3 × 10.", None, [{"k": "array", "rows": 3, "cols": 10, "showTotal": True}]),
         ("In this problem we circle every card that matches the array.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
         ("In this problem we find Tiny's mistake.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
@@ -504,6 +504,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='say', prompt='Tell me your answer.', frame='4 × 10 = 40 and 10 × 4 = ___.', correct_when='Says it (or points while the adult says it): 4 × 10 = 40 and 10 × 4 = 40', tool={'k': 'array', 'rows': 4, 'cols': 10, 'showTotal': True}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: can you make 5 equal rows with 12 counters?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the rows would not be equal (2 rows of 5 is 10, 3 rows of 5 is 15)', tool={'k': 'counters', 'n': 12, 'rows': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: can you make 5 equal rows with 12 counters?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)', tool={'k': 'counters', 'n': 12, 'rows': 5}),
     ],
 })

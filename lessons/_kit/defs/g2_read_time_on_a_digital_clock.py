@@ -20,7 +20,7 @@ def drawd(txt):
 
 WARM4 = [
     calc("6 × 5 =", "30", "Multiply", "fluency"),
-    Wm(wq("What time is it?", clock(4, 20, r=100), "{B} minutes past 4"), "20", "What time does the clock show?", "Time", "last week"),
+    Wm(wq("What time is it?", clock(4, 20, r=100), "{B} minutes past 4"), "20 minutes past 4", "What time does the clock show?", "Time", "last week"),
     Wm(wq("Complete.", None, "45 + {B} = 60"), "15", "45 + ___ = 60", "Number bonds", "last month"),
     dict(q='<p class="big">30 + 45</p>', a="75", slide="30 + 45 = ___", strand="Add tens", when="last term", calc=True),
 ]

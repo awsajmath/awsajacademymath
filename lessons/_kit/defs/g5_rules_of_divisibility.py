@@ -55,11 +55,11 @@ L = dict(
              svg=grid100(30, shade={10, 20, 30}, ring={5, 10, 15, 20, 25, 30}, cell=44, fs=19),
              work=S("÷ 10: the ones digit is □ &nbsp;&nbsp; ÷ 5: the ones digit is □ or □"), a="0 · 0 or 5",
              notes="DO: Point down the shaded column: 'Every multiple of 10 ends in 0.' Point to the rings: 'Every multiple of 5 ends in 0 or 5.' SAY: 'A number is divisible by 10 if its ones digit is 0.' Test 2,300 (yes, yes) and 2,375 (5 only)."),
-        dict(prompt="Test 513 for 3 and for 9.",
+        dict(prompt="Check 513 for 3 and for 9.",
              svg=digit_sum(513, fs=34),
              work=S("÷ 3? □   ÷ 9? □"), a="5 + 1 + 3 = 9. 9 is divisible by 3 and by 9, so 513 is divisible by 3 and by 9.",
              notes="THINK ALOUD: 'I do not divide 513. I add the digits: 5 + 1 + 3 = 9.' Point to the card: '9 is divisible by 3, so 513 is too. 9 is divisible by 9, so 513 is too.' Check: 513 ÷ 9 = 57."),
-        dict(prompt="Test 84 for 6. Use two rules.",
+        dict(prompt="Check 84 for 6. Use two rules.",
              svg=rules_card(["2", "3", "6"], hi="6", w=520, rh=38, fs=20),
              work=S("Even? □", "8 + 4 = □   ÷ 3? □", "÷ 6? □"), a="84 is even. 8 + 4 = 12, divisible by 3. So 84 is divisible by 6 (84 = 6 × 14).",
              notes="SAY: '6 = 2 × 3. So I need both rules.' Test 2: 'Ones digit 4: even.' Test 3: 'Digit sum 12: yes.' 'Both are true, so 84 is divisible by 6.' Contrast 94: even, but 9 + 4 = 13, so no."),
@@ -69,7 +69,7 @@ L = dict(
              svg=row(digit_sum(63, fs=30), digit_sum(57, fs=30), gap=40),
              work=S("63: ÷ 9? □    57: ÷ 9? □"), a="6 + 3 = 9: 63 is divisible by 9. 5 + 7 = 12: 57 is not (57 ÷ 9 = 6 r 3).",
              notes="Partners add the digits. ASK: 'Is the digit sum divisible by 9?' 63 yes. 57: 12, no. 'But 12 is divisible by 3, so 57 is divisible by 3.'"),
-        dict(prompt="÷ 4: halve it. Is the answer even? Test 92 and 74.",
+        dict(prompt="÷ 4: halve it. Is the answer even? Check 92 and 74.",
              work=S("92 → half is □   even? □", "74 → half is □   even? □"), a="92 → 46, even: divisible by 4. 74 → 37, odd: not divisible by 4.",
              notes="SAY: '4 = 2 × 2, so halve twice. Halve once and check the answer is even.' 92 → 46 even: yes. 74 → 37 odd: no."),
         dict(prompt="Tiny says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
@@ -86,7 +86,7 @@ L = dict(
              work=choices([46, 73, 108, 251, 990]), a="46, 108, 990"),
         dict(stars=1, prompt="Is 261 divisible by 9?",
              svg=digit_sum(261), work=yes_no(), a="2 + 6 + 1 = 9. Yes (261 = 9 × 29)."),
-        dict(stars=2, prompt="Test 7,425 for 3, for 9 and for 5.",
+        dict(stars=2, prompt="Check 7,425 for 3, for 9 and for 5.",
              svg=digit_sum(7425, fs=28), work=S("÷ 3? □   ÷ 9? □   ÷ 5? □"), a="Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes."),
         dict(stars=2, prompt="Tick the boxes.",
              svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
@@ -98,7 +98,7 @@ L = dict(
              work=choices([2, 3, 5, 9, 10]) + lines(1), a="3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10)."),
     ],
     exit=[
-        dict(wide=True, prompt="Test 702 for 3, 6 and 9. Explain.",
+        dict(wide=True, prompt="Check 702 for 3, 6 and 9. Explain.",
              work=S("÷ 3? □   ÷ 6? □   ÷ 9? □") + lines(1), a="Yes to all. Digit sum 9 (÷3, ÷9); even and ÷3, so ÷6."),
         dict(wide=True, prompt="Circle True or False: every number ending in 4 is divisible by 4.",
              work=choices(["True", "False"]) + lines(1), a="False. 14 ends in 4 but 14 ÷ 4 = 3 r 2."),
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Digit sum for any divisor (it works only for 3 and 9). Teaching a rule for 7.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: decimals, fractions, measurement, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiples: is 96 a multiple of 4?</li><li>The ones digit of 5,462 is 2.</li><li>Add the digits of 801: 9.</li></ul>
-<div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the TA Pre-teach first.</div>""",
+<div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the instructional assistant Pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisible by</b> = divides with no remainder</li><li><b>ones digit</b> = the last digit</li><li><b>digit sum</b> = add all the digits</li></ul>
 <h4>Routine</h4><p>Read the number, find the row for the divisor, do that test, say yes or no, give the rule.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Ones digit: ÷10 ends in 0, ÷5 ends in 0 or 5 (hundred square).</li><li>Digit sum: 513 → 9, so ÷3 and ÷9.</li><li>Two rules: ÷6 = even and ÷3.</li></ol>
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Recall multiples.", say="“Is 96 in the 4 times table?”",
         ell="Frame: “96 is a multiple of 4 because 4 × 24 = 96.”", tier2="Count in 4s from 80: 84, 88, 92, 96.",
         watch="Saying no because 96 is not in the 4 × table to 12. “Count on in 4s from 80.”",
-        stuck="Gate: if multiples are weak, run the TA Pre-teach first."),
+        stuck="Gate: if multiples are weak, run the instructional assistant Pre-teach first."),
     _gd(point="Find the ones digit.", say="“Which digit is in the ones column?”",
         ell="Point to the last digit: “ones digit”.", tier2="Write 5,462 in a place value chart.",
         watch="Writing 5 (the first digit). “Ones is the last digit, on the right.”"),
@@ -249,7 +249,7 @@ L["wedo"][2].update(prompt="Is it true or false? Circle.", work=tf_line("Every e
 L["youdo"][2].update(prompt="Is 261 divisible by 9? Circle the answer.",
                      work=mc(["Yes, the digit sum is 9", "No, it ends in 1", "No, it is odd"]), a="a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29)")
 L["exit"][1]["work"] = TF + lines(1)
-L["wedo"][1].update(prompt="÷ 4: halve it. Is the half even? Test 92 and 74.",
+L["wedo"][1].update(prompt="÷ 4: halve it. Is the half even? Check 92 and 74.",
                     work=S("Half of 92 = □", "Half of 74 = □") + '<p class="frame">Divisible by 4: <span class="pick">92</span> <span class="pick">74</span></p>')
 L["ido"][2].update(wide=False, svg=rules_card(["2", "3", "6"], hi="6", w=540, rh=60, fs=26))
 
@@ -295,7 +295,7 @@ upgrade(L, {
         dict(intro="In this problem we test 702 for 3, 6 and 9.", steps=["7 + 0 + 2 = 9: ÷ 3 and ÷ 9.", "702 is even and ÷ 3: ÷ 6."]),
         dict(intro="In this problem we check a sentence about 4.", steps=["Test 14: it ends in 4.", "14 ÷ 4 = 3 r 2.", "Circle False."]),
     ],
-}, WARM4, "In this lesson we will use rules to test if a number is divisible by 2, 3, 4, 5, 6, 9 or 10.",
+}, WARM4, "In this lesson we will use rules to check if a number is divisible by 2, 3, 4, 5, 6, 9 or 10.",
    "Multiplication chart for box 1; a calendar for box 2; number line from 4.6 to 4.7 for box 3; draw the rectangle for box 4.",
    learn=dict(intro="In this part we learn 3 words: divisible by, ones digit, digit sum.",
               point="A rule saves dividing. The ones digit works for 2, 5 and 10 because 10 is divisible by them; the digit sum works for 3 and 9."))
@@ -414,7 +414,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 63}],
-        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "barbuilder", "story": "÷ 4: halve it. Is the half even? Test 92 and 74.", "target": {"mode": "share", "total": 92, "groups": 4, "each": "?", "answer": 23, "k": "barmodel"}}],
+        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "barbuilder", "story": "÷ 4: halve it. Is the half even? Check 92 and 74.", "target": {"mode": "share", "total": 92, "groups": 4, "each": "?", "answer": 23, "k": "barmodel"}}],
         [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "array", "rows": 1, "cols": 4, "showTotal": True}],
         [{"k": "multchart", "col": 12}, {"k": "hundred", "start": 1, "end": 100, "multiples": 12}, {"k": "array", "rows": 3, "cols": 12}],
     ],

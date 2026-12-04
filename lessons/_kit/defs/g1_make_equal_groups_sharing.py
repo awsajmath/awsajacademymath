@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Dealing unequally or jumping to the answer without dealing. Remainders.",
     strands=["addition (fluency)", "counting (last month)", "fractions (last month)", "subtraction (last term)"],
     checks=["3 plates with 3 each: equal.", "12 in groups of 3: 4 groups.", "1 ten is 10 ones."],
-    gate="if “share equally” is not secure, stay here. Run the TA pre-teach: share 12 cubes into 3 groups, one at a time, saying the stem.",
+    gate="if “share equally” is not secure, stay here. Run the instructional assistant pre-teach: share 12 cubes into 3 groups, one at a time, saying the stem.",
     vocab=[("share", "give the same number to each group"), ("equal groups", "the same number in each group"), ("in each group", "how many 1 group has")],
     words=["“How many altogether? How many groups?”", "“One for you, one for you, one for you …”", "“How many in each group?”",
            "“15 ÷ 3 = 5: 15 shared into 3 groups is 5 in each.”"],
@@ -122,7 +122,7 @@ attach(L, {
     "prereq": [
         N("In this problem we check if the groups are equal.", "Equal groups have the same number in each: 3, 3, 3.", ["Count each plate: 3, 3, 3.", "They are the same.", "Circle yes."],
           "Frame: “The groups are equal.”", "Count real counters on plates.", "Circling no. Response: “Count each plate. Are they the same?”", tools=[EG(3, 3)],
-          stuck="Gate: if equal groups are not secure, run the TA pre-teach first."),
+          stuck="Gate: if equal groups are not secure, run the instructional assistant pre-teach first."),
         N("In this problem we find how many groups of 3.", "Grouping: 12 in groups of 3 makes 4 groups.", ["Count the plates.", "Each has 3.", "Write 4."],
           "Frame: “There are 4 groups of 3.”", "Make groups of 3 with real counters.", "Writing 3. Response: “How many plates?”", tools=[EG(4, 3)]),
         N("In this problem we count the ones in 1 ten.", "A ten rod is 10 ones.", ["Count the cubes in the rod.", "Write 10."],
@@ -285,19 +285,19 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'bundles', 'tens': 1, 'ones': 0}),
     ],
     "ido": [
-        dict(mode='build', prompt='Share 15 counters onto 3 plates.', correct_when='Builds it: 5 in each group; 15 ÷ 3 = 5', tool={'k': 'equalgroups', 'groups': 3, 'each': 5, 'item': 'counters'}),
+        dict(mode='build', prompt='Share 15 counters onto 3 plates.', correct_when='Builds it: 5 in each group; 15 ÷ 3 = 5', tool={'k': 'equalgroups', 'groups': 3, 'each': '?', 'total': 15, 'item': 'counters'}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='12 ÷ 4 = ___', correct_when='Says 3, 12, 4 and 3 (or holds up the cards): 3 in each part; 12 ÷ 4 = 3', tool={'k': 'equalgroups', 'groups': 4, 'each': 3, 'item': 'counters'}),
     ],
     "wedo": [
-        dict(mode='build', prompt='Share 20 counters into 4 equal groups.', correct_when='Builds it: 5 in each group; 20 ÷ 4 = 5', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'item': 'counters'}),
+        dict(mode='build', prompt='Share 20 counters into 4 equal groups.', correct_when='Builds it: 5 in each group; 20 ÷ 4 = 5', tool={'k': 'equalgroups', 'groups': 4, 'each': '?', 'total': 20, 'item': 'counters'}),
         dict(mode='build', prompt='Share 6 tens into 3 equal groups, using straw bundles.', correct_when='Builds it: 2 tens; 60 ÷ 3 = 20', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 18 ÷ 2 = 9.', tool={'k': 'equalgroups', 'groups': 2, 'each': 9, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ dates each.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '12 ÷ 3 = ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 4, 12, 3 and 4 (or holds up the cards): 4 dates each; 12 ÷ 3 = 4', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'item': 'dates'}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'item': 'counters'}),
-        dict(mode='build', prompt='Share 10 into 2 equal groups, using counters in equal groups.', correct_when='Builds it: 5', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'item': 'counters'}),
-        dict(mode='build', prompt='Share 9 counters into 3 equal groups.', correct_when='Builds it: 3', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'item': 'counters'}),
+        dict(mode='build', prompt='Share 10 into 2 equal groups, using counters in equal groups.', correct_when='Builds it: 5', tool={'k': 'equalgroups', 'groups': 2, 'each': '?', 'total': 10, 'item': 'counters'}),
+        dict(mode='build', prompt='Share 9 counters into 3 equal groups.', correct_when='Builds it: 3', tool={'k': 'equalgroups', 'groups': 3, 'each': '?', 'total': 9, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 20 ÷ 5 on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': 5, 'each': 4, 'item': 'counters'}),
         dict(mode='point', prompt='Point to all the pictures that show 12 shared equally into 3 groups.', correct_when='Points to A and B', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ pencils.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '15 ÷ 5 = ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 3, 15, 5 and 3 (or holds up the cards): 3 pencils; 15 ÷ 5 = 3', tool={'k': 'equalgroups', 'groups': 5, 'each': 3, 'item': 'pencils'}),
@@ -305,7 +305,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 + ___ = ...', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 + 10 = ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '___ ÷ ... = ... cookies on each plate.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '20 ÷ ___ = ... cookies on each plate.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '20 ÷ 4 = ___ cookies on each plate.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says 10 + 10 = 20; 20 ÷ 4 = 5 cookies on each plate (or holds up the cards): 10 + 10 = 20; 20 ÷ 4 = 5 cookies ...', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'item': 'cookies'}),
     ],
     "exit": [
-        dict(mode='build', prompt='Use counters in equal groups to show them.', correct_when='Builds it: 6; 18 ÷ 3 = 6', tool={'k': 'equalgroups', 'groups': 3, 'each': 6, 'item': 'counters'}),
+        dict(mode='build', prompt='Use counters in equal groups to show them.', correct_when='Builds it: 6; 18 ÷ 3 = 6', tool={'k': 'equalgroups', 'groups': 3, 'each': '?', 'total': 18, 'item': 'counters'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': '30 ÷ ___ = ...', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '30 ÷ 5 = ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says 30, 5 and 6 (or holds up the cards): 30 ÷ 5 = 6', tool={'k': 'equalgroups', 'groups': 5, 'each': 6, 'item': 'flowers'}),
     ],
 })

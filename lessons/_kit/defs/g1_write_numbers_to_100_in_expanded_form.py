@@ -61,13 +61,13 @@ L = dict(
     wedo=[
         dict(prompt="How many tens? How many ones? Write the number.", svg=TO(8, 1),
              work=frs("{B} tens {B} ones", "{B} + {B} = {B}"), a="8 tens 1 one; 80 + 1 = 81"),
-        dict(prompt="Complete.", svg=PW(44, [40, 4], r=50), work=big("44 = {B} + {B}"), a="40 + 4"),
+        dict(prompt="Complete.", svg=PW(44, [None, None], r=50), work=big("44 = {B} + {B}"), a="40 + 4"),
         dict(prompt="Salma says the missing number is 48. Circle True or False. What is the number?", work=TF + big("{B} = 4 + 80"),
              a="False. 4 + 80 = 84."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg=TO(3, 6), work=big("36 = {B} + {B}"), a="30 + 6"),
-        dict(stars=1, prompt="Complete.", svg=PW(29, [20, 9], r=50), work=big("29 = {B} + {B}"), a="20 + 9"),
+        dict(stars=1, prompt="Complete.", svg=PW(29, [None, None], r=50), work=big("29 = {B} + {B}"), a="20 + 9"),
         dict(stars=1, prompt="Write the number.", work=big("60 + 7 = {B}"), calc=False, a="67"),
         dict(stars=2, prompt="Write 52 in expanded form.", work=big("52 = {B} + {B}"), a="50 + 2"),
         dict(stars=2, prompt="Draw 47 with tens and ones. Then complete.", svg=drawbox(), work=big("47 = {B} + {B}"),

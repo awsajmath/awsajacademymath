@@ -1,0 +1,176 @@
+{
+ "slug": "g4-estimate-volume",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to estimate the volume of a solid with cubes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to estimate the volume of a solid with cubes.",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Where does (4, 2) go after it moves 3 up?",
+   "look_for": {
+    "right": "1: 48 · 2: (4, 5) · 3: 460 · 4: 357",
+    "mistake": "Writes (7, 2): moves across, not up."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Where does (4, 2) go after it moves 3 up?",
+   "look_for": {
+    "right": "1: 48 · 2: (4, 5) · 3: 460 · 4: 357",
+    "mistake": "Writes (7, 2): moves across, not up."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "About how many students are in a class?",
+   "look_for": {
+    "right": "5: 6 · 6: 24 · 7: 25",
+    "mistake": "Picks 500: does not picture the size."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "About how many students are in a class?",
+   "look_for": {
+    "right": "5: 6 · 6: 24 · 7: 25",
+    "mistake": "Picks 500: does not picture the size."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we estimate volume?",
+   "look_for": {
+    "right": "Count the cubes in 1 layer, then multiply by the number of layers.",
+    "mistake": "Counts only the cubes on the outside."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the cubes in 1 layer, then the layers.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 8,
+   "say": "8 cubes in each layer, 7 layers.",
+   "ask": "About what is the volume?",
+   "look_for": {
+    "right": "about 56",
+    "mistake": "Writes 15: adds 8 + 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Flat faces fit cubes with no gaps.",
+   "ask": "Which solid can we fill exactly with cubes?",
+   "look_for": {
+    "right": "C (the rectangular prism). Cones and spheres give only an estimate.",
+    "mistake": "Picks the cone: does not see the gaps."
+   }
+  },
+  {
+   "n": 10,
+   "say": "14 cubes in each layer, 8 layers.",
+   "ask": "About what is the volume?",
+   "look_for": {
+    "right": "about 112 (14 × 8 = 112)",
+    "mistake": "Writes 22: adds 14 + 8."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Think about how cubes fit in the curved part of the cone.",
+   "ask": "Is the real volume greater or less?",
+   "look_for": {
+    "right": "greater: the cubes leave gaps in the curved part.",
+    "mistake": "Says less: thinks the gaps make it smaller."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Picture how many cubes fit in a lunch box.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 2,000 cm³",
+    "mistake": "Picks b) 20 cm³: does not picture the size."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Think about how cubes fit inside a round shape.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Cubes cannot fill a sphere exactly. We can only estimate: about 30 cm³.",
+    "mistake": "Says True: thinks cubes fill curved shapes exactly."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "About what is the volume?",
+   "look_for": {
+    "right": "1: about 24 · 2: greater: cubes do not fill the curved space.",
+    "mistake": "Adds 6 + 4 = 10 instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Think how many cubes fit in a pencil case.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "b) 500 cm³",
+    "mistake": "Picks a) 5 cm³: does not picture the size."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find both volumes first.",
+   "ask": "Which solid has the greater volume?",
+   "look_for": {
+    "right": "A (18 cm³ is more than 16 cm³)",
+    "mistake": "Circles B: it looks longer, so does not count the cubes in each layer."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think about the gaps near the curved edge.",
+   "ask": "Why is the volume not exactly 40 cm³?",
+   "look_for": {
+    "right": "gaps; about (a little more than)",
+    "mistake": "Says the volume is exactly 40 cm³."
+   }
+  }
+ ]
+}

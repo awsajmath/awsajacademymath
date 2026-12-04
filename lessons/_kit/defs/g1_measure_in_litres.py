@@ -67,7 +67,7 @@ L = dict(
         dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
         dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
              a="small · False"),
-        dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3, 6]),
+        dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3]),
              work=fr("The capacity is {B} L."), a="6 L"),
     ],
     youdo=[
@@ -89,7 +89,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure liquid in liters. We find what each line is worth, then read the level."
 finish_warm(L, WARM4, "Give cubes for box 1, a dial scale picture for box 2, a number line in 5s for box 3 and a ten frame for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in litres"
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in liters"
 L["guide_url"] = "https://drive.google.com/file/d/1tsrI5Ozt4g53ZzWoq-YbdazlGO-Aio0G/view"
 L["guide"] = guide(
     one="Liters measure big amounts of liquid; read the liter scale by finding what each line is worth first: “Each line is worth ___ L. The volume of ___ in the ___ is ___ liters.”",

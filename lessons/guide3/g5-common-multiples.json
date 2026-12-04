@@ -1,0 +1,185 @@
+{
+ "slug": "g5-common-multiples",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find common multiples of two numbers.",
+   "ask": "What is a common multiple?",
+   "look_for": {
+    "right": "A number in both times tables.",
+    "mistake": "Listing factors instead of multiples."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which fraction is equal to 1 half?",
+   "look_for": {
+    "right": "1: 63 · 2: a) 0.6 · 3: 7,125 · 4: b) 3 sixths",
+    "mistake": "Chooses 3 fifths for 4: 3 is close to half of 5, but not equal."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which is larger, 0.6 or 0.45?",
+   "look_for": {
+    "right": "1: 63 · 2: a) 0.6 · 3: 7,125 · 4: b) 3 sixths",
+    "mistake": "Choosing 0.45 because 45 is bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is 24 a multiple of 6?",
+   "look_for": {
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
+    "mistake": "Says no for 6: thinks 24 must be 6 × 6 to be a multiple of 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is 12 a factor or a multiple of 3?",
+   "look_for": {
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
+    "mistake": "Says factor for 7: mixes up the words because 3 goes into 12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "List the multiples of each number and find the ones in both lists.",
+   "ask": "What is the first common multiple of 4 and 6?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Saying 24 from 4 × 6."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Look for numbers that are shaded and ringed.",
+   "ask": "Which numbers are both?",
+   "look_for": {
+    "right": "30 and 60",
+    "mistake": "Says 36: it is ringed, but 36 is not shaded (not in the 5s)."
+   }
+  },
+  {
+   "n": 8,
+   "say": "List the 4s and the 6s.",
+   "ask": "What is the first common multiple?",
+   "look_for": {
+    "right": "12 and 24. First: 12.",
+    "mistake": "Says 24: multiplies 4 × 6 instead of finding the first match, 12."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The tower heights must be in the 5s and the 8s.",
+   "ask": "How tall could the towers be?",
+   "look_for": {
+    "right": "40 cm (or 80 cm, 120 cm: any common multiple of 5 and 8).",
+    "mistake": "Saying 13 cm (5 + 8)."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Sort each number into the Venn.",
+   "ask": "Which numbers are multiples of 4 and 7?",
+   "look_for": {
+    "right": "4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",
+    "mistake": "Puts 70 in the middle: 70 is in the 7s but not in the 4s."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Continue both lists.",
+   "ask": "What is the first common multiple of 5 and 7?",
+   "look_for": {
+    "right": "35 (the next is 70)",
+    "mistake": "Saying 12 (5 + 7)."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Jack adds on 24 each time to find common multiples.",
+   "ask": "Who is right?",
+   "look_for": {
+    "right": "Rosie. 12 and 36 are common multiples too.",
+    "mistake": "Circles Jack: thinks 4 × 6 is the first common multiple, so misses 12 and 36."
+   }
+  },
+  {
+   "n": 13,
+   "say": "List the 6s and the 8s.",
+   "ask": "What is the first common multiple?",
+   "look_for": {
+    "right": "24 (not 48)",
+    "mistake": "Saying 48 (6 × 8)."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What are the common multiples of 2 and 3?",
+   "look_for": {
+    "right": "1: 6 and 12 · 2: Yes. 4 × 9 = 36 and 9 × 4 = 36. · 3: 12, 24, 36, 48, 60 · 4: 72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96).",
+    "mistake": "Ringing 5 (2 + 3)."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What are the first five common multiples of 3 and 12?",
+   "look_for": {
+    "right": "1: 6 and 12 · 2: Yes. 4 × 9 = 36 and 9 × 4 = 36. · 3: 12, 24, 36, 48, 60 · 4: 72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96).",
+    "mistake": "Writes 3, 6, 9, 12, 15 for 3: lists the 3s, not numbers in both lists."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "When will Nia and Kim next play on the same day?",
+   "look_for": {
+    "right": "1: 8, 16, 24 · 2: 12 days",
+    "mistake": "Saying 24 days (4 × 6)."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Continue the lists.",
+   "ask": "What is the first common multiple of 3 and 4?",
+   "look_for": {
+    "right": "b) 12",
+    "mistake": "Choosing 7 (3 + 4)."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Sort each number into the Venn.",
+   "ask": "Which numbers are multiples of 5 and 4?",
+   "look_for": {
+    "right": "5 only: 25, 30, 75. Both: 20, 40, 60. 4 only: 16, 24.",
+    "mistake": "Puts 30 in the middle: 30 is in the 5s but not in the 4s."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look for numbers in both lists.",
+   "ask": "Which are common multiples of 6 and 9?",
+   "look_for": {
+    "right": "18, 36, 54",
+    "mistake": "Circles 27: sees 27 in the 9 list, but 27 is not in the 6 list."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the first common multiple of 10 and 8.",
+   "ask": "How many packs of each?",
+   "look_for": {
+    "right": "40: 4 packs of hot dogs and 5 packs of buns.",
+    "mistake": "Says 8 and 10 packs: uses 80 (10 × 8), not the first match, 40."
+   }
+  }
+ ]
+}

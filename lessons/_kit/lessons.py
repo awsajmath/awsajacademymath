@@ -164,7 +164,7 @@ G1 = dict(
         dict(stars=1, prompt="How many bricks?", img="g1_q5_bricks.png", work=tens_sentence(True), a="7 tens 2 ones = 72"),
         dict(stars=1, prompt="How many?", svg=svg.base10(3, 4), work=tens_sentence(True), a="3 tens 4 ones = 34"),
         dict(stars=2, prompt="How many balloons?", img="g1_q6_balloons.png", work=tens_sentence(True), a="8 tens 3 ones = 83"),
-        dict(stars=2, prompt="How many sweets?", img="g1_q7_sweets.png", work=tens_sentence(True), a="9 tens 4 ones = 94"),
+        dict(stars=2, prompt="How many candies?", img="g1_q7_sweets.png", work=tens_sentence(True), a="9 tens 4 ones = 94"),
         dict(stars=2, wide=True, prompt="Draw tens and ones to show 42.", work='<div class="drawbox"></div>', a="4 rods and 2 cubes"),
         dict(stars=3, wide=True, prompt="Tiny says they have 70 balloons. Is Tiny right?", img="g1_q8_tiny.png", h=34,
              work=yes_no() + f'<p class="frame">There are {BOX} tens and {BOX} ones. Tiny has {BOX} balloons.</p>',
@@ -312,7 +312,7 @@ FRESH = {
 
 # ---------- Guide D notes for the lesson player (📘 Guide D panel), one entry per slide section ----------
 # Written from each step's Guide D teaching guide (Curriculum Hub). Plain HTML: <h4>, <ul>, <p>, <div class="dnm">.
-G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognize tens and ones"
 G1["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labeled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> a box, pack or rod labeled “10” is worth 10. Do not count it as one.</div>
@@ -345,7 +345,7 @@ G4["guide"] = {
 <h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Rosie and Jack (★★★) is reasoning only: do not teach the term.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: rounding, subtract, divide, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 5, 10… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the TA pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the instructional assistant pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>skip count</b> = count on by the same number</li></ul>
 <h4>Teacher words</h4><ul><li>“A multiple is any number in the times table.”</li><li>“What is the first multiple? The next? The next?”</li><li>“Can we ever list the last multiple? Why not?”</li></ul>
 <h4>Routine</h4><p>Read it, model it (skip count), say the structure, solve it, justify it.</p>""",
@@ -512,10 +512,11 @@ def _np_pics(e):
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = {}
+    pics = dict(e.get('pics') or {})                  # a def may give its own picture for a name (picture fixes, 4 Dec): it wins
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
+            if w in pics: continue
             svg = _npp.pic(w)
             if svg: pics[w] = svg
         names = [w for w in names if w not in pics]
@@ -530,14 +531,58 @@ def _np_pics(e):
             if w in pics: continue
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
+    for w in names:                                   # picture fixes (4 Dec): a cube card is a 3D cube, never a flat square
+        if w in pics or str(w).strip().lower() not in ('cube', 'cuboid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='red', hidden=False)
+        except Exception:
+            pass
+    # picture fixes (4 Dec): "3 dots" / "2 fish" draw that many (dots in dice patterns), and "brown leaf" / "red leaf"
+    # draw the leaf in that color; before, every such card showed ONE picture in its own color.
+    import re as _re
+    _COL = {'red': '#e5484d', 'brown': '#9a6a3a', 'green': '#3f9b3a', 'yellow': '#f2c300', 'blue': '#2f6fd1',
+            'orange': '#f08a24', 'purple': '#7b4bb7', 'pink': '#e85d9a', 'white': '#ffffff', 'black': '#222222', 'gray': '#9aa0a6'}
+    _DICE = {1: [(50, 50)], 2: [(27, 27), (73, 73)], 3: [(24, 24), (50, 50), (76, 76)], 4: [(28, 28), (72, 28), (28, 72), (72, 72)],
+             5: [(24, 24), (76, 24), (50, 50), (24, 76), (76, 76)], 6: [(28, 20), (72, 20), (28, 50), (72, 50), (28, 80), (72, 80)]}
+
+    def _grid(n):
+        rows = {2: [1, 1], 3: [2, 1], 4: [2, 2], 5: [3, 2], 6: [3, 3], 7: [4, 3], 8: [4, 4], 9: [5, 4], 10: [5, 5]}[n]
+        out, cols, dy = [], max(rows), 100 / len(rows)
+        for r, m in enumerate(rows):
+            x0 = (100 - m * 100 / cols) / 2
+            out += [(x0 + (c + 0.5) * 100 / cols, dy * (r + 0.5)) for c in range(m)]
+        return out, 0.88 * 100 / max(cols, len(rows))
     for w in names:
         if w in pics or not str(w).strip(): continue
-        for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
+        words = str(w).split()
+        n, col = 1, None
+        if len(words) > 1 and _re.fullmatch(r'\d+', words[0]) and 2 <= int(words[0]) <= 10:
+            n, words = int(words[0]), words[1:]
+        if len(words) > 1 and words[0].lower() in _COL:
+            col, words = _COL[words[0].lower()], words[1:]
+        w2 = ' '.join(words)
+        sz = 0.5 if set(w2.lower().split()) & {'small', 'little', 'tiny'} else 1.0   # "small bear" drawn smaller than "big bear"
+        for k in (w2.split()[-1], w2.split()[-1].rstrip('s'), w2.replace(' ', '')):
             try:
-                svg = pkpic(k, 50, 50, 84)
+                y1, s1 = 50 + (84 - 84 * sz) / 2, 84 * sz
+                svg = pkpic(k, 50, y1, s1, col) if col else pkpic(k, 50, y1, s1)
             except Exception:
                 continue
+            if svg and n > 1:
+                if k == 'dot' and n <= 6:
+                    pos, s = _DICE[n], 32
+                else:
+                    pos, s = _grid(n)
+                svg = ''.join((pkpic(k, x, y, s, col) if col else pkpic(k, x, y, s)) for x, y in pos)
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
+    for w in names:                                   # a 3D shape name with no picture yet: the solid (picture fixes, 4 Dec)
+        if w in pics or str(w).strip().lower() not in ('sphere', 'cylinder', 'cone', 'pyramid', 'square pyramid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='blue', hidden=False)
+        except Exception:
+            pass
     if pics: e['pics'] = pics
     return e
 
@@ -761,7 +806,7 @@ for p, g in zip(G4["prereq"], [
         ell="Read “×” as “times” and “groups of”. Frame: “5 times 6 is ___.”",
         tier2="Provide a times table square.",
         watch="Adding (11). Response: “Times means groups of. 6 groups of 5: count in 5s six times.”",
-        stuck="Gate: if a student cannot say one times table reliably, run the TA pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson."),
+        stuck="Gate: if a student cannot say one times table reliably, run the instructional assistant pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson."),
     _gd(intro="In this problem we check if 30 is in the 5 times table.",
         support=dict(concrete=["Count out 30 cubes.", "Make towers of 5 cubes.", "You make 6 towers. No cubes are left over.", "So 30 is in the 5 times table."],
             visual=["Look at the 5s shaded on a hundred square.", "Find 30. It is shaded.", "Write 5 × 6 = 30."],

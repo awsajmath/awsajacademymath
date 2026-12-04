@@ -1,0 +1,185 @@
+{
+ "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to change a mixed number into an improper fraction.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to change a mixed number into an improper fraction.",
+    "mistake": "Forgets to add the numerator: writes 5 3/8 = 40/8."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "24 students sit 4 at each table: how many tables?",
+   "look_for": {
+    "right": "1: 72 · 2: 19, 23 · 3: 6 tables · 4: 345,020",
+    "mistake": "Writes 96: multiplies 24 × 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "24 students sit 4 at each table: how many tables?",
+   "look_for": {
+    "right": "1: 72 · 2: 19, 23 · 3: 6 tables · 4: 345,020",
+    "mistake": "Writes 96: multiplies 24 × 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 wholes of 6 parts: 5 × 6?",
+   "look_for": {
+    "right": "5: 6 · 6: 30 · 7: 7/2",
+    "mistake": "Writes 11: adds 5 + 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 5 wholes of 6 parts: 5 × 6?",
+   "look_for": {
+    "right": "5: 6 · 6: 30 · 7: 7/2",
+    "mistake": "Writes 11: adds 5 + 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we change 2 1/5 to an improper fraction?",
+   "look_for": {
+    "right": "2 wholes are 10 fifths, and 1 more fifth makes 11/5.",
+    "mistake": "Writes 3/5: adds 2 + 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each cake is 2 halves.",
+   "ask": "How many halves are there?",
+   "look_for": {
+    "right": "6 halves. 3 = 6/2",
+    "mistake": "Writes 3: counts the cakes, not the halves."
+   }
+  },
+  {
+   "n": 8,
+   "say": "2 wholes are 6 thirds, then add 1 third.",
+   "ask": "What is 2 1/3 as an improper fraction?",
+   "look_for": {
+    "right": "7/3",
+    "mistake": "Writes 3/3: adds 2 + 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply 4 by 6, then add 1.",
+   "ask": "What is 4 1/6 as an improper fraction?",
+   "look_for": {
+    "right": "4 × 6 = 24, 24 + 1 = 25, so 4 1/6 = 25/6",
+    "mistake": "Writes 24/6: forgets to add the 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each whole is 8 eighths.",
+   "ask": "What is 3 5/8 as an improper fraction?",
+   "look_for": {
+    "right": "8/8 + 8/8 + 8/8 + 5/8 = 29/8",
+    "mistake": "Writes 24/8: forgets to add the 5."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each whole is 4 fourths, and the denominator stays 4.",
+   "ask": "What is 3 1/4 as an improper fraction?",
+   "look_for": {
+    "right": "13/4",
+    "mistake": "Writes 4/4: adds 3 + 1."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply the wholes by the denominator, then add the numerator.",
+   "ask": "What is 2 4/5 as an improper fraction?",
+   "look_for": {
+    "right": "2 × 5 = 10, 10 + 4 = 14, so 2 4/5 = 14/5",
+    "mistake": "Multiplies the whole by the numerator: 2 × 4 = 8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10 wholes are 60 sixths.",
+   "ask": "What is 10 5/6 as an improper fraction?",
+   "look_for": {
+    "right": "10 × 6 = 60, 60 + 5 = 65, so 10 5/6 = 65/6",
+    "mistake": "Writes 60/6: forgets to add the 5."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 11/4 · 2: 19/8 · 3: Shade 3 full bars and 2 fifths. 3 2/5 = 17/5 · 4: 3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3 · 5: No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 11/4 · 2: 19/8 · 3: Shade 3 full bars and 2 fifths. 3 2/5 = 17/5 · 4: 3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3 · 5: No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 2 1/4 as an improper fraction?",
+   "look_for": {
+    "right": "9/4",
+    "mistake": "Writes 8/4: forgets to add the 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look for what changes each time.",
+   "ask": "What are the missing fractions?",
+   "look_for": {
+    "right": "17/7 and 18/7 (1 more seventh each time)",
+    "mistake": "Changes the denominator instead of the numerator."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the full pizzas in 5s, then add the slices left.",
+   "ask": "How many fifths are there?",
+   "look_for": {
+    "right": "23 fifths. 4 3/5 = 23/5",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The last one goes backwards: take away 3, then divide by 5.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "8/5, 23/5, and 17 (17 × 5 = 85, 85 + 3 = 88)",
+    "mistake": "Forgets to take away the 3 first."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Multiply 5 by 6, then add 1.",
+   "ask": "What is 5 1/6 as an improper fraction?",
+   "look_for": {
+    "right": "5 × 6 = 30, 30 + 1 = 31, so 31/6. The denominator stays 6.",
+    "mistake": "Writes 30/6: forgets to add the 1."
+   }
+  }
+ ]
+}

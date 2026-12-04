@@ -32,7 +32,7 @@ L = dict(
     warm_domains=["Number", "Capacity", "Position", "Pattern"],
     warm=[],
     prereq=[
-        dict(q=f'The same? Circle yes or no.{V(side(stack(plate(3, s=50, pw=200), plate(3, s=50, pw=200), gap=16), stack(thumbs(True, 110), thumbs(False, 110), gap=30), gap=50))}',
+        dict(q=f'The same? Circle yes or no.{V(stack(side(plate(3, s=38, pw=200, sp=32), plate(3, s=38, pw=200, sp=32), gap=40), side(thumbs(True, 110), thumbs(False, 110), gap=60), gap=24))}',
              a="yes", slide="Compare 3 and 3 counters. Circle yes or no."),
         dict(q=f'Circle the group of 6.{V(side(F(counters(6, s=50, gap=12, per=3)), F(counters(5, s=50, gap=12, per=3)), gap=40))}',
              a="the group on the left (6 counters)", slide="Circle the group of 6."),
@@ -73,16 +73,16 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw the 4 counters on the 2 plates.", svg=_w(side(counters(4, s=70, gap=24, per=1), stack(plate(0, pw=230), plate(0, pw=230), gap=30), gap=50)),
              a="2 counters on each plate (4 is even)"),
-        dict(stars=1, prompt="Count each plate. Circle even or odd.", svg=_w(stack(plate(3, s=50, pw=210), plate(3, s=50, pw=210), eo_card("even"), eo_card("odd"), gap=22)),
+        dict(stars=1, prompt="Count all the counters. Circle even or odd.", svg=_w(stack(side(plate(3, s=38, pw=210, sp=32), plate(3, s=38, pw=210, sp=32), gap=40), eo_choice(write=False), gap=26)),
              a="even (3 and 3, none left over)"),
-        dict(stars=2, prompt="Count each plate. Circle even or odd.", svg=_w(stack(side(stack(plate(2, s=50, pw=210), plate(2, s=50, pw=210), gap=22), leftover(56), gap=30), eo_choice(write=False), gap=22)),
+        dict(stars=2, prompt="Count all the counters. Circle even or odd.", svg=_w(stack(side(stack(plate(2, s=44, pw=210, sp=36), plate(2, s=44, pw=210, sp=36), gap=22), leftover(50), gap=30), eo_choice(write=False), gap=22)),
              a="odd (2 and 2, 1 left over)"),
         dict(stars=3, prompt="Show 9 counters in 2 groups. Circle even or odd.",
              svg=_w(stack(counters(9, s=56, gap=16, per=3), plate(0, pw=230), plate(0, pw=230), eo_choice(write=False), gap=22)),
              a="4 and 4, 1 left over: odd"),
     ],
     exit=[
-        dict(wide=True, prompt="Show 8 counters in 2 groups. Explain: odd or even.", svg=side(counters(8, s=64, gap=16, per=4), stack(plate(0, pw=220), plate(0, pw=220), gap=20), gap=60), work="",
+        dict(wide=True, prompt="Show 8 counters in 2 groups. Circle odd or even.", svg=stack(side(counters(8, s=64, gap=16, per=4), stack(plate(0, pw=220), plate(0, pw=220), gap=20), gap=60), eo_choice(write=False), gap=24), work="",
              a="4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)"),
     ],
 )
@@ -379,6 +379,6 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the even card or the odd card.', choices=['even', 'odd'], answer='odd', correct_when='Shows odd: 4 and 4, 1 left over: odd', tool={'k': 'sharemat', 'n': 9, 'groups': 2, 'kind': 'counter'}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'counter'}),
+        dict(mode='hold_up', card='word', prompt='Show the even card or the odd card.', choices=['even', 'odd'], answer='even', correct_when='Shows even: 4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'counter'}),
     ],
 })

@@ -1,0 +1,23 @@
+{"slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+ "slides": [
+  {"n": 1, "say": "Today we add and subtract ones, tens, hundreds and thousands in our heads.", "ask": "Which digit changes when we add 2 hundreds?", "look_for": {"right": "The hundreds digit goes up by 2.", "mistake": "Changes the thousands digit: reads 200 as 2,000."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 3?", "look_for": {"right": "1: 21 · 2: 4 · 3: 3/5 · 4: 500", "mistake": "Writes 10 for 7 × 3: adds instead of multiplies."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 3/5 greater than 3/8?", "look_for": {"right": "1: 21 · 2: 4 · 3: 3/5 · 4: 500", "mistake": "Circles 3/8: thinks 8 is bigger, so eighths are bigger."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 627 + 30?", "look_for": {"right": "5: 657 · 6: 1,340 · 7: 30", "mistake": "Writes 927 for 627 + 30: adds to the hundreds."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Why do we write 0 in 1,340?", "look_for": {"right": "5: 657 · 6: 1,340 · 7: 30", "mistake": "Writes 134 for the chart: leaves out the 0 ones."}},
+  {"n": 6, "say": "Find the place you add or subtract, and change only that digit.", "ask": "What do we do if a digit passes 9?", "look_for": {"right": "We exchange 10 for 1 of the next place.", "mistake": "Changes the wrong digit: adds tens to the ones."}},
+  {"n": 7, "say": "I add 2 thousands to 6,347.", "ask": "Which digit goes up by 2?", "look_for": {"right": "8,347", "mistake": "Writes 6,349: adds 2 to the ones."}},
+  {"n": 8, "say": "I split the jump of 500 into 300 and 200.", "ask": "What is 4,745 + 300?", "look_for": {"right": "5,245", "mistake": "Writes 4,245: loses the exchanged thousand."}},
+  {"n": 9, "say": "I take 3 tens from 8,039.", "ask": "How many tens are left?", "look_for": {"right": "8,009", "mistake": "Writes 809: leaves out the 0 that holds the tens."}},
+  {"n": 10, "say": "Let's add 2 hundreds to 5,378.", "ask": "What is 3 hundreds + 2 hundreds?", "look_for": {"right": "5,578", "mistake": "Writes 7,378: reads 200 as 2 thousands."}},
+  {"n": 11, "say": "Let's add tens to 6,058.", "ask": "What is 5 tens + 5 tens?", "look_for": {"right": "6,088 · 6,108", "mistake": "Writes 6,0108 for 6,058 + 50: does not exchange 10 tens."}},
+  {"n": 12, "say": "Split the jump of 70 into 40 and 30.", "ask": "Do we jump left or right?", "look_for": {"right": "4,675", "mistake": "Writes 4,815: adds 70 instead of subtracting."}},
+  {"n": 13, "say": "Noor says only the tens digit changes when we take 10s.", "ask": "What is 2,562 − 70?", "look_for": {"right": "No. 2,562 − 70 = 2,492.", "mistake": "Says yes: forgets the hundreds change when we count back past 2,500."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 3,425 + 3?", "look_for": {"right": "1: 3,428 · 2: 3,928, 5,905 and 972 · 3: 5,212", "mistake": "Writes 6,425 for 3,425 + 3: adds to the thousands."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why does the thousands digit change for 972?", "look_for": {"right": "1: 3,428 · 2: 3,928, 5,905 and 972 · 3: 5,212", "mistake": "Writes 4,212 for 3,812 + 1,400: does not exchange 12 hundreds."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 8 hundreds + 4 hundreds?", "look_for": {"right": "1: 4,225 · 2: 3,775", "mistake": "Writes 3,875 for 3,825 − 50: adds instead of subtracts."}},
+  {"n": 17, "say": "Find the place for each number first.", "ask": "Which digit changes when we add 20?", "look_for": {"right": "5,398 · 7,378 · 5,318 · 5,078", "mistake": "Writes 578 for 5,378 − 300: drops the thousands digit."}},
+  {"n": 18, "say": "Ali has QR 1,342 and gets QR 500 more.", "ask": "How many hundreds is 500?", "look_for": {"right": "QR 1,842", "mistake": "Writes QR 6,342: adds 5 thousands, not 5 hundreds."}},
+  {"n": 19, "say": "Find the digit that changes in each one.", "ask": "How many tens do we take to go from 5 tens to 2 tens?", "look_for": {"right": "30 · 60", "mistake": "Writes 3, not 30: gives the digit, not its value."}},
+  {"n": 20, "say": "Add 50 to 4,958, then circle the places that change.", "ask": "What is 5 tens + 5 tens?", "look_for": {"right": "5,008: the thousands, hundreds and tens change.", "mistake": "Writes 4,9108 or 4,908: does not exchange the tens."}}
+ ]}

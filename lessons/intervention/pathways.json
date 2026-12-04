@@ -1,6 +1,6 @@
 {
  "draft": false,
- "about": "Intervention pathway: 7 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5. Every published small step sits on the rung of its own grade in its unit's strand (strands/units.json; steps with no CCSS code are placed by their unit). Core steps first (on the grade's Essential pacing), then optional steps (Standard or Priority pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from lessons/index.json. Built by lessons/intervention/build_pathways.py: do not hand-edit.",
+ "about": "Intervention pathway: 8 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5. Every published small step sits on the rung of its own grade in its unit's strand (strands/units.json; steps with no CCSS code are placed by their unit). Core steps first (on the grade's Essential pacing), then optional steps (Standard or Priority pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from lessons/index.json. Built by lessons/intervention/build_pathways.py: do not hand-edit.",
  "schema": "{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, critical (power standard), connection (a direct prerequisite of a critical step: needed_for), builds_on, title, ccss, unit, unit_name, pacings, requires, chain, built, lessons: [lesson id]}]}]}]}",
  "grades": {
   "PK": "PK4",
@@ -1560,7 +1560,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Count_objects_from_a_larger_group"
        ],
@@ -1604,7 +1604,7 @@
          "step": "pk-introduce-zero"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Represent_objects"
        ],
@@ -1647,7 +1647,7 @@
          "step": "pk-represent-9-and-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Recognise_numbers_as_words"
        ],
@@ -1677,7 +1677,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Count_on_from_any_number"
        ],
@@ -1715,7 +1715,7 @@
          "step": "pk-1-more"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_1_more"
        ],
@@ -1803,7 +1803,7 @@
          "step": "pk-1-less"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_1_less"
        ],
@@ -1876,7 +1876,7 @@
          "step": "pk-compare-numbers-to-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Fewer_more_same"
        ],
@@ -2001,7 +2001,7 @@
          "step": "pk-compare-numbers-to-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Order_objects_and_numbers"
        ],
@@ -2045,7 +2045,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_The_number_line"
        ],
@@ -2074,7 +2074,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Count_within_20"
        ],
@@ -2112,7 +2112,7 @@
          "step": "pk-1-less"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_1_more_and_1_less"
        ],
@@ -2156,7 +2156,7 @@
          "step": "pk-represent-9-and-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_The_number_line_to_20"
        ],
@@ -2185,7 +2185,7 @@
          "step": "pk-represent-9-and-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Use_a_number_line_to_20"
        ],
@@ -2214,7 +2214,7 @@
          "step": "pk-represent-9-and-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Estimate_on_a_number_line_to_20"
        ],
@@ -2985,11 +2985,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-make-tally-charts",
-         "title": "Make tally charts",
-         "strand": "statistics-data"
-        },
-        {
          "step": "g1-interpret-pictograms-1-1",
          "title": "Interpret pictograms (1-1)",
          "strand": "statistics-data"
@@ -2997,6 +2992,11 @@
         {
          "step": "g1-draw-pictograms-1-1",
          "title": "Draw pictograms (1-1)",
+         "strand": "statistics-data"
+        },
+        {
+         "step": "g1-make-tally-charts",
+         "title": "Make tally charts",
          "strand": "statistics-data"
         }
        ]
@@ -3033,7 +3033,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Numbers_to_20"
        ],
@@ -3067,7 +3067,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Count_objects_to_100_by_making_10s"
        ],
@@ -3143,7 +3143,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Use_a_place_value_chart"
        ],
@@ -3210,7 +3210,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Write_numbers_to_100_in_words"
        ],
@@ -3258,8 +3258,8 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-represent-numbers-to-100",
-         "title": "Represent numbers to 100",
+         "step": "g2-partition-numbers-to-1000",
+         "title": "Partition numbers to 1,000",
          "strand": "counting-place-value"
         },
         {
@@ -3268,13 +3268,13 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-partition-numbers-to-1000",
-         "title": "Partition numbers to 1,000",
+         "step": "g2-hundreds",
+         "title": "Hundreds",
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-hundreds",
-         "title": "Hundreds",
+         "step": "g2-represent-numbers-to-100",
+         "title": "Represent numbers to 100",
          "strand": "counting-place-value"
         }
        ]
@@ -3305,7 +3305,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Write_numbers_to_100_in_expanded_form"
        ],
@@ -3319,13 +3319,13 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-represent-numbers-to-1000",
-         "title": "Represent numbers to 1,000",
+         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+         "step": "g2-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value"
         }
        ]
@@ -3357,7 +3357,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_10s_on_the_number_line_to_100"
        ],
@@ -3686,9 +3686,9 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g2-pounds-and-pence-us-dollars-cents",
-         "title": "Riyals and dirhams",
-         "strand": "measurement"
+         "step": "g2-odd-and-even-numbers",
+         "title": "Odd and even numbers",
+         "strand": "multiplication-division-operations"
         },
         {
          "step": "g1-minutes-in-an-hour",
@@ -3696,9 +3696,9 @@
          "strand": "measurement"
         },
         {
-         "step": "g2-odd-and-even-numbers",
-         "title": "Odd and even numbers",
-         "strand": "multiplication-division-operations"
+         "step": "g2-pounds-and-pence-us-dollars-cents",
+         "title": "Riyals and dirhams",
+         "strand": "measurement"
         }
        ]
       },
@@ -3771,7 +3771,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Represent_numbers_to_100"
        ],
@@ -3817,7 +3817,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Partition_numbers_to_100"
        ],
@@ -4025,7 +4025,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Partition_numbers_to_1000"
        ],
@@ -4180,7 +4180,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Find_1_10_or_100_more_or_less"
        ],
@@ -4374,7 +4374,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Number_line_to_1000"
        ],
@@ -4496,13 +4496,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-numbers-to-100000",
-         "title": "Numbers to 100,000",
-         "strand": "counting-place-value"
-        },
-        {
-         "step": "g4-numbers-to-10000",
-         "title": "Numbers to 10,000",
+         "step": "g4-numbers-to-1000000",
+         "title": "Numbers to 1,000,000",
          "strand": "counting-place-value"
         },
         {
@@ -4511,8 +4506,13 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g4-numbers-to-1000000",
-         "title": "Numbers to 1,000,000",
+         "step": "g4-numbers-to-100000",
+         "title": "Numbers to 100,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-numbers-to-10000",
+         "title": "Numbers to 10,000",
          "strand": "counting-place-value"
         }
        ]
@@ -4615,13 +4615,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-round-to-the-nearest-10",
-         "title": "Round to the nearest 10",
+         "step": "g4-compare-and-order-numbers-to-100000",
+         "title": "Compare and order numbers to 100,000",
          "strand": "counting-place-value"
         },
         {
-         "step": "g4-compare-and-order-numbers-to-100000",
-         "title": "Compare and order numbers to 100,000",
+         "step": "g4-number-line-to-1000000",
+         "title": "Number line to 1,000,000",
          "strand": "counting-place-value"
         },
         {
@@ -4630,8 +4630,8 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g4-number-line-to-1000000",
-         "title": "Number line to 1,000,000",
+         "step": "g3-round-to-the-nearest-10",
+         "title": "Round to the nearest 10",
          "strand": "counting-place-value"
         }
        ]
@@ -4848,7 +4848,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Numbers_to_10000"
        ],
@@ -4902,7 +4902,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Numbers_to_100000"
        ],
@@ -4962,7 +4962,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Numbers_to_1000000"
        ],
@@ -5022,7 +5022,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Read_and_write_numbers_to_1000000"
        ],
@@ -5082,7 +5082,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Powers_of_10"
        ],
@@ -5142,7 +5142,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_10_100_1000_10000_100000_more_or_less"
        ],
@@ -5202,7 +5202,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Partition_numbers_to_1000000"
        ],
@@ -5262,7 +5262,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Number_line_to_1000000"
        ],
@@ -5321,7 +5321,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Compare_and_order_numbers_to_100000"
        ],
@@ -5381,7 +5381,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Compare_and_order_numbers_to_1000000"
        ],
@@ -5441,7 +5441,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Round_to_nearest_10_100_or_1000"
        ],
@@ -5500,7 +5500,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Round_within_100000"
        ],
@@ -5560,7 +5560,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Round_within_1000000"
        ],
@@ -5749,7 +5749,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Numbers_to_1000000"
        ],
@@ -5807,7 +5807,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Numbers_to_10000000"
        ],
@@ -5871,7 +5871,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Read_and_write_numbers_to_10000000"
        ],
@@ -5935,7 +5935,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Powers_of_10"
        ],
@@ -5999,7 +5999,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Number_line_to_10000000"
        ],
@@ -6063,7 +6063,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Compare_and_order_any_integers"
        ],
@@ -6113,7 +6113,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Round_any_integer"
        ],
@@ -6472,18 +6472,13 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g1-bonds-to-10",
+         "title": "Bonds to 10",
+         "strand": "addition-subtraction"
+        },
+        {
          "step": "g1-bonds-to-100-tens",
          "title": "Bonds to 100 (tens)",
-         "strand": "addition-subtraction"
-        },
-        {
-         "step": "g1-add-by-making-10",
-         "title": "Add by making 10",
-         "strand": "addition-subtraction"
-        },
-        {
-         "step": "g1-add-to-the-next-10",
-         "title": "Add to the next 10",
          "strand": "addition-subtraction"
         },
         {
@@ -6492,8 +6487,13 @@
          "strand": "addition-subtraction"
         },
         {
-         "step": "g1-bonds-to-10",
-         "title": "Bonds to 10",
+         "step": "g1-add-to-the-next-10",
+         "title": "Add to the next 10",
+         "strand": "addition-subtraction"
+        },
+        {
+         "step": "g1-add-by-making-10",
+         "title": "Add by making 10",
          "strand": "addition-subtraction"
         },
         {
@@ -6741,7 +6741,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Subtraction_take_away_How_many_left"
        ],
@@ -6845,7 +6845,7 @@
          "step": "pk-add-more"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Add_or_subtract_1_or_2"
        ],
@@ -6889,7 +6889,7 @@
          "step": "pk-add-more"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Add_by_counting_on_within_20"
        ],
@@ -6957,7 +6957,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Subtraction_counting_back"
        ],
@@ -6995,7 +6995,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Subtraction_finding_the_difference"
        ],
@@ -7120,7 +7120,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Fact_families_addition_and_subtraction_bonds_within_20"
        ],
@@ -7209,7 +7209,7 @@
          "step": "pk-add-more"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Add_and_subtract_1s"
        ],
@@ -7263,7 +7263,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Add_by_making_10"
        ],
@@ -7392,7 +7392,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Subtract_across_10"
        ],
@@ -7899,7 +7899,7 @@
          "step": "pk-add-more"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Add_and_subtract_1s"
        ],
@@ -8048,7 +8048,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Spot_the_pattern"
        ],
@@ -8100,7 +8100,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Add_1s_across_a_10"
        ],
@@ -8202,7 +8202,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Subtract_1s_across_a_10"
        ],
@@ -8407,7 +8407,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Subtract_two_numbers_no_exchange"
        ],
@@ -9229,7 +9229,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Subtract_two_4_digit_numbers_more_than_one_exchange"
        ],
@@ -9352,7 +9352,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Mental_strategies"
        ],
@@ -9406,7 +9406,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Add_whole_numbers_more_than_four_digits"
        ],
@@ -9466,7 +9466,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_whole_numbers_more_than_four_digits"
        ],
@@ -9526,7 +9526,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Round_to_check_answers"
        ],
@@ -9585,7 +9585,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Inverse_operations_add_sub"
        ],
@@ -9704,7 +9704,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Compare_calculations"
        ],
@@ -9789,9 +9789,9 @@
   },
   {
    "id": "multiplication-division-operations",
-   "name": "Multiplication, Division, Operations",
+   "name": "Multiplication and Division",
    "icon": "times",
-   "about": "Equal groups, arrays, times tables, factors, written methods, expressions and patterns.",
+   "about": "Equal groups, arrays, times tables, factors, multiples and written methods.",
    "rungs": [
     {
      "grade": "PK",
@@ -9978,63 +9978,6 @@
        "critical_from": "essential",
        "level": 6,
        "grade_of": "PK"
-      },
-      {
-       "step": "pk-deepen-understanding",
-       "kind": "core",
-       "title": "Deepen understanding",
-       "critical": true,
-       "ccss": "",
-       "unit": "PK.G.7",
-       "unit_name": "Consolidation: Patterns & Relationships",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_Deepen_understanding"
-       ],
-       "critical_from": "essential",
-       "level": 7,
-       "grade_of": "PK",
-       "builds_on": []
-      },
-      {
-       "step": "pk-patterns-and-relationships",
-       "kind": "core",
-       "title": "Patterns and relationships",
-       "critical": true,
-       "ccss": "",
-       "unit": "PK.G.7",
-       "unit_name": "Consolidation: Patterns & Relationships",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "pk-deepen-understanding"
-       ],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_Patterns_and_relationships"
-       ],
-       "critical_from": "essential",
-       "level": 8,
-       "grade_of": "PK",
-       "builds_on": [
-        {
-         "step": "pk-deepen-understanding",
-         "title": "Deepen understanding",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
-        }
-       ]
       }
      ]
     },
@@ -10100,7 +10043,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Make_doubles"
        ],
@@ -10153,11 +10096,11 @@
      "name": "Grade 2",
      "steps": [
       {
-       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "step": "g2-multiplication-equal-groups",
        "kind": "core",
-       "title": "Solve one-step word problems using bar models",
-       "critical": true,
-       "ccss": "2.OA.A.1",
+       "title": "Multiplication - equal groups",
+       "critical": false,
+       "ccss": "2.OA.C.4, 3.OA.A.1",
        "unit": "G2.OA.1",
        "unit_name": "Multiplication and Division A",
        "pacings": [
@@ -10166,43 +10109,48 @@
         "standard"
        ],
        "requires": [
-        "g1-solve-one-step-word-problems-within-20-using-bar-models"
+        "g1-doubling-and-halving"
        ],
        "chain": [
         {
          "grade": "G1",
-         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+         "step": "g1-doubling-and-halving"
         },
         {
          "grade": "K",
-         "step": "k-missing-number-problems"
+         "step": "k-make-doubles"
         },
         {
          "grade": "PK",
-         "step": "pk-how-many-did-i-take-away"
+         "step": "pk-play-with-and-build-doubles"
         }
        ],
        "built": true,
        "lessons": [
-        "G2_One_step_word_problems_bar_models"
+        "G2_Multiplication_equal_groups"
        ],
        "level": 1,
        "grade_of": "G2",
-       "builds_on": [
+       "connection": true,
+       "needed_for": [
         {
-         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-         "title": "Solve one-step word problems within 20 using bar models",
-         "strand": "addition-subtraction",
-         "grade": "G1"
+         "step": "g2-multiples-of-2",
+         "title": "Multiples of 2",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g3-correspondence-problems",
+         "title": "Correspondence problems",
+         "strand": "multiplication-division-operations"
         }
        ]
       },
       {
-       "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+       "step": "g2-use-arrays",
        "kind": "core",
-       "title": "Solve two-step word problems identifying both operations",
-       "critical": true,
-       "ccss": "2.OA.A.1",
+       "title": "Use arrays",
+       "critical": false,
+       "ccss": "2.OA.C.4",
        "unit": "G2.OA.1",
        "unit_name": "Multiplication and Division A",
        "pacings": [
@@ -10211,43 +10159,29 @@
         "standard"
        ],
        "requires": [
-        "g2-solve-one-step-word-problems-using-bar-models",
-        "g1-solve-one-step-word-problems-within-20-using-bar-models"
+        "g2-multiplication-equal-groups",
+        "g1-count-in-2s-5s-and-10s"
        ],
        "chain": [
         {
          "grade": "G1",
-         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+         "step": "g1-doubling-and-halving"
         },
         {
          "grade": "K",
-         "step": "k-missing-number-problems"
+         "step": "k-make-doubles"
         },
         {
          "grade": "PK",
-         "step": "pk-how-many-did-i-take-away"
+         "step": "pk-play-with-and-build-doubles"
         }
        ],
        "built": true,
        "lessons": [
-        "G2_Two_step_word_problems"
+        "G2_Use_arrays"
        ],
        "level": 2,
-       "grade_of": "G2",
-       "builds_on": [
-        {
-         "step": "g2-solve-one-step-word-problems-using-bar-models",
-         "title": "Solve one-step word problems using bar models",
-         "strand": "multiplication-division-operations",
-         "grade": "G2"
-        },
-        {
-         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-         "title": "Solve one-step word problems within 20 using bar models",
-         "strand": "addition-subtraction",
-         "grade": "G1"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-multiples-of-10",
@@ -10300,95 +10234,6 @@
        ]
       },
       {
-       "step": "g2-multiplication-equal-groups",
-       "kind": "core",
-       "title": "Multiplication - equal groups",
-       "critical": false,
-       "ccss": "2.OA.C.4, 3.OA.A.1",
-       "unit": "G2.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g2-solve-two-step-word-problems-identifying-both-operations",
-        "g1-doubling-and-halving"
-       ],
-       "chain": [
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G2_Multiplication_equal_groups"
-       ],
-       "level": 4,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g3-correspondence-problems",
-         "title": "Correspondence problems",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g2-multiples-of-2",
-         "title": "Multiples of 2",
-         "strand": "multiplication-division-operations"
-        }
-       ]
-      },
-      {
-       "step": "g2-use-arrays",
-       "kind": "core",
-       "title": "Use arrays",
-       "critical": false,
-       "ccss": "2.OA.C.4",
-       "unit": "G2.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g2-multiplication-equal-groups",
-        "g1-count-in-2s-5s-and-10s"
-       ],
-       "chain": [
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G2_Use_arrays"
-       ],
-       "level": 5,
-       "grade_of": "G2"
-      },
-      {
        "step": "g2-multiples-of-2",
        "kind": "core",
        "title": "Multiples of 2",
@@ -10423,7 +10268,7 @@
        "lessons": [
         "G2_Multiples_of_2"
        ],
-       "level": 6,
+       "level": 4,
        "grade_of": "G2",
        "builds_on": [
         {
@@ -10475,7 +10320,7 @@
        "lessons": [
         "G2_Multiples_of_5_and_10"
        ],
-       "level": 7,
+       "level": 5,
        "grade_of": "G2"
       },
       {
@@ -10513,7 +10358,7 @@
        "lessons": [
         "G2_Multiply_by_3"
        ],
-       "level": 8,
+       "level": 6,
        "grade_of": "G2"
       },
       {
@@ -10551,15 +10396,10 @@
        "lessons": [
         "G2_The_3_times_table"
        ],
-       "level": 9,
+       "level": 7,
        "grade_of": "G2",
        "connection": true,
        "needed_for": [
-        {
-         "step": "g3-6-times-table-and-division-facts",
-         "title": "6 times-table and division facts",
-         "strand": "multiplication-division-operations"
-        },
         {
          "step": "g3-9-times-table-and-division-facts",
          "title": "9 times-table and division facts",
@@ -10571,13 +10411,18 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-the-3-6-and-9-times-tables",
-         "title": "The 3, 6 and 9 times-tables",
+         "step": "g3-multiply-and-divide-by-6",
+         "title": "Multiply and divide by 6",
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-multiply-and-divide-by-6",
-         "title": "Multiply and divide by 6",
+         "step": "g3-6-times-table-and-division-facts",
+         "title": "6 times-table and division facts",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g3-the-3-6-and-9-times-tables",
+         "title": "The 3, 6 and 9 times-tables",
          "strand": "multiplication-division-operations"
         },
         {
@@ -10622,53 +10467,8 @@
        "lessons": [
         "G2_Multiply_by_4"
        ],
-       "level": 10,
+       "level": 8,
        "grade_of": "G2"
-      },
-      {
-       "step": "g2-odd-and-even-numbers",
-       "kind": "core",
-       "title": "Odd and even numbers",
-       "critical": true,
-       "ccss": "2.OA.C.3",
-       "unit": "G2.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g1-count-in-2s-5s-and-10s"
-       ],
-       "chain": [
-        {
-         "grade": "G1",
-         "step": "g1-count-in-2s-5s-and-10s"
-        },
-        {
-         "grade": "K",
-         "step": "k-count-from-50-to-100"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-verbal-counting-patterns"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G2_Odd_and_even_numbers"
-       ],
-       "level": 11,
-       "grade_of": "G2",
-       "builds_on": [
-        {
-         "step": "g1-count-in-2s-5s-and-10s",
-         "title": "Count in 2s, 5s and 10s",
-         "strand": "counting-place-value",
-         "grade": "G1"
-        }
-       ]
       },
       {
        "step": "g2-the-4-times-table",
@@ -10684,7 +10484,7 @@
         "standard"
        ],
        "requires": [
-        "g2-odd-and-even-numbers",
+        "g2-multiply-by-4",
         "g1-doubling-and-halving"
        ],
        "chain": [
@@ -10705,8 +10505,68 @@
        "lessons": [
         "G2_The_4_times_table"
        ],
-       "level": 12,
-       "grade_of": "G2"
+       "level": 9,
+       "grade_of": "G2",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g2-odd-and-even-numbers",
+         "title": "Odd and even numbers",
+         "strand": "multiplication-division-operations"
+        }
+       ]
+      },
+      {
+       "step": "g2-odd-and-even-numbers",
+       "kind": "core",
+       "title": "Odd and even numbers",
+       "critical": true,
+       "ccss": "2.OA.C.3",
+       "unit": "G2.OA.1",
+       "unit_name": "Multiplication and Division A",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g2-the-4-times-table",
+        "g1-count-in-2s-5s-and-10s"
+       ],
+       "chain": [
+        {
+         "grade": "G1",
+         "step": "g1-doubling-and-halving"
+        },
+        {
+         "grade": "K",
+         "step": "k-make-doubles"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G2_Odd_and_even_numbers"
+       ],
+       "level": 10,
+       "grade_of": "G2",
+       "builds_on": [
+        {
+         "step": "g2-the-4-times-table",
+         "title": "The 4 times-table",
+         "strand": "multiplication-division-operations",
+         "grade": "G2"
+        },
+        {
+         "step": "g1-count-in-2s-5s-and-10s",
+         "title": "Count in 2s, 5s and 10s",
+         "strand": "counting-place-value",
+         "grade": "G1"
+        }
+       ]
       },
       {
        "step": "g2-reasoning-about-multiplication",
@@ -10742,7 +10602,7 @@
        "lessons": [
         "G2_Reasoning_about_multiplication"
        ],
-       "level": 13,
+       "level": 11,
        "grade_of": "G2",
        "connection": true,
        "needed_for": [
@@ -10788,7 +10648,7 @@
        "lessons": [
         "G2_Doubling_and_halving"
        ],
-       "level": 14,
+       "level": 12,
        "grade_of": "G2"
       }
      ]
@@ -10831,7 +10691,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiples_of_3"
        ],
@@ -10881,7 +10741,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiply_and_divide_by_6"
        ],
@@ -10937,7 +10797,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_6_times_table_and_division_facts"
        ],
@@ -10993,7 +10853,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiply_and_divide_by_9"
        ],
@@ -11049,7 +10909,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_9_times_table_and_division_facts"
        ],
@@ -11104,7 +10964,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_The_3_6_and_9_times_tables"
        ],
@@ -11160,7 +11020,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiply_and_divide_by_7"
        ],
@@ -11216,7 +11076,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_7_times_table_and_division_facts"
        ],
@@ -11272,7 +11132,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_11_times_table_and_division_facts"
        ],
@@ -11329,7 +11189,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_12_times_table_and_division_facts"
        ],
@@ -11389,7 +11249,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiply_by_1_and_0"
        ],
@@ -11429,165 +11289,12 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Divide_a_number_by_1_and_itself"
        ],
        "level": 12,
        "grade_of": "G3"
-      },
-      {
-       "step": "g3-find-the-rule-in-an-input-output-table",
-       "kind": "core",
-       "title": "Find the rule in an input-output table",
-       "critical": false,
-       "ccss": "3.OA.D.9",
-       "unit": "G3.OA.2",
-       "unit_name": "Multiplication and Division B",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g3-divide-a-number-by-1-and-itself",
-        "g2-reasoning-about-multiplication"
-       ],
-       "chain": [
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G3_Find_the_rule_in_an_input_output_table"
-       ],
-       "level": 13,
-       "grade_of": "G3"
-      },
-      {
-       "step": "g3-patterns-on-the-multiplication-table",
-       "kind": "core",
-       "title": "Patterns on the multiplication table",
-       "critical": true,
-       "ccss": "3.OA.D.9, 3.OA.C.7",
-       "unit": "G3.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g3-12-times-table-and-division-facts",
-        "g2-odd-and-even-numbers"
-       ],
-       "chain": [
-        {
-         "grade": "G2",
-         "step": "g2-odd-and-even-numbers"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G3_Patterns_on_the_multiplication_table"
-       ],
-       "level": 14,
-       "grade_of": "G3",
-       "builds_on": [
-        {
-         "step": "g3-12-times-table-and-division-facts",
-         "title": "12 times-table and division facts",
-         "strand": "multiplication-division-operations",
-         "grade": "G3"
-        },
-        {
-         "step": "g2-odd-and-even-numbers",
-         "title": "Odd and even numbers",
-         "strand": "multiplication-division-operations",
-         "grade": "G2"
-        }
-       ]
-      },
-      {
-       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
-       "kind": "core",
-       "title": "Properties of multiplication: commutative, identity and distributive",
-       "critical": false,
-       "ccss": "3.OA.B.5",
-       "unit": "G3.OA.2",
-       "unit_name": "Multiplication and Division B",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g3-find-the-rule-in-an-input-output-table",
-        "g2-reasoning-about-multiplication"
-       ],
-       "chain": [
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G3_Properties_of_multiplication"
-       ],
-       "level": 15,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-         "title": "Multiply up to a 4-digit number by a 1-digit number",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
-         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-         "strand": "multiplication-division-operations"
-        }
-       ]
       },
       {
        "step": "g3-multiply-three-numbers",
@@ -11601,7 +11308,7 @@
         "standard"
        ],
        "requires": [
-        "g3-patterns-on-the-multiplication-table",
+        "g3-12-times-table-and-division-facts",
         "g2-reasoning-about-multiplication"
        ],
        "chain": [
@@ -11626,68 +11333,8 @@
        "lessons": [
         "G3_Multiply_three_numbers"
        ],
-       "level": 16,
+       "level": 13,
        "grade_of": "G3"
-      },
-      {
-       "step": "g3-two-step-word-problems-with-the-four-operations",
-       "kind": "core",
-       "title": "Two-step word problems with the four operations",
-       "critical": false,
-       "ccss": "3.OA.D.8",
-       "unit": "G3.OA.2",
-       "unit_name": "Multiplication and Division B",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g3-properties-of-multiplication-commutative-identity-and-distributive",
-        "g2-solve-two-step-word-problems-identifying-both-operations"
-       ],
-       "chain": [
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G3_Two_step_word_problems_with_the_four_operations"
-       ],
-       "level": 17,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-         "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g4-solve-problems-with-multiplication",
-         "title": "Solve problems with multiplication",
-         "strand": "multiplication-division-operations"
-        }
-       ]
       },
       {
        "step": "g3-factor-pairs",
@@ -11703,7 +11350,7 @@
         "standard"
        ],
        "requires": [
-        "g3-two-step-word-problems-with-the-four-operations",
+        "g3-divide-a-number-by-1-and-itself",
         "g2-use-arrays"
        ],
        "chain": [
@@ -11724,11 +11371,11 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Factor_pairs"
        ],
-       "level": 18,
+       "level": 14,
        "grade_of": "G3"
       },
       {
@@ -11765,11 +11412,11 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Use_factor_pairs"
        ],
-       "level": 19,
+       "level": 15,
        "grade_of": "G3"
       },
       {
@@ -11805,11 +11452,11 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Correspondence_problems"
        ],
-       "level": 20,
+       "level": 16,
        "grade_of": "G3",
        "builds_on": [
         {
@@ -11857,7 +11504,7 @@
        "lessons": [
         "G3_Efficient_multiplication"
        ],
-       "level": 21,
+       "level": 17,
        "grade_of": "G3"
       },
       {
@@ -11895,27 +11542,17 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Multiply_by_10"
        ],
-       "level": 22,
+       "level": 18,
        "grade_of": "G3",
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-         "strand": "counting-place-value"
-        },
-        {
          "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
          "title": "Multiply a 2-digit number by a 2-digit number",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g4-divide-by-10-100-and-1000",
-         "title": "Divide by 10, 100 and 1,000",
          "strand": "multiplication-division-operations"
         },
         {
@@ -11932,6 +11569,16 @@
          "step": "g4-multiply-by-10-100-and-1000",
          "title": "Multiply by 10, 100 and 1,000",
          "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-divide-by-10-100-and-1000",
+         "title": "Divide by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+         "strand": "counting-place-value"
         }
        ]
       },
@@ -11969,11 +11616,11 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Related_facts_multiplication_and_division"
        ],
-       "level": 23,
+       "level": 19,
        "grade_of": "G3"
       },
       {
@@ -12011,11 +11658,11 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Divide_2digit_by_1digit_1"
        ],
-       "level": 24,
+       "level": 20,
        "grade_of": "G3"
       }
      ]
@@ -12062,7 +11709,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_by_10_100_and_1000"
        ],
@@ -12116,7 +11763,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Divide_by_10_100_and_1000"
        ],
@@ -12156,7 +11803,7 @@
        "chain": [
         {
          "grade": "G3",
-         "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
+         "step": "g3-divide-a-number-by-1-and-itself"
         },
         {
          "grade": "G2",
@@ -12175,7 +11822,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_up_to_4digit_by_1digit"
        ],
@@ -12185,7 +11832,7 @@
         {
          "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
          "title": "Properties of multiplication: commutative, identity and distributive",
-         "strand": "multiplication-division-operations",
+         "strand": "operations-algebra",
          "grade": "G3"
         }
        ]
@@ -12210,7 +11857,7 @@
        "chain": [
         {
          "grade": "G3",
-         "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
+         "step": "g3-divide-a-number-by-1-and-itself"
         },
         {
          "grade": "G2",
@@ -12229,7 +11876,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_2digit_by_2digit_area_model"
        ],
@@ -12245,7 +11892,7 @@
         {
          "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
          "title": "Properties of multiplication: commutative, identity and distributive",
-         "strand": "multiplication-division-operations",
+         "strand": "operations-algebra",
          "grade": "G3"
         }
        ]
@@ -12468,7 +12115,7 @@
         {
          "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
          "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations"
+         "strand": "operations-algebra"
         },
         {
          "step": "g5-long-division-with-remainders",
@@ -12745,213 +12392,15 @@
         "G4_Prime_numbers"
        ],
        "level": 14,
-       "grade_of": "G4"
-      },
-      {
-       "step": "g4-extend-growing-shape-patterns",
-       "kind": "core",
-       "title": "Extend growing shape patterns",
-       "critical": false,
-       "ccss": "4.OA.C.5",
-       "unit": "G4.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-prime-numbers",
-        "g3-find-the-rule-in-an-input-output-table"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Extend_growing_shape_patterns"
-       ],
-       "level": 15,
-       "grade_of": "G4"
-      },
-      {
-       "step": "g4-find-emergent-features-e-g-units-digit-cycle",
-       "kind": "core",
-       "title": "Find emergent features (e.g., units digit cycle)",
-       "critical": false,
-       "ccss": "4.OA.C.5",
-       "unit": "G4.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-extend-growing-shape-patterns",
-        "g3-patterns-on-the-multiplication-table"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-patterns-on-the-multiplication-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-odd-and-even-numbers"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Find_emergent_features"
-       ],
-       "level": 16,
-       "grade_of": "G4"
-      },
-      {
-       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-       "kind": "core",
-       "title": "Follow a given rule to extend a number pattern",
-       "critical": false,
-       "ccss": "4.OA.C.5",
-       "unit": "G4.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-find-emergent-features-e-g-units-digit-cycle",
-        "g3-find-the-rule-in-an-input-output-table"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Follow_a_given_rule_to_extend_a_number_pattern"
-       ],
-       "level": 17,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
         {
-         "step": "g5-form-ordered-pairs-from-corresponding-terms",
-         "title": "Form ordered pairs from corresponding terms",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g5-1-step-function-machines",
-         "title": "1-step function machines",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g5-generate-two-sequences-using-two-different-rules",
-         "title": "Generate two sequences using two different rules",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g5-2-step-function-machines",
-         "title": "2-step function machines",
+         "step": "g4-multiplicative-comparison-times-as-many",
+         "title": "Multiplicative comparison: times as many",
          "strand": "multiplication-division-operations"
         }
        ]
-      },
-      {
-       "step": "g4-multiples-of-10-100-and-1000",
-       "kind": "optional",
-       "title": "Multiples of 10, 100 and 1,000",
-       "critical": false,
-       "ccss": "4.OA.B.4",
-       "unit": "G4.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-follow-a-given-rule-to-extend-a-number-pattern",
-        "g3-multiply-by-10"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-multiply-by-10"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-multiples-of-10"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Multiples_of_10_100_and_1000"
-       ],
-       "level": 18,
-       "grade_of": "G4"
       },
       {
        "step": "g4-multiplicative-comparison-times-as-many",
@@ -12967,6 +12416,7 @@
         "standard"
        ],
        "requires": [
+        "g4-prime-numbers",
         "g3-correspondence-problems"
        ],
        "chain": [
@@ -12995,9 +12445,15 @@
        "lessons": [
         "G4_Multiplicative_comparison_times_as_many"
        ],
-       "level": 19,
+       "level": 15,
        "grade_of": "G4",
        "builds_on": [
+        {
+         "step": "g4-prime-numbers",
+         "title": "Prime numbers",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        },
         {
          "step": "g3-correspondence-problems",
          "title": "Correspondence problems",
@@ -13049,7 +12505,52 @@
        "lessons": [
         "G4_Multiplicative_comparison_word_problems"
        ],
-       "level": 20,
+       "level": 16,
+       "grade_of": "G4"
+      },
+      {
+       "step": "g4-multiples-of-10-100-and-1000",
+       "kind": "optional",
+       "title": "Multiples of 10, 100 and 1,000",
+       "critical": false,
+       "ccss": "4.OA.B.4",
+       "unit": "G4.OA.1",
+       "unit_name": "Multiplication and Division A",
+       "pacings": [
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+        "g3-multiply-by-10"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-multiply-by-10"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-multiples-of-10"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-doubling-and-halving"
+        },
+        {
+         "grade": "K",
+         "step": "k-make-doubles"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Multiples_of_10_100_and_1000"
+       ],
+       "level": 17,
        "grade_of": "G4"
       },
       {
@@ -13072,11 +12573,11 @@
        "chain": [
         {
          "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
+         "step": "g3-divide-a-number-by-1-and-itself"
         },
         {
          "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+         "step": "g2-reasoning-about-multiplication"
         },
         {
          "grade": "G1",
@@ -13095,78 +12596,18 @@
        "lessons": [
         "G4_Solve_problems_with_multiplication"
        ],
-       "level": 21,
+       "level": 18,
        "grade_of": "G4",
        "builds_on": [
         {
          "step": "g3-two-step-word-problems-with-the-four-operations",
          "title": "Two-step word problems with the four operations",
-         "strand": "multiplication-division-operations",
+         "strand": "operations-algebra",
          "grade": "G3"
         },
         {
          "step": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
          "title": "Multiply up to a 4-digit number by a 1-digit number",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-       "kind": "core",
-       "title": "Multi-step word problems: divide and interpret the remainder",
-       "critical": true,
-       "ccss": "4.OA.A.3",
-       "unit": "G4.OA.1",
-       "unit_name": "Multiplication and Division A",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g3-two-step-word-problems-with-the-four-operations",
-        "g4-divide-with-remainders"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Divide_and_interpret_the_remainder"
-       ],
-       "level": 22,
-       "grade_of": "G4",
-       "builds_on": [
-        {
-         "step": "g3-two-step-word-problems-with-the-four-operations",
-         "title": "Two-step word problems with the four operations",
-         "strand": "multiplication-division-operations",
-         "grade": "G3"
-        },
-        {
-         "step": "g4-divide-with-remainders",
-         "title": "Divide with remainders",
          "strand": "multiplication-division-operations",
          "grade": "G4"
         }
@@ -13192,11 +12633,11 @@
        "chain": [
         {
          "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
+         "step": "g3-divide-a-number-by-1-and-itself"
         },
         {
          "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+         "step": "g2-reasoning-about-multiplication"
         },
         {
          "grade": "G1",
@@ -13215,7 +12656,7 @@
        "lessons": [
         "G4_Solve_problems_mult_and_div"
        ],
-       "level": 23,
+       "level": 19,
        "grade_of": "G4",
        "builds_on": [
         {
@@ -13227,7 +12668,7 @@
         {
          "step": "g3-two-step-word-problems-with-the-four-operations",
          "title": "Two-step word problems with the four operations",
-         "strand": "multiplication-division-operations",
+         "strand": "operations-algebra",
          "grade": "G3"
         }
        ]
@@ -13281,7 +12722,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Add_and_subtract_integers"
        ],
@@ -13330,7 +12771,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number"
        ],
@@ -13369,11 +12810,11 @@
         },
         {
          "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
+         "step": "g3-multiply-by-10"
         },
         {
          "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+         "step": "g2-multiples-of-10"
         },
         {
          "grade": "G1",
@@ -13388,7 +12829,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Solve_problems_with_multiplication"
        ],
@@ -13452,7 +12893,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Short_division"
        ],
@@ -13515,7 +12956,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Division_using_factors"
        ],
@@ -13579,7 +13020,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Introduction_to_long_division"
        ],
@@ -13643,7 +13084,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Long_division_with_remainders"
        ],
@@ -13684,15 +13125,15 @@
        "chain": [
         {
          "grade": "G4",
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+         "step": "g4-divide-with-remainders"
         },
         {
          "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
+         "step": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
         },
         {
          "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+         "step": "g2-multiplication-equal-groups"
         },
         {
          "grade": "G1",
@@ -13707,7 +13148,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Solve_problems_with_division"
        ],
@@ -13723,7 +13164,7 @@
         {
          "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
          "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations",
+         "strand": "operations-algebra",
          "grade": "G4"
         }
        ]
@@ -13751,11 +13192,11 @@
         },
         {
          "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
+         "step": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
         },
         {
          "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+         "step": "g2-reasoning-about-multiplication"
         },
         {
          "grade": "G1",
@@ -13770,7 +13211,7 @@
          "step": "pk-play-with-and-build-doubles"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Reason_from_known_facts"
        ],
@@ -14170,790 +13611,6 @@
        "grade_of": "G5"
       },
       {
-       "step": "g5-solve-multi-step-problems",
-       "kind": "optional",
-       "title": "Solve multi-step problems",
-       "critical": false,
-       "ccss": "4.OA.A.3",
-       "unit": "G5.NBT.2",
-       "unit_name": "Four Operations",
-       "pacings": [
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-primes-to-100",
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Solve_multi_step_problems"
-       ],
-       "level": 17,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-order-of-operations",
-         "title": "Order of operations",
-         "strand": "multiplication-division-operations"
-        }
-       ]
-      },
-      {
-       "step": "g5-order-of-operations",
-       "kind": "core",
-       "title": "Order of operations",
-       "critical": true,
-       "ccss": "5.OA.A.1",
-       "unit": "G5.NBT.2",
-       "unit_name": "Four Operations",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-solve-multi-step-problems",
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Order_of_operations"
-       ],
-       "level": 18,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-solve-multi-step-problems",
-         "title": "Solve multi-step problems",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-       "kind": "core",
-       "title": "Evaluate expressions with parentheses, brackets and braces",
-       "critical": true,
-       "ccss": "5.OA.A.1",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Evaluate_expressions_with_brackets"
-       ],
-       "level": 19,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-       "kind": "core",
-       "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-       "critical": true,
-       "ccss": "5.OA.A.2",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-        "g4-multiplicative-comparison-times-as-many"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-multiplicative-comparison-times-as-many"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-correspondence-problems"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-multiplication-equal-groups"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Write_and_interpret_numerical_expressions"
-       ],
-       "level": 20,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-         "title": "Evaluate expressions with parentheses, brackets and braces",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-multiplicative-comparison-times-as-many",
-         "title": "Multiplicative comparison: times as many",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-1-step-function-machines",
-       "kind": "core",
-       "title": "1-step function machines",
-       "critical": true,
-       "ccss": "5.OA.A.2",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-        "g4-follow-a-given-rule-to-extend-a-number-pattern"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_1_step_function_machines"
-       ],
-       "level": 21,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-         "title": "Follow a given rule to extend a number pattern",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-2-step-function-machines",
-       "kind": "optional",
-       "title": "2-step function machines",
-       "critical": true,
-       "ccss": "5.OA.A.2",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g5-1-step-function-machines",
-        "g4-follow-a-given-rule-to-extend-a-number-pattern"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_2_step_function_machines"
-       ],
-       "level": 22,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-1-step-function-machines",
-         "title": "1-step function machines",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-         "title": "Follow a given rule to extend a number pattern",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-form-ordered-pairs-from-corresponding-terms",
-       "kind": "core",
-       "title": "Form ordered pairs from corresponding terms",
-       "critical": true,
-       "ccss": "5.OA.B.3",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-2-step-function-machines",
-        "g4-follow-a-given-rule-to-extend-a-number-pattern"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Form_ordered_pairs"
-       ],
-       "level": 23,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-2-step-function-machines",
-         "title": "2-step function machines",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-         "title": "Follow a given rule to extend a number pattern",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-generate-two-sequences-using-two-different-rules",
-       "kind": "core",
-       "title": "Generate two sequences using two different rules",
-       "critical": true,
-       "ccss": "5.OA.B.3",
-       "unit": "G5.OA.2",
-       "unit_name": "Algebra",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g5-form-ordered-pairs-from-corresponding-terms",
-        "g4-follow-a-given-rule-to-extend-a-number-pattern"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-find-the-rule-in-an-input-output-table"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-reasoning-about-multiplication"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Generate_two_sequences"
-       ],
-       "level": 24,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-form-ordered-pairs-from-corresponding-terms",
-         "title": "Form ordered pairs from corresponding terms",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-         "title": "Follow a given rule to extend a number pattern",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-add-or-multiply",
-       "kind": "optional",
-       "title": "Add or multiply?",
-       "critical": false,
-       "ccss": "5.NF.B.5, 4.OA.A.2",
-       "unit": "G5.OA.1",
-       "unit_name": "Ratio",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g4-multiplicative-comparison-times-as-many"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-multiplicative-comparison-times-as-many"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-correspondence-problems"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-multiplication-equal-groups"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G5_Add_or_multiply"
-       ],
-       "level": 25,
-       "grade_of": "G5"
-      },
-      {
-       "step": "g5-consolidation-of-arithmetic",
-       "kind": "optional",
-       "title": "Consolidation of arithmetic",
-       "critical": true,
-       "ccss": "5.OA.A.1",
-       "unit": "G5.OA.3",
-       "unit_name": "Projects & Taskmaster",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": false,
-       "lessons": [
-        "G5_Consolidation_of_arithmetic"
-       ],
-       "level": 26,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-end-of-year-investigation-projects",
-       "kind": "optional",
-       "title": "End-of-year investigation projects",
-       "critical": true,
-       "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
-       "unit": "G5.OA.3",
-       "unit_name": "Projects & Taskmaster",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g5-consolidation-of-arithmetic",
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": false,
-       "lessons": [
-        "G5_Endofyear_investigation_projects"
-       ],
-       "level": 27,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-consolidation-of-arithmetic",
-         "title": "Consolidation of arithmetic",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-problem-solving-across-strands",
-       "kind": "optional",
-       "title": "Problem solving across strands",
-       "critical": true,
-       "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
-       "unit": "G5.OA.3",
-       "unit_name": "Projects & Taskmaster",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g5-end-of-year-investigation-projects",
-        "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": false,
-       "lessons": [
-        "G5_Problem_solving_across_strands"
-       ],
-       "level": 28,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-end-of-year-investigation-projects",
-         "title": "End-of-year investigation projects",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-         "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
-       "step": "g5-reasoning-tasks",
-       "kind": "optional",
-       "title": "Reasoning tasks",
-       "critical": true,
-       "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
-       "unit": "G5.OA.3",
-       "unit_name": "Projects & Taskmaster",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "g5-problem-solving-across-strands",
-        "g4-solve-problems-with-multiplication-and-division"
-       ],
-       "chain": [
-        {
-         "grade": "G4",
-         "step": "g4-solve-problems-with-multiplication-and-division"
-        },
-        {
-         "grade": "G3",
-         "step": "g3-two-step-word-problems-with-the-four-operations"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-doubling-and-halving"
-        },
-        {
-         "grade": "K",
-         "step": "k-make-doubles"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-play-with-and-build-doubles"
-        }
-       ],
-       "built": false,
-       "lessons": [
-        "G5_Reasoning_tasks"
-       ],
-       "level": 29,
-       "grade_of": "G5",
-       "builds_on": [
-        {
-         "step": "g5-problem-solving-across-strands",
-         "title": "Problem solving across strands",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
-        {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        }
-       ]
-      },
-      {
        "step": "g5-factors",
        "kind": "optional",
        "title": "Factors",
@@ -14963,7 +13620,7 @@
        "unit_name": "Four Operations",
        "pacings": [],
        "requires": [
-        "g5-order-of-operations",
+        "g5-primes-to-100",
         "g4-factors"
        ],
        "chain": [
@@ -14996,7 +13653,7 @@
        "lessons": [
         "G5_Factors"
        ],
-       "level": 30,
+       "level": 17,
        "grade_of": "G5"
       }
      ]
@@ -15040,7 +13697,7 @@
          "step": "pk-composition-to-10"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Introduction_to_parts_and_whole"
        ],
@@ -15222,7 +13879,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Recognise_a_quarter"
        ],
@@ -15265,7 +13922,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Find_a_quarter"
        ],
@@ -15502,7 +14159,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Understand_the_whole"
        ],
@@ -15738,8 +14395,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
-         "title": "Find fractions equivalent to a non-unit fraction",
+         "step": "g4-recognise-equivalent-fractions",
+         "title": "Recognize equivalent fractions",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -15748,18 +14405,18 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g4-recognise-equivalent-fractions",
-         "title": "Recognize equivalent fractions",
+         "step": "g4-find-fractions-equivalent-to-a-unit-fraction",
+         "title": "Find fractions equivalent to a unit fraction",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+         "title": "Find fractions equivalent to a non-unit fraction",
          "strand": "fractions-decimals-percentages"
         },
         {
          "step": "g4-add-fractions-within-1",
          "title": "Add fractions within 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-find-fractions-equivalent-to-a-unit-fraction",
-         "title": "Find fractions equivalent to a unit fraction",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -15888,16 +14545,6 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g4-order-fractions-less-than-1",
-         "title": "Order fractions less than 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-add-and-subtract-fractions-with-the-same-denominator",
-         "title": "Add and subtract fractions with the same denominator",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g4-compare-and-order-fractions-greater-than-1",
          "title": "Compare and order fractions greater than 1",
          "strand": "fractions-decimals-percentages"
@@ -15908,9 +14555,19 @@
          "strand": "fractions-decimals-percentages"
         },
         {
+         "step": "g4-order-fractions-less-than-1",
+         "title": "Order fractions less than 1",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
          "step": "g3-measure-to-the-half-and-quarter-inch",
          "title": "Measure to the half and quarter inch",
          "strand": "measurement"
+        },
+        {
+         "step": "g4-add-and-subtract-fractions-with-the-same-denominator",
+         "title": "Add and subtract fractions with the same denominator",
+         "strand": "fractions-decimals-percentages"
         }
        ]
       },
@@ -15945,7 +14602,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Tenths_as_fractions"
        ],
@@ -16023,7 +14680,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Tenths_on_a_place_value_chart"
        ],
@@ -16101,7 +14758,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Divide_a_1digit_number_by_10"
        ],
@@ -16140,7 +14797,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Divide_a_2digit_number_by_10"
        ],
@@ -16218,7 +14875,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Hundredths_as_decimals"
        ],
@@ -16257,7 +14914,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Hundredths_on_a_place_value_chart"
        ],
@@ -16296,7 +14953,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Divide_a_1_or_2digit_number_by_100"
        ],
@@ -16334,7 +14991,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Make_a_whole_with_tenths"
        ],
@@ -16373,7 +15030,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Make_a_whole_with_hundredths"
        ],
@@ -16412,7 +15069,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Partition_decimals"
        ],
@@ -16451,7 +15108,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Flexibly_partition_decimals"
        ],
@@ -16490,7 +15147,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Compare_decimals"
        ],
@@ -16529,7 +15186,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Order_decimals"
        ],
@@ -16568,7 +15225,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Round_to_the_nearest_whole_number"
        ],
@@ -17503,7 +16160,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_fractions"
        ],
@@ -17564,7 +16221,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_from_a_mixed_number"
        ],
@@ -17623,7 +16280,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_from_a_mixed_number_breaking_the_whole"
        ],
@@ -17683,7 +16340,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_two_mixed_numbers"
        ],
@@ -17743,7 +16400,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_a_unit_fraction_by_an_integer"
        ],
@@ -17790,7 +16447,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_a_non_unit_fraction_by_an_integer"
        ],
@@ -17835,7 +16492,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_a_mixed_number_by_an_integer"
        ],
@@ -17882,7 +16539,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Calculate_a_fraction_of_a_quantity"
        ],
@@ -17929,7 +16586,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Fraction_of_an_amount"
        ],
@@ -17974,7 +16631,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Find_the_whole"
        ],
@@ -18019,7 +16676,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Use_fractions_as_operators"
        ],
@@ -18366,8 +17023,8 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-multiply-and-divide-decimals-in-context",
-         "title": "Multiply and divide decimals in context",
+         "step": "g5-divide-decimals-by-integers",
+         "title": "Divide decimals by integers",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -18376,13 +17033,13 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-multiply-decimals-by-decimals",
-         "title": "Multiply decimals by decimals",
+         "step": "g5-multiply-and-divide-decimals-in-context",
+         "title": "Multiply and divide decimals in context",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-divide-decimals-by-integers",
-         "title": "Divide decimals by integers",
+         "step": "g5-multiply-decimals-by-decimals",
+         "title": "Multiply decimals by decimals",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -18423,7 +17080,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Thousandths_on_a_place_value_chart"
        ],
@@ -18432,13 +17089,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
-         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+         "step": "g5-place-value-within-1",
+         "title": "Place value within 1",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-place-value-within-1",
-         "title": "Place value within 1",
+         "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -18489,7 +17146,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Order_and_compare_decimals_same_number_of_decimal_places"
        ],
@@ -18532,7 +17189,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places"
        ],
@@ -18702,7 +17359,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 39,
        "grade_of": "G4"
@@ -18867,7 +17524,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Complements_to_1"
        ],
@@ -18953,7 +17610,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Add_decimals_with_the_same_number_of_decimal_places"
        ],
@@ -18996,7 +17653,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_decimals_with_the_same_number_of_decimal_places"
        ],
@@ -19039,7 +17696,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Add_decimals_with_different_numbers_of_decimal_places"
        ],
@@ -19082,7 +17739,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Subtract_decimals_with_different_numbers_of_decimal_places"
        ],
@@ -19125,7 +17782,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Efficient_strategies_for_adding_and_subtracting_decimals"
        ],
@@ -19211,7 +17868,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Multiply_and_divide_decimals_missing_values"
        ],
@@ -19267,7 +17924,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Place_value_within_1"
        ],
@@ -19326,7 +17983,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Place_value_integers_and_decimals"
        ],
@@ -19506,7 +18163,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Round_decimals"
        ],
@@ -20271,7 +18928,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Add_and_subtract_any_two_fractions"
        ],
@@ -20322,7 +18979,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Add_mixed_numbers"
        ],
@@ -20373,7 +19030,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Subtract_mixed_numbers"
        ],
@@ -20472,7 +19129,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Multi_step_problems"
        ],
@@ -20523,7 +19180,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Multiply_fractions_by_integers"
        ],
@@ -20574,7 +19231,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Multiply_fractions_by_fractions"
        ],
@@ -20676,7 +19333,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Divide_a_fraction_by_an_integer"
        ],
@@ -20726,7 +19383,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Divide_any_fraction_by_an_integer"
        ],
@@ -20784,7 +19441,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Mixed_questions_with_fractions"
        ],
@@ -21060,7 +19717,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Fractions_as_division"
        ],
@@ -21121,7 +19778,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 34,
        "grade_of": "G5"
@@ -21166,7 +19823,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 35,
        "grade_of": "G5"
@@ -21211,7 +19868,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 36,
        "grade_of": "G5"
@@ -21256,7 +19913,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 37,
        "grade_of": "G5"
@@ -21301,7 +19958,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 38,
        "grade_of": "G5"
@@ -21346,7 +20003,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 39,
        "grade_of": "G5"
@@ -21391,7 +20048,7 @@
          "step": "pk-even-and-odd-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [],
        "level": 40,
        "grade_of": "G5"
@@ -21848,7 +20505,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Compare_lengths_and_heights"
        ],
@@ -21922,7 +20579,7 @@
          "step": "pk-compare-mass-spring"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Measure_mass"
        ],
@@ -21993,7 +20650,7 @@
          "step": "pk-explore-capacity"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Full_and_empty"
        ],
@@ -22029,7 +20686,7 @@
          "step": "pk-compare-capacity-spring"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Compare_volume"
        ],
@@ -22066,7 +20723,7 @@
          "step": "pk-explore-capacity"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Measure_capacity"
        ],
@@ -22137,7 +20794,7 @@
          "step": "pk-order-and-sequence-time"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Before_and_after"
        ],
@@ -22167,7 +20824,7 @@
          "step": "pk-order-and-sequence-time"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Days_of_the_week"
        ],
@@ -22235,7 +20892,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Measure_in_centimetres"
        ],
@@ -22439,7 +21096,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Oclock_and_half_past"
        ],
@@ -22653,7 +21310,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Measure_in_metres_and_centimetres"
        ],
@@ -22859,7 +21516,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Compare_lengths"
        ],
@@ -22905,7 +21562,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Add_lengths"
        ],
@@ -22957,7 +21614,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Subtract_lengths"
        ],
@@ -23549,7 +22206,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Tell_the_time_to_5_minutes"
        ],
@@ -23587,7 +22244,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Read_time_on_a_digital_clock"
        ],
@@ -23713,7 +22370,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Days_and_hours"
        ],
@@ -23722,13 +22379,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-convert-from-the-24-hour-clock",
-         "title": "Convert from the 24 hour clock",
+         "step": "g3-convert-to-the-24-hour-clock",
+         "title": "Convert to the 24 hour clock",
          "strand": "measurement"
         },
         {
-         "step": "g3-convert-to-the-24-hour-clock",
-         "title": "Convert to the 24 hour clock",
+         "step": "g3-convert-from-the-24-hour-clock",
+         "title": "Convert from the 24 hour clock",
          "strand": "measurement"
         }
        ]
@@ -23806,7 +22463,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Units_of_time"
        ],
@@ -23909,7 +22566,7 @@
          "step": "pk-sharing"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_What_is_area"
        ],
@@ -23959,7 +22616,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Count_squares"
        ],
@@ -24007,7 +22664,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Make_shapes"
        ],
@@ -24057,7 +22714,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Compare_areas"
        ],
@@ -24522,7 +23179,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Compare_amounts_of_money"
        ],
@@ -24942,7 +23599,7 @@
          "step": "pk-how-many-did-i-take-away"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Pounds_tens_ones_and_pence"
        ],
@@ -24980,7 +23637,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Write_money_using_decimals"
        ],
@@ -25018,7 +23675,7 @@
          "step": "pk-verbal-counting-patterns"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Convert_between_pounds_and_pence"
        ],
@@ -25056,7 +23713,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Estimate_with_money"
        ],
@@ -25094,7 +23751,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Calculate_with_money"
        ],
@@ -25132,7 +23789,7 @@
          "step": "pk-build-numbers-beyond-10-14-20"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Solve_problems_with_money"
        ],
@@ -25325,7 +23982,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Area_of_rectangles"
        ],
@@ -25379,7 +24036,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Area_of_compound_shapes"
        ],
@@ -25431,7 +24088,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Estimate_area"
        ],
@@ -25755,7 +24412,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Convert_units_of_time"
        ],
@@ -25994,7 +24651,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Calculate_with_timetables"
        ],
@@ -26057,7 +24714,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Estimate_capacity"
        ],
@@ -26111,7 +24768,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Metric_measures"
        ],
@@ -26169,7 +24826,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Convert_metric_measures"
        ],
@@ -26233,7 +24890,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Calculate_with_metric_measures"
        ],
@@ -26424,7 +25081,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Imperial_measures"
        ],
@@ -26591,7 +25248,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Area_of_a_triangle_counting_squares"
        ],
@@ -26641,7 +25298,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Volume_counting_cubes"
        ],
@@ -26699,7 +25356,7 @@
          "step": "pk-compare-height"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Volume_of_a_cuboid"
        ],
@@ -27971,13 +26628,13 @@
          "strand": "geometry"
         },
         {
-         "step": "g1-count-vertices-on-3d-shapes",
-         "title": "Count vertices on 3D shapes",
+         "step": "g1-count-faces-on-3d-shapes",
+         "title": "Count faces on 3D shapes",
          "strand": "geometry"
         },
         {
-         "step": "g1-count-faces-on-3d-shapes",
-         "title": "Count faces on 3D shapes",
+         "step": "g1-count-vertices-on-3d-shapes",
+         "title": "Count vertices on 3D shapes",
          "strand": "geometry"
         }
        ]
@@ -28004,7 +26661,7 @@
          "step": "pk-decompose-shapes"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Sort_3D_shapes"
        ],
@@ -28147,7 +26804,7 @@
          "step": "pk-rotate-shapes"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Sort_2D_shapes"
        ],
@@ -28156,11 +26813,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-count-sides-on-2d-shapes",
-         "title": "Count sides on 2D shapes",
-         "strand": "geometry"
-        },
-        {
          "step": "g1-count-vertices-on-2d-shapes",
          "title": "Count vertices on 2D shapes",
          "strand": "geometry"
@@ -28168,6 +26820,11 @@
         {
          "step": "g1-sort-2d-shapes",
          "title": "Sort 2D shapes",
+         "strand": "geometry"
+        },
+        {
+         "step": "g1-count-sides-on-2d-shapes",
+         "title": "Count sides on 2D shapes",
          "strand": "geometry"
         }
        ]
@@ -28193,7 +26850,7 @@
          "step": "pk-rotate-shapes"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Patterns_with_2D_and_3D_shapes"
        ],
@@ -28219,7 +26876,7 @@
          "step": "pk-find-2-d-shapes-within-3-d-shapes-summer"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "K_Sort_3_D_shapes"
        ],
@@ -29013,7 +27670,7 @@
          "step": "pk-describe-positions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Turns_and_angles"
        ],
@@ -29219,7 +27876,7 @@
          "step": "pk-describe-positions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Right_angles"
        ],
@@ -29381,7 +28038,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G3_Triangles"
        ],
@@ -29609,7 +28266,7 @@
          "step": "pk-describe-positions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Classify_angles"
        ],
@@ -29669,7 +28326,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Measure_angles_up_to_180"
        ],
@@ -29846,7 +28503,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_3D_shapes"
        ],
@@ -29988,7 +28645,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Estimate_angles"
        ],
@@ -30114,7 +28771,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Calculate_angles_around_a_point"
        ],
@@ -30158,7 +28815,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Calculate_angles_on_a_straight_line"
        ],
@@ -30368,7 +29025,7 @@
          "step": "pk-replicate-and-build-scenes-and-constructions"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Draw_shapes_accurately"
        ],
@@ -30590,7 +29247,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Draw_pictograms_1_1"
        ],
@@ -30639,7 +29296,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G1_Interpret_pictograms_1_1"
        ],
@@ -30697,7 +29354,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Interpret_pictograms"
        ],
@@ -30743,7 +29400,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G2_Draw_pictograms"
        ],
@@ -31083,7 +29740,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Read_and_interpret_tables"
        ],
@@ -31138,7 +29795,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Read_and_interpret_timetables"
        ],
@@ -31202,7 +29859,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G4_Two_way_tables"
        ],
@@ -31369,7 +30026,7 @@
          "step": "pk-sort-objects-to-a-type"
         }
        ],
-       "built": false,
+       "built": true,
        "lessons": [
         "G5_Line_graphs"
        ],
@@ -31387,6 +30044,1462 @@
          "title": "The first quadrant",
          "strand": "geometry",
          "grade": "G5"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "operations-algebra",
+   "name": "Operations and Algebra",
+   "icon": "algebra",
+   "about": "Patterns and rules, properties, order of operations, expressions, and problems with more than one step.",
+   "rungs": [
+    {
+     "grade": "PK",
+     "name": "PK4",
+     "steps": [
+      {
+       "step": "pk-deepen-understanding",
+       "kind": "core",
+       "title": "Deepen understanding",
+       "critical": true,
+       "ccss": "",
+       "unit": "PK.G.7",
+       "unit_name": "Consolidation: Patterns & Relationships",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_Deepen_understanding"
+       ],
+       "critical_from": "essential",
+       "level": 1,
+       "grade_of": "PK",
+       "builds_on": []
+      },
+      {
+       "step": "pk-patterns-and-relationships",
+       "kind": "core",
+       "title": "Patterns and relationships",
+       "critical": true,
+       "ccss": "",
+       "unit": "PK.G.7",
+       "unit_name": "Consolidation: Patterns & Relationships",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "pk-deepen-understanding"
+       ],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_Patterns_and_relationships"
+       ],
+       "critical_from": "essential",
+       "level": 2,
+       "grade_of": "PK",
+       "builds_on": [
+        {
+         "step": "pk-deepen-understanding",
+         "title": "Deepen understanding",
+         "strand": "operations-algebra",
+         "grade": "PK"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "name": "Grade 2",
+     "steps": [
+      {
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "kind": "core",
+       "title": "Solve one-step word problems using bar models",
+       "critical": true,
+       "ccss": "2.OA.A.1",
+       "unit": "G2.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       ],
+       "chain": [
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G2_One_step_word_problems_bar_models"
+       ],
+       "level": 1,
+       "grade_of": "G2",
+       "builds_on": [
+        {
+         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+         "title": "Solve one-step word problems within 20 using bar models",
+         "strand": "addition-subtraction",
+         "grade": "G1"
+        }
+       ]
+      },
+      {
+       "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+       "kind": "core",
+       "title": "Solve two-step word problems identifying both operations",
+       "critical": true,
+       "ccss": "2.OA.A.1",
+       "unit": "G2.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g2-solve-one-step-word-problems-using-bar-models",
+        "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       ],
+       "chain": [
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G2_Two_step_word_problems"
+       ],
+       "level": 2,
+       "grade_of": "G2",
+       "builds_on": [
+        {
+         "step": "g2-solve-one-step-word-problems-using-bar-models",
+         "title": "Solve one-step word problems using bar models",
+         "strand": "operations-algebra",
+         "grade": "G2"
+        },
+        {
+         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+         "title": "Solve one-step word problems within 20 using bar models",
+         "strand": "addition-subtraction",
+         "grade": "G1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "name": "Grade 3",
+     "steps": [
+      {
+       "step": "g3-find-the-rule-in-an-input-output-table",
+       "kind": "core",
+       "title": "Find the rule in an input-output table",
+       "critical": false,
+       "ccss": "3.OA.D.9",
+       "unit": "G3.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-divide-a-number-by-1-and-itself",
+        "g2-reasoning-about-multiplication"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-reasoning-about-multiplication"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_Find_the_rule_in_an_input_output_table"
+       ],
+       "level": 1,
+       "grade_of": "G3"
+      },
+      {
+       "step": "g3-patterns-on-the-multiplication-table",
+       "kind": "core",
+       "title": "Patterns on the multiplication table",
+       "critical": true,
+       "ccss": "3.OA.D.9, 3.OA.C.7",
+       "unit": "G3.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-12-times-table-and-division-facts",
+        "g2-odd-and-even-numbers"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-odd-and-even-numbers"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-verbal-counting-patterns"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_Patterns_on_the_multiplication_table"
+       ],
+       "level": 2,
+       "grade_of": "G3",
+       "builds_on": [
+        {
+         "step": "g3-12-times-table-and-division-facts",
+         "title": "12 times-table and division facts",
+         "strand": "multiplication-division-operations",
+         "grade": "G3"
+        },
+        {
+         "step": "g2-odd-and-even-numbers",
+         "title": "Odd and even numbers",
+         "strand": "multiplication-division-operations",
+         "grade": "G2"
+        }
+       ]
+      },
+      {
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+       "kind": "core",
+       "title": "Properties of multiplication: commutative, identity and distributive",
+       "critical": false,
+       "ccss": "3.OA.B.5",
+       "unit": "G3.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-find-the-rule-in-an-input-output-table",
+        "g2-reasoning-about-multiplication"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-reasoning-about-multiplication"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_Properties_of_multiplication"
+       ],
+       "level": 3,
+       "grade_of": "G3",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+         "title": "Multiply up to a 4-digit number by a 1-digit number",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+         "strand": "multiplication-division-operations"
+        }
+       ]
+      },
+      {
+       "step": "g3-two-step-word-problems-with-the-four-operations",
+       "kind": "core",
+       "title": "Two-step word problems with the four operations",
+       "critical": false,
+       "ccss": "3.OA.D.8",
+       "unit": "G3.OA.4",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-properties-of-multiplication-commutative-identity-and-distributive",
+        "g2-solve-two-step-word-problems-identifying-both-operations"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_Two_step_word_problems_with_the_four_operations"
+       ],
+       "level": 4,
+       "grade_of": "G3",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+         "title": "Multi-step word problems: divide and interpret the remainder",
+         "strand": "operations-algebra"
+        },
+        {
+         "step": "g4-solve-problems-with-multiplication",
+         "title": "Solve problems with multiplication",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "name": "Grade 4",
+     "steps": [
+      {
+       "step": "g4-extend-growing-shape-patterns",
+       "kind": "core",
+       "title": "Extend growing shape patterns",
+       "critical": false,
+       "ccss": "4.OA.C.5",
+       "unit": "G4.OA.3",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-prime-numbers",
+        "g3-find-the-rule-in-an-input-output-table"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-reasoning-about-multiplication"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Extend_growing_shape_patterns"
+       ],
+       "level": 1,
+       "grade_of": "G4"
+      },
+      {
+       "step": "g4-find-emergent-features-e-g-units-digit-cycle",
+       "kind": "core",
+       "title": "Find emergent features (e.g., units digit cycle)",
+       "critical": false,
+       "ccss": "4.OA.C.5",
+       "unit": "G4.OA.3",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-extend-growing-shape-patterns",
+        "g3-patterns-on-the-multiplication-table"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-patterns-on-the-multiplication-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-odd-and-even-numbers"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-verbal-counting-patterns"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Find_emergent_features"
+       ],
+       "level": 2,
+       "grade_of": "G4"
+      },
+      {
+       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+       "kind": "core",
+       "title": "Follow a given rule to extend a number pattern",
+       "critical": false,
+       "ccss": "4.OA.C.5",
+       "unit": "G4.OA.3",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-find-emergent-features-e-g-units-digit-cycle",
+        "g3-find-the-rule-in-an-input-output-table"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-reasoning-about-multiplication"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Follow_a_given_rule_to_extend_a_number_pattern"
+       ],
+       "level": 3,
+       "grade_of": "G4",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g5-generate-two-sequences-using-two-different-rules",
+         "title": "Generate two sequences using two different rules",
+         "strand": "operations-algebra"
+        },
+        {
+         "step": "g5-2-step-function-machines",
+         "title": "2-step function machines",
+         "strand": "operations-algebra"
+        },
+        {
+         "step": "g5-form-ordered-pairs-from-corresponding-terms",
+         "title": "Form ordered pairs from corresponding terms",
+         "strand": "operations-algebra"
+        },
+        {
+         "step": "g5-1-step-function-machines",
+         "title": "1-step function machines",
+         "strand": "operations-algebra"
+        }
+       ]
+      },
+      {
+       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+       "kind": "core",
+       "title": "Multi-step word problems: divide and interpret the remainder",
+       "critical": true,
+       "ccss": "4.OA.A.3",
+       "unit": "G4.OA.3",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-two-step-word-problems-with-the-four-operations",
+        "g4-divide-with-remainders"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Divide_and_interpret_the_remainder"
+       ],
+       "level": 4,
+       "grade_of": "G4",
+       "builds_on": [
+        {
+         "step": "g3-two-step-word-problems-with-the-four-operations",
+         "title": "Two-step word problems with the four operations",
+         "strand": "operations-algebra",
+         "grade": "G3"
+        },
+        {
+         "step": "g4-divide-with-remainders",
+         "title": "Divide with remainders",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "name": "Grade 5",
+     "steps": [
+      {
+       "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+       "kind": "core",
+       "title": "Evaluate expressions with parentheses, brackets and braces",
+       "critical": true,
+       "ccss": "5.OA.A.1",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-solve-problems-with-multiplication-and-division"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Evaluate_expressions_with_brackets"
+       ],
+       "level": 1,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-solve-multi-step-problems",
+       "kind": "optional",
+       "title": "Solve multi-step problems",
+       "critical": false,
+       "ccss": "4.OA.A.3",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-primes-to-100",
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Solve_multi_step_problems"
+       ],
+       "level": 2,
+       "grade_of": "G5",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g5-order-of-operations",
+         "title": "Order of operations",
+         "strand": "operations-algebra"
+        }
+       ]
+      },
+      {
+       "step": "g5-order-of-operations",
+       "kind": "core",
+       "title": "Order of operations",
+       "critical": true,
+       "ccss": "5.OA.A.1",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-solve-multi-step-problems",
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Order_of_operations"
+       ],
+       "level": 3,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-solve-multi-step-problems",
+         "title": "Solve multi-step problems",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+       "kind": "core",
+       "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+       "critical": true,
+       "ccss": "5.OA.A.2",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+        "g4-multiplicative-comparison-times-as-many"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multiplicative-comparison-times-as-many"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Write_and_interpret_numerical_expressions"
+       ],
+       "level": 4,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+         "title": "Evaluate expressions with parentheses, brackets and braces",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-multiplicative-comparison-times-as-many",
+         "title": "Multiplicative comparison: times as many",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-add-or-multiply",
+       "kind": "optional",
+       "title": "Add or multiply?",
+       "critical": false,
+       "ccss": "5.NF.B.5, 4.OA.A.2",
+       "unit": "G5.OA.1",
+       "unit_name": "Ratio",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g4-multiplicative-comparison-times-as-many"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multiplicative-comparison-times-as-many"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-correspondence-problems"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-multiplication-equal-groups"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Add_or_multiply"
+       ],
+       "level": 5,
+       "grade_of": "G5"
+      },
+      {
+       "step": "g5-1-step-function-machines",
+       "kind": "core",
+       "title": "1-step function machines",
+       "critical": true,
+       "ccss": "5.OA.A.2",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+        "g4-follow-a-given-rule-to-extend-a-number-pattern"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_1_step_function_machines"
+       ],
+       "level": 6,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+         "title": "Follow a given rule to extend a number pattern",
+         "strand": "operations-algebra",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-form-ordered-pairs-from-corresponding-terms",
+       "kind": "core",
+       "title": "Form ordered pairs from corresponding terms",
+       "critical": true,
+       "ccss": "5.OA.B.3",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-2-step-function-machines",
+        "g4-follow-a-given-rule-to-extend-a-number-pattern"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Form_ordered_pairs"
+       ],
+       "level": 7,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-2-step-function-machines",
+         "title": "2-step function machines",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+         "title": "Follow a given rule to extend a number pattern",
+         "strand": "operations-algebra",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-generate-two-sequences-using-two-different-rules",
+       "kind": "core",
+       "title": "Generate two sequences using two different rules",
+       "critical": true,
+       "ccss": "5.OA.B.3",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-form-ordered-pairs-from-corresponding-terms",
+        "g4-follow-a-given-rule-to-extend-a-number-pattern"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Generate_two_sequences"
+       ],
+       "level": 8,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-form-ordered-pairs-from-corresponding-terms",
+         "title": "Form ordered pairs from corresponding terms",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+         "title": "Follow a given rule to extend a number pattern",
+         "strand": "operations-algebra",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-2-step-function-machines",
+       "kind": "optional",
+       "title": "2-step function machines",
+       "critical": true,
+       "ccss": "5.OA.A.2",
+       "unit": "G5.OA.2",
+       "unit_name": "Operations and Algebra",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g5-1-step-function-machines",
+        "g4-follow-a-given-rule-to-extend-a-number-pattern"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-find-the-rule-in-an-input-output-table"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_2_step_function_machines"
+       ],
+       "level": 9,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-1-step-function-machines",
+         "title": "1-step function machines",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+         "title": "Follow a given rule to extend a number pattern",
+         "strand": "operations-algebra",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-consolidation-of-arithmetic",
+       "kind": "optional",
+       "title": "Consolidation of arithmetic",
+       "critical": true,
+       "ccss": "5.OA.A.1",
+       "unit": "G5.OA.3",
+       "unit_name": "Projects & Taskmaster",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-solve-problems-with-multiplication-and-division"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Consolidation_of_arithmetic"
+       ],
+       "level": 10,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-end-of-year-investigation-projects",
+       "kind": "optional",
+       "title": "End-of-year investigation projects",
+       "critical": true,
+       "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
+       "unit": "G5.OA.3",
+       "unit_name": "Projects & Taskmaster",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g5-consolidation-of-arithmetic",
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-solve-problems-with-multiplication-and-division"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Endofyear_investigation_projects"
+       ],
+       "level": 11,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-consolidation-of-arithmetic",
+         "title": "Consolidation of arithmetic",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-problem-solving-across-strands",
+       "kind": "optional",
+       "title": "Problem solving across strands",
+       "critical": true,
+       "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
+       "unit": "G5.OA.3",
+       "unit_name": "Projects & Taskmaster",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g5-end-of-year-investigation-projects",
+        "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Problem_solving_across_strands"
+       ],
+       "level": 12,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-end-of-year-investigation-projects",
+         "title": "End-of-year investigation projects",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+         "title": "Multi-step word problems: divide and interpret the remainder",
+         "strand": "operations-algebra",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
+       "step": "g5-reasoning-tasks",
+       "kind": "optional",
+       "title": "Reasoning tasks",
+       "critical": true,
+       "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
+       "unit": "G5.OA.3",
+       "unit_name": "Projects & Taskmaster",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "g5-problem-solving-across-strands",
+        "g4-solve-problems-with-multiplication-and-division"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-two-step-word-problems-with-the-four-operations"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-solve-two-step-word-problems-identifying-both-operations"
+        },
+        {
+         "grade": "G1",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "K",
+         "step": null,
+         "to_build": ""
+        },
+        {
+         "grade": "PK",
+         "step": "pk-how-many-did-i-take-away"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Reasoning_tasks"
+       ],
+       "level": 13,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-problem-solving-across-strands",
+         "title": "Problem solving across strands",
+         "strand": "operations-algebra",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
         }
        ]
       }

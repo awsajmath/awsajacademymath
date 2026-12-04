@@ -1,0 +1,22 @@
+{"slug": "g1-add-and-subtract-10s",
+ "slides": [
+  {"n": 1, "say": "Today we add and subtract 10s, and the ones stay the same.", "ask": "What is 20 + 10?", "look_for": {"right": "30. A good answer counts on 1 ten.", "mistake": "Says 21, adding 1 instead of 10."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which is greater, 47 or 74?", "look_for": {"right": "1: 10 · 2: 74 · 3: 16 · 4: 9", "mistake": "Box 2: picks 47, looking at the ones digit."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 15 − 6?", "look_for": {"right": "1: 10 · 2: 74 · 3: 16 · 4: 9", "mistake": "Box 4: says 11, adding instead of taking away."}},
+  {"n": 4, "say": "Show me what you already know about tens.", "ask": "What is 10 less than 76?", "look_for": {"right": "5: 3 · 6: 50 · 7: 66", "mistake": "7: picks 75, taking away 1, not 10."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "How many are in 5 packs of 10?", "look_for": {"right": "5: 3 · 6: 50 · 7: 66", "mistake": "6: writes 15, adding 10 and 5."}},
+  {"n": 6, "say": "To add 20, add 2 tens, and the ones stay the same.", "ask": "What is 42 + 20?", "look_for": {"right": "62. 4 tens and 2 tens make 6 tens, and the 2 ones stay.", "mistake": "Writes 44, adding 2 ones instead of 2 tens."}},
+  {"n": 7, "say": "To add 20, we add 2 rods.", "ask": "How many rods do we add?", "look_for": {"right": "6 tens and 2 ones · 42 + 20 = 62", "mistake": "Adds 2 cubes and writes 44."}},
+  {"n": 8, "say": "To take away 20, take away 2 rods.", "ask": "How many tens are left?", "look_for": {"right": "take away 2 tens · 42 − 20 = 22", "mistake": "Takes away 2 cubes and writes 40."}},
+  {"n": 9, "say": "Count the tens and ones at the end of each one.", "ask": "What is 93 − 30?", "look_for": {"right": "63 · 63. Both end with 6 tens and 3 ones.", "mistake": "Writes 90, taking 3 from the ones."}},
+  {"n": 10, "say": "Do the ones first, then the tens.", "ask": "What is 6 tens take away 4 tens?", "look_for": {"right": "60 − 40 = 20 · 80 − 30 = 50", "mistake": "Writes 2 for 60 − 40, forgetting the zero."}},
+  {"n": 11, "say": "50 is 5 tens, so make 5 jumps of 10.", "ask": "How many jumps of 10 make 50?", "look_for": {"right": "33, 43, 53, 63, 73 · 23 + 50 = 73", "mistake": "Writes 28, adding 5 ones."}},
+  {"n": 12, "say": "Start at 1 star and go as far as you can.", "ask": "What is 90 − 60?", "look_for": {"right": "90 − 60 = 30 · 75 − 30 = 45", "mistake": "Writes 72 for 75 − 30, taking 3 from the ones."}},
+  {"n": 13, "say": "Add the tens, and the ones stay the same.", "ask": "What is 31 + 20?", "look_for": {"right": "31 + 20 = 51 · 17 + 50 = 67", "mistake": "Writes 33 for 31 + 20, adding the 2 to the ones."}},
+  {"n": 14, "say": "Each pack has 10 balloons.", "ask": "How many balloons are left?", "look_for": {"right": "40 + 20 = 60 · 60 − 30 = 30", "mistake": "Writes 3 left, counting packs, not 10s of balloons."}},
+  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "How many balloons are in 6 packs of 10?", "look_for": {"right": "1: 90 − 60 = 30 · 75 − 30 = 45 · 2: 31 + 20 = 51 · 17 + 50 = 67 · 3: 40 + 20 = 60 · 60 − 30 = 30", "mistake": "Writes 25 for 75 − 30, taking from the wrong digit."}},
+  {"n": 16, "say": "Show me what you learned today on your own.", "ask": "What is 57 − 20?", "look_for": {"right": "44 · 37", "mistake": "Writes 55, taking 2 ones away."}},
+  {"n": 17, "say": "Each box has 10, so count in tens.", "ask": "What is 40 + 30?", "look_for": {"right": "70 · 70", "mistake": "Writes 7, adding the digits only."}},
+  {"n": 18, "say": "Find each shape's value in the key first.", "ask": "What is the triangle worth?", "look_for": {"right": "70 · 20 · 10", "mistake": "Writes 7 for triangle + square: adds 3 and 4 and drops the 0."}},
+  {"n": 19, "say": "Work out each side first.", "ask": "What is 77 − 20?", "look_for": {"right": "True: both are 57", "mistake": "Says False: thinks 77 − 20 must be bigger than 37 + 20."}}
+ ]}

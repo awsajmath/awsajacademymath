@@ -1,0 +1,158 @@
+{
+ "slug": "g5-consolidation-of-arithmetic",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we practice the 4 operations and the order of operations.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "The parentheses, then × and ÷, then + and −.",
+    "mistake": "Working left to right every time."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is greater, 0.45 or 0.405?",
+   "look_for": {
+    "right": "1: 48 · 2: 10 · 3: 0.45 (0.450 > 0.405) · 4: 3/4",
+    "mistake": "Choosing 0.405 because it has more digits."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1/4 + 2/4?",
+   "look_for": {
+    "right": "1: 48 · 2: 10 · 3: 0.45 (0.450 > 0.405) · 4: 3/4",
+    "mistake": "Writes 3/8: adds the denominators too."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which part of 3 + 4 × 2 do we do first?",
+   "look_for": {
+    "right": "5: 42 · 6: 275 · 7: 4 × 2",
+    "mistake": "Says 3 + 4: works left to right."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 400 − 125?",
+   "look_for": {
+    "right": "5: 42 · 6: 275 · 7: 4 × 2",
+    "mistake": "Writes 325: takes the smaller digit from the bigger one."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Parentheses first, then × and ÷, then + and −.",
+   "ask": "Why do we estimate first?",
+   "look_for": {
+    "right": "So we can check the answer is about right.",
+    "mistake": "Skipping the estimate."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Do the parentheses first.",
+   "ask": "What is 8 + 4?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Doing 4 × 3 first: 20."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Line up the columns and add.",
+   "ask": "What is 2,345 + 1,786?",
+   "look_for": {
+    "right": "4,131",
+    "mistake": "Forgetting to carry: 3,021."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply by 4, then by 20, and add.",
+   "ask": "What is 56 × 24?",
+   "look_for": {
+    "right": "1,344",
+    "mistake": "Gets 336: uses 56 × 2, not 56 × 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Do the parentheses first, then multiply, then subtract.",
+   "ask": "What is 20 − (3 + 5) × 2?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Gets 24: does 20 − 8 before multiplying by 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write 7.5 as 7.50.",
+   "ask": "What is 7.5 − 2.38?",
+   "look_for": {
+    "right": "5.12",
+    "mistake": "Writing 5.28 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply before you add.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26.",
+    "mistake": "Agrees with 50: adds 6 + 4 first, then multiplies."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Round each number.",
+   "ask": "What is 50 × 30?",
+   "look_for": {
+    "right": "b) 1,500 (50 × 30)",
+    "mistake": "Picks 15,000: writes one zero too many."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "In 3 × (5 + 2), which part do you do first?",
+   "look_for": {
+    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "mistake": "Gets 17 for item 1: does 3 × 5 first, then adds 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which expressions make 24?",
+   "look_for": {
+    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "mistake": "Circles 2 + 4 × 4: adds first and gets 24."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is (6 + 9) ÷ 3?",
+   "look_for": {
+    "right": "1: 5 · 2: 1,081",
+    "mistake": "Doing 9 ÷ 3 first: 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the total cans, then subtract.",
+   "ask": "How many cans are left?",
+   "look_for": {
+    "right": "164 (15 × 24 = 360; 360 − 196 = 164)",
+    "mistake": "Says 360: finds the total cans but does not subtract 196."
+   }
+  }
+ ]
+}

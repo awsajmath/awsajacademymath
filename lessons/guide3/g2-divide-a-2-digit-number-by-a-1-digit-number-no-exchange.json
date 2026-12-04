@@ -1,0 +1,194 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide a 2-digit number: the tens first, then the ones.",
+   "ask": "What do we divide first?",
+   "look_for": {
+    "right": "The tens, then the ones.",
+    "mistake": "Counting the counters, not their value."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 10 × 4?",
+   "look_for": {
+    "right": "1: 15 · 2: 40 · 3: 60 · 4: 346",
+    "mistake": "Writes 14 for box 2: adds 10 + 4 instead of multiplying."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What number goes in the box: 40 + ___ = 100?",
+   "look_for": {
+    "right": "1: 15 · 2: 40 · 3: 60 · 4: 346",
+    "mistake": "Writes 6 for box 3: uses 4 + 6 = 10 and forgets the tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How do you split 63 into tens and ones?",
+   "look_for": {
+    "right": "A: 60 + 3 · B: 2 · C: 20",
+    "mistake": "Writes 6 + 3 for A: forgets the 6 is 6 tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 60 ÷ 3?",
+   "look_for": {
+    "right": "A: 60 + 3 · B: 2 · C: 20",
+    "mistake": "Writes 2 for C: forgets that 6 tens ÷ 3 is 2 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Share the tens, then share the ones.",
+   "ask": "What is 63 ÷ 3?",
+   "look_for": {
+    "right": "21",
+    "mistake": "Writing 2 for the tens: forgetting they are tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I share 39 into 3 rows and count 1 row.",
+   "ask": "What is 39 ÷ 3?",
+   "look_for": {
+    "right": "13",
+    "mistake": "Writes 3: counts the ones in a row but not the ten."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split 84 into tens and ones, then divide each part.",
+   "ask": "What is 84 ÷ 4?",
+   "look_for": {
+    "right": "20 + 1 = 21",
+    "mistake": "Writes 2 for 80 ÷ 4: forgets the 8 is 8 tens."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Split 36 into 30 and 6, then share each part.",
+   "ask": "How many dates does each friend get?",
+   "look_for": {
+    "right": "12 (30 ÷ 3 = 10, 6 ÷ 3 = 2)",
+    "mistake": "Writes 33: takes away 3 instead of sharing."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Share the tens first, then share the ones.",
+   "ask": "What is 48 ÷ 4?",
+   "look_for": {
+    "right": "12 (1 ten and 2 ones in each row)",
+    "mistake": "Writes 21: swaps the tens and ones in each row."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split 66 into tens and ones, then divide each part.",
+   "ask": "What is 66 ÷ 2?",
+   "look_for": {
+    "right": "30 + 3 = 33",
+    "mistake": "Writes 3 for 60 ÷ 2: forgets the 6 is 6 tens."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's check Tiny: divide the tens, then the ones.",
+   "ask": "What is 44 ÷ 4?",
+   "look_for": {
+    "right": "False. 4 tens ÷ 4 = 1 ten, 4 ones ÷ 4 = 1 one. 44 ÷ 4 = 11.",
+    "mistake": "Circles True: divides each 4 by 2, not by 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look for the fact that divides 6 by 3.",
+   "ask": "Which fact helps you find 60 ÷ 3?",
+   "look_for": {
+    "right": "b) 6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens = 20",
+    "mistake": "Circles c) 60 − 3 = 57: picks it because it shows 60 and 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 69 ÷ 3?",
+   "look_for": {
+    "right": "1: 34 · 2: 20 + 3 = 23 · 3: 32 (90 ÷ 3 = 30, 6 ÷ 3 = 2) · 4: 21 (3 children: 60 ÷ 3 = 20, 3 ÷ 3 = 1)",
+    "mistake": "Writing 20 only: forgetting the ones."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many stickers does each child get?",
+   "look_for": {
+    "right": "1: 34 · 2: 20 + 3 = 23 · 3: 32 (90 ÷ 3 = 30, 6 ÷ 3 = 2) · 4: 21 (3 children: 60 ÷ 3 = 20, 3 ÷ 3 = 1)",
+    "mistake": "Dividing by 2: forgetting Omar."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 64 ÷ 2?",
+   "look_for": {
+    "right": "30 + 2 = 32",
+    "mistake": "Writes 30: divides the tens and forgets the 4 ones."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Split 86 into tens and ones, then divide each part.",
+   "ask": "What is 86 ÷ 2?",
+   "look_for": {
+    "right": "80 and 6; 40 + 3 = 43",
+    "mistake": "Writing 8 and 6 for the parts."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work out each one and look for 11.",
+   "ask": "Which answers are 11?",
+   "look_for": {
+    "right": "a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8 (64 ÷ 4 = 16)",
+    "mistake": "Misses d): thinks 88 ÷ 8 is 1, like 8 ÷ 8."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Split 48 into 40 and 8, then share each part.",
+   "ask": "How many pencils does each teacher get?",
+   "look_for": {
+    "right": "12 (40 ÷ 4 = 10, 8 ÷ 4 = 2)",
+    "mistake": "Writes 44: takes away 4 instead of sharing."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work out both sides, then compare.",
+   "ask": "Which sign goes between 88 ÷ 4 and 66 ÷ 3?",
+   "look_for": {
+    "right": "= (both are 22)",
+    "mistake": "Writing > because 88 is bigger."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Think about which part of the number we share first.",
+   "ask": "Do we divide the tens or the ones first?",
+   "look_for": {
+    "right": "a) the tens",
+    "mistake": "Circles the ones: starts with the ones, like in column addition."
+   }
+  }
+ ]
+}

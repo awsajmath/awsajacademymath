@@ -1,0 +1,185 @@
+{
+ "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to divide a 4-digit number by a 1-digit number using short division.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to divide a 4-digit number by a 1-digit number using short division.",
+    "mistake": "Leaves out the 0 placeholder: writes 8,416 ÷ 4 = 214."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the total: 0.50, 0.50, 0.25 and 0.05?",
+   "look_for": {
+    "right": "1: 54 · 2: 9 · 3: 500 · 4: QR 1.30",
+    "mistake": "Writes QR 1.25: forgets the 0.05."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the total: 0.50, 0.50, 0.25 and 0.05?",
+   "look_for": {
+    "right": "1: 54 · 2: 9 · 3: 500 · 4: QR 1.30",
+    "mistake": "Writes QR 1.25: forgets the 0.05."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 480 ÷ 4?",
+   "look_for": {
+    "right": "5: 120 · 6: 282 · 7: 10",
+    "mistake": "Writes 12: forgets the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 480 ÷ 4?",
+   "look_for": {
+    "right": "5: 120 · 6: 282 · 7: 10",
+    "mistake": "Writes 12: forgets the 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Where do we start in short division?",
+   "look_for": {
+    "right": "With the thousands, on the left.",
+    "mistake": "Starts with the ones."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Share the thousands first, then the hundreds, tens and ones.",
+   "ask": "How many pencils are in each box?",
+   "look_for": {
+    "right": "6,396 ÷ 3 = 2,132 pencils",
+    "mistake": "Writes 2,312: puts the digits in the wrong order."
+   }
+  },
+  {
+   "n": 8,
+   "say": "There are no 4s in 1 ten, so write 0 in the tens.",
+   "ask": "What is 8,416 ÷ 4?",
+   "look_for": {
+    "right": "8,416 ÷ 4 = 2,104",
+    "mistake": "Writes 214: leaves out the 0."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Divide, multiply, subtract, bring down, in every place.",
+   "ask": "What is 5,372 ÷ 4?",
+   "look_for": {
+    "right": "5,372 ÷ 4 = 1,343",
+    "mistake": "Writes 1,010: drops the remainder 1 each time instead of exchanging it."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Divide each place in turn.",
+   "ask": "What is 4,862 ÷ 2?",
+   "look_for": {
+    "right": "2,431",
+    "mistake": "Starts with the ones and writes the digits backwards."
+   }
+  },
+  {
+   "n": 11,
+   "say": "There are no 3s in 1 ten, so write 0 in the tens.",
+   "ask": "What is 6,318 ÷ 3?",
+   "look_for": {
+    "right": "6,318 ÷ 3 = 2,106",
+    "mistake": "Writes 216: leaves out the 0."
+   }
+  },
+  {
+   "n": 12,
+   "say": "5 ÷ 6 is 0 groups with 5 left, so write 0 in the tens.",
+   "ask": "What is 7,254 ÷ 6?",
+   "look_for": {
+    "right": "7,254 ÷ 6 = 1,209",
+    "mistake": "Writes 129: leaves out the 0."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check Tiny's idea with short division.",
+   "ask": "Can we work out 3,150 ÷ 7?",
+   "look_for": {
+    "right": "No. 3,150 ÷ 7 = 450",
+    "mistake": "Agrees with Tiny: stops because 3 is less than 7."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 6,115 ÷ 5?",
+   "look_for": {
+    "right": "6,115 ÷ 5 = 1,223",
+    "mistake": "Writes 1,001: does not exchange the remainders."
+   }
+  },
+  {
+   "n": 17,
+   "say": "There are no 7s in 4 thousands, so start with 49 hundreds.",
+   "ask": "What is 4,914 ÷ 7?",
+   "look_for": {
+    "right": "4,914 ÷ 7 = 702",
+    "mistake": "Writes 72: leaves out the 0 in the tens."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Equal parts means divide.",
+   "ask": "What is one part of 7,365?",
+   "look_for": {
+    "right": "7,365 ÷ 5 = 1,473",
+    "mistake": "Multiplies 7,365 by 5."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Undo the division with multiplication.",
+   "ask": "What was Amir's number?",
+   "look_for": {
+    "right": "1,045 × 6 = 6,270",
+    "mistake": "Divides 1,045 by 6 instead of multiplying."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Divide one place at a time, from the thousands.",
+   "ask": "What is 9,306 ÷ 3?",
+   "look_for": {
+    "right": "0 in the tens. 9,306 ÷ 3 = 3,102",
+    "mistake": "Writes 312: leaves out the 0."
+   }
+  }
+ ]
+}

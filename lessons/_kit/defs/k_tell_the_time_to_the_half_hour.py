@@ -17,6 +17,9 @@ def one(kind, s=120):
 HP = fr("It is half past {B}.")
 BETW = fr("The hour hand is between {B} and {B}.")
 
+# picture fixes (4 Dec, Tim): every clock is the ONE shared clock (clock.py), at least 3.5 cm on paper
+from defs._k_picfix import kclk as clk, kblank as blank, kclocks as clocks  # noqa: E402
+
 WARM4 = [
     Wm(wq("Count the balls.", nc(group("ball", 8, s=56, per=4)), "{B}"), "8", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the turn.", turn("up", 0.5, s=150)) + f'<p class="frame">{pick("quarter turn", "half turn")}</p>', "half turn",
@@ -24,6 +27,7 @@ WARM4 = [
     Wm(wq("Circle the <b>bigger</b> number.") + choices([9, 4]), "9", "Circle the bigger number: 9 or 4.", "Compare", "last month"),
     calc("6 + 2 =", "8", "Addition", "last month"),
 ]
+
 
 L = dict(
     id="K_Tell_the_time_to_the_half_hour", warm_h=30, check_h=48,
@@ -89,7 +93,7 @@ L["guide"] = guide(
     avoid="Minutes past, digital times, “quarter”. Leaving the hour hand on a number.",
     strands=["counting (fluency)", "position (last week)", "compare (last month)", "addition (last month)"],
     checks=["4 o’clock.", "The long hand is the minute hand.", "Halfway between 5 and 6."],
-    gate="if “halfway between two numbers” is not secure, run the TA pre-teach number line first (halfway between 5 and 6, 9 and 10).",
+    gate="if “halfway between two numbers” is not secure, run the instructional assistant pre-teach number line first (halfway between 5 and 6, 9 and 10).",
     vocab=[("half past", "the minute hand points to 6"), ("halfway", "in the middle"), ("hour hand", "the short hand")],
     words=["“Where is the long hand? On 6: half past.”", "“The short hand is between which 2 numbers?”",
            "“Which number has it just passed?”", "“It is half past ___.”"],
@@ -123,7 +127,7 @@ attach(L, {
           "Frame: “The minute hand is long.”", "Lay 2 pencils side by side.", "Circling short. Response: “The minute hand is the long hand.”", tools=[CLK(3)]),
         N("In this problem we find halfway between 5 and 6.", "Halfway is in the middle of 2 numbers.", ["Find 5 and 6.", "The arrow is in the middle.", "Write 6."],
           "Frame: “It is halfway between 5 and 6.”", "Walk along a floor number line and stop halfway.", "Writing 5. Response: “5 and what?”",
-          stuck="Gate: if halfway is not secure, run the TA pre-teach number line first."),
+          stuck="Gate: if halfway is not secure, run the instructional assistant pre-teach number line first."),
     ],
     "ido": [
         N("In this problem we read half past 1.", "The long hand has gone half way round, to 6. The short hand has gone half way from 1 to 2. It has passed 1, so it is half past 1.",
@@ -204,7 +208,7 @@ _SUP = {
     "prereq": [dict(concrete=["Set a pupil clock to 4 o’clock.", "Long hand on 12, short hand on 4.", "Read the short hand: 4."],
                     visual=["Point to the short hand. Follow it to the number: 4."], say="“Long hand on 12: o’clock. Short hand on 4: 4 o’clock.”", tools=[CLK(4)]),
                dict(concrete=["Lay a long pencil and a short pencil side by side.", "The long one is the minute hand.", "Point to the long hand on a pupil clock."],
-                    visual=["Trace the long hand in blue.", "Circle long."], say="“The minute hand is the long hand.”", tools=[CLK(3)]),
+                    visual=["Trace the long hand in red.", "Circle long."], say="“The minute hand is the long hand.”", tools=[CLK(3)]),
                dict(concrete=["Walk from 5 to 6 on a floor number line.", "Stop in the middle.", "You are halfway between 5 and 6."],
                     visual=["Point to 5 and 6 on the line.", "The arrow is in the middle: write 6."], say="“Halfway between 5 and 6.”",
                     tools=[{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}])],
@@ -271,7 +275,7 @@ set_best(L, {
     ],
     "prereq": [
         [CL(4, 0), {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [4]}],
-        [CL(3, 0), {"k": "unitmeasure", "mode": "length", "items": [{"name": "minute hand", "len": 8, "color": "blue"}, {"name": "hour hand", "len": 5, "color": "red"}]}],
+        [CL(3, 0), {"k": "unitmeasure", "mode": "length", "items": [{"name": "minute hand", "len": 8, "color": "red"}, {"name": "hour hand", "len": 5, "color": "blue"}]}],
         [{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}, {"k": "numbertrack", "from": 3, "to": 8, "marker": 5}],
     ],
     "ido": [HP(1), HP(7)],

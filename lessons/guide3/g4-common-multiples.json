@@ -1,0 +1,194 @@
+{
+ "slug": "g4-common-multiples",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find common multiples of two numbers.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find common multiples of two numbers.",
+    "mistake": "Says the first common multiple is always the two numbers multiplied: 6 × 10 = 60."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 638 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 63 · 2: 640 · 3: 933 · 4: 4",
+    "mistake": "Writes 630: rounds down when the ones digit is 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 638 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 63 · 2: 640 · 3: 933 · 4: 4",
+    "mistake": "Writes 630: rounds down when the ones digit is 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which numbers are multiples of 6?",
+   "look_for": {
+    "right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20",
+    "mistake": "Circles 16 and 32: thinks every even number is a multiple of 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which numbers are multiples of 6?",
+   "look_for": {
+    "right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20",
+    "mistake": "Circles 16 and 32: thinks every even number is a multiple of 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is a common multiple of 2 and 5?",
+   "look_for": {
+    "right": "10, because it is in the 2 and the 5 times tables.",
+    "mistake": "Gives a common factor, like 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Look for the numbers that are shaded and ringed.",
+   "ask": "What are the common multiples of 4 and 10?",
+   "look_for": {
+    "right": "20, 40, 60, 80 and 100",
+    "mistake": "Writes 10 and 30 too: takes every ringed number, not only shaded and ringed."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count in 3s and in 5s, then ring the numbers in both lists.",
+   "ask": "What are the common multiples of 3 and 5?",
+   "look_for": {
+    "right": "3s: 3 to 30. 5s: 5 to 50. Common multiples: 15 and 30",
+    "mistake": "Writes 8: adds 3 + 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "List the multiples of 12 and check each one in the 8 times table.",
+   "ask": "What is the first common multiple of 8 and 12?",
+   "look_for": {
+    "right": "24 (the next is 48)",
+    "mistake": "Writes 96: multiplies 8 × 12."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count in 3s and count in 7s.",
+   "ask": "What are the common multiples of 3 and 7?",
+   "look_for": {
+    "right": "3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
+    "mistake": "Writes 10: adds 3 + 7."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check two things: is it even, and is it in the 9 times table.",
+   "ask": "Where does each number go in the Venn diagram?",
+   "look_for": {
+    "right": "Multiples of 2 only: 4, 14, 40. Both: 18, 36. Multiples of 9 only: 9, 27, 45",
+    "mistake": "Puts 9 in both parts: 9 is not even."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check Tiny's idea: list the multiples of 6 and 10.",
+   "ask": "Is Tiny right, and what is the first common multiple?",
+   "look_for": {
+    "right": "No. 60 is a common multiple, but 30 comes first (6 × 5 and 10 × 3)",
+    "mistake": "Agrees with Tiny: multiplies 6 × 10."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the first time that is in both lists.",
+   "ask": "When do the buses next leave together?",
+   "look_for": {
+    "right": "8:30 (30 is the first common multiple of 10 and 15)",
+    "mistake": "Says 8:25: adds 10 + 15."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the first three common multiples of 3 and 6?",
+   "look_for": {
+    "right": "1: 6, 12, 18 · 2: No. 40 is the first common multiple (8 × 5 and 10 × 4)",
+    "mistake": "Writes 18, 36, 54: starts with 3 × 6."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Keep the same step each time.",
+   "ask": "What are the common multiples of 3 and 9?",
+   "look_for": {
+    "right": "3s: 3 to 30. 9s: 9 to 90. Common multiples: 9, 18 and 27",
+    "mistake": "Writes 27 only: misses 9 and 18."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check both times tables, because one is not enough.",
+   "ask": "Is 20 a common multiple of 4 and 6?",
+   "look_for": {
+    "right": "True (4 × 9, 9 × 4), False (20 is not in the 6 times table), True (3 × 10, 5 × 6)",
+    "mistake": "Says True: checks only the 4 times table."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A common multiple is shaded and ringed.",
+   "ask": "What are the common multiples of 6 and 9?",
+   "look_for": {
+    "right": "18, 36 and 54",
+    "mistake": "Writes 54 only: misses 18 and 36."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The first common multiple is the smallest one.",
+   "ask": "What is the first common multiple of 9 and 12?",
+   "look_for": {
+    "right": "b) 36",
+    "mistake": "Picks a) 108: multiplies 9 × 12."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find multiples of 9 that are also multiples of 5.",
+   "ask": "Which common multiple of 5 and 9 is between 60 and 100?",
+   "look_for": {
+    "right": "90 (45 is too small, 135 is too big)",
+    "mistake": "Writes 45: stops at the first common multiple and does not check 60 to 100."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g2-how-many-ways",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find all the ways to pick 1 from each group.",
+   "ask": "How many ways can you pair 3 hats and 2 scarves?",
+   "look_for": {
+    "right": "6 ways: 3 × 2 = 6.",
+    "mistake": "Adding: 3 + 2 = 5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 34 + 25?",
+   "look_for": {
+    "right": "1: 59 · 2: 5 sides (a pentagon) · 3: 26 dirhams · 4: 7:30 (half past 7)",
+    "mistake": "Writes 14 for box 1: adds all 4 digits, 3 + 4 + 2 + 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "1: 59 · 2: 5 sides (a pentagon) · 3: 26 dirhams · 4: 7:30 (half past 7)",
+    "mistake": "Writes 8:30 for box 4: reads the hour the short hand is going to."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 2 + 2 + 2?",
+   "look_for": {
+    "right": "A: 6 · B: 6 · C: 16",
+    "mistake": "Writes 222 for A: writes the 2s side by side instead of adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 3 × 2?",
+   "look_for": {
+    "right": "A: 6 · B: 6 · C: 16",
+    "mistake": "Writing 5 for 3 × 2: adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Keep 1 item the same and change the other, so we miss none.",
+   "ask": "What is 3 × 2?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Says 5: adds 3 + 2 instead of multiplying."
+   }
+  },
+  {
+   "n": 7,
+   "say": "For every hat there are 2 scarves.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "6 ways. 2 + 2 + 2 = 6. 3 × 2 = 6.",
+    "mistake": "Answering 5: adding 3 + 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "For every hat there are 3 scarves.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "For every hat, there are 3 scarves. 4 × 3 = 12 ways.",
+    "mistake": "Answering 7: adding 4 + 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the number that makes 8 × ___ = 24.",
+   "ask": "How many sauces are there?",
+   "look_for": {
+    "right": "3 sauces (8 × 3 = 24)",
+    "mistake": "Answering 16: working out 24 − 8."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Match each fruit with each drink, so we miss none.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "For every fruit, there are 2 drinks. 4 × 2 = 8 ways.",
+    "mistake": "Missing a way, like banana and milk."
+   }
+  },
+  {
+   "n": 11,
+   "say": "For every shirt there are 2 shorts.",
+   "ask": "How many outfits are there?",
+   "look_for": {
+    "right": "3 × 2 = 6 outfits",
+    "mistake": "Writing 5: adding."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Let's check Mo: match each shirt with each pair of shorts.",
+   "ask": "Is Mo correct?",
+   "look_for": {
+    "right": "No. For every shirt there are 3 shorts. 4 × 3 = 12 outfits.",
+    "mistake": "Circles Yes: adds 4 + 3 like Mo instead of multiplying."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the number that makes 2 × ___ = 10.",
+   "ask": "How many fillings are there?",
+   "look_for": {
+    "right": "5 fillings (2 × 5 = 10)",
+    "mistake": "Writing 8: working out 10 − 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many ways for 2 hats and 2 scarves?",
+   "look_for": {
+    "right": "1: 2 × 2 = 4 ways · 2: 3 × 2 = 6 ways · 3: 4 × 2 = 8 outfits · 4: No. 4 × 5 = 20 outfits. We multiply, we do not add.",
+    "mistake": "Writing 3 + 2 = 5 in problem 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Sam correct?",
+   "look_for": {
+    "right": "1: 2 × 2 = 4 ways · 2: 3 × 2 = 6 ways · 3: 4 × 2 = 8 outfits · 4: No. 4 × 5 = 20 outfits. We multiply, we do not add.",
+    "mistake": "Agreeing with Sam: adding, not multiplying."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many combinations for 3 hats and 2 scarves?",
+   "look_for": {
+    "right": "1: 3 × 2 = 6 · 2: No. For every fruit there are 3 drinks: 5 × 3 = 15.",
+    "mistake": "Writes 3 + 2 = 5 for 1: adds instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the number that makes 2 × ___ = 10.",
+   "ask": "How many fillings are there?",
+   "look_for": {
+    "right": "5 fillings (2 × 5 = 10)",
+    "mistake": "Writing 8: working out 10 − 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Keep 1 hat the same and change the scarf.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "blue + green, blue + yellow, blue + purple. 6 ways (2 × 3 = 6).",
+    "mistake": "Writes 5 ways: does not match blue with all 3 scarves."
+   }
+  },
+  {
+   "n": 19,
+   "say": "For every sandwich there are 3 juices.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "5 × 3 = 15 ways",
+    "mistake": "Writing 8: adding."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the number that makes 3 × ___ = 12.",
+   "ask": "How many scarves are there?",
+   "look_for": {
+    "right": "4 scarves",
+    "mistake": "Writing 9: working out 12 − 3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Multiply all 3 groups.",
+   "ask": "How many ways are there?",
+   "look_for": {
+    "right": "2 × 3 × 2 = 12 ways",
+    "mistake": "Writing 7: adding."
+   }
+  }
+ ]
+}

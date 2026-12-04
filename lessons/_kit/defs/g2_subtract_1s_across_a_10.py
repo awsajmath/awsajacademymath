@@ -85,7 +85,7 @@ L["guide"] = guide(
     avoid="Counting back in 1s on fingers; taking the small digit from the big one (95 − 8 = 93); the column method (not yet).",
     strands=["number bonds to 10 (fluency)", "subtract 1s (last week)", "place value (last month)", "money (last term)"],
     checks=["36 − 6 = 30.", "8 = 5 + 3.", "50 − 3 = 47."],
-    gate="if a student cannot find the ten just before (36 − ___ = 30), run the TA pre-teach first with ten frames.",
+    gate="if a student cannot find the ten just before (36 − ___ = 30), run the instructional assistant pre-teach first with ten frames.",
     vocab=[("partition", "split a number into parts"), ("multiple of 10", "10, 20, 30, 40 ..."), ("number line", "a line with numbers in order")],
     words=["“Do the ones run out?”", "“What is the ten just before?”", "“How much more do we subtract?”"],
     routine="Check the ones → find the ten before → split the ones → jump back to the 10 → jump the rest.",
@@ -118,7 +118,7 @@ attach(L, {
           "Frame: “8 is 5 and ___.”", "8 cubes; break off 5.", "Writing 13. Response: “The parts make 8.”", tools=[PW_T(8, [5, "?"])]),
         N("In this problem we subtract from a ten.", "50 − 3: take 3 from a ten, 7 is left: 47.", ["10 − 3 = 7.", "4 tens are left.", "47."],
           "Frame: “50 − 3 = ___.”", "5 full ten frames; cross out 3.", "Writing 53. Response: “Subtract makes it less.”",
-          stuck="Gate: if bonds to 10 are not secure, run the TA pre-teach.", tools=[NL_T(45, 50, 1)]),
+          stuck="Gate: if bonds to 10 are not secure, run the instructional assistant pre-teach.", tools=[NL_T(45, 50, 1)]),
     ],
     "ido": [
         N("In this problem we take from a ten.", "There are only 2 ones, so the ones run out. We take the 2 ones (30), then 3 more from a ten (27).",

@@ -1,0 +1,23 @@
+{"slug": "g3-estimate-answers",
+ "slides": [
+  {"n": 1, "say": "Today we estimate by rounding and use the estimate to check.", "ask": "What is an estimate?", "look_for": {"right": "An answer that is close, not exact.", "mistake": "Thinks the exact answer is wrong if it is not the same as the estimate."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 4 × 8?", "look_for": {"right": "1: 32 · 2: 4,450 · 3: 316 · 4: 3 quarters", "mistake": "Writes 3,550 for 1,000 more: changes the hundreds."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which digit changes when we add 1,000?", "look_for": {"right": "1: 32 · 2: 4,450 · 3: 316 · 4: 3 quarters", "mistake": "Writes 324 for 531 − 215: takes 1 from 5 in the ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Is 437 before or after 450?", "look_for": {"right": "5: 400 · 6: 800 · 7: 63", "mistake": "Writes 500 for 437: rounds up every time."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Which hundred is 795 nearer to?", "look_for": {"right": "5: 400 · 6: 800 · 7: 63", "mistake": "Writes 513 for 37 + 26: does not exchange."}},
+  {"n": 6, "say": "Round each number, then add or subtract the rounded numbers.", "ask": "Why do we round before we estimate?", "look_for": {"right": "Round numbers are quick and easy to add.", "mistake": "Rounds 437 to 500: thinks rounding always goes up."}},
+  {"n": 7, "say": "I round each price to find about how much Ron spends.", "ask": "What is 400 + 300?", "look_for": {"right": "QR 700: yes, about QR 700 is less than QR 900.", "mistake": "Rounds 266 down to 200: looks only at the hundreds digit."}},
+  {"n": 8, "say": "I round each number to the nearest 1,000.", "ask": "Is 5,867 past halfway to 6,000?", "look_for": {"right": "6,000 − 2,000 = 4,000", "mistake": "Rounds 5,867 down to 5,000."}},
+  {"n": 9, "say": "I estimate first, then find the exact answer.", "ask": "Is 952 close to 1,000?", "look_for": {"right": "Estimate 1,000, exact 952: yes, it is close.", "mistake": "Says 952 is wrong because it is not 1,000."}},
+  {"n": 10, "say": "Round each number to the nearest 1,000.", "ask": "What is the hundreds digit in 3,612?", "look_for": {"right": "2,000 + 4,000 = 6,000", "mistake": "Rounds 3,612 down to 3,000."}},
+  {"n": 11, "say": "Round both numbers to find the best estimate.", "ask": "Is 498 nearer 400 or 500?", "look_for": {"right": "b) 800 (500 + 300)", "mistake": "Circles 700: rounds 498 down."}},
+  {"n": 12, "say": "Kim rounds to 100s and Mo rounds to 1,000s.", "ask": "Which estimate is nearer 5,845?", "look_for": {"right": "Kim: 3,500 + 2,400 = 5,900; Mo: 5,000; Kim's is closer.", "mistake": "Thinks rounding to 1,000s is always better."}},
+  {"n": 13, "say": "Ali says 4,527 + 1,386 = 3,141.", "ask": "Is 3,141 close to 5,900?", "look_for": {"right": "5,900: no, Ali subtracted; the exact answer is 5,913.", "mistake": "Agrees with Ali without estimating."}},
+  {"n": 14, "say": "Now estimate on page 4.", "ask": "Is 682 before or after 650?", "look_for": {"right": "1: 900; exact 901 · 2: 700 · 3: 3,800; exact 3,794 books · 4: a), b) and d) are about 600 (c is about 800)", "mistake": "Circles 600 for box 2: rounds 682 down."}},
+  {"n": 15, "say": "Let's check your estimates.", "ask": "Is 3,794 close to 3,800?", "look_for": {"right": "1: 900; exact 901 · 2: 700 · 3: 3,800; exact 3,794 books · 4: a), b) and d) are about 600 (c is about 800)", "mistake": "Does only the estimate in box 3 and skips the exact answer."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is 1,002 close to your estimate?", "look_for": {"right": "1: 600 + 400 = 1,000 · 2: Yes, 1,002 is close to 1,000.", "mistake": "Says no because 1,002 is not equal to 1,000."}},
+  {"n": 17, "say": "Round each number to the nearest 100.", "ask": "Is 312 nearer 300 or 400?", "look_for": {"right": "800 − 300 = 500", "mistake": "Rounds 312 up to 400."}},
+  {"n": 18, "say": "Round each number to the nearest 1,000.", "ask": "What is the hundreds digit in 3,195?", "look_for": {"right": "5,000 + 3,000 = 8,000", "mistake": "Rounds 3,195 up to 4,000."}},
+  {"n": 19, "say": "Round both numbers to check each sentence.", "ask": "What is 4,000 − 1,000?", "look_for": {"right": "True (600 + 300); False (4,000 − 1,000 = 3,000)", "mistake": "Circles True for the second one: rounds 3,812 down to 3,000 and 1,490 up to 2,000."}},
+  {"n": 20, "say": "Sam says 2,568 + 1,745 = 3,213.", "ask": "What is 2,600 + 1,700?", "look_for": {"right": "About 4,300: 3,213 is far away; exact 4,313.", "mistake": "Works out the exact sum but cannot say why Sam is wrong."}}
+ ]}

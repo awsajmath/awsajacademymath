@@ -1,0 +1,212 @@
+{
+ "slug": "g2-measure-mass-in-kilograms-and-grams",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a mass in kilograms and grams.",
+   "ask": "How many grams are in 1 kg?",
+   "look_for": {
+    "right": "1,000 g",
+    "mistake": "Thinking each interval is 1 g."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 81 − 47?",
+   "look_for": {
+    "right": "1: 20 · 2: 6:15 · 3: 34 · 4: 900",
+    "mistake": "Writing 46: taking 1 from 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What comes next: 600, 700, 800?",
+   "look_for": {
+    "right": "1: 20 · 2: 6:15 · 3: 34 · 4: 900",
+    "mistake": "Writes 801 for box 4: counts on in 1s, not 100s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many grams are in 1 kilogram?",
+   "look_for": {
+    "right": "A: 1,000 · B: 100 · C: 300",
+    "mistake": "Writes 100 for A: forgets kilo means 1,000."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 1,000 ÷ 10?",
+   "look_for": {
+    "right": "A: 1,000 · B: 100 · C: 300",
+    "mistake": "Writes 10 for B: divides 100 by 10, not 1,000."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Share 1,000 g by the intervals, then count on from the kg.",
+   "ask": "If 1 kg has 10 intervals, what is each worth?",
+   "look_for": {
+    "right": "100 g",
+    "mistake": "Thinking each interval is 1 g."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The arrow points right at 3.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "3 kg",
+    "mistake": "Writes 3 g: reads the number but uses the wrong unit."
+   }
+  },
+  {
+   "n": 8,
+   "say": "10 intervals share 1,000 g.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "100 g",
+    "mistake": "Writes 10 g: divides 100 by 10, not 1,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the kg first, then count the 100 g intervals.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "2 kg 100 g",
+    "mistake": "Writes 2 kg 1 g: counts the interval as 1 g, not 100 g."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Start at 1 kg, then count on in 100 g intervals.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "1 kg 500 g",
+    "mistake": "Writes 5 kg: counts the intervals as kilograms."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start at 1 kg, then count on in 100 g intervals.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "1 kg 300 g",
+    "mistake": "Writes 1 kg 3 g: counts each interval as 1 g, not 100 g."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at 1 kg and count 3 marks on.",
+   "ask": "Where do you draw the arrow?",
+   "look_for": {
+    "right": "An arrow on the 3rd mark after 1 kg.",
+    "mistake": "Counting 3 marks from the left end."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Change 1 kg to grams, then compare.",
+   "ask": "Which mass is heavier?",
+   "look_for": {
+    "right": "1 kg (1 kg = 1,000 g)",
+    "mistake": "Circles 900 g: thinks 900 is more than 1."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the mass in problem 1?",
+   "look_for": {
+    "right": "1: 2 kg · 2: 3 kg 400 g · 3: An arrow on the 8th mark after 1 kg.",
+    "mistake": "Writes 2 g for 1: reads the number but uses the wrong unit."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Where is the arrow for 1 kg 800 g?",
+   "look_for": {
+    "right": "1: 2 kg · 2: 3 kg 400 g · 3: An arrow on the 8th mark after 1 kg.",
+    "mistake": "Draws the arrow on the 7th mark: counts the 1 kg mark as 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "100 g; 1 kg 500 g",
+    "mistake": "Writes 1 kg 5 g: counts each interval as 1 g, not 100 g."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change 1 kg to grams, then compare.",
+   "ask": "Which mass is heavier?",
+   "look_for": {
+    "right": "1 kg (1 kg = 1,000 g)",
+    "mistake": "Circles 900 g: thinks 900 is more than 1."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Start at 1 kg, then count on in 100 g intervals.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "1 kg 700 g",
+    "mistake": "Writes 7 kg: counts the intervals as kilograms."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think about how heavy a pencil is.",
+   "ask": "Which unit fits a pencil?",
+   "look_for": {
+    "right": "g",
+    "mistake": "Circles kg: thinks 5 is small, so any unit fits."
+   }
+  },
+  {
+   "n": 20,
+   "say": "5 intervals share 1,000 g.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "200 g",
+    "mistake": "Writes 100: thinks every interval is 100 g, not 1,000 ÷ 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "There are 5 intervals, so find what each one is worth first.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "2 kg 600 g",
+    "mistake": "Writes 2 kg 300 g: counts each interval as 100 g, not 200 g."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Read the numbers, not how far the arrow goes.",
+   "ask": "Which box is heavier?",
+   "look_for": {
+    "right": "3; 5; B",
+    "mistake": "Agrees with Tiny: looks at how far the arrow turns, not the numbers."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Change 1 kg to grams, then compare.",
+   "ask": "Which mass is heavier?",
+   "look_for": {
+    "right": "1 kg; 1,000",
+    "mistake": "Circles 900 g: thinks 900 is more than 1."
+   }
+  }
+ ]
+}

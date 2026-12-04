@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “It is a right angle.”", "Check with a paper corner.", "A slanted line. Response: “Check with the paper corner.”", tell="“90 is in the middle.”", tools=[PR(90)]),
         N("In this problem we compare 35° with 90°.", "35 is less than 90, so the angle is acute.", ["Compare 35 and 90.", "Circle smaller.", "Circle acute."],
           "Pre-teach acute = smaller than 90°.", "Paper right angle.", "Circling obtuse. Response: “Smaller than 90 is acute.”", tell="“Acute is smaller than 90°.”", tools=[AN(35)]),
-        N("In this problem we draw 65° (test question).", "The vertex is on the right, so we count from the 0 on the left. 65 is smaller than 90.",
+        N("In this problem we draw 65° (assessment question).", "The vertex is on the right, so we count from the 0 on the left. 65 is smaller than 90.",
           ["Center on the dot.", "0 on the line.", "Count to 65 (60, then 5 small marks).", "Join."], "Frame: “65° is smaller than 90°.”",
           "Show where 65 is: half way between 60 and 70.", "Marking 115. Response: “Which 0 is on your line?”", tell="“65 is half way from 60 to 70.”", tools=[PR(65)]),
         N("In this problem we draw 145°.", "145 is bigger than 90: wide. Count from 0 on the line to 140, then 5 more.",

@@ -1,0 +1,176 @@
+{
+ "slug": "g2-turns-and-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we say the size and the direction of a turn.",
+   "ask": "Which way do clock hands turn?",
+   "look_for": {
+    "right": "Clockwise.",
+    "mistake": "Says counterclockwise: mixes up the two words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4 × 5?",
+   "look_for": {
+    "right": "1: 20 · 2: 3 o’clock · 3: 35 · 4: 74",
+    "mistake": "Writes 64 for 28 + 46: forgets the new ten."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time is it in box 2?",
+   "look_for": {
+    "right": "1: 20 · 2: 3 o’clock · 3: 35 · 4: 74",
+    "mistake": "Says 12 o'clock: reads the long hand as the hour."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is half of 8?",
+   "look_for": {
+    "right": "A: 30 · B: 4 · C: 4",
+    "mistake": "Writes 16 for half of 8: doubles."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many quarters make 1 whole circle?",
+   "look_for": {
+    "right": "A: 30 · B: 4 · C: 4",
+    "mistake": "Writes 26 for A: counts on in 1s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say the size of the turn, then the direction.",
+   "ask": "What turn does the arrow make?",
+   "look_for": {
+    "right": "A quarter turn clockwise, from N to E.",
+    "mistake": "Mixes up clockwise and counterclockwise."
+   }
+  },
+  {
+   "n": 7,
+   "say": "N to E is one quarter, the way clock hands go.",
+   "ask": "Which turn is it?",
+   "look_for": {
+    "right": "a) quarter turn clockwise",
+    "mistake": "Circles b): thinks the turn goes the other way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Counterclockwise goes against the clock hands.",
+   "ask": "Where does Ali face now?",
+   "look_for": {
+    "right": "b) W",
+    "mistake": "Circles E: turns clockwise."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A half turn is 2 quarter turns.",
+   "ask": "Where does the arrow face now?",
+   "look_for": {
+    "right": "S",
+    "mistake": "Says E: makes only a quarter turn."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look at how far the hand goes round the clock.",
+   "ask": "Which turn is it?",
+   "look_for": {
+    "right": "a) quarter turn clockwise",
+    "mistake": "Circles b): thinks the hand turns the other way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turn half each way and see where you face.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "Yes. Both turns end facing the opposite way.",
+    "mistake": "Says no: thinks the direction changes the end."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Where does the arrow face in problem 3?",
+   "look_for": {
+    "right": "1: a) quarter turn clockwise · 2: b) half turn · 3: E · 4: She faces S (quarter turn clockwise to N, then half turn)",
+    "mistake": "Circles W for problem 3: turns the wrong way."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check your You Do answers.",
+   "ask": "Where does Sara face in problem 4?",
+   "look_for": {
+    "right": "1: a) quarter turn clockwise · 2: b) half turn · 3: E · 4: She faces S (quarter turn clockwise to N, then half turn)",
+    "mistake": "Does only 1 turn for Sara: writes N."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Where does Aisha face now?",
+   "look_for": {
+    "right": "E",
+    "mistake": "Writes W: turns counterclockwise."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Turn the way the clock hands go.",
+   "ask": "Where does the arrow face now?",
+   "look_for": {
+    "right": "S",
+    "mistake": "Circles N: turns counterclockwise."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look at how far the hand goes round the clock.",
+   "ask": "Which turn is it?",
+   "look_for": {
+    "right": "b) half turn clockwise",
+    "mistake": "Circles a): counts only from 12 to 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count 3 quarter turns clockwise from N.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "The arrow points to W.",
+    "mistake": "Draws the arrow pointing to E: turns the wrong way."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at how far the hand goes round the clock.",
+   "ask": "Which turn is it?",
+   "look_for": {
+    "right": "c) three-quarter turn clockwise",
+    "mistake": "Circles b): stops counting the quarters at 6."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the quarter turns for each one.",
+   "ask": "Do 2 quarter turns make a three-quarter turn?",
+   "look_for": {
+    "right": "True. True. False (2 quarter turns make a half turn).",
+    "mistake": "Circles True for sentence 3: does not count the quarter turns."
+   }
+  }
+ ]
+}

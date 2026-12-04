@@ -92,7 +92,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method and counting on in ones. Keep it place value thinking.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, money, time, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>40 is 4 tens.</li><li>Add 10s within 100: 45 + 20.</li><li>The tens digit of 342.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot add or subtract 10s within 100, stay there. Run the TA pre-teach first: make 45, add 2 tens; make 42, take 2 tens.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot add or subtract 10s within 100, stay there. Run the instructional assistant pre-teach first: make 45, add 2 tens; make 42, take 2 tens.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = groups of 10: 20 is 2 tens</li><li><b>increase</b> = go up</li><li><b>decrease</b> = go down</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens are you adding or subtracting?”</li><li>“Show me on the chart. Change the tens.”</li><li>“Which digits stayed the same? Which changed?”</li></ul>
 <h4>Routine</h4><p>Read it, build it, change the tens, say the stem, check which digits stayed. Choral, partner, on your own.</p>""",
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         point="Add 10s within 100: only the tens change.", say="“45 and 2 more tens?”",
         ell="Frame: “4 tens plus 2 tens is ___ tens.”", tier2="Make 45 with base 10, add 2 rods.",
         watch="Writing 47 (adds 2 ones). Response: “20 is 2 tens, not 2 ones.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (make 45, add 2 tens) first."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (make 45, add 2 tens) first."),
     _gd(intro="In this problem we find the tens in 342.", steps=["Point to the rods.", "Count them: 4.", "Write 4."],
         tools=[PV(342)],
         point="The tens digit of a 3-digit number.", say="“Which digit tells the tens?”",

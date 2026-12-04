@@ -1,9 +1,10 @@
 """Grade 1 · Tables.
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: animals to count into a table, a tally chart turned
-into totals, two-column tables to read across the row, big and uncluttered for SPED / ELL Grade 1 students. Test format
+into totals, two-column tables to read across the row, big and uncluttered for SPED / ELL Grade 1 students. Assessment format
 added (CCSS Measurement and Data test Q8, 1.MD.C.4): count a picture set of shapes into a table, then which is more,
 how many in all, how many more. Year build yb36 (24 Nov)."""
+import svg
 from lessons import yes_no
 from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, mixed,
                         objs, pie, HALF)
@@ -41,8 +42,8 @@ L = dict(
     ),
     ido=[
         dict(prompt="Count the animals. Complete the table.", wide=True,
-             svg=mixed([("cow", 2), ("sheep", 6), ("bird", 3)], per=6, s=56, seed=5),
-             work=vis(dtable(["Animal", "Total"], [["cow", None], ["sheep", None], ["bird", None]], widths=[190, 150])),
+             svg=svg.stack(mixed([("cow", 2), ("sheep", 6), ("bird", 3)], per=6, s=56, seed=5), dtable(["Animal", "Total"], [["cow", None], ["sheep", None], ["bird", None]], widths=[190, 150]), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="",
              a="cow 2, sheep 6, bird 3", notes="Count ONE animal at a time; cross each one off. Write the number in its row."),
         dict(prompt="Count the tally marks. Write the totals.", svg=WX, a="sun 9, rain 8, cloud 14",
              notes="SAY: “The gate is 5.” sun: 5, 6, 7, 8, 9. cloud: 5, 10, 11, 12, 13, 14. Write each total."),
@@ -54,15 +55,15 @@ L = dict(
              notes="ASK: “Which number is biggest?” (16.) “So football is most popular.”"),
         dict(prompt="Find how many more chose football than tennis.", svg=SPORT, work=big("{B} more"), a="16 − 8 = 8 more",
              notes="SAY: “How many more: find the difference.” 16 − 8 = 8. Not 16 + 8."),
-        dict(prompt="Count the shapes. Complete the table.", wide=True, svg=mixed([("square", 7), ("triangle", 5), ("circle", 6)], per=9, s=42, seed=4),
-             work=vis(dtable(["Shape", "Total"], [["square", None], ["triangle", None], ["circle", None]], widths=[190, 150])),
-             a="square 7, triangle 5, circle 6", notes="Test format: count each shape, cross it off, write the number in its row."),
+        dict(prompt="Count the shapes. Complete the table.", wide=True, svg=svg.stack(mixed([("square", 7), ("triangle", 5), ("circle", 6)], per=9, s=42, seed=4), dtable(["Shape", "Total"], [["square", None], ["triangle", None], ["circle", None]], widths=[190, 150]), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="",
+             a="square 7, triangle 5, circle 6", notes="Assessment format: count each shape, cross it off, write the number in its row."),
     ],
     youdo=[
         dict(stars=1, prompt="Find how many children chose banana.", svg=FRUIT, work=big("{B}"), a="4"),
         dict(stars=1, prompt="Which fruit is the most popular? Circle.", svg=FRUIT, work=choices(["apple", "banana", "orange", "grapes"]), a="orange (9)"),
-        dict(stars=1, prompt="Count the pictures. Complete the table.", wide=True, svg=mixed([("star", 4), ("circle", 6)], per=10, s=42, seed=9),
-             work=vis(dtable(["Shape", "Total"], [["star", None], ["circle", None]], widths=[190, 150])), a="star 4, circle 6"),
+        dict(stars=1, prompt="Count the pictures. Complete the table.", wide=True, svg=svg.stack(mixed([("star", 4), ("circle", 6)], per=10, s=42, seed=9), dtable(["Shape", "Total"], [["star", None], ["circle", None]], widths=[190, 150]), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="star 4, circle 6"),
         dict(stars=2, prompt="Which fruit is the least popular? Circle.", svg=FRUIT, work=choices(["apple", "banana", "orange", "grapes"]), a="banana (4)"),
         dict(stars=2, prompt="Find how many more chose orange than banana.", svg=FRUIT, work=big("{B} more"), a="9 − 4 = 5 more"),
         dict(stars=2, prompt="Count the tally marks. Write the totals.",
@@ -91,7 +92,7 @@ L["guide"] = guide(
     avoid="Calling a table a tally chart (a table shows numbers). Block diagrams and pictograms (later lessons).",
     strands=["addition (fluency)", "data (last week)", "fractions (last month)", "subtract tens (last term)"],
     checks=["2 gates and 2 marks: 12.", "14 − 8 = 6.", "16 is bigger than 8."],
-    gate="the tally to total link needs tallies: if gates are not secure, count gates in 5s first (TA pre-teach).",
+    gate="the tally to total link needs tallies: if gates are not secure, count gates in 5s first (instructional assistant pre-teach).",
     vocab=[("table", "rows and columns that show data"), ("row", "goes across"), ("total", "how many altogether")],
     words=["“What does the table show? What does each column mean?”", "“Point to cow. Now slide your finger across: how many?”",
            "“Which number is biggest? So which is most popular?”", "“How many more: is that add, or find the difference?”"],
@@ -124,7 +125,7 @@ attach(L, {
     "prereq": [
         N("In this problem we count tally marks.", "2 gates are 10; 2 more make 12.", ["Gates: 5, 10.", "Count on: 11, 12."], "Frame: “5, 10, 11, 12.”",
           "Lay cubes on the marks.", "Counting each mark and losing count. Response: “Gates in 5s.”", tools=[{"k": "tally", "n": 12, "hide": True}, CT(12)],
-          stuck="Gate: if gates are not secure, run the TA pre-teach (count in 5s)."),
+          stuck="Gate: if gates are not secure, run the instructional assistant pre-teach (count in 5s)."),
         N("In this problem we subtract 8 from 14.", "14 − 8: take 4 to get to 10, then 4 more: 6.", ["14 − 4 = 10.", "10 − 4 = 6."],
           "Frame: “14 take away 8 is 6.”", "Use 2 ten frames.", "Writing 22 (adds). Response: “The sign is minus.”", tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}]),
         N("In this problem we find the bigger number.", "16 has 1 ten and 6 ones; 8 has no tens, so 16 is bigger.", ["Look at the tens.", "16 has a ten.", "Circle 16."],

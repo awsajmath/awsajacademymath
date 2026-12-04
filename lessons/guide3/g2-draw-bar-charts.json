@@ -1,0 +1,194 @@
+{
+ "slug": "g2-draw-bar-charts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we draw a bar graph from a table.",
+   "ask": "Where do we read the numbers on a bar graph?",
+   "look_for": {
+    "right": "On the scale up the side.",
+    "mistake": "Reads the label under the bar, not the scale up the side."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 25 dh + 5 dh?",
+   "look_for": {
+    "right": "1: 15 · 2: 4 · 3: 30 dh · 4: 34",
+    "mistake": "Writing 75: adding the 5 to the tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 52 − 18?",
+   "look_for": {
+    "right": "1: 15 · 2: 4 · 3: 30 dh · 4: 34",
+    "mistake": "Writing 46: working out 8 − 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes after 4 when we count in 2s?",
+   "look_for": {
+    "right": "A: 6, 8 · B: 9 · C: 5",
+    "mistake": "Writing 5, 6: counting in 1s."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many tally marks are there?",
+   "look_for": {
+    "right": "A: 6, 8 · B: 9 · C: 5",
+    "mistake": "Writing 5: counting only the group."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find the number on the scale and draw the bar up to that line.",
+   "ask": "What does the scale show?",
+   "look_for": {
+    "right": "The numbers up the side of the graph.",
+    "mistake": "Says the scale is the colors along the bottom."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I find 3 on the scale and draw the bar up to it.",
+   "ask": "How tall is the Green bar?",
+   "look_for": {
+    "right": "a bar up to 3",
+    "mistake": "Draws the bar to 4: counts 0 as the first line."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I read each row of the table and draw its bar.",
+   "ask": "How tall is the first bar?",
+   "look_for": {
+    "right": "bars to 5, 2 and 4",
+    "mistake": "Mixing up the order of the bars."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The scale goes up in 2s, so 7 is halfway between 6 and 8.",
+   "ask": "Where does the Car bar stop?",
+   "look_for": {
+    "right": "a bar halfway between 6 and 8",
+    "mistake": "Stops at 6 or 8: does not see that 7 is halfway between."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Make every bar the same width with the same gap.",
+   "ask": "How tall is each bar?",
+   "look_for": {
+    "right": "bars to 3, 5 and 1",
+    "mistake": "Drawing bars of different widths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The scale goes up in 2s.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "2, 4, 6, 8, 10",
+    "mistake": "Writes 1, 2, 3, 4, 5: counts in 1s, not 2s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The scale must reach the greatest total.",
+   "ask": "Does all the data fit?",
+   "look_for": {
+    "right": "False. 9 is greater than 5.",
+    "mistake": "Circles True: does not check that a bar of 9 goes past 5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Think about which part of a bar shows the total.",
+   "ask": "Must the bars be the same width?",
+   "look_for": {
+    "right": "True. Only the height shows the total.",
+    "mistake": "Circles False: thinks a bar can be wider to show more."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How tall is the bar for Fish?",
+   "look_for": {
+    "right": "1: a bar up to 4 · 2: a bar up to 2 · 3: bars to 3, 6, 4 and 1 · 4: bars to 6, 7, 5 and 2",
+    "mistake": "Drawing the Fish bar to 5."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How tall are the bars in problem 3?",
+   "look_for": {
+    "right": "1: a bar up to 4 · 2: a bar up to 2 · 3: bars to 3, 6, 4 and 1 · 4: bars to 6, 7, 5 and 2",
+    "mistake": "Skipping a row of the table."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How tall is the bar for Pear?",
+   "look_for": {
+    "right": "a bar up to 5",
+    "mistake": "Draws the bar to 6: counts 0 as the first line."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Read across from the top of the bar to the scale.",
+   "ask": "How many chose Dog?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Says 6: reads the line below the top of the bar."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The scale goes up in 2s, so find where 5 goes.",
+   "ask": "Where does the Run bar stop?",
+   "look_for": {
+    "right": "a bar halfway between 4 and 6",
+    "mistake": "Draws to 10: counts 5 lines, not 5 on the scale."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check each bar against the table.",
+   "ask": "Which bar is wrong?",
+   "look_for": {
+    "right": "Walk (it shows 5, the table says 3)",
+    "mistake": "Circles Car: picks the tallest bar, not the one that does not match."
+   }
+  },
+  {
+   "n": 20,
+   "say": "In all means add; how many more means compare.",
+   "ask": "How many votes are there in all?",
+   "look_for": {
+    "right": "20; 5",
+    "mistake": "Adding 7 + 2 for how many more."
+   }
+  },
+  {
+   "n": 21,
+   "say": "How many more means find the difference.",
+   "ask": "How many more chose Red than Blue?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writing 11: adding."
+   }
+  }
+ ]
+}

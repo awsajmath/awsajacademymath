@@ -13,6 +13,7 @@ from defs._yb14_b import nl2
 from defs._k_w09 import tfn
 from defs._yb01 import group
 from defs.k_number_bonds_to_10 import wshapes
+from defs._k_picfix import first_then
 
 
 def line(lo, hi, start=None, jumps=0, unit=50, fs=30, write=None, circles=None):
@@ -57,9 +58,9 @@ L = dict(
         dict(prompt="First 5 cars. Then 3 more cars. How many now?", svg=nc(tfn(5, add=3, cell=46, frames=1)),
              work=big("5 + 3 = {B}"), a="8",
              notes="SAY: “First 5 red. Then 3 more yellow.” Touch the red: “5.” Count on the yellow: “6, 7, 8.” “Now there are 8.” 5 + 3 = 8."),
-        dict(prompt="First Sara has 4 sweets. Then Sara gets 3 more. How many now?", svg=line(3, 8, start=4, jumps=3, unit=70, fs=36),
+        dict(prompt="First Sara has 4 candies. Then Sara gets 3 more. How many now?", svg=line(3, 8, start=4, jumps=3, unit=70, fs=36),
              work=fr("I count on from {B}.") + big("4 + 3 = {B}"), a="I count on from 4. 4 + 3 = 7.",
-             notes="Touch 4: “I will count on from 4.” Do not say 4 again. Jump and say: “5, 6, 7.” 3 jumps. “Sara has 7 sweets.”"),
+             notes="Touch 4: “I will count on from 4.” Do not say 4 again. Jump and say: “5, 6, 7.” 3 jumps. “Sara has 7 candies.”"),
         dict(prompt="Ali has 6 marbles. Then Ali gets 3 more. How many now?", svg=kbar(6, 3),
              work=big("6 + 3 = {B}"), a="9",
              notes="Point to the blue part: “6. Keep it in your head.” Touch each yellow box: “7, 8, 9.” “Ali has 9 marbles.”"),
@@ -98,7 +99,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Count on from 7. Find 7 + 3.", svg=line(6, 10, start=7, jumps=3, unit=76, fs=36), work=big("7 + 3 = {B}"), a="10"),
         dict(wide=True, prompt="First 2 birds. Then 6 more come. Circle the number you count on from. How many now?",
-             work=fr(pick("2", "6")) + big("2 + 6 = {B}"), a="6. 2 + 6 = 8."),
+             svg=first_then("bird", 2, 6), work=fr(pick("2", "6")) + big("2 + 6 = {B}"), a="6. 2 + 6 = 8."),
     ],
 )
 L["student_intro"] = "In this lesson we will add by counting on. We start on a number and say the next numbers."
@@ -114,7 +115,7 @@ L["guide"] = guide(
     avoid="Counting all from 1. Numbers past 10 (adding within 20 is Grade 1). Counting the start number as “one”.",
     strands=["counting (fluency)", "take away (last week)", "number bonds (last month)", "shape (last term)"],
     checks=["Say the number after 6: 7.", "Count on: 6, 7, 8, 9.", "5 on the top row and 2 more: 7."],
-    gate="if a child restarts at 1, stop. “Start at 4. Say the next 3 numbers.” Run the TA pre-teach (First, Then, Now with ten frames) before any adding.",
+    gate="if a child restarts at 1, stop. “Start at 4. Say the next 3 numbers.” Run the instructional assistant pre-teach (First, Then, Now with ten frames) before any adding.",
     vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("in all", "all of them")],
     words=["“First there were ___. Then ___ more. What is the calculation?”", "“Which number will you count on from?”",
            "“Touch the start. Now say the NEXT number.”", "“Is it quicker to start at 2 or at 7? Why?”"],
@@ -149,7 +150,7 @@ attach(L, {
           ["Touch 6.", "Say 7, 8.", "The next number is 9.", "Write 9."],
           "Choral count with a clap on each number.", "Point to each tick as you count.",
           "Starting again at 1. Response: “Start at 8. What comes next?”", tools=[NL(5, 10)],
-          stuck="Gate: if counting on is not secure, run the TA pre-teach first."),
+          stuck="Gate: if counting on is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we count a ten frame.", "The top row is 5, so we count on from 5.",
           ["The top row is 5.", "Count on: 6, 7.", "Write 7."],
           "Frame: “5 and 2 more is ___.”", "Real ten frames and counters.",
@@ -161,7 +162,7 @@ attach(L, {
           "Act it out: 5 toy cars, then 3 more.", "Real ten frame with red and yellow counters.",
           "Counting all 8 from 1. Response: “We know there are 5. Count on.”", say="“First 5. Then 3 more. Now 8.”",
           student="“To work out 5 + 3, I will count on from 5.”", tools=[TFR(5, 3)]),
-        N("In this problem Sara gets more sweets.", "Each jump is 1 more. 3 jumps from 4 land on 7.",
+        N("In this problem Sara gets more candies.", "Each jump is 1 more. 3 jumps from 4 land on 7.",
           ["Ring 4.", "Jump and say: 5, 6, 7.", "3 jumps.", "4 + 3 = 7."],
           "Frame: “I will count on from 4.”", "Hold up one finger for each jump.",
           "Saying 4 as the first jump (gets 6). Response: “Touch 4. The first jump lands on 5.”",

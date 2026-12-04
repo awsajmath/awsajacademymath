@@ -52,7 +52,7 @@ L = dict(
              notes="DO: Point to each loop: “a group of 2.” Count: 2, 4, 6, 8, 10, 12. ASK: “Is 1 left over?” (No.) SAY: “12 is even because it makes groups of 2 with none left over.”"),
         dict(prompt="Make groups of 2. Is 13 odd or even?", svg=pairs(13), work=OE, a="odd",
              notes="DO: Count the pairs. Point to the red counter. SAY: “This counter has no partner. 1 left over. 13 is odd.”"),
-        dict(wide=True, prompt="The even numbers are shaded. Is 38 odd or even?", svg=hsq(30, shade=list(range(2, 31, 2)), cell=40), work=OE, a="even",
+        dict(wide=True, prompt="The even numbers are shaded. Is 38 odd or even?", svg=hsq(40, shade=list(range(2, 41, 2)), cell=40), work=OE, a="even",
              notes="ASK: “Look at the shaded numbers. What do their ones digits have?” (0, 2, 4, 6, 8.) SAY: “38 ends in 8. It is even. Only the ones digit tells us.”"),
     ],
     wedo=[
@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Guessing by size. Teaching only the digit rule with no grouping.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, time, money, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add 2s.</li><li>Add a double: 4 + 4.</li><li>Find the ones digit.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot pair objects and see the 1 left over, stay here. TA pre-teach: pair 6 counters (even), then 7 (1 left over: odd).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot pair objects and see the 1 left over, stay here. instructional assistant pre-teach: pair 6 counters (even), then 7 (1 left over: odd).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>even</b> = groups of 2, none left over</li><li><b>odd</b> = groups of 2, 1 left over</li><li><b>left over</b> = has no partner</li></ul>
 <h4>Teacher words</h4><ul><li>“Put them into groups of 2. Is 1 left over?”</li><li>“None left over. So is it odd or even?”</li><li>“Look at the ones digit. What does it tell you?”</li></ul>
 <h4>Routine</h4><p>See it, touch it (pair the 2s), say it, write it.</p>""",
@@ -110,7 +110,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 10s 3 times; 
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add three 2s.", steps=["Count in 2s: 2, 4, 6.", "Write 6."], tools=[{"k": "numbertrack", "from": 1, "to": 10}],
         point="Count in 2s.", say="“Count in 2s: 2, 4 ...”", ell="Choral count in 2s with a clap.", tier2="Count counters in pairs along a track.",
-        watch="Writing 222. Response: “Add them: count in 2s.”", stuck="Gate: run the TA pre-teach: pair 6, then 7 counters."),
+        watch="Writing 222. Response: “Add them: count in 2s.”", stuck="Gate: run the instructional assistant pre-teach: pair 6, then 7 counters."),
     _gd(intro="In this problem we add a double: 4 + 4.", steps=["2 equal groups of 4.", "Count on 4 from 4: 5, 6, 7, 8.", "Write 8."], tools=[CT(8)],
         point="2 equal groups (a double).", say="“Is it fair? Same in each group?”", ell="Frame: “8 is 4 and 4.”", tier2="Share 8 real counters onto 2 plates.", watch="Writing 9. Response: “Count on 4 fingers from 4.”"),
     _gd(intro="In this problem we find the ones digit.", steps=["47 is 4 tens and 7 ones.", "The ones digit is 7."], tools=[{"k": "pvchart", "digits": 47, "cols": ["T", "O"]}],

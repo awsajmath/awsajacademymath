@@ -106,12 +106,12 @@ def build_html(slug, strand, form, ladder, key=False):
     G_ = SCALE
     R2.GRADE = G_; R2.MSTEP_COMPACT = False
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
-    title = f'Strand test: {H.escape(strand)}'
+    title = f'Strand assessment: {H.escape(strand)}'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:#1f4e8c">{title}{" · ANSWER KEY" if key else ""}'
             f'<small>{FORM_NAME[form]} · PK4 to Grade 5 · Awsaj Academy</small></div>')
-    foot = f'<span>Strand test · {H.escape(strand)} · {FORM_NAME[form]} · Awsaj Academy</span>'
+    foot = f'<span>Strand assessment · {H.escape(strand)} · {FORM_NAME[form]} · Awsaj Academy</span>'
     blocks = []
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)
@@ -163,10 +163,10 @@ def notes_html(strand, form, ladder):
             f'no calculator. About 12 minutes.</p>')
     cols = ''.join(f'<th>{g}<br>/ 3</th>' for g in SL.GRADES)
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(SL.GRADES) + 2)}</tr>' for _ in range(20))
-    rec = (f'<div class="pg"><h1>Strand test: {H.escape(strand)} · {FORM_NAME[form]}: class record<small>Right out of 3 '
+    rec = (f'<div class="pg"><h1>Strand assessment: {H.escape(strand)} · {FORM_NAME[form]}: class record<small>Right out of 3 '
            f'per grade; stop after a grade with 0 or 1 right. Use student numbers or first names only.</small></h1>'
            f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Secure at</th><th>Start at</th></tr>{body}</table></div>')
-    return (f'<h1>Strand test: {H.escape(strand)} · {FORM_NAME[form]} · Key<small>answers, every accepted form, CCSS, '
+    return (f'<h1>Strand assessment: {H.escape(strand)} · {FORM_NAME[form]} · Key<small>answers, every accepted form, CCSS, '
             f'source lessons and the read-aloud script</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 
@@ -223,7 +223,7 @@ def export_pngs(slug, items, d, fc):
 
 
 def forms_json(slug, strand, items, images=None):
-    out = dict(about='Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
+    out = dict(about='Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
                      'section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students '
                      'alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / '
                      'Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud '
@@ -291,9 +291,9 @@ def write_index(done, summary):
     units = {}                                     # strand -> grade -> unit ids (the site links each rung's unit tests)
     for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     done = {s_: (old[s_]['strand'], old[s_]['files']) for s_ in order if s_ in old}
-    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items '
+    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand assessments (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items '
                                       'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: '
-                                      'the Strand Map units of each strand by grade (units.json), for the unit test links on '
+                                      'the Strand Map units of each strand by grade (units.json), for the unit assessment links on '
                                       'the Intervention strand pages.',
                                 generated=time.strftime('%Y-%m-%d'), units=units,
                                 strands=[dict(slug=s, strand=n, files=f) for s, (n, f) in done.items()])

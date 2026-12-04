@@ -81,7 +81,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will make 1 liter with milliliters. We use number bonds to 1,000."
 finish_warm(L, WARM4, "Give a ten frame for box 1, a kg scale strip for box 2, grid paper for box 3 and a clock for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 9 · Equivalent capacities and volumes (litres and millilitres)"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 9 · Equivalent capacities and volumes (liters and milliliters)"
 L["guide_url"] = "https://drive.google.com/file/d/1GjhQ6DDGgnFAwF-SQEXI4JHaTrqMmy3G/view"
 L["guide"] = guide(
     one="1 L = 1,000 mL, so amounts in mL that add to 1,000 make 1 liter; we use number bonds to 1,000: “___ mL + ___ mL = 1,000 mL = 1 L.”",

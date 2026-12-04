@@ -53,7 +53,7 @@ L = dict(
     wedo=[
         dict(prompt="How much money?", svg=C(1000, 1000, 50, 50, per=4), work=big("QR {B}"), a="QR 21",
              notes="Notes: 10, 20. 50 dh and 50 dh make QR 1. Count on: 21. QR 21."),
-        dict(prompt="Find the total. QR 10, QR 5, 50 dh, 25 dh, 25 dh", work=big("QR {B}"), a="QR 16",
+        dict(prompt="Find the total.", svg=C(1000, 500, 50, 25, 25, per=3), work=big("QR {B}"), a="QR 16",
              notes="No picture: read the list. Notes 10, 15. Coins 50, 75, 100 dh: QR 1. QR 16."),
         dict(prompt="How much money? Circle the total.", svg=C(500, 100, 50, 25, 25, per=3), work=mc(["QR 6", "QR 7", "QR 106", "QR 9"]),
              a="b) QR 7", notes="Notes: 5, 6. Coins: 50, 75, 100 dh, so QR 1. QR 7."),
@@ -74,11 +74,11 @@ L = dict(
              svg=named_rows([("Sara", C(500, 50, 50, per=3)), ("Omar", C(100, 100, 100, 100, 25, 25, per=3))], fs=34, lw=110, gap=24),
              work=choices(["Sara", "Omar"]) + fr("I know because ___."), a="Sara (QR 6). Omar has QR 4 and 50 dh."),
         dict(stars=3, prompt="Huda has a QR 10 note and 2 coins of 50 dh. Her mom gives her QR 5. How much money does she have now?",
-             multistep=True, work=True, a="QR 16 (QR 10 + QR 1 = QR 11, then QR 11 + QR 5)"),
+             svg=C(1000, 50, 50, per=3), multistep=True, work=True, a="QR 16 (QR 10 + QR 1 = QR 11, then QR 11 + QR 5)"),
     ],
     exit=[
         dict(wide=True, prompt="How much money?", svg=C(1000, 100, 100, 50, 25, 25, per=6), work=big("QR {B}"), a="QR 13"),
-        dict(wide=True, prompt="Find the total. QR 10, QR 10, 50 dh, 50 dh, 25 dh", work=fr(QD), a="QR 21 and 25 dh"),
+        dict(wide=True, prompt="Find the total.", svg=C(1000, 1000, 50, 50, 25, per=5), work=fr(QD), a="QR 21 and 25 dh"),
     ],
 )
 L["student_intro"] = "In this lesson we will count notes and coins together. We make QR 1 with the coins."
@@ -146,7 +146,7 @@ attach(L, {
           tools=[CO((10, 10), (50, 50))]),
         N("In this problem the money is written, not drawn.", "Notes 10, 15. Coins 50, 75, 100 dh: QR 1. QR 16.", ["Underline the notes.", "Notes: QR 15.", "Coins: 100 dh = QR 1.", "QR 16."],
           "Read the list aloud together.", "Lay play money for the list first.", "Adding 10 + 5 + 50 + 25 + 25 as riyals. Response: “Which are notes? Which are coins?”",
-          reveals="Reads a written list (test format).", tools=[CO((10, 5), (50, 25, 25))]),
+          reveals="Reads a written list (assessment format).", tools=[CO((10, 5), (50, 25, 25))]),
         N("In this problem we choose the total.", "Notes QR 6; coins 50, 75, 100 dh is QR 1; QR 7.", ["Notes: 5, 6.", "Coins: QR 1.", "Circle QR 7."],
           "Read each choice aloud.", "Count with play money.", "Circling QR 106 (100 dh as QR 100). Response: “100 dh is QR 1.”", tools=[CO((5, 1), (50, 25, 25))]),
         N("In this problem we check Tiny.", "4 coins of 25 dh are 100 dh, QR 1, not QR 4. QR 11: false.", ["Coins: 25, 50, 75, 100 dh.", "That is QR 1.", "QR 10 + QR 1 = QR 11.", "False."],

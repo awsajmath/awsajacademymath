@@ -1,0 +1,203 @@
+{
+ "slug": "g5-divide-any-fraction-by-an-integer",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide any fraction by a whole number.",
+   "ask": "What do we do when the numerator will not share?",
+   "look_for": {
+    "right": "Split every part: multiply the denominator by the whole number.",
+    "mistake": "Dividing the numerator into a decimal: 1.5/5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3 × 2 fifths?",
+   "look_for": {
+    "right": "1: 48 · 2: 6 fifths · 3: (3, 2) · 4: 4.27",
+    "mistake": "Writes 6 fifteenths: multiplies the denominator by 3 too."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4 and 27 hundredths as a decimal?",
+   "look_for": {
+    "right": "1: 48 · 2: 6 fifths · 3: (3, 2) · 4: 4.27",
+    "mistake": "Item 4: writes 4.027: puts a 0 in as if 27 were thousandths."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is smaller, 1/6 or 1/12?",
+   "look_for": {
+    "right": "A: 2/9 · B: 4 · C: 1/12",
+    "mistake": "Choosing 1/6 because 6 < 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 8/9 ÷ 4?",
+   "look_for": {
+    "right": "A: 2/9 · B: 4 · C: 1/12",
+    "mistake": "Writes 32/9 for A: multiplies the top by 4 instead of dividing."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split every part into equal parts.",
+   "ask": "What is 1/4 ÷ 2?",
+   "look_for": {
+    "right": "1/8",
+    "mistake": "Writing 1/2 by dividing the 4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "1 quarter will not share into 2.",
+   "ask": "What is 1/4 ÷ 2?",
+   "look_for": {
+    "right": "1/8",
+    "mistake": "Writes 2/4: multiplies the top by 2 instead of dividing."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split every fifth into 2.",
+   "ask": "What is 3/5 ÷ 2?",
+   "look_for": {
+    "right": "3/10",
+    "mistake": "Writes 6/5: multiplies the top by 2 instead of dividing."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Make 2/3 into 8/12 so 4 shares the numerator.",
+   "ask": "What is 8/12 ÷ 4?",
+   "look_for": {
+    "right": "8/12 . 2/12 . 2/12 .",
+    "mistake": "Writes 8/3: divides the denominator 12 by 4 instead of the numerator."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Split every third into 4.",
+   "ask": "What is 1/3 ÷ 4?",
+   "look_for": {
+    "right": "1/12",
+    "mistake": "Writes 4/3: multiplies the top by 4 instead of dividing."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split every fifth into 3.",
+   "ask": "What is 4/5 ÷ 3?",
+   "look_for": {
+    "right": "4/15",
+    "mistake": "Writes 12/5: multiplies the top by 3 instead of dividing."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Compare the answer with 3/8 before you decide.",
+   "ask": "Is 3/8 ÷ 2 = 3/4 true?",
+   "look_for": {
+    "right": "False. 3/4 is bigger than 3/8 . 3/8 ÷ 2 = 3/16 .",
+    "mistake": "Saying true by halving the denominator."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Dora shares 3/5 of a cake equally with 4 children.",
+   "ask": "What is 3/5 ÷ 4?",
+   "look_for": {
+    "right": "3/20",
+    "mistake": "Writes 12/5: multiplies the top by 4 instead of dividing."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/2 ÷ 3?",
+   "look_for": {
+    "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 1/3 + 1/3 = 2/3 . 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass.",
+    "mistake": "Writes 3/2 for 1: multiplies the top by 3 instead of dividing."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much is in each glass?",
+   "look_for": {
+    "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 1/3 + 1/3 = 2/3 . 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass.",
+    "mistake": "Item 3: writes 1/12: divides only one 1/3 by 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 4/5 ÷ 3?",
+   "look_for": {
+    "right": "4/15",
+    "mistake": "Writes 12/15: multiplies the top and the bottom by 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Split every seventh into 3.",
+   "ask": "What is 2/7 ÷ 3?",
+   "look_for": {
+    "right": "2/21",
+    "mistake": "Writes 6/7: multiplies the top by 3 instead of dividing."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Split every part into 2.",
+   "ask": "What is 5/8 ÷ 2?",
+   "look_for": {
+    "right": "1/12 . 5/16 .",
+    "mistake": "Writes 5/4: divides the bottom 8 by 2 instead of multiplying it."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check each one.",
+   "ask": "Is 1/6 ÷ 2 = 1/3?",
+   "look_for": {
+    "right": "True. True. False ( 1/12 ).",
+    "mistake": "Saying true by halving the denominator."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work backwards from the answer.",
+   "ask": "What fraction ÷ 3 makes 1/12?",
+   "look_for": {
+    "right": "1/4 (or 3/12 ). 3.",
+    "mistake": "Writes 1/36: divides 1/12 by 3 again instead of multiplying back."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Let's check Eva's reason with the size of the parts.",
+   "ask": "Is Eva right?",
+   "look_for": {
+    "right": "No. 3/7 ÷ 2 = 3/14 . The parts are smaller, so the answer is smaller.",
+    "mistake": "Agreeing because 14 > 7."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Split every third into 3.",
+   "ask": "What fraction does each child get?",
+   "look_for": {
+    "right": "2/9",
+    "mistake": "Writes 2/1: divides the bottom 3 by 3 instead of splitting every part."
+   }
+  }
+ ]
+}

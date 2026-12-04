@@ -1,0 +1,185 @@
+{
+ "slug": "g2-solve-problems-with-time",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a start time, an end time or a duration.",
+   "ask": "What is a duration?",
+   "look_for": {
+    "right": "How long something lasts.",
+    "mistake": "Writing an end time instead of a duration."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is half of 30?",
+   "look_for": {
+    "right": "1: 35 · 2: 36 · 3: 4:35 · 4: 15",
+    "mistake": "Writing 60: doubling."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 56 − 20?",
+   "look_for": {
+    "right": "1: 35 · 2: 36 · 3: 4:35 · 4: 15",
+    "mistake": "Writes 54 for box 2: takes away 2 ones, not 2 tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "A: 60 · B: 10:20 · C: 60",
+    "mistake": "Writes 100 for A: thinks an hour has 100 minutes."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many seconds are in 1 minute?",
+   "look_for": {
+    "right": "A: 60 · B: 10:20 · C: 60",
+    "mistake": "Writes 100 for C: thinks a minute has 100 seconds."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Jump to a friendly time, then jump again, then add the jumps.",
+   "ask": "How long is it from 3:06 to 3:10?",
+   "look_for": {
+    "right": "4 minutes",
+    "mistake": "Says 10 minutes: reads the 10 in 3:10, not the jump."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Jump 4, then 30, then 5 minutes.",
+   "ask": "How long does Eva walk?",
+   "look_for": {
+    "right": "39 minutes",
+    "mistake": "Writes 34: adds 4 + 30 and forgets the last 5 minutes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "70 minutes is 1 hour and 10 minutes.",
+   "ask": "When does the film end?",
+   "look_for": {
+    "right": "5:20",
+    "mistake": "Writes 4:80: adds 70 to the minutes, not 1 hour 10 minutes."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Let's think how long each one really lasts.",
+   "ask": "Which time is the shortest?",
+   "look_for": {
+    "right": "45 seconds, 1 minute, quarter of an hour, 1 hour",
+    "mistake": "Putting 45 seconds last because 45 is big."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on 25 minutes from 12:25.",
+   "ask": "When does the lesson end?",
+   "look_for": {
+    "right": "12:50 p.m.",
+    "mistake": "Writes 12:45: counts on 20, not 25."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count on from 10:20 to 10:55.",
+   "ask": "How long does the lesson last?",
+   "look_for": {
+    "right": "35 minutes",
+    "mistake": "Writing 10:55: an end time, not a duration."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find when the homework ends, then count on to 5:15.",
+   "ask": "How long does Sam watch TV?",
+   "look_for": {
+    "right": "40 minutes",
+    "mistake": "Writes 4:35: finds when homework ends, not how long the TV is on."
+   }
+  },
+  {
+   "n": 13,
+   "say": "30 minutes later, the hour hand has moved too.",
+   "ask": "When does the cake come out?",
+   "look_for": {
+    "right": "3:50",
+    "mistake": "Putting the short hand exactly on 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which has more hours, a day or a week?",
+   "look_for": {
+    "right": "1: a week. A week has 7 days of 24 hours each. · 2: Short hand between 10 and 11. Long hand on 8. · 3: 45 minutes; 8:15 p.m. · 4: 60 minutes",
+    "mistake": "Circling a day because the word comes first."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How long does Annie's homework last?",
+   "look_for": {
+    "right": "1: a week. A week has 7 days of 24 hours each. · 2: Short hand between 10 and 11. Long hand on 8. · 3: 45 minutes; 8:15 p.m. · 4: 60 minutes",
+    "mistake": "Writes 5:00 for 4: finds when the film ends, not the homework time."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "When does the lesson end?",
+   "look_for": {
+    "right": "1: 10:15 a.m. · 2: 75 minutes",
+    "mistake": "Writes 9:75 for 1: adds 30 to 45 and does not pass the hour."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count on 30 minutes from 2:15.",
+   "ask": "When does the game end?",
+   "look_for": {
+    "right": "2:45",
+    "mistake": "Writes 2:30: counts on 15 minutes, not 30."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Change 3 minutes into seconds, then compare.",
+   "ask": "Which is longer?",
+   "look_for": {
+    "right": "a) 3 minutes (180 seconds)",
+    "mistake": "Circling 150 seconds because 150 is more than 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think about how many minutes are in 1 hour.",
+   "ask": "Is 1 hour and 10 minutes 110 minutes?",
+   "look_for": {
+    "right": "False. 1 hour is 60 minutes, so 60 + 10 = 70 minutes.",
+    "mistake": "Circles true: counts the hour as 100 minutes, not 60."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find how long Ali hires the bike, then find the cost of each part.",
+   "ask": "How much does Ali pay?",
+   "look_for": {
+    "right": "32 dh",
+    "mistake": "Writes 22 dh: pays 5 dh for each extra hour, not each half hour."
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-calculate-perimeter",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-calculate-perimeter/warmup-core.json",
+    "support": "lessons/papers/g2-calculate-perimeter/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-calculate-perimeter/homework-core.json",
+    "support": "lessons/papers/g2-calculate-perimeter/homework-support.json"
+   }
+  }
+ ]
+}

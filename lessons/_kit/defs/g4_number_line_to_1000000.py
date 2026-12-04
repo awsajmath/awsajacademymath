@@ -114,7 +114,7 @@ attach(L, {
     "prereq": [
         N("In this problem we divide by 10.", "Dividing by 10 moves each digit one place right: 10,000.", ["100,000 ÷ 10.", "Write 10,000."], "Frame: “100,000 ÷ 10 = 10,000.”",
           "Place value chart.", "Writing 1,000. Response: “÷ 10 moves each digit 1 place right, not 2.”", tools=[{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}],
-          stuck="Gate: if these divisions are not secure, no interval can be found. Practise them first."),
+          stuck="Gate: if these divisions are not secure, no interval can be found. Practice them first."),
         N("In this problem we halve 10,000.", "Half of 10 thousand is 5 thousand.", ["Half of 10 is 5.", "Write 5,000."], "Frame: “Half of 10,000 is 5,000.”", "Number line 0 to 10,000.",
           "Writing 500. Response: “10 thousand, half is 5 thousand.”", tools=[NL(0, 10000, 1000)]),
         N("In this problem we divide 1,000,000 by 10.", "Each digit moves one place right: 100,000.", ["1,000,000 ÷ 10.", "Write 100,000."],

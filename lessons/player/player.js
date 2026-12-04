@@ -159,7 +159,9 @@
     bestTop();                          // the picked problem's best tools, on top of the guide
     toolOffers();
     try { if (window.AwsajTK && window.AwsajTK.problemChanged) window.AwsajTK.problemChanged(); } catch (e) { }
+    g3();                               // SAY, ASK, LOOK FOR follow the picked problem (guide3.js)
   }
+  const g3 = () => { try { if (window.AwsajGuide3) window.AwsajGuide3.sched(); } catch (e) { } };
   // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
   // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
   function toolOffers() {
@@ -283,6 +285,7 @@
     inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
     const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
     if (!W || !H || !kids.length) return;
+    inn.style.width = W + 'px';                              // the blocks line up on the area, never wider than it
     const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
       const cap = e.matches(FILL_INSTR) ? FILL_TEXT : e.matches(FILL_PIC) ? FILL_MAX : FILL_LINE;
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
@@ -326,6 +329,10 @@
       cells.forEach(c => {
         c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script'); if (!a) return;
         const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
+        if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
+          av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
+          if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
+        }
         a.style.top = a.style.bottom = '';
         fillBlocks(a);                                       // centered in the whole box, like the warm-up
         if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
@@ -390,31 +397,83 @@
   popHead.innerHTML = `<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">${LUW('chevron-left', 'Back')}</button><button class="ypf" title="Next problem (↓ or →)"><span class="luw">Next</span>${LU('chevron-right')}</button><button class="ypx" title="Close (Esc)">${LUW('x', 'Close')}</button></span>`;
   ink.before(popEl); ink.after(popHead);
   const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
+  // what the big view shows: the You Do templates, or (Tim, 5 Dec) the problem boxes of any slide with several problems
+  // (warm-up, check, exit, answers): a tap on a box shows it big
+  const popList = () => { const ts = popTpl(); return ts.length ? ts : probs(); };
   function openPop(n) {
-    const ts = popTpl(); if (!ts.length || mode !== 'slides') return false;
+    const ts = popList(); if (!ts.length || mode !== 'slides') return false;
     pop = Math.max(0, Math.min(ts.length - 1, n));
     const body = popEl.querySelector('.ypi');
-    body.replaceChildren(ts[pop].content.cloneNode(true));
+    const it = ts[pop];
+    popEl.classList.remove('yppic'); popHead.classList.remove('yppic');
+    if (it.tagName === 'TEMPLATE') { popEl.classList.remove('ypcell'); body.replaceChildren(it.content.cloneNode(true)); }
+    else {
+      // a copy of the box inside a copy of its grid (the slide's styles are written for "grid > box"), at its own size
+      popEl.classList.add('ypcell');
+      const grid = document.createElement(it.parentElement.tagName); grid.className = it.parentElement.className; grid.classList.add('ypgrid');
+      const c = it.cloneNode(true); c.classList.remove('picked'); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
+      c.style.width = it.offsetWidth + 'px'; c.style.height = it.offsetHeight + 'px'; c.style.margin = '0';
+      grid.style.cssText = `display:block;width:${it.offsetWidth}px;margin:0;padding:0`; grid.appendChild(c);
+      body.replaceChildren(grid);
+    }
     fitSvgs(body);
-    popHead.querySelector('.ypt').textContent = `You Do ${pop + 1} of ${ts.length}`;
+    const sec = secOf(cur), name = it.tagName === 'TEMPLATE' ? 'You Do' : (sec === 'Check' ? 'Check' : sec);
+    popHead.querySelector('.ypt').textContent = `${name} ${pop + 1} of ${ts.length}`;
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); body.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', fitPop, { once: true }); });
     if (pick !== pop) setPick(pop);
     redraw(); return true;
   }
+  // a tap on a picture shows the picture big (Tim, 5 Dec: e.g. the small clock in a warm-up box); the pen works on it with
+  // its own ink; ✕, Esc or a tap outside closes it. Back / Next are hidden (one picture).
+  const PIC_BASE = 1000;                   // picture views use pop numbers from 1000 (their own ink)
+  function picList() { return [...slides[cur].querySelectorAll('img, svg')].filter(isPic); }
+  function isPic(e) {
+    if (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg')) return false;   // only the outer picture
+    if (e.closest('.bar, .badge, .wtag, .titlebox, template, #ydpop, .lu, .np-strip, button')) return false;
+    const r = e.getBoundingClientRect(); return r.width > 18 && r.height > 18;
+  }
+  function openPicture(el) {
+    if (mode !== 'slides') return false;
+    const list = picList(), i = list.indexOf(el); if (i < 0) return false;
+    pop = PIC_BASE + i;
+    popEl.classList.remove('ypcell'); popEl.classList.add('yppic');
+    const body = popEl.querySelector('.ypi'), c = el.cloneNode(true);
+    const r = el.getBoundingClientRect(), k0 = scale || 1;
+    c.removeAttribute('id'); c.style.cssText = `width:${r.width / k0}px;height:${r.height / k0}px;display:block`;
+    const box = document.createElement('div'); box.className = 'yppicbox'; box.appendChild(c);
+    body.replaceChildren(box);
+    popHead.querySelector('.ypt').textContent = 'Picture';
+    popHead.classList.add('yppic');
+    popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    fitPop(); redraw(); return true;
+  }
   function closePop(quiet) {
     if (pop < 0) return false;
-    pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen');
+    pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic'); popHead.classList.remove('yppic');
     if (!quiet) redraw();
     return true;
   }
   function fitPop() {                       // shrink a tall problem so all of it shows
     const box = popEl.querySelector('.ypb'), body = popEl.querySelector('.ypi');
-    body.style.transform = ''; const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
+    body.style.transform = '';
+    if (popEl.classList.contains('yppic')) {    // a picture: as big as the view allows (up to 6x), centered
+      const g = body.firstElementChild; if (!g) return;
+      const k = Math.min(6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
+      body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      return;
+    }
+    if (popEl.classList.contains('ypcell')) {   // a box from the slide: as big as the view allows, centered
+      const g = body.firstElementChild; if (!g) return;
+      const k = Math.min(2.6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
+      body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      return;
+    }
+    const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
     if (k < 1) body.style.transform = `scale(${k})`;
   }
   // cycle through the You Do problems without closing: after the last comes the first again
-  function stepPop(d) { const n = popTpl().length; if (n) setPick((pop + d + n) % n); }
+  function stepPop(d) { if (pop >= PIC_BASE) return; const n = popList().length; if (n) setPick((pop + d + n) % n); }
   popHead.querySelector('.ypx').onclick = () => closePop();
   popHead.querySelector('.ypp').onclick = () => stepPop(-1);
   popHead.querySelector('.ypf').onclick = () => stepPop(1);
@@ -602,12 +661,28 @@
     const box = a.closest('.acell, .ccell, li') || a;
     box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
   }));
+  // a picture view closes on a tap outside it (on the slide area around it)
+  window.addEventListener('pointerdown', e => {        // window, capture: before A+'s camera takes the tap
+    if (pop < PIC_BASE || tool !== 'point') return;
+    if (popEl.contains(e.target) || popHead.contains(e.target)) return;
+    // the toolbar, the menus, the top bars and the Guide keep working (the pen, Next, ...) without closing it
+    if (e.target.closest('#sbar, #sbMore, #bar, #apbar, #aphdr, #coachRow, #navbar, #apdeck, #guide, .ap-pop, #fbm, #coachPop, #coachPlan, .navpop, #apSet, #apLessonMenu')) return;
+    closePop();
+  }, true);
+  // a tap on a picture: the picture big (before the problem's own tap, which would show the whole problem big)
+  stage.addEventListener('click', e => {
+    if (tool !== 'point' || mode !== 'slides' || pop >= 0 || /\bmg-(color|answer)\b/.test(document.body.className)) return;
+    let pic = e.target.closest('img, svg'); while (pic && pic.parentElement && pic.parentElement.closest('svg')) pic = pic.parentElement.closest('svg');
+    if (!pic || !slides[cur].contains(pic) || !isPic(pic)) return;
+    const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
+    if (openPicture(pic)) e.stopPropagation();
+  }, true);
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
-    if (tool !== 'point' || si !== cur) return;
-    setPick(k); if (el.matches('.ylist:not(.ans) > li')) openPop(k);
+    if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
+    setPick(k); openPop(k);          // Tim, 5 Dec: a tap on any problem shows it big (You Do, warm-up, check, exit, answers)
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
-  $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for the You Do problems. Go to the You Do slide first.'); };
+  $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for a slide with several problems: tap a problem there.'); };
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
     a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
@@ -1757,6 +1832,7 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
@@ -2100,7 +2176,7 @@
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
-    else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
@@ -2142,7 +2218,22 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // Guide: SAY, ASK, LOOK FOR first, the rest folded under More help, pins remembered (guide3.js, guide3.css)
+  if (PLAYER_DIR && !window.AwsajGuide3) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'guide3.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'guide3.js'; document.body.appendChild(sc); }
   // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
   if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
+  // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
+  if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
+  // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
+  if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
+  // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
+  if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }
+  // the teacher screen, layout A "Coach panel" (coach.js, Tim 4 Dec): A+ with the simple toolbar, part bar row, pacing timer
+  if (PLAYER_DIR && APLUS && !window.AwsajCoach) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'coach.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'coach.js'; document.body.appendChild(sc); }
 })();

@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="Adding kg to g (1 kg + 700 g written 701). Subtracting to find a total. Regrouping over 1,000 g with long column work (keep it in parts).",
     strands=["addition (fluency)", "mass (last week)", "time (last month)", "multiplication (last term)"],
     checks=["100 + 900 = 1,000.", "The difference between 400 and 700 is 300.", "1 kg = 1,000 g."],
-    gate="if 1 kg = 1,000 g or adding hundreds is shaky, run the TA pre-teach first (add and find differences of hundreds on a number line).",
+    gate="if 1 kg = 1,000 g or adding hundreds is shaky, run the instructional assistant pre-teach first (add and find differences of hundreds on a number line).",
     vocab=[("mass", "how heavy something is"), ("total", "all together: add"), ("difference", "how much more one is")],
     words=["“Kilograms with kilograms. Grams with grams.”", "“Total means all together: add.”",
            "“Difference: count on from the smaller mass.”", "“1,000 g is 1 kg: swap it.”"],
@@ -125,7 +125,7 @@ attach(L, {
           tools=[NL(0, 1000, 100, [[400, 700, "+300"]])]),
         N("In this problem we say a mass fact.", "1 kilogram is the same mass as 1,000 grams.", ["Look at the ladder: 1 kg.", "Say “1 kg is 1,000 g.”", "Write 1,000."],
           "Frame: “1 kg = 1,000 g.”", "Hold a 1 kg bag and ten 100 g weights.", "Writing 100. Response: “Count the 100 g weights: 10.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[CV]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[CV]),
     ],
     "ido": [
         N("In this problem we find the total mass.", "Kilograms and grams are different sizes, so add each part apart.", ["Kilograms: 1 + 2 = 3.", "Grams: 100 + 700 = 800.", "3 kg 800 g."],

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-match-pictures-and-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-match-pictures-and-objects/warmup-core.json",
+    "support": "lessons/papers/pk-match-pictures-and-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-match-pictures-and-objects/homework-core.json",
+    "support": "lessons/papers/pk-match-pictures-and-objects/homework-support.json"
+   }
+  }
+ ]
+}

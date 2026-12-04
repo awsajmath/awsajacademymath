@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method. Thinking “adding tens only changes the tens”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, fractions, time, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 100 in tens: 70 + 30.</li><li>Count in 10s past a hundred: 290, 300, 310.</li><li>Partition a multiple of 10: 50 = 20 + 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 100 are not automatic, students cannot see the jump to the next hundred. Run the TA pre-teach first (bonds to 10, then bonds to 100 with base 10).</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 100 are not automatic, students cannot see the jump to the next hundred. Run the instructional assistant pre-teach first (bonds to 10, then bonds to 100 with base 10).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = 100, 200, 300 are multiples of 100</li><li><b>partition</b> = split a number: 60 = 30 + 30</li><li><b>count on</b> = start at a number and keep going</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next hundred after 270?”</li><li>“How many tens get us there? How many are left?”</li><li>“What changed: just the tens, or the hundreds too?”</li></ul>
 <h4>Routine</h4><p>Read it, model the two jumps, say the stem, solve it, say what changed. Choral, partner, on your own.</p>""",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         point="Bonds to 100 in tens come from bonds to 10.", say="“7 + what makes 10? So 70 + what makes 100?”",
         ell="Frame: “70 and ___ make 100.”", tier2="Use 10 rods: 7 rods and 3 more make 10 rods, 1 hundred.",
         watch="Writing 3. Response: “3 tens. Write 30.”",
-        stuck="Gate: if bonds to 100 are not automatic, run the TA pre-teach first."),
+        stuck="Gate: if bonds to 100 are not automatic, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count in 10s past 300.", steps=["Read 280, 290.", "10 more: 300.", "10 more: 310."],
         tools=[{"k": "numbertrack", "from": 270, "to": 320, "hide": [300, 310]}, {"k": "numberline", "from": 270, "to": 320, "step": 10, "labels": [280, 290]}],
         point="Count in 10s across a hundred.", say="“What comes after 290?”",

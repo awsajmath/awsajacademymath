@@ -1,0 +1,185 @@
+{
+ "slug": "g5-use-scale-factors",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we enlarge shapes by a scale factor and find a scale factor.",
+   "ask": "What does scale factor 2 mean?",
+   "look_for": {
+    "right": "Multiply every side by 2.",
+    "mistake": "Thinks it means add 2 to every side."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How do you write 2 fifths as a decimal?",
+   "look_for": {
+    "right": "1: 42 · 2: 0.4 · 3: 24 square cm · 4: 1,944",
+    "mistake": "Writes 0.2 for 2: copies the 2 as 2 tenths."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 324 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 0.4 · 3: 24 square cm · 4: 1,944",
+    "mistake": "Writing 20 square cm for box 3: finds the perimeter."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 times as big as 5?",
+   "look_for": {
+    "right": "5: 15 · 6: 6 · 7: 3 by 2",
+    "mistake": "Writing 8 for problem 5: adds 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many squares wide is the rectangle?",
+   "look_for": {
+    "right": "5: 15 · 6: 6 · 7: 3 by 2",
+    "mistake": "Writing 2 by 3 for problem 7: swaps long and wide."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiply every side by the scale factor.",
+   "ask": "What is 3 × 2?",
+   "look_for": {
+    "right": "6, so a 3 square side becomes 6 squares.",
+    "mistake": "Adds 2 to every side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Multiply every side by 3.",
+   "ask": "What is 2 × 3?",
+   "look_for": {
+    "right": "6 squares. 3 squares.",
+    "mistake": "Drawing 5 by 4: adds 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Compare matching sides of P and Q.",
+   "ask": "What times 1 makes 4?",
+   "look_for": {
+    "right": "4 (1 × 4 = 4)",
+    "mistake": "Writing 3: does 4 − 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply both sides by 4.",
+   "ask": "What is 6 × 4?",
+   "look_for": {
+    "right": "24 cm. 20 cm.",
+    "mistake": "Writing 10 cm and 9 cm: adds 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Double every side of the L shape.",
+   "ask": "What is each side × 2?",
+   "look_for": {
+    "right": "An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares).",
+    "mistake": "Doubling only the long sides."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Compare 3 cm with 9 cm.",
+   "ask": "What times 3 makes 9?",
+   "look_for": {
+    "right": "3 (3 × 3 = 9, 2 × 3 = 6)",
+    "mistake": "Writing 6: does 9 − 3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Think about what scale factor 3 means.",
+   "ask": "What is 4 × 3?",
+   "look_for": {
+    "right": "No. Multiply every side by 3. A 4 cm side becomes 12 cm, not 7 cm.",
+    "mistake": "Says yes: thinks enlarge means add the same amount to each side."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1 1/2 times is the whole plus half.",
+   "ask": "What is half of 12?",
+   "look_for": {
+    "right": "18 cm (12 + half of 12)",
+    "mistake": "Writing 13 1/2 cm: adds 1 1/2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 7 × 3?",
+   "look_for": {
+    "right": "1: A rectangle 6 by 2 squares. · 2: 21 cm. 6 cm. · 3: 4 (5 × 4 = 20, 2 × 4 = 8) · 4: 30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm. The original is 6 cm by 3 cm.",
+    "mistake": "Writing 150 cm by 75 cm for 4: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How do we go back from the new shape?",
+   "look_for": {
+    "right": "1: A rectangle 6 by 2 squares. · 2: 21 cm. 6 cm. · 3: 4 (5 × 4 = 20, 2 × 4 = 8) · 4: 30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm. The original is 6 cm by 3 cm.",
+    "mistake": "Writing 10 cm and 5 cm for 2: adds 3."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How long was the side before × 3?",
+   "look_for": {
+    "right": "1: 20 cm by 12 cm · 2: 3 cm (9 ÷ 3)",
+    "mistake": "Writing 27 cm for 2: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Think about what a scale factor tells us.",
+   "ask": "If each side is 3 times as long, what is the scale factor?",
+   "look_for": {
+    "right": "3. 2.",
+    "mistake": "Writing 6 and 4: multiplies again."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply the side by 3.",
+   "ask": "What is 4 × 3?",
+   "look_for": {
+    "right": "b) 12 cm",
+    "mistake": "Choosing a) 7 cm: adds 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Both sides must be × the same number.",
+   "ask": "Is 4 by 3 both sides × 2?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circles c): checks only that both sides got bigger."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find both perimeters, then compare.",
+   "ask": "What is the perimeter of B?",
+   "look_for": {
+    "right": "A: 12 cm. B is 12 cm by 6 cm: 36 cm. The perimeter is 3 times as long too.",
+    "mistake": "Says 108 cm for B: multiplies by 3 twice, as for area."
+   }
+  }
+ ]
+}

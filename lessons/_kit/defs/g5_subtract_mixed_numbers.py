@@ -4,6 +4,7 @@ impossible; 4 7/20 − 2 7/10 breaks a whole; Alex, Amir and Kim's methods) and 
 potatoes). Denominators can be unrelated now. CCSS test items added: 4 1/3 − 1 5/9 (You Do and Exit type) and the word
 problem 4 1/8 in − 2 1/2 in. Pictures are our own: the first number as bars cut into the common denominator, the second
 crossed out. Year build yb33."""
+from defs._yb20 import den_word
 from defs._yb33 import (M, psub, n_sub, n_gen, take_bars, work_sub, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, explain)
 from defs._cc_b5 import guide, learn_guide, calc
 from defs._cc_b2 import finish, warm_guide
@@ -80,7 +81,7 @@ L["guide"] = guide(
     avoid="Saying it is impossible (Tiny). Taking the parts in the wrong order. Always changing to improper fractions. Subtracting unlike parts.",
     strands=["multiply facts (fluency)", "add mixed numbers (last week)", "add (last month)", "divide (last term)"],
     checks=["Break a whole: 3 1/4 = 2 5/4.", "5/6 − 1/4 = 7/12.", "Compare parts: 3/8 is less than 4/8."],
-    gate="if breaking a whole is shaky, run the TA pre-teach (bar model, one whole broken into parts) before unlike denominators.",
+    gate="if breaking a whole is shaky, run the instructional assistant pre-teach (bar model, one whole broken into parts) before unlike denominators.",
     vocab=[("mixed number", "a whole number and a fraction"), ("common multiple", "a number in both times tables"), ("difference", "the answer to a subtraction")],
     words=["“What number do both denominators go into?”", "“Is the first part big enough?”", "“Break 1 whole: how many parts is 1 whole?”",
            "“Check: add your answer back.”"],
@@ -94,7 +95,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts, fraction strips and the Mixed numbers tool ready.",
     skip="Protect: no-break subtraction, then one break on bars. Leave Filip's 2-step problem and the true or false (★★★) for later.",
     exits=["Filip: 4 2/5 − 2 3/4 = 4 8/20 − 2 15/20 = 3 28/20 − 2 15/20 = 1 13/20 kg. Shows: breaks a whole in a word problem.",
-           "5 2/3 − 1 8/9 = 5 6/9 − 1 8/9 = 4 15/9 − 1 8/9 = 3 7/9. Shows: CCSS test type (like 4 1/3 − 1 5/9)."],
+           "5 2/3 − 1 8/9 = 5 6/9 − 1 8/9 = 4 15/9 − 1 8/9 = 3 7/9. Shows: CCSS assessment type (like 4 1/3 − 1 5/9)."],
     show="Show 5 3/4 − 1 3/8 and 4 7/20 − 2 7/10: “Which needs breaking a whole? How do you know?” (The second: 7/20 is less than 14/20.)",
     stems="“The parts are ___ and ___.” · “The first part is too small, so I break 1 whole.” · “The difference is ___.”",
     support="Multiplication chart, fraction strips (several wholes), the Mixed numbers tool, mini whiteboards.",
@@ -114,7 +115,7 @@ finish(L, {
         n_gen("We break 1 whole of 3 1/4.", "1 whole = 4/4. 3 1/4 = 2 + 4/4 + 1/4 = 2 5/4. The value is the same.",
               ["Take 1 whole from the 3.", "1 whole = 4/4.", "4/4 + 1/4 = 5/4.", "Write 2 5/4."], "Frame: “1 whole = ___ quarters.”",
               "Strips: swap 1 whole for 4 quarters.", "Writing 2 1/4. Response: “Where did the whole go?”", [tools_mx(3, 1, 4)], you=False,
-              stuck="Gate: if breaking a whole is not secure, run the TA pre-teach first."),
+              stuck="Gate: if breaking a whole is not secure, run the instructional assistant pre-teach first."),
         n_gen("We find 5/6 − 1/4.", "6 and 4 both go into 12: 10/12 − 3/12 = 7/12.", ["6 and 4 both go into 12.", "10/12 − 3/12.", "Write 7/12."],
               "Frame: “6 and 4 both go into ___.”", "Strips in twelfths.", "Writing 4/2. Response: “Same-size parts first.”", [tools_fl([4, 6, 12])], you=False),
         n_gen("We decide if 3/8 is enough to take 1/2.", "1/2 = 4/8. 3/8 is less than 4/8, so it is not enough: we would break a whole.",
@@ -141,10 +142,10 @@ finish(L, {
         n_gen("We find 5 1/2 − 2 1/4 and circle the answer.", "1/2 = 2/4. Wholes 5 − 2 = 3. Parts 2/4 − 1/4 = 1/4. Answer 3 1/4.",
               ["1/2 = 2/4.", "Wholes: 5 − 2 = 3.", "Parts: 2/4 − 1/4 = 1/4.", "Circle 3 1/4."], "Frame: “I subtract the wholes. Then the parts.”",
               "Strips in quarters.", "Circling 7 3/4 (added). Response: “Point to the sign.”", [tools_mx(5, 2, 4)], tell="“Same-size parts first.”"),
-        n_sub(M(4, 1, 3), M(1, 5, 9), reveals="CCSS test item: 4 1/3 − 1 5/9 = 2 7/9."),
+        n_sub(M(4, 1, 3), M(1, 5, 9), reveals="CCSS assessment item: 4 1/3 − 1 5/9 = 2 7/9."),
         n_sub(M(6, 1, 5), M(1, 3, 4)),
         n_sub(M(4, 1, 8), M(2, 1, 2), intro="We find how much taller the first plant is.", ell="Frame: “The first plant is ___ in taller.” Point to “taller”: find the difference.",
-              reveals="CCSS test item: word problem, 1 5/8 in."),
+              reveals="CCSS assessment item: word problem, 1 5/8 in."),
         n_gen("We find how many more kg of potatoes than carrots after Filip uses some.", "Step 1: 4 2/5 − 1 1/2 = 4 4/10 − 1 5/10: break, 3 14/10 − 1 5/10 = 2 9/10. Step 2: 2 9/10 − 2 3/4 = 2 18/20 − 2 15/20 = 3/20 kg.",
               ["4 2/5 − 1 1/2 = 2 9/10.", "2 9/10 = 2 18/20, 2 3/4 = 2 15/20.", "2 − 2 = 0. 18/20 − 15/20 = 3/20.", "Write 3/20 kg."],
               "Frame: “First ___. Then ___. ___ kg more.”", "Bars: first the potatoes, then compare with the carrots.",
@@ -153,11 +154,11 @@ finish(L, {
         n_gen("We decide if 7 1/6 − 2 2/3 is more than 5 and explain.", "2/3 = 4/6. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6. That is less than 5. False.",
               ["2/3 = 4/6.", "1/6 is not enough: break a whole.", "6 7/6 − 2 4/6 = 4 3/6.", "Circle False. Explain: we break a whole."],
               "Frame: “It is not, because ___.”", "Strips in sixths.", "Circling True (7 − 2 = 5). Response: “Is 1/6 enough to take 4/6?”",
-              [tools_mx(7, 1, 6)], tell="“Explain with the word ‘break’.”", reveals="Reasons about breaking a whole (test format: explain why)."),
+              [tools_mx(7, 1, 6)], tell="“Explain with the word ‘break’.”", reveals="Reasons about breaking a whole (assessment format: explain why)."),
     ],
     "exit": [
         n_sub(M(4, 2, 5), M(2, 3, 4), you=False, intro="We find how much heavier the potatoes are.", reveals="Breaks a whole in a word problem: 1 13/20 kg."),
-        n_sub(M(5, 2, 3), M(1, 8, 9), you=False, reveals="CCSS test type: unlike denominators with a break, 3 7/9."),
+        n_sub(M(5, 2, 3), M(1, 8, 9), you=False, reveals="CCSS assessment type: unlike denominators with a break, 3 7/9."),
     ],
 })
 
@@ -199,7 +200,7 @@ def _subS(a, b, unit=""):
     D = d1 * d2 // _gcd(d1, d2)
     p1, p2 = n1 * D // d1, n2 * D // d2
     u = f" {unit}" if unit else ""
-    nm = {4: "quarters", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}.get(D, f"{D}ths")
+    nm = {4: "quarters", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}.get(D) or den_word(D)
     wh = f"{w2} whole" + ("s" if w2 != 1 else "")
     same = "" if d1 == d2 == D else f"Change to {nm}: {_ms(w1, p1, D)} and {_ms(w2, p2, D)}."
     steps = [f"Build {_ms(w1, n1, d1)} with whole strips and fraction strips."] + ([same] if same else [])

@@ -1,0 +1,158 @@
+{
+ "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to add and subtract to find a missing angle.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to add and subtract to find a missing angle.",
+    "mistake": "Adds when a part is missing: writes 90 + 35 = 125°."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "How many minutes from 3:35 to 4:10?",
+   "look_for": {
+    "right": "1: 72 · 2: 2/4 · 3: 734 · 4: 35 minutes",
+    "mistake": "Says 75 minutes: subtracts 335 from 410 like whole numbers."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "How many minutes from 3:35 to 4:10?",
+   "look_for": {
+    "right": "1: 72 · 2: 2/4 · 3: 734 · 4: 35 minutes",
+    "mistake": "Says 75 minutes: subtracts 335 from 410 like whole numbers."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 90 − 35?",
+   "look_for": {
+    "right": "5: 55 · 6: 75 · 7: B",
+    "mistake": "Writes 65: takes 0 from 5 in the ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 90 − 35?",
+   "look_for": {
+    "right": "5: 55 · 6: 75 · 7: B",
+    "mistake": "Writes 65: takes 0 from 5 in the ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find a missing part of an angle?",
+   "look_for": {
+    "right": "Subtract the part we know from the whole angle.",
+    "mistake": "Adds the two numbers it can see."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The parts do not overlap, so we add them.",
+   "ask": "What is the whole angle?",
+   "look_for": {
+    "right": "75°",
+    "mistake": "Writes 15°: subtracts the parts."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Subtract the part we know from the whole.",
+   "ask": "What is the missing angle?",
+   "look_for": {
+    "right": "30°",
+    "mistake": "Writes 150°: adds 90 + 60."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Think: 85 plus what makes 120.",
+   "ask": "What is the missing angle?",
+   "look_for": {
+    "right": "35°",
+    "mistake": "Writes 205°: adds 85 + 120."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The 2 parts make the whole angle.",
+   "ask": "What is the whole angle?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Writes 10°: subtracts 50 − 40."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The whole is a right angle, 90°.",
+   "ask": "What is the missing angle?",
+   "look_for": {
+    "right": "65°",
+    "mistake": "Writes 115°: adds 90 + 25."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Take the part we know from 140°.",
+   "ask": "What is the missing angle?",
+   "look_for": {
+    "right": "70°",
+    "mistake": "Writes 210°: adds 140 + 70."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check Tiny's answer: subtract the part from the whole.",
+   "ask": "Is Tiny right that the missing angle is 125°?",
+   "look_for": {
+    "right": "No. 90° − 35° = 55°.",
+    "mistake": "Agrees with Tiny: adds 90 + 35."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 30° + 30° + 30° = 90° · 7: 25°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 30° + 30° + 30° = 90° · 7: 25°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 45° + 25°?",
+   "look_for": {
+    "right": "1: 70° · 2: 60°",
+    "mistake": "Subtracts: writes 20°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "More means add.",
+   "ask": "What is the total turn?",
+   "look_for": {
+    "right": "35° + 40° = 75°",
+    "mistake": "Writes 5°: subtracts 40 − 35."
+   }
+  }
+ ]
+}

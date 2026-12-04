@@ -152,12 +152,12 @@ def circle_pic():
 
 
 YN_SIDES = yes_no() + f'<p class="frame">It has {BOX} sides.</p>'
-NAME = f'<p class="frame">It has {BOX} sides. It is a <span style="display:inline-block;min-width:24mm;border-bottom:1.5px solid #222"></span></p>'
+NAME = f'<p class="frame">It has {BOX} sides. It is a ________.</p>'
 
 
 def sides(name=None):
     """sentence frame: A ___ has ___ sides."""
-    nm = name if name else '<span class="gapfill wl" style="display:inline-block;min-width:34mm;border-bottom:1.5px solid #222"></span>'
+    nm = name if name else '________'
     return f'<p class="frame">A {nm} has {BOX} sides.</p>'
 
 
@@ -251,7 +251,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting vertices (corners). That is the next step. Keep the words side and corner apart. A curved edge is not a side.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, count in 5s, compare, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a common 2D shape: circle.</li><li>Straight or curved: A is curved.</li><li>Count reliably to about 12: 9 sticks.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot tell straight from curved, or does not know a 2D shape is flat, stay here. The WR TA pre-teach is essential: give each child a tile, trace and count each side together.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot tell straight from curved, or does not know a 2D shape is flat, stay here. The WR instructional assistant pre-teach is essential: give each child a tile, trace and count each side together.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = a straight line on the edge</li><li><b>straight</b> = not curved, not bent</li><li><b>2D shape</b> = a flat shape</li></ul>
 <h4>Teacher words</h4><ul><li>“Point to one side. Trace it. Is it straight?”</li><li>“Where will you start? Mark each side as you count.”</li><li>“How many straight sides? So what is it called?”</li><li>“Do not guess from the look. Count to be sure.”</li></ul>
 <h4>Routine</h4><p>Feel it, trace it, mark it, count it, name it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -291,7 +291,7 @@ for p, g in zip(L["prereq"], [
         ell="Gesture: flat hand slide for “straight”, a wavy hand for “curved”. Frame: “Line ___ is curved.”",
         tier2="Trace a ruler edge (straight) and a plate edge (curved).",
         watch="Choosing B because it is longer. Response: “Run your finger on it. Does it bend?”",
-        stuck="Gate: if straight versus curved is not secure, run the TA pre-teach (trace and count each side of a tile) before the main lesson."),
+        stuck="Gate: if straight versus curved is not secure, run the instructional assistant pre-teach (trace and count each side of a tile) before the main lesson."),
     _gd(intro="In this problem we count 9 sticks.",
         steps=["Touch the first stick.", "Say one number for each stick.", "Write the last number."],
         tools=[{"k": "counters", "n": 9, "rows": 9}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [9]}],

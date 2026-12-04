@@ -1,0 +1,185 @@
+{
+ "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we sort shapes in a family tree.",
+   "ask": "Is a square also a rectangle?",
+   "look_for": {
+    "right": "Yes. A square has 4 right angles, so it is a rectangle.",
+    "mistake": "Thinking a shape can have only one name."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2/5 of 30?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 cubes · 3: 50° · 4: 12",
+    "mistake": "Writes 6 for 4: finds 1 fifth of 30 but does not multiply by 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the missing angle in the triangle?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 cubes · 3: 50° · 4: 12",
+    "mistake": "Taking from 360°: 230°."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which shape has 2 pairs of parallel sides?",
+   "look_for": {
+    "right": "5: 4 · 6: B · 7: 4",
+    "mistake": "Choosing the shape with only 1 pair."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many equal sides does a rhombus have?",
+   "look_for": {
+    "right": "5: 4 · 6: B · 7: 4",
+    "mistake": "Says 2 for 7: counts one pair of equal sides and stops."
+   }
+  },
+  {
+   "n": 6,
+   "say": "A shape has all the properties of the shapes above it in the tree.",
+   "ask": "What is at the top of the tree?",
+   "look_for": {
+    "right": "Quadrilateral: every shape below has 4 sides.",
+    "mistake": "Putting square at the top."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Check each name against the properties of the square.",
+   "ask": "Which names fit a square?",
+   "look_for": {
+    "right": "quadrilateral, parallelogram, rectangle, rhombus, square (all 5)",
+    "mistake": "Circles only square: thinks a shape can have only one name."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Let's find the right box for each shape.",
+   "ask": "Where do rectangle and rhombus go?",
+   "look_for": {
+    "right": "rectangle and rhombus in the 2 middle boxes (under parallelogram, above square)",
+    "mistake": "Writes rectangle below square: thinks a square is more general than a rectangle."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A rectangle has 4 right angles and 2 pairs of parallel sides.",
+   "ask": "Is this rectangle a square?",
+   "look_for": {
+    "right": "quadrilateral, parallelogram, rectangle",
+    "mistake": "Circles square too: forgets a square needs 4 equal sides."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Let's check what makes a shape a rectangle.",
+   "ask": "Are all squares rectangles?",
+   "look_for": {
+    "right": "True: a square has 4 right angles, so it is a rectangle.",
+    "mistake": "Saying false because a square is a different shape."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's check what makes a shape a square.",
+   "ask": "Are all rectangles squares?",
+   "look_for": {
+    "right": "False: a rectangle does not always have 4 equal sides.",
+    "mistake": "Says true: flips the last fact, all squares are rectangles."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at the sides and the angles of the parallelogram.",
+   "ask": "Which property do all parallelograms have?",
+   "look_for": {
+    "right": "2 pairs of parallel sides",
+    "mistake": "Chooses 4 right angles: thinks of a rectangle, not every parallelogram."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Is a rhombus a parallelogram?",
+   "look_for": {
+    "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
+    "mistake": "Circles square in 1: a rhombus has 4 equal sides but no right angles."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Are all parallelograms rectangles?",
+   "look_for": {
+    "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
+    "mistake": "Says true for 4: thinks any shape with 2 pairs of parallel sides is a rectangle."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What are 3 different quadrilaterals?",
+   "look_for": {
+    "right": "Any 3 different quadrilaterals with correct names, e.g. square, rectangle, trapezoid (also rhombus, parallelogram, kite)",
+    "mistake": "Drawing 3 squares of different sizes."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look for 2 pairs of parallel sides.",
+   "ask": "Which shapes are parallelograms?",
+   "look_for": {
+    "right": "A, C and E (square, rhombus, rectangle)",
+    "mistake": "Leaves out A, the square: thinks a square is not a parallelogram."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Think about what every rhombus has.",
+   "ask": "Why is a square a rhombus?",
+   "look_for": {
+    "right": "4 equal sides",
+    "mistake": "Chooses 4 right angles: a rhombus does not need right angles."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check the sides and the angles of this shape.",
+   "ask": "Which names fit?",
+   "look_for": {
+    "right": "quadrilateral, parallelogram",
+    "mistake": "Circles rectangle: checks the parallel sides but not the right angles."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Read each clue and cross out the shapes that do not fit.",
+   "ask": "What is the best name?",
+   "look_for": {
+    "right": "rhombus (a parallelogram too, but rhombus is the best name)",
+    "mistake": "Circles square: reads 4 equal sides and misses the no right angles clue."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Let's check what makes a shape a rhombus.",
+   "ask": "Are all squares rhombuses?",
+   "look_for": {
+    "right": "True: a square has 4 equal sides.",
+    "mistake": "Saying false because a square has right angles."
+   }
+  }
+ ]
+}

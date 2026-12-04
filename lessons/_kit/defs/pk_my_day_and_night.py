@@ -39,11 +39,11 @@ L = dict(
                    "ASK: 'What do you do at night?' Frame: 'At night, I ___.'"),
     ],
     wedo=[
-        dict(prompt="Sort the cards: day or night.", svg=stack(side(*[act(k, sky=False, s=120) for k in ("school", "pjs", "bowl", "bed", "play", "brush")], gap=12),
+        dict(prompt="Sort the cards: day or night.", svg=stack(side(*[act(k, sky=False, s=120) for k in ("school", "pjs", "bowl", "bed", "play", "book")], gap=12),
                                                               daynight_hoops(w=230, h=130, write=False), gap=20),
-             a="Day: school, breakfast, playing. Night: pajamas, bed, brushing teeth.",
+             a="Day: school, breakfast, playing. Night: pajamas, bed, bedtime story.",
              notes="Give out picture cards. A child names the card and puts it under the sun or the moon. ASK: 'Do we do this in the day or at night? Why?' "
-                   "Frame: 'In the day, I ___.' / 'At night, I ___.' Accept brushing teeth in both and talk about it."),
+                   "Frame: 'In the day, I ___.' / 'At night, I ___.' The bedtime story is at night: we read it in bed."),
         dict(prompt="Order the cards: first, then.", svg=side(caption(act("wake", False, 170), "first"), arrow(), caption(act("school", False, 170), "then"), gap=24),
              a="First I wake up, then I go to school.",
              notes="Show 2 cards. ASK: 'What do we do first?' A child puts 'wake up' first. SAY: 'First I wake up. Then I go to school.' "
@@ -187,7 +187,7 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [_E[0], _E[1], w.position("cat", "in", "box", "front", when="last month"), w.full("bottle", "full", when="last term")])
+w.w4(L, [_E[0], _E[1], w.position("cat", "in", "box", "next", when="last month"), w.full("bottle", "full", when="last term")])
 
 
 # ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
@@ -263,9 +263,9 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we find the cat in the box.", steps=["Look at the 2 pictures.", "Find the cat inside the box.", "Circle that picture."],
           point="In means inside. The box is all around the cat.", ell="Gesture: put one hand inside a cupped hand for “in”.", tier2="Put a toy in a real box and in front of it.",
           watch="Circling the cat in front of the box. Response: “Is it inside the box?”",
-          tools=[{"k": "position", "obj": "teddy", "label": "Position: in front of, in"}],
+          tools=[{"k": "position", "obj": "teddy", "label": "Position: next to, in"}],
           support=_S(["Put a toy cat in a box, then in front of it.", "Say where it is each time."], ["Point to the cat in each picture.", "Say “in” or “in front of”."],
-                     "“The cat is in the box.”", [{"k": "position", "obj": "teddy", "label": "Position: in front of, in"}])),
+                     "“The cat is in the box.”", [{"k": "position", "obj": "teddy", "label": "Position: next to, in"}])),
     _gd26(intro="In this box we find the full bottle.", steps=["Look at the 2 bottles.", "Find the one with water up to the top.", "Circle it."],
           point="Full means filled to the top. No more water fits.", ell="Frame: “This bottle is full.”", tier2="Fill a real bottle with water.",
           watch="Circling the empty bottle. Response: “Is there any water in it?”",
@@ -288,7 +288,7 @@ _sb(L, {
              [o("warm", 2), bt.TV([[1, 1, "box"], [1, 1, "cat"]], cols=3, rows=2, view="side", words=True)], [o("warm", 3), bt.JG(1, 0.5, 0)]],
     "prereq": [[DN("sun", "moon"), o("prereq", 0)], [DN("child asleep", "child awake"), o("prereq", 1)]],
     "ido": [[FT("wake up", "breakfast"), o("ido", 0), DN("wake up", "sleep")], [DN("wake up", "sleep"), o("ido", 1)]],
-    "wedo": [[DN("school", "breakfast", "playing", "pajamas", "bed", "brushing teeth"), o("wedo", 0, 0), o("wedo", 0, 1)],
+    "wedo": [[DN("school", "breakfast", "playing", "pajamas", "bed", "bedtime story"), o("wedo", 0, 0), o("wedo", 0, 1)],
              [FT("wake up", "go to school"), o("wedo", 1, 1)],
              [bt.CU(3), bt.NT(3, 0, marker=3), bt.CAL(highlight=[1, 2, 3])]],
     "youdo": [[DN("toys", "pajamas"), o("youdo", 0)], [DN("bed", "breakfast"), o("youdo", 1)], [DN("bed", "school"), o("youdo", 2, 0), o("youdo", 2, 1)],
@@ -299,7 +299,7 @@ _sst(L, {
     "warm": [(bt.CT(4), o("warm", 0)), (bt.PB(["square", "triangle"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
     "prereq": [(DN("sun", "moon"), o("prereq", 0)), (DN("child asleep", "child awake"), o("prereq", 1))],
     "ido": [(FT("wake up", "breakfast"), o("ido", 0)), (DN("wake up", "sleep"), o("ido", 1))],
-    "wedo": [(DN("school", "breakfast", "playing", "pajamas", "bed", "brushing teeth"), o("wedo", 0, 1)), (FT("wake up", "go to school"), o("wedo", 1, 1)), (bt.CU(3), bt.NT(3, 0, marker=3))],
+    "wedo": [(DN("school", "breakfast", "playing", "pajamas", "bed", "bedtime story"), o("wedo", 0, 1)), (FT("wake up", "go to school"), o("wedo", 1, 1)), (bt.CU(3), bt.NT(3, 0, marker=3))],
     "youdo": [(DN("toys", "pajamas"), o("youdo", 0)), (DN("bed", "breakfast"), o("youdo", 1)), (DN("bed", "school"), o("youdo", 2, 0)), (DN("sleeping", "pajamas", "story"), o("youdo", 3))],
     "exit": [(DN("pajamas", "bed", "school"), FT("wake up", "go to school"))],
 })
@@ -324,7 +324,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='At night, I go to sleep.', frame='At night, I go to ___.', correct_when='Points to it and says it (or points while the adult says it): “At night, I go to sleep.”', tool={'k': 'clock', 'time': '8:00', 'label': 'Clock: bedtime 8:00 (night)'}),
     ],
     "wedo": [
-        dict(mode='sort', prompt='Put each one in its group.', groups={'Day': ['school', 'breakfast', 'playing'], 'Night': ['pajamas', 'bed', 'brushing teeth']}, correct_when='Moves or points each one to its group: Day: school, breakfast, playing; Night: pajamas, bed, brushing teeth', tool={'k': 'clock', 'time': '7:00', 'label': 'Clock: school 7:00 (day)'}),
+        dict(mode='sort', prompt='Put each one in its group.', groups={'Day': ['school', 'breakfast', 'playing'], 'Night': ['pajamas', 'bed', 'bedtime story']}, correct_when='Moves or points each one to its group: Day: school, breakfast, playing; Night: pajamas, bed, bedtime story', tool={'k': 'clock', 'time': '7:00', 'label': 'Clock: school 7:00 (day)'}),
         dict(mode='build', prompt='Order the cards: first, then.', correct_when='Builds it: First I wake up, then I go to school.', tool={'k': 'clock', 'time': '6:00', 'label': 'Clock: wake up 6:00, then school 7:00', 'to': '7:00'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many sleeps on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 sleeps; take away 1 cube each morning', tool={'k': 'cube', 'towers': [3]}),
     ],

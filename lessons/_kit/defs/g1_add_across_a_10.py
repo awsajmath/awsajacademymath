@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting on in ones without making the ten. The column layout is only another way to write the same sum (tests use it): ones under ones, tens under tens.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: tens and ones, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the instructional assistant pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make a ten</b> = fill up to 10 first</li><li><b>split</b> = break a number into 2 parts</li><li><b>across a 10</b> = go past a ten</li></ul>
 <h4>Teacher words</h4><ul><li>“Does this cross a ten?”</li><li>“How do you make a ten to help?”</li><li>“Which ten did you make first?”</li></ul>
 <h4>Routine</h4><p>Bond, split, make the ten, add the rest. Say the stem each time.</p>""",
@@ -108,7 +108,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Have a clock with hands ready to show the time.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bond to 10 for 8.", say="“8 needs how many to make 10?”", ell="Frame: “8 and 2 make 10.”", tier2="Fill a ten frame with 8 counters.",
-        watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),
+        watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the instructional assistant pre-teach first."),
     _gd(point="Split a number into 2 parts.", say="“5 is 4 and ___.”", ell="Teach “split”: chop with your hand.", tier2="Split 5 cubes into 4 and 1.",
         watch="Writing 9. Response: “5 is the whole. 4 is one part.”"),
     _gd(point="10 + ones.", say="“10 and 3 more?”", ell="Read “ten plus three is thirteen”.", tier2="Full frame and 3 counters.",
@@ -424,32 +424,32 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'tenframe', 'count': 8}),
-        dict(mode='build', prompt='Split 5, using counters on the ten frame.', correct_when='Builds it: 1', tool={'k': 'tenframe', 'count': 4, 'count2': 1}),
+        dict(mode='build', prompt='Split 5, using counters on the ten frame.', correct_when='Builds it: 1', tool={'k': 'tenframe', 'count': 0}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 10 + 3 with your number cards.', choices=[12, 13, 14], answer=13, correct_when='Shows 13 (the number cards): 13', tool={'k': 'tenframe', 'count': 10, 'count2': 3}),
     ],
     "ido": [
-        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 6 + 4 = 10, 10 + 1 = 11. 6 + 5 = 11', tool={'k': 'tenframe', 'count': 6, 'count2': 5}),
+        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 6 + 4 = 10, 10 + 1 = 11. 6 + 5 = 11', tool={'k': 'tenframe', 'count': 6}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '18 + 2 = ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '20 + 5 = ___.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 18 + 2 = 20, 20 + 5 = 25 (or holds up the cards): 18 + 2 = 20, 20 + 5 = 25', tool={'k': 'numberline', 'from': 18, 'to': 25, 'jumps': [[18, 20, '+2'], [20, 25, '+5']]}),
     ],
     "wedo": [
-        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 8 + 2 = 10, 10 + 2 = 12', tool={'k': 'tenframe', 'count': 8, 'count2': 4}),
+        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 8 + 2 = 10, 10 + 2 = 12', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 27 + 6 with your number cards.', choices=[32, 33, 34], answer=33, correct_when='Shows 33 after the steps: 33. 7 + 6 = 13: write 3 ones, 1 ten goes to the tens. 2 tens + 1 ten = 3 tens.', tool={'k': 'numberline', 'from': 20, 'to': 40, 'step': 1, 'labels': 'ends', 'jumps': [[27, 33, '+6']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '25 + ___ = ...', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '25 + 5 = ___.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': '30 + ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '30 + 2 = ___.', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}], correct_when='Says 25 + 5 = 30, 30 + 2 = 32 (or holds up the cards): 25 + 5 = 30, 30 + 2 = 32', tool={'k': 'numberline', 'from': 25, 'to': 33, 'jumps': [[25, 30, '+5'], [30, 32, '+2']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '78 + ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '78 + 2 = ___.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': '80 + ___ = ...', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '80 + 4 = ___.', 'choices': [83, 84, 85], 'answer': 84, 'card': 'number'}], correct_when='Says 78 + 2 = 80, 80 + 4 = 84 (or holds up the cards): 78 + 2 = 80, 80 + 4 = 84', tool={'k': 'numberline', 'from': 78, 'to': 84, 'jumps': [[78, 80, '+2'], [80, 84, '+4']]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '16 + 4 = ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '16 + 5 = ___.', 'choices': [20, 21, 22], 'answer': 21, 'card': 'number'}, {'prompt': '16 + 6 = ___.', 'choices': [21, 22, 23], 'answer': 22, 'card': 'number'}], correct_when='Says 20, 21 and 22 (or holds up the cards): 20 · 21 · 22', tool={'k': 'numberline', 'from': 16, 'to': 22, 'marks': [20], 'jumps': [[16, 20, '+4'], [20, 21, '+1'], [21, 22, '+1']]}),
-        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 7 + 3 = 10, 10 + 2 = 12', tool={'k': 'tenframe', 'count': 7, 'count2': 5}),
-        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 9 + 1 = 10, 10 + 5 = 15', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
+        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 7 + 3 = 10, 10 + 2 = 12', tool={'k': 'tenframe', 'count': 7}),
+        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 9 + 1 = 10, 10 + 5 = 15', tool={'k': 'tenframe', 'count': 9}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 38 + 5 with your number cards.', choices=[42, 43, 44], answer=43, correct_when='Shows 43 (the number cards): 43', tool={'k': 'numberline', 'from': 30, 'to': 50, 'step': 1, 'labels': 'ends', 'jumps': [[38, 43, '+5']]}),
-        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 1 · 5 · 3', tool={'k': 'tenframe', 'count': 5, 'count2': 6}),
+        dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 1 · 5 · 3', tool={'k': 'tenframe', 'count': 5}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '14 + 7 = ___.', 'choices': [20, 21, 22], 'answer': 21, 'card': 'number'}, {'prompt': '13 + 9 = ___.', 'choices': [21, 22, 23], 'answer': 22, 'card': 'number'}, {'prompt': '19 + 6 = ___.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}, {'prompt': '4 + 19 = ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}], correct_when='Says 21, 22, 25 and 23 (or holds up the cards): 21 · 22 · 25 · 23', tool={'k': 'numberline', 'from': 14, 'to': 21, 'jumps': [[14, 20, '+6'], [20, 21, '+1']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '47 + ___ = ...', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '47 + 3 = ___.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '50 + ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '50 + 2 = ___.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}], correct_when='Says 47 + 3 = 50, 50 + 2 = 52 (or holds up the cards): 47 + 3 = 50, 50 + 2 = 52', tool={'k': 'numberline', 'from': 47, 'to': 52, 'jumps': [[47, 50, '+3'], [50, 52, '+2']]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Max right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 17 + 3 = 20, 20 + 2 = 22.', tool={'k': 'numberline', 'from': 17, 'to': 23}),
         dict(mode='build', prompt='Show your jumps, using a counter on the number line.', correct_when='Builds it: 76 + 4 = 80, 80 + 4 = 84', tool={'k': 'numberline', 'from': 76, 'to': 84, 'jumps': [[76, 80, '+4'], [80, 84, '+4']]}),
     ],
     "exit": [
-        dict(mode='build', prompt='Put 5 counters.', correct_when='Builds it: 2 · 10 + 3 = 13', tool={'k': 'tenframe', 'count': 8, 'count2': 5}),
+        dict(mode='build', prompt='Put 5 counters.', correct_when='Builds it: 2 · 10 + 3 = 13', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 18 + 4 with your number cards.', choices=[21, 22, 23], answer=22, correct_when='Shows 22 (the number cards): 22 (make 20 first)', tool={'k': 'numberline', 'from': 18, 'to': 22, 'jumps': [[18, 20, '+2'], [20, 22, '+2']]}),
     ],
 })

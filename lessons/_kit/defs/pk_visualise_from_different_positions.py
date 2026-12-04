@@ -57,8 +57,9 @@ L = dict(
     prereq=[
         dict(q=f'Circle the ball <b>next to</b> the box.{V(side(view([("box", 100, 180, 120), ("ball", 100, 76, 60)], W=200, H=190), view([("box", 80, 180, 120), ("ball", 165, 180, 56)], W=200, H=190), gap=30))}',
              a="the second picture (the ball is next to the box)", slide="Circle the ball next to the box."),
-        dict(q=f'Show the giraffe. Show the tree.{V(view([("tree", 70, 165, 140), ("giraffe", 190, 180, 150), ("bird", 70, 50, 40)], W=280, H=200))}',
-             a="points to the giraffe, then to the tree", slide="Show the giraffe. Show the tree."),
+        # picture fixes (4 Dec): a paper task to circle (it was oral); naming the tree stays in the teacher note
+        dict(q=f'Circle the giraffe.{V(view([("tree", 70, 165, 140), ("giraffe", 190, 180, 150), ("bird", 70, 50, 40)], W=280, H=200))}',
+             a="the giraffe (on the right). Then point to the tree", slide="Circle the giraffe."),
     ],
     intro=dict(
         vocab=[("see", "look with your eyes"), ("from here", "the place I look from"), ("move", "go to a new place")],
@@ -107,15 +108,16 @@ L = dict(
              a="the picture on the right (the duck is behind the log)"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the camel. Explain: “The camel is ___ the log.”",
+        # picture fixes (4 Dec): one paper task to circle (it asked for 2 spoken answers); the talk stays in the teacher note
+        dict(wide=True, prompt="Circle the seat where the camel is in front of the log.",
              svg=side(view(two("camel", False, s=0.62), "seat 1"), view(two("camel", True, s=0.62), "seat 2"), gap=60), work="",
-             a="seat 1: “The camel is behind the log.” seat 2: “The camel is in front of the log.”"),
+             a="seat 2. Then: seat 1: “The camel is behind the log.” seat 2: “The camel is in front of the log.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Sum B5 Step 5), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 5 · Visualise from different positions"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 5 · Visualize from different positions"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The same scene looks different from different places. Children say what they see: “I can see ___. If I move, now I can see ___.”</p>
@@ -123,7 +125,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A small-world scene on a mat (a log, a tree, a giraffe, a camel, a bird) with children sitting on two sides.</p>
 <h4>Avoid</h4><p>Left and right, and maps. Keep it to in front of, behind, next to, and “I can / can't see”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, sorting, height, sharing.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Find the ball next to the box.</li><li>Point to and name 2 things in a scene.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find the ball next to the box.</li><li>Circle the giraffe, then point to and name the tree.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say in front of, behind and next to, place a real toy and name where it is first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>see</b> = look with your eyes</li><li><b>from here</b> = the place I look from</li><li><b>move</b> = go to a new place</li></ul>
 <h4>Teacher words</h4><ul><li>“What can you see?”</li><li>“If you move, what can you see now?”</li><li>“Where is the ___?”</li></ul>
@@ -135,7 +137,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Describes from the teacher's side:</b> “Look from YOUR place. What do you see?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Toys and a log on the tables to check with.</p>
 <h4>Skip if overloaded</h4><p>Protect: say what I see from one place. Leave the other side (★★★) until in front of and behind are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, spoken, one child at a time)</h4><ul><li>The child sits on one side of a toy camel and a log: “The camel is ___ the log.”</li><li>Then moves to the other side and says it again.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, spoken, one child at a time)</h4><ul><li>On paper: the child circles seat 2 (the camel is in front of the log).</li><li>Then with toys: the child sits on one side of a toy camel and a log: “The camel is ___ the log.” Then moves to the other side and says it again.</li></ul>
 <h4>Show call</h4><p>Sit two children on opposite sides. “Where is the giraffe?” Draw out that both are right.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see ___. If I move, now I can see ___.” “The ___ is in front of / behind the ___.”</p><h4>Support</h4><p>Real toys and a log on the table: look, then circle.</p>
@@ -153,7 +155,7 @@ for p, g in zip(L["prereq"], [
         tier2="Put a real ball on, then next to, a box.",
         watch="Circling the ball on the box. Response: “On is on top. Next to is at the side.”"),
     _gd(intro="In this problem we point to things we can see.",
-        steps=["Look at the scene.", "Point to the giraffe.", "Point to the tree."],
+        steps=["Look at the scene.", "Circle the giraffe.", "Point to the tree."],
         tools=[{"k": "objects", "label": "Picture counters: a tree and an animal", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "teddy", "n": 1, "color": "yellow"}]}], point="Name each thing, so we can say where it is.", say="“What can you see?”", ell="Frame: “I can see a ___.”",
         tier2="Point and name one thing at a time.",
         watch="Pointing to the bird for the tree. Response: “The bird is in the tree. Where is the tree?”",
@@ -217,7 +219,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we sit in one place. We say where the camel is.",
-        steps=["Sit in seat 1.", "Say: “The camel is behind the log.”", "Move to seat 2.", "Say: “The camel is in front of the log.”"],
+        steps=["Look from seat 1: the camel is behind the log.", "Look from seat 2: the camel is in front of the log.", "Circle seat 2.", "Then with toys: sit on each side and say where the camel is."],
         tools=[{"k": "position", "obj": "teddy", "hide": True}], point="Describe a scene from a fixed place, then from the other side.",
         reveals="Says the position that is true for that seat. Accept in front of, behind or next to if true from where the child sits.",
         ell="Frame: “The camel is ___ the log.”", tier2="Use a real toy camel and log; the child may point first.",
@@ -357,7 +359,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the ball next to the box.', answer=2, at=2, correct_when='Points to the second picture (the ball is next to the box)', tool={'k': 'position', 'obj': 'ball', 'hide': True}),
-        dict(mode='build', prompt='Show the giraffe, then show the tree.', correct_when='Builds it: points to the giraffe, then to the tree', tool={'k': 'objects', 'label': 'Picture counters: a tree and an animal', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'teddy', 'n': 1, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to the giraffe.', correct_when='Points to the giraffe, then to the tree', tool={'k': 'objects', 'label': 'Picture counters: a tree and an animal', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'teddy', 'n': 1, 'color': 'yellow'}]}),
     ],
     "ido": [
         dict(mode='point', prompt='Point to the giraffe.', correct_when='Points to Ali: “The giraffe is in front of the log.” Sara: “The giraffe is behind the log.” Both are right.', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
@@ -375,6 +377,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to what Sara sees from the other side.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the picture on the right (the duck is behind the log)', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
     ],
     "exit": [
-        dict(mode='say', prompt='Explain: “The camel is ___ the log.”?', frame='The camel is ___ the log.', correct_when='Says it (or points while the adult says it): seat 1: “The camel is behind the log.” seat 2: “The camel is in front of the log.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
+        dict(mode='point', prompt='Point to the seat where the camel is in front of the log.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to seat 2 (on the right). Then says: “The camel is in front of the log.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
     ],
 })

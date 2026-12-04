@@ -1,0 +1,158 @@
+{
+ "slug": "g4-draw-line-graphs",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to draw a line graph from a table.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to draw a line graph from a table.",
+    "mistake": "Uses a scale with jumps that are not equal."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 734 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 110 · 2: 3,000 · 3: 55° · 4: 730",
+    "mistake": "Writes 740: rounds up when the ones digit is 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 734 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 110 · 2: 3,000 · 3: 55° · 4: 730",
+    "mistake": "Writes 740: rounds up when the ones digit is 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Where do you plot (3, 4)?",
+   "look_for": {
+    "right": "A: 20, 25 · B: 3 across, 4 up. · C: 51",
+    "mistake": "Plots 4 across and 3 up: swaps the numbers."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Where do you plot (3, 4)?",
+   "look_for": {
+    "right": "A: 20, 25 · B: 3 across, 4 up. · C: 51",
+    "mistake": "Plots 4 across and 3 up: swaps the numbers."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which way does time go on a line graph?",
+   "look_for": {
+    "right": "Across, on the horizontal axis.",
+    "mistake": "Puts time on the vertical axis."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Go across to the week, then up to the mass.",
+   "ask": "How do we plot each week's mass?",
+   "look_for": {
+    "right": "8 points from (1, 45) to (8, 120), joined with a ruler",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the biggest value, then pick a scale that fits.",
+   "ask": "Which is the best scale for the data?",
+   "look_for": {
+    "right": "b) 10s: 0 to 90 fits in 10 jumps.",
+    "mistake": "Picks a) 1s: the axis would need 90 marks."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Plot each point, join them, then add the axis titles.",
+   "ask": "What titles go on the axes?",
+   "look_for": {
+    "right": "Points (1, 8) to (5, 5) joined; titles: day and distance in km",
+    "mistake": "Forgets the axis titles."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the biggest value, then pick a scale.",
+   "ask": "Which is the best scale?",
+   "look_for": {
+    "right": "b) 10s",
+    "mistake": "Picks c) 100s: the points are all near the bottom."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look closely at where 51 goes on this scale.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 51 is a little above the 50 line.",
+    "mistake": "Agrees with Tiny: rounds 51 to 50."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Read each sentence, then circle True or False.",
+   "ask": "Does time go on the vertical axis?",
+   "look_for": {
+    "right": "False. False. True.",
+    "mistake": "Says True: mixes up the axes."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: points (0, 2) to (5, 14) joined · 2: a) horizontal · 3: 60, 80 · 4: points 24, 27, 30, 33, 35, 34 joined · 5: c) 100s · 6: axis 0 to 50 in 5s, titles hour and water, points going down",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: points (0, 2) to (5, 14) joined · 2: a) horizontal · 3: 60, 80 · 4: points 24, 27, 30, 33, 35, 34 joined · 5: c) 100s · 6: axis 0 to 50 in 5s, titles hour and water, points going down",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which scale is best for 4, 7, 9 and 12?",
+   "look_for": {
+    "right": "1: a) 1s · 2: points (1, 3), (2, 5), (3, 4), (4, 8) joined",
+    "mistake": "Picks b) 10s: the points are too close to read."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look at the jump between each pair of numbers on Ali's scale.",
+   "ask": "What did Ali miss?",
+   "look_for": {
+    "right": "Ali missed 30. The jumps must all be the same: 10s.",
+    "mistake": "Does not see the jump from 20 to 40."
+   }
+  },
+  {
+   "n": 17,
+   "say": "First make the table, then find when it is 0.",
+   "ask": "When is the tank empty?",
+   "look_for": {
+    "right": "Hour 1: 40, hour 2: 30, hour 3: 20 liters. 50 ÷ 10 = 5, so it is empty at hour 5.",
+    "mistake": "Says hour 4: stops too early."
+   }
+  }
+ ]
+}

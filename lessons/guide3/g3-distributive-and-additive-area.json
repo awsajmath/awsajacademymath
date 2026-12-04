@@ -1,0 +1,23 @@
+{"slug": "g3-distributive-and-additive-area",
+ "slides": [
+  {"n": 1, "say": "Today we split a shape into 2 rectangles and add the areas.", "ask": "How can we find the area of an L shape?", "look_for": {"right": "Split it into 2 rectangles, find each area, then add.", "mistake": "Adds the side lengths instead of multiplying."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 56 + 27?", "look_for": {"right": "1: 83 · 2: 300 · 3: 7:15 · 4: 56", "mistake": "Writes 713 for 56 + 27: does not exchange 13 ones."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How can 8 × 5 and 8 × 2 help with 8 × 7?", "look_for": {"right": "1: 83 · 2: 300 · 3: 7:15 · 4: 56", "mistake": "Writes 3:07 for the clock: reads the minute hand as the hour."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 6 × 3?", "look_for": {"right": "5: 18 · 6: 8 square units · 7: 42", "mistake": "Writes 9 for 6 × 3: adds instead."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How do we find the area of 2 rows of 4 squares?", "look_for": {"right": "5: 18 · 6: 8 square units · 7: 42", "mistake": "Writes 32 for 24 + 18: forgets the ten from 12 ones."}},
+  {"n": 6, "say": "Split the shape, find each area, then add the areas.", "ask": "Does splitting a shape change its total area?", "look_for": {"right": "No, no squares are lost, so the parts add to the whole.", "mistake": "Counts the squares on the split line twice."}},
+  {"n": 7, "say": "I split 4 × 7 into 4 × 4 and 4 × 3.", "ask": "What is the area of each part?", "look_for": {"right": "16 + 12 = 28 square units", "mistake": "Writes 4 + 7 = 11: adds the sides."}},
+  {"n": 8, "say": "I split 3 × 8 into 3 × 5 and 3 × 3.", "ask": "What are 3 × 5 and 3 × 3?", "look_for": {"right": "15 + 9 = 24 square units", "mistake": "Uses 3 × 8 for B: forgets B is only 3 wide."}},
+  {"n": 9, "say": "I cut the L shape into 2 rectangles.", "ask": "How tall is rectangle B?", "look_for": {"right": "A = 12, B = 9, 12 + 9 = 21 square units", "mistake": "Uses 5, the whole side, for the height of B."}},
+  {"n": 10, "say": "Use the split to find 6 × 9.", "ask": "What are 6 × 5 and 6 × 4?", "look_for": {"right": "30 + 24 = 54, so 6 × 9 = 54", "mistake": "Writes 30 + 4 = 34: forgets B is 6 × 4."}},
+  {"n": 11, "say": "Cut the L into 2 rectangles, then add.", "ask": "What is the area of A?", "look_for": {"right": "A = 10, B = 6, 10 + 6 = 16 square units", "mistake": "Counts some squares in both parts."}},
+  {"n": 12, "say": "Use the side lengths to find each rectangle.", "ask": "How tall is rectangle A?", "look_for": {"right": "A = 21, B = 8, 21 + 8 = 29 square m", "mistake": "Uses 5 m, the whole left side, for A."}},
+  {"n": 13, "say": "Each part is rows times squares in a row.", "ask": "What is the area of each part?", "look_for": {"right": "4 × 4 + 4 × 2 (= 16 + 8 = 24)", "mistake": "Circles 4 + 4 + 2: adds the sides."}},
+  {"n": 14, "say": "Now split and add on page 4.", "ask": "What are the 2 parts in box 1?", "look_for": {"right": "1: 12 + 6 = 18 square units · 2: 8 + 4 = 12 square units · 3: 18 + 6 = 24 square cm · 4: like 15 + 4 = 19 square units", "mistake": "Writes 9 for box 1: adds the sides."}},
+  {"n": 15, "say": "Let's check your areas.", "ask": "Does every way to split box 4 give 19?", "look_for": {"right": "1: 12 + 6 = 18 square units · 2: 8 + 4 = 12 square units · 3: 18 + 6 = 24 square cm · 4: like 15 + 4 = 19 square units", "mistake": "Uses 5 cm, the whole side, for A in box 3."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is the area of each part?", "look_for": {"right": "1: 20 + 12 = 32 square units · 2: 12 + 12 = 24 square cm", "mistake": "Writes 12 for box 1: adds the sides."}},
+  {"n": 17, "say": "Find the area of each part, then add.", "ask": "What are 2 × 5 and 2 × 4?", "look_for": {"right": "10 + 8 = 18 square units", "mistake": "Writes 11: adds the sides 2 + 9."}},
+  {"n": 18, "say": "Use the split to find 7 × 8.", "ask": "What are 7 × 5 and 7 × 3?", "look_for": {"right": "35 + 21 = 56, so 7 × 8 = 56", "mistake": "Writes 35 + 3 = 38: forgets B is 7 × 3."}},
+  {"n": 19, "say": "Cut the L into 2 rectangles, then add.", "ask": "How tall is rectangle B?", "look_for": {"right": "A = 16, B = 12, 16 + 12 = 28 square m", "mistake": "Uses 6 m for the height of B."}},
+  {"n": 20, "say": "The floor is 2 rectangles, so add their areas.", "ask": "What are 9 × 4 and 5 × 3?", "look_for": {"right": "36 + 15 = 51 square m", "mistake": "Adds the outside sides instead of multiplying."}}
+ ]}

@@ -1,0 +1,203 @@
+{
+ "slug": "g5-divide-a-fraction-by-an-integer",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide a fraction by a whole number.",
+   "ask": "What is 6/7 ÷ 2?",
+   "look_for": {
+    "right": "3/7: divide the numerator, keep the denominator.",
+    "mistake": "Dividing the denominator too: 3/3.5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2 fifths × 3?",
+   "look_for": {
+    "right": "1: 8 · 2: 6 fifths = 1 and 1 fifth · 3: 14 · 4: 470",
+    "mistake": "Writes 6 fifteenths for 2: multiplies the denominator by 3 too."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4.7 × 100?",
+   "look_for": {
+    "right": "1: 8 · 2: 6 fifths = 1 and 1 fifth · 3: 14 · 4: 470",
+    "mistake": "Writes 4.700 for 4: adds 2 zeros instead of moving the digits 2 places."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 6 sevenths shared between 2?",
+   "look_for": {
+    "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
+    "mistake": "Says 3 fourteenths for 6: halves the top and also doubles the bottom."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
+    "mistake": "Writes 3/2 for 7: puts the shaded parts over the unshaded parts."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Share the parts: divide the numerator and keep the denominator.",
+   "ask": "What if the numerator does not share?",
+   "look_for": {
+    "right": "Split every part, so the denominator gets bigger.",
+    "mistake": "Giving up when the top does not divide."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Share the 6 shaded parts between 2.",
+   "ask": "What is 6/7 ÷ 2?",
+   "look_for": {
+    "right": "3/7",
+    "mistake": "Writes 3/14: divides the top by 2 and also multiplies the bottom by 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Split every ninth into 3.",
+   "ask": "What is 1/9 ÷ 3?",
+   "look_for": {
+    "right": "1/27",
+    "mistake": "Writing 3/9 by multiplying."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Share the 9 parts between 3.",
+   "ask": "What is 9/10 ÷ 3?",
+   "look_for": {
+    "right": "3/10",
+    "mistake": "Writes 3/30: divides the top by 3 and also multiplies the bottom by 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Tiny divides 8/16 by 4.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. The denominator stays the same: 8/16 ÷ 4 = 2/16 .",
+    "mistake": "Says yes: divides the denominator 16 by 4 too."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split every fourth into 2.",
+   "ask": "What is 1/4 ÷ 2?",
+   "look_for": {
+    "right": "1/8",
+    "mistake": "Writes 1/2: divides the denominator 4 by 2 instead of splitting every part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 4/5 ÷ 2?",
+   "look_for": {
+    "right": "2/5",
+    "mistake": "Writes 2/10 for 1: halves the top and also doubles the bottom."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1 will not share.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1/10 . 1/27 .",
+    "mistake": "Writing 1 fifth ÷ 2 = 1 third or 2 fifths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "There are 2 steps.",
+   "ask": "How much juice is in each cup?",
+   "look_for": {
+    "right": "8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
+    "mistake": "Dividing 8 tenths by 3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much juice is in each cup?",
+   "look_for": {
+    "right": "1: 2/5 · 2: 1/10 . 1/27 . · 3: 8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
+    "mistake": "Forgetting to subtract what Omar drinks."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 6/7 ÷ 3?",
+   "look_for": {
+    "right": "1: 2/7 · 2: 1/27",
+    "mistake": "Writes 6/21 for 1: multiplies the bottom by 3 and keeps the top."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Split every fourth into 2.",
+   "ask": "What is 1/4 ÷ 2?",
+   "look_for": {
+    "right": "1/8",
+    "mistake": "Writes 1/2: divides the denominator 4 by 2 instead of splitting every part."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Share the 6 parts between 3.",
+   "ask": "What is 6/11 ÷ 3?",
+   "look_for": {
+    "right": "2/11",
+    "mistake": "Writes 2/33: divides the top by 3 and also multiplies the bottom by 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide the numerators.",
+   "ask": "What is 12/13 ÷ 4?",
+   "look_for": {
+    "right": "3/13 . 2/17 .",
+    "mistake": "Dividing the 13 too."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Share the 8 parts between 2.",
+   "ask": "Which answer is right?",
+   "look_for": {
+    "right": "a) 4/9",
+    "mistake": "Choosing 16/9 by multiplying."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check each one.",
+   "ask": "Is 8/12 ÷ 4 equal to 2/3?",
+   "look_for": {
+    "right": "True. False ( 2/12 ). True.",
+    "mistake": "Saying true by dividing the denominator too."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Ali cuts 5/9 of a pizza into 3 equal pieces.",
+   "ask": "What fraction is each piece?",
+   "look_for": {
+    "right": "5/27 ( 5/9 ÷ 3: split every ninth into 3)",
+    "mistake": "Writes 5/3: divides the 9 by 3 instead of splitting every ninth."
+   }
+  }
+ ]
+}

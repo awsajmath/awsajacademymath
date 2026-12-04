@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-patterns-on-the-multiplication-table",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-patterns-on-the-multiplication-table/warmup-core.json",
+    "support": "lessons/papers/g3-patterns-on-the-multiplication-table/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-patterns-on-the-multiplication-table/homework-core.json",
+    "support": "lessons/papers/g3-patterns-on-the-multiplication-table/homework-support.json"
+   }
+  }
+ ]
+}

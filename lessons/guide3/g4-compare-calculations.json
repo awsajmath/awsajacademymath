@@ -1,0 +1,212 @@
+{
+ "slug": "g4-compare-calculations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare calculations without working them out.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare calculations without working them out.",
+    "mistake": "Thinks taking away a bigger number leaves a bigger answer."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4,372 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 56 · 2: 100 · 3: 4,400 · 4: 22 cm",
+    "mistake": "Writes 4,300: rounds down when the tens digit is 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 4,372 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 56 · 2: 100 · 3: 4,400 · 4: 22 cm",
+    "mistake": "Writes 4,300: rounds down when the tens digit is 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which sign goes between 47 and 74?",
+   "look_for": {
+    "right": "5: < · 6: 361 · 7: 75",
+    "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which sign goes between 47 and 74?",
+   "look_for": {
+    "right": "5: < · 6: 361 · 7: 75",
+    "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we look at first?",
+   "look_for": {
+    "right": "The number that is the same, then the numbers that change.",
+    "mistake": "Works out both answers the long way."
+   }
+  },
+  {
+   "n": 7,
+   "say": "983 is the same, so compare 410 and 510.",
+   "ask": "Which answer is greater?",
+   "look_for": {
+    "right": "983 + 510",
+    "mistake": "Picks 983 + 410: looks at the first number only."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the number that is the same, then compare the others.",
+   "ask": "Which signs go in the 2 boxes?",
+   "look_for": {
+    "right": ">; =",
+    "mistake": "Writes > for 64 + 91 and 91 + 64: does not see the same numbers."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Taking away more leaves less.",
+   "ask": "Which answer is greater?",
+   "look_for": {
+    "right": "983 − 410",
+    "mistake": "Picks 983 − 510: thinks a bigger number gives a bigger answer."
+   }
+  },
+  {
+   "n": 10,
+   "say": "651 is the same, so compare 286 and 283.",
+   "ask": "Which sign goes between 651 − 286 and 651 − 283?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: thinks taking away more leaves more."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find what changes in each calculation.",
+   "ask": "Which calculation has the greatest answer?",
+   "look_for": {
+    "right": "b) 9,825 + 4,326 (200 more, not 100 more)",
+    "mistake": "Picks c): sees 9,925 but misses that b) adds 200 more."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Compare each number in the 2 calculations.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "True. 563 is 1 less than 564 and 479 is 1 more than 478, so the total does not change.",
+    "mistake": "Says False: thinks the numbers must be the same."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look for a number that is greater than the one in 478 + 217.",
+   "ask": "Which calculations are greater than 478 + 217?",
+   "look_for": {
+    "right": "478 + 218 and 479 + 217",
+    "mistake": "Circles 477 + 217: one number is less, not more."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Find the number that is the same, then compare the others.",
+   "ask": "Which sign goes between 345 + 120 and 345 + 150?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes =: sees 345 on both sides and stops."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Look for the same numbers in a new order.",
+   "ask": "Which sign goes between 72 + 19 and 19 + 72?",
+   "look_for": {
+    "right": "=",
+    "mistake": "Writes >: thinks the calculation that starts with 72 is greater."
+   }
+  },
+  {
+   "n": 16,
+   "say": "800 is the same, so compare what we take away.",
+   "ask": "Which sign goes between 800 − 250 and 800 − 350?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes <: thinks taking away 350 leaves more."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Compare hundreds first.",
+   "ask": "Which calculation has the greatest answer?",
+   "look_for": {
+    "right": "b) 563 + 127",
+    "mistake": "Circles c): sees 8 tens and misses the 5 hundreds in b)."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at what is the same first.",
+   "ask": "Which sign goes between 789 − 593 and 889 − 593?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes =: sees 593 on both sides and thinks the answers match."
+   }
+  },
+  {
+   "n": 19,
+   "say": "There can be more than 1 answer.",
+   "ask": "Which calculations have an answer greater than 5,618 − 3,257?",
+   "look_for": {
+    "right": "5,618 − 1,257, 5,619 − 3,257 and 6,618 − 3,257",
+    "mistake": "Circles 5,618 − 4,257: thinks taking away more leaves more."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Use the fact 16,853 + 23,671 = 40,524.",
+   "ask": "What is 16,953 + 23,671?",
+   "look_for": {
+    "right": "40,624 (16,953 is 100 more, so the total is 100 more)",
+    "mistake": "Writes 40,534: adds 10 more, not 100 more."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: < · 2: = · 3: > · 4: b) 563 + 127 · 5: < · 6: 5,618 − 1,257, 5,619 − 3,257 and 6,618 − 3,257 · 7: 40,624 (16,953 is 100 more, so the total is 100 more)",
+    "mistake": "Thinks taking away more leaves more."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which sign goes between 4,560 − 917 and 4,560 − 1,380?",
+   "look_for": {
+    "right": "1: > · 2: 872 + 416",
+    "mistake": "Writes <: thinks taking away more leaves more."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Taking away more leaves less.",
+   "ask": "Is 2,168 − 437 greater than 2,168 − 435?",
+   "look_for": {
+    "right": "False. 437 is more taken away, so less is left: 2,168 − 437 is less.",
+    "mistake": "Agrees with Tiny: thinks taking away more leaves more."
+   }
+  }
+ ]
+}

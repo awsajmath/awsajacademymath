@@ -1,0 +1,149 @@
+{
+ "slug": "g5-formulae",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write and use formulas.",
+   "ask": "What is a formula?",
+   "look_for": {
+    "right": "A rule with letters and an = sign.",
+    "mistake": "Thinking any expression is a formula."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3 quarters of 12?",
+   "look_for": {
+    "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
+    "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the other angle on a straight line with 130°?",
+   "look_for": {
+    "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
+    "mistake": "Writes 230° for 3: takes 130 from 360, not from 180."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "If a = 10 and b = 4, what is 3a + b?",
+   "look_for": {
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
+    "mistake": "Writes 314 for 5: reads 3a as 310, not 3 × 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the rule for squares and circles?",
+   "look_for": {
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
+    "mistake": "Says + 1 for 6: looks only at 1 square and 2 circles."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say what each letter stands for, then substitute.",
+   "ask": "What does l stand for in l = 8s?",
+   "look_for": {
+    "right": "Legs.",
+    "mistake": "Mixing up which letter is spiders and which is legs."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each square has 2 circles.",
+   "ask": "What is the formula for c?",
+   "look_for": {
+    "right": "2s",
+    "mistake": "Writes s = 2c: puts the 2 with the wrong letter."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Put 5 in place of s.",
+   "ask": "What is 8 × 5?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply first, then add 3.",
+   "ask": "What is the cost for 4 hours?",
+   "look_for": {
+    "right": "36; QR 39",
+    "mistake": "Writes QR 63: adds 4 + 3 first, then multiplies by 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Put 6 in place of t.",
+   "ask": "What is 4 × 6?",
+   "look_for": {
+    "right": "24 cm",
+    "mistake": "Writes 10: adds 4 + 6 instead of 4 × 6."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's remember what a formula must have.",
+   "ask": "Which is a formula?",
+   "look_for": {
+    "right": "b) y = 2x + 5 (it has an = sign)",
+    "mistake": "Circles d) 9h + 3: it has letters but no = sign."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Try it with 1 spider.",
+   "ask": "Is Sam right?",
+   "look_for": {
+    "right": "False. 1 spider has 8 legs, so l = 8s.",
+    "mistake": "Says True: does not check what s and l stand for."
+   }
+  },
+  {
+   "n": 13,
+   "say": "QR 5 to start, then QR 2 each day.",
+   "ask": "What is the formula?",
+   "look_for": {
+    "right": "2d + 5",
+    "mistake": "Writes 5d + 2: multiplies the start cost by the days."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "What is l when s = 3?",
+   "look_for": {
+    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
+    "mistake": "Writes 83 for 1: puts the 8 and the 3 side by side, not 8 × 3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is c when h = 2?",
+   "look_for": {
+    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
+    "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is c when h = 5?",
+   "look_for": {
+    "right": "1: 2k + 3 · 2: 45; 48",
+    "mistake": "Writes 72 for 2: adds 5 + 3 first, then multiplies by 9."
+   }
+  }
+ ]
+}

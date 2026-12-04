@@ -1,0 +1,23 @@
+{"slug": "pk-identify-a-set",
+ "slides": [
+  {"n": 1, "say": "Today we find a set.", "ask": "What is a set?", "look_for": {"right": "Things that go together.", "mistake": "Calls any pile of things a set."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which balloon is red?", "look_for": {"right": "1: the red balloon (in the middle) · 2: 2 · 3: the car (left) · 4: the fish card (right)", "mistake": "Says 3 dots: touches a dot twice."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which card matches?", "look_for": {"right": "1: the red balloon (in the middle) · 2: 2 · 3: the car (left) · 4: the fish card (right)", "mistake": "Circles a card that looks a bit like the fish."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What is this?", "look_for": {"right": "A: I can see a sandwich. · B: the drink (middle)", "mistake": "Calls the sandwich bread."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the same?", "look_for": {"right": "A: I can see a sandwich. · B: the drink (middle)", "mistake": "Touches the mug: it is a drink, but not the same."}},
+  {"n": 6, "say": "A set is a group of things that go together.", "ask": "Do these things go together?", "look_for": {"right": "The sandwich and the apple are a set.", "mistake": "Calls any pile a set."}},
+  {"n": 7, "say": "This lunch box is a set.", "ask": "What is in the lunch set?", "look_for": {"right": "A sandwich, an apple and a drink: a lunch set.", "mistake": "Names only one thing."}},
+  {"n": 8, "say": "Look inside each lunch box.", "ask": "Is this set the same as my set?", "look_for": {"right": "Yes: both have a sandwich, an apple and a drink.", "mistake": "Looks at the boxes, not the things inside."}},
+  {"n": 9, "say": "Look at what is in each box.", "ask": "Which lunch box is a set?", "look_for": {"right": "The second lunch box: sandwich, apple, drink.", "mistake": "Circles the first box with the ball."}},
+  {"n": 10, "say": "Look in this lunch box.", "ask": "Is this a lunch set?", "look_for": {"right": "No: we do not eat a ball or a pencil.", "mistake": "Says yes because the box is full."}},
+  {"n": 11, "say": "Something is missing from the set.", "ask": "What is missing?", "look_for": {"right": "The apple.", "mistake": "Points to the empty space but does not name it."}},
+  {"n": 12, "say": "Make a set of red, blue and yellow buttons.", "ask": "Which colors are in your set?", "look_for": {"right": "Any red, blue and yellow button.", "mistake": "Takes 2 red buttons and no blue."}},
+  {"n": 13, "say": "Check each color in each set.", "ask": "Which set does not match?", "look_for": {"right": "The last set: 2 red buttons, no blue.", "mistake": "Picks a set that has all 3 colors."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "Do we eat a pencil?", "look_for": {"right": "1: the first lunch box · 2: the second lunch box · 3: the first lunch box", "mistake": "Circles the box with the pencil."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which box has the teddy?", "look_for": {"right": "1: the first lunch box · 2: the second lunch box · 3: the first lunch box", "mistake": "Circles the box with the teddy in it."}},
+  {"n": 16, "say": "Look in this lunch box and say why.", "ask": "Is it a set?", "look_for": {"right": "No: the pencil does not belong. Put in a drink.", "mistake": "Says yes: sees 3 things and misses the pencil."}},
+  {"n": 17, "say": "Look at what is in each box.", "ask": "Which lunch box is a set?", "look_for": {"right": "The second lunch box: sandwich, apple, drink.", "mistake": "Circles the box with the car."}},
+  {"n": 18, "say": "The apple is missing from the set.", "ask": "What will you draw?", "look_for": {"right": "An apple drawn in the empty space.", "mistake": "Draws a second sandwich."}},
+  {"n": 19, "say": "One of these is not lunch.", "ask": "Which one does not belong?", "look_for": {"right": "The pencil.", "mistake": "Circles the drink, but a drink is lunch."}},
+  {"n": 20, "say": "My set is red, blue and yellow.", "ask": "Which set matches mine?", "look_for": {"right": "The set with red, blue and yellow (right).", "mistake": "Circles the set with 2 yellows."}}
+ ]}

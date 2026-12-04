@@ -24,7 +24,7 @@ def draw_pair(a, b):
 
 WARM4 = [
     Wm(wq("Add.", domino(3, 3), "3 + 3 = {B}"), "6", "3 + 3 = ___", "Add within 10", "fluency"),
-    Wm(wq("Circle the words.", glass(0.85, "glass", 0.9)) + choices(["nearly empty", "nearly full"]), "nearly full",
+    Wm(wq("Circle the words.", glass(0.92, "glass", 0.9)) + choices(["nearly empty", "nearly full"]), "nearly full",
        "Is the glass nearly empty or nearly full?", "Full and empty", "last week"),
     Wm(wq("Count the cubes.", cube_scale("ball", 6, s=70, lab=False, cube=22, W_=260), "{B} cubes"), "6", "The ball is ___ cubes.",
        "Compare mass", "last week"),
@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Numbers, mL and L, measuring jugs.",
     strands=["add within 10 (fluency)", "full and empty (last week)", "compare mass (last week)", "difference (last term)"],
     checks=["Is the glass empty or full?", "Nearly empty or nearly full?", "Which is bigger, 4 or 7?"],
-    gate="if a child cannot describe one glass as empty, nearly empty, nearly full or full, stay there: run the TA pre-teach (2 identical glasses, fill one, “What do you notice?”).",
+    gate="if a child cannot describe one glass as empty, nearly empty, nearly full or full, stay there: run the instructional assistant pre-teach (2 identical glasses, fill one, “What do you notice?”).",
     vocab=[("more", "a bigger amount"), ("less", "a smaller amount"), ("half full", "water halfway up")],
     words=["“Which glass has more water? Which has less?”", "“Say it the other way.”", "“How much water could be in glass B?”",
            "“Same height of water, but look at the width.”"],

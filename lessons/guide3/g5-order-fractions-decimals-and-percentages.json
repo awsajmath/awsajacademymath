@@ -1,0 +1,158 @@
+{
+ "slug": "g5-order-fractions-decimals-and-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we order fractions, decimals and percentages.",
+   "ask": "What do we write them all as first?",
+   "look_for": {
+    "right": "Hundredths.",
+    "mistake": "Comparing the digits as they are written."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 0.35 as a percent?",
+   "look_for": {
+    "right": "1: 60 · 2: 35% · 3: 36 · 4: 7,524",
+    "mistake": "Writes 3.5%: moves the digits only 1 place, not 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "If d ÷ 4 = 9, what is d?",
+   "look_for": {
+    "right": "1: 60 · 2: 35% · 3: 36 · 4: 7,524",
+    "mistake": "Writes 13: adds 9 + 4 instead of multiplying 9 × 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 fifths as a percent?",
+   "look_for": {
+    "right": "5: 60% · 6: < · 7: 0.5 = 50%",
+    "mistake": "Writes 35%: puts the 3 and the 5 together instead of making it out of 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is greater, 0.45 or 0.5?",
+   "look_for": {
+    "right": "5: 60% · 6: < · 7: 0.5 = 50%",
+    "mistake": "Choosing 0.45 because 45 > 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Write them all as hundredths, then compare.",
+   "ask": "What is 3/4 in hundredths?",
+   "look_for": {
+    "right": "75 hundredths.",
+    "mistake": "Writes 34 hundredths: puts the 3 and the 4 together."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Change each one to hundredths.",
+   "ask": "What is the order?",
+   "look_for": {
+    "right": "97, 95, 75 hundredths. Order: 3/4 , 95%, 0.97.",
+    "mistake": "Putting 3/4 last because 4 is big."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Compare each one with 50 hundredths.",
+   "ask": "Is 0.45 more or less than 1 half?",
+   "look_for": {
+    "right": "0.45 is less (45 hundredths). 51% is more.",
+    "mistake": "Saying more because 45 > 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change each one to hundredths first.",
+   "ask": "Where does 3 fourths go?",
+   "look_for": {
+    "right": "0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B",
+    "mistake": "Puts B before A: reads 90% as 0.09."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change each one to hundredths.",
+   "ask": "Is Dora right?",
+   "look_for": {
+    "right": "No. 11% = 11 hundredths, 2 fifths = 40 hundredths, 0.6 = 60 hundredths. 0.6 is the greatest.",
+    "mistake": "Agrees with Dora: compares 11 with 6 and 2 without changing to hundredths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change 3 fifths to hundredths.",
+   "ask": "Which sign goes in the box?",
+   "look_for": {
+    "right": "> (3 fifths = 60%)",
+    "mistake": "Choosing < because 35 > 3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change each one to hundredths.",
+   "ask": "Which is the greatest?",
+   "look_for": {
+    "right": "b) 7/20 = 35 hundredths.",
+    "mistake": "Choosing 33% because 33 is the biggest number."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which is greater, 0.7 or 65%?",
+   "look_for": {
+    "right": "1: > (0.7 = 70%) · 2: = · 3: 0.45, 2/5 , 9% · 4: 18%, 3/5 , 0.7 · 5: 0.8, 3/4 , 72% · 6: No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%.",
+    "mistake": "Writes < for 1: thinks 65 is more than 7."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "1: > (0.7 = 70%) · 2: = · 3: 0.45, 2/5 , 9% · 4: 18%, 3/5 , 0.7 · 5: 0.8, 3/4 , 72% · 6: No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%.",
+    "mistake": "Ordering by the digits only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which is greater, 4/5 or 85%?",
+   "look_for": {
+    "right": "1: < (4 fifths = 80%) · 2: 13/100 , 21%, 7/10 , 0.9",
+    "mistake": "Chooses 4/5: thinks 4/5 looks big and does not change it to 80%."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Change each one to a percent.",
+   "ask": "Is 0.09 greater than 10%?",
+   "look_for": {
+    "right": "True. True. False (0.09 = 9%).",
+    "mistake": "Saying true because 9 looks like 90."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change each one to a percent, then add.",
+   "ask": "Who eats the most?",
+   "look_for": {
+    "right": "25%, 30%, 20%: Bea eats the most. 25 + 30 + 20 = 75, so 25% is left.",
+    "mistake": "Choosing Ali because 4 is a big number."
+   }
+  }
+ ]
+}

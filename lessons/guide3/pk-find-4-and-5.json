@@ -1,0 +1,23 @@
+{"slug": "pk-find-4-and-5",
+ "slides": [
+  {"n": 1, "say": "Today we find 4 and 5.", "ask": "How do we count?", "look_for": {"right": "Touch each one and say a number.", "mistake": "Says the numbers fast, not one for each."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 3 · 2: the big ball · 3: the circle · 4: the 2 cars", "mistake": "Counts a dot twice and says 4."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How do you know there are 3 dots?", "look_for": {"right": "1: 3 · 2: the big ball · 3: the circle · 4: the 2 cars", "mistake": "Circles the small ball."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many apples are there?", "look_for": {"right": "A: 1, 2, 3, 4, 5 · B: 3", "mistake": "Skips a stone or says a number out of order."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What number comes after 4?", "look_for": {"right": "A: 1, 2, 3, 4, 5 · B: 3", "mistake": "Says 4 apples: touches one apple twice."}},
+  {"n": 6, "say": "The last number tells how many.", "ask": "What does the last number tell us?", "look_for": {"right": "It tells how many.", "mistake": "Counts again and again, and never says how many."}},
+  {"n": 7, "say": "I touch each chick and count.", "ask": "How many chicks?", "look_for": {"right": "4 chicks.", "mistake": "Says 5: touches one chick twice."}},
+  {"n": 8, "say": "Count the strawberries, then the dots.", "ask": "Are they the same amount?", "look_for": {"right": "5 strawberries and 5 dots: the same amount.", "mistake": "Thinks the strawberries are more because they look bigger."}},
+  {"n": 9, "say": "3 fish are counted, so we count on.", "ask": "How many fish?", "look_for": {"right": "5 fish.", "mistake": "Starts again at 1 and loses track."}},
+  {"n": 10, "say": "Count each one, then match.", "ask": "How many pencils are in the pot?", "look_for": {"right": "The dots go to 5; the pencil pot goes to 4.", "mistake": "Matches the big pot to 5 because it is big."}},
+  {"n": 11, "say": "Count each card.", "ask": "Does this card show 4 or 5?", "look_for": {"right": "4: the cars and the frogs; 5: the birds and the bees.", "mistake": "Guesses from a quick look and does not count."}},
+  {"n": 12, "say": "Count the pencils and say it all.", "ask": "How many pencils?", "look_for": {"right": "There are 5 pencils.", "mistake": "Says only 5 and not what was counted."}},
+  {"n": 13, "say": "Feel the cubes in the bag.", "ask": "Which shape has 4 cubes?", "look_for": {"right": "The red shape (4 cubes).", "mistake": "Pulls out the longer shape: the blue line has 5."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "How many apples?", "look_for": {"right": "1: 4 · 2: 5 · 3: 4", "mistake": "Circles 5 apples: counts one twice."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many cars?", "look_for": {"right": "1: 4 · 2: 5 · 3: 4", "mistake": "Circles 4 cars: misses one car."}},
+  {"n": 16, "say": "Count the cookies out loud.", "ask": "How many cookies?", "look_for": {"right": "5 cookies.", "mistake": "Touches one cookie twice and says 6."}},
+  {"n": 17, "say": "Touch each duck.", "ask": "How many ducks?", "look_for": {"right": "5 ducks.", "mistake": "Misses a duck and circles 4."}},
+  {"n": 18, "say": "Color 4 balls.", "ask": "When do you stop?", "look_for": {"right": "4 balls colored, 1 ball white.", "mistake": "Colors all 5 balls."}},
+  {"n": 19, "say": "Count the stars in each box.", "ask": "Which box has 5 stars?", "look_for": {"right": "The bottom box (5 small stars).", "mistake": "Circles the big stars because they look like more."}},
+  {"n": 20, "say": "Count the dots, then draw.", "ask": "How many dots will you draw?", "look_for": {"right": "4 dots.", "mistake": "Draws 5 or more dots."}}
+ ]}

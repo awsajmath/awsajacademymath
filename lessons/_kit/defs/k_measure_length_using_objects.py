@@ -176,8 +176,8 @@ L = dict(
              work=choices(["crayon", "straw"]), a="the straw (6 cubes is longer than 3 cubes)"),
         dict(stars=2, prompt="Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.", svg=meas("ribbon", 6, units=["c", "gap", "c", "gap", "c", "c", "gap", "c"]),
              work=TFP, a="No. There are gaps. With no gaps, the ribbon is 6 cubes long."),
-        dict(stars=3, prompt="Ron says: “The car and the crayon are the same length.” Is Ron right? Circle Yes or No.",
-             svg=meas2(("car", 6, dict(units=["clip"] * 3, h=48, label="car")), ("crayon", 3, dict(n=3, label="crayon"))), work=TFP,
+        dict(stars=3, wide=True, prompt="Ron says: “The car and the crayon are the same length.” Is Ron right? Circle Yes or No.",
+             svg=svg.side_by_side(meas("car", 6, units=["clip"] * 3, h=48, label="car"), meas("crayon", 3, n=3, label="crayon"), gap=40), work=TFP,
              a="No. Both are 3 long, but a paper clip is longer than a cube. The car is longer."),
         dict(stars=3, prompt="Draw a ribbon 5 cubes long. Start at the line.", svg=draw_on(8), a="a ribbon from the start line to the end of cube 5"),
     ],
@@ -198,7 +198,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rulers and centimeters: that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, shape, 1 more, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count cubes, touching each one once.</li><li>Longer: line up the start.</li><li>Taller: compare towers.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot count cubes one by one, touching each once, secure that first. A miscount makes every measurement wrong. Use the TA pre-teach towers (5, 3, 8, 4).</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot count cubes one by one, touching each once, secure that first. A miscount makes every measurement wrong. Use the instructional assistant pre-teach towers (5, 3, 8, 4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>measure</b> = find how long it is</li><li><b>length</b> = how long something is</li><li><b>unit</b> = the object we measure with: a cube</li></ul>
 <h4>Teacher words</h4><ul><li>“Start level. Where does the pencil begin?”</li><li>“Push them together. Any gaps?”</li><li>“How many cubes long is it?”</li></ul>
 <h4>Routine</h4><p>Line it up, no gaps, count, say “___ cubes long.” Choral, partner, alone.</p>""",

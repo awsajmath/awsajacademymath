@@ -56,7 +56,7 @@ L = dict(
     ccss="2.MD.C.8",
     wrm="WRM Year 4 · Summer Block 2 · Step 3",
     prereq=[
-        dict(q=wq("Write <, > or =.", None, "651 {B} 372"), a=">", slide="Write <, > or =. 651 ___ 372"),
+        dict(q=wq("Write &lt;, &gt; or =.", None, "651 {B} 372"), a=">", slide="Write &lt;, &gt; or =. 651 ___ 372"),
         dict(q=big("What is the 2 worth in QR 3 and 24 dh? {B}"), a="20 dh", slide="What is the 2 worth in QR 3 and 24 dh?"),
         dict(q=big("QR 1 = {B} dh"), a="100", slide="How many dirhams make QR 1?"),
     ],
@@ -77,7 +77,7 @@ L = dict(
              notes="Count each: A is QR 4. B is 10 × 25 dh = 250 dh = QR 2 and 50 dh. More coins does not mean more money."),
     ],
     wedo=[
-        dict(prompt="Write <, > or =.", work=CL("QR 37 and 40 dh", "QR 37 and 4 dh"), a=">",
+        dict(prompt="Write &lt;, &gt; or =.", work=CL("QR 37 and 40 dh", "QR 37 and 4 dh"), a=">",
              notes="Riyals are the same (37). Dirhams: 40 is more than 4. QR 37 and 40 dh > QR 37 and 4 dh."),
         dict(wide=True, prompt="Write the letter for each amount.", svg=nline(0, 10, n=10, dp=0, labels="all", arrows={1.99: "A", 4.5: "B", 6: "C", 9.3: "D"}, top=74, fs=30),
              work=fr("QR 4 and 50 dh = {B}") + fr("QR 9 and 30 dh = {B}") + fr("QR 1 and 99 dh = {B}") + fr("QR 6 = {B}"),
@@ -89,9 +89,9 @@ L = dict(
              a="3B", notes="Riyals: 27 is more than 24. QR 27 and 41 dh > QR 24 and 17 dh. The dirhams do not matter."),
     ],
     youdo=[
-        dict(stars=1, prompt="Write <, > or =.", work=CL("QR 7 and 43 dh", "QR 7 and 34 dh"), a=">"),
-        dict(stars=1, prompt="Write <, > or =.", work=CL("QR 4 and 7 dh", "QR 4 and 70 dh"), a="<"),
-        dict(stars=1, prompt="Write <, > or =.", svg=mbox([((10,), (50, 5)), ((5, 5), (50, 5))], per=2), work=fr("A {B} B"), a="= (both QR 10 and 55 dh)"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CL("QR 7 and 43 dh", "QR 7 and 34 dh"), a=">"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CL("QR 4 and 7 dh", "QR 4 and 70 dh"), a="<"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=mbox([((10,), (50, 5)), ((5, 5), (50, 5))], per=2), work=fr("A {B} B"), a="= (both QR 10 and 55 dh)"),
         dict(stars=2, prompt="Which amount is the greatest? Circle one.", work=mc(["QR 4 and 65 dh", "QR 46 and 50 dh", "QR 6 and 45 dh", "QR 45 and 60 dh"]), a="b) QR 46 and 50 dh"),
         dict(stars=2, prompt="Order from greatest to smallest. Write the letters.", svg=lcards(["QR 5 and 5 dh", "QR 50 and 50 dh", "QR 5 and 50 dh", "QR 55 and 5 dh"]), work=ROW4,
              a="D, B, C, A (QR 55 and 5 dh, QR 50 and 50 dh, QR 5 and 50 dh, QR 5 and 5 dh)"),
@@ -104,7 +104,7 @@ L = dict(
              work=choices(["QR 6 and 50 dh", "QR 6 and 60 dh", "QR 6 and 70 dh", "QR 6 and 80 dh"]), a="QR 6 and 60 dh and QR 6 and 70 dh"),
     ],
     exit=[
-        dict(wide=True, prompt="Write <, > or =.", work=CL("QR 40 and 7 dh", "QR 40 and 3 dh"), a=">"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=CL("QR 40 and 7 dh", "QR 40 and 3 dh"), a=">"),
         dict(wide=True, prompt="Order from smallest to greatest. Write the letters.", svg=lcards(["QR 7 and 20 dh", "QR 2 and 70 dh", "QR 27", "QR 20 and 7 dh"]), work=ROW4,
              a="B, A, D, C (QR 2 and 70 dh, QR 7 and 20 dh, QR 20 and 7 dh, QR 27)"),
     ],
@@ -121,7 +121,7 @@ L["guide"] = guide(
     avoid="Judging by the number of coins or digits. Adding the 2 amounts when the question only asks which is more. Saying the open side of the sign “eats”: say “the open side faces the greater amount”.",
     strands=["multiplication (fluency)", "money (last week)", "perimeter (last month)", "place value (last term)"],
     checks=["651 > 372.", "The 2 in QR 3 and 24 dh is worth 20 dh.", "QR 1 = 100 dh."],
-    gate="if students cannot compare 3-digit numbers (651 and 372), comparing money is unsafe: run the TA pre-teach with place value counters first.",
+    gate="if students cannot compare 3-digit numbers (651 and 372), comparing money is unsafe: run the instructional assistant pre-teach with place value counters first.",
     vocab=[("greater than", "more: 7 > 3"), ("less than", "fewer, smaller: 3 < 7"), ("ascending", "in order from smallest to greatest")],
     words=["“Riyals under riyals. Dirhams under dirhams.”", "“Compare the riyals first. Are they the same?”",
            "“Which is greater? How do you know?”", "“The open side faces the greater amount.”"],
@@ -159,7 +159,7 @@ attach(L, {
           tools=[COINS((1, 1, 1), (10, 10, 1, 1, 1, 1))]),
         N("In this problem we remember riyals and dirhams.", "100 dirhams make QR 1.", ["Say “QR 1 = 100 dh.”", "Write 100."], "Hold up a note and coins.",
           "Swap a QR 1 note for two 50 dh coins.", "Writing 10. Response: “How many 1 dh coins make QR 1?”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[COINS((1,), (50, 50))]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[COINS((1,), (50, 50))]),
     ],
     "ido": [
         N("In this problem the same digit has different values.", "The place gives the value: a 3 in the ones of the riyals is QR 3; a 3 in the tens of the dirhams is 30 dh.",

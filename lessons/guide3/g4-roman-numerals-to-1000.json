@@ -1,0 +1,158 @@
+{
+ "slug": "g4-roman-numerals-to-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write Roman numerals to 1,000.",
+   "ask": "When do we subtract in Roman numerals?",
+   "look_for": {
+    "right": "When a smaller symbol is before a larger one: CD = 400.",
+    "mistake": "Always adds the symbols: reads CD as 600."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 605 − 287?",
+   "look_for": {
+    "right": "1: 56 · 2: 24 · 3: b) 90° · 4: 318",
+    "mistake": "Writes 54 or 64 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 605 − 287?",
+   "look_for": {
+    "right": "1: 56 · 2: 24 · 3: b) 90° · 4: 318",
+    "mistake": "Writes 54 or 64 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is XV?",
+   "look_for": {
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
+    "mistake": "Circles 51 in box 5: reads the letters the wrong way."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number is XV?",
+   "look_for": {
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
+    "mistake": "Circles 51 in box 5: reads the letters the wrong way."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is CD?",
+   "look_for": {
+    "right": "400: C is before D, so I subtract.",
+    "mistake": "Reads CD as 600: always adds."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Check if the smaller symbol is before or after.",
+   "ask": "What are DC and CD?",
+   "look_for": {
+    "right": "600; 400",
+    "mistake": "Reads CD as 600: always adds."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Partition 974 first, then write each part.",
+   "ask": "What is 974 in Roman numerals?",
+   "look_for": {
+    "right": "CM; LXX; IV; CMLXXIV",
+    "mistake": "Writes DCCCC for 900: uses 4 of the same."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Check if the smaller symbol is before or after the larger one.",
+   "ask": "What are CCL and XC?",
+   "look_for": {
+    "right": "250; 90",
+    "mistake": "Reads XC as 110: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Partition 238 into 200, 30 and 8.",
+   "ask": "What is 238 in Roman numerals?",
+   "look_for": {
+    "right": "CC; XXX; VIII; CCXXXVIII",
+    "mistake": "Writes IIX for 8: subtracts 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Partition 99 into 90 and 9 first.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 99 = XCIX.",
+    "mistake": "Agrees with Tiny: writes IC."
+   }
+  },
+  {
+   "n": 12,
+   "say": "We never write the same symbol 4 times.",
+   "ask": "What is 456 in Roman numerals?",
+   "look_for": {
+    "right": "CD; L; VI; CDLVI",
+    "mistake": "Writes CCCC for 400: uses the same symbol 4 times."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is XL?",
+   "look_for": {
+    "right": "1: 40; 60 · 2: CCC; D · 3: 700; 900 · 4: b) CDXLIV · 5: True, True, False (MC = 1,100) · 6: 465; 150; 465 − 150 = 315 pages",
+    "mistake": "Writes 60 for XL: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is XL?",
+   "look_for": {
+    "right": "1: 40; 60 · 2: CCC; D · 3: 700; 900 · 4: b) CDXLIV · 5: True, True, False (MC = 1,100) · 6: 465; 150; 465 − 150 = 315 pages",
+    "mistake": "Writes 60 for XL: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 683 in Roman numerals?",
+   "look_for": {
+    "right": "1: DCLXXXIII · 2: 610; 410",
+    "mistake": "Writes CCCCCC for 600: uses one symbol too many times."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Change both to numbers first.",
+   "ask": "Which sign goes between CCXL and CCLX?",
+   "look_for": {
+    "right": "< (240 < 260)",
+    "mistake": "Writes =: thinks CCXL and CCLX are equal because they use the same letters."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's explain why 40 is written XL.",
+   "ask": "Why is 40 XL, not XXXX?",
+   "look_for": {
+    "right": "10; 40: we never write the same symbol 4 times.",
+    "mistake": "Says XXXX is also right: does not know we never write a symbol 4 times."
+   }
+  }
+ ]
+}

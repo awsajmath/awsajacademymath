@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(prompt="It takes 30 ___ to write your name. Circle the unit.", work=choices(U3), a="seconds",
              notes="Writing a name is quick: it is over before a minute. 30 seconds fits. 30 hours does not."),
-        dict(prompt="Compare. Write <, > or =.", svg=cmpcards("1 hour", "24 minutes"), work="", a=">",
+        dict(prompt="Compare. Write &lt;, &gt; or =.", svg=cmpcards("1 hour", "24 minutes"), work="", a=">",
              notes="Different units: convert. 1 hour = 60 minutes. 60 minutes > 24 minutes, so 1 hour > 24 minutes. The bigger number (24) is the shorter time."),
         dict(prompt="Order the times. Start with the shortest. Write the letters.", svg=tcards(["1 minute", "90 seconds", "45 seconds"]),
              work=ORD, a="C, A, B",
@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Sara sleeps for 9 ___ each night. Circle the unit.", work=choices(U3), a="hours",
              notes="A night of sleep is long. 9 minutes is too short. 9 hours fits."),
-        dict(prompt="Compare. Write <, > or =.", svg=cmpcards("100 minutes", "1 hour"), work="", a=">",
+        dict(prompt="Compare. Write &lt;, &gt; or =.", svg=cmpcards("100 minutes", "1 hour"), work="", a=">",
              notes="1 hour = 60 minutes. 100 minutes > 60 minutes, so 100 minutes > 1 hour."),
         dict(prompt="Is Tiny correct? Circle True or False. Explain why.",
              svg=speech("Tiny", "59 seconds is longer than 1 minute, because 59 is greater than 1.", w=600, fs=30),
@@ -63,9 +63,9 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="It takes 5 ___ to have a shower. Circle the unit.", work=choices(U3), a="minutes"),
-        dict(stars=1, prompt="Compare. Write <, > or =.", svg=cmpcards("1 day", "20 hours"), work="", a=">"),
+        dict(stars=1, prompt="Compare. Write &lt;, &gt; or =.", svg=cmpcards("1 day", "20 hours"), work="", a=">"),
         dict(stars=1, prompt="Circle the activity that takes longer.", svg=acts2(["eat a grape", "cook dinner"]), work="", a="cook dinner"),
-        dict(stars=2, prompt="Compare. Write <, > or =.", svg=cmpcards("2 minutes", "120 seconds"), work="", a="="),
+        dict(stars=2, prompt="Compare. Write &lt;, &gt; or =.", svg=cmpcards("2 minutes", "120 seconds"), work="", a="="),
         dict(stars=2, prompt="Circle the longest time.", work=choices(["50 minutes", "1 hour", "100 seconds", "1 minute"]), a="1 hour"),
         dict(stars=2, prompt="Order the times. Start with the shortest. Write the letters.", svg=tcards(["1 hour", "100 minutes", "60 seconds"]),
              work=ORD, a="C, A, B"),
@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Comparing the numbers without the units. Ordering mixed units without converting. Thinking the longest time wins a race.",
     strands=["addition (fluency)", "time (last month)", "halves (last week)", "multiplication (last term)"],
     checks=["1 minute = 60 seconds.", "2 minutes = 120 seconds.", "1 hour is longer than 1 minute."],
-    gate="if the time facts (60 seconds, 60 minutes, 24 hours, 7 days) are not secure, build the ladder together and run the TA pre-teach (time 5 jumps on a stopwatch) first.",
+    gate="if the time facts (60 seconds, 60 minutes, 24 hours, 7 days) are not secure, build the ladder together and run the instructional assistant pre-teach (time 5 jumps on a stopwatch) first.",
     vocab=[("minute", "60 seconds"), ("hour", "60 minutes"), ("convert", "change to the same unit")],
     words=["“45 what? Say the unit.”", "“Which unit is sensible: seconds, minutes or hours?”",
            "“Are these in the same unit? Convert first.”", "“Who finished first? How do you know?”"],

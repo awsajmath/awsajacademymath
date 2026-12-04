@@ -1,0 +1,194 @@
+{
+ "slug": "g5-percentages-missing-values",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the whole when we know a percentage.",
+   "ask": "If 50% is 250, what is the whole?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Writing 125 by halving."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 25% of 80?",
+   "look_for": {
+    "right": "1: 120 · 2: 20 · 3: 9 · 4: 4.7",
+    "mistake": "Writing 3.2 by dividing by 25."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4.67 to 1 decimal place?",
+   "look_for": {
+    "right": "1: 120 · 2: 20 · 3: 9 · 4: 4.7",
+    "mistake": "Writes 4.6: drops the 7 instead of rounding the tenths up."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10% of 350?",
+   "look_for": {
+    "right": "5: 35 · 6: 4 · 7: 700",
+    "mistake": "Writes 3.5: divides 350 by 100, not 10, so finds 1%."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many lots of 25% make 100%?",
+   "look_for": {
+    "right": "5: 35 · 6: 4 · 7: 700",
+    "mistake": "Says 25: gives the percent, not how many lots of 25% make 100%."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find how many lots make 100%, then multiply.",
+   "ask": "If 25% is 20, what is the whole?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Writing 5 by dividing."
+   }
+  },
+  {
+   "n": 7,
+   "say": "2 lots of 50% make 100%.",
+   "ask": "What number has 50% equal to 250?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Writes 125: halves 250, but 250 is half of the number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "4 lots of 25% make 100%.",
+   "ask": "What number has 25% equal to 250?",
+   "look_for": {
+    "right": "1,000",
+    "mistake": "Writing 62.5 by dividing."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 10% first.",
+   "ask": "What number has 30% equal to 210?",
+   "look_for": {
+    "right": "70; 70; 700",
+    "mistake": "Writing 63 by finding 30% of 210."
+   }
+  },
+  {
+   "n": 10,
+   "say": "10 lots of 10% make 100%.",
+   "ask": "What number has 10% equal to 342?",
+   "look_for": {
+    "right": "3,420",
+    "mistake": "Writes 34.2: divides 342 by 10, but 342 is only 10% of the number."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Read Tiny's steps, then check them with the bar.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 200 × 10 = 2,000.",
+    "mistake": "Circles True: divides by 10 like Tiny instead of multiplying."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find 1% first.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "3; 300",
+    "mistake": "Writing 3 and stopping at 1%."
+   }
+  },
+  {
+   "n": 13,
+   "say": "4 lots of 25% make 100%.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "c) 140",
+    "mistake": "Choosing 8.75 by dividing."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "1: 240 · 2: 300; 400 · 3: 47; 470; 282 girls",
+    "mistake": "Writes 15 for 1: divides 60 by 4 instead of multiplying."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many girls are there?",
+   "look_for": {
+    "right": "1: 240 · 2: 300; 400 · 3: 47; 470; 282 girls",
+    "mistake": "Giving 470, the whole school."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What number has 25% equal to 45?",
+   "look_for": {
+    "right": "1: 180 · 2: 6; 600",
+    "mistake": "Writing 11.25 by dividing."
+   }
+  },
+  {
+   "n": 17,
+   "say": "2 lots of 50% make 100%.",
+   "ask": "What number has 50% equal to 342?",
+   "look_for": {
+    "right": "684",
+    "mistake": "Writes 171: halves 342, but 342 is half of the number."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Halve to find 10%, then multiply by 10.",
+   "ask": "What is 100%?",
+   "look_for": {
+    "right": "10% = 15; 100% = 150",
+    "mistake": "Writing 6 by finding 20% of 30."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think what fraction of 400 is 100.",
+   "ask": "What percent of 400 is 100?",
+   "look_for": {
+    "right": "25; 10",
+    "mistake": "Writes 4%: sees 100 fits into 400 four times, but 100 is 1/4, so 25%."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work out each one.",
+   "ask": "Is 25% of 40 equal to 80?",
+   "look_for": {
+    "right": "50% of 80 = 40; 10% of 300 = 30; 75% of 40 = 30",
+    "mistake": "Circles 25% of 40 = 80: mixes up the part and the whole."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find 10% first, then find 100%.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "The number is 50. 10% = 30 ÷ 6 = 5, so 100% = 50. The whole must be bigger than 30.",
+    "mistake": "Says 18: finds 60% of 30 instead of the whole."
+   }
+  }
+ ]
+}

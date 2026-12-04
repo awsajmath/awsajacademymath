@@ -1,0 +1,212 @@
+{
+ "slug": "g5-numbers-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write numbers up to 1,000,000.",
+   "ask": "What is the value of the 7 in 371,250?",
+   "look_for": {
+    "right": "70,000",
+    "mistake": "Says 7,000: counts the 7 as thousands, not ten thousands."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 36 × 4?",
+   "look_for": {
+    "right": "1: 144 · 2: 3 fifths · 3: 90 · 4: 7",
+    "mistake": "Writing 124 by forgetting to carry."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many tenths are in 0.7?",
+   "look_for": {
+    "right": "1: 144 · 2: 3 fifths · 3: 90 · 4: 7",
+    "mistake": "Says 70: counts hundredths (70 hundredths), not tenths."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is missing in 42,305 = 40,000 + ▢ + 300 + 5?",
+   "look_for": {
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
+    "mistake": "Writing 2 instead of 2,000."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the value of the 3 in 42,305?",
+   "look_for": {
+    "right": "5: 31,043 · 6: 2,000 · 7: 300",
+    "mistake": "Says 3: gives the digit, not its value in the hundreds place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Each digit is worth more as it moves left.",
+   "ask": "What does the 0 in 308,105 do?",
+   "look_for": {
+    "right": "It holds the empty ten thousands place.",
+    "mistake": "Leaving it out and writing 38,105."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read the thousands group, then the ones group.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "512,407",
+    "mistake": "Writing 512,47 and missing the 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The 0 holds the ten thousands place.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "3,000",
+    "mistake": "Writes 30,000: puts the 3 one place too far left."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Read the thousands group, then the ones group.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "326,158",
+    "mistake": "Writes 158,326: reads the ones group first."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the counters in each column, from left to right.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False: 308,105. The ten thousands place is empty, so write 0.",
+    "mistake": "Says true: skips the empty ten thousands column."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each counter in the thousands column is worth 1,000.",
+   "ask": "What is the number now?",
+   "look_for": {
+    "right": "247,130",
+    "mistake": "Writes 245,132: adds the 2 counters to the ones, not the thousands."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Put the parts in place value order.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "762,508",
+    "mistake": "Writes 76,258: leaves out the 0 for the empty tens place."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Name the place of the 6 first.",
+   "ask": "What is the value of the 6 in 362,415?",
+   "look_for": {
+    "right": "c) 60,000",
+    "mistake": "Circles b) 6,000: counts the 6 as thousands."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the first number?",
+   "look_for": {
+    "right": "1: 430,562 · 2: 274,031 · 3: 605,280",
+    "mistake": "Writes 43,562 for 1: leaves out the 0 placeholder."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the third number?",
+   "look_for": {
+    "right": "1: 430,562 · 2: 274,031 · 3: 605,280",
+    "mistake": "Writing 65,280 and missing the 0."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the value of the 4 in 472,692?",
+   "look_for": {
+    "right": "1: 400,000 · 2: 4,000 and 800",
+    "mistake": "Writes 4,000 for 1: counts the 4 as thousands, not hundred thousands."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the place of the 9 first.",
+   "ask": "What is the value of the 9 in 591,036?",
+   "look_for": {
+    "right": "90,000",
+    "mistake": "Says 9,000: counts the 9 as thousands, not ten thousands."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write one part for each digit that is not 0.",
+   "ask": "How do you partition 352,140?",
+   "look_for": {
+    "right": "300,000 + 50,000 + 2,000 + 100 + 40",
+    "mistake": "Writing 3 + 5 + 2 + 1 + 4."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the 4 in the ten thousands place.",
+   "ask": "Which numbers have a 4 worth 40,000?",
+   "look_for": {
+    "right": "142,300 and 41,230",
+    "mistake": "Circles 400,123: sees a 4, but it is worth 400,000."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Compare the hundred thousands first.",
+   "ask": "Which sign goes in the box?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Choosing > because 409,999 has more 9s."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count on from 900,000 to 1,000,000 in hundred thousands.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Writes 10,000: counts on in ten thousands, not hundred thousands."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Put the parts in place value order.",
+   "ask": "Is the total 305,047?",
+   "look_for": {
+    "right": "True: 300,000 + 5,000 + 40 + 7 = 305,047.",
+    "mistake": "Saying false because the parts are mixed up."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find the place of the 7 in each number.",
+   "ask": "What is the 7 worth in each number?",
+   "look_for": {
+    "right": "70,000 and 7,000. The 7 is in a different place: ten thousands, then thousands.",
+    "mistake": "Saying 7 in both."
+   }
+  }
+ ]
+}

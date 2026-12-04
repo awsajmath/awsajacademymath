@@ -1,0 +1,22 @@
+{"slug": "pk-explore-even-and-odd",
+ "slides": [
+  {"n": 1, "say": "Today we find odd and even.", "ask": "What does even mean?", "look_for": {"right": "Even means everyone has a partner.", "mistake": "Thinks big numbers are even."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: the square · 3: 9 · 4: 8", "mistake": "Counts a dot twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is double 4?", "look_for": {"right": "1: 6 · 2: the square · 3: 9 · 4: 8", "mistake": "Says double 4 is 5: adds 1, not 4."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many cars are there?", "look_for": {"right": "A: 8 · B: the first box (3 and 3)", "mistake": "Counts a car twice and says 9."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which box has 2 groups the same?", "look_for": {"right": "A: 8 · B: the first box (3 and 3)", "mistake": "Circles a box with 3 and 4."}},
+  {"n": 6, "say": "Even has partners; odd has one left over.", "ask": "When is a number odd?", "look_for": {"right": "When one is left over with no partner.", "mistake": "Says odd means a big number."}},
+  {"n": 7, "say": "I count the eyes and make pairs.", "ask": "Does every eye have a partner?", "look_for": {"right": "3 eyes. One is left over: 3 is odd.", "mistake": "Says 3 is even: does not pair them."}},
+  {"n": 8, "say": "I count 2 eyes and pair them.", "ask": "Is one left over?", "look_for": {"right": "2 eyes. Everyone has a partner: 2 is even.", "mistake": "Says odd because 2 is small."}},
+  {"n": 9, "say": "4 spots are in pairs; put the last one.", "ask": "Does the last spot have a partner?", "look_for": {"right": "5 spots. One is left over: 5 is odd.", "mistake": "Says 5 is even: forgets the last spot."}},
+  {"n": 10, "say": "Count the teeth and pair them up.", "ask": "Is anyone left over?", "look_for": {"right": "5 teeth. One is left over: 5 is odd.", "mistake": "Misses a tooth, counts 4, and says even."}},
+  {"n": 11, "say": "Count the arms and pair them up.", "ask": "Does everyone have a partner?", "look_for": {"right": "4 arms. Everyone has a partner: 4 is even.", "mistake": "Misses an arm, counts 3, and says odd."}},
+  {"n": 12, "say": "Pair the hairs up, 2 by 2.", "ask": "Is 6 odd or even?", "look_for": {"right": "6 hairs. Everyone has a partner: 6 is even.", "mistake": "Counts 7 hairs: touches one twice."}},
+  {"n": 13, "say": "Do not guess by size; pair to check.", "ask": "Is 7 odd or even?", "look_for": {"right": "7 spots. One is left over: 7 is odd.", "mistake": "Says 7 is even because it is big."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "Which one has no partner?", "look_for": {"right": "1: the lone apple: 7 is odd · 2: the lone strawberry: 5 is odd · 3: the lone car: 9 is odd", "mistake": "Circles a pair, not the one on its own."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Is 9 odd or even?", "look_for": {"right": "1: the lone apple: 7 is odd · 2: the lone strawberry: 5 is odd · 3: the lone car: 9 is odd", "mistake": "Says 9 is even because it is big."}},
+  {"n": 16, "say": "Put the counters in pairs and tell me.", "ask": "Is one left over?", "look_for": {"right": "4 is even; 5 is odd (one left over).", "mistake": "Says both are even: does not see the one left over."}},
+  {"n": 17, "say": "Look for one left over.", "ask": "Where does everyone have a partner?", "look_for": {"right": "The group of 6 (at the top): 6 is even.", "mistake": "Circles the group with one left over."}},
+  {"n": 18, "say": "Even means everyone has a partner.", "ask": "Which alien has an even number of eyes?", "look_for": {"right": "The green alien (4 eyes).", "mistake": "Circles the alien with 3 eyes."}},
+  {"n": 19, "say": "Draw 5 spots, then join them 2 by 2.", "ask": "Is 5 odd or even?", "look_for": {"right": "5 spots: 2 pairs and one left over, so 5 is odd.", "mistake": "Draws 4 or 6 spots and says even."}}
+ ]}

@@ -1,0 +1,158 @@
+{
+ "slug": "g5-reason-from-known-facts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use facts we know to work out new facts.",
+   "ask": "If 3 × 4 = 12, what is 3 × 40?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writes 1,200: adds 2 zeros, but 40 is only 10 times 4."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2,436 ÷ 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 406 · 3: 12,639 · 4: QR 3.25",
+    "mistake": "Writes 46 for 2: misses the 0 in the tens place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is QR 5.00 − QR 1.75?",
+   "look_for": {
+    "right": "1: 42 · 2: 406 · 3: 12,639 · 4: QR 3.25",
+    "mistake": "Writing QR 4.75 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 30 × 4?",
+   "look_for": {
+    "right": "5: 12 · 6: 120 · 7: 3",
+    "mistake": "Writes 12 for 6: forgets that 30 is 10 times 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 ÷ 4?",
+   "look_for": {
+    "right": "5: 12 · 6: 120 · 7: 3",
+    "mistake": "Writes 48 for 7: multiplies 12 × 4 instead of dividing."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Use a fact you know, then adjust.",
+   "ask": "If 85 × 5 = 425, what is 85 × 6?",
+   "look_for": {
+    "right": "510",
+    "mistake": "Adding 1 instead of 85: 426."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Make one number 10 times the size.",
+   "ask": "What are 3 × 40, 3 × 400 and 0.3 × 4?",
+   "look_for": {
+    "right": "120; 1,200; 1.2",
+    "mistake": "Writing 12 for 0.3 × 4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add 1 more group of 45.",
+   "ask": "What is 45 × 6?",
+   "look_for": {
+    "right": "45; 270",
+    "mistake": "Writes 226: adds 1, not 1 more group of 45."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the inverse and think in tens.",
+   "ask": "What is 480 ÷ 8?",
+   "look_for": {
+    "right": "60; 80; 480",
+    "mistake": "Writes 6: uses 48 ÷ 8 = 6 and forgets 480 is 10 times 48."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take away 1 group of 64.",
+   "ask": "What is 64 × 4?",
+   "look_for": {
+    "right": "64; 256",
+    "mistake": "Writes 319: takes away 1, not 1 group of 64."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at how each number changes.",
+   "ask": "Is 6,000 − 1,999 equal to 4,000?",
+   "look_for": {
+    "right": "True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001.",
+    "mistake": "Says true: thinks the difference stays the same when only 1 number changes."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 70 × 6?",
+   "look_for": {
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
+    "mistake": "Writes 42 for 70 × 6: forgets that 70 is 10 times 7."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much does Omar pay for 8 pens?",
+   "look_for": {
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
+    "mistake": "Writes QR 7.99: takes away 1 cent, not 8 cents."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 720 ÷ 9?",
+   "look_for": {
+    "right": "1: 80; 90 · 2: 510",
+    "mistake": "Writes 8: uses 72 ÷ 9 = 8 and forgets 720 is 10 times 72."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Add 1 more group of 12.",
+   "ask": "What is 12 × 16?",
+   "look_for": {
+    "right": "b) 192",
+    "mistake": "Circles a) 181: adds 1, not 1 more group of 12."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Both numbers changing by the same amount keeps the difference.",
+   "ask": "Which are equal to 4,000?",
+   "look_for": {
+    "right": "a), b) and c). 6,000 − 1,999 = 4,001.",
+    "mistake": "Circles d) 6,000 − 1,999: thinks 1,999 is close enough to 2,000."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's check what Tiny did to each number.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.",
+    "mistake": "Agrees with Tiny: thinks moving the 9 to the other number keeps the difference."
+   }
+  }
+ ]
+}

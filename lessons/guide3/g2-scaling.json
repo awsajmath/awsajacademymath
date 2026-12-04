@@ -1,0 +1,212 @@
+{
+ "slug": "g2-scaling",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve times as many problems with a bar model.",
+   "ask": "What is twice as many as 3?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Adding the number of times."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is double 15?",
+   "look_for": {
+    "right": "1: 15 · 2: 30 · 3: 60 dirhams · 4: 35",
+    "mistake": "Writing 17: adding 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 63 − 28?",
+   "look_for": {
+    "right": "1: 15 · 2: 30 · 3: 60 dirhams · 4: 35",
+    "mistake": "Writing 45: taking 3 from 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 2 groups of 5?",
+   "look_for": {
+    "right": "A: 10 · B: 30 · C: 3 parts",
+    "mistake": "Writing 7: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many equal parts are there?",
+   "look_for": {
+    "right": "A: 10 · B: 30 · C: 3 parts",
+    "mistake": "Writing 2: counting the lines."
+   }
+  },
+  {
+   "n": 6,
+   "say": "3 times as many means multiply by 3.",
+   "ask": "What does twice as many mean?",
+   "look_for": {
+    "right": "2 times as many.",
+    "mistake": "Adding the number of times."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Twice as many as 3 is 2 × 3.",
+   "ask": "How many snowballs does Alex have?",
+   "look_for": {
+    "right": "2 × 3 = 6 snowballs",
+    "mistake": "Writing 5: adding 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "3 times as many as 10 is 3 × 10.",
+   "ask": "How many stickers does Ron have?",
+   "look_for": {
+    "right": "3 × 10 = 30 stickers",
+    "mistake": "Writing 13: adding 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "9 is 3 groups of 3.",
+   "ask": "How many times as many red are there?",
+   "look_for": {
+    "right": "3 yellow, 9 red: 3 times as many red as yellow.",
+    "mistake": "Writing 6: 9 − 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "See how many spotted ribbons fit along the plain ribbon.",
+   "ask": "How many times as long is the plain ribbon?",
+   "look_for": {
+    "right": "4 (16 = 4 × 4)",
+    "mistake": "Says 3: guesses by eye and does not fit the spotted ribbon along."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Draw 4 bars of 3 for the pink balloons.",
+   "ask": "How many pink balloons are there?",
+   "look_for": {
+    "right": "12 pink balloons",
+    "mistake": "Writing 7: adding."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the boys' bars and compare them with the girls' bar.",
+   "ask": "Which bar model shows 3 times as many boys?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circles A: does not count the bars; A shows 4 times as many."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check Tiny's answer with the bar model.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 2 × 6 = 12. Tiny added 2.",
+    "mistake": "Says yes: thinks twice as many means add 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the answer in problem 1?",
+   "look_for": {
+    "right": "1: 3 · 2: 5 × 8 = 40 m · 3: 3 × 10 = 30. 30 − 10 = 20 more.",
+    "mistake": "Writing 4: 6 − 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many more stickers does Ron have?",
+   "look_for": {
+    "right": "1: 3 · 2: 5 × 8 = 40 m · 3: 3 × 10 = 30. 30 − 10 = 20 more.",
+    "mistake": "Writing 30: stopping after step 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many bananas does Esther have?",
+   "look_for": {
+    "right": "6 × 5 = 30 bananas",
+    "mistake": "Writing 11: adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check Tiny's answer with the bar model.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 2 × 6 = 12. Tiny added 2.",
+    "mistake": "Says yes: thinks twice as many means add 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Draw 2 bars of 5 m for the blue rope.",
+   "ask": "How long is the blue rope?",
+   "look_for": {
+    "right": "10 m",
+    "mistake": "Writing 7: adding."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Draw 3 bars of 4 for Lee.",
+   "ask": "How many cards does Lee have?",
+   "look_for": {
+    "right": "12 cards",
+    "mistake": "Writing 7: adding."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Draw 5 equal parts of 4.",
+   "ask": "How many apples does Esther have?",
+   "look_for": {
+    "right": "5 × 4 = 20 apples",
+    "mistake": "Writes 9: adds 5 + 4, not 5 × 4."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use the bar model to find 3 times as many as 4.",
+   "ask": "Which number is 3 times as many as 4?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Circles 7: adds 3 + 4, not 3 × 4."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Amir is 2 parts and Ron is 1 part: 3 parts make 24.",
+   "ask": "How many cards does Amir have?",
+   "look_for": {
+    "right": "3 equal parts make 24. 24 ÷ 3 = 8. Amir has 2 × 8 = 16 cards.",
+    "mistake": "Writing 12: 24 ÷ 2."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Think about what times as many means: add or multiply.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3 × 4 = 12. 7 is 3 more, not 3 times.",
+    "mistake": "Says yes: thinks 3 times as many means add 3."
+   }
+  }
+ ]
+}

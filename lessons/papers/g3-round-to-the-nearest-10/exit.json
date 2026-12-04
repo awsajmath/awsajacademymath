@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest 10",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Round_to_the_nearest_10-exit-1",
+   "n": 1,
+   "prompt": "Round each number to the nearest 10. Write it in the box.",
+   "kind": "text",
+   "answer_line": "34 → ___\n145 → ___\n898 → ___",
+   "read_aloud": "Say: \"Round each number to the nearest 10. Write it in the box.\"",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Round to the nearest 10",
+    "url": "lessons/g3-round-to-the-nearest-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "34 → 30 · 145 → 150 · 898 → 900",
+   "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
+   "work": "<p class=\"frame\">34 &rarr; <span class=\"box\"></span></p><p class=\"frame\">145 &rarr; <span class=\"box\"></span></p><p class=\"frame\">898 &rarr; <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 34, 145 and 898.",
+    "say": "“Read it yourself. Check the ones digit.”",
+    "ell": "Read each number aloud. Say the arrow as “rounds to”.",
+    "tier2": "Allow a number line.",
+    "if_stuck": "Reteach the prerequisite: the ones digit. Write the number in a T | O chart and ring the ones."
+   }
+  },
+  {
+   "id": "G3_Round_to_the_nearest_10-exit-2",
+   "n": 2,
+   "prompt": "Circle the numbers that round to 760.",
+   "kind": "text",
+   "answer_line": "761 765 763 767",
+   "read_aloud": "Say: \"Circle the numbers that round to 760.\"",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Round to the nearest 10",
+    "url": "lessons/g3-round-to-the-nearest-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "761 and 763 (765 and 767 round to 770)",
+   "answer_full": "761 and 763 (765 and 767 round to 770)",
+   "work": "<p class=\"choices\"><span class=\"ch\">761</span><span class=\"ch\">765</span><span class=\"ch\">763</span><span class=\"ch\">767</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the numbers that round to 760.",
+    "say": "“Read it yourself. Round each number.”",
+    "ell": "Frame: “___ rounds to ___.”",
+    "tier2": "Allow a 750 to 770 line.",
+    "if_stuck": "Reteach the prerequisite: halfway. On a 0 to 10 line, 5 is in the middle. A 5 goes to the next ten."
+   }
+  }
+ ]
+}

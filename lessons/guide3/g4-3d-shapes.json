@@ -1,0 +1,185 @@
+{
+ "slug": "g4-3d-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to count the faces, edges and vertices of 3D shapes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to count the faces, edges and vertices of 3D shapes.",
+    "mistake": "Counts only the faces you can see: says a cube has 3 faces."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is a 130° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: obtuse · 3: 1/3 · 4: 694",
+    "mistake": "Says acute: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is a 130° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: obtuse · 3: 1/3 · 4: 694",
+    "mistake": "Says acute: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many sides does a pentagon have?",
+   "look_for": {
+    "right": "5: cube · 6: 5 · 7: square",
+    "mistake": "Says 6: mixes up a pentagon and a hexagon."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many sides does a pentagon have?",
+   "look_for": {
+    "right": "5: cube · 6: 5 · 7: square",
+    "mistake": "Says 6: mixes up a pentagon and a hexagon."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many vertices does a cube have?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Counts only the 4 vertices on top."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the top, the bottom, then the faces around.",
+   "ask": "How many faces, edges and vertices does a cube have?",
+   "look_for": {
+    "right": "6, 12, 8",
+    "mistake": "Counts only the 3 faces you can see."
+   }
+  },
+  {
+   "n": 8,
+   "say": "A triangular prism has 2 triangle faces and 3 rectangle faces.",
+   "ask": "How many faces, edges and vertices does the triangular prism have?",
+   "look_for": {
+    "right": "5, 9, 6",
+    "mistake": "Says 6 edges: forgets the 3 long edges."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at the flat faces to name each shape.",
+   "ask": "What is the name of each shape?",
+   "look_for": {
+    "right": "A cone, B cylinder, C square-based pyramid, D sphere",
+    "mistake": "Calls the cone a pyramid, or the cylinder a circle."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Start with the square base, then count the triangle faces.",
+   "ask": "How many faces, edges and vertices does the square-based pyramid have?",
+   "look_for": {
+    "right": "5, 8, 5",
+    "mistake": "Says 4 vertices: forgets the vertex on top."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The dashed lines are hidden edges, and we count them too.",
+   "ask": "How many faces, edges and vertices does the cuboid have?",
+   "look_for": {
+    "right": "6, 12, 8",
+    "mistake": "Counts only the lines they can see: says 3 faces and 9 edges."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at the sphere and look for flat faces and corners.",
+   "ask": "How many edges and vertices does a sphere have?",
+   "look_for": {
+    "right": "0, 0",
+    "mistake": "Says 1 edge: thinks the curved surface is an edge."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Read each clue, then picture each shape.",
+   "ask": "Which shape has 2 circle faces and 1 curved surface?",
+   "look_for": {
+    "right": "b) cylinder",
+    "mistake": "Picks a) cone: a cone has only 1 circle."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: cuboid · 2: 4, 6, 4 · 3: 12; 6 · 4: triangular prism",
+    "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: cuboid · 2: 4, 6, 4 · 3: 12; 6 · 4: triangular prism",
+    "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many faces, edges and vertices does a cuboid have?",
+   "look_for": {
+    "right": "1: 6, 12, 8 · 2: False. A sphere has none.",
+    "mistake": "Counts only the faces they can see: says 3 faces."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Picture a cube and touch each flat face as you count.",
+   "ask": "How many faces does a cube have?",
+   "look_for": {
+    "right": "b) 6",
+    "mistake": "Picks c) 8: counts the vertices, not the faces."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Think of every 3D shape, even a ball.",
+   "ask": "Does every 3D shape have a vertex?",
+   "look_for": {
+    "right": "False. A sphere has no vertices.",
+    "mistake": "Says True: forgets the sphere."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the vertices of each shape and look for even numbers.",
+   "ask": "Which shapes have an even number of vertices?",
+   "look_for": {
+    "right": "A (8), C (6), D (4)",
+    "mistake": "Circles B: the square-based pyramid has 5, an odd number."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count the edges on both triangles and the 3 long edges.",
+   "ask": "How many edges does a triangular prism have?",
+   "look_for": {
+    "right": "Mo missed the 3 edges joining the triangles: it has 9 edges.",
+    "mistake": "Agrees with Mo: forgets the 3 long edges."
+   }
+  }
+ ]
+}

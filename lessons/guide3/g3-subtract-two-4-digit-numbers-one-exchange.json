@@ -1,0 +1,22 @@
+{"slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+ "slides": [
+  {"n": 1, "say": "Today we subtract two 3-digit numbers with one exchange.", "ask": "When do we exchange?", "look_for": {"right": "When the top digit is too small to subtract.", "mistake": "Takes the smaller digit from the bigger one."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 6?", "look_for": {"right": "1: 54 · 2: QR 2 and 60 dh · 3: 6 sixths · 4: 923", "mistake": "Writes 823 for 648 + 275: forgets the new hundred."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which fraction is equal to 1?", "look_for": {"right": "1: 54 · 2: QR 2 and 60 dh · 3: 6 sixths · 4: 923", "mistake": "Picks 1 sixth: sees the 1."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 57 − 28?", "look_for": {"right": "5: 29 · 6: 10 · 7: 10", "mistake": "Writes 31 for problem 5: takes 7 from 8."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 29 · 6: 10 · 7: 10", "mistake": "Writes 100 for problem 7: mixes up ones and tens."}},
+  {"n": 6, "say": "Start with the ones; if you cannot subtract, exchange 1 from the left.", "ask": "What do we write after we exchange?", "look_for": {"right": "Cross out and write 1 less, then 10 more next door.", "mistake": "Exchanges but does not make the next column 1 less."}},
+  {"n": 7, "say": "5 tens is not enough to take 8 tens, so I exchange a hundred.", "ask": "What is 15 tens − 8 tens?", "look_for": {"right": "272", "mistake": "Writes 332: takes 5 from 8 tens."}},
+  {"n": 8, "say": "I exchange 1 hundred for 10 tens.", "ask": "What is 12 − 4?", "look_for": {"right": "684 (12 − 4 = 8)", "mistake": "Writes 724: takes 2 from 4."}},
+  {"n": 9, "say": "2 ones is not enough to take 8, so I exchange a ten.", "ask": "What is 12 − 8?", "look_for": {"right": "234 (12 − 8 = 4)", "mistake": "Writes 246: takes 2 from 8."}},
+  {"n": 10, "say": "Let's check each column first.", "ask": "Is each top digit big enough?", "look_for": {"right": "No: 221", "mistake": "Says yes and exchanges when it is not needed."}},
+  {"n": 11, "say": "3 ones is not enough to take 4, so let's exchange a ten.", "ask": "What is 13 − 4?", "look_for": {"right": "319 (13 − 4 = 9)", "mistake": "Writes 321: takes 3 from 4."}},
+  {"n": 12, "say": "Sam says 364 − 82 = 382.", "ask": "Is Sam right?", "look_for": {"right": "False: 364 − 82 = 282.", "mistake": "Says true: takes 6 from 8 in the tens and does not exchange."}},
+  {"n": 13, "say": "The school spends QR 280 of QR 450.", "ask": "What is QR 450 − QR 280?", "look_for": {"right": "QR 170", "mistake": "Writes QR 230: takes 5 from 8."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 476 − 158?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 545 for 527 − 62: takes 2 from 6 in the tens."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How many eggs are left after Monday?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 626 for 5: stops after Monday."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 361 − 255?", "look_for": {"right": "1: 106 · 2: 10", "mistake": "Writes 114 for 1: takes 1 from 5."}},
+  {"n": 17, "say": "Filip says 467 − 148 = 321.", "ask": "What is 17 − 8?", "look_for": {"right": "319", "mistake": "Circles 321: takes 7 from 8."}},
+  {"n": 18, "say": "Check 436 − 218 = 218.", "ask": "What is 218 + 218?", "look_for": {"right": "True", "mistake": "Says false: takes 6 from 8 in the ones and gets 222."}},
+  {"n": 19, "say": "Find the missing hundreds digit.", "ask": "What is 544 + 318?", "look_for": {"right": "8 (862 − 318 = 544)", "mistake": "Writes 2: takes 3 from 5 instead of adding."}}
+ ]}

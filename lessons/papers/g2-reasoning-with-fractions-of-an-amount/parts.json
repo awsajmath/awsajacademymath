@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-reasoning-with-fractions-of-an-amount",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-reasoning-with-fractions-of-an-amount/warmup-core.json",
+    "support": "lessons/papers/g2-reasoning-with-fractions-of-an-amount/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-reasoning-with-fractions-of-an-amount/homework-core.json",
+    "support": "lessons/papers/g2-reasoning-with-fractions-of-an-amount/homework-support.json"
+   }
+  }
+ ]
+}

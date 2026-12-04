@@ -1,0 +1,158 @@
+{
+ "slug": "g4-estimate-capacity",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to estimate capacity from how full a container looks.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to estimate capacity from how full a container looks.",
+    "mistake": "Mixes up volume and capacity: says a half full jug with 200 mL holds 200 mL."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "How many quarts are in 3 gallons?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 · 3: c) 2,000 · 4: 24",
+    "mistake": "Writes 7: adds 3 + 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "How many quarts are in 3 gallons?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 · 3: c) 2,000 · 4: 24",
+    "mistake": "Writes 7: adds 3 + 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many mL are in 1 L?",
+   "look_for": {
+    "right": "5: c) 1,000 · 6: 500 · 7: 1,000",
+    "mistake": "Picks 100: thinks 1 L is 100 mL, like 100 cm in 1 m."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many mL are in 1 L?",
+   "look_for": {
+    "right": "5: c) 1,000 · 6: 500 · 7: 1,000",
+    "mistake": "Picks 100: thinks 1 L is 100 mL, like 100 cm in 1 m."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is capacity?",
+   "look_for": {
+    "right": "The most a container holds when it is full.",
+    "mistake": "Thinks capacity is the liquid inside now."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Half full means the full glass holds 2 times as much.",
+   "ask": "What is the capacity of the glass?",
+   "look_for": {
+    "right": "400 mL",
+    "mistake": "Writes 200 mL: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The bottle holds 4 cups, and each cup holds 250 mL.",
+   "ask": "What is the capacity of the bottle?",
+   "look_for": {
+    "right": "1,000 mL = 1 L",
+    "mistake": "Writes 254 mL: adds instead of multiplying."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A quarter full means the jug holds 4 times as much.",
+   "ask": "What is the capacity of the jug?",
+   "look_for": {
+    "right": "400 mL",
+    "mistake": "Writes 200 mL: doubles instead of multiplying by 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look at how full A and B are.",
+   "ask": "Does B have the greater capacity?",
+   "look_for": {
+    "right": "True. A is nearly full; B is less than half full.",
+    "mistake": "Says False: thinks the same water means the same capacity."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Picture a spoon full of water.",
+   "ask": "What is the best estimate for a spoon?",
+   "look_for": {
+    "right": "a) 5 mL",
+    "mistake": "Picks b) 50 mL or more: does not picture the size."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the capacity of the glass?",
+   "look_for": {
+    "right": "1: 1,000 mL (1 L) · 2: 600 mL",
+    "mistake": "Writes 500 mL: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Read each sentence, then circle True or False.",
+   "ask": "Which statements are true?",
+   "look_for": {
+    "right": "False, True, True",
+    "mistake": "Says True to capacity being the water inside now."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Picture each one full of water.",
+   "ask": "What is the order from smallest to largest?",
+   "look_for": {
+    "right": "spoon, cup, bucket",
+    "mistake": "Puts the cup before the spoon."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Read what Tiny says, then look at how full the jug is.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "200 mL is the volume. The capacity is about 400 mL.",
+    "mistake": "Agrees with Tiny: mixes up volume and capacity."
+   }
+  }
+ ]
+}

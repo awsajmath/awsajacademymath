@@ -1,0 +1,19 @@
+{"slug": "pk-play-with-and-build-doubles",
+ "slides": [
+  {"n": 1, "say": "Today we build doubles.", "ask": "What is a double?", "look_for": {"right": "The same number 2 times.", "mistake": "Thinks double means 1 more."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which pencil is shorter?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: the top pencil (blue) · 4: 3 groups of 2", "mistake": "Circles the longer pencil."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many groups of 2?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: the top pencil (blue) · 4: 3 groups of 2", "mistake": "Says 6: counts the things, not the groups."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which 2 towers are the same?", "look_for": {"right": "A: the first and the last towers (3 and 3) · B: 4", "mistake": "Circles a tower of 2 and a tower of 3."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many in 2 and 2?", "look_for": {"right": "A: the first and the last towers (3 and 3) · B: 4", "mistake": "Circles 5: counts an apple twice."}},
+  {"n": 6, "say": "A double is 2 equal groups.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8.", "mistake": "Says 5: adds 1, not 4."}},
+  {"n": 7, "say": "I count 5 and 5.", "ask": "What is double 5?", "look_for": {"right": "10. Double 5 is 10.", "mistake": "Says 6: adds 1, not 5."}},
+  {"n": 8, "say": "This is 4; I split it into 2 equal towers.", "ask": "What number was doubled?", "look_for": {"right": "2. Double 2 is 4.", "mistake": "Says 4: names the total."}},
+  {"n": 9, "say": "Count the spots on both wings.", "ask": "What is double 3?", "look_for": {"right": "6. Double 3 is 6.", "mistake": "Counts one wing only and says 3."}},
+  {"n": 10, "say": "Let's find the number doubled to make 8.", "ask": "What number was doubled to make 8?", "look_for": {"right": "4. Double 4 is 8.", "mistake": "Covers 3 without building it: 3 and 3 is 6."}},
+  {"n": 11, "say": "We show 1 dot and double it.", "ask": "What is double 1?", "look_for": {"right": "2. Put a counter on 2.", "mistake": "Puts the counter on 1."}},
+  {"n": 12, "say": "Do the problems on page 2.", "ask": "How many spots on the other wing?", "look_for": {"right": "1: 2 spots drawn; double 2 is 4 · 2: 3 cubes colored; circle 6", "mistake": "Draws 3 spots on the other wing."}},
+  {"n": 13, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "1: 2 spots drawn; double 2 is 4 · 2: 3 cubes colored; circle 6", "mistake": "Circles 3: counts one tower only."}},
+  {"n": 14, "say": "Show double 4 and count it.", "ask": "What is double 4?", "look_for": {"right": "4 and 4 make 8. Double 4 is 8.", "mistake": "Circles 10: fills the whole ten frame."}},
+  {"n": 15, "say": "Look at each domino.", "ask": "Which domino shows a double?", "look_for": {"right": "The middle domino (4 and 4).", "mistake": "Circles 1 and 5: it makes 6 but is not a double."}},
+  {"n": 16, "say": "Find the number we double to make 10.", "ask": "What number was doubled to make 10?", "look_for": {"right": "5 (double 5 is 10)", "mistake": "Circles 4 or 6 without building it."}}
+ ]}

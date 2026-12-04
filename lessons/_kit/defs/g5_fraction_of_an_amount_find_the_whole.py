@@ -82,7 +82,7 @@ L["guide"] = guide(
     avoid="Multiplying the amount by the fraction (finding a part again). Skipping the bar in word problems.",
     rotate="multiply facts (fluency), subtraction (last month), area (last month), rounding (last term)",
     checks=["1/3 of 18 = 6.", "50 × 5 = 250.", "One part is not the whole."],
-    gate="students must be fluent finding a unit fraction OF an amount: if not, rehearse “If 1/4 is ___, then the whole is ___” on a 4-part bar (TA pre-teach).",
+    gate="students must be fluent finding a unit fraction OF an amount: if not, rehearse “If 1/4 is ___, then the whole is ___” on a 4-part bar (instructional assistant pre-teach).",
     vocab=[("whole", "all of it"), ("equal parts", "parts the same size"), ("numerator", "the number of parts we know")],
     words=["“Is this amount the whole, or just part of it?”", "“How many equal parts does the bar have?”",
            "“What is one part worth?”", "“How do you build the whole from one part?”"],
