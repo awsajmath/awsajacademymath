@@ -20,6 +20,41 @@ WARM4 = [
     Wm(wq("Write the number.", frames_v([10, 6], cell=40), "{B}"), "16", "1 full ten frame and 6. Write the number.", "Place value", "last month"),
 ]
 
+
+def holds_units(items, gap=60):
+    """picture fixes (4 Dec): [(n, unit, label), ...] an empty glass with the n units that fill it drawn under it
+    (unit "marble": round marbles; "cube": cubes), so the picture shows the two different units."""
+    from defs._yb55 import glass, place, svgw, T, _wh, INK
+    pics = []
+    for n, unit, lab in items:
+        g = glass(0, "glass", 1.0)
+        gw, gh = _wh(g)
+        cw, per = 50, 3
+        rows = (n + per - 1) // per
+        Wd = max(gw, per * cw + 10)
+        inner, _ = place(g, (Wd - gw) / 2, 0, gw)
+        b = inner
+        y = gh + 16
+        for i in range(n):
+            r, c = divmod(i, per)
+            k = min(per, n - r * per)
+            x = (Wd - k * cw) / 2 + c * cw + cw / 2
+            yy = y + r * cw + cw / 2
+            if unit == "marble":
+                b += (f'<circle cx="{x}" cy="{yy}" r="19" fill="#4f9be0" stroke="{INK}" stroke-width="2.4"/>'
+                      f'<circle cx="{x-6}" cy="{yy-6}" r="5" fill="#d8ecfb"/>')
+            else:
+                b += f'<rect x="{x-19}" y="{yy-19}" width="38" height="38" rx="3" fill="#d62828" stroke="{INK}" stroke-width="2.4"/>'
+        y += rows * cw + 6
+        b += T(Wd / 2, y + 34, lab, 34)
+        pics.append((Wd + 4, y + 44, b))
+    H = max(h for _, h, _ in pics)
+    x, out = 0, ""
+    for w, h, b in pics:
+        out += f'<g transform="translate({x},{H - h})">{b}</g>'
+        x += w + gap
+    return svgw(x - gap, H, out)
+
 L = dict(
     id="K_Compare_capacity", warm_h=30, check_h=48,
     tools=["jug", "counters", "numbertrack", "compare"],
@@ -49,7 +84,7 @@ L = dict(
         dict(prompt="Circle the container with the greater capacity.", svg=holds_row([("bottle", 3, "A"), ("pot", 6, "B")]), work=AB, a="B"),
         dict(prompt="Count the cups. Write &lt;, &gt; or =.", svg=holds_row([("mug", 4, "A"), ("bucket", 6, "B")]), work=fr("4 {B} 6"), a="&lt;"),
         dict(prompt="Circle the container with the smaller capacity.", svg=holds_row([("mug", 2, "A"), ("jug", 5, "B")]), work=AB, a="A"),
-        dict(prompt="A holds 6 marbles. B holds 4 cubes. Can we compare? Circle Yes or No.", svg=holds_row([("glass", 0, "A"), ("glass", 0, "B")]),
+        dict(prompt="A holds 6 marbles. B holds 4 cubes. Can we compare? Circle Yes or No.", svg=holds_units([(6, "marble", "A"), (4, "cube", "B")]),
              work=fr(pick("Yes", "No")), a="No. They did not use the same unit."),
     ],
     youdo=[

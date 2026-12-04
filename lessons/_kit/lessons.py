@@ -530,6 +530,13 @@ def _np_pics(e):
             if w in pics: continue
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
+    for w in names:                                   # picture fixes (4 Dec): a cube card is a 3D cube, never a flat square
+        if w in pics or str(w).strip().lower() not in ('cube', 'cuboid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='red', hidden=False)
+        except Exception:
+            pass
     for w in names:
         if w in pics or not str(w).strip(): continue
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
@@ -538,6 +545,13 @@ def _np_pics(e):
             except Exception:
                 continue
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
+    for w in names:                                   # a 3D shape name with no picture yet: the solid (picture fixes, 4 Dec)
+        if w in pics or str(w).strip().lower() not in ('sphere', 'cylinder', 'cone', 'pyramid', 'square pyramid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='blue', hidden=False)
+        except Exception:
+            pass
     if pics: e['pics'] = pics
     return e
 

@@ -195,7 +195,8 @@ def _btn(shape, holes, cx, cy, h, col):
         b = f'<circle cx="{cx}" cy="{cy}" r="{h*0.82}" fill="{c}" {K}/><circle cx="{cx}" cy="{cy}" r="{h*0.6}" fill="none" stroke="{INK}" stroke-width="1.2" opacity="0.5"/>'
     pts = [(-0.2, 0), (0.2, 0)] if holes == 2 else [(-0.2, -0.2), (0.2, -0.2), (-0.2, 0.2), (0.2, 0.2)]
     if shape == "heart": pts = [(x, y - 0.05) for x, y in pts]
-    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.1:.1f}" fill="white" stroke="{INK}" stroke-width="1.2"/>' for dx, dy in pts)
+    # picture fixes (4 Dec): bigger holes with a firm edge, so "2 holes" and "4 holes" can be counted on paper
+    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.13:.1f}" fill="white" stroke="{INK}" stroke-width="1.8"/>' for dx, dy in pts)
 
 
 def _shadow(kind):

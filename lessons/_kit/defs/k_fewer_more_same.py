@@ -13,10 +13,12 @@ CT = lambda n: {"k": "counters", "n": n}
 TF = lambda n: {"k": "tenframe", "count": n}
 FMS = choices(["fewer", "more", "same"])
 
+from defs._k_picfix import numcards  # noqa: E402
+
 WARM4 = [
     Wm(wq("Count the stars. Write how many.", kbox("star", 6, w=260, h=110, s=44), "{B}"), "6", "Count the stars.", "Counting", "fluency"),
-    Wm(f'Circle the number 7.{choices([1, 7, 4])}', "7", "Circle the number 7.", "Numbers", "last week"),
-    Wm(wq("Count the cubes.", towers(8, s=26), "{B}"), "8", "Count the cubes in the tower.", "Counting", "last month"),
+    Wm(wq("Circle the number 7.", numcards([1, 7, 4])), "7", "Circle the number 7.", "Numbers", "last week"),
+    Wm(wq("Count the cubes.", krow("cube", 8, s=40), "{B}"), "8", "Count the cubes.", "Counting", "last month"),
     Wm(wq("4 balls. 1 more comes. How many now?", kbox("ball", 4, w=240, h=100, s=44), "{B}"), "5", "4 balls and 1 more. How many now?", "1 more", "last term"),
 ]
 
@@ -223,8 +225,8 @@ L["warm4_guides"] = [
         watch="Circling 1 (looks like 7). Say: “7 has a line on top.”", tools=[{"k": "numcards", "from": 1, "to": 7}],
         support=dict(concrete=["Hold up 7 fingers: 5 and 2.", "Trace a big 7 in the air.", "Find the card with 7."], visual=["Trace 7 with a finger: across, then down.", "Draw 7 dots next to it."],
                      say="“This is 7. 5 and 2 more is 7.”", tools=[{"k": "fingers", "n": 7}, {"k": "numcards", "from": 1, "to": 7}])),
-    _gd(intro="In this box we count the cubes in a tower.", steps=["Start at the bottom.", "Touch each cube: 1 to 8.", "Write 8."],
-        point="Count each cube once, from the bottom up: 8.", ell="Frame: “There are 8 cubes.”", tier2="Build the same tower with real cubes.",
+    _gd(intro="In this box we count the cubes.", steps=["Start at the left.", "Touch each cube: 1 to 8.", "Write 8."],
+        point="Count each cube once, from left to right: 8.", ell="Frame: “There are 8 cubes.”", tier2="Build the same tower with real cubes.",
         watch="Skipping a cube. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "cube", "n": 8}],
         support=dict(concrete=["Build a tower of 8 real cubes.", "Take 1 cube off at a time and count."], visual=["Put a dot on each cube from the bottom.", "Count the dots: 8."],
                      say="“The last number tells how many: 8.”", tools=[TF(8)])),
