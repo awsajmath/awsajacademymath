@@ -315,7 +315,7 @@ def make3d(grade, level, rng):
             hs = [rng.randint(1, 2 if sup else 3) for _ in range(cols)]
             if (3 <= sum(hs) <= 6) if sup else (5 <= sum(hs) <= 9): break
         n = sum(hs)
-        return mk('make3d', grade, level, 'How many cubes make this shape?', digits(n), D.cubes(hs, 330, 230),
+        return mk('make3d', grade, level, 'How many cubes?', digits(n), D.cubes(hs, 330, 230), read='How many cubes make this shape?',
                   mistakes=f'{n + max(hs) - 1}: counted a side face as another cube.' if max(hs) > 1 else f'{n + 1}: counted a cube twice.',
                   say='Count the front faces: one front face is one cube.',
                   stuck='Build it with real cubes. Take them off one at a time and count. Reteach: count cubes in a shape.',
@@ -327,7 +327,7 @@ def make3d(grade, level, rng):
     what = rng.choice(['straws', 'clay balls'])
     f, e, v = FEV[k]
     n = e if what == 'straws' else v
-    return mk('make3d', grade, level, f'How many {what} make this {k}?', digits(n), D.skeleton(k, 320, 230),
+    return mk('make3d', grade, level, f'How many {what}?', digits(n), D.skeleton(k, 300, 230), read=f'How many {what} make this {k}?',
               mistakes=(f'{v}: counted the clay balls (vertices), not the straws (edges).' if what == 'straws'
                         else f'{e}: counted the straws (edges), not the clay balls (vertices).'),
               say='Straws make the edges. Clay balls make the vertices.',
@@ -431,7 +431,7 @@ def turns(grade, level, rng):
     right, wrong, opts = _turn_opts(start, q, cw, sup)
     i0 = D.DIRS.index(start)
     way = 'clockwise' if cw else 'counterclockwise'
-    return mk('turns', grade, level, f'Face {start}. Make a {QNAME[q]} {way}. Circle where you face.',
+    return mk('turns', grade, level, f'{start}: a {QNAME[q]} {way}. Circle the end.',
               circle([D.compass(o, 200, 200) for o in opts], opts.index(right)), '', focus=False,
               read=f'The arrow faces {start}. It makes a {QNAME[q]} {way}. Circle where it faces now.',
               mistakes=f'{wrong[0]}: turned the wrong way.' + (f' {wrong[1]}: did not turn.' if wrong[1] == start else f' {wrong[1]}: turned the wrong amount.'),
@@ -591,7 +591,7 @@ def symmetry(grade, level, rng):
     fill = rng.choice(D.FILLS)
     opts = [D.sym_shape(k, ln, 200, 180, fill=fill) for ln in lines]
     right = order.index(0)
-    return mk('symmetry', grade, level, 'Circle the shape with a line of symmetry.', circle(opts, right), '', focus=False,
+    return mk('symmetry', grade, level, 'Circle the line of symmetry.', circle(opts, right), '', focus=False,
               read='Each dashed line cuts the shape. Circle the one where the dashed line is a line of symmetry.',
               mistakes=('The diagonal of a rectangle cuts it in 2 equal halves, but they do not match when you fold.'
                         if k == 'rectangle' else 'A line that cuts the shape into 2 parts that do not match when folded.'),

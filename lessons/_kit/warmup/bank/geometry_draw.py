@@ -106,7 +106,7 @@ def not_polygon(kind, W=220, H=170, fill=None, pad=14):
     if kind == 'circle':
         return shape('circle', W, H, fill, pad)
     if kind == 'open':
-        P, k, _ = fit([(0, 0), (1.6, 0), (1.6, 1.1), (0.2, 1.1)], W, H, pad)
+        P, k, _ = fit([(0, 0.75), (0, 1.1), (1.6, 1.1), (1.6, 0), (0, 0), (0, 0.35)], W, H, pad)
         return svg(W, H, f'<polyline class="open" points="{_pp(P)}" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>')
     if kind == 'open tri':
         P, k, _ = fit([(0.15, 0.25), (0, 0), (1.6, 0), (0.8, 1.3)], W, H, pad)
@@ -162,7 +162,7 @@ def angle(deg, rot=0.0, W=200, H=160, L=(1.0, 1.0), arc=True, checker=False, pad
         q2 = (q1[0] + q3[0] - v[0], q1[1] + q3[1] - v[1])
         body += f'<polygon points="{_pp([v, q1, q2, q3])}" fill="#4fa3e0" fill-opacity=".18" stroke="#1F4E8C" stroke-width="2.4" stroke-dasharray="7 5"/>'
     for p in (p1, p2):
-        body += f'<line class="ray" x1="{v[0]:.1f}" y1="{v[1]:.1f}" x2="{p[0]:.1f}" y2="{p[1]:.1f}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+        body += f'<line class="ray" x1="{v[0]:.1f}" y1="{v[1]:.1f}" x2="{p[0]:.1f}" y2="{p[1]:.1f}" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>'
     body += f'<circle cx="{v[0]:.1f}" cy="{v[1]:.1f}" r="4" fill="{INK}"/>'
     return svg(W, H, body)
 
@@ -181,7 +181,7 @@ def one_line(kind, rot=0.0, W=200, H=160, pad=18):
     L = min([(W - 2 * pad) / abs(c) for _ in [0] if abs(c) > .01] + [(H - 2 * pad) / abs(s_) for _ in [0] if abs(s_) > .01])
     x1, y1 = W / 2 - L / 2 * c, H / 2 + L / 2 * s_
     x2, y2 = W / 2 + L / 2 * c, H / 2 - L / 2 * s_
-    return svg(W, H, f'<line class="ln" x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#1F4E8C" stroke-width="7" stroke-linecap="round"/>')
+    return svg(W, H, f'<line class="ln" x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#1F4E8C" stroke-width="10" stroke-linecap="round"/>')
 
 
 # ---------------------------------------------------------------- pairs of lines
@@ -200,7 +200,7 @@ def line_pair(kind, rot=0.0, W=200, H=160, pad=16, lens=(1.0, 1.0)):
     pts = [R(p) for sg in segs for p in sg]
     P, k, _ = fit(pts, W, H, pad)
     body = ''.join(f'<line class="ln" x1="{P[2 * i][0]:.1f}" y1="{P[2 * i][1]:.1f}" x2="{P[2 * i + 1][0]:.1f}" y2="{P[2 * i + 1][1]:.1f}" '
-                   f'stroke="{["#1F4E8C", "#C62828"][i]}" stroke-width="5" stroke-linecap="round"/>' for i in range(2))
+                   f'stroke="{["#1F4E8C", "#C62828"][i]}" stroke-width="8" stroke-linecap="round"/>' for i in range(2))
     return svg(W, H, body)
 
 
@@ -315,8 +315,8 @@ def skeleton(kind, W=300, H=220, pad=22):
     P, k, _ = fit([_proj(v) for v in V], W, H, pad)
     edges = sorted({tuple(sorted((f[i], f[(i + 1) % len(f)]))) for f in F for i in range(len(f))})
     body = ''.join(f'<line class="straw" x1="{P[a][0]:.1f}" y1="{P[a][1]:.1f}" x2="{P[b][0]:.1f}" y2="{P[b][1]:.1f}" '
-                   f'stroke="#2e9e5b" stroke-width="7" stroke-linecap="round"/>' for a, b in edges)
-    body += ''.join(f'<circle class="ball" cx="{x:.1f}" cy="{y:.1f}" r="11" fill="#e2574c" stroke="{INK}" stroke-width="2"/>' for x, y in P)
+                   f'stroke="#2e9e5b" stroke-width="9" stroke-linecap="round"/>' for a, b in edges)
+    body += ''.join(f'<circle class="ball" cx="{x:.1f}" cy="{y:.1f}" r="13" fill="#e2574c" stroke="{INK}" stroke-width="2"/>' for x, y in P)
     return svg(W, H, body, f' data-solid="{kind}"')
 
 
@@ -342,34 +342,24 @@ def cubes(heights, W=320, H=220, pad=12):
 DIRS = ['N', 'E', 'S', 'W']
 
 
-def compass(face, W=300, H=250, turn=None, cw=True):
-    """N, E, S, W around a circle; a red arrow from the center facing `face`. turn: a small curved arrow showing
-    the direction of the turn (clockwise or counterclockwise), not its size."""
+def compass(face, W=200, H=200, turn=None, cw=True):
+    """N, E, S, W round a circle; a red arrow (class arrow, data-face) from the center facing `face`. Big letters so
+    it reads on a small card. turn: a small curved arrow showing the direction of the turn, not its size."""
     cx, cy = W / 2, H / 2
-    r = min(W, H) / 2 - 38
+    fs = round(min(W, H) * .2)
+    r = min(W, H) / 2 - fs * 1.05
     body = f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="#f4f8fc" stroke="{INK}" stroke-width="3"/>'
     for i, d in enumerate(DIRS):
         a = math.radians(90 - 90 * i)
-        body += f'<line x1="{cx + .86 * r * math.cos(a):.1f}" y1="{cy - .86 * r * math.sin(a):.1f}" x2="{cx + r * math.cos(a):.1f}" y2="{cy - r * math.sin(a):.1f}" stroke="{INK}" stroke-width="3"/>'
-        body += text(cx + (r + 20) * math.cos(a), cy - (r + 20) * math.sin(a) + 10, d, fs=28)
+        body += text(cx + (r + fs * .58) * math.cos(a), cy - (r + fs * .58) * math.sin(a) + fs * .36, d, fs=fs)
     a = math.radians(90 - 90 * DIRS.index(face))
-    tip = (cx + .78 * r * math.cos(a), cy - .78 * r * math.sin(a))
-    base = (cx + .58 * r * math.cos(a), cy - .58 * r * math.sin(a))
+    tip = (cx + .95 * r * math.cos(a), cy - .95 * r * math.sin(a))
+    base = (cx + .5 * r * math.cos(a), cy - .5 * r * math.sin(a))
     nx, ny = -math.sin(a), -math.cos(a)
-    body += (f'<line class="arrow" data-face="{face}" x1="{cx}" y1="{cy}" x2="{base[0]:.1f}" y2="{base[1]:.1f}" stroke="#C62828" stroke-width="8" stroke-linecap="round"/>'
-             f'<polygon points="{tip[0]:.1f},{tip[1]:.1f} {base[0] + 14 * nx:.1f},{base[1] + 14 * ny:.1f} {base[0] - 14 * nx:.1f},{base[1] - 14 * ny:.1f}" fill="#C62828"/>'
-             f'<circle cx="{cx}" cy="{cy}" r="7" fill="{INK}"/>')
-    if turn:
-        rr = .34 * r
-        a0 = math.radians(90 - 90 * DIRS.index(face))
-        sgn = -1 if cw else 1
-        a1 = a0 + sgn * math.radians(70)
-        p0 = (cx + rr * math.cos(a0 + sgn * .25), cy - rr * math.sin(a0 + sgn * .25))
-        p1 = (cx + rr * math.cos(a1), cy - rr * math.sin(a1))
-        body += f'<path d="M{p0[0]:.1f},{p0[1]:.1f} A{rr:.1f},{rr:.1f} 0 0 {1 if cw else 0} {p1[0]:.1f},{p1[1]:.1f}" fill="none" stroke="#1F4E8C" stroke-width="4"/>'
-        tx, ty = -sgn * math.sin(a1), -sgn * math.cos(a1)        # the direction of travel (screen)
-        px, py = -ty, tx
-        body += f'<polygon points="{p1[0] + 9 * tx:.1f},{p1[1] + 9 * ty:.1f} {p1[0] - 4 * tx + 7 * px:.1f},{p1[1] - 4 * ty + 7 * py:.1f} {p1[0] - 4 * tx - 7 * px:.1f},{p1[1] - 4 * ty - 7 * py:.1f}" fill="#1F4E8C"/>'
+    hw = r * .28
+    body += (f'<line class="arrow" data-face="{face}" x1="{cx}" y1="{cy}" x2="{base[0]:.1f}" y2="{base[1]:.1f}" stroke="#C62828" stroke-width="{r * .14:.1f}" stroke-linecap="round"/>'
+             f'<polygon points="{tip[0]:.1f},{tip[1]:.1f} {base[0] + hw * nx:.1f},{base[1] + hw * ny:.1f} {base[0] - hw * nx:.1f},{base[1] - hw * ny:.1f}" fill="#C62828"/>'
+             f'<circle cx="{cx}" cy="{cy}" r="{r * .08:.1f}" fill="{INK}"/>')
     return svg(W, H, body)
 
 
@@ -436,7 +426,8 @@ def two_shapes(rel, W=300, H=220):
     if rel == 'above': sq, st = (W / 2 - s / 2, H - 14 - s), (W / 2, 14 + 38)
     elif rel == 'below': sq, st = (W / 2 - s / 2, 14), (W / 2, H - 14 - 38)
     else: sq, st = (W / 2 - s - 28, H / 2 - s / 2), (W / 2 + 70, H / 2)
-    body = (f'<rect class="sq" x="{sq[0]:.1f}" y="{sq[1]:.1f}" width="{s}" height="{s}" fill="#9ecbe8" stroke="{INK}" stroke-width="3.4"/>'
+    body = (f'<rect x="3" y="3" width="{W - 6}" height="{H - 6}" rx="16" fill="none" stroke="#b8c2cc" stroke-width="2.5"/>'
+            f'<rect class="sq" x="{sq[0]:.1f}" y="{sq[1]:.1f}" width="{s}" height="{s}" fill="#9ecbe8" stroke="{INK}" stroke-width="3.4"/>'
             f'<polygon class="star" points="{_pp(star_pts(st[0], st[1], 38))}" fill="#fde08a" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>')
     return svg(W, H, body)
 
@@ -461,9 +452,10 @@ def sym_shape(kind, line, W=200, H=180, pad=14, fill=None):
     """A shape with a dashed line (class mirror) across it."""
     d = SYM[kind]
     a, b = line
-    P, k, m = fit(d['pts'] + [a, b], W, H, pad)
+    every = [q for ln in d['right'] + d['wrong'] for q in ln]          # the same scale for every line drawn on this shape
+    P, k, m = fit(d['pts'] + every, W, H, pad)
     n = len(d['pts'])
-    A, B = P[n], P[n + 1]
+    A, B = m(a), m(b)
     body = (f'<polygon class="shp" points="{_pp(P[:n])}" fill="{fill or FILLS[3]}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
             f'<line class="mirror" x1="{A[0]:.1f}" y1="{A[1]:.1f}" x2="{B[0]:.1f}" y2="{B[1]:.1f}" stroke="#1F4E8C" stroke-width="4" stroke-dasharray="10 7"/>')
     return svg(W, H, body)
