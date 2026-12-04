@@ -102,7 +102,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .fr .bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
 .mixed{display:inline-flex;align-items:center;gap:.25em}
 .frame .ftext{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-size:.8em;vertical-align:middle}
-.frame .ftext i{font-style:normal;border-top:2.5px solid #222;padding-top:2px}
+.frame .ftext i{font-style:normal;border-top:2.5px solid #222;padding-top:2px;align-self:stretch;text-align:center}
 .strand{font-size:12px;color:#fff;background:#6A3FA0;border-radius:8px;padding:1px 8px;margin-left:6px}
 </style>
 </head>
@@ -207,7 +207,9 @@ function original(o) { return o.values ? Regen.build(st.type, o.params, o.values
 
 function renderTypes() {
   const o = current(), orig = original(o);
-  const cards = [['original', orig]].concat(['same', 'easier', 'harder'].map((lv) => [lv, Regen.generate(st.type, o.params, lv, st.code)]));
+  // avoid: a new version never repeats the lesson's own problem
+  const P = Object.assign({}, o.params, { avoid: [Regen.signature(orig)] });
+  const cards = [['original', orig]].concat(['same', 'easier', 'harder'].map((lv) => [lv, Regen.generate(st.type, P, lv, st.code)]));
   $('#main').innerHTML = '<div class="row4">' + cards.map(([lv, p]) => {
     return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
       (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +

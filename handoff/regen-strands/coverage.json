@@ -141,6 +141,349 @@
    ]
   }
  },
+ "fractions-decimals-percentages": {
+  "strand": "fractions-decimals-percentages",
+  "rules_file": "lessons/regen/strands/fractions_rules.json",
+  "problems": 2274,
+  "covered": 985,
+  "percent": 43,
+  "lessons": 116,
+  "skipped_lessons": [],
+  "by_type": {
+   "not yet": 1289,
+   "fractions_addsub": 175,
+   "fractions_dec_addsub": 99,
+   "fractions_of_amount": 59,
+   "fractions_compare": 56,
+   "fractions_dec_round": 55,
+   "fractions_dec_shift": 45,
+   "fractions_whole": 41,
+   "fractions_dec_pv": 37,
+   "fractions_times_whole": 36,
+   "fractions_shaded": 35,
+   "fractions_dec_muldiv": 35,
+   "fractions_improper_to_mixed": 32,
+   "fractions_dec_shaded": 29,
+   "fractions_dec_convert": 28,
+   "fractions_equiv": 24,
+   "fractions_simplify": 22,
+   "fractions_order": 21,
+   "fractions_dec_order": 21,
+   "fractions_dec_compare": 21,
+   "fractions_div_whole": 21,
+   "fractions_dec_complement": 20,
+   "fractions_parts": 13,
+   "fractions_mixed_to_improper": 13,
+   "fractions_dec_numline": 12,
+   "fractions_times_fraction": 12,
+   "fractions_div_unit": 11,
+   "fractions_dec_partition": 8,
+   "fractions_numline": 4
+  },
+  "lessons_by_type": {
+   "fractions_whole": 7,
+   "fractions_parts": 9,
+   "fractions_shaded": 15,
+   "fractions_of_amount": 12,
+   "fractions_improper_to_mixed": 13,
+   "fractions_equiv": 11,
+   "fractions_compare": 8,
+   "fractions_order": 8,
+   "fractions_numline": 3,
+   "fractions_dec_numline": 8,
+   "fractions_dec_shaded": 9,
+   "fractions_dec_order": 6,
+   "fractions_dec_convert": 14,
+   "fractions_dec_pv": 9,
+   "fractions_dec_shift": 8,
+   "fractions_dec_partition": 4,
+   "fractions_dec_complement": 4,
+   "fractions_dec_addsub": 15,
+   "fractions_dec_compare": 4,
+   "fractions_dec_round": 8,
+   "fractions_mixed_to_improper": 3,
+   "fractions_addsub": 17,
+   "fractions_times_whole": 6,
+   "fractions_dec_muldiv": 4,
+   "fractions_simplify": 4,
+   "fractions_times_fraction": 4,
+   "fractions_div_whole": 3,
+   "fractions_div_unit": 1
+  },
+  "share_by_grade": {
+   "G1": "60 of 177",
+   "G2": "2 of 39",
+   "G3": "180 of 486",
+   "G4": "452 of 922",
+   "G5": "291 of 650"
+  },
+  "by_grade": {
+   "G1": {
+    "fractions_whole": 21,
+    "not yet": 117,
+    "fractions_parts": 7,
+    "fractions_shaded": 9,
+    "fractions_of_amount": 23
+   },
+   "G2": {
+    "not yet": 37,
+    "fractions_parts": 2
+   },
+   "G3": {
+    "fractions_shaded": 18,
+    "not yet": 306,
+    "fractions_parts": 4,
+    "fractions_improper_to_mixed": 5,
+    "fractions_equiv": 8,
+    "fractions_compare": 9,
+    "fractions_order": 4,
+    "fractions_numline": 3,
+    "fractions_dec_numline": 8,
+    "fractions_dec_shaded": 10,
+    "fractions_dec_order": 9,
+    "fractions_dec_convert": 14,
+    "fractions_dec_pv": 17,
+    "fractions_dec_shift": 35,
+    "fractions_dec_partition": 5,
+    "fractions_dec_complement": 8,
+    "fractions_dec_addsub": 2,
+    "fractions_dec_compare": 10,
+    "fractions_dec_round": 11
+   },
+   "G4": {
+    "not yet": 470,
+    "fractions_shaded": 8,
+    "fractions_equiv": 14,
+    "fractions_improper_to_mixed": 21,
+    "fractions_mixed_to_improper": 13,
+    "fractions_dec_pv": 13,
+    "fractions_compare": 22,
+    "fractions_order": 10,
+    "fractions_dec_order": 12,
+    "fractions_addsub": 121,
+    "fractions_times_whole": 28,
+    "fractions_of_amount": 20,
+    "fractions_whole": 9,
+    "fractions_dec_convert": 6,
+    "fractions_dec_shaded": 14,
+    "fractions_dec_round": 29,
+    "fractions_dec_numline": 3,
+    "fractions_dec_partition": 1,
+    "fractions_dec_addsub": 84,
+    "fractions_dec_compare": 11,
+    "fractions_dec_complement": 12,
+    "fractions_dec_shift": 1
+   },
+   "G5": {
+    "not yet": 359,
+    "fractions_dec_pv": 7,
+    "fractions_dec_partition": 2,
+    "fractions_dec_round": 15,
+    "fractions_dec_shift": 9,
+    "fractions_of_amount": 16,
+    "fractions_dec_convert": 8,
+    "fractions_dec_addsub": 13,
+    "fractions_dec_numline": 1,
+    "fractions_order": 7,
+    "fractions_dec_muldiv": 35,
+    "fractions_simplify": 22,
+    "fractions_numline": 1,
+    "fractions_improper_to_mixed": 6,
+    "fractions_compare": 25,
+    "fractions_addsub": 54,
+    "fractions_equiv": 2,
+    "fractions_whole": 11,
+    "fractions_times_whole": 8,
+    "fractions_times_fraction": 12,
+    "fractions_div_whole": 21,
+    "fractions_div_unit": 11,
+    "fractions_dec_shaded": 5
+   }
+  },
+  "total_by_grade": {
+   "G1": 177,
+   "G2": 39,
+   "G3": 486,
+   "G4": 922,
+   "G5": 650
+  },
+  "samples": {
+   "fractions_whole": [
+    "G1 G1_Introduction_to_parts_and_whole prereq 1: | Find the whole. [PIC]",
+    "G1 G1_Introduction_to_parts_and_whole ido 2: Look at the bar model. Complete. | The whole is . The parts are and .",
+    "G1 G1_Introduction_to_parts_and_whole wedo 2: Find the whole. | The whole is .",
+    "G1 G1_Introduction_to_parts_and_whole youdo 3: Look at the bar model. Complete. | The whole is ."
+   ],
+   "not yet": [
+    "G1 G1_Introduction_to_parts_and_whole prereq 2: | Put the cubes together. How many? [PIC]",
+    "G1 G1_Introduction_to_parts_and_whole prereq 3: | Circle the word. A slice is a ___ of the pizza. part whole",
+    "G1 G1_Introduction_to_parts_and_whole ido 1: The house is the whole. Circle the parts of the house. | door window tree roof car",
+    "G1 G1_Introduction_to_parts_and_whole wedo 1: The tree is the whole. Circle the parts of the tree. | leaf trunk bird cloud"
+   ],
+   "fractions_parts": [
+    "G1 G1_Equal_and_unequal_parts wedo 3: Count the equal parts. | parts",
+    "G1 G1_Equal_and_unequal_parts youdo 2: Count the equal parts. | parts",
+    "G1 G1_Equal_and_unequal_parts youdo 3: Count the equal parts. | parts",
+    "G1 G1_Recognise_a_half prereq 2: | How many equal parts? [PIC]"
+   ],
+   "fractions_shaded": [
+    "G1 G1_Recognise_a_half ido 2: Write the fraction that is shaded. | [PIC]",
+    "G1 G1_Recognise_a_half youdo 3: Write the fraction that is shaded. | [PIC]",
+    "G1 G1_Recognise_a_quarter ido 1: Write the fraction that is shaded. | equal parts part shaded 1",
+    "G1 G1_Unit_fractions ido 1: Amir shades 1 part. Write the fraction that is shaded. | parts shaded 1"
+   ],
+   "fractions_of_amount": [
+    "G1 G1_Recognise_a_half youdo 8: There are 8 cubes. Share them onto 2 plates. How many is one half? | One half of 8 is .",
+    "G1 G1_Find_a_half ido 1: Share 8 candies into 2 equal groups. Find half of 8. | altogether in each group 1 2 of 8 =",
+    "G1 G1_Find_a_half ido 2: Find half of 10. Use the bar. | 1 2 of 10 =",
+    "G1 G1_Find_a_half ido 3: Find half of 18. Use the array. | 1 2 of 18 ="
+   ],
+   "fractions_improper_to_mixed": [
+    "G3 G3_Understand_improper_fractions ido 1: Find how many wholes. |",
+    "G3 G3_Understand_improper_fractions wedo 2: Write the improper fraction shown. |",
+    "G3 G3_Understand_improper_fractions youdo 2: Find how many wholes. |",
+    "G3 G3_Understand_improper_fractions youdo 3: Write the improper fraction shown. |"
+   ],
+   "fractions_equiv": [
+    "G3 G3_Equivalent_fractions_on_a_number_line wedo 1: Complete the equivalent fractions. | 1/5 = 10 3/5 = 10",
+    "G3 G3_Equivalent_fractions_on_a_number_line wedo 2: Complete the equivalent fractions. | 1 3/9 = 1 3 1 6/9 = 1 3",
+    "G3 G3_Equivalent_fractions_on_a_number_line youdo 1: Complete the equivalent fractions. | 1/3 = 6 2/3 = 6",
+    "G3 G3_Equivalent_fractions_on_a_number_line youdo 2: Complete the equivalent fractions. | 2/4 = 8 3/4 = 8"
+   ],
+   "fractions_compare": [
+    "G3 G3_Compare_and_order_non_unit_fractions ido 1: Compare 5/7 and 2/7. Write < or >. |",
+    "G3 G3_Compare_and_order_non_unit_fractions ido 2: Compare 5/8 and 5/7. Write < or >. |",
+    "G3 G3_Compare_and_order_non_unit_fractions wedo 1: Use the bars. Write < or >. |",
+    "G3 G3_Compare_and_order_non_unit_fractions youdo 1: Use the bars. Write < or >. |"
+   ],
+   "fractions_order": [
+    "G3 G3_Compare_and_order_non_unit_fractions ido 3: Order from smallest to greatest. |",
+    "G3 G3_Compare_and_order_non_unit_fractions wedo 4: Order from smallest to greatest. |",
+    "G3 G3_Compare_and_order_non_unit_fractions youdo 6: Order from smallest to greatest. |",
+    "G3 G3_Compare_and_order_non_unit_fractions youdo 7: Order from smallest to greatest. |"
+   ],
+   "fractions_numline": [
+    "G3 G3_Fractions_on_a_number_line ido 3: Hop 3 intervals from 0. Write the fraction at the arrow. | [PIC]",
+    "G3 G3_Fractions_on_a_number_line youdo 3: Write the fraction at the arrow. | [PIC]",
+    "G3 G3_Tenths_as_fractions youdo 5: Write the fraction at each arrow. |",
+    "G5 G5_Equivalent_fractions_on_a_number_line ido 1: Write the fraction at the point. |"
+   ],
+   "fractions_dec_numline": [
+    "G3 G3_Tenths_as_fractions ido 3: Count in tenths. Complete the number line. |",
+    "G3 G3_Tenths_as_decimals ido 3: What number is the arrow pointing to? |",
+    "G3 G3_Tenths_as_decimals youdo 3: What number is the arrow pointing to? |",
+    "G3 G3_Tenths_on_a_number_line ido 3: Find what each interval is worth. Then write the number at the arrow. | Each interval is ."
+   ],
+   "fractions_dec_shaded": [
+    "G3 G3_Tenths_as_decimals ido 1: 1 part is shaded. Write it as a decimal. | 1 tenth = 1/10 =",
+    "G3 G3_Tenths_as_decimals youdo 1: Write the shaded part as a decimal. |",
+    "G3 G3_Hundredths_as_decimals ido 2: 10 hundredths make 1 tenth. Write the decimal. | 10 hundredths = 1 tenth =",
+    "G3 G3_Hundredths_as_decimals ido 3: 13 hundredths is 1 tenth and 3 hundredths. Write the decimal. | 1 tenth and 3 hundredths ="
+   ],
+   "fractions_dec_order": [
+    "G3 G3_Tenths_as_decimals youdo 8: Order from smallest to greatest. | 0.7 0.2 0.9 0.4 , , ,",
+    "G3 G3_Order_decimals ido 1: Order in descending order. | , , ,",
+    "G3 G3_Order_decimals ido 2: Order in ascending order. | , , ,",
+    "G3 G3_Order_decimals wedo 1: Write the numbers A, B, C and D. Order them in ascending order. | , , ,"
+   ],
+   "fractions_dec_convert": [
+    "G3 G3_Tenths_on_a_place_value_chart prereq 1: | Write 7 tenths as a decimal. 7 10 =",
+    "G3 G3_Tenths_on_a_number_line prereq 3: | Write as a decimal. 3 10 =",
+    "G3 G3_Hundredths_as_fractions youdo 3: Write as a fraction. | 8 hundredths = 65 hundredths =",
+    "G3 G3_Hundredths_as_decimals prereq 2: | Write 3 tenths as a decimal."
+   ],
+   "fractions_dec_pv": [
+    "G3 G3_Tenths_on_a_place_value_chart ido 2: Complete the sentences. | There are ones and tenths. The number is .",
+    "G3 G3_Tenths_on_a_place_value_chart wedo 1: Complete the sentences. | There are ones and tenths. The number is .",
+    "G3 G3_Tenths_on_a_place_value_chart wedo 4: The chart shows digits. Complete. | ones and tenths The number is .",
+    "G3 G3_Tenths_on_a_place_value_chart youdo 1: Complete the sentences. | There are ones and tenths. The number is ."
+   ],
+   "fractions_dec_shift": [
+    "G3 G3_Divide_a_1digit_number_by_10 prereq 1: | 30 \u00f7 10 =",
+    "G3 G3_Divide_a_1digit_number_by_10 prereq 3: | 300 \u00f7 10 =",
+    "G3 G3_Divide_a_1digit_number_by_10 ido 1: 1 one is 10 tenths. Find 1 \u00f7 10. | 1 \u00f7 10 =",
+    "G3 G3_Divide_a_1digit_number_by_10 ido 2: Each row is 1 one. Find 5 \u00f7 10. | 5 \u00f7 10 ="
+   ],
+   "fractions_dec_partition": [
+    "G3 G3_Hundredths_as_decimals wedo 4: Partition 0.48 into tenths and hundredths. | 0.4 and hundredths",
+    "G3 G3_Hundredths_as_decimals exit 2: Partition 0.36 into tenths and hundredths. | 0.36 = + 0.06",
+    "G3 G3_Partition_decimals wedo 2: Write the number. Use a zero. |",
+    "G3 G3_Partition_decimals wedo 4: Partition 8.75 into 3 parts. |"
+   ],
+   "fractions_dec_complement": [
+    "G3 G3_Make_a_whole_with_tenths youdo 1: Complete. | 0.8 + = 1",
+    "G3 G3_Make_a_whole_with_tenths youdo 3: Complete. | 0.5 + = 1 0.9 + = 1",
+    "G3 G3_Make_a_whole_with_tenths youdo 8: Complete. | 0.2 + 0.2 + = 1",
+    "G3 G3_Make_a_whole_with_tenths exit 1: Complete. | 0.1 + = 1 / 10 + / 10 = 1"
+   ],
+   "fractions_dec_addsub": [
+    "G3 G3_Make_a_whole_with_tenths youdo 4: Complete. | + 0.4 = 1 + 0.1 = 1",
+    "G3 G3_Make_a_whole_with_hundredths youdo 4: Complete. | + 0.19 = 1 + 0.01 = 1",
+    "G4 G4_Thousandths_as_decimals youdo 3: Complete. | 0.5 + 0.06 + 0.008 = 0.004 + 0.3 =",
+    "G4 G4_Thousandths_on_a_place_value_chart wedo 2: Partition 0.016. Complete. | 0.016 = 0.01 + 0.016 = thousandths"
+   ],
+   "fractions_dec_compare": [
+    "G3 G3_Compare_decimals ido 1: Compare. Write < or >. | 2.35 1.62",
+    "G3 G3_Compare_decimals ido 2: Compare. Write < or >. | 3.42 3.27",
+    "G3 G3_Compare_decimals ido 3: Compare. Write < or >. | 4.56 4.52",
+    "G3 G3_Compare_decimals wedo 2: Write >, < or =. | 0.4 0.40"
+   ],
+   "fractions_dec_round": [
+    "G3 G3_Round_to_the_nearest_whole_number ido 1: Round 6.7 to the nearest whole number. | 6.7 rounds to",
+    "G3 G3_Round_to_the_nearest_whole_number ido 2: Round 3.2 to the nearest whole number. | 3.2 rounds to",
+    "G3 G3_Round_to_the_nearest_whole_number ido 3: Round 9.5 to the nearest whole number. | 9.5 rounds to",
+    "G3 G3_Round_to_the_nearest_whole_number wedo 1: Round 4.3 to the nearest whole number. | 4.3 is closer to 4.3 rounds to"
+   ],
+   "fractions_mixed_to_improper": [
+    "G4 G4_Convert_improper_fractions_to_mixed_numbers youdo 2: Write the improper fraction. Then convert it. |",
+    "G4 G4_Convert_mixed_numbers_to_improper_fractions ido 2: Convert 2 1/3 to an improper fraction. |",
+    "G4 G4_Convert_mixed_numbers_to_improper_fractions ido 3: Convert 4 1/6. Multiply, then add. |",
+    "G4 G4_Convert_mixed_numbers_to_improper_fractions wedo 1: Convert 3 5/8 to an improper fraction. |"
+   ],
+   "fractions_addsub": [
+    "G4 G4_Add_subtract_fractions_same_denominator ido 3: Subtract. Cross out the parts you take away. |",
+    "G4 G4_Add_subtract_fractions_same_denominator wedo 2: Subtract. Cross out 1 quarter. |",
+    "G4 G4_Add_fractions_within_1 prereq 2: | 2/6 + 1/6 =",
+    "G4 G4_Add_fractions_within_1 ido 1: Find 1/3 + 1/6. |"
+   ],
+   "fractions_times_whole": [
+    "G4 G4_Multiply_a_non_unit_fraction_by_an_integer prereq 1: | 1/5 \u00d7 3 =",
+    "G4 G4_Multiply_a_non_unit_fraction_by_an_integer ido 2: Jump 4 times. Each jump is 2/7. | 2/7 \u00d7 4 = =",
+    "G4 G4_Multiply_a_non_unit_fraction_by_an_integer ido 3: Multiply. Then simplify to a whole number. | 5/6 \u00d7 6 = =",
+    "G4 G4_Multiply_a_non_unit_fraction_by_an_integer wedo 1: Use the bar. Complete. | 3/8 \u00d7 2 ="
+   ],
+   "fractions_dec_muldiv": [
+    "G5 G5_Multiply_decimals_by_decimals prereq 3: | 0.3 \u00d7 4 =",
+    "G5 G5_Multiply_decimals_by_decimals ido 1: Use the grid to find 0.3 \u00d7 0.4. | 3 tenths \u00d7 4 tenths = hundredths 0.3 \u00d7 0.4 =",
+    "G5 G5_Multiply_decimals_by_decimals ido 2: Use a whole-number fact: 1.2 \u00d7 0.3 | 12 \u00d7 3 = 12 tenths \u00d7 3 tenths = hundredths 1.2 \u00d7 0.3 =",
+    "G5 G5_Multiply_decimals_by_decimals youdo 2: Use the grid. 0.2 \u00d7 0.3 = ? | 0.2 \u00d7 0.3 ="
+   ],
+   "fractions_simplify": [
+    "G5 G5_Equivalent_fractions_and_simplifying ido 1: Simplify 6/9. |",
+    "G5 G5_Equivalent_fractions_and_simplifying ido 2: Simplify 12/16. |",
+    "G5 G5_Equivalent_fractions_and_simplifying ido 3: Use the bars. Simplify 5/10. |",
+    "G5 G5_Equivalent_fractions_and_simplifying wedo 1: Simplify 4/8. |"
+   ],
+   "fractions_times_fraction": [
+    "G5 G5_Multiplication_as_scaling prereq 2: | 3/4 \u00d7 1/2 =",
+    "G5 G5_Multiply_fractions_by_fractions ido 1: Use the grid. Find the product. | [PIC]",
+    "G5 G5_Multiply_fractions_by_fractions ido 2: Use the grid. Find the product. | [PIC]",
+    "G5 G5_Multiply_fractions_by_fractions wedo 1: Use the grid. Find the product. | [PIC]"
+   ],
+   "fractions_div_whole": [
+    "G5 G5_Divide_a_fraction_by_an_integer ido 1: Share 6/7 between 2. Look at the bar. | 6/7 \u00f7 2 =",
+    "G5 G5_Divide_a_fraction_by_an_integer ido 2: 1 ninth will not share into 3. Split every part into 3. | 1/9 \u00f7 3 =",
+    "G5 G5_Divide_a_fraction_by_an_integer wedo 1: Share the shaded parts between 3. | 9/10 \u00f7 3 =",
+    "G5 G5_Divide_a_fraction_by_an_integer wedo 3: Split every part into 2. | 1/4 \u00f7 2 ="
+   ],
+   "fractions_div_unit": [
+    "G5 G5_Divide_whole_by_unit_fraction ido 1: Find how many thirds are in 2. | 2 \u00f7 1/3 =",
+    "G5 G5_Divide_whole_by_unit_fraction ido 3: Count the hops of 1/5 from 0 to 2. | 2 \u00f7 1/5 =",
+    "G5 G5_Divide_whole_by_unit_fraction wedo 1: Find how many halves are in 4. | 4 \u00f7 1/2 =",
+    "G5 G5_Divide_whole_by_unit_fraction wedo 2: Find how many thirds are in 3. | 3 \u00f7 1/3 ="
+   ]
+  }
+ },
  "multiplication-division-operations": {
   "strand": "multiplication-division-operations",
   "rules_file": "lessons/regen/strands/multdiv_rules.json",
