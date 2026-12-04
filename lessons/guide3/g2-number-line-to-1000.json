@@ -34,7 +34,7 @@
    "ask": "What comes next: 200, 300?",
    "look_for": {
     "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writing 301."
+    "mistake": "Writes 301 for B: counts on in 1s, not 100s."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What comes next: 50, 100?",
    "look_for": {
     "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writing 200."
+    "mistake": "Writes 200 for C: doubles 100, not adding 50."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Halfway between 600 and 700 is 650.",
+   "say": "Find the middle mark between the two hundreds.",
    "ask": "What number is halfway?",
    "look_for": {
     "right": "650",
-    "mistake": "Writing 605."
+    "mistake": "Writes 605: adds 5, not half of 100."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "240 and 270",
-    "mistake": "Writing 600 and 900."
+    "mistake": "Writes 600 and 900: counts each mark as 100, not 10."
    }
   },
   {
    "n": 12,
-   "say": "Each interval is 100, so 600 is the 6th mark.",
+   "say": "Find what each interval is worth, then count from 0.",
    "ask": "Where does the arrow go?",
    "look_for": {
     "right": "An arrow at the 6th mark",
@@ -115,7 +115,7 @@
    "ask": "What number is halfway?",
    "look_for": {
     "right": "700",
-    "mistake": "Writing 600."
+    "mistake": "Writes 600: counts one jump from 500, not to the middle."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What number is it?",
    "look_for": {
     "right": "214",
-    "mistake": "Writing 250."
+    "mistake": "Writes 250: counts each small mark as 10, not 1."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What are the missing numbers in problem 2?",
    "look_for": {
     "right": "1: 200, 500, 800 · 2: 130 and 180 · 3: 300, 700",
-    "mistake": "Writing 300 and 800."
+    "mistake": "Writes 300 and 800 for 2: counts each mark as 100, not 10."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "1: 100 · 2: 300",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for 1: counts the marks, not 1,000 ÷ 10."
    }
   },
   {
    "n": 18,
-   "say": "Each interval is 100, so 600 is the 6th mark.",
+   "say": "Find what each interval is worth, then count from 0.",
    "ask": "Where does the arrow go?",
    "look_for": {
     "right": "An arrow at the 6th mark",
@@ -169,16 +169,16 @@
    "ask": "What number is halfway?",
    "look_for": {
     "right": "700",
-    "mistake": "Writing 600."
+    "mistake": "Writes 600: counts one jump from 500, not to the middle."
    }
   },
   {
    "n": 20,
-   "say": "Halfway between 300 and 400 is 350.",
+   "say": "Find the middle mark between the two hundreds.",
    "ask": "What number is halfway?",
    "look_for": {
     "right": "350",
-    "mistake": "Writing 305."
+    "mistake": "Writes 305: adds 5, not half of 100."
    }
   },
   {
@@ -187,12 +187,12 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "10",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100: takes the jump from 400 to 500 as one interval."
    }
   },
   {
    "n": 22,
-   "say": "Each interval is 10, so count on 8 marks.",
+   "say": "Find what each interval is worth, then count on from 400.",
    "ask": "Where does 480 go?",
    "look_for": {
     "right": "An arrow at the 8th mark",
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Each interval is 50, not 100.",
+   "say": "Count the intervals from 0 to 1,000 first.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No · each interval is 50",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: sees 1,000 at the end and does not count the marks."
    }
   },
   {
    "n": 25,
-   "say": "100 less than 450 is 350.",
+   "say": "Find what each interval is worth, then count back.",
    "ask": "What number is B?",
    "look_for": {
     "right": "350",
-    "mistake": "Writing 440 or 400."
+    "mistake": "Writes 400: counts back 1 jump of 50, not 2."
    }
   },
   {
@@ -232,7 +232,7 @@
    "ask": "What number is it?",
    "look_for": {
     "right": "214",
-    "mistake": "Writing 250."
+    "mistake": "Writes 250: counts each small mark as 10, not 1."
    }
   }
  ]

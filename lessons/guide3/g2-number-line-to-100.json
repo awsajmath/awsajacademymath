@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Halfway between 60 and 70 is 65.",
+   "say": "Find the two marks, then find halfway.",
    "ask": "What number is the arrow pointing to?",
    "look_for": {
     "right": "65 (halfway between 60 and 70, half of 10 is 5)",
-    "mistake": "Saying 60 or 70."
+    "mistake": "Says 60: picks the nearest mark, not halfway."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Each interval is worth 10.",
+   "say": "Find what each interval is worth, then count the marks.",
    "ask": "Where do 30 and 80 go?",
    "look_for": {
     "right": "Each is worth 10: 30 on the 3rd mark, 80 on the 8th.",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Each interval is worth 5.",
+   "say": "Find what each interval is worth, then count the marks.",
    "ask": "Where does 10 go?",
    "look_for": {
     "right": "Each is worth 5: 10 on the 2nd mark, 35 on 7th, 45 on 9th.",
@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "Each interval is worth 10.",
+   "say": "Find what each interval is worth, then count the marks.",
    "ask": "Where do 30 and 80 go?",
    "look_for": {
     "right": "Each is worth 10: 30 on the 3rd mark, 80 on the 8th.",

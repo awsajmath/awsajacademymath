@@ -97,7 +97,7 @@
    "ask": "Are these same-size squares?",
    "look_for": {
     "right": "No: the parts are not the same size",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: sees 4-sided parts and does not compare their sizes."
    }
   },
   {
