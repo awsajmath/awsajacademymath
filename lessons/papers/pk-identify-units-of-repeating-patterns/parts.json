@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-identify-units-of-repeating-patterns",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-identify-units-of-repeating-patterns/warmup-core.json",
+    "support": "lessons/papers/pk-identify-units-of-repeating-patterns/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-identify-units-of-repeating-patterns/homework-core.json",
+    "support": "lessons/papers/pk-identify-units-of-repeating-patterns/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-how-many-did-i-add",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-how-many-did-i-add/warmup-core.json",
+    "support": "lessons/papers/pk-how-many-did-i-add/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-how-many-did-i-add/homework-core.json",
+    "support": "lessons/papers/pk-how-many-did-i-add/homework-support.json"
+   }
+  }
+ ]
+}

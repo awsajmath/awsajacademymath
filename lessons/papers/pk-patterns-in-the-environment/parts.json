@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-patterns-in-the-environment",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-patterns-in-the-environment/warmup-core.json",
+    "support": "lessons/papers/pk-patterns-in-the-environment/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-patterns-in-the-environment/homework-core.json",
+    "support": "lessons/papers/pk-patterns-in-the-environment/homework-support.json"
+   }
+  }
+ ]
+}

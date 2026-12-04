@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-rotate-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-rotate-shapes/warmup-core.json",
+    "support": "lessons/papers/pk-rotate-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-rotate-shapes/homework-core.json",
+    "support": "lessons/papers/pk-rotate-shapes/homework-support.json"
+   }
+  }
+ ]
+}

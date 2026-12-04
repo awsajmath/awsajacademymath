@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-order-and-sequence-time",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-order-and-sequence-time/warmup-core.json",
+    "support": "lessons/papers/pk-order-and-sequence-time/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-order-and-sequence-time/homework-core.json",
+    "support": "lessons/papers/pk-order-and-sequence-time/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-copy-2-d-shape-pictures",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-copy-2-d-shape-pictures/warmup-core.json",
+    "support": "lessons/papers/pk-copy-2-d-shape-pictures/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-copy-2-d-shape-pictures/homework-core.json",
+    "support": "lessons/papers/pk-copy-2-d-shape-pictures/homework-support.json"
+   }
+  }
+ ]
+}

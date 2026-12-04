@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-create-own-pattern-rules",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-create-own-pattern-rules/warmup-core.json",
+    "support": "lessons/papers/pk-create-own-pattern-rules/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-create-own-pattern-rules/homework-core.json",
+    "support": "lessons/papers/pk-create-own-pattern-rules/homework-support.json"
+   }
+  }
+ ]
+}

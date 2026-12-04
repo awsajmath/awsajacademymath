@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-explain-shape-arrangements",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-explain-shape-arrangements/warmup-core.json",
+    "support": "lessons/papers/pk-explain-shape-arrangements/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-explain-shape-arrangements/homework-core.json",
+    "support": "lessons/papers/pk-explain-shape-arrangements/homework-support.json"
+   }
+  }
+ ]
+}

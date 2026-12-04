@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-grouping",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-grouping/warmup-core.json",
+    "support": "lessons/papers/pk-grouping/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-grouping/homework-core.json",
+    "support": "lessons/papers/pk-grouping/homework-support.json"
+   }
+  }
+ ]
+}

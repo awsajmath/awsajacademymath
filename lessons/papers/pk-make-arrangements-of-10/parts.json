@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 10,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-make-arrangements-of-10/warmup-core.json",
     "support": "lessons/papers/pk-make-arrangements-of-10/warmup-support.json"
@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-make-arrangements-of-10/homework-core.json",
     "support": "lessons/papers/pk-make-arrangements-of-10/homework-support.json"

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-find-2-d-shapes-within-3-d-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-find-2-d-shapes-within-3-d-shapes/warmup-core.json",
+    "support": "lessons/papers/pk-find-2-d-shapes-within-3-d-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-find-2-d-shapes-within-3-d-shapes/homework-core.json",
+    "support": "lessons/papers/pk-find-2-d-shapes-within-3-d-shapes/homework-support.json"
+   }
+  }
+ ]
+}
