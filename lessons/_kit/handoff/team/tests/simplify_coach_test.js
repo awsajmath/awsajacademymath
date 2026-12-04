@@ -1,7 +1,7 @@
 // The teacher screen, layout A "Coach panel" (Tim, 4 Dec; lessons/player/coach.js): top bar Back, title, Print; the part
 // bar row under it; slide left, Guide panel right (resizable: drag its edge, the slide refits; folds to a rail); the
-// 7-button toolbar folds to a handle; no Contents / breadcrumb / toolbar counter; the pacing timer (part and lesson, Plan
-// per grade, fold); states remembered. With --shots DIR it saves the screenshots (1366x768 and 1920x1080, PK4 and G3).
+// 7-button toolbar folds to a handle; the top folds to a thin strip; no Contents / breadcrumb / toolbar counter; the pacing
+// timer chip (top right; popover with lesson total, Pause, Plan per grade); states remembered. With --shots DIR it saves the screenshots (1366x768 and 1920x1080, PK4 and G3).
 //   node lessons/_kit/handoff/team/tests/simplify_coach_test.js PORT [--shots DIR]
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -26,7 +26,7 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     await shot('open');
     // the frame
     const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(x => x.offsetParent && getComputedStyle(x).display !== 'none').map(x => x.id));
-    ok(hdr.join() === 'apBack,apHdrPrint', `${tag}: top bar Back, title, Print (${hdr})`);
+    ok(hdr.join() === 'apBack,coachChip,apHdrPrint', `${tag}: top bar Back, title, the timer chip, Print (${hdr})`);
     const H = await box(p, '#aphdr'), R = await box(p, '#coachRow'), PB = await box(p, '#coachRow #partbar'), D = await box(p, '#apdeck'), S = await box(p, '#stage'), B = await box(p, '#sbar');
     ok(H && H.h <= 66 && R && Math.abs(R.t - H.b) < 2 && PB, `${tag}: the part bar row under the top bar`);
     ok(D && D.t >= R.b - 1 && D.r >= vp[0] - 1, `${tag}: the Guide panel on the right, under the row`);
@@ -60,13 +60,20 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     await p.click('#apCollapse').catch(() => {}); await p.waitForTimeout(500);
     if ((await box(p, '#apdeck')).w < 100) { const t = await p.$('#apTabs .ap-tab'); if (t) await t.click(); await p.waitForTimeout(500); }
     ok((await box(p, '#apdeck')).w > 200, `${tag}: one tap brings the Guide back`);
-    // the timer: runs on a lesson part, Plan per grade, fold
-    const t1 = await p.$eval('#coachTimer', e => e.textContent);
-    ok(/timer/i.test(t1) && /of \d+ min/.test(t1) && /Lesson/.test(t1), `${tag}: timer shows the part and the lesson (${t1.replace(/\s+/g, ' ').slice(0, 80)})`);
+    // the timer chip: top right, left of Print; a tap opens the popover (lesson total, Pause, Plan)
+    const ch = await box(p, '#coachChip'), pr0 = await box(p, '#apHdrPrint');
+    ok(ch && Math.abs(ch.t - pr0.t) < 12 && ch.r <= pr0.l && ch.l > vp[0] / 2, `${tag}: the timer chip is top right, left of Print`);
+    ok(/\d+:\d\d \/ \d+/.test(await p.$eval('#coachChip', e => e.textContent)), `${tag}: the chip reads "<part> m:ss / min" (${await p.$eval('#coachChip', e => e.textContent)})`);
+    ok(!(await p.$('#coachTimer')), `${tag}: no timer block in the Guide panel`);
     await p.waitForTimeout(2200);
     const c1 = await p.evaluate(() => window.AwsajCoach.clock().all);
     ok(c1 >= 1500, `${tag}: the clock runs (${c1} ms)`);
-    await p.click('#coachTimer [data-ct=plan]'); await p.waitForTimeout(200);
+    await p.click('#coachChip'); await p.waitForTimeout(200);
+    const pt = await p.$eval('#coachPop', e => e.hidden ? '' : e.textContent);
+    ok(/Lesson/.test(pt) && /of \d+ min/.test(pt) && /Pause/.test(pt) && /Plan/.test(pt), `${tag}: the popover: lesson total, Pause, Plan (${pt.slice(0, 60)})`);
+    await p.click('#coachPop [data-ct=pause]'); ok(await p.evaluate(() => window.AwsajCoach.clock().paused), `${tag}: Pause`);
+    await p.click('#coachPop [data-ct=pause]');
+    await p.click('#coachPop [data-ct=plan]'); await p.waitForTimeout(200);
     ok(await p.$$eval('#coachPlan .cp-r', x => x.length) === 5, `${tag}: Plan lists the 5 parts`);
     const tot0 = await p.$eval('#coachPlan .cp-tot b', e => parseInt(e.textContent));
     ok(g === 'pk4' ? tot0 < 40 : tot0 >= 40, `${tag}: grade default (${tot0} min)`);
@@ -76,12 +83,21 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     ok(tot1 === tot0 + 1 - exitMin, `${tag}: + a minute and Exit off (${tot0} -> ${tot1})`);
     await shot('plan');
     await p.click('#coachPlan [data-cp=done]');
-    ok(new RegExp(`of ${tot1} min`).test(await p.$eval('#coachTimer', e => e.textContent)), `${tag}: the lesson total follows the plan`);
-    await p.click('#coachTimer [data-ct=fold]'); await p.waitForTimeout(200);
-    ok((await box(p, '#coachTimer')).h <= 50, `${tag}: the timer folds to one line`);
+    await p.click('#coachChip'); await p.waitForTimeout(200);
+    ok(new RegExp(`of ${tot1} min`).test(await p.$eval('#coachPop', e => e.textContent)), `${tag}: the lesson total follows the plan`);
+    await p.keyboard.press('Escape'); await p.waitForTimeout(100);
+    ok(await p.$eval('#coachPop', e => e.hidden), `${tag}: Esc closes the popover`);
+    // the thin top: Back, the part track and the chip in one strip; one tap expands; remembered
+    await p.click('#coachTopT'); await p.waitForTimeout(500);
+    const R5 = await box(p, '#coachRow'), S5 = await box(p, '#stage'), chT = await box(p, '#coachChip'), bk = await box(p, '#coachBack'), tr = await box(p, '#coachRow .pb-track');
+    ok(!(await box(p, '#aphdr')) && R5.t <= 1 && R5.h <= 48, `${tag}: thin strip (${Math.round(R5.h)} px)`);
+    ok(bk && tr && chT && chT.t >= R5.t && chT.b <= R5.b + 1 && !(await box(p, '#coachRow .pb-pills')), `${tag}: Back, the track and the chip stay in the strip`);
+    await shot('thin');
     await p.reload(); await p.waitForFunction(() => window.AwsajCoach && window.AwsajCoach.ready); await p.waitForTimeout(1200);
-    ok((await box(p, '#coachTimer')).h <= 50 && (await p.evaluate(() => window.AwsajCoach.plan().find(x => x.name === 'Exit').on)) === false, `${tag}: timer fold and plan remembered`);
-    await p.click('#coachTimer [data-ct=fold]'); await p.click('#coachTimer [data-ct=plan]'); await p.click('#coachPlan [data-cp=reset]'); await p.click('#coachPlan [data-cp=done]');
+    ok(!(await box(p, '#aphdr')) && (await p.evaluate(() => window.AwsajCoach.plan().find(x => x.name === 'Exit').on)) === false, `${tag}: thin top and plan remembered`);
+    await p.click('#coachTopT'); await p.waitForTimeout(500);
+    ok(await box(p, '#aphdr') && (await box(p, '#coachRow')).t >= 60, `${tag}: one tap expands the top`);
+    await p.click('#coachChip'); await p.click('#coachPop [data-ct=plan]'); await p.click('#coachPlan [data-cp=reset]'); await p.click('#coachPlan [data-cp=done]');
     // nothing cut off: the part bar and the toolbar inside the screen
     const pr = await p.evaluate(() => Math.max(...[...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill, #sbar .sb-b')].map(x => x.getBoundingClientRect().right)));
     ok(pr <= vp[0], `${tag}: nothing cut off (${Math.round(pr)})`);

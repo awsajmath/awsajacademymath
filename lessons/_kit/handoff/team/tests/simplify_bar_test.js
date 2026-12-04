@@ -34,7 +34,7 @@ async function lesson(b, slug, layout) {
   ok(geo.sw <= geo.cw, `${tag}: nothing cut off`);
   // A+ top bar: Back, the title and Print only (the rest is in More)
   if (layout === 'aplus') {
-    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(b => b.offsetParent && getComputedStyle(b).display !== 'none').map(b => b.id));
+    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button:not(#coachChip)')].filter(b => b.offsetParent && getComputedStyle(b).display !== 'none').map(b => b.id));
     ok(hdr.join() === 'apBack,apHdrPrint', `${tag}: top bar is Back, title, Print (${hdr})`);
   }
   // Next / Back move (the count changes and comes back)

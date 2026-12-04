@@ -48,7 +48,13 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    defaults per grade: PK4 25 min, K 30, G1-G2 40, G3-G5 45; Defaults; Restart the clock), folds to one line.
    Remembered: plan, folds, toolbar (localStorage awsajPlayer:coach); the clock per lesson for the day. `aplus.js`: HDR/BAR
    became adjustable (`AwsajAplus.frame(hdr, bar)`), nothing else changed there.
-   Test `simplify_coach_test.js` (97 passed). Screenshots `10-coach-<pk4|g3>-<1366|1920>-<open|wider|folded|plan>.png`.
+   Test `simplify_coach_test.js` (125 passed). Screenshots `10-coach-<pk4|g3>-<1366|1920>-<open|wider|folded|plan|thin>.png`.
+   - Update (Tim): the top folds to one thin strip (Back, the part track, the timer chip; one tap expands; remembered).
+   - Update (Tim): the pacing timer is a small chip at the top right, left of Print ("We Do 5:48 / 10" with a thin line,
+     gently green / blue / amber for on time / ahead / behind); a tap opens a popover with the lesson total, the pace,
+     Pause and Plan. It stays in the thin strip. The timer block is gone from the Guide panel.
+   - "I can" now comes from the lesson's objective (studentIntro), not the Title slide: 0 real contradictions left
+     (was 3 slides in pk-compare-mass and 1 in pk-compare-amounts). Report: `ican_check.md`.
 
 ## Left
 2. Guide (item 2) with Tim's supports design C (tools at the top, SAY / ASK / LOOK FOR, No writing access switch,
@@ -57,7 +63,16 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
 ## Tests (step 1)
 See the table at the end (updated after each step).
 
+## Tests that fail on main itself (origin/main, 4 Dec, before any of this branch)
+- `pl1_player_test`: "tool feedback" on pk-1-more, k-count-from-50-to-100, g2-the-3-times-table,
+  g3-understand-improper-fractions, g4-multiples, g5-solve-multi-step-problems (1366 and 1920 each).
+- `aplus_test`: crashes at "features g2-hundreds 1366x768 dark: crashed after back out" and runs past 25 min.
+- `nopencil_test`: board "right zone shows no ✓" on pk-conceptual-subitising-to-10 (youdo-3), pk-make-pairs-odd-and-even
+  (pre-1), pk-my-day-and-night (exit-0) and others (8 on main, 2 on tools-frame).
+- On tools-frame alone (merged here as the brief asks): `aplus_test` 107 fails "tabs and split stay" / "number line as a
+  band" (tools now dock as tabs), `pl1_player_test` stops at the tool header Feedback button (moved into the tool's bar).
+  The coordinator has asked tools-frame to fix these.
+
 ## Questions for Tim
-- Grid slides (warm-up, check, exit boxes): no room for the Say it strip without shrinking the boxes. I recommend no
-  stems there (they stay on Learn, I Do, We Do, You Do).
+- (answered) Grid slides: no stems there (Tim approved).
 - Practice pill: shows "coming" until the Regenerate pilot gives each lesson a Practice deck. OK?

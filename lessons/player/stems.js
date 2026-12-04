@@ -1,6 +1,6 @@
 /* Stems on the slide (Tim, 4 Dec, Simplify item 9; mockup handoff/simplify/09-stems.png).
-   - "I can" under the slide title: the lesson's own "I can" line (the Title slide's .ican), small, the same place and
-     style in every grade.
+   - "I can" under the slide title: the lesson's objective (its studentIntro "In this lesson we will ..."; else the Title
+     slide's "I can"), small, the same place and style in every grade.
    - "Say it" strip at the bottom: the general stem "I know ___ because ___." and this problem's stem from the Guide's
      ELL access box (the quoted frame with a blank, e.g. “The tens digit goes up by ___.”).
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
@@ -29,7 +29,13 @@
   const GEN = 'I know ___ because ___.';
   const GEO = { gap: 8, ican: 46, sayH: 74, sayB: 14 };      // slide px (1600 x 900)
 
+  // the lesson's objective (studentIntro: "In this lesson we will find the heavier one and the lighter one." -> "find the
+  // heavier one and the lighter one"), so it never contradicts a slide (the Title slide's line can name one side only:
+  // "I can find the heavier one." over "Which is lighter?"); else the Title slide's "I can"
   function ican() {
+    const si = String(L.studentIntro || L.student_intro || '').replace(/<[^>]+>/g, '').trim().split(/(?<=[.!?])\s/)[0];
+    const m = si.match(/^\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\W*$/i);
+    if (m) return m[1].trim();
     const t = document.querySelector('#stage section[data-sec="Title"] .ican');
     let s = (t && t.textContent.trim()) || L.ican || L.iCan || '';
     return s.replace(/^\s*I can\s*/i, '').trim();
