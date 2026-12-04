@@ -18,7 +18,7 @@ cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is 
   - cpv-lesson-fixes (rollout of the approved recipe): session_013pHDnMav1wtUnoFcyYNhhK
 - Next wave (after one finishes): assessment-player, weekly-quiz-pilot, papers built in the player (file limit), Regenerate pilot.
   - slide-size-audit (report only, Tim's new "fill the slide" rule): session_013pHDnQAAaM6g7DsJWWxuf7
-- FINAL JOB (Tim, 4 Dec, when everything is finished): save all the new resources and pathways to the school Google Drive "2sk234" in ordered folders (grade, strand/unit, part). The connected Drive did not find "2sk234" on 4 Dec; Tim to say what it is and which account. The Drive connector can upload PDFs one file per call.
+- FINAL JOB (Tim, 4 Dec, when everything is finished): save all the new resources and pathways to the school Google Drive (the Drive connector is signed in as the school account) in **shared drive "Awsaj Elementary Curriclum Hub" > Math Curriculum PK-5 > White Rose Maths Primary** (folder id 1bsCJFujsEghicw7Kk9D8a1KiaVdtqdtv), in a new folder "Awsaj Math PK4-5 Resources", ordered **Pathway > Grade > Unit > Lesson**: 01 Grade level pathway / 00 PK4 ... 06 Grade 5 / NN Unit / NN Lesson (Warm-up, Lesson, Exit ticket, Homework PDFs and keys); 02 Intervention pathway / strand / rung; 03 Assessments; 04 Weekly quizzes; 05 Teacher guides. Shared drive: colleagues with access see it. Upload one file per call (file reference), in batches.
 - Done 4 Dec: site works on GitHub Pages and Cloudflare (publish.py, _config.yml, .assetsignore). Tim to turn on Pages.
 - Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Still open: tool window placement (3 mockups from tools-frame).
 
