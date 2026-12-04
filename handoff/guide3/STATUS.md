@@ -11,6 +11,16 @@ In progress.
 
 ## K
 
+- Lessons done: 119 / 119. Slides written: 2,808.
+- Checker (`--grade k`): 119 lessons, 2808 slides checked: 0 failures.
+- Method: each slide's lines come from that slide's own prompt, answer box and per-problem guide (`window.LESSON.guideSlides`: Introduce, Watch for) in `lessons/<slug>/index.html`, shortened to the K word limits; then every checker failure and every weak line found in review was rewritten by hand. Multi-problem slides list every badge answer from the slide's answers slide. Sign answers name both numbers ("40 < 70"). True/False slides name the speaker ("Is Tiny right?") and, where the claim is wrong, the mistake states the wrong belief ("Thinks 1 less than 6 is 7.").
+- Odd things (lessons not changed; for Tim):
+  - `lessons/index.json` slide counts are out of date for 55 K lessons (e.g. k-1-less says 25; the built page has 30 slides). The lines follow the built page.
+  - Some K slides use names that are not Qatar names (Jack, Max, Ron, Kim, Ben, Kay, Sam, Alex, Tom, Ned, Mo, Jo). The lines use the slide's own names so they match.
+  - Draw, estimate and "show it 2 ways" slides have no single answer; LOOK FOR describes a right drawing (e.g. "Any 3 lines through the middle").
+  - k-1-more-1-less slide 26: the lesson's own Watch for ("Writes 1 less than 10 is 19 or 0") does not match the problem (1 more than 36, 1 less than 41); the guide line uses "Writes 35 or 42: goes the wrong way."
+  - Many Warm-up / Check slides hold 3 or 4 problems; the ASK line asks about one of them (box 1 on the question slide, box 3 or C on the answers slide).
+
 ## G1
 
 - Lessons done: 35 / 128. Slides written: 774.

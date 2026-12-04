@@ -25,5 +25,5 @@
   {"n": 23, "say": "Let's find 1 more than 34.", "ask": "Which digit changed?", "look_for": {"right": "35. The ones digit changed.", "mistake": "Circles tens."}},
   {"n": 24, "say": "Let's find 1 less than 20.", "ask": "What is 1 less than 20?", "look_for": {"right": "1 less than 20 is 19.", "mistake": "Says 29."}},
   {"n": 25, "say": "Let's find Mariam's number.", "ask": "What is Mariam's number?", "look_for": {"right": "30. 3 tens, and 1 more is 31.", "mistake": "Chooses 31 (it has 1 one)."}},
-  {"n": 26, "say": "Let's find 1 more than 36.", "ask": "What goes in the boxes?", "look_for": {"right": "37 · 40", "mistake": "Writes 1 less than 10 is 19 or 0."}}
+  {"n": 26, "say": "Let's find 1 more than 36.", "ask": "What goes in the boxes?", "look_for": {"right": "37 · 40", "mistake": "Writes 35 or 42: goes the wrong way."}}
  ]}
