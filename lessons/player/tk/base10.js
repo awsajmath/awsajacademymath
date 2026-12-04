@@ -160,18 +160,18 @@
 
   /* ---------------- geometry (drawing units) */
   // tight, so the blocks fill the tool (Tim, 4 Dec): GUT (the + / − beside a second row) only with two rows
-  let GUT = 64, DD = 0; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
+  let GUT = 64, DD = 0, RW = 24; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
-    if (k <= 0) { const lines = Math.ceil(n / 5); return [24 + 5 * (36 + DD), 24 + lines * (36 + DD) + Math.floor((lines - 1) / 2) * 12]; }
-    if (k === 1) { const per = Math.min(n, 10); return [24 + per * (34 + DD) + (per > 5 ? 14 : 0), 24 + Math.ceil(n / 10) * (252 + DD) - 12]; }
+    if (k <= 0) { const lines = Math.ceil(n / 5), c = RW + 12; return [24 + 5 * (c + DD), 24 + lines * (c + DD) + Math.floor((lines - 1) / 2) * 12]; }
+    if (k === 1) { const per = Math.min(n, 10); return [24 + per * (RW + 10 + DD) + (per > 5 ? 14 : 0), 24 + Math.ceil(n / 10) * (252 + DD) - 12]; }
     const piles = Math.ceil(n / 10), q = Math.min(n, 10) - 1;
     if (k === 2) return [24 + piles * (240 + q * 14) + (piles - 1) * 20, 24 + 240 + q * 14];
     return [24 + piles * (300 + q * 24) + (piles - 1) * 20, 24 + 300 + q * 8];
   }
   function blockAt(k, i, x, y) {                          // a block's box in its cell
-    if (k <= 0) { const l = Math.floor(i / 5); return [x + 12 + (i % 5) * (36 + DD), y + 12 + l * (36 + DD) + Math.floor(l / 2) * 12, 26 + DD, 26 + DD]; }
-    if (k === 1) { const j = i % 10; return [x + 12 + j * (34 + DD) + (j >= 5 ? 14 : 0), y + 12 + Math.floor(i / 10) * (252 + DD), 24 + DD, 240 + DD]; }
+    if (k <= 0) { const l = Math.floor(i / 5), c = RW + 12; return [x + 12 + (i % 5) * (c + DD), y + 12 + l * (c + DD) + Math.floor(l / 2) * 12, RW + 2 + DD, RW + 2 + DD]; }
+    if (k === 1) { const j = i % 10; return [x + 12 + j * (RW + 10 + DD) + (j >= 5 ? 14 : 0), y + 12 + Math.floor(i / 10) * (252 + DD), RW + DD, 240 + DD]; }
     const p = Math.floor(i / 10), q = i % 10;
     if (k === 2) return [x + 12 + p * (240 + 9 * 14 + 20) + q * 14, y + 12 + q * 14, 240, 240];
     return [x + 12 + p * (300 + 9 * 24 + 20) + q * 24, y + 12 + q * 8, 300, 300];
@@ -181,7 +181,7 @@
      then the cells (or rows) stretch to the room's shape (s._fit.ra, its width / height), the blocks centred in them */
   function geo(s) {
     const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [], bx = {}, F = s._fit || {};
-    GUT = R > 1 ? 64 : 12; DD = F.dd || 0;
+    GUT = R > 1 ? 64 : 12; DD = F.dd || 0; RW = F.rw || 24;
     E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 204 : 120, blockWH(si(s, e), n)[0] + 4, 100); });
     for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
     const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 : 0;
@@ -204,7 +204,9 @@
     const wc = !(s.colm && two(s) && s.op !== 'show') || k({ wc: true }) >= k({ wc: false }) * 0.92;
     // rods and cubes as chunky as the spare width allows (Tim, 4 Dec: upright, wider, fill the space): a 3D depth face
     const k0 = k({ wc }), dd = [14, 10, 6].find(d => k({ wc, dd: d }) >= k0 * 0.97) || 0;
-    set({ wc, dd, ra: rm.w / rm.h });
+    // and the tens rods (and ones) wider, up to 1.75 units, while that does not make the mat smaller (Tim, 4 Dec)
+    const rw = [42, 38, 34, 30, 27].find(w => k({ wc, dd, rw: w }) >= k0 * 0.97) || 24;
+    set({ wc, dd, rw, ra: rm.w / rm.h });
   }
   const cellAt = (s, G, px, py) => {
     if (px < GUT || px > G.matW || py < HEAD - 40 || py > G.matH) return null;
