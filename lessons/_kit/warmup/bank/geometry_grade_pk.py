@@ -1,9 +1,9 @@
 """Geometry bank, Pre-K 4 lessons (warmups-all, phase 2). Contract: bank/__init__.py.
 
-The 35 PK lessons of the bank (WRM Reception shape, space and pattern steps; CCSS K.G readiness). bank/geometry.py
-already makes good PK questions for 19 of them (name 2D shapes, name 3D shapes, the ball on, under or next to the
-table): skill_of and make delegate those to it, and solve sends their items back to it. This module writes the other
-16, from each lesson's own questions (lessons/_kit/defs/pk_*.py):
+The 35 PK lessons of the bank (WRM Reception shape, space and pattern steps; CCSS K.G readiness). The 19 shape and
+position lessons (2D shapes, 3D shapes, position words) are made by geometry_grade_pk_shapes.py: bank/geometry.py
+asked most of them only "Circle the circle" or "Circle the cube", with 3 choices on Support too. This module writes
+the other 16, from each lesson's own questions (lessons/_kit/defs/pk_*.py):
   patterns   what comes next, what goes in the gap, circle the pattern, the pattern with a rule, the part that
              repeats, beads on a necklace (AB in the simple lessons; ABB, AAB and ABC in Core of the later ones);
   maps       what is next to the house, follow the path to its end (or the place it passes first), the model that
@@ -25,6 +25,7 @@ import re
 from .. import items as I
 from . import geometry as base
 from . import geometry_grade_pk_draw as D
+from . import geometry_grade_pk_shapes as SH
 
 SKILLS = {
     'pk_pnext': 'a repeating pattern of shapes: circle what comes next (PK)',
@@ -50,6 +51,8 @@ TITLES = {
     'Represent maps with models': 'pk_mapmodel', 'Explain shape arrangements': 'pk_shapepos',
     'Give instructions to build': 'pk_tower', 'Replicate and build scenes and constructions': 'pk_samescene',
 }
+SKILLS.update(SH.SKILLS)                        # the 19 shape and position lessons
+TITLES.update(SH.TITLES)
 SIMPLE = ('Explore simple patterns', 'Copy and continue simple patterns', 'Create simple patterns')   # AB only
 MIN_H = {'pk_pnext': 16, 'pk_pgap': 16, 'pk_pfind': 30, 'pk_prule': 30, 'pk_punit': 18, 'pk_pbeads': 16,
          'pk_mapnext': 34, 'pk_mappath': 30, 'pk_mapmodel': 26, 'pk_shapepos': 22, 'pk_tower': 30, 'pk_samescene': 22}
@@ -63,6 +66,7 @@ def skill_of(title, grade):
 
 def make(skill, grade, level, rng, title=''):
     if skill in FN: return FN[skill](grade, level, rng, title)
+    if skill in SH.FN: return SH.FN[skill](grade, level, rng, title)
     return base.make(skill, grade, level, rng, title)
 
 
@@ -423,6 +427,7 @@ def _fill(seq, i):
 
 def solve(it):
     sk = it['skill']
+    if sk in SH.FN: return SH.solve(it)
     if sk not in FN: return base.solve(it)
     pic, opts = it.get('picture', ''), it['answer']['options']
     if sk in ('pk_pnext', 'pk_pbeads', 'pk_pgap'):
