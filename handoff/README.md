@@ -14,6 +14,9 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
   4. Then check the tracker Worker is untouched: `npx -y wrangler@4.160.0 deployments list --name awsaj-math-tracker-api` must still show version 60932605.
   5. After each deploy, push the same commit to GitHub `main`, so GitHub always matches the live site.
 
+## Design rules
+**Every page follows `handoff/DESIGN_RULES.md`** (universal design rules and checks, 4 Dec).
+
 ## Rules (from Tim; keep them)
 - Never deploy to `awsaj-math-tracker-api`. That Worker is sign-in, My Teaching and feedback.
 - Only deploy to `awsaj-math`. Never print the Cloudflare token.
