@@ -261,15 +261,13 @@ async function steps(b) {
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
-  const probs = { fractionbar: { k: 'fractionbar', models: [{ den: 2, shaded: 1, name: '1/2' }, { den: 10, shaded: '?', answer: 5 }], align: 'stack', caption: '1/2 = ?/10' },
-    numberline: { k: 'numberline', from: 78, to: 84, jumps: [[78, 80, '+2'], [80, 84, '?']], answer: '+4' }, pvchart: { k: 'pvchart', cols: ['Th', 'H', 'T', 'O'], digits: 6175 },
-    barmodel: { k: 'barmodel', mode: 'partwhole', whole: 72, parts: [35, '?'], unit: 'marbles', answer: 37 }, tenframe: { k: 'tenframe', count: 8, count2: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
-  Object.keys(PROB).forEach(k => { if (!probs[k]) probs[k] = PROB[k]; });
   for (const k of KEYS) for (const z of [0, 2]) {
-    // a slide with a problem (slide 4: Check, three parts), so the slide and the tool show together
-    const { ctx, p } = await open(b, { hash: '#slide=4' }); await tool(p, k);
-    await p.evaluate(async ([k, C, cfg]) => { const c = eval(C)(k); const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
-      window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; c.v.bar.querySelector('[data-t="load"]').click(); }, [k, C, probs[k]]);
+    // a slide with a problem (slide 4: Check A, 6 × 3), problem A picked, so the slide and the tool show together. The tool
+    // loads that problem when the problem fits it (its ★ tools), else it opens empty (coordinator, 4 Dec)
+    const { ctx, p } = await open(b, { hash: '#slide=4' });
+    await p.evaluate(() => { const r = [...document.querySelectorAll('#apCam button')].find(x => x.textContent.trim() === 'A'); if (r) r.click(); }); await p.waitForTimeout(500);
+    await tool(p, k);
+    await p.evaluate(([k, C]) => { const c = eval(C)(k); c._canLoad = null; c.draw(); const l = c.v.bar.querySelector('[data-t="load"]'); if (l && l.getAttribute('aria-disabled') !== 'true') l.click(); }, [k, C]);
     await p.waitForTimeout(2200);       // the "loaded" note has gone
     for (let i = 0; i < z; i++) { await p.evaluate(([k, C]) => { const c = eval(C)(k); c.setZoom(c.z + 0.15); }, [k, C]); await p.waitForTimeout(400); }
     await p.screenshot({ path: path.join(SHOTS, `${k}_${z ? 'aplus' : 'normal'}.png`) });
