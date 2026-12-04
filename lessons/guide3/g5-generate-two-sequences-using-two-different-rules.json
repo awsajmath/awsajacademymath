@@ -1,0 +1,176 @@
+{
+ "slug": "g5-generate-two-sequences-using-two-different-rules",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we make two patterns with two rules and compare them.",
+   "ask": "What are corresponding terms?",
+   "look_for": {
+    "right": "Terms in the same column of both patterns.",
+    "mistake": "Comparing terms from different columns."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2/5 of 35?",
+   "look_for": {
+    "right": "1: 54 · 2: 5,300 · 3: 14 · 4: 7,830",
+    "mistake": "Writing 7, only 1 fifth."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 5,349 to the nearest hundred?",
+   "look_for": {
+    "right": "1: 54 · 2: 5,300 · 3: 14 · 4: 7,830",
+    "mistake": "Writing 5,400."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the rule for 5, 10, 15, 20?",
+   "look_for": {
+    "right": "A: 16 · B: Add 5 · C: 3",
+    "mistake": "Saying times 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What times 4 makes 12?",
+   "look_for": {
+    "right": "A: 16 · B: Add 5 · C: 3",
+    "mistake": "Writing 8."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Use the same rule again and again, then compare the columns.",
+   "ask": "How does Add 2 compare with Add 1?",
+   "look_for": {
+    "right": "Each Add 2 term is 2 times the Add 1 term.",
+    "mistake": "Saying each term is 1 more."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start at 0 and add 3 each time.",
+   "ask": "What are the next terms?",
+   "look_for": {
+    "right": "0, 3, 6, 9, 12",
+    "mistake": "Starting at 3 instead of 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Fill in both patterns from 0.",
+   "ask": "What is the 5th term of Add 6?",
+   "look_for": {
+    "right": "Add 3: 0, 3, 6, 9, 12 · Add 6: 0, 6, 12, 18, 24",
+    "mistake": "Adding 3 in the second row."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Compare terms in the same column.",
+   "ask": "How many times the A term is each B term?",
+   "look_for": {
+    "right": "Each Add 6 term is 2 times the Add 3 term: 3 → 6, 6 → 12.",
+    "mistake": "Saying each B term is 3 more."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Fill in both patterns.",
+   "ask": "How many times the A term is each B term?",
+   "look_for": {
+    "right": "0, 2, 4, 6, 8 · 0, 4, 8, 12, 16 · 2 times",
+    "mistake": "Saying 2 more."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Fill in both patterns.",
+   "ask": "What is 4 × 5?",
+   "look_for": {
+    "right": "0, 1, 2, 3, 4 · 0, 5, 10, 15, 20 · 5 times",
+    "mistake": "Saying 4 more."
+   }
+  },
+  {
+   "n": 12,
+   "say": "This time pattern A is bigger.",
+   "ask": "Is each B term double or half the A term?",
+   "look_for": {
+    "right": "2 times. Each Add 2 term is half the Add 4 term.",
+    "mistake": "Choosing double."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Both start at QR 0.",
+   "ask": "How many times as much does Kim have?",
+   "look_for": {
+    "right": "Sam: QR 0, 2, 4, 6, 8 · Kim: QR 0, 6, 12, 18, 24 · 3 times",
+    "mistake": "Saying Kim has QR 4 more."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What comes after 0, 5, 10?",
+   "look_for": {
+    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: 70, because each B term is 2 times the A term: 2 × 35 = 70.",
+    "mistake": "Starting at 5."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the B term when the A term is 35?",
+   "look_for": {
+    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: 70, because each B term is 2 times the A term: 2 × 35 = 70.",
+    "mistake": "Writing 42 by adding 7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many times the Add 4 term is each Add 8 term?",
+   "look_for": {
+    "right": "1: 0, 4, 8, 12 · 0, 8, 16, 24 · 2: 2 times",
+    "mistake": "Saying 4 more."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Compare terms in the same column.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term.",
+    "mistake": "Agreeing that each B term is 3 more."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each car has 4 wheels.",
+   "ask": "How many wheels do 4 cars have?",
+   "look_for": {
+    "right": "Cars: 0, 1, 2, 3, 4 · Wheels: 0, 4, 8, 12, 16 · 4 times",
+    "mistake": "Writing 8 by adding 4 once."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each B term must be 4 times the A term.",
+   "ask": "What rule gives B?",
+   "look_for": {
+    "right": "Add 8: 0, 8, 16, 24, 32",
+    "mistake": "Writing Add 4."
+   }
+  }
+ ]
+}
