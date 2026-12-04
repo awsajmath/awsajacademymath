@@ -273,7 +273,8 @@ def apply(lid, label, it):
     ans = ' and '.join(right)
     full = ans + ' (' + '; '.join(f'{c} = {v}' for c, v in mistakes.items()) + ')'
     it.update(answer=ans, form_answer=ans, accept=list(right), form_accept=list(right), kind='choice', form_kind='choice',
-              answer_full=full, mistakes=mistakes)
+              answer_full=full, key_answer=ans, mistakes=mistakes)     # the answer box on the key page: the answer only (it
+    # sits in the bottom corner of the card); the key's notes table and items.json give the answer with the mistakes
     if fx.get('multi'): it['multi'] = True
     return it
 

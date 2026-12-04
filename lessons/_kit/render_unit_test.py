@@ -75,8 +75,11 @@ p.chl5 .l5 { display: inline-flex; align-items: center; justify-content: center;
   width: 9mm; height: 9mm; border: 0.5mm solid #1f4e8c; border-radius: 50%; color: #1f4e8c; font: 700 12pt Lexend, sans-serif; }
 p.chl5 .ch { border: 0; margin: 0; padding: 0.3mm 2mm; min-height: 0; min-width: 0; line-height: 1.25; text-align: left;
   font-size: calc(18pt * var(--k)); }
-p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * var(--k)); min-width: 0; padding: 0; margin: 0 4mm; border: 0.6mm solid #1f4e8c;
+p.choices.lets5 { white-space: nowrap; }
+p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * .8 * var(--k)); height: calc(var(--ah) * .8 * var(--k)); min-width: 0; min-height: 0;
+  line-height: calc(var(--ah) * .8 * var(--k) - 1.2mm); padding: 0; margin: 0 2.5mm; border: 0.6mm solid #1f4e8c;
   border-radius: 50%; color: #1f4e8c; font-family: Lexend, sans-serif; font-weight: 700; }
+.knote.kn5 { position: static; align-self: flex-end; flex: none; margin: 0.5mm 0 0.5mm auto; width: max-content; }
 p.chl5 .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 4mm; color: #c62828; }
 p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
@@ -559,13 +562,19 @@ def cell(it, n, idx, key=False):
     elif m:
         c = m.group(1) + tag + c[m.end():]
     if key:
-        ans = RH.stack_fracs(H.escape(it['answer_full'] or it['answer']))
+        ans = RH.stack_fracs(H.escape(it.get('key_answer') or it['answer_full'] or it['answer']))   # key_answer: audit 05 items
         if 'class="cgrid"' in c and 'calcA' in c[:300]:
             c = c.replace('<div class="cgrid"></div>', f'<div class="cgrid"><span class="kcalc">{ans}</span></div>', 1)
+        elif 'class="box dgt"' in str(it.get('work')):
+            pass                                        # the digits print in red in their boxes (KEY_DGT_CSS)
         elif re.search(r'<span class="prompt">.*?</span></div>', c, flags=re.S):
             c = re.sub(r'(<span class="prompt">.*?</span></div>)', lambda m: m.group(1) + f'<div class="knote">Answer: {ans}</div>', c, count=1, flags=re.S)
         elif tag in c:
             c = c.replace(tag, tag + f'<div class="knote">Answer: {ans}</div>', 1)
+        if it.get('key_answer'):     # audit 05 items: the answer under the CCSS tag, in the flow (never over the lettered choices)
+            kn = f'<div class="knote">Answer: {ans}</div>'
+            if kn in c and tag in c: c = c.replace(kn, '', 1).replace(tag, tag + kn, 1)
+            c = c.replace('<div class="knote">', '<div class="knote kn5">', 1)
         if it['kind'] == 'choice':
             right = {x.lower() for x in [it['answer']] + it['accept']}
             c = CF.mark_right(c, lambda x: plain(x).replace(' / ', '/').lower() in right)
