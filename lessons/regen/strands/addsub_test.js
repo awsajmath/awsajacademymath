@@ -28,12 +28,12 @@ module.exports = {
       return { answer: [String(ans)], score: [[3, 5, 10, 20].findIndex((x) => whole <= x), cross ? 1 : 0] };
     },
     addsub_bond(p, H) {
-      const m = /^(\d+|\[\]) \+ (\d+|\[\]) = (\d+)$/.exec(p.frame), w = +m[3], known = m[1] === '[]' ? +m[2] : +m[1];
+      const m = /^([\d,]+|\[\]) \+ ([\d,]+|\[\]) = ([\d,]+)$/.exec(p.frame), w = n(m[3]), known = m[1] === '[]' ? n(m[2]) : n(m[1]);
       const tx = (name) => texts(H.part(p.picture, name))[0];
-      H.ok(tx('whole') === String(w), 'addsub_bond: the whole circle shows the whole');
+      H.ok(tx('whole') === H.fmt(w), 'addsub_bond: the whole circle shows the whole');
       H.ok(tx('part1') === (m[1] === '[]' ? '?' : m[1]) && tx('part2') === (m[2] === '[]' ? '?' : m[2]), 'addsub_bond: the parts match the number sentence');
       const bucket = w <= 5 ? 0 : w <= 9 ? 1 : w === 10 ? 2 : w <= 20 ? 3 : w <= 100 ? 4 : 5;
-      return { answer: [String(w - known)], score: [bucket, w === 100 && known % 10 ? 1 : 0] };
+      return { answer: [H.fmt(w - known)], score: [bucket, w === 100 && known % 10 ? 1 : 0] };
     },
     addsub_numberline(p, H) {
       const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3];
@@ -44,7 +44,7 @@ module.exports = {
       const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#222"/g)].length;
       H.ok(ticks === l1.v - l0.v + 1, 'addsub_numberline: one tick for each number');
       const sx = +/<g data-part="start"><circle cx="([\d.]+)"/.exec(svg)[1];
-      H.ok(Math.abs(val(sx) - a) < 1e-6, 'addsub_numberline: the dot is on the start number');
+      H.ok(Math.abs(val(sx) - a) < 0.02, 'addsub_numberline: the dot is on the start number'); // positions are rounded to 0.01 px
       const hops = [...svg.matchAll(/<g data-part="hop"><path d="M([\d.]+) [\d.]+ Q[\d. ]+ ([\d.]+) [\d.]+"[^>]*\/><polygon points="[\d.,]+ [\d.,]+ ([\d.]+),/g)].map((x) => ({ a: +x[1], b: +x[2], tip: +x[3] }));
       H.ok(hops.length === b, 'addsub_numberline: one hop for each 1');
       const dir = op === '+' ? 1 : -1;

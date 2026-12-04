@@ -24,20 +24,26 @@
     return '<g data-x="1"><line x1="' + (x - d) + '" y1="' + (y - d) + '" x2="' + (x + d) + '" y2="' + (y + d) + '" stroke="' + NAVY + '" stroke-width="4" stroke-linecap="round"/>' +
       '<line x1="' + (x + d) + '" y1="' + (y - d) + '" x2="' + (x - d) + '" y2="' + (y + d) + '" stroke="' + NAVY + '" stroke-width="4" stroke-linecap="round"/></g>';
   }
-  // ten frames side by side; cells = [{c: color, x: crossed}]
-  function frames(cells, s, name) {
+  // ten frames stacked one above the other (a narrow card keeps them big); groups = [{cells: [{c: color, x: crossed}], name}]
+  function frameStack(groups, s) {
     s = s || 44;
-    var nf = Math.max(1, Math.ceil(cells.length / 10)), gap = 22, body = '';
-    for (var f = 0; f < nf; f++) {
-      var x0 = f * (5 * s + gap);
-      for (var i = 0; i < 10; i++) {
-        var cx = x0 + (i % 5) * s, cy = Math.floor(i / 5) * s, c = cells[f * 10 + i];
-        body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
-        if (c) body += counter(cx + s / 2, cy + s / 2, s, c.c) + (c.x ? cross(cx + s / 2, cy + s / 2, s) : '');
+    var gap = 18, body = '', row = 0;
+    groups.forEach(function (g) {
+      var nf = Math.max(1, Math.ceil(g.cells.length / 10));
+      body += '<g data-part="' + g.name + '">';
+      for (var f = 0; f < nf; f++, row++) {
+        var y0 = row * (2 * s + gap);
+        for (var i = 0; i < 10; i++) {
+          var cx = (i % 5) * s, cy = y0 + Math.floor(i / 5) * s, c = g.cells[f * 10 + i];
+          body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
+          if (c) body += counter(cx + s / 2, cy + s / 2, s, c.c) + (c.x ? cross(cx + s / 2, cy + s / 2, s) : '');
+        }
       }
-    }
-    return svgWrap(nf * 5 * s + (nf - 1) * gap + 4, 2 * s + 4, '<g data-part="' + (name || 'frames') + '" transform="translate(2,2)">' + body + '</g>', 'ten frame');
+      body += '</g>';
+    });
+    return svgWrap(5 * s + 4, row * 2 * s + (row - 1) * gap + 4, '<g transform="translate(2,2)">' + body + '</g>', 'ten frame');
   }
+  function frames(cells, s, name) { return frameStack([{ cells: cells, name: name || 'frames' }], s); }
   function circ(cx, cy, r, v, fill, name) {
     var fs = String(v).length <= 3 ? 26 : 21;
     return '<g data-part="' + name + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + fill + '" stroke="#222" stroke-width="2.2"/>' +
@@ -52,37 +58,62 @@
     return svgWrap(W, py + r + 4, body, 'part-whole model');
   }
   // bar model: the whole bar on top, the parts below, sized by value (svg.py bar_model)
+  var BAR_W = 400;
   function barModel(whole, parts, labels, wlabel) {
-    var W = 520, h = 54, x0 = 6, y1 = 6, y2 = y1 + h + 12, u = W / whole, body = '', x = x0;
+    var W = BAR_W, h = 72, x0 = 6, y1 = 6, y2 = y1 + h + 12, u = W / whole, body = '', x = x0; // tall bars and big labels: the card is narrow
     body += '<g data-part="whole"><rect x="' + x0 + '" y="' + y1 + '" width="' + W + '" height="' + h + '" fill="' + WHOLE + '" stroke="#222" stroke-width="2"/>' +
-      '<text x="' + (x0 + W / 2) + '" y="' + (y1 + h / 2 + 9) + '" ' + F + ' font-size="25" font-weight="700" text-anchor="middle"' + (wlabel === '?' ? ' fill="' + NAVY + '"' : '') + '>' + wlabel + '</text></g>';
+      '<text x="' + (x0 + W / 2) + '" y="' + (y1 + h / 2 + 10) + '" ' + F + ' font-size="30" font-weight="700" text-anchor="middle"' + (wlabel === '?' ? ' fill="' + NAVY + '"' : '') + '>' + wlabel + '</text></g>';
     parts.forEach(function (v, i) {
       var w = v * u;
       body += '<g data-part="p' + (i + 1) + '"><rect x="' + x.toFixed(2) + '" y="' + y2 + '" width="' + w.toFixed(2) + '" height="' + h + '" fill="' + PART + '" stroke="#222" stroke-width="2"/>' +
-        '<text x="' + (x + w / 2).toFixed(2) + '" y="' + (y2 + h / 2 + 9) + '" ' + F + ' font-size="25" font-weight="700" text-anchor="middle"' + (labels[i] === '?' ? ' fill="' + NAVY + '"' : '') + '>' + labels[i] + '</text></g>';
+        '<text x="' + (x + w / 2).toFixed(2) + '" y="' + (y2 + h / 2 + 10) + '" ' + F + ' font-size="28" font-weight="700" text-anchor="middle"' + (labels[i] === '?' ? ' fill="' + NAVY + '"' : '') + '>' + labels[i] + '</text></g>';
       x += w;
     });
     return svgWrap(W + 12, y2 + h + 6, body, 'bar model');
   }
-  // number line with one tick per 1, labels every 10, a dot on the start and one hop per 1 (gaps between hops)
+  // number line with one tick per 1, labels on every 5 (longer ticks on the 10s), a dot on the start and one hop per 1
+  // (gaps between hops). The drawing starts at the top of the tallest hop, so no empty band sits above it.
   function jumpLine(lo, hi, start, n, dir) {
-    var fs = fmt(hi).length <= 3 ? 32 : 26, pad = Math.max(26, fmt(hi).length * fs * 0.3 + 4), W = 560, L = pad, R = W - pad, y = 100, u = (R - L) / (hi - lo), body = '';
+    var fs = fmt(hi).length <= 3 ? 32 : 26, pad = Math.max(26, fmt(hi).length * fs * 0.3 + 4), W = 480, L = pad, R = W - pad, u = (R - L) / (hi - lo), body = '';
+    var hopH = Math.min(84, u * 1.7), y = Math.round(hopH + 24);
     var X = function (v) { return +(L + (v - lo) * u).toFixed(2); };
     body += '<line x1="' + (L - 12) + '" y1="' + y + '" x2="' + (R + 12) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
     for (var v = lo; v <= hi; v++) {
-      var big = (v - lo) % 10 === 0;
-      body += '<line x1="' + X(v) + '" y1="' + (y - (big ? 14 : 9)) + '" x2="' + X(v) + '" y2="' + (y + (big ? 14 : 9)) + '" stroke="#222" stroke-width="' + (big ? 3 : 2) + '"/>';
-      if (big) body += '<text x="' + X(v) + '" y="' + (y + 46) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + fmt(v) + '</text>';
+      var big = v % 10 === 0, mid = !big && v % 5 === 0;
+      body += '<line x1="' + X(v) + '" y1="' + (y - (big ? 14 : mid ? 12 : 9)) + '" x2="' + X(v) + '" y2="' + (y + (big ? 14 : mid ? 12 : 9)) + '" stroke="#222" stroke-width="' + (big ? 3 : 2) + '"/>';
+      if (big || mid) body += '<text x="' + X(v) + '" y="' + (y + 46) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + fmt(v) + '</text>';
     }
-    body += '<g data-part="start"><circle cx="' + X(start) + '" cy="' + y + '" r="8" fill="' + NAVY + '"/></g>';
-    var sg = dir === 'right' ? 1 : -1, gap = Math.min(3, u * 0.12);
+    body += '<g data-part="start"><circle cx="' + X(start) + '" cy="' + y + '" r="9" fill="' + NAVY + '"/></g>';
+    var sg = dir === 'right' ? 1 : -1, gap = Math.min(4, u * 0.12);
     for (var i = 0; i < n; i++) {
-      var a = X(start + sg * i) + sg * gap, b = X(start + sg * (i + 1)) - sg * gap, m = (a + b) / 2, top = y - 10 - Math.min(60, u * 2.2);
+      var a = X(start + sg * i) + sg * gap, b = X(start + sg * (i + 1)) - sg * gap, m = (a + b) / 2, top = y - 10 - hopH;
       // the arc ends where the arrowhead's base starts; the tip sits short of the next hop
-      body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 12) + '" fill="none" stroke="#C45500" stroke-width="3"/>' +
-        '<polygon points="' + (b - 5).toFixed(2) + ',' + (y - 14) + ' ' + (b + 5).toFixed(2) + ',' + (y - 14) + ' ' + b.toFixed(2) + ',' + (y - 5) + '" fill="#C45500"/></g>';
+      body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 12) + '" fill="none" stroke="#C45500" stroke-width="3.5"/>' +
+        '<polygon points="' + (b - 6).toFixed(2) + ',' + (y - 15) + ' ' + (b + 6).toFixed(2) + ',' + (y - 15) + ' ' + b.toFixed(2) + ',' + (y - 4) + '" fill="#C45500"/></g>';
     }
-    return svgWrap(W, 156, body, 'number line with hops');
+    return svgWrap(W, y + 58, body, 'number line with hops');
+  }
+  // base-ten blocks (kit colors: flats #8cc63f, rods #f2c300, cubes #d62828) with the flats in a grid
+  // of up to 3 across (2 rows above 3), so 3-digit numbers stay big on a narrow card; rods and cubes in a row under them
+  function blocksGrid(n) {
+    var c = 11, h = Math.floor(n / 100), t = Math.floor(n / 10) % 10, o = n % 10, S = 10 * c, gap = 10, body = '', x = 0, i, j;
+    var cols = h <= 3 ? Math.max(h, 1) : Math.ceil(h / 2), rows = h ? Math.ceil(h / cols) : 0, y0 = rows * (S + gap), W0 = h ? cols * (S + gap) - gap : 0;
+    for (i = 0; i < h; i++) {
+      var fx = (i % cols) * (S + gap), fy = Math.floor(i / cols) * (S + gap);
+      body += '<rect x="' + fx + '" y="' + fy + '" width="' + S + '" height="' + S + '" fill="#8cc63f" stroke="#3d6b12" stroke-width="1.5"/>';
+      for (j = 1; j < 10; j++) body += '<line x1="' + (fx + j * c) + '" y1="' + fy + '" x2="' + (fx + j * c) + '" y2="' + (fy + S) + '" stroke="#5c8f22" stroke-width=".7"/>' +
+        '<line x1="' + fx + '" y1="' + (fy + j * c) + '" x2="' + (fx + S) + '" y2="' + (fy + j * c) + '" stroke="#5c8f22" stroke-width=".7"/>';
+    }
+    for (i = 0; i < t; i++) {
+      body += '<rect x="' + x + '" y="' + y0 + '" width="' + c + '" height="' + S + '" fill="#f2c300" stroke="#9a7a00" stroke-width="1.5"/>';
+      for (j = 1; j < 10; j++) body += '<line x1="' + x + '" y1="' + (y0 + j * c) + '" x2="' + (x + c) + '" y2="' + (y0 + j * c) + '" stroke="#b89200" stroke-width=".7"/>';
+      x += c * 1.6;
+    }
+    if (t) x += 8;
+    for (i = 0; i < o; i++) body += '<rect x="' + (x + (i % 5) * (c + 3)) + '" y="' + (y0 + S - c - Math.floor(i / 5) * (c + 3)) + '" width="' + c + '" height="' + c + '" fill="#d62828" stroke="#7a1010" stroke-width="1.5"/>';
+    if (o) x += Math.min(o, 5) * (c + 3);
+    var low = t || o; // rods and cubes sit in a row under the flats
+    return svgWrap(Math.max(x, W0, c) + 2, (low ? y0 + S : y0 - gap) + 2, '<g transform="translate(1,1)">' + body + '</g>', 'base ten blocks');
   }
   // column method: place value headers, the two numbers, a line, an empty answer row
   function columns(a, b, op) {
@@ -193,8 +224,8 @@
     },
     build: function (v, P) {
       var b = v.w - v.a, r = mulberry(v.ctx || 1);
-      var frame = v.miss ? v.a + ' + [] = ' + v.w : '[] + ' + v.a + ' = ' + v.w;
-      var pic = v.miss ? partWhole(v.w, v.a, '?') : partWhole(v.w, '?', v.a);
+      var frame = v.miss ? fmt(v.a) + ' + [] = ' + fmt(v.w) : '[] + ' + fmt(v.a) + ' = ' + fmt(v.w);
+      var pic = v.miss ? partWhole(fmt(v.w), fmt(v.a), '?') : partWhole(fmt(v.w), '?', fmt(v.a));
       var steps = [
         { text: 'Find the whole and the part we know.', change: 'whole ' + v.w + ', part ' + v.a, say: 'The whole is ' + v.w + '. One part is ' + v.a + '.' },
         { text: 'Count on from the part to the whole.', change: v.a + ' to ' + v.w, say: v.w === 1000 ? 'Count on in hundreds, then in tens.' : v.w === 100 ? 'Count on in tens, then in ones.' : 'Count on from ' + v.a + ' to ' + v.w + '.' },
@@ -236,8 +267,10 @@
       throw new Error('addsub_numberline');
     },
     build: function (v, P) {
-      var ans = calc(v.a, v.op, v.b), add = v.op === '+', m = Math.min(v.a, ans), lo = m <= 10 && Math.max(v.a, ans) <= 20 ? 0 : Math.floor(m / 10) * 10, hi = lo + (Math.max(v.a, ans) <= 10 && lo === 0 ? 10 : 20);
-      if (Math.max(v.a, ans) > hi) { lo = Math.floor(m / 10) * 10; hi = lo + 20; }
+      // the shortest line (10, 15 or 20 long, from a 5) that holds the start and the landing: bigger hops
+      var ans = calc(v.a, v.op, v.b), add = v.op === '+', m = Math.min(v.a, ans), M = Math.max(v.a, ans), lo = Math.floor(m / 5) * 5, hi = lo + 10;
+      while (hi < M) hi += 5;
+      if (M <= 10) { lo = 0; hi = 10; } // within 10: the 0 to 10 line of the lessons
       var r = mulberry(v.ctx || 1), steps = [
         { text: 'Find ' + fmt(v.a) + ' on the number line.', change: 'start at ' + fmt(v.a), say: 'Put your finger on ' + fmt(v.a) + '.' },
         { text: (add ? 'Hop forward ' : 'Hop back ') + v.b + ' times.', change: v.b + ' hops ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one hop for each.' }];
@@ -281,6 +314,7 @@
     build: function (v, P) {
       var u = P.unit || 1, k = Math.round(Math.log10(u)), ans = calc(v.a, v.op, v.b), d = K.digitAt(v.a, k), m = v.b / u, add = v.op === '+';
       var cr = add ? d + m >= 10 : d < m, pl = K.PLACE[k];
+      var wrong = calc(v.a, v.op, v.b / (u === 1 ? 1 : 10) * (u === 1 ? 10 : 1)); // the wrong place changed
       var steps = [{ text: 'Look at the ' + pl + ' digit.', change: pl + ': ' + d, say: 'We ' + (add ? 'add ' : 'take away ') + m + ' ' + K.unitWord(k, m) + '. Look at the ' + pl + '.' }];
       if (!cr) steps.push({ text: (add ? 'Add ' : 'Take away ') + m + ' ' + K.unitWord(k, m) + '.', change: d + ' ' + sym(v.op) + ' ' + m + ' = ' + calc(d, v.op, m) + ' ' + pl, say: 'Only the ' + pl + ' digit changes.' });
       else if (add) {
@@ -293,9 +327,9 @@
       steps.push({ text: 'Write the new number.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + ' = ' + fmt(ans), say: fmt(v.a) + ' ' + (add ? 'plus ' : 'minus ') + fmt(v.b) + ' is ' + fmt(ans) + '.' });
       return {
         prompt: 'Find ' + fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + '.', frame: fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + ' = []',
-        story: P.story ? K.storyName(mulberry(v.a * 7 + v.b)) + ' makes ' + fmt(v.a) + ' with blocks.' : '',
-        picture: v.pic ? K.blocks(v.a) : '', ans: [fmt(ans)], steps: steps,
-        mistake: fmt(calc(v.a, v.op, v.b / (u === 1 ? 1 : 10) * (u === 1 ? 10 : 1))) + ' = ' + (u === 1 ? 'changed the tens, not the ones.' : 'changed the wrong place.'),
+        story: P.story && v.pic ? K.storyName(mulberry(v.a * 7 + v.b)) + ' makes ' + fmt(v.a) + ' with blocks.' : '',
+        picture: v.pic ? blocksGrid(v.a) : '', ans: [fmt(ans)], steps: steps,
+        mistake: wrong >= 0 ? fmt(wrong) + ' = ' + (u === 1 ? 'changed the tens, not the ones.' : 'changed the wrong place.') : fmt(calc(v.a, add ? '−' : '+', v.b)) + ' = ' + (add ? 'subtracted instead of adding.' : 'added instead of subtracting.'),
         meta: { a: v.a, b: v.b, op: v.op, cross: cr, pic: !!v.pic, max: Math.max(v.a, ans) }
       };
     },
@@ -356,7 +390,9 @@
         prompt: 'Work out ' + fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + '.',
         story: story(r, P, ['{name} uses the column method.', '{name} works it out in columns at school in Doha.']),
         picture: columns(v.a, v.b, v.op), ans: [fmt(ans)], steps: steps,
-        mistake: fmt(noExchange(v.a, v.b, v.op)) + (add ? ' = an exchange was not carried.' : ' = took the smaller digit from the greater.'),
+        // with no exchange the no-exchange slip gives the right answer, so the mistake is the wrong operation
+        mistake: e ? fmt(noExchange(v.a, v.b, v.op)) + (add ? ' = an exchange was not carried.' : ' = took the smaller digit from the greater.')
+          : fmt(add ? Math.abs(v.a - v.b) : v.a + v.b) + (add ? ' = subtracted instead of adding.' : ' = added instead of subtracting.'),
         meta: { a: v.a, b: v.b, op: v.op, ex: e, max: Math.max(v.a, ans) }
       };
     },
@@ -383,6 +419,7 @@
         var b = w - a;
         if (a === b || b <= 0) continue;
         if (Math.min(a, b) / w < 0.12) continue; // each bar part wide enough for its label
+        if (Math.min(a, b) / w * BAR_W < fmt(Math.min(a, b)).length * 28 * 0.56 + 12) continue; // the label fits inside its part
         return { w: w, a: a, form: ri(r, 0, 3) };
       }
       throw new Error('addsub_missing');
@@ -457,10 +494,13 @@
         { text: 'Work out the left side.', change: side(v.L) + ' = ' + fmt(lv), say: side(v.L) + ' is ' + fmt(lv) + '.' },
         { text: 'Work out the right side.', change: side(v.R) + ' = ' + fmt(rv), say: side(v.R) + ' is ' + fmt(rv) + '.' },
         { text: 'Compare and write the sign.', change: fmt(lv) + ' ' + s + ' ' + fmt(rv), say: fmt(lv) + (s === '>' ? ' is greater than ' : s === '<' ? ' is less than ' : ' is equal to ') + fmt(rv) + '.' }];
+      // comparing only the first numbers is a mistake only when it gives the wrong sign
+      var f1 = v.L[0] > v.R[0] ? '>' : v.L[0] < v.R[0] ? '<' : '=';
+      var mistake = f1 !== s ? f1 + ' = compared only the first numbers.' : (s === '>' ? '<' : '>') + ' = turned the sign the wrong way.';
       return {
         prompt: 'Write <, > or =.', frame: side(v.L) + ' [] ' + side(v.R),
         picture: v.pic ? twoTrains(v.L, v.R) : '', ans: [s], steps: steps,
-        mistake: (s === '>' ? '<' : '>') + ' = compared only the first numbers.', meta: { lv: lv, rv: rv, max: Math.max(lv, rv, v.L[0], v.R[0]), pic: !!v.pic }
+        mistake: mistake, meta: { lv: lv, rv: rv, max: Math.max(lv, rv, v.L[0], v.R[0]), pic: !!v.pic }
       };
     },
     demo: [
@@ -529,7 +569,7 @@
     build: function (v, P) {
       var d = 2 * v.n, cells1 = [], cells2 = [];
       for (var i = 0; i < v.n; i++) { cells1.push({ c: RED }); cells2.push({ c: YEL }); }
-      var pic = v.pic ? K.sideBySide(frames(cells1, 40, 'left'), frames(cells2, 40, 'right')) : '';
+      var pic = v.pic ? frameStack([{ cells: cells1, name: 'left' }, { cells: cells2, name: 'right' }], 44) : '';
       var steps = v.n > 10 ? [
         { text: 'Double the tens.', change: Math.floor(v.n / 10) * 10 + ' + ' + Math.floor(v.n / 10) * 10 + ' = ' + Math.floor(v.n / 10) * 20, say: 'Double the tens first.' },
         { text: 'Double the ones.', change: v.n % 10 + ' + ' + v.n % 10 + ' = ' + (v.n % 10) * 2, say: 'Then double the ones.' },
@@ -540,7 +580,7 @@
       return {
         prompt: 'Find the double.', frame: v.n + ' + ' + v.n + ' = []', picture: pic, ans: [String(d)], steps: steps,
         story: P.story ? K.storyName(mulberry(v.n * 31 + 7)) + ' makes a double.' : '',
-        mistake: (v.n + 1) + ' = said the next number, not the double.', meta: { n: v.n, max: d, pic: !!v.pic }
+        mistake: v.n === 1 ? '1 = counted only one group.' : (v.n + 1) + ' = said the next number, not the double.', meta: { n: v.n, max: d, pic: !!v.pic }
       };
     },
     demo: [
