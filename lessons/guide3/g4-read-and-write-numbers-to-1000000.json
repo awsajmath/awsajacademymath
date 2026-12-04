@@ -1,0 +1,212 @@
+{
+ "slug": "g4-read-and-write-numbers-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write numbers to 1,000,000 in 3 forms.",
+   "ask": "How does the comma help us read a big number?",
+   "look_for": {
+    "right": "I read the part before the comma and say thousand.",
+    "mistake": "Reads the digits one by one with no place words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 × 8?",
+   "look_for": {
+    "right": "1: 72 · 2: 13 · 3: 100 · 4: 4/4",
+    "mistake": "Writes 64 or 81 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 9 × 8?",
+   "look_for": {
+    "right": "1: 72 · 2: 13 · 3: 100 · 4: 4/4",
+    "mistake": "Writes 64 or 81 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 2 in 214,254?",
+   "look_for": {
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
+    "mistake": "Writes 2 in box B: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 2 in 214,254?",
+   "look_for": {
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
+    "mistake": "Writes 2 in box B: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we read 481,384?",
+   "look_for": {
+    "right": "Four hundred eighty-one thousand, three hundred eighty-four.",
+    "mistake": "Reads past the comma without saying thousand."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read the part before the comma, then say thousand.",
+   "ask": "How do we write 481,384 in words?",
+   "look_for": {
+    "right": "four hundred eighty-one thousand, three hundred eighty-four",
+    "mistake": "Leaves out thousand after the first part."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The 5 is in the hundred thousands, and 0 holds the ten thousands.",
+   "ask": "What is 506,101 in words, and what is missing?",
+   "look_for": {
+    "right": "five hundred six thousand, one hundred one; 6,000",
+    "mistake": "Says fifty-six thousand: misses the 0."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Read 352, say thousand, then read 619.",
+   "ask": "How do we write 352,619 in words?",
+   "look_for": {
+    "right": "three hundred fifty-two thousand, six hundred nineteen",
+    "mistake": "Writes six hundred ninety: mixes up nineteen and ninety."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Write the value of each digit, not the digit.",
+   "ask": "What is 134,923 in expanded form?",
+   "look_for": {
+    "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
+    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: uses digits, not values."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each part fills one place.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "82,163",
+    "mistake": "Writes 80,2000163: writes all the zeros."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Seventeen is 1 ten and 7 ones.",
+   "ask": "What is seventeen thousand in standard form?",
+   "look_for": {
+    "right": "17,000",
+    "mistake": "Writes 70,000: mixes up seventeen and seventy."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Write the thousands part, then the rest.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "317,413",
+    "mistake": "Writes 370,430: hears teen as ty."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How do we write 426,281 in words?",
+   "look_for": {
+    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: two hundred nineteen thousand, five hundred sixty-three",
+    "mistake": "Leaves out the word thousand."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How do we write 426,281 in words?",
+   "look_for": {
+    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: two hundred nineteen thousand, five hundred sixty-three",
+    "mistake": "Leaves out the word thousand."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 207,045 in expanded form?",
+   "look_for": {
+    "right": "1: 200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five · 2: 306,015",
+    "mistake": "Says twenty-seven thousand: misses the 0."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Put one digit in each place.",
+   "ask": "What is the number in standard form?",
+   "look_for": {
+    "right": "253,471",
+    "mistake": "Writes a long string of zeros."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write the value of each digit.",
+   "ask": "What is 362,519 in expanded form?",
+   "look_for": {
+    "right": "300,000 + 60,000 + 2,000 + 500 + 10 + 9",
+    "mistake": "Writes 3 + 6 + 2 + 5 + 1 + 9: uses digits."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Eleven is in the ones part, after the comma.",
+   "ask": "Which number is seven hundred thousand, eleven?",
+   "look_for": {
+    "right": "b) 700,011",
+    "mistake": "Circles a) 711,000: puts eleven in the thousands."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check the value of each digit in each card.",
+   "ask": "Which cards show 45,060?",
+   "look_for": {
+    "right": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+    "mistake": "Circles 4,000 + 500 + 60: the values are too small."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The 0 holds the ten thousands place.",
+   "ask": "How do we write 608,030 in words?",
+   "look_for": {
+    "right": "six hundred eight thousand, thirty",
+    "mistake": "Writes sixty-eight thousand: skips the 0."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Put each part in its own place.",
+   "ask": "Is it True or False?",
+   "look_for": {
+    "right": "False. 904,006",
+    "mistake": "Circles True: puts the 6 in the hundreds."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The comma splits the thousands from the ones.",
+   "ask": "How does the comma help you read 213,640?",
+   "look_for": {
+    "right": "213: I say two hundred thirteen thousand, then six hundred forty.",
+    "mistake": "Reads two one three six four zero."
+   }
+  }
+ ]
+}

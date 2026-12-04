@@ -1,0 +1,167 @@
+{
+ "slug": "g5-draw-pie-charts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we draw pie charts.",
+   "ask": "How many degrees are in the whole pie chart?",
+   "look_for": {
+    "right": "360°",
+    "mistake": "Saying 100, like a percent."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 9 × 40?",
+   "look_for": {
+    "right": "1: 360 · 2: 45 · 3: 10 · 4: 7",
+    "mistake": "Writing 36 or 3,600."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the mean of 4, 6 and 11?",
+   "look_for": {
+    "right": "1: 360 · 2: 45 · 3: 10 · 4: 7",
+    "mistake": "Adding and not dividing: 21."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 360 ÷ 36?",
+   "look_for": {
+    "right": "5: 360 · 6: 10 · 7: 1/4",
+    "mistake": "Writes 100 for B: thinks 36 × 100 is 360, not 3,600."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 5 out of 20 as a fraction?",
+   "look_for": {
+    "right": "5: 360 · 6: 10 · 7: 1/4",
+    "mistake": "Writes 5/15 for C: puts the part over the rest, not over the whole 20."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find 360 ÷ the total to get the degrees for 1, then multiply.",
+   "ask": "What is each child worth if 36 children chose?",
+   "look_for": {
+    "right": "10°, because 360 ÷ 36 = 10.",
+    "mistake": "Giving each child 1°."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each child is 10°.",
+   "ask": "How many degrees is banana?",
+   "look_for": {
+    "right": "10° for 1 child. banana 50°, grapes 30°, orange 180°.",
+    "mistake": "Writing 5° for 5 children."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Put the protractor center on the middle and line up 0.",
+   "ask": "Which sector is half the circle?",
+   "look_for": {
+    "right": "The pie chart in the Learn box.",
+    "mistake": "Reading the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the 8 parts of the circle.",
+   "ask": "How many degrees is 1/8?",
+   "look_for": {
+    "right": "running 180° (20 children), swimming 45° (5), cycling 90° (10), rowing 45° (5)",
+    "mistake": "Saying 1/8 is 8°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each child is 360 ÷ 30 = 12°.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 360 ÷ 30 = 12°. 17 × 12° = 204°.",
+    "mistake": "Agreeing with 170° by using 10° for each child."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What fraction is 10 out of 40?",
+   "look_for": {
+    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: swimming 90°, running 80°, basketball 70° · 3: 360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.",
+    "mistake": "Writes 10/30 for 1: puts 10 over the other children, not the total 40."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many people chose fish?",
+   "look_for": {
+    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: swimming 90°, running 80°, basketball 70° · 3: 360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.",
+    "mistake": "Writing 96 people."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 360 ÷ 24?",
+   "look_for": {
+    "right": "15°. red 120°, blue 150°, green 90°.",
+    "mistake": "Writing 10° for each child."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Say each fact together.",
+   "ask": "How many degrees is a quarter of a pie chart?",
+   "look_for": {
+    "right": "360; 180; 90",
+    "mistake": "Says 25° for a quarter: thinks a full turn is 100°, not 360°."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Count the parts for each fraction.",
+   "ask": "How many eighths is 1/4?",
+   "look_for": {
+    "right": "apple 2 parts, banana 1 part, orange 3 parts, pear 2 parts",
+    "mistake": "Coloring 1 part for 1/4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Each person is 6°.",
+   "ask": "What is the fish angle?",
+   "look_for": {
+    "right": "c) 90° (360 ÷ 60 = 6°, 15 × 6 = 90°)",
+    "mistake": "Circles a) 15°: uses the number of people as the angle."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The angles must add to 360°.",
+   "ask": "Do 120 + 90 + 80 + 70 make 360?",
+   "look_for": {
+    "right": "4 sectors: 120°, 90°, 80°, 70° (they add to 360°).",
+    "mistake": "Drawing each angle from the same starting line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add Omar's angles.",
+   "ask": "What do they add to?",
+   "look_for": {
+    "right": "350°. The angles must add to 360°.",
+    "mistake": "Thinking 350° is close enough."
+   }
+  }
+ ]
+}

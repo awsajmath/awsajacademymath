@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-composition-of-6-7-and-8",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-composition-of-6-7-and-8/warmup-core.json",
+    "support": "lessons/papers/pk-composition-of-6-7-and-8/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-composition-of-6-7-and-8/homework-core.json",
+    "support": "lessons/papers/pk-composition-of-6-7-and-8/homework-support.json"
+   }
+  }
+ ]
+}

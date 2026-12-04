@@ -1,0 +1,176 @@
+{
+ "slug": "g5-volume-of-a-cuboid",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the volume of a cuboid: length × width × height.",
+   "ask": "What does length × width tell us?",
+   "look_for": {
+    "right": "The cubes in 1 layer.",
+    "mistake": "Adds the 3 lengths instead of multiplying."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3.25 − 1.1?",
+   "look_for": {
+    "right": "1: 48 · 2: 3,500 · 3: 3 · 4: 2.15",
+    "mistake": "Writing 3.24 for box 4: lines up the digits on the right."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,462 to the nearest 100?",
+   "look_for": {
+    "right": "1: 48 · 2: 3,500 · 3: 3 · 4: 2.15",
+    "mistake": "Writing 3,400 for box 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4 × 5 × 3?",
+   "look_for": {
+    "right": "5: 12 cm³ · 6: 24 cm² · 7: 60",
+    "mistake": "Writing 12 for problem 7: adds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the area of a 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "5: 12 cm³ · 6: 24 cm² · 7: 60",
+    "mistake": "Writing 20 cm² for problem 6: finds the perimeter."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Volume = length × width × height.",
+   "ask": "What is 4 × 2 × 3?",
+   "look_for": {
+    "right": "24 cm³",
+    "mistake": "Writing 9: adds 4 + 2 + 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "One layer is length × width.",
+   "ask": "How many cubes are in 1 layer?",
+   "look_for": {
+    "right": "4 × 3 × 2 = 24 cm³ (1 layer is 12, 2 layers)",
+    "mistake": "Writing 12: counts 1 layer only."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply the 3 lengths.",
+   "ask": "What is 6 × 4 × 8?",
+   "look_for": {
+    "right": "6 × 4 × 8 = 192 cm³",
+    "mistake": "Writing 18 cm³: adds."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 1 layer, then the number of layers.",
+   "ask": "What times 15 makes 60?",
+   "look_for": {
+    "right": "1 layer: 5 × 3 = 15. 15 × 4 = 60, so the height is 4 m.",
+    "mistake": "Writing 45: takes 15 from 60."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply the 3 lengths with me.",
+   "ask": "What is 5 × 3 × 4?",
+   "look_for": {
+    "right": "5 × 3 × 4 = 60 cm³",
+    "mistake": "Writing 12 cm³: adds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Tiny adds instead of multiplying.",
+   "ask": "What is 10 × 2 × 3?",
+   "look_for": {
+    "right": "No. Volume is cubes: multiply. 10 × 2 × 3 = 60 cm³.",
+    "mistake": "Saying Yes: 15 cm³."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply each one and look for 24.",
+   "ask": "What is 3 × 3 × 3?",
+   "look_for": {
+    "right": "2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1 (3 × 3 × 3 = 27)",
+    "mistake": "Circling 3 × 3 × 3: thinks it is 24."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 3 × 2 × 5?",
+   "look_for": {
+    "right": "1: 3 × 2 × 5 = 30 cm³ · 2: 10 × 4 × 2 = 80 cm³ · 3: 7 × 5 × 3 = 105 m³ · 4: True. False (multiply). True (5 × 5 × 5 = 125).",
+    "mistake": "Writing 15 m³ for 3: adds."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 5 × 5 × 5?",
+   "look_for": {
+    "right": "1: 3 × 2 × 5 = 30 cm³ · 2: 10 × 4 × 2 = 80 cm³ · 3: 7 × 5 × 3 = 105 m³ · 4: True. False (multiply). True (5 × 5 × 5 = 125).",
+    "mistake": "Saying False for 125 m³: does 5 × 3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 9 × 8 × 7?",
+   "look_for": {
+    "right": "1: 5 × 4 × 6 = 120 cm³ · 2: 9 × 8 × 7 = 504 m³",
+    "mistake": "Writing 24 m³ for 2: adds."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Multiply the 3 lengths.",
+   "ask": "What is 6 × 5 × 2?",
+   "look_for": {
+    "right": "6 × 5 × 2 = 60 cm³",
+    "mistake": "Writing 13 cm³: adds."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find 3 numbers that multiply to 48.",
+   "ask": "What is 6 × 4 × 2?",
+   "look_for": {
+    "right": "Any 3 numbers that multiply to 48, e.g. 6 × 4 × 2 or 8 × 3 × 2.",
+    "mistake": "Writing 16 × 16 × 16: adds to 48."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find 1 layer first.",
+   "ask": "What times 18 makes 72?",
+   "look_for": {
+    "right": "6 × 3 = 18. 18 × 4 = 72, so the height is 4 cm.",
+    "mistake": "Writing 63: takes 6 and 3 from 72."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The water is only 4 cm deep.",
+   "ask": "What is 10 × 6 × 4?",
+   "look_for": {
+    "right": "The water is 10 by 6 by 4: 10 × 6 = 60. 60 × 4 = 240 cm³.",
+    "mistake": "Writing 300 cm³: uses the tank height 5 cm."
+   }
+  }
+ ]
+}

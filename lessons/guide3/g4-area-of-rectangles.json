@@ -1,0 +1,203 @@
+{
+ "slug": "g4-area-of-rectangles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the area of a rectangle: length × width.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the area of a rectangle: length × width.",
+    "mistake": "Adds the length and width: says 4 cm by 3 cm is 7 square cm."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is a 95° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: obtuse · 3: 7 · 4: 144",
+    "mistake": "Says acute: does not see that 95° is more than 90°."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is a 95° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: obtuse · 3: 7 · 4: 144",
+    "mistake": "Says acute: does not see that 95° is more than 90°."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 3 rows of 5 is ___?",
+   "look_for": {
+    "right": "5: 8 · 6: 24 · 7: 15",
+    "mistake": "Writes 8: adds 3 + 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 3 rows of 5 is ___?",
+   "look_for": {
+    "right": "5: 8 · 6: 24 · 7: 15",
+    "mistake": "Writes 8: adds 3 + 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find the area of a rectangle?",
+   "look_for": {
+    "right": "Area = length × width.",
+    "mistake": "Adds the length and the width."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the squares in 1 row, then count the rows.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "3 rows of 6. 3 × 6 = 18. 18 square cm.",
+    "mistake": "Counts only the squares around the edge."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply the length by the width.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "6 × 4 = 24. 24 square cm.",
+    "mistake": "Writes 10: adds 6 + 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply the length by the width, and the unit is square mm.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "12 × 4 = 48. 48 square mm.",
+    "mistake": "Writes 16: adds 12 + 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the rows and the squares in each row.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "2 × 7 = 14. 14 square cm.",
+    "mistake": "Writes 9: adds 2 + 7."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Multiply the length by the width.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "8 × 5 = 40. 40 square cm.",
+    "mistake": "Writes 13: adds 8 + 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Area is the space inside, and perimeter is the length around.",
+   "ask": "What are the area and the perimeter?",
+   "look_for": {
+    "right": "Area: 9 × 3 = 27 square cm. Perimeter: 9 + 3 + 9 + 3 = 24 cm.",
+    "mistake": "Swaps them: writes 24 square cm for the area."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Area is length times width, not length plus width.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Tiny added. 4 × 3 = 12 square cm.",
+    "mistake": "Agrees with Tiny: adds 4 + 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 3 × 4 = 12. 12 square cm. · 2: 9 × 4 = 36. 36 square m. · 3: A: 6 × 6 = 36 square cm. B: 9 × ___ = 36, so the width is 4 cm.",
+    "mistake": "Adds the length and the width instead of multiplying."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3 × 4 = 12. 12 square cm. · 2: 9 × 4 = 36. 36 square m. · 3: A: 6 × 6 = 36 square cm. B: 9 × ___ = 36, so the width is 4 cm.",
+    "mistake": "Adds the length and the width instead of multiplying."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the area of a 10 m by 3 m garden?",
+   "look_for": {
+    "right": "1: 7 × 6 = 42. 42 square cm. · 2: 10 × 3 = 30. 30 square m.",
+    "mistake": "Writes 26 square m: finds the perimeter."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Area is length times width, not length plus width.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Tiny added. 4 × 3 = 12 square cm.",
+    "mistake": "Agrees with Tiny: adds 4 + 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply the length by the width and write square cm.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "5 × 2 = 10. 10 square cm.",
+    "mistake": "Writes 7: adds 5 + 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Multiply the rows by the squares in each row.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "3 × 6 = 18. 18 squares.",
+    "mistake": "Writes 9: adds 3 + 6."
+   }
+  },
+  {
+   "n": 20,
+   "say": "For area we multiply, and for perimeter we add all 4 sides.",
+   "ask": "What are the area and the perimeter?",
+   "look_for": {
+    "right": "Area: 7 × 5 = 35 square cm. Perimeter: 7 + 5 + 7 + 5 = 24 cm.",
+    "mistake": "Swaps the area and the perimeter."
+   }
+  },
+  {
+   "n": 21,
+   "say": "There can be more than 1 answer.",
+   "ask": "Which rectangles have an area of 24 square cm?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circles only a), or circles c) 5 cm by 5 cm."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Sketch the rug first, then multiply.",
+   "ask": "What is the area of the rug?",
+   "look_for": {
+    "right": "9 × 8 = 72 square feet",
+    "mistake": "Writes 34: finds the perimeter."
+   }
+  }
+ ]
+}

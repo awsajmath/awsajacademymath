@@ -1,0 +1,149 @@
+{
+ "slug": "g5-compare-and-order-denominator",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare fractions by making the denominators the same.",
+   "ask": "How do we compare 2/3 and 3/4?",
+   "look_for": {
+    "right": "Change both to twelfths: 8/12 < 9/12, so 2/3 < 3/4.",
+    "mistake": "Comparing only the numerators: 2 < 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is (12 − 4) × 3?",
+   "look_for": {
+    "right": "1: 84 · 2: 24 · 3: (5, 1) · 4: 4.7",
+    "mistake": "Doing 4 × 3 first: 0."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What are the coordinates of point B?",
+   "look_for": {
+    "right": "1: 84 · 2: 24 · 3: (5, 1) · 4: 4.7",
+    "mistake": "Writing (1, 5)."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/5 in twentieths?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
+    "mistake": "Writes 2/20 for A: changes the denominator but not the numerator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is greater, 3/8 or 5/8?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
+    "mistake": "Thinking 3/8 is greater."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make the denominators the same, then compare the numerators.",
+   "ask": "What is 2/3 in twelfths?",
+   "look_for": {
+    "right": "8/12",
+    "mistake": "Writes 2/12: changes the denominator but not the numerator."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Change 2/3 into eighteenths.",
+   "ask": "Which is greater, 12/18 or 11/18?",
+   "look_for": {
+    "right": "2/3 = 12/18 , so 2/3 > 11/18",
+    "mistake": "Saying 11/18 is greater because 11 > 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Change both into twelfths.",
+   "ask": "Which is greater, 8/12 or 9/12?",
+   "look_for": {
+    "right": "8/12 < 9/12 , so 2/3 < 3/4",
+    "mistake": "Saying 2/3 > 3/4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change 1/2 and 3/4 into eighths.",
+   "ask": "What is the order?",
+   "look_for": {
+    "right": "4/8 , 3/8 , 6/8 : 3/8 , 1/2 , 3/4",
+    "mistake": "Ordering by numerators: 1/2, 3/8, 3/4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change 3/5 into tenths.",
+   "ask": "Is 6/10 less than 7/10?",
+   "look_for": {
+    "right": "6/10 < 7/10 , so 3/5 < 7/10",
+    "mistake": "Writing > because 5 < 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change 5/6 into twelfths.",
+   "ask": "Which is greater, 10/12 or 7/12?",
+   "look_for": {
+    "right": "10/12 > 7/12 , so 5/6 > 7/12",
+    "mistake": "Writing < because 7 > 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change both into fifteenths.",
+   "ask": "Which is greater, 10/15 or 12/15?",
+   "look_for": {
+    "right": "10/15 < 12/15 , so 2/3 < 4/5",
+    "mistake": "Writing > by comparing denominators."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Tiny compared only the numerators.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 2/3 = 8/12 and 7/12 < 8/12 .",
+    "mistake": "Agreeing because 7 > 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/2 in eighths?",
+   "look_for": {
+    "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12 , so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
+    "mistake": "Comparing numerators only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Who eats more cake, Amir or Rosie?",
+   "look_for": {
+    "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12 , so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
+    "mistake": "Choosing Rosie by comparing numerators."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which is greater, 9/15 or 10/15?",
+   "look_for": {
+    "right": "1: 9/15 < 10/15 , so 3/5 < 2/3 · 2: True (for example 3/5 > 2/5 )",
+    "mistake": "Writing 3/5 > 2/3 because 3 > 2."
+   }
+  }
+ ]
+}

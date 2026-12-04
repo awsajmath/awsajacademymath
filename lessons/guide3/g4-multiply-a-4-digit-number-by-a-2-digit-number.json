@@ -1,0 +1,167 @@
+{
+ "slug": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to multiply a 4-digit number by a 2-digit number.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply a 4-digit number by a 2-digit number.",
+    "mistake": "Forgets the 0 placeholder in the tens row: writes 2,541 × 4 for 2,541 × 40."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 47,382 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 63 · 2: 148 · 3: 47,000 · 4: 5/8",
+    "mistake": "Writes 48,000: rounds up when the hundreds digit is 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 47,382 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 63 · 2: 148 · 3: 47,000 · 4: 5/8",
+    "mistake": "Writes 48,000: rounds up when the hundreds digit is 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2,313 × 30?",
+   "look_for": {
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
+    "mistake": "Writes 6,939: forgets the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 2,313 × 30?",
+   "look_for": {
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
+    "mistake": "Writes 6,939: forgets the 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we write before the tens row?",
+   "look_for": {
+    "right": "A 0 placeholder, because we multiply by tens.",
+    "mistake": "Forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Name each line: times 1, then times 20.",
+   "ask": "What is 2,342 × 21?",
+   "look_for": {
+    "right": "2,342 + 46,840 = 49,182",
+    "mistake": "Writes 7,026: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Times 2, then times 30, then add.",
+   "ask": "What is 2,313 × 32?",
+   "look_for": {
+    "right": "4,626 + 69,390 = 74,016",
+    "mistake": "Writes 11,565: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Estimate first: 6,000 × 30 is 180,000.",
+   "ask": "What is 6,324 × 33?",
+   "look_for": {
+    "right": "18,972 + 189,720 = 208,692",
+    "mistake": "Forgets to exchange in the ones row."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Times 1, then times 20, then add.",
+   "ask": "What is 3,142 × 21?",
+   "look_for": {
+    "right": "3,142 + 62,840 = 65,982",
+    "mistake": "Writes 9,426: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The 4 is 4 tens.",
+   "ask": "Is Tiny's tens line right?",
+   "look_for": {
+    "right": "False. The 4 is 4 tens: 2,541 × 40 = 101,640 (0 placeholder).",
+    "mistake": "Says True: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Round to 5,000 × 30.",
+   "ask": "Which estimate is closest?",
+   "look_for": {
+    "right": "b) 150,000 (5,000 × 30)",
+    "mistake": "Picks a) 10,000: forgets the tens."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Times 6, then times 20, then add.",
+   "ask": "What is 4,958 × 26?",
+   "look_for": {
+    "right": "128,908 (29,748 + 99,160)",
+    "mistake": "Forgets to exchange, or forgets the 0."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 27,716 · 2: 38,448 · 3: 28,460 · 4: 84,384 · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 · 7: Plane A, 3,070 km farther",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 27,716 · 2: 38,448 · 3: 28,460 · 4: 84,384 · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 · 7: Plane A, 3,070 km farther",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 1,234 × 21?",
+   "look_for": {
+    "right": "25,914 (1,234 + 24,680)",
+    "mistake": "Writes 3,702: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The 2 is 2 tens.",
+   "ask": "Is Kim's tens line right?",
+   "look_for": {
+    "right": "False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040.",
+    "mistake": "Circles True: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 3 in 34 is 3 tens.",
+   "ask": "What is the mistake?",
+   "look_for": {
+    "right": "a) it should be × 30",
+    "mistake": "Circles c): thinks there is no mistake."
+   }
+  }
+ ]
+}

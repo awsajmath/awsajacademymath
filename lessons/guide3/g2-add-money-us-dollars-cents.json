@@ -1,0 +1,194 @@
+{
+ "slug": "g2-add-money-us-dollars-cents",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add money in riyals and dirhams.",
+   "ask": "How many dirhams make 1 riyal?",
+   "look_for": {
+    "right": "100 dirhams make QR 1.",
+    "mistake": "Saying 10 dirhams make 1 riyal."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is greater, 384 or 348?",
+   "look_for": {
+    "right": "1: 90 · 2: > · 3: 60 dh · 4: 40",
+    "mistake": "Comparing the ones first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How much money is 25 dh, 25 dh and 10 dh?",
+   "look_for": {
+    "right": "1: 90 · 2: > · 3: 60 dh · 4: 40",
+    "mistake": "Writing 3: counting the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 50 dh + 30 dh?",
+   "look_for": {
+    "right": "A: 85 dh · B: 80 dh · C: QR 7",
+    "mistake": "Writing 3 for the coins: counting them, not their value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is QR 4 + QR 3?",
+   "look_for": {
+    "right": "A: 85 dh · B: 80 dh · C: QR 7",
+    "mistake": "Writing 43 for QR 4 + QR 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "What is QR 2 + QR 2?",
+   "look_for": {
+    "right": "QR 4",
+    "mistake": "Adding riyals and dirhams together as one number."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I add the riyals, then I add the dirhams.",
+   "ask": "How much does Dana spend?",
+   "look_for": {
+    "right": "QR 4 and 35 dh",
+    "mistake": "Writing QR 37: adding 2 + 20 + 15."
+   }
+  },
+  {
+   "n": 8,
+   "say": "50 dh and 50 dh make 100 dh, which is QR 1.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 10 and 0 dh (QR 10)",
+    "mistake": "Writing QR 9 and 100 dh."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 8 and 32 dh",
+    "mistake": "Writing QR 40 and 0 dh."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "What is QR 6 and 30 dh + QR 1 and 41 dh?",
+   "look_for": {
+    "right": "QR 7 and 71 dh",
+    "mistake": "Writing 61 dh."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Altogether means we add.",
+   "ask": "How much money do they have altogether?",
+   "look_for": {
+    "right": "QR 8 and 80 dh",
+    "mistake": "Subtracting."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Add the dirhams first, then exchange 100 dh for QR 1.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 10 and 25 dh",
+    "mistake": "Writing QR 9 and 125 dh."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How much money is in problem 1?",
+   "look_for": {
+    "right": "1: QR 2 and 66 dh · 2: QR 5 and 90 dh · 3: Any 2 except the ball and the cap (QR 6 and 30 dh is too much).",
+    "mistake": "Writing QR 7: counting the coins."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which 2 things can Eva buy?",
+   "look_for": {
+    "right": "1: QR 2 and 66 dh · 2: QR 5 and 90 dh · 3: Any 2 except the ball and the cap (QR 6 and 30 dh is too much).",
+    "mistake": "Choosing the ball and the cap."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 6 and 55 dh",
+    "mistake": "Writing QR 61."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "What is the total cost?",
+   "look_for": {
+    "right": "QR 5 and 60 dh",
+    "mistake": "Writing QR 65."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 8 and 55 dh",
+    "mistake": "Writing 45 dh: forgetting the 10 dh."
+   }
+  },
+  {
+   "n": 18,
+   "say": "50 dh and 50 dh make one more riyal.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "QR 3",
+    "mistake": "Circling QR 2: forgetting the exchange."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add the riyals, then add the dirhams.",
+   "ask": "Is it true or false?",
+   "look_for": {
+    "right": "True. QR 3 and 90 dh.",
+    "mistake": "Circles False: thinks 60 dh + 30 dh needs an exchange to riyals."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the total, then compare it with QR 10.",
+   "ask": "Does Mariam have enough money?",
+   "look_for": {
+    "right": "QR 9 and 50 dh. Yes, it is less than QR 10.",
+    "mistake": "Saying no because the prices look big."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the riyals, then count the dirhams.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "QR 5 and 85 dh",
+    "mistake": "Writing QR 8: counting the notes and coins."
+   }
+  }
+ ]
+}

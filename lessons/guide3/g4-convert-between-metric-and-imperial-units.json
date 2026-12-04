@@ -1,0 +1,167 @@
+{
+ "slug": "g4-convert-between-metric-and-imperial-units",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to use a fact to convert between inches and cm, pounds and kg, miles and km.",
+    "mistake": "Thinks 1 inch is about 1 cm."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 700 − 365?",
+   "look_for": {
+    "right": "1: 48 · 2: 14 · 3: 1/4 · 4: 335",
+    "mistake": "Writes 465: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 700 − 365?",
+   "look_for": {
+    "right": "1: 48 · 2: 14 · 3: 1/4 · 4: 335",
+    "mistake": "Writes 465: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1 foot = ___ inches?",
+   "look_for": {
+    "right": "5: 5 · 6: 100 · 7: 12",
+    "mistake": "Writes 10: thinks 1 foot is 10 inches."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1 foot = ___ inches?",
+   "look_for": {
+    "right": "5: 5 · 6: 100 · 7: 12",
+    "mistake": "Writes 10: thinks 1 foot is 10 inches."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "About how many cm is 1 inch?",
+   "look_for": {
+    "right": "About 2.5 cm.",
+    "mistake": "Says 1 cm: thinks inches and cm are the same."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each step of 1 inch on top is 2.5 cm below.",
+   "ask": "About how many cm is 4 inches?",
+   "look_for": {
+    "right": "5, 7.5, 10. 4 inches ≈ 10 cm.",
+    "mistake": "Writes 6.5: adds 4 + 2.5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "3 kg is 3 lots of 2.2 lb.",
+   "ask": "About how many pounds is 3 kg?",
+   "look_for": {
+    "right": "6.6 lb",
+    "mistake": "Writes 5.2: adds 3 + 2.2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "4 feet is 4 lots of 12 inches, then add 8 inches.",
+   "ask": "How tall is Omar in inches?",
+   "look_for": {
+    "right": "56 inches",
+    "mistake": "Writes 48: forgets the 8 inches."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count in steps of 2.5 cm, or 5 cm for every 2 inches.",
+   "ask": "About how many cm is 6 inches?",
+   "look_for": {
+    "right": "15 cm",
+    "mistake": "Writes 8.5: adds 6 + 2.5."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use the fact: 1 kg is about 2.2 lb.",
+   "ask": "About how many pounds is 10 kg?",
+   "look_for": {
+    "right": "22 lb",
+    "mistake": "Writes 12.2: adds 10 + 2.2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Go back from cm to inches: 2.5 cm is about 1 inch.",
+   "ask": "About how many inches is 25 cm?",
+   "look_for": {
+    "right": "10 inches",
+    "mistake": "Writes 62.5: multiplies by 2.5 instead of dividing."
+   }
+  },
+  {
+   "n": 13,
+   "say": "5 miles is 5 lots of 1.6 km.",
+   "ask": "About how many km is 5 miles?",
+   "look_for": {
+    "right": "8 km",
+    "mistake": "Writes 6.6: adds 5 + 1.6."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
+    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
+    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "About how many cm is 8 inches?",
+   "look_for": {
+    "right": "1: 20 cm · 2: 4.4 lb",
+    "mistake": "Writes 10.5: adds 2.5 instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the fact cards for each one.",
+   "ask": "Is 3 inches about 3 cm?",
+   "look_for": {
+    "right": "True · True · False (3 inches ≈ 7.5 cm)",
+    "mistake": "Says True: thinks 1 inch is about 1 cm."
+   }
+  },
+  {
+   "n": 18,
+   "say": "First find the inches, then the cm.",
+   "ask": "How tall is Ali in cm?",
+   "look_for": {
+    "right": "4 × 12 = 48. 48 + 6 = 54 inches. 54 × 2.5 = 135 cm.",
+    "mistake": "Forgets the 6 inches: uses 48 inches."
+   }
+  }
+ ]
+}

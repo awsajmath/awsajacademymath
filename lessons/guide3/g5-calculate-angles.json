@@ -1,0 +1,194 @@
+{
+ "slug": "g5-calculate-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use angle facts to find missing angles.",
+   "ask": "What do angles on a straight line add to?",
+   "look_for": {
+    "right": "They add to 180°.",
+    "mistake": "Saying 360° for a straight line."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3/4 of 28?",
+   "look_for": {
+    "right": "1: 72 · 2: 6 · 3: 40 square cm · 4: 21",
+    "mistake": "Writing 7, only 1 fourth."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the mean of 4, 6 and 8?",
+   "look_for": {
+    "right": "1: 72 · 2: 6 · 3: 40 square cm · 4: 21",
+    "mistake": "Adding and not dividing: 18."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 180 − 98?",
+   "look_for": {
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
+    "mistake": "Writes 92 for A: counts on 2 to 100, then 90 (not 80) to 180."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What do angles on a straight line add to?",
+   "look_for": {
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
+    "mistake": "Circles 360° for C: mixes up a straight line and a full turn."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Name the fact: 90°, 180° or 360°.",
+   "ask": "What do angles around a point add to?",
+   "look_for": {
+    "right": "They add to 360°.",
+    "mistake": "Says 180°: mixes up a full turn with a straight line."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The square corner shows a right angle.",
+   "ask": "What is 90 − 23?",
+   "look_for": {
+    "right": "a = 90° − 23° = 67°",
+    "mistake": "Taking 23 from 180: 157°."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The angles are on a straight line.",
+   "ask": "What is 180 − 98?",
+   "look_for": {
+    "right": "a = 180° − 98° = 82°",
+    "mistake": "Taking from 90° or 360°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The angles go all the way around a point.",
+   "ask": "What is 360 − 275?",
+   "look_for": {
+    "right": "162 + 113 = 275; a = 360° − 275° = 85°",
+    "mistake": "Taking from 180°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The angles go all the way around.",
+   "ask": "Which fact do we use?",
+   "look_for": {
+    "right": "360°",
+    "mistake": "Circles 180°: uses the straight-line fact, but the angles go all the way around."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The 3 angles are on a straight line.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "a = 180° − 35° − 70° = 75°",
+    "mistake": "Taking only one angle from 180°: 145°."
+   }
+  },
+  {
+   "n": 12,
+   "say": "There is a right angle, 125° and a around a point.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "90 + 125 = 215; a = 360° − 215° = 145°",
+    "mistake": "Forgetting the right angle: 235°."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The whole angle is split into 2 parts.",
+   "ask": "What is 155 − 75?",
+   "look_for": {
+    "right": "a = 155° − 75° = 80°",
+    "mistake": "Taking 75 from 180°: 105°."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which fact do you use first?",
+   "look_for": {
+    "right": "1: a = 90° − 62° = 28° · 2: a = 180° − 47° = 133° · 3: 130 + 120 = 250; a = 360° − 250° = 110° · 4: False. The angles are not at the same point (not next to each other), so we cannot use 180°.",
+    "mistake": "Using 180° for angles around a point."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "1: a = 90° − 62° = 28° · 2: a = 180° − 47° = 133° · 3: 130 + 120 = 250; a = 360° − 250° = 110° · 4: False. The angles are not at the same point (not next to each other), so we cannot use 180°.",
+    "mistake": "Using 180° when the angles are not next to each other."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 180 − 58?",
+   "look_for": {
+    "right": "a = 180° − 58° = 122°",
+    "mistake": "Taking from 90°: 32°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The angles are on a straight line.",
+   "ask": "Which fact do you use?",
+   "look_for": {
+    "right": "180° (a = 120°)",
+    "mistake": "Circles 360°: uses the full-turn fact, but the angles sit on a straight line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 3 angles are on a straight line.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "a = 180° − 28° − 72° = 80°",
+    "mistake": "Taking only 72 from 180: 108°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The whole angle is 70°.",
+   "ask": "What is 70 − 30?",
+   "look_for": {
+    "right": "a = 70° − 30° = 40°",
+    "mistake": "Taking 30 from 180: 150°."
+   }
+  },
+  {
+   "n": 20,
+   "say": "a is 3 parts and b is 1 part, so 4 parts make 180°.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "4 equal parts: 180 ÷ 4 = 45. b = 45°, a = 135°",
+    "mistake": "Dividing 180 by 3: 60°."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The angles go around a point.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "150 + 115 = 265; a = 360° − 265° = 95°",
+    "mistake": "Taking from 180°."
+   }
+  }
+ ]
+}

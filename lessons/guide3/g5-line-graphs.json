@@ -1,0 +1,176 @@
+{
+ "slug": "g5-line-graphs",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and draw line graphs.",
+   "ask": "What do we check first on a graph?",
+   "look_for": {
+    "right": "The title, both axis titles, and what one square is worth.",
+    "mistake": "Thinking every square is worth 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the mean of 10, 20 and 30?",
+   "look_for": {
+    "right": "1: 77 · 2: 140 · 3: 20 · 4: 6,335",
+    "mistake": "Adding and not dividing: 60."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 11 × 7?",
+   "look_for": {
+    "right": "1: 77 · 2: 140 · 3: 20 · 4: 6,335",
+    "mistake": "Writes 70: does 10 × 7 and forgets the extra group of 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the coordinates of P?",
+   "look_for": {
+    "right": "5: (2, 5) · 6: 4 · 7: 14",
+    "mistake": "Writing (5, 2)."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 32 − 18?",
+   "look_for": {
+    "right": "5: (2, 5) · 6: 4 · 7: 14",
+    "mistake": "Writing 26 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Go across, up to the line, then across to the scale.",
+   "ask": "What is one square worth on the distance axis?",
+   "look_for": {
+    "right": "4 km",
+    "mistake": "Counting each square as 1 km."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Go up from 2 hours to the line.",
+   "ask": "How far has the bike gone?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Reading 2 by counting squares."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The line is flat from 2 to 3 hours.",
+   "ask": "What is the bike doing?",
+   "look_for": {
+    "right": "b) The bike stops.",
+    "mistake": "Thinking a flat line means fast."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Go up from 3 weeks to the line.",
+   "ask": "How tall is the plant?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Reading the wrong week."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Go up from 1 minute to the line.",
+   "ask": "How much water is in the tank?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Reading 4 by counting squares."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The line is flat from 2 to 3 minutes.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "True. The line is flat at 30 from 2 to 3 minutes.",
+    "mistake": "Saying false without reading the graph."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Plot each day, then join the points in order.",
+   "ask": "Where does the point for day 1 go?",
+   "look_for": {
+    "right": "Points at (1, 8), (2, 6), (3, 7), (4, 9), (5, 5) joined in order. x axis: Day. y axis: Distance (km).",
+    "mistake": "Swapping the axes."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How far has the bike gone after 1 hour?",
+   "look_for": {
+    "right": "1: 4 · 2: 14 · 3: 27 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
+    "mistake": "Counting squares: 1 km."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much did the plant grow?",
+   "look_for": {
+    "right": "1: 4 · 2: 14 · 3: 27 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
+    "mistake": "Writing 9, the height at week 4."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How far has the bike gone after 5 hours?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Counting squares: 4 km."
+   }
+  },
+  {
+   "n": 16,
+   "say": "A flat line means no change.",
+   "ask": "When does the tank stop losing water?",
+   "look_for": {
+    "right": "b) from 2 to 3 minutes",
+    "mistake": "Choosing the steepest part."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Follow the London line.",
+   "ask": "When is London 11°C?",
+   "look_for": {
+    "right": "b) April",
+    "mistake": "Reading the Doha line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "One square is worth 4 km.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "4; 12",
+    "mistake": "Agreeing with 3 km."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Read both lines for March and subtract.",
+   "ask": "How much colder is London?",
+   "look_for": {
+    "right": "22 − 8 = 14",
+    "mistake": "Adding: 30."
+   }
+  }
+ ]
+}

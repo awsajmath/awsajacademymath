@@ -1,0 +1,149 @@
+{
+ "slug": "g4-round-to-the-nearest-whole-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we round a decimal to the nearest whole number.",
+   "ask": "How do we round 12.3 to the nearest whole number?",
+   "look_for": {
+    "right": "It is between 12 and 13 and closer to 12.",
+    "mistake": "Looks only at the last digit."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 × 8?",
+   "look_for": {
+    "right": "1: 48 · 2: 120 · 3: < · 4: 6,500",
+    "mistake": "Writes 42 or 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 6 × 8?",
+   "look_for": {
+    "right": "1: 48 · 2: 120 · 3: < · 4: 6,500",
+    "mistake": "Writes 42 or 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 36 to the nearest 10?",
+   "look_for": {
+    "right": "5: 40 · 6: 4.3 · 7: 9",
+    "mistake": "Writes 30 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 36 to the nearest 10?",
+   "look_for": {
+    "right": "5: 40 · 6: 4.3 · 7: 9",
+    "mistake": "Writes 30 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What does 12.5 round to?",
+   "look_for": {
+    "right": "13: halfway rounds up.",
+    "mistake": "Writes 12: rounds halfway down."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the 2 whole numbers 12.3 is between.",
+   "ask": "What is 12.3 to the nearest whole number?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 13: rounds up because 12.3 is more than 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "7.9 is just before 8.",
+   "ask": "What is 7.9 to the nearest whole number?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 7: cuts off the tenths."
+   }
+  },
+  {
+   "n": 9,
+   "say": "At halfway we round up.",
+   "ask": "What is 8.5 to the nearest whole number?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 8: rounds halfway down."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check if 4.6 is before or after 4.5.",
+   "ask": "What is 4.6 to the nearest whole number?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 4: cuts off the tenths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at the tenths digit: 9 tenths.",
+   "ask": "What is 6.97 to the nearest whole number?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 6: drops the decimal part instead of rounding."
+   }
+  },
+  {
+   "n": 12,
+   "say": "5.2 is between 5 and 6.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 5.2 rounds to 5.",
+    "mistake": "Circles True: thinks rounding down takes 1 away."
+   }
+  },
+  {
+   "n": 13,
+   "say": "A whole number has no tenths.",
+   "ask": "What is 3.28 to the nearest whole number?",
+   "look_for": {
+    "right": "a) 3",
+    "mistake": "Circles c) 3.3: rounds to the nearest tenth."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. Halfway rounds up: 10.",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. Halfway rounds up: 10.",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are 6.4 and 6.85 to the nearest whole number?",
+   "look_for": {
+    "right": "1: 6; 7 · 2: 5; 5.5",
+    "mistake": "Writes 6 for 6.85: cuts off the decimal."
+   }
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to write halves, quarters and fifths as decimals by making hundredths.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to write halves, quarters and fifths as decimals by making hundredths.",
+    "mistake": "Copies the digits: writes 1/4 = 0.4 or 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which fraction is equal to 1/2: 3/8, 4/8 or 5/8?",
+   "look_for": {
+    "right": "1: 32 · 2: 8 · 3: 26 cm · 4: 4/8",
+    "mistake": "Picks 3/8 or 5/8: does not see that 4 is half of 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which fraction is equal to 1/2: 3/8, 4/8 or 5/8?",
+   "look_for": {
+    "right": "1: 32 · 2: 8 · 3: 26 cm · 4: 4/8",
+    "mistake": "Picks 3/8 or 5/8: does not see that 4 is half of 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1/2 = ___ hundredths?",
+   "look_for": {
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
+    "mistake": "Writes 12/100: copies the digits."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1/2 = ___ hundredths?",
+   "look_for": {
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
+    "mistake": "Writes 12/100: copies the digits."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we write 1/4 as a decimal?",
+   "look_for": {
+    "right": "Make hundredths: 1/4 = 25/100 = 0.25.",
+    "mistake": "Writes 0.4: copies the denominator."
+   }
+  },
+  {
+   "n": 7,
+   "say": "2 times 50 makes 100, so multiply the top by 50 too.",
+   "ask": "What is 1/2 as a decimal?",
+   "look_for": {
+    "right": "50/100 = 0.5",
+    "mistake": "Writes 0.2 or 0.12: copies the digits."
+   }
+  },
+  {
+   "n": 8,
+   "say": "4 times 25 makes 100, so do the same to the top.",
+   "ask": "What is 1/4 as a decimal?",
+   "look_for": {
+    "right": "0.25",
+    "mistake": "Writes 0.4: copies the denominator."
+   }
+  },
+  {
+   "n": 9,
+   "say": "1 fifth is 0.2, so 3 fifths is 3 times 0.2.",
+   "ask": "What is 3/5 as a decimal?",
+   "look_for": {
+    "right": "0.6",
+    "mistake": "Writes 0.35: copies the digits."
+   }
+  },
+  {
+   "n": 10,
+   "say": "4 times 25 makes 100, so the top is 3 times 25.",
+   "ask": "What is 3/4 as a decimal?",
+   "look_for": {
+    "right": "75/100 = 0.75",
+    "mistake": "Writes 0.34: copies the digits."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The line from 0 to 1 has 5 equal intervals.",
+   "ask": "What are the fraction and decimal for the first mark?",
+   "look_for": {
+    "right": "1/5 and 0.2",
+    "mistake": "Writes 0.5: counts the intervals, not their size."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply the top and the bottom by 5.",
+   "ask": "What is 3/20 as a decimal?",
+   "look_for": {
+    "right": "Disagree. × 5: 3/20 = 15/100 = 0.15.",
+    "mistake": "Agrees with Tiny: writes 0.3."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Change each fraction to hundredths first.",
+   "ask": "Which decimal matches each fraction?",
+   "look_for": {
+    "right": "1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2",
+    "mistake": "Matches 1/5 with 0.5: copies the denominator."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 4/10 = 0.4 · 2: 2/4; 0.5 and 0.75 · 3: 45/100 = 0.45 · 4: False (1/5 = 0.2). True.",
+    "mistake": "Copies the digits: writes 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 4/10 = 0.4 · 2: 2/4; 0.5 and 0.75 · 3: 45/100 = 0.45 · 4: False (1/5 = 0.2). True.",
+    "mistake": "Copies the digits: writes 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 1/4 as a decimal?",
+   "look_for": {
+    "right": "0.25 and 0.6",
+    "mistake": "Writes 0.4: copies the denominator."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change each fraction to hundredths first.",
+   "ask": "Which decimal matches each fraction?",
+   "look_for": {
+    "right": "1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2",
+    "mistake": "Matches 1/5 with 0.5: copies the denominator."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1 fifth is 0.2, so 4 fifths is 4 × 0.2.",
+   "ask": "What is 4/5 as a decimal?",
+   "look_for": {
+    "right": "80/100 = 0.8",
+    "mistake": "Writes 0.45: copies the digits."
+   }
+  },
+  {
+   "n": 19,
+   "say": "0.34 just copies the digits.",
+   "ask": "Which decimal is equal to 3/4?",
+   "look_for": {
+    "right": "b) 0.75",
+    "mistake": "Picks a) 0.34."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Equivalent means the same value.",
+   "ask": "How do you write 0.5 as a fraction in 2 ways?",
+   "look_for": {
+    "right": "5/10 = 1/2",
+    "mistake": "Writes 5/100: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Kim used the 4 as the decimal.",
+   "ask": "What is 1/4 as a decimal?",
+   "look_for": {
+    "right": "1/4 = 25/100 = 0.25. Kim read the denominator as the decimal.",
+    "mistake": "Agrees with Kim: writes 0.4."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each interval is 1/5.",
+   "ask": "What are the fraction and decimal for the first mark?",
+   "look_for": {
+    "right": "1/5 = 0.2",
+    "mistake": "Writes 1/6 or 0.5: counts the marks, not the intervals."
+   }
+  }
+ ]
+}

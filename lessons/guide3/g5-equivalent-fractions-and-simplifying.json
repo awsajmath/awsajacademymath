@@ -1,0 +1,176 @@
+{
+ "slug": "g5-equivalent-fractions-and-simplifying",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we simplify fractions.",
+   "ask": "How do we simplify a fraction?",
+   "look_for": {
+    "right": "Divide the top and the bottom by the same number.",
+    "mistake": "Dividing only the top."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is the prime number: 21, 27, 29 or 33?",
+   "look_for": {
+    "right": "1: 56 · 2: (3, 2) · 3: 29 · 4: 5,913",
+    "mistake": "Choosing 21 or 27 because they are odd."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What are the coordinates of point A?",
+   "look_for": {
+    "right": "1: 56 · 2: (3, 2) · 3: 29 · 4: 5,913",
+    "mistake": "Writing (2, 3)."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/4 in twelfths?",
+   "look_for": {
+    "right": "5: 9/12 · 6: 6 · 7: 3",
+    "mistake": "Writes 3/12 for A: changes the denominator but not the numerator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is a common factor of 6 and 9?",
+   "look_for": {
+    "right": "5: 9/12 · 6: 6 · 7: 3",
+    "mistake": "Circles 2 for C: 2 goes into 6, but not into 9."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Divide both numbers by a common factor.",
+   "ask": "What is 6/9 in its simplest form?",
+   "look_for": {
+    "right": "2/3",
+    "mistake": "Writing 2/9 by dividing only the top."
+   }
+  },
+  {
+   "n": 7,
+   "say": "3 is a factor of 6 and 9.",
+   "ask": "What is 6/9 simplified?",
+   "look_for": {
+    "right": "÷ 3: 6/9 = 2/3",
+    "mistake": "Writing 3/4.5 by halving."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Divide by 2, then by 2 again.",
+   "ask": "What is 12/16 simplified?",
+   "look_for": {
+    "right": "÷ 2: 6/8 , ÷ 2 again: 3/4 (or ÷ 4 in one step)",
+    "mistake": "Stopping at 6/8."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The bars show the same length.",
+   "ask": "What is 5/10 simplified?",
+   "look_for": {
+    "right": "5/10 = 1/2",
+    "mistake": "Writes 1/5: divides the top by 5 but not the bottom."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Divide both by 4.",
+   "ask": "What is 4/8 simplified?",
+   "look_for": {
+    "right": "4/8 = 1/2 (÷ 4)",
+    "mistake": "Writes 2/4: divides by 2 once and stops before the simplest form."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Divide both by 2.",
+   "ask": "What is 6/10 simplified?",
+   "look_for": {
+    "right": "÷ 2: 6/10 = 3/5",
+    "mistake": "Writes 3/10: divides the top by 2 but not the bottom."
+   }
+  },
+  {
+   "n": 12,
+   "say": "6 is a factor of 30 and 42.",
+   "ask": "What is 30/42 simplified?",
+   "look_for": {
+    "right": "÷ 6: 30/42 = 5/7",
+    "mistake": "Dividing by 2 and stopping at 15/21."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Divide both by the same number.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. ÷ 5 top and bottom: 35/40 = 7/8 . Tiny divided 40 by 4.",
+    "mistake": "Agreeing with 7/10."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 2/4 simplified?",
+   "look_for": {
+    "right": "1: 2/4 = 1/2 · 2: ÷ 3: 3/9 = 1/3 · 3: ÷ 2: 4/10 = 2/5 · 4: ÷ 5: 10/15 = 2/3 · 5: 5/9 (5 and 9 have no common factor but 1)",
+    "mistake": "Writes 1/4 for 1: divides the top by 2 but not the bottom."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which fraction is in its simplest form?",
+   "look_for": {
+    "right": "1: 2/4 = 1/2 · 2: ÷ 3: 3/9 = 1/3 · 3: ÷ 2: 4/10 = 2/5 · 4: ÷ 5: 10/15 = 2/3 · 5: 5/9 (5 and 9 have no common factor but 1)",
+    "mistake": "Choosing a fraction that can still be divided."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 9/12 simplified?",
+   "look_for": {
+    "right": "1: ÷ 3: 9/12 = 3/4 · 2: No. 7 and 10 have no common factor but 1.",
+    "mistake": "Writes 3/12 for 1: divides the top by 3 but not the bottom."
+   }
+  },
+  {
+   "n": 17,
+   "say": "6 is a factor of 18 and 24.",
+   "ask": "What is 18/24 simplified?",
+   "look_for": {
+    "right": "÷ 6: 18/24 = 3/4",
+    "mistake": "Stopping at 9/12."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Keep the whole number and simplify the fraction.",
+   "ask": "What is 4 12/16 simplified?",
+   "look_for": {
+    "right": "4 3/4 (keep the 4; 12/16 ÷ 4 = 3/4 )",
+    "mistake": "Dividing the 4 too: 1 3/4."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Multiply 2/5 top and bottom by the same number.",
+   "ask": "What fractions simplify to 2/5?",
+   "look_for": {
+    "right": "for example 4/10 and 6/15",
+    "mistake": "Writing 4/5 by doubling only the top."
+   }
+  }
+ ]
+}

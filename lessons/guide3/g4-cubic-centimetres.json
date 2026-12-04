@@ -1,0 +1,158 @@
+{
+ "slug": "g4-cubic-centimetres",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the volume of a shape by counting cubes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the volume of a shape by counting cubes.",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 345 + 278?",
+   "look_for": {
+    "right": "1: 54 · 2: 10 cm² · 3: 623 · 4: 3",
+    "mistake": "Writes 513: forgets the exchanged 1s."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 345 + 278?",
+   "look_for": {
+    "right": "1: 54 · 2: 10 cm² · 3: 623 · 4: 3",
+    "mistake": "Writes 513: forgets the exchanged 1s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many cubes are there?",
+   "look_for": {
+    "right": "5: 4 cubes · 6: 12 · 7: 6 cm²",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many cubes are there?",
+   "look_for": {
+    "right": "5: 4 cubes · 6: 12 · 7: 6 cm²",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is volume?",
+   "look_for": {
+    "right": "The space a 3D shape takes up, counted in cubes.",
+    "mistake": "Counts the faces, not the cubes."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count every cube in the shape.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "5 cubes",
+    "mistake": "Counts a cube twice."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the cubes in each shape and compare.",
+   "ask": "Is the volume the same or different?",
+   "look_for": {
+    "right": "A 4, B 4, C 4 cubes. Same cubes, different shapes: the volume is the same.",
+    "mistake": "Thinks a different shape has a different volume."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count by layers and find the hidden cube.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "8 cm³ (2 layers of 4; 1 cube is hidden at the back)",
+    "mistake": "Writes 7 cm³: misses the hidden cube."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count every cube: each one is 1 cm³.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "5 cm³",
+    "mistake": "Counts the faces, not the cubes."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Some cubes are hidden under the top layer.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 2 cubes are hidden at the back, under the top layer. Bottom 6 + top 4 = 10 cm³.",
+    "mistake": "Agrees with Tiny: counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the cubes in each shape, then compare.",
+   "ask": "Which shape has the greater volume?",
+   "look_for": {
+    "right": "A 6 cm³, B 5 cm³. A has the greater volume.",
+    "mistake": "Picks the taller shape without counting."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5 cm³ · 2: 6 cm³ · 3: A, B and D (C has 5 cubes) · 4: 12 cm³ (2 layers of 6) · 5: 6 cm³ (4 on the bottom, 2 on top) · 6: Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5 cm³ · 2: 6 cm³ · 3: A, B and D (C has 5 cubes) · 4: 12 cm³ (2 layers of 6) · 5: 6 cm³ (4 on the bottom, 2 on top) · 6: Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the volume of the shape in problem 1?",
+   "look_for": {
+    "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Squares are cm², and cubes are cm³.",
+   "ask": "Do we measure volume in cm²?",
+   "look_for": {
+    "right": "True. False (volume is cm³). True.",
+    "mistake": "Says True: mixes up cm² and cm³."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Join the towers and add the cubes.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "6 + 9 = 15. The volume is 15 cm³.",
+    "mistake": "Writes 3: subtracts 9 − 6."
+   }
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "g4-translation-with-coordinates",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we translate points and shapes and write the new coordinates.",
+   "ask": "Which coordinate changes when we move right?",
+   "look_for": {
+    "right": "The x-coordinate, the first number.",
+    "mistake": "Swaps x and y: changes the second number."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 9?",
+   "look_for": {
+    "right": "1: 63 · 2: 300 · 3: acute · 4: 92",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 9?",
+   "look_for": {
+    "right": "1: 63 · 2: 300 · 3: acute · 4: 92",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "5: (4, 3) · 6: slide · 7: 4",
+    "mistake": "Writes (3, 4) in box A: goes up first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "5: (4, 3) · 6: slide · 7: 4",
+    "mistake": "Writes (3, 4) in box A: goes up first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do right and up do to the numbers?",
+   "look_for": {
+    "right": "Right adds to x; up adds to y.",
+    "mistake": "Swaps x and y."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Right is across, so the first number changes.",
+   "ask": "What are the new coordinates?",
+   "look_for": {
+    "right": "(5, 4)",
+    "mistake": "Writes (1, 8): changes the wrong number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Right changes x; up changes y.",
+   "ask": "What are the new coordinates?",
+   "look_for": {
+    "right": "(10, 8)",
+    "mistake": "Writes (11, 7): mixes up which number goes with up."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Move every vertex 3 right and 5 up.",
+   "ask": "Where are the image vertices?",
+   "look_for": {
+    "right": "Image vertices (4, 6), (7, 6), (7, 8), (4, 8).",
+    "mistake": "Turns the rectangle instead of sliding it."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Left and down make the numbers smaller.",
+   "ask": "What are the new coordinates?",
+   "look_for": {
+    "right": "(8, 4)",
+    "mistake": "Adds: writes (10, 8)."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Right adds to x; down takes away from y.",
+   "ask": "What are the new coordinates?",
+   "look_for": {
+    "right": "(6, 4)",
+    "mistake": "Writes (6, 10): adds for down."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Right changes the x-coordinate.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. (7, 2)",
+    "mistake": "Circles True: changes y, not x."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work backwards: 5 left and 2 down.",
+   "ask": "Where did the point start?",
+   "look_for": {
+    "right": "It started at (3, 7).",
+    "mistake": "Adds: writes (13, 11)."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is (5, 3) moved 2 right and 4 up?",
+   "look_for": {
+    "right": "1: (7, 7) · 2: (5, 1)",
+    "mistake": "Swaps the numbers."
+   }
+  }
+ ]
+}

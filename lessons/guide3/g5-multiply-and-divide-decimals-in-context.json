@@ -1,0 +1,167 @@
+{
+ "slug": "g5-multiply-and-divide-decimals-in-context",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply and divide decimals in word problems.",
+   "ask": "When do we divide?",
+   "look_for": {
+    "right": "When we know the whole and need one part.",
+    "mistake": "Multiplying every time."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which of 15, 17, 21 and 23 are prime?",
+   "look_for": {
+    "right": "1: 42 · 2: 17 and 23 · 3: 10,368 · 4: 12",
+    "mistake": "Circling 15 or 21 because they are odd."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 2/5 of 30?",
+   "look_for": {
+    "right": "1: 42 · 2: 17 and 23 · 3: 10,368 · 4: 12",
+    "mistake": "Writing 6, only 1 fifth."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 0.3 × 6?",
+   "look_for": {
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
+    "mistake": "Writes 0.18: thinks 3 tenths × 6 is 18 hundredths, not 18 tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 8.4 ÷ 4?",
+   "look_for": {
+    "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
+    "mistake": "Writes 21: divides 84 by 4 and forgets to put the point back."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Draw the bar, then choose × or ÷.",
+   "ask": "If the whole is unknown, do we multiply or divide?",
+   "look_for": {
+    "right": "Multiply.",
+    "mistake": "Dividing."
+   }
+  },
+  {
+   "n": 7,
+   "say": "There are 7 equal parts of 0.18 kg.",
+   "ask": "What is 0.18 × 7?",
+   "look_for": {
+    "right": "1.26 kg",
+    "mistake": "Writing 12.6 kg or 0.126 kg."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Share QR 29.40 into 7 equal parts.",
+   "ask": "What is QR 29.40 ÷ 7?",
+   "look_for": {
+    "right": "QR 4.20",
+    "mistake": "Writing QR 4.02."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The box is 4 parts and the bar is 1 part.",
+   "ask": "How much more is the box than the bar?",
+   "look_for": {
+    "right": "1 part = QR 1.51. The box costs 3 parts more: QR 4.53.",
+    "mistake": "Giving the box price, QR 6.04, not the difference."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Share 12.6 g into 3 equal parts.",
+   "ask": "What is 12.6 ÷ 3?",
+   "look_for": {
+    "right": "4.2 g",
+    "mistake": "Writing 4.02 g."
+   }
+  },
+  {
+   "n": 11,
+   "say": "There are 8 tables of 0.7 m.",
+   "ask": "What is 0.7 × 8?",
+   "look_for": {
+    "right": "5.6 m",
+    "mistake": "Writing 56 m or 0.56 m."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the cost, then subtract from QR 20.",
+   "ask": "How much change does Sam get?",
+   "look_for": {
+    "right": "QR 16.45. QR 20 − QR 16.45 = QR 3.55.",
+    "mistake": "Stopping at QR 16.45."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the mass of 6 cakes?",
+   "look_for": {
+    "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Cost QR 0.29. Price QR 0.64. Profit QR 0.35.",
+    "mistake": "Writing 18 kg."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which calculation finds the cost of 1 can?",
+   "look_for": {
+    "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Cost QR 0.29. Price QR 0.64. Profit QR 0.35.",
+    "mistake": "Choosing 19.80 × 4."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How long is one rod?",
+   "look_for": {
+    "right": "1: 0.84 ÷ 7 = 0.12 m · 2: QR 1.09 × 5 = QR 5.45",
+    "mistake": "Writing 1.2 m or 0.012 m."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Share QR 16.65 into 5 equal parts.",
+   "ask": "How much did Huan save each week?",
+   "look_for": {
+    "right": "QR 3.33",
+    "mistake": "Multiplying: QR 83.25."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Eva jumped twice as far, so halve 4.6 m.",
+   "ask": "How far did Jack jump?",
+   "look_for": {
+    "right": "2.3 m",
+    "mistake": "Doubling: 9.2 m."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the price of 1 can at each shop.",
+   "ask": "Which shop is cheaper for one can?",
+   "look_for": {
+    "right": "A: QR 4.68. B: QR 4.67. Shop B is cheaper (by 1 dirham).",
+    "mistake": "Choosing Shop A because it sells more cans."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"slug": "pk-continue-patterns-beyond-10-14-20",
+ "slides": [
+  {"n": 1, "say": "Today we find the missing number to 20.", "ask": "What comes after 14?", "look_for": {"right": "15 comes after 14.", "mistake": "Says 51: mixes up the digits."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Where is the ball on the table?", "look_for": {"right": "1: the right picture · 2: the cylinder · 3: 13 · 4: 3", "mistake": "Circles the ball under the table."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many counters?", "look_for": {"right": "1: the right picture · 2: the cylinder · 3: 13 · 4: 3", "mistake": "Circles 3: misses the full ten."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many cubes?", "look_for": {"right": "A: 15 · B: 15", "mistake": "Circles 5: misses the ten."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is 1 more than 14?", "look_for": {"right": "A: 15 · B: 15", "mistake": "Circles 13: goes back."}},
+  {"n": 6, "say": "Each tower is 1 more than the one before.", "ask": "What comes before 16?", "look_for": {"right": "15 comes before 16.", "mistake": "Mixes up before and after."}},
+  {"n": 7, "say": "The kangaroo takes a tower.", "ask": "Which tower is missing?", "look_for": {"right": "15. 15 comes after 14 and before 16.", "mistake": "Guesses by size."}},
+  {"n": 8, "say": "The kangaroo takes a different tower.", "ask": "Which tower is missing?", "look_for": {"right": "18. 18 comes after 17 and before 19.", "mistake": "Says 19: the next tower."}},
+  {"n": 9, "say": "10, 11, 12, then a gap.", "ask": "Which tower is missing?", "look_for": {"right": "13. 13 comes after 12 and before 14.", "mistake": "Guesses by size."}},
+  {"n": 10, "say": "Let's find the numbers next to 16.", "ask": "What comes before 16?", "look_for": {"right": "16 comes after 15 and before 17.", "mistake": "Swaps before and after."}},
+  {"n": 11, "say": "Let's find the numbers next to 12.", "ask": "What comes before 12?", "look_for": {"right": "12 comes after 11 and before 13.", "mistake": "Says 10 before 12."}},
+  {"n": 12, "say": "Put the towers in order.", "ask": "Which tower is first?", "look_for": {"right": "14, 15, 16, 17 (shortest first).", "mistake": "Orders by color."}},
+  {"n": 13, "say": "Look at the birthday cards.", "ask": "Which card is missing?", "look_for": {"right": "16 is missing: 15, 16, 17.", "mistake": "Says 17: the card after the gap."}},
+  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "Which tower is missing?", "look_for": {"right": "1: 14 · 2: 16", "mistake": "Circles 17: the tower after the gap."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What comes after 15?", "look_for": {"right": "1: 14 · 2: 16", "mistake": "Circles 18: skips a number."}},
+  {"n": 16, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "13: 13 comes after 12 and before 14.", "mistake": "Says 14: the tower after the gap."}},
+  {"n": 17, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 17: picks a number already in the row."}},
+  {"n": 18, "say": "Look at the numbers.", "ask": "What comes after 19?", "look_for": {"right": "20.", "mistake": "Circles 18: the number before."}},
+  {"n": 19, "say": "Look at the numbers.", "ask": "What comes before 20?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 21: the number after."}},
+  {"n": 20, "say": "Color the missing tower.", "ask": "How many cubes will you color?", "look_for": {"right": "17 cubes: 10 yellow and 7 blue.", "mistake": "Colors the wrong number of cubes."}}
+ ]}

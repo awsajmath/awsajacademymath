@@ -1,0 +1,203 @@
+{
+ "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide a whole number by a unit fraction.",
+   "ask": "What does 3 ÷ 1/4 mean?",
+   "look_for": {
+    "right": "How many quarters are in 3? 12.",
+    "mistake": "Thinking the answer must be smaller than 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many minutes from 1:50 to 2:35?",
+   "look_for": {
+    "right": "1: 42 · 2: 6,500 · 3: 45 minutes · 4: 26 cm",
+    "mistake": "Writing 85 minutes by subtracting 150 from 235."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the perimeter of a 9 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 42 · 2: 6,500 · 3: 45 minutes · 4: 26 cm",
+    "mistake": "Writing 36, the area."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many quarters make 1 whole?",
+   "look_for": {
+    "right": "5: 4 · 6: 3 · 7: 15",
+    "mistake": "Says 1 for A: counts the whole as 1 part, not 4 quarters."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many thirds make 1 whole?",
+   "look_for": {
+    "right": "5: 4 · 6: 3 · 7: 15",
+    "mistake": "Writes 1/3 for B: names one part, not how many thirds fit in 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Dividing by a unit fraction asks how many fit.",
+   "ask": "How many quarters are in 1 whole?",
+   "look_for": {
+    "right": "4 quarters",
+    "mistake": "Halving or quartering the whole number."
+   }
+  },
+  {
+   "n": 7,
+   "say": "There are 3 thirds in each whole.",
+   "ask": "How many thirds are in 2?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writing 2/3 by multiplying 2 × 1/3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "There are 4 quarters in each whole.",
+   "ask": "How many quarters are in 3?",
+   "look_for": {
+    "right": "12 · 12 × 1/4 = 3",
+    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting quarters in 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count the hops of 1/5 on the number line.",
+   "ask": "How many fifths are in 2?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Counting the hops to 1 only: 5."
+   }
+  },
+  {
+   "n": 10,
+   "say": "There are 2 halves in each whole.",
+   "ask": "How many halves are in 4?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writing 2 by halving 4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "There are 3 thirds in each whole.",
+   "ask": "How many thirds are in 3?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 1: does 3 ÷ 3, dividing by 3, not by 1/3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each person eats 1/4 cup.",
+   "ask": "How many people can eat?",
+   "look_for": {
+    "right": "8 people (2 ÷ 1/4 = 8)",
+    "mistake": "Writing 1/2 cup by dividing 2 by 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check by multiplying back.",
+   "ask": "What is 5 ÷ 1/2?",
+   "look_for": {
+    "right": "10 · 10 × 1/2 = 5",
+    "mistake": "Writing 2.5 by halving."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many fifths are in 1?",
+   "look_for": {
+    "right": "1: 5 · 2: 8 · 3: 12 · 4: 24 cups (4 ÷ 1/6 = 24)",
+    "mistake": "Writes 1/5 for 1: names one part, not how many fifths fit in 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many cups of 1/6 L are in 4 L?",
+   "look_for": {
+    "right": "1: 5 · 2: 8 · 3: 12 · 4: 24 cups (4 ÷ 1/6 = 24)",
+    "mistake": "Writing 4/6 L."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many fifths are in 3?",
+   "look_for": {
+    "right": "1: 15 · 2: 12 pieces (4 ÷ 1/3 = 12)",
+    "mistake": "Writes 3/5 for 1: multiplies 3 × 1/5 instead of counting fifths in 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "There are 2 halves in each whole.",
+   "ask": "How many halves are in 3?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 1.5: finds half of 3, not how many halves are in 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find how many halves are in 6.",
+   "ask": "What is 6 ÷ 1/2?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 3: finds half of 6, not how many halves are in 6."
+   }
+  },
+  {
+   "n": 19,
+   "say": "There are 5 fifths in each meter.",
+   "ask": "How many pieces are there?",
+   "look_for": {
+    "right": "15 pieces (3 ÷ 1/5 = 15)",
+    "mistake": "Writing 3/5 m."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Thirds are smaller than halves, so more fit.",
+   "ask": "Which answer is greater?",
+   "look_for": {
+    "right": "5 ÷ 1/3 (15 is greater than 10: thirds are smaller, so more fit)",
+    "mistake": "Choosing 5 ÷ 1/2 because 1/2 is bigger."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the hops of 1/8.",
+   "ask": "How many eighths are in 2?",
+   "look_for": {
+    "right": "16",
+    "mistake": "Writes 8: counts the hops to 1 only, not all the way to 2."
+   }
+  },
+  {
+   "n": 22,
+   "say": "There are 3 thirds in each cup.",
+   "ask": "How many bowls are there?",
+   "look_for": {
+    "right": "18 bowls (6 ÷ 1/3 = 18)",
+    "mistake": "Writing 2 by dividing 6 by 3."
+   }
+  }
+ ]
+}

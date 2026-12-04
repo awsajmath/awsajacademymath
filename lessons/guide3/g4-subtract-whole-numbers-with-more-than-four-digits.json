@@ -1,0 +1,158 @@
+{
+ "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we subtract numbers with more than 4 digits in columns.",
+   "ask": "Which column do we start with?",
+   "look_for": {
+    "right": "The ones, on the right.",
+    "mistake": "Starts on the left."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 56 ÷ 7?",
+   "look_for": {
+    "right": "1: 8 · 2: 837 · 3: 70,000 · 4: 120",
+    "mistake": "Writes 9 or 49 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 56 ÷ 7?",
+   "look_for": {
+    "right": "1: 8 · 2: 837 · 3: 70,000 · 4: 120",
+    "mistake": "Writes 9 or 49 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5,841 − 1,920?",
+   "look_for": {
+    "right": "5: 3,921 · 6: 10 · 7: 4",
+    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 5,841 − 1,920?",
+   "look_for": {
+    "right": "5: 3,921 · 6: 10 · 7: 4",
+    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do when the top digit is too small?",
+   "look_for": {
+    "right": "Exchange 1 from the next column for 10.",
+    "mistake": "Takes the top digit from the bottom digit."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start with the ones and go left.",
+   "ask": "What is 36,582 − 13,201?",
+   "look_for": {
+    "right": "23,381",
+    "mistake": "Starts on the left."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Line up the ones first.",
+   "ask": "What is 31,534 − 3,274?",
+   "look_for": {
+    "right": "28,260",
+    "mistake": "Writes 4 in the tens: takes 3 from 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "There is a 0, so we exchange across it.",
+   "ask": "What is 30,723 − 4,516?",
+   "look_for": {
+    "right": "26,207",
+    "mistake": "Writes 4 in the thousands: does not exchange."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Top subtract bottom in each column.",
+   "ask": "What is 4,214 − 2,539?",
+   "look_for": {
+    "right": "1,675",
+    "mistake": "Writes 2,325: takes the smaller digit from the larger."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check which digit is on top in each column.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "False. 68,945 − 34,758 = 34,187.",
+    "mistake": "Circles True: takes the smaller digit from the larger."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Put ones under ones.",
+   "ask": "How much money is left?",
+   "look_for": {
+    "right": "QR 19,058",
+    "mistake": "Lines up 3,600 on the left."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Add the answer back to check.",
+   "ask": "What is 10,000 − 6,727?",
+   "look_for": {
+    "right": "a) 3,273",
+    "mistake": "Picks b) 4,273: forgets an exchange."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "1: 35,211 · 2: 27,808 · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 4,857 · 7: Jack: 19,415; total: 75,305",
+    "mistake": "Starts on the left."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "1: 35,211 · 2: 27,808 · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 4,857 · 7: Jack: 19,415; total: 75,305",
+    "mistake": "Starts on the left."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 52,413 − 18,265?",
+   "look_for": {
+    "right": "1: 34,148 · 2: 6,544",
+    "mistake": "Takes the smaller digit from the larger."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Top subtract bottom in each column.",
+   "ask": "Is Rosie right?",
+   "look_for": {
+    "right": "False. 45,541 − 25,865 = 19,676.",
+    "mistake": "Circles True: takes the smaller digit from the larger."
+   }
+  }
+ ]
+}

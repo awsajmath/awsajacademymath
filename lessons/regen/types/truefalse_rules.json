@@ -1,0 +1,69 @@
+{
+ "rules": [
+  {
+   "type": "tf_round",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?(?:[\\d,]+ rounds to [\\d,]+ \\(nearest [\\d,]+\\)|[\\d,]+ rounded to the nearest [\\d,]+ is [\\d,]+)",
+   "grades": "G2 G3 G4 G5",
+   "number": "([\\d,]+) round",
+   "params": {
+    "place": [
+     "nearest ([\\d,]+)",
+     1,
+     "int"
+    ]
+   },
+   "exclude": "rounds to 0\\b"
+  },
+  {
+   "type": "tf_moreless",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?\\b(?:1|10|100|1,000|10,000|100,000) (?:more|less) than [\\d,]+ is [\\d,]+",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "(?:more|less) than ([\\d,]+)",
+   "params": {
+    "delta": [
+     "\\b(1|10|100|1,000|10,000|100,000) (more|less) than",
+     1,
+     "int"
+    ],
+    "dir": [
+     "\\b(1|10|100|1,000|10,000|100,000) (more|less) than",
+     2,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "tf_compare",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?(?:^|[^\\d,])[\\d,]+ (?:[<>]|is (?:greater|less) than) [\\d,]+",
+   "exclude": "\\d{2,},\\d{3},\\d{3}",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "([\\d,]+) (?:[<>]|is (?:greater|less) than)"
+  },
+  {
+   "type": "tf_partition",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?(?<!\\+ )(?<![\\d,])[\\d,]+ = [\\d,]+(?: \\+ [\\d,]+)+",
+   "exclude": "\\+ [\\d,]+ = [\\d,]+ \\+",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "([\\d,]+) = [\\d,]+ \\+"
+  },
+  {
+   "type": "tf_partition",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?(?:[\\d,]+(?: \\+ [\\d,]+)+ = [\\d,]+|missing number is \\d+\\b.*= \\d+ \\+ \\d+)",
+   "exclude": "\\+ [\\d,]+ = [\\d,]+ \\+",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "(?:\\+ [\\d,]+ = |missing number is )([\\d,]+)"
+  },
+  {
+   "type": "tf_place",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?\\bIn [\\d,]+, the \\d is \\d+ (?:ones|tens|hundreds)",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "In ([\\d,]+),"
+  },
+  {
+   "type": "tf_place",
+   "match": "^(?=.*(?:True or False|Is \\w+ correct)).*?(?:\\b\\d+ tens? and \\d ones? is \\d+|\\b\\d+ groups of 10 (?:and \\d+ more )?is \\d+|\\b\\d+ tens? is (?:equal to )?\\d+|number with \\d+ tens\\..*That is \\d+|\\b\\d ones and \\d tens\\..*number is \\d+)",
+   "exclude": "and \\d{2} ones",
+   "grades": "K G1 G2 G3 G4 G5"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "g2-compare-numbers-to-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare numbers to 1,000.",
+   "ask": "Which place do we compare first?",
+   "look_for": {
+    "right": "The hundreds.",
+    "mistake": "Comparing the ones first."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 45 + 30?",
+   "look_for": {
+    "right": "1: 75 · 2: 15 · 3: 200 · 4: 56",
+    "mistake": "Writing 48: adding 3 ones, not 3 tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 50 more than 150?",
+   "look_for": {
+    "right": "1: 75 · 2: 15 · 3: 200 · 4: 56",
+    "mistake": "Writes 155 for box 3: adds 5 ones, not 5 tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Which is greater, 64 or 46?",
+   "look_for": {
+    "right": "A: 64 · B: 305 · C: <",
+    "mistake": "Circling 46 because it has 6 ones."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which sign goes between 38 and 83?",
+   "look_for": {
+    "right": "A: 64 · B: 305 · C: <",
+    "mistake": "Writes > for C: compares the ones, 8 and 3, not the tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Compare the hundreds first, then the tens, then the ones.",
+   "ask": "Why is 476 greater than 467?",
+   "look_for": {
+    "right": "7 tens is more than 6 tens.",
+    "mistake": "Looking at the ones first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "3 hundreds is more than 2 hundreds.",
+   "ask": "Which number is greater?",
+   "look_for": {
+    "right": "A. 324 is greater than 267: 3 hundreds is more than 2 hundreds.",
+    "mistake": "Choosing B because it has 6 tens and 7 ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The hundreds are the same, so I compare the tens.",
+   "ask": "Which sign goes between 401 and 426?",
+   "look_for": {
+    "right": "401 < 426",
+    "mistake": "Writing > because of the 6 ones."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The hundreds are the same, so compare the tens.",
+   "ask": "Which sign goes between 531 and 517?",
+   "look_for": {
+    "right": "531 > 517",
+    "mistake": "Writing < because of the 7 ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The hundreds are the same; 7 tens is more than 6 tens.",
+   "ask": "Which sign goes between 476 and 467?",
+   "look_for": {
+    "right": "476 > 467",
+    "mistake": "Writing < because of the 7 ones."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at the hundreds, then the tens.",
+   "ask": "Which numbers are greater than 350?",
+   "look_for": {
+    "right": "700, 396 and 400",
+    "mistake": "Circles 342: sees 3 hundreds but does not compare the tens, 4 and 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The hundreds are the same, so compare the tens.",
+   "ask": "Is 328 less than or greater than 344?",
+   "look_for": {
+    "right": "328 is less than 344",
+    "mistake": "Choosing greater because of the 8 ones."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The hundreds are the same; 5 tens is less than 6 tens.",
+   "ask": "Which sign goes between 153 and 160?",
+   "look_for": {
+    "right": "153 < 160",
+    "mistake": "Writing > because 3 ones is more than 0."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which sign goes between 295 and 372?",
+   "look_for": {
+    "right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641",
+    "mistake": "Writing > because of the 9 tens."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which sign goes between 614 and 641?",
+   "look_for": {
+    "right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641",
+    "mistake": "Writing = because the digits are the same."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which sign goes between 538 and 583?",
+   "look_for": {
+    "right": "1: 538 < 583 · 2: 540 and 454",
+    "mistake": "Writing > for 538 and 583."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Compare the hundreds, not the number of counters.",
+   "ask": "Which number is greater?",
+   "look_for": {
+    "right": "A (203 > 198)",
+    "mistake": "Choosing B because it has more counters."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the hundreds, and remember 66 has no hundreds.",
+   "ask": "Which numbers are less than 718?",
+   "look_for": {
+    "right": "634, 715 and 66",
+    "mistake": "Missing 66."
+   }
+  },
+  {
+   "n": 19,
+   "say": "300 + 90 + 2 makes 392.",
+   "ask": "Which sign goes between 392 and 300 + 90 + 2?",
+   "look_for": {
+    "right": "= (300 + 90 + 2 = 392)",
+    "mistake": "Writing > because there are more digits."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look at the hundreds first.",
+   "ask": "Which number is the greatest?",
+   "look_for": {
+    "right": "849",
+    "mistake": "Circling 498 because of the 9 tens."
+   }
+  },
+  {
+   "n": 21,
+   "say": "200 has 2 hundreds; 185 has 1 hundred.",
+   "ask": "Which film is longer?",
+   "look_for": {
+    "right": "Film A. 200 has 2 hundreds; 185 has 1 hundred.",
+    "mistake": "Choosing Film B because of the 8 tens."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The hundreds are the same, so compare the tens.",
+   "ask": "What digit makes it true?",
+   "look_for": {
+    "right": "0 or 1 (the tens must be less than 2)",
+    "mistake": "Writes 3: makes 634, which is more than 621."
+   }
+  }
+ ]
+}

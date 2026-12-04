@@ -1,0 +1,203 @@
+{
+ "slug": "g4-compare-and-order-fractions-greater-than-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare and order fractions greater than 1.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare and order fractions greater than 1.",
+    "mistake": "Compares only the numerators: says 12/5 = 12/8."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 576 + 249?",
+   "look_for": {
+    "right": "1: 49 · 2: 100 · 3: 35 · 4: 825",
+    "mistake": "Writes 815: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 576 + 249?",
+   "look_for": {
+    "right": "1: 49 · 2: 100 · 3: 35 · 4: 825",
+    "mistake": "Writes 815: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many wholes in 9/4?",
+   "look_for": {
+    "right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7",
+    "mistake": "Says 1: stops after the first 4 quarters."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many wholes in 9/4?",
+   "look_for": {
+    "right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7",
+    "mistake": "Says 1: stops after the first 4 quarters."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which is greater, 2 1/5 or 1 7/8?",
+   "look_for": {
+    "right": "2 1/5, because 2 wholes is more than 1 whole.",
+    "mistake": "Picks 1 7/8 because 7/8 is bigger than 1/5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The denominators are the same, so compare the numerators.",
+   "ask": "Which is greater, 11/7 or 9/7?",
+   "look_for": {
+    "right": "11/7 > 9/7",
+    "mistake": "Writes <: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Make the denominators the same: 7/5 is 14/10.",
+   "ask": "Which is greater, 7/5 or 13/10?",
+   "look_for": {
+    "right": "7/5 = 14/10, so 7/5 > 13/10",
+    "mistake": "Says 13/10: compares only the numerators."
+   }
+  },
+  {
+   "n": 9,
+   "say": "For mixed numbers, compare the wholes first.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "1 7/8, 2 1/5, 4 3/4",
+    "mistake": "Orders by the fractions: puts 2 1/5 first."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The denominators are the same, so compare the numerators.",
+   "ask": "Which sign goes between 7/4 and 9/4?",
+   "look_for": {
+    "right": "7/4 < 9/4",
+    "mistake": "Writes >: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's change 5/3 into ninths first.",
+   "ask": "Which sign goes between 5/3 and 15/9?",
+   "look_for": {
+    "right": "5/3 = 15/9, so 5/3 = 15/9",
+    "mistake": "Writes <: compares only the numerators."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The wholes are the same, so compare the fractions.",
+   "ask": "Which is greater, 2 3/4 or 2 7/12?",
+   "look_for": {
+    "right": "3/4 = 9/12, so 2 3/4 > 2 7/12",
+    "mistake": "Says 2 7/12: compares only the numerators."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The numerators are the same, so look at the size of the parts.",
+   "ask": "Is Sara right?",
+   "look_for": {
+    "right": "No. Fifths are bigger than eighths, so 12/5 > 12/8.",
+    "mistake": "Agrees with Sara because 12 = 12."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5/3 = 10/6, so 5/3 > 9/6 · 2: 7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5 · 3: Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
+    "mistake": "Compares only the numerators."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5/3 = 10/6, so 5/3 > 9/6 · 2: 7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5 · 3: Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
+    "mistake": "Compares only the numerators."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which is greater, 5/2 or 9/4?",
+   "look_for": {
+    "right": "5/2 = 10/4, so 5/2 > 9/4",
+    "mistake": "Says 9/4: compares only the numerators."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Same bottom number, so look at the top numbers.",
+   "ask": "Which signs go in the 2 boxes?",
+   "look_for": {
+    "right": "7/4 < 11/4 and 13/9 > 10/9",
+    "mistake": "Writes > for the first one: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the whole numbers first.",
+   "ask": "Who has more juice?",
+   "look_for": {
+    "right": "Omar: 3 wholes is more than 2 wholes.",
+    "mistake": "Says Ali: compares 5/8 and 1/8 only."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Descending means start with the greatest.",
+   "ask": "What is the order from greatest to smallest?",
+   "look_for": {
+    "right": "15/6, 7/3, 1 1/3, 5/6 (in sixths: 15, 14, 8, 5)",
+    "mistake": "Writes the order with the smallest first."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Ascending means start with the smallest.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "1 3/8, 3/2, 9/4, 2 1/2 (in eighths: 11, 12, 18, 20)",
+    "mistake": "Puts 3/2 first: thinks small numbers make a small fraction."
+   }
+  },
+  {
+   "n": 21,
+   "say": "A bigger top number can still be a smaller fraction.",
+   "ask": "Is 9/8 greater than 5/3?",
+   "look_for": {
+    "right": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5.",
+    "mistake": "Agrees with Omar because 9 is greater than 5."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change 3/7 to 6/14, then compare.",
+   "ask": "Which is greater, 2 3/7 or 2 9/14?",
+   "look_for": {
+    "right": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+    "mistake": "Writes > without changing 3/7 to fourteenths."
+   }
+  }
+ ]
+}

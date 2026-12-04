@@ -1,0 +1,248 @@
+{
+ "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see that a digit is worth 10 times as much one place to the left.",
+   "ask": "What happens to a digit's value one place to the left?",
+   "look_for": {
+    "right": "It is worth 10 times as much.",
+    "mistake": "Says 100 times for one place."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 9?",
+   "look_for": {
+    "right": "1: 63 · 2: 46,000 · 3: 834 · 4: 26 cm",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 9?",
+   "look_for": {
+    "right": "1: 63 · 2: 46,000 · 3: 834 · 4: 26 cm",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 3,482?",
+   "look_for": {
+    "right": "5: 400 · 6: 10 tens · 7: 70",
+    "mistake": "Writes 4 in box A: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 4 in 3,482?",
+   "look_for": {
+    "right": "5: 400 · 6: 10 tens · 7: 70",
+    "mistake": "Writes 4 in box A: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is one tenth of 300?",
+   "look_for": {
+    "right": "30: one place to the right is ÷ 10.",
+    "mistake": "Says 3: moves 2 places."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The 5 moves one place to the left.",
+   "ask": "How many times 50 is 500?",
+   "look_for": {
+    "right": "10 times",
+    "mistake": "Says 100 times: counts the zeros wrong."
+   }
+  },
+  {
+   "n": 8,
+   "say": "One tenth means ÷ 10: one place to the right.",
+   "ask": "What is one tenth of 7,000?",
+   "look_for": {
+    "right": "700",
+    "mistake": "Writes 70: moves 2 places."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Think how many 70s make 700.",
+   "ask": "What is 700 ÷ 70?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writes 1 or 7: looks only at the digit 7."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The 4 moves from the tens to the hundreds.",
+   "ask": "How many times 40 is 400?",
+   "look_for": {
+    "right": "10 times",
+    "mistake": "Writes 100: counts 2 places."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Same digit, different place, different value.",
+   "ask": "What is the 4 in the tens worth?",
+   "look_for": {
+    "right": "40; it is 10 times as much.",
+    "mistake": "Says both 4s are worth the same."
+   }
+  },
+  {
+   "n": 12,
+   "say": "10 times moves each digit one place to the left.",
+   "ask": "What is 10 times 600?",
+   "look_for": {
+    "right": "6,000",
+    "mistake": "Writes 60,000: moves 2 places."
+   }
+  },
+  {
+   "n": 13,
+   "say": "One tenth moves each digit one place to the right.",
+   "ask": "What is one tenth of 2,000?",
+   "look_for": {
+    "right": "200",
+    "mistake": "Writes 20: moves 2 places."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Count the places the 3 moves.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3,000 is 10 times 300.",
+    "mistake": "Says Yes because 3,000 is a big number."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How many times 60 is 600?",
+   "look_for": {
+    "right": "1: 10 (600 = 10 × 60) · 2: 10 (8,000 = 10 × 800) · 3: 10 (70 = 10 × 7)",
+    "mistake": "Writes 100: counts 2 places."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many times 60 is 600?",
+   "look_for": {
+    "right": "1: 10 (600 = 10 × 60) · 2: 10 (8,000 = 10 × 800) · 3: 10 (70 = 10 × 7)",
+    "mistake": "Writes 100: counts 2 places."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which 4 is worth one tenth of 400?",
+   "look_for": {
+    "right": "1: b) 19,542 · 2: 3,507",
+    "mistake": "Circles d) 51,409: picks the 4 in the same place."
+   }
+  },
+  {
+   "n": 18,
+   "say": "10 times moves the 8 one place to the left.",
+   "ask": "What is 10 times 80?",
+   "look_for": {
+    "right": "800",
+    "mistake": "Writes 8,000: moves 2 places."
+   }
+  },
+  {
+   "n": 19,
+   "say": "One tenth moves the 9 one place to the right.",
+   "ask": "What is one tenth of 900?",
+   "look_for": {
+    "right": "90",
+    "mistake": "Writes 9: moves 2 places."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Read the column for each 6.",
+   "ask": "What is each 6 worth?",
+   "look_for": {
+    "right": "6,000 and 600",
+    "mistake": "Writes 6 and 6: gives the digit, not the value."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The 6 in 4,365 is worth 60.",
+   "ask": "Which number has a 6 worth 600?",
+   "look_for": {
+    "right": "a) 2,618",
+    "mistake": "Circles b) 6,203: picks the biggest number."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The 4 in 8,240 is worth 40.",
+   "ask": "Which number has a 4 worth 400?",
+   "look_for": {
+    "right": "6,412",
+    "mistake": "Circles 4,179: that 4 is 100 times as much."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Think how many 400s make 4,000.",
+   "ask": "What is 4,000 ÷ 400?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writes 4 or 100: looks at the digits only."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Each arrow moves the digit one place to the left.",
+   "ask": "What goes in the 2 boxes?",
+   "look_for": {
+    "right": "300, 3,000",
+    "mistake": "Writes 3,000 in the first box: moves 2 places."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The 2 moves one place to the left.",
+   "ask": "How many times 20 is 200?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writes 100: counts 2 places."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Read the column heads for each 7.",
+   "ask": "How many times 700 is 7,000?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Mixes up the places and writes 100."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Look at the values, not the digits.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "No. 800 ÷ 80 = 10.",
+    "mistake": "Says Yes because both numbers have an 8."
+   }
+  }
+ ]
+}

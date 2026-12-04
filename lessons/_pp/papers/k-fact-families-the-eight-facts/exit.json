@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fact families - the eight facts",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Fact_families_the_eight_facts-exit-1",
+   "n": 1,
+   "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts.",
+   "kind": "text",
+   "answer_line": "7 − 2 = ___       7 − 5 = ___",
+   "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
+   "source_lesson": {
+    "title": "Fact families - the eight facts",
+    "url": "lessons/k-fact-families-the-eight-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 − 2 = 5, 7 − 5 = 2",
+   "answer_full": "7 − 2 = 5, 7 − 5 = 2",
+   "svg": "<svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 168 164.4\" width=\"168\" height=\"164.4\"><line x1=\"84.0\" y1=\"38\" x2=\"38\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"84.0\" y1=\"38\" x2=\"130\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"84.0\" cy=\"38\" r=\"34\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"84.0\" y=\"48.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">7</text><circle cx=\"38\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"38\" y=\"137.20000000000002\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">2</text><circle cx=\"130\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"130\" y=\"137.20000000000002\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">5</text></svg>",
+   "work": "<p class=\"frame\" style=\"white-space:nowrap\"><span style=\"display:inline-block;min-width:44%;text-align:right\">7 − 2 = <span class=\"box sm\"></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style=\"display:inline-block;min-width:44%;text-align:left\">7 − 5 = <span class=\"box sm\"></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 2 subtract facts.",
+    "ell": "Read the question aloud. Point to the whole and the parts.",
+    "tier2": "Counters on the model allowed."
+   }
+  },
+  {
+   "id": "K_Fact_families_the_eight_facts-exit-2",
+   "n": 2,
+   "prompt": "8 − 3 = 5, so 3 − 8 = 5. True or false?",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"8 − 3 = 5, so 3 − 8 = 5. True or false?\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
+   "source_lesson": {
+    "title": "Fact families - the eight facts",
+    "url": "lessons/k-fact-families-the-eight-facts/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. The whole (8) must come first. 3 − 8 does not work",
+   "answer_full": "False. The whole (8) must come first. 3 − 8 does not work",
+   "svg": "<svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 144 136.8\" width=\"144\" height=\"136.8\"><line x1=\"72.0\" y1=\"32\" x2=\"32\" y2=\"104.8\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"72.0\" y1=\"32\" x2=\"112\" y2=\"104.8\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"72.0\" cy=\"32\" r=\"28\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"72.0\" y=\"41.36\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">8</text><circle cx=\"32\" cy=\"104.8\" r=\"28\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"32\" y=\"114.16\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">3</text><circle cx=\"112\" cy=\"104.8\" r=\"28\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"112\" y=\"114.16\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">5</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check: does subtraction swap?",
+    "ell": "Forced choice: “True or false?”",
+    "tier2": "Try it with 3 counters: can you take away 8?"
+   }
+  }
+ ]
+}

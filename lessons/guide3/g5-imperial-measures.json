@@ -1,0 +1,185 @@
+{
+ "slug": "g5-imperial-measures",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we convert imperial units like feet, pounds and gallons.",
+   "ask": "How many ounces are in 1 pound?",
+   "look_for": {
+    "right": "16 ounces",
+    "mistake": "Saying 12 ounces."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "If 5 miles is about 8 km, what is 10 miles?",
+   "look_for": {
+    "right": "1: 48 · 2: 16 · 3: 490 · 4: 100",
+    "mistake": "Writing 13 by adding 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 2,450 ÷ 5?",
+   "look_for": {
+    "right": "1: 48 · 2: 16 · 3: 490 · 4: 100",
+    "mistake": "Writing 49 or 4,900."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 16 × 3?",
+   "look_for": {
+    "right": "5: 60 · 6: 48 · 7: centimeter",
+    "mistake": "Writes 38 for B: writes the 8 from 6 × 3 = 18 but drops the 1 ten."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which unit is metric?",
+   "look_for": {
+    "right": "5: 60 · 6: 48 · 7: centimeter",
+    "mistake": "Circles foot for C: mixes up metric units (10s and 100s) with imperial ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Big unit to small unit, multiply; small to big, divide.",
+   "ask": "How many pints are in 1 gallon?",
+   "look_for": {
+    "right": "8 pints",
+    "mistake": "Saying 4 pints."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Imperial units are feet, inches, pounds, ounces, gallons and pints.",
+   "ask": "Which units are imperial?",
+   "look_for": {
+    "right": "pound, ounce, inch",
+    "mistake": "Circles liter: mixes it up with pints and gallons, but a liter is metric."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each foot is 12 inches.",
+   "ask": "What is 10 × 12?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writing 22 by adding."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Pounds are bigger, so divide by 16.",
+   "ask": "What is 240 ÷ 16?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Multiplying: 3,840."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each gallon is 8 pints.",
+   "ask": "What is 40 ÷ 8?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writing 320 by multiplying."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change the feet to inches, then add the inches.",
+   "ask": "How many inches tall is Omar?",
+   "look_for": {
+    "right": "60; 68",
+    "mistake": "Writing 58 by using 10 inches in a foot."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change 96 ounces to pounds.",
+   "ask": "Which is more, 14 pounds or 96 ounces?",
+   "look_for": {
+    "right": "> (96 ounces = 6 pounds)",
+    "mistake": "Writing < because 96 > 14."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check 1 inch against 2.5 cm on a ruler.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False: 1 inch ≈ 2.5 cm (approximately)",
+    "mistake": "Says true: misses that 1 inch is only about 2.5 cm, not exactly."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many pints are in 3 gallons?",
+   "look_for": {
+    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "mistake": "Dividing: 3 ÷ 8."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many pints are in the tank?",
+   "look_for": {
+    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "mistake": "Changing all 16 gallons to pints."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 7 × 12?",
+   "look_for": {
+    "right": "1: 84 · 2: 10",
+    "mistake": "Writes 19 for 1: adds 12 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each pound is 16 ounces.",
+   "ask": "What is 7 × 16?",
+   "look_for": {
+    "right": "112",
+    "mistake": "Writing 23 by adding."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Change 3 feet to inches.",
+   "ask": "Is 36 inches more or less than 40 inches?",
+   "look_for": {
+    "right": "< (3 feet = 36 inches)",
+    "mistake": "Writing > because feet sound bigger."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change to inches, then multiply by 2.5.",
+   "ask": "About how tall is Sara in cm?",
+   "look_for": {
+    "right": "62 inches ≈ 155 cm",
+    "mistake": "Using 5.2 feet as 52 inches."
+   }
+  },
+  {
+   "n": 20,
+   "say": "2 pounds is 32 ounces.",
+   "ask": "How many ounces in all?",
+   "look_for": {
+    "right": "36 ounces (32 + 4)",
+    "mistake": "Writing 24 by using 10 ounces in a pound."
+   }
+  }
+ ]
+}

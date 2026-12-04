@@ -1,0 +1,158 @@
+{
+ "slug": "g5-reasoning-tasks",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we explain our thinking with math.",
+   "ask": "How many examples show something is not always true?",
+   "look_for": {
+    "right": "Just 1.",
+    "mistake": "Thinking many examples prove it is always true."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is always a parallelogram?",
+   "look_for": {
+    "right": "1: 63 · 2: rhombus · 3: 2,185 · 4: 7 eighths",
+    "mistake": "Chooses trapezoid: sees 1 pair of parallel sides, but a parallelogram needs 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,452 − 1,267?",
+   "look_for": {
+    "right": "1: 63 · 2: rhombus · 3: 2,185 · 4: 7 eighths",
+    "mistake": "Writing 2,215 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 0.5 + 0.25?",
+   "look_for": {
+    "right": "5: 0.75 · 6: odd · 7: 24",
+    "mistake": "Writes 0.30: adds 5 + 25 as if 0.5 were 5 hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is a multiple of 4: 18, 24 or 30?",
+   "look_for": {
+    "right": "5: 0.75 · 6: odd · 7: 24",
+    "mistake": "Chooses 18: thinks every even number is a multiple of 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Try examples, look for a pattern, then explain.",
+   "ask": "Is the sum of 2 odd numbers always even?",
+   "look_for": {
+    "right": "Always.",
+    "mistake": "Saying sometimes after one try."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Try a few pairs of odd numbers.",
+   "ask": "Is the sum always, sometimes or never even?",
+   "look_for": {
+    "right": "always (3 + 5 = 8, 7 + 9 = 16: the 2 odd ones make a pair)",
+    "mistake": "Says sometimes: guesses without trying pairs; the 2 left-over ones always make a pair."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Try multiplying by 1 or by 0.5.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
+    "mistake": "Agreeing that multiplying always makes it bigger."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Write each one as a decimal.",
+   "ask": "Which is the odd one out?",
+   "look_for": {
+    "right": "d) 0.05 (the others are all one half)",
+    "mistake": "Choosing 5/10 because it looks different."
+   }
+  },
+  {
+   "n": 10,
+   "say": "6 = 2 × 3.",
+   "ask": "Is a multiple of 6 always a multiple of 3?",
+   "look_for": {
+    "right": "always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
+    "mistake": "Says sometimes: does not see that 6 = 2 × 3, so 6s are always 3s."
+   }
+  },
+  {
+   "n": 11,
+   "say": "A square is a special rectangle.",
+   "ask": "Is a rectangle always a square?",
+   "look_for": {
+    "right": "sometimes (only when all 4 sides are equal)",
+    "mistake": "Says always: mixes it up with \"a square is always a rectangle\"."
+   }
+  },
+  {
+   "n": 12,
+   "say": "× 10 moves each digit 1 place to the left.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "False. Each digit moves 1 place to the left: 3.4 × 10 = 34.",
+    "mistake": "Agreeing with 3.40."
+   }
+  },
+  {
+   "n": 13,
+   "say": "List them in order so you miss none.",
+   "ask": "How many numbers can you make?",
+   "look_for": {
+    "right": "b) 6 (123, 132, 213, 231, 312, 321)",
+    "mistake": "Chooses 3: starts with each digit once (123, 213, 312) and misses the swaps."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "Does an even number always end in 0, 2, 4, 6 or 8?",
+   "look_for": {
+    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: d) 32 (the others are multiples of 6) · 4: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 5: False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths. · 6: 0.25, 25/100 and 2/8 · 7: 8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
+    "mistake": "Says sometimes: checks the first digit, like the 3 in 34, not the ones digit."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3/4 greater than 2/3?",
+   "look_for": {
+    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: d) 32 (the others are multiples of 6) · 4: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 5: False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths. · 6: 0.25, 25/100 and 2/8 · 7: 8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
+    "mistake": "Saying false without making the denominators the same."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Is the sum of 3 odd numbers always odd?",
+   "look_for": {
+    "right": "1: always · 2: True (0.60 > 0.58)",
+    "mistake": "Saying always even."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Try it with 1/2.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1/2 becomes 2/3 , and 2/3 is not equal to 1/2 .",
+    "mistake": "Agreeing that the fraction stays equal."
+   }
+  }
+ ]
+}

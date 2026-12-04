@@ -1,0 +1,176 @@
+{
+ "slug": "g4-estimate-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to estimate the size of an angle in degrees.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to estimate the size of an angle in degrees.",
+    "mistake": "Reads the angle as 150° when it is acute: does not name the type first."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 682 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 63 · 2: 3/6 · 3: 700 · 4: 425",
+    "mistake": "Writes 600: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 682 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 63 · 2: 3/6 · 3: 700 · 4: 425",
+    "mistake": "Writes 600: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is the angle acute, obtuse or reflex?",
+   "look_for": {
+    "right": "5: obtuse · 6: 45 · 7: 135",
+    "mistake": "Says acute: does not compare it with a right angle."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is the angle acute, obtuse or reflex?",
+   "look_for": {
+    "right": "5: obtuse · 6: 45 · 7: 135",
+    "mistake": "Says acute: does not compare it with a right angle."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do first when we estimate an angle?",
+   "look_for": {
+    "right": "Name the type, then find the closest benchmark: 45°, 90°, 135° or 180°.",
+    "mistake": "Guesses a number without naming the type first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The angle is a bit less than a right angle.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "b) 70°",
+    "mistake": "Picks c) 110°: thinks the angle is obtuse."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The line cuts the right angle into 2 equal parts.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writes 90: does not see the right angle is cut in half."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I look for a right angle inside this angle first.",
+   "ask": "About how big is the angle?",
+   "look_for": {
+    "right": "135 (accept 125 to 145)",
+    "mistake": "Writes 45: reads the small angle outside."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The angle is almost a straight line.",
+   "ask": "About how big is the angle?",
+   "look_for": {
+    "right": "165 (accept 150 to 175)",
+    "mistake": "Writes 90: does not compare with 180°."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The angle is a bit more than a right angle.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "b) 100°",
+    "mistake": "Picks a) 10°: does not see the angle is obtuse."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Name the type first: this angle is acute.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. The angle is acute: less than 90°. It is about 30°.",
+    "mistake": "Agrees with Tiny: does not compare the angle with 90°."
+   }
+  },
+  {
+   "n": 13,
+   "say": "A reflex angle is more than 180°.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 260°",
+    "mistake": "Picks b) 190°: does not see how big the turn is."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the best estimate for the angle?",
+   "look_for": {
+    "right": "c) 140°",
+    "mistake": "Picks a) 40°: does not see the angle is obtuse."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check all 4 angles against a square corner.",
+   "ask": "Which angles are about 90°?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only one angle: stops too early."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The angle is bigger than a square corner.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "more (bigger); 120 (accept 110 to 130)",
+    "mistake": "Writes less: thinks the angle is smaller than 90°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The angle is a small acute angle.",
+   "ask": "About how big is the angle?",
+   "look_for": {
+    "right": "30 (accept 20 to 40)",
+    "mistake": "Writes 150: reads the angle outside."
+   }
+  }
+ ]
+}

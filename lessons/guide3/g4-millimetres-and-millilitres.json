@@ -1,0 +1,185 @@
+{
+ "slug": "g4-millimetres-and-millilitres",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to convert meters and millimeters, and liters and milliliters.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to convert meters and millimeters, and liters and milliliters.",
+    "mistake": "Uses 100 instead of 1,000: says 1 m = 100 mm."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which sign goes between 0.4 and 0.40?",
+   "look_for": {
+    "right": "1: 48 · 2: 25 · 3: = · 4: 387",
+    "mistake": "Writes <: thinks 0.40 is bigger."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which sign goes between 0.4 and 0.40?",
+   "look_for": {
+    "right": "1: 48 · 2: 25 · 3: = · 4: 387",
+    "mistake": "Writes <: thinks 0.40 is bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many mm are in 1 cm?",
+   "look_for": {
+    "right": "5: 3,000 · 6: 9 · 7: 10",
+    "mistake": "Writes 100: mixes up mm and cm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many mm are in 1 cm?",
+   "look_for": {
+    "right": "5: 3,000 · 6: 9 · 7: 10",
+    "mistake": "Writes 100: mixes up mm and cm."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we change L to mL?",
+   "look_for": {
+    "right": "Multiply by 1,000.",
+    "mistake": "Multiplies by 100."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Milli means a thousandth, so 1 L is 1,000 mL.",
+   "ask": "How many mL are in 3 L?",
+   "look_for": {
+    "right": "3,000 mL",
+    "mistake": "Writes 300 mL: multiplies by 100."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Small unit to big unit: divide by 1,000.",
+   "ask": "How many meters is 5,000 mm?",
+   "look_for": {
+    "right": "5 m",
+    "mistake": "Writes 50 m: divides by 100."
+   }
+  },
+  {
+   "n": 9,
+   "say": "2 L is 2,000 mL, then add 400 mL.",
+   "ask": "How many mL is 2 L 400 mL?",
+   "look_for": {
+    "right": "2,400 mL",
+    "mistake": "Writes 2,400 L or 240 mL."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply or divide by 1,000.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "2,000 mm; 6,000 mm; 9 m",
+    "mistake": "Writes 200 mm: multiplies by 100."
+   }
+  },
+  {
+   "n": 11,
+   "say": "L to mL: multiply. mL to L: divide.",
+   "ask": "What are 4 L in mL and 7,000 mL in L?",
+   "look_for": {
+    "right": "4,000 mL; 7 L",
+    "mistake": "Writes 400 mL: multiplies by 100."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change 1.5 L to mL before you compare.",
+   "ask": "Which capacity is greater?",
+   "look_for": {
+    "right": "1,500 mL; 1.5 L",
+    "mistake": "Picks 1,400 mL: compares 1,400 and 1.5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1 m is 1,000 mm.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 m = 1,000 mm.",
+    "mistake": "Agrees with Tiny: mixes up mm and cm."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "mistake": "Multiplies by 100 instead of 1,000."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "mistake": "Multiplies by 100 instead of 1,000."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many mL are in 15 L?",
+   "look_for": {
+    "right": "1: 15,000 mL · 2: 47.5 m",
+    "mistake": "Writes 1,500 mL: multiplies by 100."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check that there are more mm than m.",
+   "ask": "How many mm is 12 m?",
+   "look_for": {
+    "right": "12,000 mm",
+    "mistake": "Writes 1,200 mm: multiplies by 100."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Think about a real cup.",
+   "ask": "What is the best estimate for a cup?",
+   "look_for": {
+    "right": "b) 250 mL",
+    "mistake": "Picks c) 25 L: does not picture the size."
+   }
+  },
+  {
+   "n": 19,
+   "say": "0.5 L is half a liter, which is 500 mL.",
+   "ask": "How many mL is 2.5 L?",
+   "look_for": {
+    "right": "2,500 mL",
+    "mistake": "Writes 25 mL or 250 mL."
+   }
+  },
+  {
+   "n": 20,
+   "say": "45 m is 45,000 mm, so 45 is too big.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",
+    "mistake": "Agrees with Tiny: divides by 100."
+   }
+  }
+ ]
+}

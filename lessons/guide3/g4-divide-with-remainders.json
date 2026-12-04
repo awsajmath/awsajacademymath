@@ -1,0 +1,194 @@
+{
+ "slug": "g4-divide-with-remainders",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to divide a 4-digit number by a 1-digit number and write the remainder.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to divide a 4-digit number by a 1-digit number and write the remainder.",
+    "mistake": "Writes a remainder bigger than the divisor: 924 r 8 for ÷ 5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 785 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 9 · 3: 800 · 4: QR 0.95",
+    "mistake": "Writes 700: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 785 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 9 · 3: 800 · 4: QR 0.95",
+    "mistake": "Writes 700: rounds down when the tens digit is 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
+   "look_for": {
+    "right": "5: 3 remainder 1 · 6: True · 7: 5",
+    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
+   "look_for": {
+    "right": "5: 3 remainder 1 · 6: True · 7: 5",
+    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we know about the remainder?",
+   "look_for": {
+    "right": "It must be less than the divisor.",
+    "mistake": "Writes a remainder bigger than the divisor."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Make groups of 3 sticks and count what is left.",
+   "ask": "How many triangles, and how many sticks are left?",
+   "look_for": {
+    "right": "17 ÷ 3 = 5 r 2: 5 triangles, 2 sticks left",
+    "mistake": "Writes 4 r 5: leaves more than 3 sticks."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The last remainder has no next place, so it is the remainder.",
+   "ask": "What is 6,253 ÷ 4?",
+   "look_for": {
+    "right": "6,253 ÷ 4 = 1,563 r 1",
+    "mistake": "Forgets to exchange the remainders."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The remainder must be less than 5.",
+   "ask": "Is Mo right?",
+   "look_for": {
+    "right": "No. 4,628 ÷ 5 = 925 r 3",
+    "mistake": "Agrees with Mo: does not see that 8 is more than 5."
+   }
+  },
+  {
+   "n": 10,
+   "say": "2 ÷ 3 is 0 groups, so exchange the 2 thousands.",
+   "ask": "What is 2,357 ÷ 3?",
+   "look_for": {
+    "right": "2,357 ÷ 3 = 785 r 2",
+    "mistake": "Writes 1,785 r 2: counts a group in the thousands."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check that the remainder is less than 6.",
+   "ask": "What is 9,743 ÷ 6?",
+   "look_for": {
+    "right": "9,743 ÷ 6 = 1,623 r 5",
+    "mistake": "Forgets to exchange the remainder in one place."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The remainder is always less than the divisor.",
+   "ask": "What is the greatest remainder for ÷ 7?",
+   "look_for": {
+    "right": "6 · 3 · 8",
+    "mistake": "Writes 7: thinks the remainder can equal the divisor."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's divide, then think about the students left over.",
+   "ask": "How many minibuses are needed?",
+   "look_for": {
+    "right": "254 ÷ 8 = 31 r 6, so 32 minibuses",
+    "mistake": "Writes 31: forgets the 6 students left."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 27 ÷ 4 = 6 r 3 · 2: 3,947 ÷ 3 = 1,315 r 2 · 3: 7,415 ÷ 8 = 926 r 7 · 4: 1,080 full packs, 5 bottles not packed",
+    "mistake": "Writes a remainder bigger than the divisor."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 27 ÷ 4 = 6 r 3 · 2: 3,947 ÷ 3 = 1,315 r 2 · 3: 7,415 ÷ 8 = 926 r 7 · 4: 1,080 full packs, 5 bottles not packed",
+    "mistake": "Writes a remainder bigger than the divisor."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 8,407 ÷ 4?",
+   "look_for": {
+    "right": "1: 8,407 ÷ 4 = 2,101 r 3 · 2: No. The remainder must be less than 8",
+    "mistake": "Writes 211 r 3: leaves out the 0."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's divide, then think about the students left over.",
+   "ask": "How many minibuses are needed?",
+   "look_for": {
+    "right": "254 ÷ 8 = 31 r 6, so 32 minibuses",
+    "mistake": "Writes 31: forgets the 6 students left."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write each exchange small.",
+   "ask": "What is 5,862 ÷ 5?",
+   "look_for": {
+    "right": "5,862 ÷ 5 = 1,172 r 2",
+    "mistake": "Forgets to exchange a remainder."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check if each remainder is less than the divisor.",
+   "ask": "Which answer is definitely wrong?",
+   "look_for": {
+    "right": "B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)",
+    "mistake": "Picks A or C: does not compare the remainder with the divisor."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look at the ones digit: 1 or 6 gives a remainder of 1.",
+   "ask": "Which numbers have a remainder of 1?",
+   "look_for": {
+    "right": "4,326, 6,781 and 3,551",
+    "mistake": "Circles 2,105: its remainder is 0."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find a multiple of 7, then add 2.",
+   "ask": "Which number from 300 to 330 works?",
+   "look_for": {
+    "right": "303, 310, 317 or 324 (for example 303 ÷ 7 = 43 r 2)",
+    "mistake": "Writes 302: 300 is not a multiple of 7."
+   }
+  }
+ ]
+}

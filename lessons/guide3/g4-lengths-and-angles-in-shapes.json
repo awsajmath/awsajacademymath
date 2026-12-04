@@ -1,0 +1,212 @@
+{
+ "slug": "g4-lengths-and-angles-in-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find missing lengths and angles in shapes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find missing lengths and angles in shapes.",
+    "mistake": "Guesses an angle from how it looks: says angle a is 40° when it is 45°."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is bigger: 2/6 or 5/6?",
+   "look_for": {
+    "right": "1: 42 · 2: 375 · 3: 5/6 · 4: 4,700",
+    "mistake": "Picks 2/6: thinks the smaller top number is bigger."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is bigger: 2/6 or 5/6?",
+   "look_for": {
+    "right": "1: 42 · 2: 375 · 3: 5/6 · 4: 4,700",
+    "mistake": "Picks 2/6: thinks the smaller top number is bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many degrees are on a straight line?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 55",
+    "mistake": "Writes 360: mixes up a line and a full turn."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many degrees are on a straight line?",
+   "look_for": {
+    "right": "5: 90 · 6: 180 · 7: 55",
+    "mistake": "Writes 360: mixes up a line and a full turn."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "Mark what we know: right angles are 90°, a straight line is 180°.",
+    "mistake": "Measures by looking instead of using facts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The diagonal cuts the 90° corner in half.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writes 90: does not halve the corner."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The corner is 90°, so take away 35°.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "55",
+    "mistake": "Writes 125: adds 90 + 35."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the opposite sides to find each missing length.",
+   "ask": "What are lengths a and b?",
+   "look_for": {
+    "right": "5; 4",
+    "mistake": "Adds the sides instead of subtracting."
+   }
+  },
+  {
+   "n": 10,
+   "say": "A square has 4 equal sides.",
+   "ask": "How long is 1 side?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 18: divides by 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each angle in an equilateral triangle is 60°.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writes 60: counts only one triangle."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Opposite sides of a rectangle are equal.",
+   "ask": "What are lengths a and b?",
+   "look_for": {
+    "right": "9; 4",
+    "mistake": "Copies a side that is not opposite."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The diagonal cuts 90° in half.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. The diagonal cuts 90° in half: a = 45°.",
+    "mistake": "Agrees with Tiny: guesses from how it looks."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 × 6 = 30 cm",
+    "mistake": "Guesses from how the shape looks, not from facts."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 × 6 = 30 cm",
+    "mistake": "Guesses from how the shape looks, not from facts."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "62",
+    "mistake": "Guesses from how it looks, not from facts."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Opposite sides of a rectangle are equal.",
+   "ask": "What are lengths a and b?",
+   "look_for": {
+    "right": "9; 4",
+    "mistake": "Copies a side that is not opposite."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The diagonal cuts 90° in half.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. The diagonal cuts 90° in half: a = 45°.",
+    "mistake": "Agrees with Tiny: guesses from how it looks."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The diagonal cuts the corner in half.",
+   "ask": "What is the size of angle a?",
+   "look_for": {
+    "right": "a) 45°",
+    "mistake": "Picks b) 90°: does not halve the corner."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Two 60° angles meet at the point.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writes 180: counts all 3 triangles."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Perimeter is only the outside.",
+   "ask": "What is the perimeter of the rectangle?",
+   "look_for": {
+    "right": "10 + 5 + 10 + 5 = 30 cm",
+    "mistake": "Writes 40 cm: counts the middle side too."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use facts, not looks.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "90; 45",
+    "mistake": "Agrees with Mo: writes 50."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use the opposite sides to find each missing length.",
+   "ask": "What are lengths a and b?",
+   "look_for": {
+    "right": "5; 4",
+    "mistake": "Writes a = 4: uses the wrong side."
+   }
+  }
+ ]
+}

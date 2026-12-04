@@ -1,0 +1,23 @@
+{"slug": "g3-triangles",
+ "slides": [
+  {"n": 1, "say": "Today we name triangles by their sides and angles.", "ask": "How many equal sides does an isosceles triangle have?", "look_for": {"right": "2 equal sides.", "mistake": "Thinks a triangle must point up to be a triangle."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: 225 dh · 3: 20 cm · 4: 8", "mistake": "Writes 375 dh for 500 − 275: takes the smaller digit from the bigger."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 500 dh − 275 dh?", "look_for": {"right": "1: 32 · 2: 225 dh · 3: 20 cm · 4: 8", "mistake": "Writes 10 cm for the square: adds only 2 sides."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many sides does a triangle have?", "look_for": {"right": "5: 3 · 6: yes · 7: 4", "mistake": "Says no to the right angle because it is turned."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many vertices does a square have?", "look_for": {"right": "5: 3 · 6: yes · 7: 4", "mistake": "Writes 8 vertices: counts each corner twice."}},
+  {"n": 6, "say": "The marks show equal sides.", "ask": "What do we call a triangle with no equal sides?", "look_for": {"right": "Scalene.", "mistake": "Mixes up isosceles and equilateral."}},
+  {"n": 7, "say": "A triangle has 3 straight sides and 3 vertices.", "ask": "Which shape is closed with 3 straight sides?", "look_for": {"right": "D", "mistake": "Circles a shape with a curved side or a gap."}},
+  {"n": 8, "say": "I look at the marks on the sides.", "ask": "How many sides are equal?", "look_for": {"right": "isosceles", "mistake": "Says equilateral: does not check all 3 sides."}},
+  {"n": 9, "say": "The sides are 7 cm, 5 cm and 4 cm.", "ask": "Are any sides equal?", "look_for": {"right": "scalene", "mistake": "Says isosceles: does not compare the lengths."}},
+  {"n": 10, "say": "Ron says this is not a triangle because it is upside down.", "ask": "Is Ron right?", "look_for": {"right": "No; it is an equilateral triangle.", "mistake": "Agrees with Ron: thinks the way it points matters."}},
+  {"n": 11, "say": "Let's check the angles and the sides.", "ask": "Does it have a right angle?", "look_for": {"right": "Right-angled and isosceles", "mistake": "Names only one: right-angled or isosceles."}},
+  {"n": 12, "say": "Let's sort by the number of equal sides.", "ask": "Which triangles have no equal sides?", "look_for": {"right": "equilateral: B; isosceles: C; scalene: A, D", "mistake": "Puts an equilateral triangle in isosceles."}},
+  {"n": 13, "say": "Let's draw a triangle with one square corner.", "ask": "Where is the right angle?", "look_for": {"right": "A triangle with one square corner on the grid.", "mistake": "Draws a triangle with no square corner."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "Which shapes are triangles?", "look_for": {"right": "1: A, C, E · 2: equilateral · 3: False, one side is curved · 4: 2 different triangles, each with one right angle", "mistake": "Says true for 3: counts 3 sides but misses the curve."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is shape 3 not a triangle?", "look_for": {"right": "1: A, C, E · 2: equilateral · 3: False, one side is curved · 4: 2 different triangles, each with one right angle", "mistake": "Draws 2 triangles that are the same for 4."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Are any of the sides equal?", "look_for": {"right": "1: c) scalene · 2: False, sides must be straight", "mistake": "Says true for 2: counts the curved side."}},
+  {"n": 17, "say": "The sides are 6 cm, 6 cm and 4 cm.", "ask": "How many sides are equal?", "look_for": {"right": "b) isosceles", "mistake": "Picks c) scalene: does not compare the lengths."}},
+  {"n": 18, "say": "Look for exactly 2 equal sides.", "ask": "Which triangles have 2 equal sides?", "look_for": {"right": "A and C (D is equilateral)", "mistake": "Circles D: it has 3 equal sides."}},
+  {"n": 19, "say": "A triangle is closed with 3 straight sides.", "ask": "Is the shape closed?", "look_for": {"right": "It is not closed.", "mistake": "Says it is a triangle: counts 3 sides."}},
+  {"n": 20, "say": "Draw an isosceles triangle on the grid.", "ask": "How do you show equal sides?", "look_for": {"right": "A triangle with 2 equal sides marked.", "mistake": "Draws 3 equal sides: makes it equilateral."}}
+ ]}

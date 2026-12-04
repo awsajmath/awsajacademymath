@@ -1,0 +1,194 @@
+{
+ "slug": "g5-solve-problems-with-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose a smart way to divide and answer the question.",
+   "ask": "How can we split 780 to divide by 6?",
+   "look_for": {
+    "right": "600 and 180: both divide by 6.",
+    "mistake": "Splits into parts that do not divide evenly, like 700 and 80."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1,368 ÷ 4?",
+   "look_for": {
+    "right": "1: 9 · 2: 342 · 3: 3,764 · 4: 4,600",
+    "mistake": "Writes 4,500 for box 4: rounds down and ignores the 6 tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 5,000 − 1,236?",
+   "look_for": {
+    "right": "1: 9 · 2: 342 · 3: 3,764 · 4: 4,600",
+    "mistake": "Writing 4,236: subtracts the wrong way across zeros."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 180 ÷ 6?",
+   "look_for": {
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writing 3 for problem 6: loses the 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 84 ÷ 4?",
+   "look_for": {
+    "right": "5: 100 · 6: 30 · 7: 21",
+    "mistake": "Writes 12 for problem 7: swaps the tens and ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split the number into parts that divide easily.",
+   "ask": "Why split 780 into 600 and 180?",
+   "look_for": {
+    "right": "Both parts divide by 6.",
+    "mistake": "Divides only the 600 and forgets the 180."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Divide each part by 4.",
+   "ask": "What is 160 ÷ 4?",
+   "look_for": {
+    "right": "100; 40; 140",
+    "mistake": "Writes 4 for 160 ÷ 4: does 16 ÷ 4 and loses the 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 = 2 × 3, so divide by 2, then by 3.",
+   "ask": "What is 720 ÷ 2?",
+   "look_for": {
+    "right": "360; 360 ÷ 3 = 120",
+    "mistake": "Writes 360: divides by 2 and forgets to divide by 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Every person needs a seat.",
+   "ask": "What do the 10 people left over need?",
+   "look_for": {
+    "right": "3 r 10. 4 buses: the 10 people need a bus too.",
+    "mistake": "Writing 3 buses: leaves 10 people behind."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Split 780 into parts we can divide by 6.",
+   "ask": "What is 180 ÷ 6?",
+   "look_for": {
+    "right": "600 ÷ 6 = 100; 180 ÷ 6 = 30; 130",
+    "mistake": "Writing 103: uses 18 ÷ 6."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Multiply Tiny's numbers to check.",
+   "ask": "What is 2 × 2 × 2?",
+   "look_for": {
+    "right": "No. 2 × 2 × 2 = 8, so that divides by 8. Divide by 2, then by 3.",
+    "mistake": "Saying Yes: thinks 2 + 2 + 2 = 6 works."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Divide by 10, then by 2.",
+   "ask": "What is 68,000 ÷ 10?",
+   "look_for": {
+    "right": "b) 3,400",
+    "mistake": "Choosing c) 34,000: divides by 2 only."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 800 ÷ 4?",
+   "look_for": {
+    "right": "1: 200; 10; 210 · 2: 700 ÷ 7 = 100; 252 ÷ 7 = 36; 136 · 3: QR 120; QR 600",
+    "mistake": "Writes QR 24 for 3: divides 120 by 5 and does not multiply."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What does 1 football cost?",
+   "look_for": {
+    "right": "1: 200; 10; 210 · 2: 700 ÷ 7 = 100; 252 ÷ 7 = 36; 136 · 3: QR 120; QR 600",
+    "mistake": "Writing 1,036 for 2: writes 100 and 36 side by side."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 68 ÷ 4?",
+   "look_for": {
+    "right": "200; 17; 217",
+    "mistake": "Writing 2,017: writes 200 and 17 side by side."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Split 636 into 600 and 36.",
+   "ask": "What is 36 ÷ 6?",
+   "look_for": {
+    "right": "100; 6; 106",
+    "mistake": "Writing 1,006: writes 100 and 6 side by side."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Divide by 2, then by 3.",
+   "ask": "What is 480 ÷ 2?",
+   "look_for": {
+    "right": "240; 240 ÷ 3 = 80",
+    "mistake": "Writes 240: divides by 2 and forgets to divide by 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each one by multiplying back.",
+   "ask": "What is 60 × 80?",
+   "look_for": {
+    "right": "a), b) and d). 4,800 ÷ 60 = 80.",
+    "mistake": "Circling c): loses a 0."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Only full boxes count.",
+   "ask": "What is left after 42 boxes?",
+   "look_for": {
+    "right": "42 r 3. 42 full boxes: 3 eggs are left.",
+    "mistake": "Writing 43 boxes: rounds up."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check Amir's division and think about every person.",
+   "ask": "What is 22 × 24?",
+   "look_for": {
+    "right": "528; 4 people are left. They need a bus too: 23 buses.",
+    "mistake": "Agreeing with 22 buses."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Divide 768 by 24.",
+   "ask": "What is 24 × 30?",
+   "look_for": {
+    "right": "32 coaches",
+    "mistake": "Writing 31 coaches: stops at 744."
+   }
+  }
+ ]
+}

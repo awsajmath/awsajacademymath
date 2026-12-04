@@ -1,0 +1,20 @@
+{"slug": "g1-measure-in-metres",
+ "slides": [
+  {"n": 1, "say": "Today we measure long things in meters.", "ask": "Is a meter long or short?", "look_for": {"right": "Long. About 1 big step.", "mistake": "Says a meter is shorter than a centimeter."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 6 · 2: 15 · 3: 25 dh · 4: 70", "mistake": "Box 3: writes 3 dh, counting the coins."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 60 + 10?", "look_for": {"right": "1: 6 · 2: 15 · 3: 25 dh · 4: 70", "mistake": "Box 1: counts a side twice and says 7."}},
+  {"n": 4, "say": "Show me what you already know about measuring.", "ask": "Where do we start on a ruler?", "look_for": {"right": "A: 7 cm · B: 0 · C: A", "mistake": "A: starts at 1 and gets 1 cm too much."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "Which one is longer?", "look_for": {"right": "A: 7 cm · B: 0 · C: A", "mistake": "B: says we start measuring at 1."}},
+  {"n": 6, "say": "Small things use centimeters and big things use meters.", "ask": "Should we measure a room in cm or m?", "look_for": {"right": "Meters. A room is big.", "mistake": "Picks cm for a room."}},
+  {"n": 7, "say": "Count the meter sticks end to end.", "ask": "How many meter sticks long is the table?", "look_for": {"right": "2 m", "mistake": "Counts a stick twice."}},
+  {"n": 8, "say": "Look at which top is higher.", "ask": "Is the stick higher than the chair?", "look_for": {"right": "shorter", "mistake": "Circles taller: tells about the stick, not the chair."}},
+  {"n": 9, "say": "Look at which top is higher.", "ask": "Is the bookcase higher than the stick?", "look_for": {"right": "taller", "mistake": "Circles shorter: tells about the stick, not the bookcase."}},
+  {"n": 10, "say": "Start at 0 m.", "ask": "Where is 0 m?", "look_for": {"right": "2 m", "mistake": "Counts from the top."}},
+  {"n": 11, "say": "Find the nearest meter.", "ask": "Is the end closer to 2 m or 3 m?", "look_for": {"right": "about 3 m", "mistake": "Writes 2 m, reading the mark before."}},
+  {"n": 12, "say": "A pencil is shorter than a meter stick.", "ask": "Is a pencil longer than a meter?", "look_for": {"right": "cm", "mistake": "Circles m: thinks a pencil is long, so uses meters."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How long is the rug?", "look_for": {"right": "1: 3 m · 2: shorter · 3: m · 4: 4 m · 5: about 2 m · 6: 3 m", "mistake": "For Tiny's wall, counts the stick only once."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "How many times did Tiny move the stick?", "look_for": {"right": "1: 3 m · 2: shorter · 3: m · 4: 4 m · 5: about 2 m · 6: 3 m", "mistake": "Circles cm for the playground."}},
+  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How long is the rope?", "look_for": {"right": "1: 4 m · 2: m", "mistake": "Circles cm for the door."}},
+  {"n": 16, "say": "Picture a meter stick.", "ask": "Is a bus longer than 1 m?", "look_for": {"right": "a bus, a classroom", "mistake": "Circles a pencil."}},
+  {"n": 17, "say": "A foot is small.", "ask": "Is a foot as long as 18 meter sticks?", "look_for": {"right": "No. A foot is small: 18 cm.", "mistake": "Agrees with Omar."}}
+ ]}

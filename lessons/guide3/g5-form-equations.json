@@ -1,0 +1,167 @@
+{
+ "slug": "g5-form-equations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write equations from pictures and words.",
+   "ask": "What is the difference between an expression and an equation?",
+   "look_for": {
+    "right": "An equation has an = sign.",
+    "mistake": "Thinking 2x + 3 is an equation."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1/5 of 35?",
+   "look_for": {
+    "right": "1: 72 · 2: 4,900 · 3: 300 · 4: 7",
+    "mistake": "Writes 30 for 4: takes 5 away from 35 instead of dividing by 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,862 to the nearest hundred?",
+   "look_for": {
+    "right": "1: 72 · 2: 4,900 · 3: 300 · 4: 7",
+    "mistake": "Writing 4,800."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is x + x + x?",
+   "look_for": {
+    "right": "5: 2x + 3 · 6: 3 · 7: 23",
+    "mistake": "Writes x³ for B: multiplies x 3 times instead of adding 3 lots of x."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 3 × 7 + 2?",
+   "look_for": {
+    "right": "5: 2x + 3 · 6: 3 · 7: 23",
+    "mistake": "Writing 27 by adding first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "2 cubes and 3 counters equal 11.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "2x + 3 = 11",
+    "mistake": "Solving it instead of writing it."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each cube is x and each counter is 1.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "2x + 3 = 11",
+    "mistake": "Writing x + 2 + 3 = 11."
+   }
+  },
+  {
+   "n": 8,
+   "say": "3 equal parts make 21.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "3a = 21",
+    "mistake": "Writing a + 3 = 21."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply n by 2, then add 5.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "2n + 5 = 19",
+    "mistake": "Writing 2 + n + 5 = 19."
+   }
+  },
+  {
+   "n": 10,
+   "say": "3 cubes equal 18.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "3x = 18",
+    "mistake": "Writing x + 3 = 18."
+   }
+  },
+  {
+   "n": 11,
+   "say": "2 y parts and 4 make 20.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "2y + 4 = 20",
+    "mistake": "Writing y + 2 + 4 = 20."
+   }
+  },
+  {
+   "n": 12,
+   "say": "x + 3 is x add 3.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. x + 3 is x add 3. 3 lots of x is 3x.",
+    "mistake": "Agreeing that x + 3 means 3x."
+   }
+  },
+  {
+   "n": 13,
+   "say": "An equation has an = sign.",
+   "ask": "Which is an equation?",
+   "look_for": {
+    "right": "b) 2b + 9 = 15 (it has an = sign)",
+    "mistake": "Choosing a) 2b + 9."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What equation do 4 cubes and 12 make?",
+   "look_for": {
+    "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
+    "mistake": "Writing c + 4 = 12."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which are equations?",
+   "look_for": {
+    "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
+    "mistake": "Circling expressions with no = sign."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What equation does the bar model show?",
+   "look_for": {
+    "right": "1: 5b = 35 · 2: 4m + 3 = 23",
+    "mistake": "Writing b + 5 = 35."
+   }
+  },
+  {
+   "n": 17,
+   "say": "5 pens and a ruler cost QR 18.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "5p + 3 = 18",
+    "mistake": "Writing 5 + p + 3 = 18."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Adding works in any order.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order.",
+    "mistake": "Saying false because 3 is written first."
+   }
+  }
+ ]
+}

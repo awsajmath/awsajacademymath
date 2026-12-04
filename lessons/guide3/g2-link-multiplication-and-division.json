@@ -1,0 +1,167 @@
+{
+ "slug": "g2-link-multiplication-and-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use a fact we know to find related facts.",
+   "ask": "If 3 × 4 = 12, what is 12 ÷ 4?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Thinking the division is a new fact to learn."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 10 ÷ 2?",
+   "look_for": {
+    "right": "1: 16 · 2: 5 · 3: 85 dh · 4: 59",
+    "mistake": "Writing 8 for 10 ÷ 2: subtracting."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is the total of 50 dh, 25 dh and 10 dh?",
+   "look_for": {
+    "right": "1: 16 · 2: 5 · 3: 85 dh · 4: 59",
+    "mistake": "Writing 3: counting the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 3 × 4?",
+   "look_for": {
+    "right": "A: 10 · B: 12 · C: 4",
+    "mistake": "Writing 7 for 3 × 4: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "A: 10 · B: 12 · C: 4",
+    "mistake": "Writing 9 for 12 ÷ 3: subtracting."
+   }
+  },
+  {
+   "n": 6,
+   "say": "One array gives 4 facts.",
+   "ask": "If 3 × 4 = 12, what is 12 ÷ 3?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Thinking the division is a new fact."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The array has 3 rows of 4, which is 12.",
+   "ask": "What is 12 ÷ 4?",
+   "look_for": {
+    "right": "12; 12; 4; 3",
+    "mistake": "Writing 12 ÷ 3 = 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each counter is a ten, so 3 × 4 tens = 12 tens.",
+   "ask": "What is 3 × 40?",
+   "look_for": {
+    "right": "120; 40",
+    "mistake": "Writing 12, not 120."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The array has 2 rows of 6.",
+   "ask": "What is 12 ÷ 6?",
+   "look_for": {
+    "right": "12; 12; 6; 2",
+    "mistake": "Mixing up 12 ÷ 2 and 12 ÷ 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens.",
+   "ask": "What is 60 ÷ 3?",
+   "look_for": {
+    "right": "2; 20",
+    "mistake": "Writing 2, not 20."
+   }
+  },
+  {
+   "n": 11,
+   "say": "24 ÷ 8 = 3, so 24 tens ÷ 8 tens = 3.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.",
+    "mistake": "Circles True: adds a zero to 3 because both numbers end in 0."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 20 ÷ 5?",
+   "look_for": {
+    "right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 3; 30 pencils",
+    "mistake": "Writing 20 ÷ 5 = 20."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many pencils are in 1 box?",
+   "look_for": {
+    "right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 3; 30 pencils",
+    "mistake": "Writing 3, not 30 pencils."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 80 ÷ 2?",
+   "look_for": {
+    "right": "1: 40; 20 · 2: False. 240 ÷ 80 = 3.",
+    "mistake": "Writing 4 and 2, not 40 and 20."
+   }
+  },
+  {
+   "n": 15,
+   "say": "9 ÷ 3 = 3, so 9 tens ÷ 3 = 3 tens.",
+   "ask": "What is 90 ÷ 3?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 3: uses the fact but forgets 90 is 9 tens."
+   }
+  },
+  {
+   "n": 16,
+   "say": "8 ÷ 4 = 2, so 8 tens ÷ 4 = 2 tens.",
+   "ask": "What is 80 ÷ 4?",
+   "look_for": {
+    "right": "b) 20",
+    "mistake": "Circling 320: multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Only one number may be 10 times bigger.",
+   "ask": "Which facts are true?",
+   "look_for": {
+    "right": "a), b) and d). 30 × 60 is 1,800.",
+    "mistake": "Circling 30 × 60 = 180."
+   }
+  },
+  {
+   "n": 18,
+   "say": "When both numbers are 10 times bigger, the answer is 100 times bigger.",
+   "ask": "Why is Amir wrong?",
+   "look_for": {
+    "right": "120; 1,200. Only 1 number may be 10 times bigger.",
+    "mistake": "Agreeing with Amir."
+   }
+  }
+ ]
+}

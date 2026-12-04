@@ -1,0 +1,176 @@
+{
+ "slug": "g5-solve-2-step-equations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 2-step equations: undo the + or − first, then the × or ÷.",
+   "ask": "What do we undo first in 2s + 2 = 10?",
+   "look_for": {
+    "right": "The + 2: subtract 2 from both sides.",
+    "mistake": "Divides by 2 first."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "If a = 5, what is 3a + 2?",
+   "look_for": {
+    "right": "1: 63 · 2: 17 · 3: 20 · 4: 7,218",
+    "mistake": "Writing 37 for box 2: reads 3a as 35."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 2,406 × 3?",
+   "look_for": {
+    "right": "1: 63 · 2: 17 · 3: 20 · 4: 7,218",
+    "mistake": "Writing 7,208: forgets to regroup."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is a if 3a = 30?",
+   "look_for": {
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 24 for problem 5: adds 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What undoes + 5?",
+   "look_for": {
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 27 for problem 6: takes away 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Undo the + or − first, then the × or ÷.",
+   "ask": "What is the first step for 2s + 2 = 10?",
+   "look_for": {
+    "right": "Subtract 2 from both sides: 2s = 8.",
+    "mistake": "Divides 10 by 2 first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Take 2 from both sides, then halve.",
+   "ask": "What is 10 − 2?",
+   "look_for": {
+    "right": "8; 4",
+    "mistake": "Writing s = 3: halves 10 first, then takes 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Take 3 away first, then divide by 3.",
+   "ask": "What is 21 − 3?",
+   "look_for": {
+    "right": "18; 6",
+    "mistake": "Writing 3x = 24: adds 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Add 4 to both sides first.",
+   "ask": "What is 36 + 4?",
+   "look_for": {
+    "right": "40; 10",
+    "mistake": "Writing 4t = 32: takes away 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take away the 4 loose counters first.",
+   "ask": "What is 16 − 4?",
+   "look_for": {
+    "right": "12; 6",
+    "mistake": "Writing y = 8: halves 16 first."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Take away the 10 first.",
+   "ask": "What is 46 − 10?",
+   "look_for": {
+    "right": "36; 12",
+    "mistake": "Writing 3b = 56: adds 10."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Take away 1, then divide by 5.",
+   "ask": "What is 30 ÷ 5?",
+   "look_for": {
+    "right": "a) x = 6 (5x = 30)",
+    "mistake": "Choosing c) x = 30: stops after 1 step."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Tiny divided first.",
+   "ask": "What do we undo first in 2x + 6 = 20?",
+   "look_for": {
+    "right": "False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20.",
+    "mistake": "Saying True: divides 20 by 2 first."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 14 − 2?",
+   "look_for": {
+    "right": "1: 12; 4 · 2: 12; 6 · 3: 15; 5 · 4: 48; 4.8 · 5: 2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 (5 × 4 + 4 = 24) · 6: x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²",
+    "mistake": "Writing 44 for 4: takes 2 away instead of adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 10g if 10g − 2 = 46?",
+   "look_for": {
+    "right": "1: 12; 4 · 2: 12; 6 · 3: 15; 5 · 4: 48; 4.8 · 5: 2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 (5 × 4 + 4 = 24) · 6: x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²",
+    "mistake": "Missing 4x − 6 = 10 for 5: does not check each equation."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 19 − 4?",
+   "look_for": {
+    "right": "15; 5",
+    "mistake": "Writing 23: adds 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Write the steps as an equation.",
+   "ask": "What is the equation for double n plus 3 is 15?",
+   "look_for": {
+    "right": "2n + 3 = 15, so 2n = 12 and n = 6",
+    "mistake": "Writing n = 12: forgets to halve."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Brett is y + 3.",
+   "ask": "What is y + y + 3?",
+   "look_for": {
+    "right": "y + y + 3 = 25, so 2y = 22: Alex 11, Brett 14",
+    "mistake": "Writing 11 and 11: forgets Brett is 3 older."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Take 2 from both sides, then divide by 4.",
+   "ask": "What is 26 − 2?",
+   "look_for": {
+    "right": "24; 6 (4 × 6 + 2 = 26)",
+    "mistake": "Writing 4b = 28: adds 2."
+   }
+  }
+ ]
+}

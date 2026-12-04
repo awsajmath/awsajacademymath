@@ -1,0 +1,194 @@
+{
+ "slug": "g4-decimal-sequences",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the rule of a decimal sequence and the next terms.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the rule of a decimal sequence and the next terms.",
+    "mistake": "Writes 4.10 after 4.9: does not exchange 10 tenths for 1 one."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is the multiple of 6: 26, 32, 42, 50?",
+   "look_for": {
+    "right": "1: 63 · 2: 42 · 3: 3/8 < 5/8 · 4: 9",
+    "mistake": "Circles 26 or 32: thinks every even number is a multiple of 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is the multiple of 6: 26, 32, 42, 50?",
+   "look_for": {
+    "right": "1: 63 · 2: 42 · 3: 3/8 < 5/8 · 4: 9",
+    "mistake": "Circles 26 or 32: thinks every even number is a multiple of 6."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 8.9 + 0.4?",
+   "look_for": {
+    "right": "5: 15 · 6: 9.3 · 7: 70/100",
+    "mistake": "Writes 8.13: does not exchange 10 tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 8.9 + 0.4?",
+   "look_for": {
+    "right": "5: 15 · 6: 9.3 · 7: 70/100",
+    "mistake": "Writes 8.13: does not exchange 10 tenths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find the rule?",
+   "look_for": {
+    "right": "Find the step between two terms and check it every time.",
+    "mistake": "Uses only the first two terms and does not check."
+   }
+  },
+  {
+   "n": 7,
+   "say": "2.7 to 2.9 is 2 tenths, so the rule is add 0.2.",
+   "ask": "What is the rule and the next term?",
+   "look_for": {
+    "right": "add 0.2; 3.3",
+    "mistake": "Writes 3.2: adds 0.1, not 0.2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "12 tenths make 1 one and 2 tenths.",
+   "ask": "What is 16.8 + 0.4?",
+   "look_for": {
+    "right": "16.8 + 0.4 = 17.2 (12 tenths = 1 one and 2 tenths)",
+    "mistake": "Writes 16.12: does not exchange."
+   }
+  },
+  {
+   "n": 9,
+   "say": "0.70 is 70 hundredths, and 70 − 2 = 68.",
+   "ask": "What is the rule and the next term?",
+   "look_for": {
+    "right": "subtract 0.02; 13.68 (0.70 is 70 hundredths)",
+    "mistake": "Writes 13.50: subtracts 0.2, not 0.02."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the step on the number line, then jump again.",
+   "ask": "What are the next 2 terms?",
+   "look_for": {
+    "right": "1.8, 2.0",
+    "mistake": "Writes 1.10 for 2.0: does not exchange 10 tenths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The terms get smaller, so the rule is subtract.",
+   "ask": "What is the rule and the next term?",
+   "look_for": {
+    "right": "subtract 0.3; 1.5",
+    "mistake": "Adds 0.3 instead of subtracting."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the step: 12 hundredths each time.",
+   "ask": "What is the rule and the next term?",
+   "look_for": {
+    "right": "add 0.12; 10.56",
+    "mistake": "Writes add 0.2: looks at the tenths only."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10 tenths make 1 one.",
+   "ask": "What comes after 4.9?",
+   "look_for": {
+    "right": "No. 4.9 + 0.1 = 5.0 (10 tenths = 1 one).",
+    "mistake": "Agrees with Tiny: writes 4.10."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
+    "mistake": "Does not exchange 10 tenths for 1 one."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
+    "mistake": "Does not exchange 10 tenths for 1 one."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the rule for problem 1?",
+   "look_for": {
+    "right": "1: add 0.03; 2.45 · 2: subtract 0.6; 17.2",
+    "mistake": "Writes add 3, not add 0.03: forgets the place."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The terms get smaller, so subtract.",
+   "ask": "What is the next term?",
+   "look_for": {
+    "right": "5.2",
+    "mistake": "Adds instead of subtracting."
+   }
+  },
+  {
+   "n": 18,
+   "say": "9 tenths and 2 tenths make 11 tenths, which is 1 one and 1 tenth.",
+   "ask": "What is the next term?",
+   "look_for": {
+    "right": "5.1",
+    "mistake": "Writes 4.11: does not exchange."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the rule, then use it twice.",
+   "ask": "What are the next 2 terms?",
+   "look_for": {
+    "right": "subtract 0.3; 7.0, 6.7",
+    "mistake": "Subtracts 3 hundredths: writes 7.27."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Each week Sara adds QR 1.50.",
+   "ask": "How much has Sara saved in week 3 and week 4?",
+   "look_for": {
+    "right": "QR 4.50, QR 6.00",
+    "mistake": "Adds QR 1 each week, not QR 1.50."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the terms: the 5th box is the answer.",
+   "ask": "What is the 5th term?",
+   "look_for": {
+    "right": "3.6, then 4.5 (the 5th term)",
+    "mistake": "Writes 3.6: that is the 4th term."
+   }
+  }
+ ]
+}

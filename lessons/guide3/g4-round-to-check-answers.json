@@ -1,0 +1,203 @@
+{
+ "slug": "g4-round-to-check-answers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we round to estimate, then check that the real answer is close.",
+   "ask": "Why do we estimate before we add?",
+   "look_for": {
+    "right": "To check that the real answer is close and makes sense.",
+    "mistake": "Thinks an answer is wrong if it is not exactly the estimate."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 538 + 274?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 and 21 · 3: 812 · 4: 4:05",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 538 + 274?",
+   "look_for": {
+    "right": "1: 54 · 2: 12 and 21 · 3: 812 · 4: 4:05",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3,845 to the nearest 1,000?",
+   "look_for": {
+    "right": "5: 4,000 · 6: 3,800 · 7: b) 12,000",
+    "mistake": "Writes 3,000 in box A: looks only at the 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 3,845 to the nearest 1,000?",
+   "look_for": {
+    "right": "5: 4,000 · 6: 3,800 · 7: b) 12,000",
+    "mistake": "Writes 3,000 in box A: looks only at the 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is 4,616 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "5,000, because it is past halfway.",
+    "mistake": "Writes 4,000: rounds down every time."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Round each number to the nearest 1,000, then add.",
+   "ask": "What is the estimate?",
+   "look_for": {
+    "right": "5,000 + 7,000 = 12,000",
+    "mistake": "Rounds both down: 4,000 + 7,000."
+   }
+  },
+  {
+   "n": 8,
+   "say": "An estimate is about, not exact.",
+   "ask": "Is 12,091 reasonable?",
+   "look_for": {
+    "right": "Yes. 12,091 is close to 12,000.",
+    "mistake": "Says No because it is not exactly 12,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Rounding to the nearest 100 gets closer.",
+   "ask": "Which estimate is closer to 12,091?",
+   "look_for": {
+    "right": "12,100",
+    "mistake": "Thinks rounding to 1,000 is always better."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Estimate first, then add, then compare.",
+   "ask": "Is the answer reasonable?",
+   "look_for": {
+    "right": "5,000 and 4,807: reasonable.",
+    "mistake": "Writes 3,707: forgets to exchange."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Round each number, then add.",
+   "ask": "Is Mo right?",
+   "look_for": {
+    "right": "37,000. No: 96,497 is far too big.",
+    "mistake": "Says Yes because the digits look right."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check which 1,000 5,957 is nearer.",
+   "ask": "Is 2,000 a good estimate?",
+   "look_for": {
+    "right": "False. 7,000 − 6,000 = 1,000.",
+    "mistake": "Circles True: rounds 5,957 down to 5,000."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Round each amount to the nearest 1,000, then add.",
+   "ask": "Which shop made the most money?",
+   "look_for": {
+    "right": "A: 16,000. B: 15,000. C: 17,000. Shop C.",
+    "mistake": "Rounds 11,613 to 11,000."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is your estimate for problem 1?",
+   "look_for": {
+    "right": "1: 6,000 · 2: True. 8,000 · 3: No. Class A could have 34 and class B 44: 78, more than 75.",
+    "mistake": "Writes 3,000 for 3,912: rounds down."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is your estimate for problem 1?",
+   "look_for": {
+    "right": "1: 6,000 · 2: True. 8,000 · 3: No. Class A could have 34 and class B 44: 78, more than 75.",
+    "mistake": "Writes 3,000 for 3,912: rounds down."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is your estimate for 6,789 + 2,870?",
+   "look_for": {
+    "right": "1: 10,000. Yes. · 2: 9,000. No.",
+    "mistake": "Rounds both down: writes 9,000 for box 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Round each amount to the nearest 1,000, then add.",
+   "ask": "Which shop made the most money?",
+   "look_for": {
+    "right": "A: 16,000. B: 15,000. C: 17,000. Shop C.",
+    "mistake": "Rounds 11,613 to 11,000."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Round each number, then subtract.",
+   "ask": "What is the estimate?",
+   "look_for": {
+    "right": "8,000 − 3,000 = 5,000",
+    "mistake": "Rounds 2,950 down to 2,000."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check if 6,489 is past halfway, 6,500.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "b) 9,000",
+    "mistake": "Circles c) 10,000: rounds 6,489 up."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Round each number, then add.",
+   "ask": "Is Annie right?",
+   "look_for": {
+    "right": "8,000. No: 18,066 is much too big.",
+    "mistake": "Says Yes: does not estimate."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Add first, then round to check.",
+   "ask": "Is the answer reasonable?",
+   "look_for": {
+    "right": "5,867; estimate 6,000: reasonable.",
+    "mistake": "Rounds 3,519 to 3,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find each estimate, then compare with 6,684.",
+   "ask": "Whose estimate is closer?",
+   "look_for": {
+    "right": "Dexter 6,000. Whitney 6,600. Whitney is closer.",
+    "mistake": "Picks Dexter because his numbers look rounder."
+   }
+  }
+ ]
+}

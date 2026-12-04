@@ -1,0 +1,230 @@
+{
+ "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write decimals in words and in expanded form.",
+   "ask": "What is 0.456 in words?",
+   "look_for": {
+    "right": "456 thousandths.",
+    "mistake": "Says 456: reads the digits and forgets the place name, thousandths."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 4,325 + 1,248?",
+   "look_for": {
+    "right": "1: 56 · 2: 3/8 · 3: 5,573 · 4: 24 cm²",
+    "mistake": "Writing 5,563 by forgetting to carry."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the area of a 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 3/8 · 3: 5,573 · 4: 24 cm²",
+    "mistake": "Writing 20 cm, the perimeter."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 7/10 as a decimal?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 0.4 · 7: 0.06",
+    "mistake": "Writes 0.07: puts the 7 in the hundredths, not the tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is 6 hundredths?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 0.4 · 7: 0.06",
+    "mistake": "Chooses 0.6: puts the 6 in the tenths, not the hundredths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read the last place to name the decimal.",
+   "ask": "What is 0.456 in expanded form?",
+   "look_for": {
+    "right": "0.4 + 0.05 + 0.006",
+    "mistake": "Writing 4 + 5 + 6."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The last digit is in the thousandths.",
+   "ask": "What is 0.456 in word form?",
+   "look_for": {
+    "right": "456 thousandths (four hundred fifty-six thousandths) · 0.4 + 0.05 + 0.006",
+    "mistake": "Saying 456 hundredths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The last digit is in the hundredths.",
+   "ask": "What is 3.27 in word form?",
+   "look_for": {
+    "right": "3 and 27 hundredths (three and twenty-seven hundredths) · 3 + 0.2 + 0.07",
+    "mistake": "Saying 3 and 27 tenths."
+   }
+  },
+  {
+   "n": 9,
+   "say": "There are 0 hundredths.",
+   "ask": "What is 5 + 0.3 + 0.008?",
+   "look_for": {
+    "right": "5.308 (0 in the hundredths place)",
+    "mistake": "Writes 5.38: leaves out the 0 hundredths, so the 8 moves into the hundredths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The last digit is in the thousandths.",
+   "ask": "What is 0.384 in word form?",
+   "look_for": {
+    "right": "384 thousandths (three hundred eighty-four thousandths)",
+    "mistake": "Saying 384 hundredths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write one part for each digit.",
+   "ask": "What is 4.62 in expanded form?",
+   "look_for": {
+    "right": "4 + 0.6 + 0.02",
+    "mistake": "Writing 4 + 6 + 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Fifteen hundredths ends in the hundredths.",
+   "ask": "What is two and fifteen hundredths?",
+   "look_for": {
+    "right": "2.15",
+    "mistake": "Writes 2.015: puts 15 in the thousandths, but hundredths need only 2 places."
+   }
+  },
+  {
+   "n": 13,
+   "say": "There are 0 tenths.",
+   "ask": "What is 6 + 0.04 + 0.009?",
+   "look_for": {
+    "right": "6.049 (0 in the tenths place)",
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 0.7 in word form?",
+   "look_for": {
+    "right": "1: 7 tenths · 2: 637 thousandths (six hundred thirty-seven thousandths) · 3: 2, 1, 5 · six and two hundred fifteen thousandths",
+    "mistake": "Saying 7 hundredths."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 0.637 in word form?",
+   "look_for": {
+    "right": "1: 7 tenths · 2: 637 thousandths (six hundred thirty-seven thousandths) · 3: 2, 1, 5 · six and two hundred fifteen thousandths",
+    "mistake": "Saying 637 hundredths."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 5.093 in expanded form?",
+   "look_for": {
+    "right": "5 × 1 + 9 × 1/100 + 3 × 1/1 ,000 (0 tenths)",
+    "mistake": "Writing 9 × 1/10 and missing the 0 tenths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Write one part for each digit.",
+   "ask": "What is 0.25 in expanded form?",
+   "look_for": {
+    "right": "0.2 + 0.05",
+    "mistake": "Writing 0.2 + 0.5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write one part for each digit.",
+   "ask": "How many thousandths is 0.462?",
+   "look_for": {
+    "right": "7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1 ,000 · seven and four hundred sixty-two thousandths",
+    "mistake": "Writing 4 × 1/100 for the tenths."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Six hundredths is 0.06.",
+   "ask": "Is Ali right?",
+   "look_for": {
+    "right": "Ali is wrong. 5.06 (5.6 is five and six tenths).",
+    "mistake": "Agreeing with 5.6."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Write each digit by its place.",
+   "ask": "What are the missing digits?",
+   "look_for": {
+    "right": "3, 7, 5 (2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000 )",
+    "mistake": "Swapping the tenths and hundredths."
+   }
+  },
+  {
+   "n": 21,
+   "say": "There are 0 tenths.",
+   "ask": "What is 6 + 0.04 + 0.009?",
+   "look_for": {
+    "right": "6.049 (0 in the tenths place)",
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the place of the last digit.",
+   "ask": "What is 4.09 in words?",
+   "look_for": {
+    "right": "four and nine hundredths",
+    "mistake": "Saying four and nine tenths."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Forty-two thousandths ends in the thousandths.",
+   "ask": "What is nine and forty-two thousandths?",
+   "look_for": {
+    "right": "9.042",
+    "mistake": "Writes 9.42: leaves out the 0 tenths, but thousandths need 3 places."
+   }
+  },
+  {
+   "n": 24,
+   "say": "There are 0 hundredths.",
+   "ask": "What is 8.502 in expanded form?",
+   "look_for": {
+    "right": "8 + 0.5 + 0.002",
+    "mistake": "Writing 8 + 0.5 + 0.2."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Put each part in its place.",
+   "ask": "What is 3 + 0.4 + 0.06?",
+   "look_for": {
+    "right": "3.46",
+    "mistake": "Writes 3.406: puts the 6 in the thousandths, but 0.06 is hundredths."
+   }
+  }
+ ]
+}

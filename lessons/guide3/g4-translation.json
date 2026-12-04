@@ -1,0 +1,176 @@
+{
+ "slug": "g4-translation",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we translate a shape on a grid and describe the translation.",
+   "ask": "What does translate mean in math?",
+   "look_for": {
+    "right": "Slide a shape with no turn and no flip.",
+    "mistake": "Thinks translate means change the language."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 24 cm · 3: 35/100 · 4: 834",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 24 cm · 3: 35/100 · 4: 834",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many squares is it from A to B?",
+   "look_for": {
+    "right": "5: 5 · 6: left · 7: the point 3 squares below A",
+    "mistake": "Writes 6 in box A: counts the square A is on."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many squares is it from A to B?",
+   "look_for": {
+    "right": "5: 5 · 6: left · 7: the point 3 squares below A",
+    "mistake": "Writes 6 in box A: counts the square A is on."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How does every vertex move in a translation?",
+   "look_for": {
+    "right": "The same number of squares, the same way.",
+    "mistake": "Moves only one vertex."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Go across first, then up.",
+   "ask": "Where is the new point?",
+   "look_for": {
+    "right": "the point at 4 right, 2 up from A",
+    "mistake": "Goes up first and loses count."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Every vertex moves 3 squares right.",
+   "ask": "Where is the new square?",
+   "look_for": {
+    "right": "the same square, 3 squares to the right",
+    "mistake": "Moves one vertex only."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count from the same vertex on A and B.",
+   "ask": "How far right and how far down?",
+   "look_for": {
+    "right": "4; 2",
+    "mistake": "Counts from different vertices."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Point to the left first, then count.",
+   "ask": "Where is the new triangle?",
+   "look_for": {
+    "right": "each vertex 5 squares left",
+    "mistake": "Moves the triangle right."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Move right first, then down.",
+   "ask": "Where is the new rectangle?",
+   "look_for": {
+    "right": "the same rectangle, 2 squares right and 3 squares down",
+    "mistake": "Does only the right part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check if B is to the left or right of A.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 left; 1 up",
+    "mistake": "Circles right: reads the way wrong."
+   }
+  },
+  {
+   "n": 13,
+   "say": "In a translation the shape stays the same size.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "mistake": "Circles Yes: does not check the size."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "Where is the new point in problem 1?",
+   "look_for": {
+    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
+    "mistake": "Moves up when it says down."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Where is the new point in problem 1?",
+   "look_for": {
+    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
+    "mistake": "Moves up when it says down."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Where is the new shape?",
+   "look_for": {
+    "right": "each vertex 5 right and 3 down",
+    "mistake": "Changes the size of the shape."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check if B is to the left or right of A.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 left; 1 up",
+    "mistake": "Circles right: reads the way wrong."
+   }
+  },
+  {
+   "n": 18,
+   "say": "In a translation the shape stays the same size.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "mistake": "Circles Yes: does not check the size."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count from the same vertex on A and B.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 right; 4 down",
+    "mistake": "Swaps up and down."
+   }
+  }
+ ]
+}

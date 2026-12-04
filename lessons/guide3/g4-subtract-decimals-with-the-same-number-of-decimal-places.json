@@ -1,0 +1,158 @@
+{
+ "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we subtract decimals in columns and exchange when we need to.",
+   "ask": "Which place do we subtract first?",
+   "look_for": {
+    "right": "The smallest place, on the right.",
+    "mistake": "Takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 × 7?",
+   "look_for": {
+    "right": "1: 63 · 2: 3,000 · 3: 3 · 4: 257",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 9 × 7?",
+   "look_for": {
+    "right": "1: 63 · 2: 3,000 · 3: 3 · 4: 257",
+    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths make 1 one?",
+   "look_for": {
+    "right": "5: 10 · 6: 10 · 7: 3.3",
+    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many tenths make 1 one?",
+   "look_for": {
+    "right": "5: 10 · 6: 10 · 7: 3.3",
+    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do when the top digit is too small?",
+   "look_for": {
+    "right": "Exchange 1 from the next place for 10.",
+    "mistake": "Takes the top digit from the bottom digit."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start with the smallest place: the hundredths.",
+   "ask": "What is 4.68 − 2.45?",
+   "look_for": {
+    "right": "2.23",
+    "mistake": "Starts with the ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "2 − 7 does not work, so exchange 1 tenth.",
+   "ask": "What is 3.42 − 1.27?",
+   "look_for": {
+    "right": "2.15",
+    "mistake": "Writes 7 − 2 = 5: takes the top from the bottom."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5 − 8 does not work, so exchange 1 one.",
+   "ask": "What is 7.5 − 2.8?",
+   "look_for": {
+    "right": "4.7",
+    "mistake": "Writes 5.3: takes the top from the bottom."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look at the decimal points, not the last digits.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "Yes. 15.76 − 6.49 = 9.27.",
+    "mistake": "Says the 6 should be under the 1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "We cannot take 6 from 0, so exchange.",
+   "ask": "How much money is left?",
+   "look_for": {
+    "right": "QR 2.64",
+    "mistake": "Writes QR 3.36: takes the top from the bottom."
+   }
+  },
+  {
+   "n": 12,
+   "say": "3 − 5 does not work, so exchange 1 one.",
+   "ask": "What is 6.3 − 2.5?",
+   "look_for": {
+    "right": "a) 3.8",
+    "mistake": "Picks b) 4.2: takes 3 from 5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 7.43 − 2.18?",
+   "look_for": {
+    "right": "1: 5.25 · 2: QR 2.75",
+    "mistake": "Writes 5.35: does not exchange."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each line in columns.",
+   "ask": "Which lines are true?",
+   "look_for": {
+    "right": "True. False (2.7). True.",
+    "mistake": "Calls line 2 true: does not exchange."
+   }
+  },
+  {
+   "n": 17,
+   "say": "4 tenths − 7 tenths needs an exchange.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3.7",
+    "mistake": "Says Yes: takes 4 from 7."
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"slug": "g3-convert-between-analogue-and-digital-times",
+ "slides": [
+  {"n": 1, "say": "Today we read an analog clock and write the digital time.", "ask": "Which hand shows the hour?", "look_for": {"right": "The short hand shows the hour.", "mistake": "Reads the long hand as the hour."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "How many days are in 2 weeks?", "look_for": {"right": "1: 48 · 2: 14 · 3: 375 · 4: 358", "mistake": "Writes 14 for 8 × 6: adds instead of multiplies."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 706 − 348?", "look_for": {"right": "1: 48 · 2: 14 · 3: 375 · 4: 358", "mistake": "Writes 442 for 706 − 348: takes the smaller digit from the bigger."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What time does the clock show?", "look_for": {"right": "5: 2:25 · 6: p.m. · 7: 15", "mistake": "Writes 5:10 for problem 5: swaps the hands."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many minutes past is the minute hand on 3?", "look_for": {"right": "5: 2:25 · 6: p.m. · 7: 15", "mistake": "Writes 3 for problem 7: counts in 1s, not 5s."}},
+  {"n": 6, "say": "Read the hour hand, count the minutes in 5s, then add a.m. or p.m.", "ask": "What time does the clock show?", "look_for": {"right": "10 minutes past 5: 5:10.", "mistake": "Thinks the 2 clocks show different times."}},
+  {"n": 7, "say": "It is morning, so I write a.m.", "ask": "Where is the short hand?", "look_for": {"right": "6:10 a.m.", "mistake": "Writes 2:30: reads the long hand as the hour."}},
+  {"n": 8, "say": "It is evening, and the hour hand is just before 8.", "ask": "Has the hour hand reached 8 yet?", "look_for": {"right": "7:55 p.m.", "mistake": "Writes 8:05: the hour hand has not reached 8."}},
+  {"n": 9, "say": "I jump to 2:00, then jump the rest.", "ask": "How many minutes from 1:40 to 2:00?", "look_for": {"right": "2:15 p.m.", "mistake": "Writes 1:75: forgets 60 minutes make the next hour."}},
+  {"n": 10, "say": "It is night, so we write p.m.", "ask": "Which hand is the hour hand?", "look_for": {"right": "11:40 p.m.", "mistake": "Writes 8:55: swaps the hands."}},
+  {"n": 11, "say": "Tiny says the clock shows 5:03.", "ask": "How many minutes is the minute hand on 3?", "look_for": {"right": "False. 5:15.", "mistake": "Circles True: counts in 1s, not 5s."}},
+  {"n": 12, "say": "Draw the hands to show 10:40.", "ask": "Where does the hour hand go after 40 minutes?", "look_for": {"right": "Minute hand on 8. Hour hand between 10 and 11.", "mistake": "Puts the hour hand right on 10."}},
+  {"n": 13, "say": "Aisha starts at 9:40 a.m. and reads for 70 minutes.", "ask": "How many minutes from 9:40 to 10:00?", "look_for": {"right": "10:50 a.m.", "mistake": "Writes 9:110: adds 70 to the minutes."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What time is 20 minutes to 3?", "look_for": {"right": "1: 3:20 · 2: 8:45 a.m. · 3: hand on 6, hand between 4 and 5 · 4: b) 2:40 · 5: 9:15 p.m. · 6: 12:05 a.m. · 7: 3:15 p.m.", "mistake": "Circles 3:20 for box 4: thinks to 3 means after 3."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "What is 2:50 + 25 minutes?", "look_for": {"right": "1: 3:20 · 2: 8:45 a.m. · 3: hand on 6, hand between 4 and 5 · 4: b) 2:40 · 5: 9:15 p.m. · 6: 12:05 a.m. · 7: 3:15 p.m.", "mistake": "Writes 2:75 for box 7: forgets 60 minutes make the next hour."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is 5 minutes to 8 before or after 8:00?", "look_for": {"right": "1: 5:15 p.m. · 2: 7:55", "mistake": "Circles 8:05: thinks to 8 means after 8."}},
+  {"n": 17, "say": "A clock shows 7:00.", "ask": "How many times a day does 7:00 happen?", "look_for": {"right": "2; morning", "mistake": "Writes 1: forgets 7:00 is in the morning and the evening."}}
+ ]}

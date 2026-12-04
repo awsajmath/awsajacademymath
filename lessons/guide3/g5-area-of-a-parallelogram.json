@@ -1,0 +1,185 @@
+{
+ "slug": "g5-area-of-a-parallelogram",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the area of a parallelogram.",
+   "ask": "How can a parallelogram turn into a rectangle?",
+   "look_for": {
+    "right": "Cut off the triangle and move it to the other end.",
+    "mistake": "Thinking the area changes when we move the triangle."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2 thirds of 6?",
+   "look_for": {
+    "right": "1: 56 · 2: 36 · 3: 4,023 · 4: 4",
+    "mistake": "Writing 12 by multiplying 2 × 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many inches are in 3 feet?",
+   "look_for": {
+    "right": "1: 56 · 2: 36 · 3: 4,023 · 4: 4",
+    "mistake": "Writing 30 inches."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the area of a 6 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
+    "mistake": "Adding the sides: 20 cm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What times 6 makes 24?",
+   "look_for": {
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
+    "mistake": "Writing 18 (24 − 6)."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Area is base × perpendicular height.",
+   "ask": "Which height do we use?",
+   "look_for": {
+    "right": "The height straight up from the base, at a right angle.",
+    "mistake": "Using the slant side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Move the triangle to make a rectangle.",
+   "ask": "What is 5 × 3?",
+   "look_for": {
+    "right": "5 × 3 = 15 cm²",
+    "mistake": "Counting only the full squares."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Use the height at a right angle, not the slant side.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 × 5 = 30 cm² (not 7)",
+    "mistake": "Using the slant side: 6 × 7 = 42."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The area is 12 and the base is 3.",
+   "ask": "What is the height?",
+   "look_for": {
+    "right": "4 cm (3 × 4 = 12)",
+    "mistake": "Writing 9 (12 − 3)."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the base and the height on the grid.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "4 × 3 = 12 cm²",
+    "mistake": "Counting the slant side as the height."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use the perpendicular height, 4 cm.",
+   "ask": "What is 8 × 4?",
+   "look_for": {
+    "right": "8 × 4 = 32 cm²",
+    "mistake": "Using the slant side: 8 × 5 = 40."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Tiny used the slant side.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 6 cm is the slant side. Use the perpendicular height: 9 × 5 = 45 cm².",
+    "mistake": "Agreeing with 54 cm²."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the area of the first parallelogram?",
+   "look_for": {
+    "right": "1: 6 × 2 = 12 cm² · 2: 12 × 5 = 60 m² · 3: Any 2, e.g. base 4 and height 3; base 6 and height 2 (base × height = 12).",
+    "mistake": "Using the slant side."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What base and height make 12 cm²?",
+   "look_for": {
+    "right": "1: 6 × 2 = 12 cm² · 2: 12 × 5 = 60 m² · 3: Any 2, e.g. base 4 and height 3; base 6 and height 2 (base × height = 12).",
+    "mistake": "Thinking only one parallelogram can have area 12."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the height when the area is 12 and the base is 3?",
+   "look_for": {
+    "right": "1: 6 × 5 = 30 cm² · 2: 4 cm",
+    "mistake": "Using the slant side: 6 × 7 = 42."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Multiply the base by the height.",
+   "ask": "What is 7 × 4?",
+   "look_for": {
+    "right": "7 × 4 = 28 cm²",
+    "mistake": "Adding: 11 cm²."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the base and the perpendicular height.",
+   "ask": "Which calculation is right?",
+   "look_for": {
+    "right": "b) 10 × 6 = 60 cm²",
+    "mistake": "Choosing 10 × 8 with the slant side."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The area is 48 and the height is 6.",
+   "ask": "What is the base?",
+   "look_for": {
+    "right": "8 cm (8 × 6 = 48)",
+    "mistake": "Writing 42 (48 − 6)."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check each sentence.",
+   "ask": "Do we multiply the base by the slant side?",
+   "look_for": {
+    "right": "True. False (use the perpendicular height). True.",
+    "mistake": "Saying true for the slant side."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find both areas, then subtract.",
+   "ask": "Which flag is greater, and by how much?",
+   "look_for": {
+    "right": "Parallelogram: 8 × 5 = 40 cm². Square: 6 × 6 = 36 cm². The parallelogram flag is 4 cm² greater.",
+    "mistake": "Using 8 × 6 and the wrong height."
+   }
+  }
+ ]
+}

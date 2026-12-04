@@ -1,0 +1,11 @@
+/* Stems on the slide (stems.js; Tim, 4 Dec, Simplify item 9): "I can" under the title, "Say it" strip at the bottom */
+html.stems body.fill section.st > .fillarea{top:var(--st-top)!important;bottom:var(--st-bot)!important}
+#stemLayer{position:absolute;inset:0;pointer-events:none;z-index:3}
+#stemLayer[hidden]{display:none}
+#stemLayer .st-ican{position:absolute;display:flex;align-items:center;gap:14px;font-size:28px;line-height:1.2;color:#3d4350;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stemLayer .st-ican b{flex:none;font:800 20px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#2E7D32;border-radius:6px;padding:7px 10px}
+#stemLayer .st-ican span{overflow:hidden;text-overflow:ellipsis}
+#stemLayer .st-say{position:absolute;display:flex;align-items:center;gap:28px;padding:0 26px;box-sizing:border-box;background:#FFF8E1;border:3px solid #E0B43C;border-radius:14px;font-size:34px;line-height:1.1;color:#1b1b1f;white-space:nowrap;overflow:hidden}
+#stemLayer .st-say b{flex:none;font:800 20px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a5a00}
+#stemLayer .st-own{margin-left:auto;overflow:hidden;text-overflow:ellipsis}
+#stemLayer .st-blank{display:inline-block;width:2.4em;border-bottom:3px solid currentColor;margin:0 .15em;vertical-align:-.1em}

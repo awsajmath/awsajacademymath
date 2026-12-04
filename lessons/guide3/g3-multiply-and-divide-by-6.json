@@ -1,0 +1,20 @@
+{"slug": "g3-multiply-and-divide-by-6",
+ "slides": [
+  {"n": 1, "say": "Today we multiply and divide by 6 with equal groups and arrays.", "ask": "How many in 3 rows of 6?", "look_for": {"right": "18: 3 × 6 = 18.", "mistake": "Says 3: counts only the rows."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 4 × 3?", "look_for": {"right": "1: 12 · 2: 345 · 3: 73 · 4: >", "mistake": "Writes 7 for 4 × 3: adds instead of multiplies."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 5 × 10 greater than 45?", "look_for": {"right": "1: 12 · 2: 345 · 3: 73 · 4: >", "mistake": "Writes 63 for 46 + 27: forgets the new ten."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 8 × 3?", "look_for": {"right": "5: 15 · 6: 24 · 7: 4", "mistake": "Writes 3 groups for 12 in groups of 3: gives the group size."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many groups of 3 make 12?", "look_for": {"right": "5: 15 · 6: 24 · 7: 4", "mistake": "Writes 11 for 8 × 3: adds 8 + 3."}},
+  {"n": 6, "say": "3 rows of 6 = 18, so 3 × 6 = 18 and 18 ÷ 6 = 3.", "ask": "What is 6 × 3?", "look_for": {"right": "18, the same as 3 × 6.", "mistake": "Counts only the rows and says 3."}},
+  {"n": 7, "say": "I count 4 boxes with 6 eggs in each box.", "ask": "How many eggs in all?", "look_for": {"right": "4 boxes; 6 eggs; 4 × 6 = 24", "mistake": "Writes 4 or 6: gives one number, not the total."}},
+  {"n": 8, "say": "I find 9 × 3, then I double it.", "ask": "What is double 27?", "look_for": {"right": "27; 54", "mistake": "Counts in 6s and loses count."}},
+  {"n": 9, "say": "Let's share 24 strawberries into 6 equal groups.", "ask": "How many in each group?", "look_for": {"right": "4", "mistake": "Makes groups that are not equal."}},
+  {"n": 10, "say": "Let's write 2 times facts and 2 division facts.", "ask": "Which number goes first in a division fact?", "look_for": {"right": "42; 42; 7; 6", "mistake": "Writes 6 ÷ 42: starts division with the small number."}},
+  {"n": 11, "say": "Check each fact before you circle.", "ask": "Is 42 ÷ 6 the same as 6 ÷ 42?", "look_for": {"right": "True; False", "mistake": "Circles True for ÷: thinks the order does not matter."}},
+  {"n": 12, "say": "Now do the problems on page 4.", "ask": "How many bags of 6 make 30?", "look_for": {"right": "1: 30 · 2: 5 bags · 3: 42 · 4: 24; 24; 6; 4 · 5: 42 cm; 48 cm", "mistake": "Stops at 42 cm: forgets to add the red ribbon."}},
+  {"n": 13, "say": "Let's check your answers.", "ask": "How long are the 2 ribbons together?", "look_for": {"right": "1: 30 · 2: 5 bags · 3: 42 · 4: 24; 24; 6; 4 · 5: 42 cm; 48 cm", "mistake": "Writes 6 bags for 30 ÷ 6: gives the group size."}},
+  {"n": 14, "say": "Do the exit ticket on your own.", "ask": "What is double 18?", "look_for": {"right": "1: 18; 36 · 2: 10", "mistake": "Writes 24 for 6 × 6: adds 6, not doubles."}},
+  {"n": 15, "say": "8 × 6 is double 8 × 3.", "ask": "What is double 24?", "look_for": {"right": "c) 48", "mistake": "Circles 30: adds 6, not doubles."}},
+  {"n": 16, "say": "66 children sit in rows of 6.", "ask": "What is 66 ÷ 6?", "look_for": {"right": "11 rows", "mistake": "Writes 10: forgets the 6 children left after 60."}},
+  {"n": 17, "say": "Tiny wants to share 25 counters into 6 equal groups.", "ask": "Is 25 in the 6 times table?", "look_for": {"right": "24; 30: 25 is not in the 6 times-table, so 1 counter is left over.", "mistake": "Agrees with Tiny: does not share the counters to check."}}
+ ]}

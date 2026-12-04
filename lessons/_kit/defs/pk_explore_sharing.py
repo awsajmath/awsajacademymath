@@ -321,7 +321,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: how do you know?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): fair: 4 shells and 4 shells', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'shell', 'kind_b': 'shell'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: how do you know?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): fair: 3 cars and 3 cars', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'car', 'kind_b': 'car'}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to move 1 cookie: 4 and 4', tool={'k': 'matchline', 'a': 5, 'b': 3, 'kind_a': 'cookie', 'kind_b': 'cookie'}),
+        dict(mode='build', prompt='Move cookies to make it fair.', correct_when='Builds it: moves 1 cookie from the 5 to the 3: 4 and 4', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'cookies'}),
         dict(mode='build', prompt='Share the dates.', correct_when='Builds it: 3 dates on each plate', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'dates'}),
     ],
     "youdo": [

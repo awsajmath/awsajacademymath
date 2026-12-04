@@ -1,0 +1,194 @@
+{
+ "slug": "g4-understand-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read, write and shade percentages as parts out of 100.",
+   "ask": "What does percent mean?",
+   "look_for": {
+    "right": "Out of 100: each small square is 1%.",
+    "mistake": "Counts the whole square, not the shaded parts."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 × 6?",
+   "look_for": {
+    "right": "1: 54 · 2: 0.7 · 3: 8 · 4: 843",
+    "mistake": "Writes 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 9 × 6?",
+   "look_for": {
+    "right": "1: 54 · 2: 0.7 · 3: 8 · 4: 843",
+    "mistake": "Writes 56 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many small squares are shaded?",
+   "look_for": {
+    "right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )",
+    "mistake": "Counts one by one and loses track."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many small squares are shaded?",
+   "look_for": {
+    "right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )",
+    "mistake": "Counts one by one and loses track."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What percent is 1 full column?",
+   "look_for": {
+    "right": "10%: the whole square is 100%.",
+    "mistake": "Says 1%: counts the column as 1 square."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the shaded columns, then the squares.",
+   "ask": "What percent is shaded?",
+   "look_for": {
+    "right": "49 parts. 49%.",
+    "mistake": "Writes 51: counts the unshaded part."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each tenth of the bar is 10%.",
+   "ask": "What percent is shaded?",
+   "look_for": {
+    "right": "10%; 60%",
+    "mistake": "Writes 6%: counts parts, not percent."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each full column is 10%.",
+   "ask": "How do we shade 74%?",
+   "look_for": {
+    "right": "7 columns and 4 squares.",
+    "mistake": "Shades 74 squares one by one."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check if the whole is 10 or 100.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Each part is 10%: 60%.",
+    "mistake": "Agrees with Tiny: writes 6%."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The question asks for the part not shaded.",
+   "ask": "What percent is not shaded?",
+   "look_for": {
+    "right": "65%. 35%.",
+    "mistake": "Writes 65%: gives the shaded part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check every bar to see if half is shaded.",
+   "ask": "Which bars show 50%?",
+   "look_for": {
+    "right": "d) the top and bottom bars",
+    "mistake": "Circles only the top bar."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What percent is shaded in problem 1?",
+   "look_for": {
+    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 85 seats",
+    "mistake": "Writes 72: counts the unshaded squares."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What percent is shaded in problem 1?",
+   "look_for": {
+    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 85 seats",
+    "mistake": "Writes 72: counts the unshaded squares."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What percent is 24 squares?",
+   "look_for": {
+    "right": "1: 24% · 2: 30%",
+    "mistake": "Writes 76%: counts the unshaded part."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check every bar to see if half is shaded.",
+   "ask": "Which bars show 50%?",
+   "look_for": {
+    "right": "d) the top and bottom bars",
+    "mistake": "Circles only the top bar."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each column is 10%.",
+   "ask": "What percent is shaded?",
+   "look_for": {
+    "right": "90%",
+    "mistake": "Writes 9%: counts columns as squares."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each part is worth 10%.",
+   "ask": "What percent is shaded?",
+   "look_for": {
+    "right": "30%",
+    "mistake": "Writes 3%: counts parts, not percent."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check each line with the bar.",
+   "ask": "Which lines are true?",
+   "look_for": {
+    "right": "True. True. False (3 tenths = 30%).",
+    "mistake": "Calls line 3 true: thinks 3 tenths is 3%."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check every picture.",
+   "ask": "Which pictures show 25%?",
+   "look_for": {
+    "right": "top and middle. Not the bottom (20%).",
+    "mistake": "Circles only one picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check if the whole is 10 or 100.",
+   "ask": "Is Huan right?",
+   "look_for": {
+    "right": "No. 7 parts are 70%.",
+    "mistake": "Agrees with Huan: writes 7%."
+   }
+  }
+ ]
+}

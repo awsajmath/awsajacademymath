@@ -1,0 +1,203 @@
+{
+ "slug": "g2-subtract-two-numbers-across-a-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we subtract in columns and exchange 1 ten for 10 ones.",
+   "ask": "Which column do we start with?",
+   "look_for": {
+    "right": "The ones.",
+    "mistake": "Taking the smaller digit from the bigger one."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 36 + 48?",
+   "look_for": {
+    "right": "1: 7 · 2: one half · 3: 150 · 4: 84",
+    "mistake": "Writes 74 for box 4: forgets to regroup the 14 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What comes next: 50, 100?",
+   "look_for": {
+    "right": "1: 7 · 2: one half · 3: 150 · 4: 84",
+    "mistake": "Writes 101 for box 3: counts on in 1s, not 50s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 11 ones − 5 ones?",
+   "look_for": {
+    "right": "A: 6 ones · B: 12 · C: 111",
+    "mistake": "Writing 16: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 234 − 123?",
+   "look_for": {
+    "right": "A: 6 ones · B: 12 · C: 111",
+    "mistake": "Starting with the hundreds."
+   }
+  },
+  {
+   "n": 6,
+   "say": "If there are not enough ones, exchange 1 ten for 10 ones.",
+   "ask": "What is 451 − 325?",
+   "look_for": {
+    "right": "126",
+    "mistake": "Taking the smaller digit from the bigger one."
+   }
+  },
+  {
+   "n": 7,
+   "say": "1 − 5 is not enough, so exchange a ten.",
+   "ask": "What is 451 − 325?",
+   "look_for": {
+    "right": "126",
+    "mistake": "Doing 5 − 1 = 4 and writing 134."
+   }
+  },
+  {
+   "n": 8,
+   "say": "4 ones take 5 is not enough, so 234 − 125 needs it.",
+   "ask": "What is 234 − 125?",
+   "look_for": {
+    "right": "109",
+    "mistake": "Leaving the tens of 109 blank."
+   }
+  },
+  {
+   "n": 9,
+   "say": "2 − 7 is not enough, so exchange a ten.",
+   "ask": "What is 362 − 147?",
+   "look_for": {
+    "right": "215",
+    "mistake": "Not writing the new tens digit."
+   }
+  },
+  {
+   "n": 10,
+   "say": "0 − 4 is not enough, so exchange a ten.",
+   "ask": "What is 380 − 164?",
+   "look_for": {
+    "right": "216",
+    "mistake": "Writing 4: doing 4 − 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Khalid has fewer, so subtract.",
+   "ask": "How many marbles does Khalid have?",
+   "look_for": {
+    "right": "Khalid has 108 marbles (13 − 5 = 8, 3 − 3 = 0, 2 − 1 = 1)",
+    "mistake": "Adding 243 + 135."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Work back from the answer to find each digit.",
+   "ask": "What are the missing digits?",
+   "look_for": {
+    "right": "542 − 225 = 317",
+    "mistake": "Writing 12 in one box."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the answer in problem 1?",
+   "look_for": {
+    "right": "1: 129 · 517 · 2: 323 − 117 (3 − 7) and 447 − 129 (7 − 9). Not 658 − 144 or 963 − 531 · 3: 9 · 5 · 692 − 147 = 545",
+    "mistake": "Doing 5 − 4 in the ones."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which subtractions need an exchange?",
+   "look_for": {
+    "right": "1: 129 · 517 · 2: 323 − 117 (3 − 7) and 447 − 129 (7 − 9). Not 658 − 144 or 963 − 531 · 3: 9 · 5 · 692 − 147 = 545",
+    "mistake": "Circling 658 − 144."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 62 − 18?",
+   "look_for": {
+    "right": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
+    "mistake": "Writing 56: doing 8 − 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work back from the answer to find each digit.",
+   "ask": "What are the missing digits?",
+   "look_for": {
+    "right": "542 − 225 = 317",
+    "mistake": "Writing 12 in one box."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Not enough ones, so exchange a ten.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7 tens 12 ones · 346",
+    "mistake": "Writing 356: tens not reduced."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write the 0 in the tens.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "306",
+    "mistake": "Writing 36: no 0 tens."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check the ones column first.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Circles Yes: takes 3 from 8 in the ones, not exchanging."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Take the shorter from the longer: 262 − 129.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "133 cm (262 − 129)",
+    "mistake": "Adding the lengths: 391."
+   }
+  },
+  {
+   "n": 21,
+   "say": "First find 3B: 426 − 118.",
+   "ask": "What is the total for both classes?",
+   "look_for": {
+    "right": "3B collects 308 dirhams · 426 + 308 = 734 dirhams",
+    "mistake": "Stopping at 308."
+   }
+  },
+  {
+   "n": 22,
+   "say": "5 − 9 is not enough, so it needs an exchange.",
+   "ask": "What is 325 − 119?",
+   "look_for": {
+    "right": "Yes (5 − 9: not enough) · 206",
+    "mistake": "Writing 26: leaving out the 0."
+   }
+  }
+ ]
+}

@@ -61,11 +61,13 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count each group. Circle how many in all.", svg=_w(side(two_mats(1, 3, s=48, w=140, h=120), _nums(3, 4, 5), gap=30)), a="4"),
         dict(stars=1, prompt="4 here and 1 here. Circle how many in all.", svg=_w(side(tank(4, "fish", 1, "fish", W=320, H=210, sa=54, sb=54, cb=PUR), _nums(4, 5, 6), gap=30)), a="5"),
-        dict(stars=2, multistep=False, prompt="5 fish here. Draw 1 fish here. How many in all?", svg=_w(tank(5, "fish", W=420, H=250, sa=62)), a="1 fish drawn on the right: 6 in all"),
+        dict(stars=2, multistep=False, prompt="5 fish here. Draw 1 fish in the box. Circle how many in all.",
+             svg=_w(side(tank(5, "fish", W=420, H=230, sa=44, blank=True), _nums(5, 6, 7), gap=30)), a="1 fish drawn in the box: 6 in all"),
         dict(stars=3, prompt="Count the flowers. Circle how many in all.", svg=_w(stack(flowerbox(3, 5, s=58), numcards([6, 7, 8], w=56, h=62, fs=44, gap=24, write=False), gap=18)), a="8 (3 and 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="2 here and 5 here. How many in all?", svg=two_mats(2, 5, s=64, w=220, h=170), work="",
+        dict(wide=True, prompt="2 here and 5 here. Circle how many in all.",
+             svg=side(two_mats(2, 5, s=64, w=220, h=170), numcards([6, 7, 8], w=64, h=76, fs=50, gap=24, write=False), gap=40), work="",
              a="“2 and 5 make 7.” “There are 7 in all.”"),
     ],
 )
@@ -174,7 +176,7 @@ attach(L,
             point="4 and 1 make 5. The whole is both groups.", ell="Frame: “There are 4 here and 1 here.”", tier2="Put a counter on each fish.",
             tell="“Count both groups.”",
             watch="Circling 4. Response: “That is one group. Touch each fish once. Did you miss one?”"),
-        _gd(intro="In this problem we draw 1 fish and count all.", steps=["Count the fish: 5.", "Draw 1 fish on the right.", "Count all: 6."],
+        _gd(intro="In this problem we draw 1 fish and count all.", steps=["Count the fish: 5.", "Draw 1 fish in the box.", "Count all: 6.", "Circle 6."],
             tools=[{"k": "partwhole", "whole": 6, "parts": [5, 1]}],
             point="★★ Draw 1 fish to make a second group. 5 and 1 make 6.", ell="Frame: “There are 6 in all.”", tier2="Put 1 real counter on the right first.",
             tell="“Draw just 1.”",
@@ -337,7 +339,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4', tool={'k': 'partwhole', 'whole': 4, 'parts': [1, 3]}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[4, 5, 6], answer=5, correct_when='Points to or taps 5: 5', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 1 fish drawn on the right: 6 in all', tool={'k': 'partwhole', 'whole': 6, 'parts': [5, 1]}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 1 fish drawn in the box: 6 in all', tool={'k': 'partwhole', 'whole': 6, 'parts': [5, 1]}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[7, 8, 9], answer=8, correct_when='Points to or taps 8: 8 (3 and 5)', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, 5]}),
     ],
     "exit": [

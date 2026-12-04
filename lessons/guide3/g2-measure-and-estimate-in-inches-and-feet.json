@@ -1,0 +1,194 @@
+{
+ "slug": "g2-measure-and-estimate-in-inches-and-feet",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we measure in inches and estimate in inches and feet.",
+   "ask": "How many inches are in 1 foot?",
+   "look_for": {
+    "right": "12 inches",
+    "mistake": "Saying 10 inches."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "Which number is even, 7 or 12?",
+   "look_for": {
+    "right": "1: 3 o’clock · 2: 12 · 3: 12 · 4: 30",
+    "mistake": "Circles 7 for box 2: mixes up odd and even."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 3 groups of 4?",
+   "look_for": {
+    "right": "1: 3 o’clock · 2: 12 · 3: 12 · 4: 30",
+    "mistake": "Writing 7: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Which is longer, the pencil or the crayon?",
+   "look_for": {
+    "right": "A: the pencil · B: 0 · C: 1 m",
+    "mistake": "Circling the thicker one."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Where do we start measuring on a ruler?",
+   "look_for": {
+    "right": "A: the pencil · B: 0 · C: 1 m",
+    "mistake": "Writes 1 for B: starts measuring at the 1 mark, not 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Small things: inches; big things: feet.",
+   "ask": "Is a pencil measured in inches or feet?",
+   "look_for": {
+    "right": "Inches.",
+    "mistake": "Choosing feet for a small object."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I line up the end with 0 and read the number.",
+   "ask": "How long is the pencil?",
+   "look_for": {
+    "right": "5 inches",
+    "mistake": "Reading 6: the next number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "A door is big, so we use feet.",
+   "ask": "Which unit is better for a door?",
+   "look_for": {
+    "right": "feet",
+    "mistake": "Circles inches: picks the small unit for a big door."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A ruler is 1 foot long.",
+   "ask": "How many inches is 1 foot?",
+   "look_for": {
+    "right": "12 inches",
+    "mistake": "Writes 10: stops counting at 10, not at the end of the ruler."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Line up the end with 0.",
+   "ask": "How long is the crayon?",
+   "look_for": {
+    "right": "3 inches",
+    "mistake": "Writing 4: the next number."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Line up the end with 0.",
+   "ask": "How long is the key?",
+   "look_for": {
+    "right": "2 inches",
+    "mistake": "Writes 1: reads the end of the ring, not the end of the key."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Think about how tall you are next to a door.",
+   "ask": "About how long is a classroom door?",
+   "look_for": {
+    "right": "c) 7 feet",
+    "mistake": "Circling 7 meters because a door is big."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The ribbon starts at 1, so count the gaps.",
+   "ask": "How many inches long is the ribbon?",
+   "look_for": {
+    "right": "4 inches (from 1 to 5)",
+    "mistake": "Writing 5: the end number."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How long is the eraser?",
+   "look_for": {
+    "right": "1: 2 inches · 2: 6 inches · 3: 3 inches (from 2 to 5) · 4: False. It goes from 1 to 6, so it is 5 inches.",
+    "mistake": "Writing 3 for the eraser."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is the pencil 6 inches long?",
+   "look_for": {
+    "right": "1: 2 inches · 2: 6 inches · 3: 3 inches (from 2 to 5) · 4: False. It goes from 1 to 6, so it is 5 inches.",
+    "mistake": "Circles True for 4: reads the end number, 6, but the pencil starts at 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "About how long is a guitar?",
+   "look_for": {
+    "right": "1: c) 3 feet · 2: 4 inches",
+    "mistake": "Circling 3 inches."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Think about how long a pencil is next to a ruler.",
+   "ask": "Which unit is better for a pencil?",
+   "look_for": {
+    "right": "inches",
+    "mistake": "Circles feet: picks the big unit for a short pencil."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A desk is big, so we use feet.",
+   "ask": "About how long is a teacher's desk?",
+   "look_for": {
+    "right": "4 feet",
+    "mistake": "Circling 4 inches."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A pencil is small, so we use inches.",
+   "ask": "About how long is a pencil?",
+   "look_for": {
+    "right": "6 inches",
+    "mistake": "Circling 6 feet."
+   }
+  },
+  {
+   "n": 20,
+   "say": "A guitar is about as long as 3 rulers.",
+   "ask": "About how long is a guitar?",
+   "look_for": {
+    "right": "3 feet",
+    "mistake": "Circling 3 meters or 3 inches."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Each foot is 12 inches.",
+   "ask": "How many inches are 2 feet?",
+   "look_for": {
+    "right": "24 inches",
+    "mistake": "Writing 14: adding 2."
+   }
+  }
+ ]
+}

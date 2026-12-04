@@ -1,0 +1,158 @@
+{
+ "slug": "g5-multi-step-problems",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve problems with more than one step.",
+   "ask": "What do we do before we calculate?",
+   "look_for": {
+    "right": "Read the whole problem and plan the steps.",
+    "mistake": "Doing only the first step."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2 and 3 quarters as an improper fraction?",
+   "look_for": {
+    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 quarters",
+    "mistake": "Writing 5 quarters."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1,236 × 4?",
+   "look_for": {
+    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 quarters",
+    "mistake": "Writing 4,844 by forgetting to carry."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/3 + 1/6?",
+   "look_for": {
+    "right": "5: 5/6 · 6: 1 3/4 · 7: 3/6 = 1/2",
+    "mistake": "Writes 3/9: adds the tops and the bottoms without making same-size parts."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 3 1/4 − 1 1/2?",
+   "look_for": {
+    "right": "5: 5/6 · 6: 1 3/4 · 7: 3/6 = 1/2",
+    "mistake": "Writing 2 1/4 by subtracting the parts the wrong way."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Plan the steps and make the denominators the same.",
+   "ask": "What is a common denominator for 6, 9 and 2?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Using 6 × 9 × 2 = 108."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Change every fraction to eighteenths.",
+   "ask": "What is 28/18 as a mixed number?",
+   "look_for": {
+    "right": "15/18 + 22/18 − 9/18 = 28/18 = 1 10/18 = 1 5/9",
+    "mistake": "Leaving 28/18."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find each total, then find the difference.",
+   "ask": "How much more green paint?",
+   "look_for": {
+    "right": "Green 2/3 + 3/5 = 19/15 L. Purple 1/4 + 1/6 = 5/12 L. 19/15 − 5/12 = 76/60 − 25/60 = 51/60 = 17/20 L.",
+    "mistake": "Adding all 4 amounts."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change both to twentieths.",
+   "ask": "How much does Noor drink in all?",
+   "look_for": {
+    "right": "1/5 + 3/4 = 4/20 + 15/20 = 19/20 cup",
+    "mistake": "Writing 4/9 cup."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change both to eighths.",
+   "ask": "How much taller is plant A?",
+   "look_for": {
+    "right": "4 1/8 − 2 1/2 = 33/8 − 20/8 = 13/8 = 1 5/8 inches",
+    "mistake": "Writing 2 3/8 by subtracting 1/8 − 1/2 the wrong way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "10 − 3 1/4 gives the missing value.",
+   "ask": "What is the missing value?",
+   "look_for": {
+    "right": "6 3/4",
+    "mistake": "Writing 7 1/4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change every number to sixths.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "27/6 − 8/6 − 13/6 = 6/6 = 1",
+    "mistake": "Subtracting only one number."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "What is 8/12 + 2/12 + 1/12?",
+   "look_for": {
+    "right": "1: 8/12 + 2/12 + 1/12 = 11/12 · 2: 2 1/4 · 3: 7/4 − 2/4 + 1/4 = 6/4 = 1 1/2 · 4: True. Both sides have 5 wholes and 1/3 + 1/4 . · 5: 7/10 · 6: 21/4 − 10/4 = 11/4 = 2 3/4 feet · 7: 3/6 + 2/6 + 1/6 = 6/6 = 1 · 8: 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km · 9: 28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
+    "mistake": "Adding the denominators too."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much taller is the sunflower?",
+   "look_for": {
+    "right": "1: 8/12 + 2/12 + 1/12 = 11/12 · 2: 2 1/4 · 3: 7/4 − 2/4 + 1/4 = 6/4 = 1 1/2 · 4: True. Both sides have 5 wholes and 1/3 + 1/4 . · 5: 7/10 · 6: 21/4 − 10/4 = 11/4 = 2 3/4 feet · 7: 3/6 + 2/6 + 1/6 = 6/6 = 1 · 8: 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km · 9: 28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
+    "mistake": "Leaving 11/4 as the answer."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How much more water than milk?",
+   "look_for": {
+    "right": "1: 9/12 + 16/12 − 6/12 = 19/12 = 1 7/12 · 2: 3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
+    "mistake": "Adding instead of subtracting."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Subtract, then add.",
+   "ask": "How much water is in the jug now?",
+   "look_for": {
+    "right": "18/8 − 3/8 + 4/8 = 19/8 = 2 3/8 L",
+    "mistake": "Adding the 3/8 L."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add what Lina uses, then subtract from 5.",
+   "ask": "How much ribbon is left?",
+   "look_for": {
+    "right": "1 2/4 + 2 1/4 = 3 3/4 ; 5 − 3 3/4 = 1 1/4 m",
+    "mistake": "Subtracting only 1 1/2 m."
+   }
+  }
+ ]
+}

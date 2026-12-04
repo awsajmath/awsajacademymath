@@ -1,0 +1,194 @@
+{
+ "slug": "g2-add-and-subtract-100s",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add and subtract 100s: only the hundreds digit changes.",
+   "ask": "What is 4 hundreds plus 2 hundreds?",
+   "look_for": {
+    "right": "6 hundreds",
+    "mistake": "Changing the tens or ones digit."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 13 − 5?",
+   "look_for": {
+    "right": "1: 8 · 2: 5 sides · 3: 45 dirhams · 4: 15",
+    "mistake": "Writing 18 for 13 − 5: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 5 × 3?",
+   "look_for": {
+    "right": "1: 8 · 2: 5 sides · 3: 45 dirhams · 4: 15",
+    "mistake": "Writing 8 for 5 × 3: adding 5 + 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many hundreds does 461 have?",
+   "look_for": {
+    "right": "A: 3 · B: 4 · C: 520",
+    "mistake": "Writing 6 or 1 hundreds for 461."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What number is 5 hundreds and 2 tens?",
+   "look_for": {
+    "right": "A: 3 · B: 4 · C: 520",
+    "mistake": "Writes 52 for C: forgets the 0 in the ones place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "To add or subtract 100s, change only the hundreds digit.",
+   "ask": "What is 4 hundreds plus 2 hundreds?",
+   "look_for": {
+    "right": "6 hundreds",
+    "mistake": "Changing the tens digit instead."
+   }
+  },
+  {
+   "n": 7,
+   "say": "4 hundreds plus 2 hundreds is 6 hundreds.",
+   "ask": "What is 434 + 200?",
+   "look_for": {
+    "right": "634",
+    "mistake": "Writes 454: adds 2 tens, not 2 hundreds."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 hundreds minus 4 hundreds is 2 hundreds.",
+   "ask": "What is 634 − 400?",
+   "look_for": {
+    "right": "234",
+    "mistake": "Writes 630: takes away 4 ones, not 4 hundreds."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Split 523 into 500 and 23, then add 200 to the 500.",
+   "ask": "What is 523 + 200?",
+   "look_for": {
+    "right": "700 · 723",
+    "mistake": "Adding 200 to the tens: 543."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take 3 hundreds away from 412.",
+   "ask": "What is 412 − 300?",
+   "look_for": {
+    "right": "112",
+    "mistake": "Writing 1, using only the hundreds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Only the hundreds digit changes when we take 400.",
+   "ask": "What is 547 − 400?",
+   "look_for": {
+    "right": "False · 147",
+    "mistake": "Circling True for 507."
+   }
+  },
+  {
+   "n": 12,
+   "say": "To undo take away 200, we add 200.",
+   "ask": "What number did Sara start with?",
+   "look_for": {
+    "right": "921 (721 + 200 = 921)",
+    "mistake": "Writing 521: subtracting 200 again."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 351 + 300?",
+   "look_for": {
+    "right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tommy added 200",
+    "mistake": "Writing 354 or 381 for 351 + 300."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many did Tommy add?",
+   "look_for": {
+    "right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tommy added 200",
+    "mistake": "Writing 500: finding 731 − 231."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 845 − 800?",
+   "look_for": {
+    "right": "762 · 45",
+    "mistake": "Writing 045 for 845 − 800."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Cross out 4 hundred flats.",
+   "ask": "What is 726 − 400?",
+   "look_for": {
+    "right": "326",
+    "mistake": "Crossing out rods and getting 686."
+   }
+  },
+  {
+   "n": 17,
+   "say": "4 hundreds plus 3 hundreds is 7 hundreds.",
+   "ask": "What is 400 + 300?",
+   "look_for": {
+    "right": "700",
+    "mistake": "Writing 7, not 700."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the hundreds digit to find what changed.",
+   "ask": "What is the missing number in 148 + ___ = 648?",
+   "look_for": {
+    "right": "500 · 200",
+    "mistake": "Writes 5: gives the hundreds digit, not the number 500."
+   }
+  },
+  {
+   "n": 19,
+   "say": "7 hundreds take away 7 hundreds leaves 0 hundreds.",
+   "ask": "Is Tiny correct?",
+   "look_for": {
+    "right": "No · 36 (0 hundreds: we do not write the 0 in front)",
+    "mistake": "Agreeing that the answer is 036."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add 400 first, then take away 100.",
+   "ask": "How many cakes are there now?",
+   "look_for": {
+    "right": "695 · 695 − 100 = 595 cakes",
+    "mistake": "Writing 299: adding 4 ones, not 4 hundreds."
+   }
+  },
+  {
+   "n": 21,
+   "say": "I know 9 − 5 = 4, so 9 hundreds − 5 hundreds = 4 hundreds.",
+   "ask": "What is 963 − 500?",
+   "look_for": {
+    "right": "463 · hundreds",
+    "mistake": "Writing 913: changing the tens."
+   }
+  }
+ ]
+}

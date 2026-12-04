@@ -351,15 +351,15 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the 12 card): “I can see 12.” “12 has 10 and 2.”', tool={'k': 'tenframe', 'count': 10, 'count2': 2, 'frames': 2}),
-        dict(mode='build', prompt='Build a staircase: 10, 11, 12, 13.', correct_when='Builds it: 10, 11, 12, 13: each tower is 1 more', tool={'k': 'cube', 'towers': [10, 13]}),
+        dict(mode='build', prompt='Build a staircase: 10, 11, 12, 13.', correct_when='Builds it: 10, 11, 12, 13: each tower is 1 more', tool={'k': 'cube', 'towers': [10, 11, 12, 13]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the 12 card): 12 (10 and 2)', tool={'k': 'tenframe', 'count': 10, 'count2': 2, 'frames': 2}),
         dict(mode='point', prompt='Point to 11, 12 and 13 on the number track.', correct_when='Points to 11, 12, 13 come after 10', tool={'k': 'numbertrack', 'from': 1, 'to': 13, 'marker': 10}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[10, 11, 12], answer=11, correct_when='Points to or taps 11: 11 (10 and 1)', tool={'k': 'tenframe', 'count': 10, 'count2': 1, 'frames': 2}),
-        dict(mode='build', prompt='Put 2 counters in the empty box.', correct_when='Builds it: 2 pom-poms drawn: 12 (10 and 2)', tool={'k': 'tenframe', 'count': 10, 'count2': 2, 'frames': 2}),
+        dict(mode='build', prompt='Put 2 counters in the empty box.', correct_when='Builds it: 2 pom-poms drawn: 12 (10 and 2)', tool={'k': 'tenframe', 'count': 10, 'frames': 2}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['10 and 3', '13'], ['10 and 1', '11']], correct_when='Moves or points each one to its match: 10 and 3 to 13; 10 and 1 to 11', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
-        dict(mode='build', prompt='Put counters to show 11.', correct_when='Builds it: 10 counters in the first frame and 1 in the second', tool={'k': 'tenframe', 'count': 10, 'count2': 1, 'frames': 2}),
+        dict(mode='build', prompt='Put counters to show 11.', correct_when='Builds it: 10 counters in the first frame and 1 in the second', tool={'k': 'tenframe', 'count': 0, 'frames': 2}),
     ],
     "exit": [
         dict(mode='say', prompt='Say: “13 has 10 and ___.”', frame='13 has 10 and ___.', correct_when='Says it (or points while the adult says it): 10 and 3: “13 has 10 and 3.”', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),

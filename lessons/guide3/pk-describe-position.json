@@ -1,0 +1,20 @@
+{"slug": "pk-describe-position",
+ "slides": [
+  {"n": 1, "say": "Today we say where things are.", "ask": "Where is the teddy?", "look_for": {"right": "Teddy is under the table.", "mistake": "Says teddy is down, not a position word."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 3 · 2: the triangle · 3: the cup on the right · 4: the car", "mistake": "Counts a dot twice and says 4."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: car, ball, car, ball?", "look_for": {"right": "1: 3 · 2: the triangle · 3: the cup on the right · 4: the car", "mistake": "Circles the ball: repeats the last one."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one is the teddy?", "look_for": {"right": "A: the teddy (on the right) · B: the table, then the teddy", "mistake": "Circles the ball: does not know the word teddy."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Where is the table?", "look_for": {"right": "A: the teddy (on the right) · B: the table, then the teddy", "mistake": "Points to the teddy both times."}},
+  {"n": 6, "say": "Position words tell us where something is.", "ask": "What does behind mean?", "look_for": {"right": "At the back, part hidden.", "mistake": "Mixes up behind and in front."}},
+  {"n": 7, "say": "I look for teddy.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is under the table.", "mistake": "Says teddy is down."}},
+  {"n": 8, "say": "Teddy moves.", "ask": "Where is teddy now?", "look_for": {"right": "Teddy is between the cones.", "mistake": "Says next to, not between."}},
+  {"n": 9, "say": "Let's find teddy.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is in the box.", "mistake": "Says teddy is box: misses the word in."}},
+  {"n": 10, "say": "Teddy is hiding.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is behind the bush.", "mistake": "Says in the bush."}},
+  {"n": 11, "say": "Look at the 2 ducks.", "ask": "Which duck is on the box?", "look_for": {"right": "The duck on the right is on the box.", "mistake": "Picks the duck in the box."}},
+  {"n": 12, "say": "Listen and move teddy.", "ask": "Where is teddy now?", "look_for": {"right": "In the box, behind the box, then on the box.", "mistake": "Puts teddy in front of the box, not behind."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which cat is on the table?", "look_for": {"right": "1: the bottom picture (the cat on the table) · 2: a ball on top of the table", "mistake": "Circles the cat under the table."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Where did you draw the ball?", "look_for": {"right": "1: the bottom picture (the cat on the table) · 2: a ball on top of the table", "mistake": "Draws the ball under the table."}},
+  {"n": 15, "say": "Look at teddy and the chair.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is under the chair.", "mistake": "Says on the chair."}},
+  {"n": 16, "say": "Find the duck under the chair.", "ask": "Which duck is under the chair?", "look_for": {"right": "The duck under the chair (bottom picture).", "mistake": "Colors the duck on the chair."}},
+  {"n": 17, "say": "Find the teddy behind the box.", "ask": "Which teddy is behind the box?", "look_for": {"right": "The top right picture (the teddy behind the box).", "mistake": "Circles the teddy on the box."}}
+ ]}

@@ -1,0 +1,194 @@
+{
+ "slug": "g2-compare-capacity-and-volume",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a jug in milliliters and compare volumes.",
+   "ask": "How many mL are in 1 L?",
+   "look_for": {
+    "right": "1,000 mL",
+    "mistake": "Reading the capacity as the volume."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 56 + 32?",
+   "look_for": {
+    "right": "1: 15 · 2: 88 · 3: 16 cm · 4: 12 inches",
+    "mistake": "Writing 8 for 5 × 3: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Is 1 foot 10 inches or 12 inches?",
+   "look_for": {
+    "right": "1: 15 · 2: 88 · 3: 16 cm · 4: 12 inches",
+    "mistake": "Circling 10 inches."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Which sign goes between 350 and 400?",
+   "look_for": {
+    "right": "A: < · B: 1,000 · C: 300 mL",
+    "mistake": "Writes > for A: sees 5 tens in 350 and 0 tens in 400."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many milliliters are in 1 liter?",
+   "look_for": {
+    "right": "A: < · B: 1,000 · C: 300 mL",
+    "mistake": "Writing 100 for 1 liter."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make the units the same, then compare the numbers.",
+   "ask": "What is the difference between capacity and volume?",
+   "look_for": {
+    "right": "Capacity is the most it holds; volume is what is in it now.",
+    "mistake": "Reading the capacity as the volume."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The top of the scale is the capacity; the water level is the volume.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "capacity 1,000 mL; volume 600 mL",
+    "mistake": "Writing 600 for the capacity."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The units are the same, so I compare the numbers.",
+   "ask": "Which sign goes between 400 mL and 700 mL?",
+   "look_for": {
+    "right": "400 mL < 700 mL",
+    "mistake": "Writes >: points the open side at 400 mL, the smaller amount."
+   }
+  },
+  {
+   "n": 9,
+   "say": "3 L is 3,000 mL, so I compare 3,000 and 300.",
+   "ask": "Which is more, 3 L or 300 mL?",
+   "look_for": {
+    "right": "3,000 mL. 3 L > 300 mL",
+    "mistake": "Writing < because 3 is less than 300."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Read the line the water reaches.",
+   "ask": "How many mL are in the jug?",
+   "look_for": {
+    "right": "250 mL",
+    "mistake": "Writes 200 mL: reads only the labeled lines, not the half mark."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Read both jugs, then compare.",
+   "ask": "Which sign goes between A and B?",
+   "look_for": {
+    "right": "A > B (600 mL > 400 mL)",
+    "mistake": "Writing < for A and B."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 L is 1,000 mL.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 L = 1,000 mL, so 1 L is more.",
+    "mistake": "Circles True: compares 500 and 1 without changing 1 L to 1,000 mL."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Change 1 L to 1,000 mL, then order the numbers.",
+   "ask": "Which volume is the greatest?",
+   "look_for": {
+    "right": "1 L, 750 mL, 300 mL",
+    "mistake": "Putting 1 L last because 1 is small."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many mL are in the jug in problem 1?",
+   "look_for": {
+    "right": "1: 400 mL · 2: A (700 mL > 300 mL) · 3: half a liter < 600 mL, because half a liter is 500 mL",
+    "mistake": "Writing 500: reading the top of the scale."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is more, half a liter or 600 mL?",
+   "look_for": {
+    "right": "1: 400 mL · 2: A (700 mL > 300 mL) · 3: half a liter < 600 mL, because half a liter is 500 mL",
+    "mistake": "Writing > because half sounds big."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which is more, half a liter or 400 mL?",
+   "look_for": {
+    "right": "1: 5 L > 200 mL · 2: half a liter, because half a liter is 500 mL",
+    "mistake": "Circling 400 mL."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The units are the same, so compare the numbers.",
+   "ask": "Which sign goes between 200 mL and 500 mL?",
+   "look_for": {
+    "right": "200 mL < 500 mL",
+    "mistake": "Writes >: points the open side at 200 mL, the smaller amount."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The capacity is the top of the scale.",
+   "ask": "What is the capacity?",
+   "look_for": {
+    "right": "500 mL",
+    "mistake": "Writing 300: reading the water."
+   }
+  },
+  {
+   "n": 19,
+   "say": "1 L is 1,000 mL.",
+   "ask": "Which sign goes between 1 L and 900 mL?",
+   "look_for": {
+    "right": "1 L > 900 mL (1,000 mL > 900 mL)",
+    "mistake": "Writing < because 1 is less than 900."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Change 1 L to 1,000 mL, then compare.",
+   "ask": "Which is the greatest volume?",
+   "look_for": {
+    "right": "b) 1 L",
+    "mistake": "Circling 800 mL."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Change liters to milliliters, then check each one.",
+   "ask": "Is 4 L < 400 mL true or false?",
+   "look_for": {
+    "right": "True. False (4 L = 4,000 mL, so 4 L > 400 mL).",
+    "mistake": "Circling True for 4 L < 400 mL."
+   }
+  }
+ ]
+}

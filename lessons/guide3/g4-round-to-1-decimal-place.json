@@ -1,0 +1,149 @@
+{
+ "slug": "g4-round-to-1-decimal-place",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we round a number to 1 decimal place, the nearest tenth.",
+   "ask": "How many digits are after the point when we round to 1 decimal place?",
+   "look_for": {
+    "right": "1 digit: the tenths.",
+    "mistake": "Rounds to a whole number: writes 3.72 as 4."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 34 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 8 · 3: 204 · 4: 0.7",
+    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 34 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 8 · 3: 204 · 4: 0.7",
+    "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "5: 4.15 · 6: Yes · 7: 5",
+    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number is at the arrow?",
+   "look_for": {
+    "right": "5: 4.15 · 6: Yes · 7: 5",
+    "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Why does 3.72 round to 3.7?",
+   "look_for": {
+    "right": "It is before halfway, 3.75, so it is closer to 3.7.",
+    "mistake": "Writes 4: rounds to a whole number."
+   }
+  },
+  {
+   "n": 7,
+   "say": "3.72 is between 3.70 and 3.80.",
+   "ask": "What is 3.72 to 1 decimal place?",
+   "look_for": {
+    "right": "3.7",
+    "mistake": "Writes 4: rounds to a whole number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look at which end 3.48 is closer to.",
+   "ask": "What is 3.48 to 1 decimal place?",
+   "look_for": {
+    "right": "3.5",
+    "mistake": "Writes 3.4: cuts off the last digit."
+   }
+  },
+  {
+   "n": 9,
+   "say": "6.95 is halfway between 6.9 and 7.0.",
+   "ask": "What is 6.95 to 1 decimal place?",
+   "look_for": {
+    "right": "7.0",
+    "mistake": "Writes 6.10: thinks 10 tenths come after 9 tenths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "5.63 is between 5.60 and 5.70.",
+   "ask": "What is 5.63 to 1 decimal place?",
+   "look_for": {
+    "right": "5.6",
+    "mistake": "Writes 6: rounds to a whole number."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Halfway rounds up.",
+   "ask": "What is 3.75 to 1 decimal place?",
+   "look_for": {
+    "right": "3.8",
+    "mistake": "Writes 3.7: rounds halfway down."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 decimal place keeps a tenths digit.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 34.0",
+    "mistake": "Circles True: drops the tenths digit."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10.65 is halfway between 10.6 and 10.7.",
+   "ask": "What is 10.65 to 1 decimal place?",
+   "look_for": {
+    "right": "b) 10.7",
+    "mistake": "Circles c) 11: rounds to a whole number."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 2.31 to 1 decimal place?",
+   "look_for": {
+    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 · 6: 1.7 L · 7: 4.25 and 4.34 · 8: False. 10.0",
+    "mistake": "Writes 2: rounds to a whole number."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.31 to 1 decimal place?",
+   "look_for": {
+    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 · 6: 1.7 L · 7: 4.25 and 4.34 · 8: False. 10.0",
+    "mistake": "Writes 2: rounds to a whole number."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 6.51 to the nearest tenth?",
+   "look_for": {
+    "right": "1: 6.5 · 2: 8.5",
+    "mistake": "Writes 7: rounds to a whole number."
+   }
+  }
+ ]
+}

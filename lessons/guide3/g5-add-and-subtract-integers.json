@@ -1,0 +1,203 @@
+{
+ "slug": "g5-add-and-subtract-integers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add and subtract big whole numbers with the column method.",
+   "ask": "Which column do we start in?",
+   "look_for": {
+    "right": "The ones column, on the right.",
+    "mistake": "Starting on the left with the biggest place."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the 4 worth in 3,460,821?",
+   "look_for": {
+    "right": "1: 3,500 · 2: 400,000 · 3: 5,000 · 4: 100,000",
+    "mistake": "Saying 4,000 or just 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Why does 4,682 round to 5,000?",
+   "look_for": {
+    "right": "1: 3,500 · 2: 400,000 · 3: 5,000 · 4: 100,000",
+    "mistake": "Rounding down to 4,000."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 623 + 358?",
+   "look_for": {
+    "right": "5: 981 · 6: 1 · 7: M",
+    "mistake": "Forgetting to carry: 971."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many ones make 1 ten?",
+   "look_for": {
+    "right": "5: 981 · 6: 1 · 7: M",
+    "mistake": "Not carrying the 1 ten in 3 + 8 = 11."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Line up the ones, add from the right, and exchange when a column has 10 or more.",
+   "ask": "What do we do when a column makes 13?",
+   "look_for": {
+    "right": "Write 3 and carry 1 to the next column.",
+    "mistake": "Writing 13 in one column."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Line up the columns and add.",
+   "ask": "What is 40,367 + 23,412?",
+   "look_for": {
+    "right": "63,779",
+    "mistake": "Misaligning the columns."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Exchange when a column has 10 or more.",
+   "ask": "What is 34,608 + 29,087?",
+   "look_for": {
+    "right": "63,695",
+    "mistake": "Forgetting to carry: 53,685."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Exchange when the top digit is too small.",
+   "ask": "What is 52,316 − 18,245?",
+   "look_for": {
+    "right": "34,071",
+    "mistake": "Taking the smaller digit from the bigger: 46,131."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Ones go under ones, not under the first digit.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Ones under ones: 438,742.",
+    "mistake": "Lining up the left digits."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add from the ones and carry when you need to.",
+   "ask": "What is 245,872 + 136,519?",
+   "look_for": {
+    "right": "382,391",
+    "mistake": "Forgetting a carried 1: 381,391."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Exchange from the next column when the top digit is too small.",
+   "ask": "What is 703,450 − 268,125?",
+   "look_for": {
+    "right": "435,325",
+    "mistake": "Forgetting to exchange across the 0 in the hundreds and the hundred thousands."
+   }
+  },
+  {
+   "n": 13,
+   "say": "299,999 is 1 less than 300,000.",
+   "ask": "What is 834,501 − 299,999?",
+   "look_for": {
+    "right": "a) 534,502",
+    "mistake": "Taking away 300,000 and then also taking away 1: 534,500."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 8,113 + 3,926?",
+   "look_for": {
+    "right": "1: 12,039 · 2: 328,107 · 3: False. Estimate 40,000 + 40,000 = 80,000. 80,128.",
+    "mistake": "Forgetting to carry: 11,039."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how much is 38,621 + 41,507?",
+   "look_for": {
+    "right": "1: 12,039 · 2: 328,107 · 3: False. Estimate 40,000 + 40,000 = 80,000. 80,128.",
+    "mistake": "Accepting 70,128 without estimating."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 46,729 + 28,456?",
+   "look_for": {
+    "right": "75,185",
+    "mistake": "Forgetting to carry: 64,175."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Exchange from the next column when you need to.",
+   "ask": "What is 4,214 − 2,539?",
+   "look_for": {
+    "right": "1,675",
+    "mistake": "Taking the smaller digit from the bigger: 2,325."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add from the ones column.",
+   "ask": "What is 56,307 + 21,452?",
+   "look_for": {
+    "right": "77,759",
+    "mistake": "Misaligning the columns."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Line up the ones under the ones.",
+   "ask": "What is 1,245,630 + 368,452?",
+   "look_for": {
+    "right": "1,614,082",
+    "mistake": "Forgetting to carry: 1,513,082."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add the money in, then subtract what is spent.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 7,325",
+    "mistake": "Adding all three amounts instead of subtracting what is spent."
+   }
+  },
+  {
+   "n": 21,
+   "say": "9,999 is 1 less than 10,000.",
+   "ask": "What is 72,000 + 9,999?",
+   "look_for": {
+    "right": "81,999 (+ 10,000 − 1)",
+    "mistake": "Adding 10,000 and forgetting to take 1 away: 82,000."
+   }
+  },
+  {
+   "n": 22,
+   "say": "199,999 is 1 less than 200,000.",
+   "ask": "Which is the quick way?",
+   "look_for": {
+    "right": "a) − 200,000, then + 1. 425,301.",
+    "mistake": "Choosing − 200,000, then − 1, and getting 425,299."
+   }
+  }
+ ]
+}

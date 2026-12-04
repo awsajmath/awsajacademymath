@@ -1,0 +1,194 @@
+{
+ "slug": "g5-use-ratio-language",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we describe a ratio with \"for every ..., there are ...\".",
+   "ask": "How can we compare 4 apples and 2 pears?",
+   "look_for": {
+    "right": "For every 2 apples, there is 1 pear.",
+    "mistake": "Says there are 2 more apples: compares by adding."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What do the angles of a triangle add up to?",
+   "look_for": {
+    "right": "1: 9 · 2: 180 · 3: 7,000 · 4: 0.8",
+    "mistake": "Circling 0.75 for box 4: 75 > 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which is greater, 0.8 or 0.75?",
+   "look_for": {
+    "right": "1: 9 · 2: 180 · 3: 7,000 · 4: 0.8",
+    "mistake": "Writing 6,000 for box 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many times as many as 4 is 12?",
+   "look_for": {
+    "right": "5: 3 · 6: 4 · 7: 5",
+    "mistake": "Writing 8 for problem 5: does 12 − 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which number divides both 10 and 15?",
+   "look_for": {
+    "right": "5: 3 · 6: 4 · 7: 5",
+    "mistake": "Writing 2 for problem 7: 2 does not divide 15."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count both amounts, then ring equal groups.",
+   "ask": "What words do we use for a ratio?",
+   "look_for": {
+    "right": "For every ..., there are ....",
+    "mistake": "Uses \"more than\" instead of \"for every\"."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Say it both ways.",
+   "ask": "How many pears for every 4 apples?",
+   "look_for": {
+    "right": "For every 4 apples, there are 2 pears. For every 2 pears, there are 4 apples.",
+    "mistake": "Swaps the numbers: for every 4 pears, 2 apples."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Ring 1 blue with its orange.",
+   "ask": "How many orange go with each blue?",
+   "look_for": {
+    "right": "For every 1 blue, there are 2 orange.",
+    "mistake": "Writes the totals, not one group."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Divide both amounts by 6.",
+   "ask": "What is 12 ÷ 6 and 6 ÷ 6?",
+   "look_for": {
+    "right": "For every 2 squares, there is 1 circle.",
+    "mistake": "Writes for every 12 squares, there are 6 circles: does not simplify."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Ring equal groups with me.",
+   "ask": "How many blue go with every 2 red?",
+   "look_for": {
+    "right": "For every 2 red, there are 3 blue.",
+    "mistake": "Writes for every 3 red, there are 2 blue: swaps them."
+   }
+  },
+  {
+   "n": 11,
+   "say": "For every 1 horse there are 4 birds.",
+   "ask": "How many birds for 2 horses?",
+   "look_for": {
+    "right": "8, 12",
+    "mistake": "Writing 5, 6: adds 1 each time."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Ratio compares by multiplying, not by adding.",
+   "ask": "How many blue for every 1 red?",
+   "look_for": {
+    "right": "For every 1 red, there are 2 blue.",
+    "mistake": "Agreeing with Kamal: 1 more blue."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Ring 1 triangle with its circles.",
+   "ask": "How many circles go with each triangle?",
+   "look_for": {
+    "right": "a) For every 1 triangle, there are 4 circles.",
+    "mistake": "Choosing c): swaps triangles and circles."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many yellow for every 1 red?",
+   "look_for": {
+    "right": "1: For every 1 red, there are 3 yellow. · 2: For every 5 blue, there are 2 green. For every 2 green, there are 5 blue. · 3: For every 2 purple, there is 1 green. · 4: 12 ÷ 3 = 4 groups, so 4 red cubes.",
+    "mistake": "Writing 36 for 4: multiplies 12 × 3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 10 ÷ 5 and 5 ÷ 5?",
+   "look_for": {
+    "right": "1: For every 1 red, there are 3 yellow. · 2: For every 5 blue, there are 2 green. For every 2 green, there are 5 blue. · 3: For every 2 purple, there is 1 green. · 4: 12 ÷ 3 = 4 groups, so 4 red cubes.",
+    "mistake": "Writing for every 10 purple, 5 green for 3: does not simplify."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "1: For every 2 red, there is 1 yellow. · 2: 4",
+    "mistake": "Writing 6 and 3 for 1: does not simplify."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Ring 1 triangle with its circles.",
+   "ask": "How many circles go with each triangle?",
+   "look_for": {
+    "right": "a) For every 1 triangle, there are 4 circles.",
+    "mistake": "Choosing c): swaps triangles and circles."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Ring 1 star with 2 circles.",
+   "ask": "How many circles go with each star?",
+   "look_for": {
+    "right": "For every 1 star, there are 2 circles.",
+    "mistake": "Writes the totals, not one group."
+   }
+  },
+  {
+   "n": 19,
+   "say": "For every 1 red there are 3 green.",
+   "ask": "How many green for 2 red?",
+   "look_for": {
+    "right": "6, 9, 12",
+    "mistake": "Writing 4, 5, 6: adds 1 each time."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Divide both amounts by 6.",
+   "ask": "What is 12 ÷ 6?",
+   "look_for": {
+    "right": "True. 12 ÷ 6 = 2 and 6 ÷ 6 = 1.",
+    "mistake": "Saying False: 12 and 6 are not 2 and 1."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the biggest number that divides 18 and 12.",
+   "ask": "What is 18 ÷ 6 and 12 ÷ 6?",
+   "look_for": {
+    "right": "Divide by 6: for every 3 boys, there are 2 girls.",
+    "mistake": "Writes for every 9 boys, 6 girls: divides by 2 only."
+   }
+  }
+ ]
+}

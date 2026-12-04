@@ -1,0 +1,203 @@
+{
+ "slug": "g4-multiplicative-comparison-times-as-many",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
+    "mistake": "Mixes up times as many and more: says 12 is 3 more than 4."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What time is 40 minutes after 2:30?",
+   "look_for": {
+    "right": "1: 48 · 2: 3:10 · 3: 833 · 4: 300",
+    "mistake": "Writes 2:70: does not change 60 minutes to 1 hour."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What time is 40 minutes after 2:30?",
+   "look_for": {
+    "right": "1: 48 · 2: 3:10 · 3: 833 · 4: 300",
+    "mistake": "Writes 2:70: does not change 60 minutes to 1 hour."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 + 5 + 5 as a multiplication?",
+   "look_for": {
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
+    "mistake": "Writes 5 × 5: counts the 5s wrong."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 5 + 5 + 5 as a multiplication?",
+   "look_for": {
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
+    "mistake": "Writes 5 × 5: counts the 5s wrong."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What does 12 = 4 × 3 mean?",
+   "look_for": {
+    "right": "12 is 4 times as many as 3: 4 copies of 3.",
+    "mistake": "Says 12 is 4 more than 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Ben's bar is 4 copies of Ali's bar.",
+   "ask": "How many times as many cards does Ben have?",
+   "look_for": {
+    "right": "12 = 4 × 3. 12 is 4 times as many as 3.",
+    "mistake": "Says 9 more: subtracts."
+   }
+  },
+  {
+   "n": 8,
+   "say": "35 is 5 sevens, and also 7 fives.",
+   "ask": "What are the two sentences for 35 = 5 × 7?",
+   "look_for": {
+    "right": "35 is 5 times as many as 7. 35 is 7 times as many as 5.",
+    "mistake": "Writes 35 is 5 times as many as 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Is means equals.",
+   "ask": "What is the equation?",
+   "look_for": {
+    "right": "24 = 6 × 4",
+    "mistake": "Writes 24 = 6 + 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the cells, then see what is in each one.",
+   "ask": "What are the sentence and the equation?",
+   "look_for": {
+    "right": "10 is 5 times as many as 2. 10 = 5 × 2.",
+    "mistake": "Writes 10 = 2 + 8: adds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "18 is 3 sixes, and also 6 threes.",
+   "ask": "What are the two sentences for 18 = 3 × 6?",
+   "look_for": {
+    "right": "18 is 3 times as many as 6. 18 is 6 times as many as 3.",
+    "mistake": "Uses the same number twice."
+   }
+  },
+  {
+   "n": 12,
+   "say": "5 times as much means 5 copies of QR 4.",
+   "ask": "How much is the book?",
+   "look_for": {
+    "right": "b = 5 × 4 = 20. The book costs QR 20.",
+    "mistake": "Writes QR 9: adds 5 + 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The big bar must be copies of the small bar.",
+   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "look_for": {
+    "right": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
+    "mistake": "Picks B because it has a 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 28 = 4 × 7 · 2: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 3: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
+    "mistake": "Mixes up times as many and more."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 28 = 4 × 7 · 2: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 3: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
+    "mistake": "Mixes up times as many and more."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much does the big dog weigh?",
+   "look_for": {
+    "right": "1: 30 is 6 times as many as 5. 30 is 5 times as many as 6. · 2: d = 4 × 9 = 36 pounds.",
+    "mistake": "Writes 13: adds 9 + 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The big bar must be copies of the small bar.",
+   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "look_for": {
+    "right": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
+    "mistake": "Picks B because it has a 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The number after is tells how many copies.",
+   "ask": "How many times as many as 5 is 20?",
+   "look_for": {
+    "right": "20 is 4 times as many as 5.",
+    "mistake": "Writes 5: copies the wrong number."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Times means × and is means =.",
+   "ask": "Which equation shows it?",
+   "look_for": {
+    "right": "b) 15 = 3 × 5",
+    "mistake": "Picks a): adds instead of multiplying."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Times as much money means copies of QR 8.",
+   "ask": "How much does Joe have?",
+   "look_for": {
+    "right": "j = 4 × 8 = 32. Joe has QR 32.",
+    "mistake": "Writes QR 12: adds 4 + 8."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Every cell is 7, and Leo's bar is 3 copies.",
+   "ask": "How many stickers does Leo have?",
+   "look_for": {
+    "right": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
+    "mistake": "Writes 10: adds 7 + 3."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the fact for 56 first.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "7 and 8, because 56 = 7 × 8.",
+    "mistake": "Writes 8 and 8: copies the 8, not finding 56 ÷ 8."
+   }
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "g5-area-of-a-triangle-counting-squares",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the area of a triangle by counting squares.",
+   "ask": "How many half squares make 1 full square?",
+   "look_for": {
+    "right": "2 half squares make 1 full square.",
+    "mistake": "Counting each half square as a full square."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3,650 to the nearest thousand?",
+   "look_for": {
+    "right": "1: 72 · 2: 18 · 3: 4,000 · 4: 312",
+    "mistake": "Writing 3,000."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1,248 ÷ 4?",
+   "look_for": {
+    "right": "1: 72 · 2: 18 · 3: 4,000 · 4: 312",
+    "mistake": "Writing 302, missing the 1 in the tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many squares are in the rectangle?",
+   "look_for": {
+    "right": "5: 12 · 6: 1 · 7: 8",
+    "mistake": "Counting the lines, not the squares."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is half of 16?",
+   "look_for": {
+    "right": "5: 12 · 6: 1 · 7: 8",
+    "mistake": "Writes 32 for C: doubles 16 instead of halving it."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count full squares, then half squares, then add.",
+   "ask": "How do we count the half squares?",
+   "look_for": {
+    "right": "2 half squares make 1 whole, so we halve the number of halves.",
+    "mistake": "Adding the half squares as wholes."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count 6 full squares and 4 half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 full and 4 half squares. 6 + 2 = 8 square cm.",
+    "mistake": "Writing 10, counting halves as wholes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count 6 full squares and 6 half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 full and 6 half squares. 6 + 3 = 9 square cm.",
+    "mistake": "Writing 12, counting halves as wholes."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The triangle is half of the square.",
+   "ask": "What is half of 16?",
+   "look_for": {
+    "right": "16 square cm. 8 square cm.",
+    "mistake": "Giving 16 for the triangle."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the full squares and the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "15 full and 6 half squares. 15 + 3 = 18 square cm.",
+    "mistake": "Writing 21, counting halves as wholes."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the full squares, then the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "1 full and 2 half squares. 1 + 1 = 2 square cm.",
+    "mistake": "Writes 3: counts the 2 half squares as 2 whole squares."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count a square if more than half is inside.",
+   "ask": "About how big is the area?",
+   "look_for": {
+    "right": "about 10 square cm (9 to 11)",
+    "mistake": "Counting every square the triangle touches."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "ask": "Is Eva right?",
+   "look_for": {
+    "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
+    "mistake": "Saying no because she did not count exactly."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many half squares make 1 whole?",
+   "look_for": {
+    "right": "1: 6 full and 4 half squares. 8 square cm. · 2: 15 full and 6 half squares. 18 square cm. · 3: e.g. a right triangle with 2 sides of 4 cm, or a base of 8 cm and a height of 2 cm",
+    "mistake": "Counting halves as wholes."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What triangle has an area of 8 square cm?",
+   "look_for": {
+    "right": "1: 6 full and 4 half squares. 8 square cm. · 2: 15 full and 6 half squares. 18 square cm. · 3: e.g. a right triangle with 2 sides of 4 cm, or a base of 8 cm and a height of 2 cm",
+    "mistake": "Drawing a triangle with 8 full squares and extra halves."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 full and 4 half squares. 8 square cm.",
+    "mistake": "Writing 10, counting halves as wholes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count the full squares, then the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "2 full and 4 half squares. 4 square cm.",
+    "mistake": "Writes 6: counts the 4 half squares as 4 whole squares."
+   }
+  },
+  {
+   "n": 18,
+   "say": "4 half squares make 2 full squares.",
+   "ask": "What is 3 + 2?",
+   "look_for": {
+    "right": "3 + 2 = 5 square cm",
+    "mistake": "Writes 7: counts the 4 half squares as 4 whole squares."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the full squares row by row, then the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "12 full and 8 half squares. 16 square cm.",
+    "mistake": "Writes 20: counts the 8 half squares as 8 whole squares."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count each triangle.",
+   "ask": "Which triangles have an area of 8?",
+   "look_for": {
+    "right": "A and C (B is 16 square cm)",
+    "mistake": "Choosing B, which is 16."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Some squares are not cut in half.",
+   "ask": "About how big is the area?",
+   "look_for": {
+    "right": "About 15 square cm. Some squares are cut into parts that are not halves.",
+    "mistake": "Saying it is exact."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count the full squares, then the half squares.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "6 full and 6 half squares. 9 square cm.",
+    "mistake": "Writes 12: counts the 6 half squares as 6 whole squares."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "ask": "Is Eva right?",
+   "look_for": {
+    "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
+    "mistake": "Saying no because she did not count exactly."
+   }
+  }
+ ]
+}

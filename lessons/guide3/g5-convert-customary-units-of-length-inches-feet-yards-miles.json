@@ -1,0 +1,176 @@
+{
+ "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we convert inches, feet, yards and miles.",
+   "ask": "How many inches are in 1 foot?",
+   "look_for": {
+    "right": "12 inches",
+    "mistake": "Saying 10 inches."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3/4 of 20?",
+   "look_for": {
+    "right": "1: 96 · 2: 15 · 3: 2,232 · 4: 30°",
+    "mistake": "Writes 5 for 2: finds 1/4 of 20 and stops, not taking 3 parts."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,508 − 1,276?",
+   "look_for": {
+    "right": "1: 96 · 2: 15 · 3: 2,232 · 4: 30°",
+    "mistake": "Writing 2,372."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many feet are in 1 yard?",
+   "look_for": {
+    "right": "5: 12 · 6: 3 · 7: 48",
+    "mistake": "Says 12 for B: gives the inches in a foot, not the feet in a yard."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 4 × 12?",
+   "look_for": {
+    "right": "5: 12 · 6: 3 · 7: 48",
+    "mistake": "Writes 16 for C: does 4 × 4 instead of 4 × 12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Big to small, multiply; small to big, divide.",
+   "ask": "How many feet are in 1 yard?",
+   "look_for": {
+    "right": "3 feet",
+    "mistake": "Saying 12 feet."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each foot is 12 inches.",
+   "ask": "What is 3 × 12?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Writes 15: adds 3 + 12 instead of multiplying."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each yard is 3 feet.",
+   "ask": "What is 6 × 3?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writing 2 by dividing."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Inches to feet is small to big, so divide.",
+   "ask": "What is 48 ÷ 12?",
+   "look_for": {
+    "right": "4 (48 ÷ 12 = 4)",
+    "mistake": "Multiplying: 576."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each foot is 12 inches.",
+   "ask": "What is 5 × 12?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 17: adds 5 + 12 instead of multiplying."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each yard is 3 feet.",
+   "ask": "What is 4 × 3?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 7: adds 4 + 3 instead of multiplying."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each mile is 5,280 feet.",
+   "ask": "What is 2 × 5,280?",
+   "look_for": {
+    "right": "10,560",
+    "mistake": "Writing 5,282."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Feet to yards is small to big, so divide.",
+   "ask": "What is 9 ÷ 3?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Multiplying: 27."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Do you multiply or divide for inches to feet?",
+   "look_for": {
+    "right": "1: 24 · 2: 9 · 3: 36 · 4: 6 · 5: 5 · 6: 1. 11 feet 2. 11 × 12 = 132 inches",
+    "mistake": "Multiplying when going small to big."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many inches is 11 feet?",
+   "look_for": {
+    "right": "1: 24 · 2: 9 · 3: 36 · 4: 6 · 5: 5 · 6: 1. 11 feet 2. 11 × 12 = 132 inches",
+    "mistake": "Using 10 inches in a foot: 110."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 24 ÷ 3?",
+   "look_for": {
+    "right": "1: 96 · 2: 8",
+    "mistake": "Writing 72 by multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change 4 feet to inches first.",
+   "ask": "Is 48 inches more or less than 50 inches?",
+   "look_for": {
+    "right": "< (4 feet = 48 inches)",
+    "mistake": "Writing > because 4 feet sounds big."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Change 7 yards to feet first.",
+   "ask": "How many feet are left?",
+   "look_for": {
+    "right": "16 feet (7 × 3 = 21, 21 − 5 = 16)",
+    "mistake": "Taking 5 from 7: 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide the mile by one lap.",
+   "ask": "What is 1,760 ÷ 440?",
+   "look_for": {
+    "right": "4 laps (1,760 ÷ 440 = 4)",
+    "mistake": "Writes 40: does 176 ÷ 44 = 4, then adds back a zero."
+   }
+  }
+ ]
+}

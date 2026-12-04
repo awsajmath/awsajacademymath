@@ -1,0 +1,115 @@
+/* Lesson part bar (Tim, 4 Dec, Simplify item 6, option B: handoff/simplify/06-part-bar-B-chosen.png).
+   In the top bar: a LESSON track with Warm-up, I Do, We Do, You Do, Exit and one dot per slide (done = filled,
+   current = ringed, "slide 2 of 4" on the current part; Check is folded into Warm-up and Learn into I Do), then separate
+   pills Homework, Practice, Assessment (Assessment only when one is due today, marked "Today"), each opening its own
+   deck in the paper player. It replaces the Contents list. The slide keeps its full size (the bar lives in the top bar).
+   Decks: LESSON.partsNav when the page sets it, else lessons/papers/<slug>/parts.json (format awsaj-parts/1, agreed with
+   the paper player, handoff/assessment-player/PAPER_ITEM_FORMAT.md). A part with no deck shows as "coming".
+   Part of the simple layout: on with the simple toolbar (simplebar.js, html.sb). */
+(function () {
+  'use strict';
+  if (window.AwsajParts) return;
+  const root = document.documentElement;
+  const A = window.AwsajParts = {};
+  const L = window.LESSON || {};
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // Lucide (vendor/lucide.js); the two it lacks are here (lucide-static, ISC)
+  const OWN = { copy: '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+    'square-check': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/>' };
+  const icon = n => window.AwsajIcons && window.AwsajIcons.has(n) ? window.AwsajIcons.svg(n, { cls: 'lu' })
+    : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
+  const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
+  const FOLD = { 'Check': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };
+  const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
+  // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
+  const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];
+  const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
+  const siteRoot = new URL('../../', location.href);
+
+  let P, el, decks = null, warmPaper = null, exitPaper = null;
+  // the lesson's slides, part by part (the title and Extra Practice have no dot)
+  function plan() {
+    const out = PARTS.map(n => ({ name: n, idx: [], col: COL[n] }));
+    (P.slides || []).forEach((s, i) => {
+      const sec = FOLD[s.dataset.sec] || s.dataset.sec;
+      if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) return;
+      const part = out.find(p => p.name === sec); if (!part) return;
+      part.idx.push(i);
+      const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
+    });
+    return out.filter(p => p.idx.length);
+  }
+  const cur = () => { try { return P.nav.mode() === 'slides' ? P.nav.cur() : -1; } catch (e) { return -1; } };
+
+  // decks: LESSON.partsNav (set by the page) or parts.json
+  function loadDecks() {
+    if (Array.isArray(L.partsNav)) { decks = L.partsNav.filter(d => d && d.key !== 'lesson'); return Promise.resolve(); }
+    if (!slug) { decks = []; return Promise.resolve(); }
+    return fetch(new URL('lessons/papers/' + slug + '/parts.json', siteRoot).href, { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : null).catch(() => null).then(j => {
+        const parts = j && Array.isArray(j.parts) ? j.parts : [];
+        const back = 'lessons/' + slug + '/';
+        const url = p => { const src = p.url || (p.levels && (p.levels.core || p.levels.support || Object.values(p.levels)[0])); if (!src) return '';
+          return p.url ? new URL(p.url, siteRoot).href : new URL('lessons/paper/?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(back), siteRoot).href; };
+        decks = parts.filter(p => p && p.key && p.key !== 'warmup' && p.key !== 'exit').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
+        const w = parts.find(p => p && p.key === 'warmup'); warmPaper = w ? url(w) : null;
+        const x = parts.find(p => p && p.key === 'exit'); exitPaper = x ? url(x) : null;
+        L.partsNav = [{ key: 'lesson', name: 'Lesson', url: back, current: true }].concat(decks.map(d => Object.assign({ current: false }, d)));
+      });
+  }
+
+  function render() {
+    if (!el) return;
+    const c = cur(), parts = plan();
+    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
+    parts.forEach(p => {
+      const at = p.idx.indexOf(c), here = at >= 0, done = c >= 0 && c > p.idx[p.idx.length - 1];
+      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
+        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
+        (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
+        '</div><div class="pb-dots">' +
+        p.idx.map(i => `<button type="button" class="pb-dot${i < c ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"></button>`).join('') +
+        (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
+        (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
+        '</div></div>';
+    });
+    h += '</div><div class="pb-pills">';
+    PILLS.forEach(([k, name, ic]) => {
+      const d = (decks || []).find(x => x.key === k);
+      if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
+      h += d && d.url
+        ? `<a class="pb-pill pk-${k}" href="${esc(d.url)}" title="Open the ${esc(name)} deck">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span>${icon('chevron-right')}</a>`
+        : `<span class="pb-pill pk-${k} soon" title="${esc(name)}: coming soon">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span></span>`;
+    });
+    el.innerHTML = h + '</div>';
+  }
+  function onClick(e) {
+    const g = e.target.closest('[data-go]'); if (!g) return;
+    try { P.nav.go(+g.dataset.go); } catch (x) { }
+    setTimeout(render, 30);
+  }
+
+  let tries = 0;
+  (function wait() {
+    P = window.AwsajPlayer;
+    const ap = root.classList.contains('aplus');
+    const host = ap ? document.getElementById('aphdr') : document.getElementById('navbar');
+    const ready = P && P.nav && P.slides && window.AwsajBar && window.AwsajBar.ready !== undefined && host && (!ap || (window.AwsajAplus && window.AwsajAplus.ready));
+    if (!ready && tries++ < 300) return setTimeout(wait, 50);
+    if (!(window.AwsajBar && window.AwsajBar.on) || !host) return;    // the old layout: Contents stays
+    root.classList.add('pbar');
+    el = document.createElement('div'); el.id = 'partbar';
+    // after the title, before Print
+    const before = ap ? document.getElementById('apHdrAns') || document.getElementById('apHdrPrint') : document.getElementById('navTitle');
+    if (ap) host.insertBefore(el, before); else host.insertBefore(el, before);
+    el.addEventListener('click', onClick);
+    render();
+    loadDecks().then(render);
+    const mo = new MutationObserver(() => render());
+    P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
+    new MutationObserver(() => render()).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    addEventListener('resize', () => render());
+  })();
+  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []) });
+})();

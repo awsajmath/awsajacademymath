@@ -1,0 +1,176 @@
+{
+ "slug": "g5-multiplication-as-scaling",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see how multiplying can make a number greater or less.",
+   "ask": "What happens when we multiply by a number less than 1?",
+   "look_for": {
+    "right": "The product is less than the number.",
+    "mistake": "Thinking multiplying always makes a number greater."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 5,204 − 1,368?",
+   "look_for": {
+    "right": "1: 63 · 2: 5/8 · 3: 3,836 · 4: 24 cm²",
+    "mistake": "Writing 4,164."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3/8 + 2/8?",
+   "look_for": {
+    "right": "1: 63 · 2: 5/8 · 3: 3,836 · 4: 24 cm²",
+    "mistake": "Writes 5/16: adds the denominators as well as the numerators."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/2 × 6?",
+   "look_for": {
+    "right": "5: 3 · 6: 3/8 · 7: greater",
+    "mistake": "Writes 12: multiplies 6 by 2 instead of finding half of 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is 5/4 greater than 1?",
+   "look_for": {
+    "right": "5: 3 · 6: 3/8 · 7: greater",
+    "mistake": "Saying less because 5/4 is a fraction."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Greater than 1 makes it greater; less than 1 makes it less.",
+   "ask": "Is 1/2 × 6 greater or less than 6?",
+   "look_for": {
+    "right": "Less: 3.",
+    "mistake": "Saying greater because we multiply."
+   }
+  },
+  {
+   "n": 7,
+   "say": "2 is greater than 1.",
+   "ask": "Is 2 × 6 greater or less than 6?",
+   "look_for": {
+    "right": "greater (2 is greater than 1)",
+    "mistake": "Says less: compares 2 with 6, not 2 with 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1/2 is less than 1.",
+   "ask": "Is 1/2 × 6 greater or less than 6?",
+   "look_for": {
+    "right": "less ( 1/2 is less than 1)",
+    "mistake": "Saying greater because we multiply."
+   }
+  },
+  {
+   "n": 9,
+   "say": "3/4 is less than 1.",
+   "ask": "Is 3/4 × 8 more or less than 8?",
+   "look_for": {
+    "right": "< ( 3/4 is less than 1)",
+    "mistake": "Chooses >: thinks multiplying always makes a number bigger."
+   }
+  },
+  {
+   "n": 10,
+   "say": "5/4 is greater than 1.",
+   "ask": "Is 5/4 × 10 more or less than 10?",
+   "look_for": {
+    "right": "> ( 5/4 is greater than 1)",
+    "mistake": "Choosing < because it is a fraction."
+   }
+  },
+  {
+   "n": 11,
+   "say": "2/3 is less than 1.",
+   "ask": "Is 2/3 × 9 more or less than 9?",
+   "look_for": {
+    "right": "< ( 2/3 is less than 1)",
+    "mistake": "Chooses >: looks at the big 9, not at the fraction 2/3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "4/4 is equal to 1.",
+   "ask": "Is 4/4 × 12 more, less or equal to 12?",
+   "look_for": {
+    "right": "= ( 4/4 = 1)",
+    "mistake": "Chooses <: thinks any fraction makes less, but 4/4 is 1 whole."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The blue rope is 3 times as long.",
+   "ask": "How long is the blue rope?",
+   "look_for": {
+    "right": "24 m",
+    "mistake": "Writing 11 m by adding 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Is 3 × 4 greater or less than 4?",
+   "look_for": {
+    "right": "1: greater · 2: less · 3: < · 4: > · 5: 5/3 × 15 · 6: A, because 1/2 is greater than 1/3.",
+    "mistake": "Says less: compares 3 with 4, not 3 with 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which product is greater than 15?",
+   "look_for": {
+    "right": "1: greater · 2: less · 3: < · 4: > · 5: 5/3 × 15 · 6: A, because 1/2 is greater than 1/3.",
+    "mistake": "Choosing a fraction less than 1 times 15."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Is 3/5 × 40 more or less than 40?",
+   "look_for": {
+    "right": "1: < ( 3/5 is less than 1) · 2: > ( 9/4 is greater than 1)",
+    "mistake": "Chooses >: thinks multiplying always makes more, but 3/5 is less than 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "1/2 is greater than 1/4.",
+   "ask": "Which product is greater?",
+   "look_for": {
+    "right": "B · greater ( 1/2 is greater than 1/4 , so 4/5 × 1/2 is greater)",
+    "mistake": "Choosing A because 4 > 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "2/3 is less than 1.",
+   "ask": "Is Omar's plant taller or shorter?",
+   "look_for": {
+    "right": "shorter · 20 cm",
+    "mistake": "Chooses taller: thinks multiplying always makes more, but 2/3 is less than 1."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Multiplying by 1/2 makes a number less.",
+   "ask": "Is Khalid right?",
+   "look_for": {
+    "right": "Khalid is wrong. For example 8 × 1/2 = 4, and 4 is less than 8.",
+    "mistake": "Agreeing with Khalid."
+   }
+  }
+ ]
+}

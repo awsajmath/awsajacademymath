@@ -1,0 +1,203 @@
+{
+ "slug": "g5-vertically-opposite-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find vertically opposite angles and give the reason.",
+   "ask": "When 2 straight lines cross, which angles are equal?",
+   "look_for": {
+    "right": "The angles opposite each other.",
+    "mistake": "Thinks the angles next to each other are equal."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the mean of 4, 7 and 10?",
+   "look_for": {
+    "right": "1: 84 · 2: 7 · 3: 36 cubic cm · 4: 6",
+    "mistake": "Writing 21 for box 2: stops at the total."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 6 × 2 × 3?",
+   "look_for": {
+    "right": "1: 84 · 2: 7 · 3: 36 cubic cm · 4: 6",
+    "mistake": "Writing 11 cubic cm for box 3: adds."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What do angles on a straight line add up to?",
+   "look_for": {
+    "right": "5: 48 · 6: 110° · 7: Yes",
+    "mistake": "Writing 20° for problem 6: takes 70 from 90."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 180 − 70?",
+   "look_for": {
+    "right": "5: 48 · 6: 110° · 7: Yes",
+    "mistake": "Writing 58 for problem 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "When 2 straight lines cross, opposite angles are equal.",
+   "ask": "Which angle is opposite the 50°?",
+   "look_for": {
+    "right": "The other 50°: they face each other.",
+    "mistake": "Picks the 130° next to it."
+   }
+  },
+  {
+   "n": 7,
+   "say": "b faces the 62° across the point.",
+   "ask": "Which angle is opposite the 62°?",
+   "look_for": {
+    "right": "b = 62° because vertically opposite angles are equal",
+    "mistake": "Writing b = 118°: uses the straight line."
+   }
+  },
+  {
+   "n": 8,
+   "say": "a and 62° are on a straight line.",
+   "ask": "What is 180° − 62°?",
+   "look_for": {
+    "right": "a = 180° − 62° = 118° (straight line); c = 118° (vertically opposite a)",
+    "mistake": "Writing a = 62°: thinks a is opposite."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The lines must both be straight.",
+   "ask": "Is each line straight?",
+   "look_for": {
+    "right": "No. One line is bent, so it is not 2 straight lines.",
+    "mistake": "Saying Yes: the angles look opposite."
+   }
+  },
+  {
+   "n": 10,
+   "say": "b faces the 35°.",
+   "ask": "Which angle is opposite the 35°?",
+   "look_for": {
+    "right": "b = 35°",
+    "mistake": "Writing 145°: uses the straight line."
+   }
+  },
+  {
+   "n": 11,
+   "say": "d faces the 110°.",
+   "ask": "Which angle is opposite the 110°?",
+   "look_for": {
+    "right": "d = 110°",
+    "mistake": "Writing 70°: uses the straight line."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Opposite angles face each other across the point.",
+   "ask": "Which angle faces a?",
+   "look_for": {
+    "right": "a and c; b and d",
+    "mistake": "Circling a and b: they are next to each other."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Use the straight line, then opposite angles.",
+   "ask": "What is 180° − 125°?",
+   "look_for": {
+    "right": "x = 55°, y = 125°, z = 55°",
+    "mistake": "Writing x = 125°: thinks x is opposite."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which angle is opposite the 48°?",
+   "look_for": {
+    "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: a = 140 ÷ 2 = 70°; b = 180 − 70 = 110°",
+    "mistake": "Writing a = 132° for 1: uses the straight line."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 140 ÷ 2?",
+   "look_for": {
+    "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: a = 140 ÷ 2 = 70°; b = 180 − 70 = 110°",
+    "mistake": "Writing a = 140° for 4: forgets there are 2 angles."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which angle is on a straight line with 132°?",
+   "look_for": {
+    "right": "x = 48° (straight line); y = 132° (vertically opposite)",
+    "mistake": "Writing x = 132°: thinks x is opposite."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the straight line, then opposite angles.",
+   "ask": "What is 180° − 125°?",
+   "look_for": {
+    "right": "x = 55°, y = 125°, z = 55°",
+    "mistake": "Writing x = 125°: thinks x is opposite."
+   }
+  },
+  {
+   "n": 18,
+   "say": "a and 30° are on a straight line.",
+   "ask": "What is 180° − 30°?",
+   "look_for": {
+    "right": "a = 150° (straight line)",
+    "mistake": "Writing a = 30°: thinks a is opposite."
+   }
+  },
+  {
+   "n": 19,
+   "say": "a and b are next to each other.",
+   "ask": "What do a and b add up to?",
+   "look_for": {
+    "right": "False. a and b are next to each other on a line: a + b = 180°.",
+    "mistake": "Saying True: any 2 angles at a cross are equal."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check each picture for 2 straight lines that cross.",
+   "ask": "Do the lines in C cross?",
+   "look_for": {
+    "right": "A only. B has a bent line; in C the lines do not cross.",
+    "mistake": "Circling B: does not see the bent line."
+   }
+  },
+  {
+   "n": 21,
+   "say": "a and b make 180°, and b is 2 times a.",
+   "ask": "How many equal parts make 180°?",
+   "look_for": {
+    "right": "a = 60°, b = 120° (a + b = 180, 3 equal parts: 60)",
+    "mistake": "Writing a = 90°: splits 180 into 2 parts."
+   }
+  },
+  {
+   "n": 22,
+   "say": "a faces the 140°.",
+   "ask": "Which angle is opposite the 140°?",
+   "look_for": {
+    "right": "a = 140° because vertically opposite angles are equal",
+    "mistake": "Writing a = 40°: uses the straight line."
+   }
+  }
+ ]
+}

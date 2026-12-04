@@ -1,0 +1,23 @@
+{"slug": "g3-hours-minutes-and-seconds",
+ "slides": [
+  {"n": 1, "say": "Today we convert between hours, minutes and seconds.", "ask": "How many seconds are in 1 minute?", "look_for": {"right": "60 seconds.", "mistake": "Says 100 seconds: thinks time goes up in 100s."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42 · 2: 4:35 · 3: 20 · 4: 731", "mistake": "Writes 5:35 for the clock: the hour hand has not reached 5."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many sides do we add for the perimeter?", "look_for": {"right": "1: 42 · 2: 4:35 · 3: 20 · 4: 731", "mistake": "Writes 10 or 24 for the perimeter: adds 2 sides or multiplies."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many minutes are in 1 hour?", "look_for": {"right": "5: 60 · 6: 360 · 7: 3:10", "mistake": "Writes 36 for 6 × 60."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 6 × 60?", "look_for": {"right": "5: 60 · 6: 360 · 7: 3:10", "mistake": "Writes 2:10 for the clock: reads the wrong hand for the hour."}},
+  {"n": 6, "say": "Big unit to small unit: multiply; small unit to big unit: divide.", "ask": "How many seconds are in 3 minutes?", "look_for": {"right": "60 × 3 = 180 seconds.", "mistake": "Thinks there are 100 seconds in a minute."}},
+  {"n": 7, "say": "Each minute is 60 seconds.", "ask": "What is 3 lots of 60?", "look_for": {"right": "180", "mistake": "Writes 63: adds 60 + 3."}},
+  {"n": 8, "say": "Seconds to minutes is small to big, so I divide.", "ask": "How many 60s are in 360?", "look_for": {"right": "6", "mistake": "Multiplies and gets a huge number."}},
+  {"n": 9, "say": "I jump to 12:00 first, then add the rest.", "ask": "How many minutes from 11:49 to 12:00?", "look_for": {"right": "12:41", "mistake": "Writes 11:101: forgets 60 minutes make the next hour."}},
+  {"n": 10, "say": "Each hour is 60 minutes.", "ask": "What is 4 lots of 60?", "look_for": {"right": "240", "mistake": "Writes 64: adds 60 + 4."}},
+  {"n": 11, "say": "Change both times to minutes first.", "ask": "How many minutes are in 3 hours?", "look_for": {"right": "200 minutes (3 hours = 180 minutes)", "mistake": "Circles 3 hours: compares without changing units."}},
+  {"n": 12, "say": "Find the time 52 minutes after 11:49, then draw it.", "ask": "Is the hour hand before or after 12?", "look_for": {"right": "12:41: hour hand just past 12, minute hand just past 8.", "mistake": "Leaves the hour hand on 11."}},
+  {"n": 13, "say": "Tiny says 1 minute = 100 seconds.", "ask": "How many seconds does the timer count to 1 minute?", "look_for": {"right": "False: 1 minute = 60 seconds.", "mistake": "Circles True: thinks time is in 100s."}},
+  {"n": 14, "say": "Now convert times on page 4.", "ask": "How many hours are in 1 day?", "look_for": {"right": "1: 120 · 2: 72 · 3: 5 · 4: 10:35", "mistake": "Writes 3 for box 3: counts in 100s, not 60s."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How many minutes from 9:45 to 10:00?", "look_for": {"right": "1: 120 · 2: 72 · 3: 5 · 4: 10:35", "mistake": "Writes 9:95 for box 4: forgets 60 minutes make an hour."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How many minutes is 360 seconds?", "look_for": {"right": "1: 240 · 2: 360 seconds (6 minutes)", "mistake": "Circles 5 minutes: thinks seconds are always shorter."}},
+  {"n": 17, "say": "Think about how long brushing your teeth takes.", "ask": "Is 2 hours a sensible time?", "look_for": {"right": "2 minutes", "mistake": "Circles 2 hours."}},
+  {"n": 18, "say": "Change 4 minutes to seconds first.", "ask": "How many seconds are in 4 minutes?", "look_for": {"right": "< (4 minutes = 240 seconds)", "mistake": "Writes >: compares without changing units."}},
+  {"n": 19, "say": "Find the minutes in 2 hours.", "ask": "What is 2 lots of 60?", "look_for": {"right": "c) 120 minutes", "mistake": "Circles d) 200: thinks an hour is 100 minutes."}},
+  {"n": 20, "say": "Mo says 90 seconds is longer than 2 minutes.", "ask": "How many seconds are in 2 minutes?", "look_for": {"right": "120; 90 seconds is shorter (90 < 120)", "mistake": "Agrees with Mo: compares 90 with 2."}}
+ ]}

@@ -1,0 +1,248 @@
+{
+ "slug": "g2-estimate-on-a-number-line-to-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find halfway and estimate where numbers go on a number line.",
+   "ask": "What is halfway between 0 and 1,000?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Says 50: halves 100, not 1,000."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 15 − 6?",
+   "look_for": {
+    "right": "1: 9 · 2: the two 25 dh coins (50 dirhams, not 40) · 3: 12 (3 × 4 = 12) · 4: 300",
+    "mistake": "Writing 11 for 15 − 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What comes after 250 when we count in 50s?",
+   "look_for": {
+    "right": "1: 9 · 2: the two 25 dh coins (50 dirhams, not 40) · 3: 12 (3 × 4 = 12) · 4: 300",
+    "mistake": "Writing 260: adding 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is half of 10?",
+   "look_for": {
+    "right": "A: 5 · B: 50 · C: 500",
+    "mistake": "Writes 2 for A: thinks half means 2, not 2 equal parts."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 1,000 ÷ 2?",
+   "look_for": {
+    "right": "A: 5 · B: 50 · C: 500",
+    "mistake": "Writing 50 for 1,000 ÷ 2."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find halfway first, then see which end the number is closer to.",
+   "ask": "Is 30 more or less than halfway between 0 and 50?",
+   "look_for": {
+    "right": "More than halfway.",
+    "mistake": "Putting the arrow right on an end."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Halfway between 400 and 500 is 450.",
+   "ask": "What is halfway between 800 and 900?",
+   "look_for": {
+    "right": "450 · 850 (halfway between 400 and 500, and between 800 and 900)",
+    "mistake": "Writes 405: adds 5, not half of the 100 step."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Halfway is 25, and 30 is just more than halfway.",
+   "ask": "Is 30 closer to 0 or 50?",
+   "look_for": {
+    "right": "Halfway is 25",
+    "mistake": "Putting the arrow right at 50 or at 25."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each step is 100, and the arrow is halfway.",
+   "ask": "What number is halfway between 600 and 700?",
+   "look_for": {
+    "right": "650",
+    "mistake": "Writes 600: reads the mark before the arrow, not halfway."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each step is 10, so halfway is 5 more.",
+   "ask": "What is halfway between 180 and 190?",
+   "look_for": {
+    "right": "120 · 185 (halfway between 180 and 190)",
+    "mistake": "Writing 190: snapping to the mark."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find halfway first, then place each number.",
+   "ask": "Is 289 closer to 275 or 300?",
+   "look_for": {
+    "right": "220: just before 225 · 251: just after 250 · 289: past 275, close to 300",
+    "mistake": "Putting 251 at 275."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each arrow is halfway between two hundreds.",
+   "ask": "What number does the middle arrow point to?",
+   "look_for": {
+    "right": "about 50 · about 350 · about 750 (each is halfway between two hundreds)",
+    "mistake": "Writing 3 or 400: snapping to a mark."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Numbers less than 500 go to the left of halfway.",
+   "ask": "Is 300 to the left or right of 500?",
+   "look_for": {
+    "right": "300 is to the left · 800 is to the right",
+    "mistake": "Mixing up left and right."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is halfway between 600 and 800?",
+   "look_for": {
+    "right": "1: 700 · 2: 300 · 3: 150",
+    "mistake": "Writing 400: half of 800."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is halfway between 100 and 200?",
+   "look_for": {
+    "right": "1: 700 · 2: 300 · 3: 150",
+    "mistake": "Writing 50: half the gap only."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Is 934 closer to 900 or 1,000?",
+   "look_for": {
+    "right": "900 (halfway is 950; 934 is less than halfway)",
+    "mistake": "Circling 1,000 because 934 is big."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look at where the arrow is between the hundreds.",
+   "ask": "Is the arrow closer to 300 or 400?",
+   "look_for": {
+    "right": "300 (the arrow is at 320)",
+    "mistake": "Circling 400 because it is bigger."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Numbers less than 500 go to the left.",
+   "ask": "Is 99 to the left or right of 500?",
+   "look_for": {
+    "right": "99: left · 501: right (just after halfway)",
+    "mistake": "Saying 99 is right because it has two 9s."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each mark is worth 10.",
+   "ask": "What number does the first arrow point to?",
+   "look_for": {
+    "right": "about 315 · about 355 · about 385 (each interval is worth 10)",
+    "mistake": "Writing 3, 5, 8 or 500."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find what each mark is worth first.",
+   "ask": "What is each mark worth?",
+   "look_for": {
+    "right": "250",
+    "mistake": "Thinking the marks are 100, 200, 300."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look at how close each number is to 500 or 600.",
+   "ask": "Where does 506 go?",
+   "look_for": {
+    "right": "506: very close to 500 · 545: just before 550 (halfway) · 599: right next to 600",
+    "mistake": "Putting 506 near 600 because of the 6."
+   }
+  },
+  {
+   "n": 22,
+   "say": "109 is only 9 more than 100.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Agreeing because 9 looks big."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The same number sits in a different place on a shorter line.",
+   "ask": "What is Huda's number about?",
+   "look_for": {
+    "right": "About 400. On 0 to 500, 400 is near the end: 100 before 500.",
+    "mistake": "Drawing the arrow in the same place on both lines."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Halfway between 0 and 500 is 250.",
+   "ask": "Is 250 more or less than halfway to 1,000?",
+   "look_for": {
+    "right": "Less than halfway: halfway between 0 and 500",
+    "mistake": "Putting the arrow on 500."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Numbers less than 500 go to the left of halfway.",
+   "ask": "Is 300 to the left or right of 500?",
+   "look_for": {
+    "right": "300 is to the left · 800 is to the right",
+    "mistake": "Mixing up left and right."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Each arrow is halfway between two hundreds.",
+   "ask": "What number does the middle arrow point to?",
+   "look_for": {
+    "right": "about 50 · about 350 · about 750 (each is halfway between two hundreds)",
+    "mistake": "Writing 3 or 400: snapping to a mark."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find halfway first, then place each number.",
+   "ask": "Is 289 closer to 275 or 300?",
+   "look_for": {
+    "right": "220: just before 225 · 251: just after 250 · 289: past 275, close to 300",
+    "mistake": "Putting 251 at 275."
+   }
+  }
+ ]
+}

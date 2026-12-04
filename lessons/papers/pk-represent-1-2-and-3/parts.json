@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-represent-1-2-and-3",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-represent-1-2-and-3/warmup-core.json",
+    "support": "lessons/papers/pk-represent-1-2-and-3/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-represent-1-2-and-3/homework-core.json",
+    "support": "lessons/papers/pk-represent-1-2-and-3/homework-support.json"
+   }
+  }
+ ]
+}

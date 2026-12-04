@@ -1,0 +1,167 @@
+{
+ "slug": "g5-multiply-by-10-100-and-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply by 10, 100 and 1,000.",
+   "ask": "Which way do the digits move when we multiply by 10?",
+   "look_for": {
+    "right": "1 place to the left.",
+    "mistake": "Just adding a 0: 3.12 × 10 = 3.120."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How long is it from 7:45 to 8:30?",
+   "look_for": {
+    "right": "1: 56 · 2: 45 · 3: 3,328 · 4: 26 cm",
+    "mistake": "Writing 85 by subtracting 745 from 830."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the perimeter of a 9 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 45 · 3: 3,328 · 4: 26 cm",
+    "mistake": "Writing 36 cm, the area."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 32 × 100?",
+   "look_for": {
+    "right": "5: 3,200 · 6: 0.4 (4 tenths) · 7: 10",
+    "mistake": "Writes 320: moves the digits 1 place, but × 100 is 2 places."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the 4 worth in 2.41?",
+   "look_for": {
+    "right": "5: 3,200 · 6: 0.4 (4 tenths) · 7: 10",
+    "mistake": "Says 4: reads the digit, not its value in the tenths place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The digits move to the left and the decimal point stays still.",
+   "ask": "How many places do the digits move for × 1,000?",
+   "look_for": {
+    "right": "3 places to the left.",
+    "mistake": "Adding 3 zeros after the decimal point: 3.12000."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Use the Gattegno chart.",
+   "ask": "What is 0.5 × 100?",
+   "look_for": {
+    "right": "3 and 50",
+    "mistake": "Writes 5: jumps up only 1 row on the chart, which is × 10."
+   }
+  },
+  {
+   "n": 8,
+   "say": "× 100 moves the digits 2 places to the left.",
+   "ask": "What is 3.12 × 100?",
+   "look_for": {
+    "right": "312",
+    "mistake": "Writes 3.1200: adds two zeros on the end instead of moving the digits."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The ones column is empty, so we write a 0.",
+   "ask": "What is 3.12 × 1,000?",
+   "look_for": {
+    "right": "3,120",
+    "mistake": "Writing 312 and missing the 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Draw 2 arrows to the left.",
+   "ask": "What is 2.3 × 100?",
+   "look_for": {
+    "right": "230",
+    "mistake": "Writes 23: moves the digits only 1 place, not 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each line moves the digits 1 more place.",
+   "ask": "What is 4.4 × 1,000?",
+   "look_for": {
+    "right": "4.4, 44, 440, 4,400",
+    "mistake": "Writes 4.4000: adds zeros on the end instead of moving the digits 3 places."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply by 2, then by 100.",
+   "ask": "What is 4.2 × 200?",
+   "look_for": {
+    "right": "8.4, then 840",
+    "mistake": "Writing 84 by multiplying by 20."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10 × 10 is only 100.",
+   "ask": "Which sign goes in the box?",
+   "look_for": {
+    "right": "< (720 is less than 7,200)",
+    "mistake": "Choosing = because both use 10s."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 5.7 × 10?",
+   "look_for": {
+    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
+    "mistake": "Writes 5.70: adds a zero on the end instead of moving the digits."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 28.600 right for 14.3 × 200?",
+   "look_for": {
+    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
+    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 4.7 × 100?",
+   "look_for": {
+    "right": "1: 470. 2 places. · 2: 629. No: the same digits move 3 places to the left.",
+    "mistake": "Writes 4.700: adds zeros after the point instead of moving the digits 2 places."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each × 10 moves the digits 1 place to the left.",
+   "ask": "What is 6.058 × 1,000?",
+   "look_for": {
+    "right": "60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000).",
+    "mistake": "Writes 6.058000: adds 3 zeros on the end instead of moving the digits 3 places."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each one.",
+   "ask": "What is 0.4 × 100?",
+   "look_for": {
+    "right": "True. False (0.4 × 100 = 40). True.",
+    "mistake": "Saying true for 4."
+   }
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to convert feet to inches, yards to feet and pounds to ounces.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to convert feet to inches, yards to feet and pounds to ounces.",
+    "mistake": "Adds instead of multiplying: says 2 feet = 14 inches."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7,451 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 36 · 2: 50° · 3: 7,500 · 4: 3/5 < 4/5",
+    "mistake": "Writes 7,400: rounds down when the tens digit is 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7,451 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 36 · 2: 50° · 3: 7,500 · 4: 3/5 < 4/5",
+    "mistake": "Writes 7,400: rounds down when the tens digit is 5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "1 foot = ___ inches: 10, 12 or 100?",
+   "look_for": {
+    "right": "5: 36 · 6: 32 · 7: 12",
+    "mistake": "Says 10: thinks 1 foot is 10 inches."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "1 foot = ___ inches: 10, 12 or 100?",
+   "look_for": {
+    "right": "5: 36 · 6: 32 · 7: 12",
+    "mistake": "Says 10: thinks 1 foot is 10 inches."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many inches are in 1 foot?",
+   "look_for": {
+    "right": "12 inches.",
+    "mistake": "Says 10 or 100: uses tens like cm."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each foot is 12 inches, so multiply by 12.",
+   "ask": "How many inches are in 4 feet?",
+   "look_for": {
+    "right": "36 · 48 (4 feet = 48 inches)",
+    "mistake": "Writes 16: adds 4 + 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each pound is 16 ounces.",
+   "ask": "How many ounces are in 2 pounds?",
+   "look_for": {
+    "right": "32 ounces",
+    "mistake": "Writes 18: adds 2 + 16."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each yard is 3 feet, so multiply by 3.",
+   "ask": "How many feet are in 5 yards?",
+   "look_for": {
+    "right": "6 · 15 (5 yards = 15 feet)",
+    "mistake": "Writes 8: adds 5 + 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Picture the size of each unit.",
+   "ask": "What is the best estimate for the mass of an apple?",
+   "look_for": {
+    "right": "5 ounces",
+    "mistake": "Picks 5 pounds: does not picture how heavy a pound is."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each pound is 16 ounces.",
+   "ask": "How many ounces are in 3 pounds?",
+   "look_for": {
+    "right": "48",
+    "mistake": "Writes 19: adds 3 + 16."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each yard is 3 feet.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "6, 12, 18",
+    "mistake": "Writes 4, 5, 6: counts in 1s."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Change 2 feet to inches first.",
+   "ask": "Which sign goes between 2 feet and 20 inches?",
+   "look_for": {
+    "right": "> (2 feet = 24 inches)",
+    "mistake": "Writes <: compares 2 and 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 80 ounces",
+    "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 80 ounces",
+    "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the best estimate for the height of a door?",
+   "look_for": {
+    "right": "1: b) 7 feet · 2: b) 4 pounds",
+    "mistake": "Picks a) 7 inches: does not picture the size of the unit."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change to the same unit before you compare.",
+   "ask": "Which sign goes between 3 pounds and 50 ounces?",
+   "look_for": {
+    "right": "< (3 pounds = 48 ounces)",
+    "mistake": "Writes >: thinks pounds always win."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each foot is 12 inches, so multiply by 12.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "96, 120",
+    "mistake": "Writes 20 and 22: adds instead of multiplying."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Two steps: change the feet, then add the inches.",
+   "ask": "How tall is Hamad in inches?",
+   "look_for": {
+    "right": "54 inches (4 × 12 = 48, 48 + 6 = 54)",
+    "mistake": "Writes 48: forgets the 6 inches."
+   }
+  }
+ ]
+}

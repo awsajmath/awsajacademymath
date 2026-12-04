@@ -1,0 +1,194 @@
+{
+ "slug": "g5-multiply-fractions-by-integers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply a fraction by a whole number.",
+   "ask": "What is 2/5 × 4?",
+   "look_for": {
+    "right": "8/5 = 1 3/5",
+    "mistake": "Writes 8/20: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 9/12 in simplest form?",
+   "look_for": {
+    "right": "1: 48 · 2: 3 quarters · 3: 4.65 · 4: 7 eighths",
+    "mistake": "Writes 3/12: divides only the numerator by 3, not the denominator."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3.45 + 1.2?",
+   "look_for": {
+    "right": "1: 48 · 2: 3 quarters · 3: 4.65 · 4: 7 eighths",
+    "mistake": "Writes 3.57: lines up the last digits, not the decimal points."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/7 + 2/7 + 2/7?",
+   "look_for": {
+    "right": "5: 6/7 · 6: 2 3/5 · 7: 4/6",
+    "mistake": "Writes 6/21: adds the denominators as well as the numerators."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 4 × 1/6?",
+   "look_for": {
+    "right": "5: 6/7 · 6: 2 3/5 · 7: 4/6",
+    "mistake": "Writes 4/24: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiply the numerator by the whole number and keep the denominator.",
+   "ask": "What is 2/5 × 4?",
+   "look_for": {
+    "right": "8/5 = 1 3/5",
+    "mistake": "Multiplying the denominator too: 8/20."
+   }
+  },
+  {
+   "n": 7,
+   "say": "There are 4 bars of 2/5.",
+   "ask": "What is 8/5 as a mixed number?",
+   "look_for": {
+    "right": "8/5 = 1 3/5",
+    "mistake": "Leaving it as 8/5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply the whole, then the fraction.",
+   "ask": "What is 2 1/5 × 3?",
+   "look_for": {
+    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
+    "mistake": "Writing 6 1/5 by not multiplying the fraction."
+   }
+  },
+  {
+   "n": 9,
+   "say": "6/4 is more than 1.",
+   "ask": "What is 3/4 × 2?",
+   "look_for": {
+    "right": "6/4 = 1 2/4 = 1 1/2",
+    "mistake": "Writes 6/8: multiplies the denominator by 2 as well as the numerator."
+   }
+  },
+  {
+   "n": 10,
+   "say": "20/12 simplifies when we divide by 4.",
+   "ask": "What is 5/12 × 4?",
+   "look_for": {
+    "right": "20/12 = 1 8/12 = 1 2/3",
+    "mistake": "Writes 20/48: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Multiply the 1 and the 1/2.",
+   "ask": "What is 1 1/2 × 3?",
+   "look_for": {
+    "right": "1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2 ; 1 1/2 × 3 = 4 1/2",
+    "mistake": "Writing 3 1/2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The dog eats 3 1/2 tins each week.",
+   "ask": "How many tins in 4 weeks?",
+   "look_for": {
+    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 tins",
+    "mistake": "Writing 12 1/2 by not multiplying the half."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 18/4 as a mixed number?",
+   "look_for": {
+    "right": "1: 6/7 · 2: a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 ) · 3: True. 12/8 = 1 4/8 = 1 1/2 .",
+    "mistake": "Writing 4 2/4 and not simplifying."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 12/8 equal to 1 1/2?",
+   "look_for": {
+    "right": "1: 6/7 · 2: a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 ) · 3: True. 12/8 = 1 4/8 = 1 1/2 .",
+    "mistake": "Saying false because 12/8 looks bigger."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 3/7 × 4?",
+   "look_for": {
+    "right": "1: 12/7 = 1 5/7 · 2: 5 1/4",
+    "mistake": "Writes 12/28: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 16,
+   "say": "The dog eats 3 1/2 tins each week.",
+   "ask": "How many tins in 4 weeks?",
+   "look_for": {
+    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 tins",
+    "mistake": "Writing 12 1/2 by not multiplying the half."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the bars.",
+   "ask": "What is 6/5 as a mixed number?",
+   "look_for": {
+    "right": "6/5 = 1 1/5",
+    "mistake": "Writing 6 1/5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply the numerator only.",
+   "ask": "What is 4 × 2/9?",
+   "look_for": {
+    "right": "8/9",
+    "mistake": "Writes 8/36: multiplies the denominator by 4 as well as the numerator."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Multiply the 2 and the 2/5.",
+   "ask": "What is 2 2/5 × 3?",
+   "look_for": {
+    "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
+    "mistake": "Writing 6 2/5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "6 and 9 can both be divided by 3.",
+   "ask": "What is 2/9 × 3?",
+   "look_for": {
+    "right": "6/9 = 2/3",
+    "mistake": "Writes 6/27: multiplies the denominator by 3 as well as the numerator."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the gray blocks, then the red blocks, then add.",
+   "ask": "How tall is the tower?",
+   "look_for": {
+    "right": "2 1/4 × 4 = 9 cm; 1 1/2 × 2 = 3 cm; 9 + 3 = 12 cm",
+    "mistake": "Writing 8 1/4 cm for the gray blocks."
+   }
+  }
+ ]
+}

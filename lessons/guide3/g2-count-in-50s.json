@@ -1,0 +1,248 @@
+{
+ "slug": "g2-count-in-50s",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we count forwards and backwards in 50s.",
+   "ask": "What comes after 150 when we count in 50s?",
+   "look_for": {
+    "right": "200",
+    "mistake": "Says 155: adds 5, not 50."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 10 more than 295?",
+   "look_for": {
+    "right": "1: 15 · 2: half past 4 · 3: 307 · 4: 305",
+    "mistake": "Writing 2105 or 205 for 10 more than 295."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What number is 3 hundreds, 0 tens and 7 ones?",
+   "look_for": {
+    "right": "1: 15 · 2: half past 4 · 3: 307 · 4: 305",
+    "mistake": "Writing 37 and leaving out the 0 tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes after 20 when we count in 5s?",
+   "look_for": {
+    "right": "A: 25 · B: 100 · C: 500",
+    "mistake": "Writing 21: adding 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 50 + 50?",
+   "look_for": {
+    "right": "A: 25 · B: 100 · C: 500",
+    "mistake": "Writing 1,000 or 55."
+   }
+  },
+  {
+   "n": 6,
+   "say": "2 fifties make 100, so every second number is a hundred.",
+   "ask": "What is 50 more than 100?",
+   "look_for": {
+    "right": "150",
+    "mistake": "Says 105: adds 5, not 50."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I touch each box and count in 50s.",
+   "ask": "How many pencils are there?",
+   "look_for": {
+    "right": "50, 100, 150, 200, 250, 300, 350. There are 350 pencils.",
+    "mistake": "Skipping 150 and saying 50, 100, 200."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count in 5s, then count in 50s and look at the numbers.",
+   "ask": "What is under 15?",
+   "look_for": {
+    "right": "Under 15 is 150. Under 25 is 250.",
+    "mistake": "Writing 105 or 155 under 15."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each box has 50 pencils, so count on 50 more.",
+   "ask": "What comes after 200?",
+   "look_for": {
+    "right": "250 pencils",
+    "mistake": "Writes 201: counts the last box as 1 pencil, not 50."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add 50 each time.",
+   "ask": "What comes after 50 and 100?",
+   "look_for": {
+    "right": "100, 200, 250, 350",
+    "mistake": "Going back to 5s: 105."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the money in 50s.",
+   "ask": "How many dirhams are there?",
+   "look_for": {
+    "right": "300 dirhams",
+    "mistake": "Writing 6: counting the coins."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Take away 50 each time.",
+   "ask": "What comes before 750 when we count back?",
+   "look_for": {
+    "right": "800, 700, 650",
+    "mistake": "Counting forwards: 850, 900."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Each mark is 50.",
+   "ask": "What numbers do the arrows point to?",
+   "look_for": {
+    "right": "400 · 550",
+    "mistake": "Counting each mark as 1."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many cards are in 4 packs of 50?",
+   "look_for": {
+    "right": "1: 200 cards · 2: 300 cards · 3: 150 cards",
+    "mistake": "Writing 4: counting the packs."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many cards are in 6 packs of 50?",
+   "look_for": {
+    "right": "1: 200 cards · 2: 300 cards · 3: 150 cards",
+    "mistake": "Writing 6: counting the packs."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What comes after 250 in 50s?",
+   "look_for": {
+    "right": "100, 250, 300, 400",
+    "mistake": "Writing 210 after 200."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add 50 each time.",
+   "ask": "What comes after 350?",
+   "look_for": {
+    "right": "350, 400, 450, 500",
+    "mistake": "Writing 360: adding 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "50 more means add 50; 50 less means take away 50.",
+   "ask": "What is 50 less than 600?",
+   "look_for": {
+    "right": "200 · 400 · 550",
+    "mistake": "Writing 650 for 50 less than 600."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Take away 50 each time.",
+   "ask": "What comes before 700 when we count back in 50s?",
+   "look_for": {
+    "right": "650, 500, 400, 350",
+    "mistake": "Writing 550 or 500 in the first box."
+   }
+  },
+  {
+   "n": 20,
+   "say": "In 50s we only say numbers ending in 50 or 00.",
+   "ask": "Which numbers do we say?",
+   "look_for": {
+    "right": "750, 350, 800, 950",
+    "mistake": "Circling 505 or 75 because they have a 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Each mark is 50.",
+   "ask": "What numbers do the arrows point to?",
+   "look_for": {
+    "right": "700 · 850",
+    "mistake": "Writing 504: counting each mark as 1."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count the money in 50s, row by row.",
+   "ask": "How many dirhams are there?",
+   "look_for": {
+    "right": "550 dirhams",
+    "mistake": "Writing 11: counting the coins."
+   }
+  },
+  {
+   "n": 23,
+   "say": "50 more than 950 is a new thousand.",
+   "ask": "What is 50 more than 950?",
+   "look_for": {
+    "right": "150 · 1,000",
+    "mistake": "Writes 960: adds 1 ten, not 5 tens, to 950."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Each mark is 50.",
+   "ask": "What numbers do the arrows point to?",
+   "look_for": {
+    "right": "400 · 550",
+    "mistake": "Counting each mark as 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Take away 50 each time.",
+   "ask": "What comes before 750 when we count back?",
+   "look_for": {
+    "right": "800, 700, 650",
+    "mistake": "Counting forwards: 850, 900."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the money in 50s.",
+   "ask": "How many dirhams are there?",
+   "look_for": {
+    "right": "300 dirhams",
+    "mistake": "Writing 6: counting the coins."
+   }
+  },
+  {
+   "n": 27,
+   "say": "After 950 comes 1,000.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. After 950 comes 1,000.",
+    "mistake": "Writing 960 or 1,050 after 950."
+   }
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to divide and decide what the remainder means in a word problem.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to divide and decide what the remainder means in a word problem.",
+    "mistake": "Drops the remainder when everyone must fit: says 15 tables, not 16."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 47 + 38 = 50 + ___?",
+   "look_for": {
+    "right": "1: 8 · 2: Yes: 7 × 6 = 42 · 3: 3,405 · 4: 35",
+    "mistake": "Writes 41: moves both numbers up."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 47 + 38 = 50 + ___?",
+   "look_for": {
+    "right": "1: 8 · 2: Yes: 7 × 6 = 42 · 3: 3,405 · 4: 35",
+    "mistake": "Writes 41: moves both numbers up."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 29 ÷ 6?",
+   "look_for": {
+    "right": "5: 3 r 2 · 6: 4 r 5 · 7: 1/4",
+    "mistake": "Writes 4 r 5 as 5: rounds up."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 29 ÷ 6?",
+   "look_for": {
+    "right": "5: 3 r 2 · 6: 4 r 5 · 7: 1/4",
+    "mistake": "Writes 4 r 5 as 5: rounds up."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do after we divide?",
+   "look_for": {
+    "right": "Read the question again and choose what the remainder means.",
+    "mistake": "Always drops the remainder."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I divide first, then I think about the children left over.",
+   "ask": "How many cars are needed?",
+   "look_for": {
+    "right": "26 ÷ 4 = 6 r 2. Round up: 7 cars.",
+    "mistake": "Writes 6 cars: drops the remainder."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The question says full boxes.",
+   "ask": "How many full boxes are there?",
+   "look_for": {
+    "right": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
+    "mistake": "Writes 6: rounds up."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The question asks what is left over.",
+   "ask": "How many stickers are left over?",
+   "look_for": {
+    "right": "30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers.",
+    "mistake": "Writes 7: gives each share."
+   }
+  },
+  {
+   "n": 10,
+   "say": "We can cut the last pizza in half.",
+   "ask": "How much pizza does each person get?",
+   "look_for": {
+    "right": "5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
+    "mistake": "Writes 2 r 1: does not share the last pizza."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The 10 people left need a bus too.",
+   "ask": "How many buses are needed?",
+   "look_for": {
+    "right": "130 ÷ 40 = 3 r 10. Round up: 4 buses.",
+    "mistake": "Writes 3 buses: drops the remainder."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find c first, then divide by 6.",
+   "ask": "How many pages can Sam fill?",
+   "look_for": {
+    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
+    "mistake": "Writes 8: rounds up."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find n first, then divide by 6.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables.",
+    "mistake": "Writes 15 tables: drops the remainder."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
+    "mistake": "Writes 8 tables: drops the remainder."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The question asks what is left.",
+   "ask": "How many pencils are left over?",
+   "look_for": {
+    "right": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil.",
+    "mistake": "Writes 6: gives each share."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Everyone must ride.",
+   "ask": "How many trips are needed?",
+   "look_for": {
+    "right": "60 ÷ 8 = 7 r 4. Round up: 8 trips.",
+    "mistake": "Writes 7 trips: drops the remainder."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A bracelet needs 8 beads.",
+   "ask": "How many bracelets?",
+   "look_for": {
+    "right": "b = 50. 50 ÷ 8 = 6 r 2. Drop it: 6 bracelets.",
+    "mistake": "Writes 7: rounds up."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Answer the buses first, then find the empty seats.",
+   "ask": "How many buses and empty seats?",
+   "look_for": {
+    "right": "75 ÷ 30 = 2 r 15. Round up: 3 buses. 90 − 75 = 15 empty seats.",
+    "mistake": "Writes 2 buses: drops the remainder."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the cookies first, then divide by 5.",
+   "ask": "How many full plates?",
+   "look_for": {
+    "right": "48 ÷ 5 = 9 r 3. Drop it: 9 full plates.",
+    "mistake": "Writes 10: rounds up."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find n first, then divide by 6.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables.",
+    "mistake": "Writes 15 tables: drops the remainder."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find c first, then divide by 6.",
+   "ask": "How many pages can Sam fill?",
+   "look_for": {
+    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
+    "mistake": "Writes 8: rounds up."
+   }
+  }
+ ]
+}

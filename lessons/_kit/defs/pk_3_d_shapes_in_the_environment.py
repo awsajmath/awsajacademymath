@@ -53,11 +53,11 @@ L = dict(
              a="cylinders: the tin and the drum; spheres: the ball and the orange",
              notes="Children take turns to point to a shape on the shelf and name it: 'I can see a cylinder: the drum.' "
                    "Then go on a shape hunt round the classroom for cylinders and cubes, holding a real solid to compare."),
-        dict(prompt="Find the sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
+        dict(prompt="The ball is a sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
              a="The ball is a sphere. “I know it is a sphere because it is round all over: a curved surface.”",
              notes="Pass round a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
                    "All say: 'I know it is a sphere because it has a curved surface.'"),
-        dict(prompt="Find the cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
+        dict(prompt="The party hat is a cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
              a="The party hat is a cone. “It is a cone because it has a point, a curved surface and a circle face.”",
              notes="Show a party hat beside a cone. Children point to the tip, the curved side and the round bottom. "
                    "ASK: 'Is the ice cream a cone too?' (the bottom part is, the scoop on top is a sphere)"),
@@ -78,9 +78,10 @@ L = dict(
              a="any cuboid object, for example a book, a box or a brick"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find the cylinder. 2. Find a cube in our room.",
-             svg=side(obj("can", 200), solid3("cylinder", 170, "purple"), solid3("cube", 150, "yellow"), gap=70), work="",
-             a="1. The tin (and the purple cylinder): a curved surface and circle faces. 2. A cube in the room: a dice or a cube-shaped box (all square faces)."),
+        # picture fixes (4 Dec): one cylinder only (the tin), beside a sphere and a cone; "find a cube in our room" is said, not printed
+        dict(wide=True, prompt="Circle the cylinder.",
+             svg=row_fit([obj("ball"), obj("can"), obj("hat")], cw=150, ch=150, gap=70), work="",
+             a="The tin: a curved surface and circle faces. (Then, said: a cube in the room, such as a dice or a cube-shaped box.)"),
     ],
 )
 L["warm4"] = [
@@ -211,8 +212,8 @@ for p, g in zip(L["youdo"], [
         watch="Drawing a ball. Response: “Does a ball have flat faces? Find a thing with flat faces, like a box.”", reveals="Finds and names a 3-D shape in the room. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find a cylinder and a cube.",
-        steps=["Look at the tin and the cylinder.", "Say: “It has a curved surface and circle faces.”", "Look round the room.", "Point to a cube."],
+    _gd(intro="In this problem we find the cylinder. Then, out loud, a cube in our room.",
+        steps=["Look at each thing.", "Find the curved surface and circle faces: the tin.", "Circle the tin.", "Then say it: look round the room and point to a cube."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}],
         point="Name a 3-D shape and say why, from its faces; match an object to a solid.",
         reveals="Gives a reason for the tin and points to a cube (not a long box). Note who names by picture only.",
@@ -406,10 +407,10 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='point', prompt='Point to the things that are spheres.', correct_when='Points to the ball and the orange', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cylinder'], 'hideNames': True}),
         dict(mode='point', prompt='Point to the cylinder.', correct_when='Points to the drum', tool={'k': 'shapes3d', 'shapes': ['cone', 'cylinder', 'cube'], 'show': ['faces2d'], 'hideNames': True}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['drum', 'cylinder'], ['party hat', 'cone'], ['orange', 'sphere']], correct_when='Moves or points each one to its match: drum to cylinder; party hat to cone; orange to sphere', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cone', 'sphere']}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['drum', 'cylinder'], ['party hat', 'cone'], ['an orange', 'sphere']], correct_when='Moves or points each one to its match: drum to cylinder; party hat to cone; an orange to sphere', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cone', 'sphere']}),
         dict(mode='build', prompt='Use solid shapes to show something in our classroom that is a cuboid.', correct_when='Builds it: any cuboid object, for example a book, a box or a brick', tool={'k': 'shapes3d', 'shapes': ['cuboid'], 'show': ['faces', 'faces2d']}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to a cube in our room.', correct_when='Points to 1. The tin (and the purple cylinder): a curved surface and circle faces. 2. A cube in the room: a ...', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cube'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to the cylinder.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the tin (in the middle). Then the adult asks: “Point to a cube in our room.”', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cube'], 'show': ['faces2d']}),
     ],
 })

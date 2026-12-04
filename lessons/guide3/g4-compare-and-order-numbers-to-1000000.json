@@ -1,0 +1,194 @@
+{
+ "slug": "g4-compare-and-order-numbers-to-1000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare and order numbers to 1,000,000.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare and order numbers to 1,000,000.",
+    "mistake": "Compares the first digits without counting the digits: says 7,489 > 74,890."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 612 − 348?",
+   "look_for": {
+    "right": "1: 6 · 2: 56 · 3: 20 · 4: 264",
+    "mistake": "Writes 336: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 612 − 348?",
+   "look_for": {
+    "right": "1: 6 · 2: 56 · 3: 20 · 4: 264",
+    "mistake": "Writes 336: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1,003 ___ 978?",
+   "look_for": {
+    "right": "5: > · 6: 40,000 · 7: 15,120",
+    "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1,003 ___ 978?",
+   "look_for": {
+    "right": "5: > · 6: 40,000 · 7: 15,120",
+    "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which column decides?",
+   "look_for": {
+    "right": "The first column from the left that is different.",
+    "mistake": "Looks at the ones first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Compare from the left and stop at the first difference.",
+   "ask": "Which sign goes between 110,010 and 102,320?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes <: compares the hundreds, 0 and 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the digits first.",
+   "ask": "Which sign goes between 100,001 and 64,032?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes <: thinks 64,032 is greater because 6 is greater than 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The thousands are the first column that is different.",
+   "ask": "Which sign goes between 382,145 and 386,145?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: turns the sign round."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Look at every column until one is different.",
+   "ask": "Which sign goes between 477,380 and 477,308?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writes =: sees the same digits and stops."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look for the first difference in each pair.",
+   "ask": "Which signs go in the 2 boxes?",
+   "look_for": {
+    "right": ">; <",
+    "mistake": "Writes > for the second pair: compares the tens, 2 and 1."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Descending means greatest first, so count the digits.",
+   "ask": "What is the order from greatest to smallest?",
+   "look_for": {
+    "right": "45,985, 45,590, 45,006, 4,923",
+    "mistake": "Puts 4,923 first: does not count the digits."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Line up the columns and count the digits.",
+   "ask": "Is 7,489 greater than 74,890?",
+   "look_for": {
+    "right": "False. 74,890 has 5 digits; 7,489 has 4. 7,489 < 74,890.",
+    "mistake": "Agrees with Tiny: compares 7 and 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: > · 2: >; < · 3: >; =",
+    "mistake": "Compares the ones digits first, or turns the sign round."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: > · 2: >; < · 3: >; =",
+    "mistake": "Compares the ones digits first, or turns the sign round."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which sign goes between 538,204 and 538,402?",
+   "look_for": {
+    "right": "1: <; > · 2: 5,550, 50,500, 55,000",
+    "mistake": "Writes >: compares the ones, 4 and 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Smallest first, and compare the tens.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "7,069, 7,096, 7,906, 7,960",
+    "mistake": "Mixes up 7,096 and 7,069."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the digits first, then compare the columns.",
+   "ask": "Which number is greatest?",
+   "look_for": {
+    "right": "b) 100,010",
+    "mistake": "Picks a) 99,999: thinks more 9s make a bigger number."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check each line and count the digits.",
+   "ask": "Is 54,321 greater than 543,210?",
+   "look_for": {
+    "right": "True; False; True",
+    "mistake": "Circles True: does not count the digits."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Try a digit, then check.",
+   "ask": "Which digits make it true?",
+   "look_for": {
+    "right": "9; 0",
+    "mistake": "Writes 8: it makes the two numbers equal."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Name the first column that is different.",
+   "ask": "Is Mariam right?",
+   "look_for": {
+    "right": "hundreds (2 < 4); Mariam is right.",
+    "mistake": "Says Mariam is wrong: compares the tens, 4 and 2."
+   }
+  }
+ ]
+}

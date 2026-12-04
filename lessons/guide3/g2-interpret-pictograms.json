@@ -1,0 +1,167 @@
+{
+ "slug": "g2-interpret-pictograms",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a pictogram with a key.",
+   "ask": "What does the key tell us?",
+   "look_for": {
+    "right": "What 1 symbol is worth.",
+    "mistake": "Counting each star as 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 5 × 6?",
+   "look_for": {
+    "right": "1: 30 · 2: 4:15 · 3: 75 · 4: 60",
+    "mistake": "Writing 11 for 5 × 6: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time is 1 hour after 3:15?",
+   "look_for": {
+    "right": "1: 30 · 2: 4:15 · 3: 75 · 4: 60",
+    "mistake": "Writing 3:16."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 10 × 4?",
+   "look_for": {
+    "right": "A: 40 · B: 5 · C: 25",
+    "mistake": "Writing 14 for 10 × 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 40 − 15?",
+   "look_for": {
+    "right": "A: 40 · B: 5 · C: 25",
+    "mistake": "Writing 35 for 40 − 15."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Skip count each row by the key; half a symbol is half the key.",
+   "ask": "If 1 star = 10, what is half a star?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Counting the stars as 1s."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I skip count the stars in 10s.",
+   "ask": "How many ice creams were sold on Wednesday?",
+   "look_for": {
+    "right": "40 ice creams",
+    "mistake": "Writing 4: counting the stars."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 star is 10, so half a star is 5.",
+   "ask": "How many ice creams were sold on Thursday?",
+   "look_for": {
+    "right": "15 ice creams",
+    "mistake": "Writes 11: counts half a star as 1, not 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The longest row shows the most.",
+   "ask": "On which day were the most sold?",
+   "look_for": {
+    "right": "Wednesday",
+    "mistake": "Circling Monday because it is first."
+   }
+  },
+  {
+   "n": 10,
+   "say": "How many more means subtract.",
+   "ask": "How many more were sold on Wednesday than Tuesday?",
+   "look_for": {
+    "right": "40 − 20 = 20 more",
+    "mistake": "Writing 2: counting the stars."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add Monday and Tuesday, then compare with Wednesday.",
+   "ask": "Is it true or false?",
+   "look_for": {
+    "right": "True. 30 + 20 = 50. 50 is more than 40.",
+    "mistake": "Comparing the stars only."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Add every day to find the total.",
+   "ask": "How many ice creams were sold in total?",
+   "look_for": {
+    "right": "30 + 20 + 40 + 15 + 25 = 130 ice creams",
+    "mistake": "Missing a day."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many cars are red?",
+   "look_for": {
+    "right": "1: red 10 cars; blue 7 cars (6 and 1) · 2: 12 − 10 = 2 more · 3: 10 + 7 + 12 + 3 = 32 cars",
+    "mistake": "Writing 5: counting the squares."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many cars are there in total?",
+   "look_for": {
+    "right": "1: red 10 cars; blue 7 cars (6 and 1) · 2: 12 − 10 = 2 more · 3: 10 + 7 + 12 + 3 = 32 cars",
+    "mistake": "Adding the squares: 16."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many were sold on Friday?",
+   "look_for": {
+    "right": "25 ice creams",
+    "mistake": "Writes 21: counts half a star as 1, not 5."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Add every day to find the total.",
+   "ask": "How many ice creams were sold in total?",
+   "look_for": {
+    "right": "30 + 20 + 40 + 15 + 25 = 130 ice creams",
+    "mistake": "Missing a day."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Read each row with the key, then compare with 8.",
+   "ask": "Which colors have more than 8 cars?",
+   "look_for": {
+    "right": "red and white",
+    "mistake": "Circling blue, which has 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Read each class row with its key.",
+   "ask": "Is Jo right?",
+   "look_for": {
+    "right": "No. Class 3: 20. Class 4: 40.",
+    "mistake": "Agreeing with Jo."
+   }
+  }
+ ]
+}

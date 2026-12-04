@@ -1,0 +1,20 @@
+{"slug": "pk-order-and-sequence-time",
+ "slides": [
+  {"n": 1, "say": "Today we put pictures in order.", "ask": "What words tell the order?", "look_for": {"right": "First, then, finally.", "mistake": "Puts the end picture first."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which tower is taller?", "look_for": {"right": "1: 4 · 2: the triangle (middle) · 3: the orange tower · 4: 6", "mistake": "Circles the shorter tower."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many ducks?", "look_for": {"right": "1: 4 · 2: the triangle (middle) · 3: the orange tower · 4: 6", "mistake": "Misses a duck and circles 5."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What happens first: seed or flower?", "look_for": {"right": "A: the seed (right) · B: the left timer", "mistake": "Circles the flower: does not know the flower grows from the seed."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which timer has finished?", "look_for": {"right": "A: the seed (right) · B: the left timer", "mistake": "Circles the timer with sand still at the top."}},
+  {"n": 6, "say": "Some things happen in order.", "ask": "What happens first?", "look_for": {"right": "First the seed, then the sprout, finally the flower.", "mistake": "Says the end first."}},
+  {"n": 7, "say": "I make a cheese sandwich, step by step.", "ask": "What do I need first?", "look_for": {"right": "First the bread, then the cheese, finally the sandwich is ready.", "mistake": "Starts with the sandwich."}},
+  {"n": 8, "say": "Look at Jo's week.", "ask": "When does Jo bake cookies?", "look_for": {"right": "On Thursday Jo bakes cookies.", "mistake": "Says Monday comes after Thursday."}},
+  {"n": 9, "say": "On Friday Jo goes to the park.", "ask": "What day comes after Friday?", "look_for": {"right": "Saturday", "mistake": "Says Thursday: goes back, not on."}},
+  {"n": 10, "say": "The plant pictures are mixed up.", "ask": "What comes first?", "look_for": {"right": "First the seed, then the sprout, finally the flower.", "mistake": "Keeps the mixed-up order."}},
+  {"n": 11, "say": "The chick pictures are mixed up.", "ask": "What comes first?", "look_for": {"right": "First the egg, then the crack, finally the chick.", "mistake": "Puts the chick first."}},
+  {"n": 12, "say": "We have P.E. on Tuesday.", "ask": "Where does the ball go?", "look_for": {"right": "On Tuesday.", "mistake": "Puts it on Monday."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "What comes first?", "look_for": {"right": "1: the bread (right) · 2: 3, 1, 2", "mistake": "Circles the sandwich: does not see the bread comes first."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which tower is first?", "look_for": {"right": "1: the bread (right) · 2: 3, 1, 2", "mistake": "Writes 1, 2, 3 from left to right."}},
+  {"n": 15, "say": "Put the pictures in order and say it.", "ask": "What comes first?", "look_for": {"right": "First the bread, then the cheese, finally the sandwich.", "mistake": "Keeps the mixed-up order."}},
+  {"n": 16, "say": "A seed, then a sprout.", "ask": "What happens next?", "look_for": {"right": "The flower (bottom right).", "mistake": "Circles the seed: goes back, not on to what comes next."}},
+  {"n": 17, "say": "An egg, then a crack.", "ask": "What happens finally?", "look_for": {"right": "A chick drawn in the last box.", "mistake": "Draws another egg."}}
+ ]}

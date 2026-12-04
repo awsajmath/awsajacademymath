@@ -1,0 +1,203 @@
+{
+ "slug": "g5-scale-drawing",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and draw scale drawings on squared paper.",
+   "ask": "If 1 square represents 2 m, how long are 4 squares?",
+   "look_for": {
+    "right": "4 × 2 = 8 m",
+    "mistake": "Says 4 m: counts squares, not real meters."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 180 − 65?",
+   "look_for": {
+    "right": "1: 8 · 2: 36 · 3: 115 · 4: 4,820",
+    "mistake": "Writing 125: does 5 − 0 in the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1,205 × 4?",
+   "look_for": {
+    "right": "1: 8 · 2: 36 · 3: 115 · 4: 4,820",
+    "mistake": "Writing 4,802: forgets to regroup the ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many squares long is the rectangle?",
+   "look_for": {
+    "right": "5: 6 · 6: 4 · 7: 7.5",
+    "mistake": "Writing 7 r 1 for 15 ÷ 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 15 ÷ 2 as a decimal?",
+   "look_for": {
+    "right": "5: 6 · 6: 4 · 7: 7.5",
+    "mistake": "Writing 7 for problem 7."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Each square represents a real length.",
+   "ask": "A wall is 12 m and each square is 2 m: how many squares?",
+   "look_for": {
+    "right": "12 ÷ 2 = 6 squares",
+    "mistake": "Multiplies: 12 × 2 = 24 squares."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each square represents 2 cm.",
+   "ask": "How many squares make 12 cm?",
+   "look_for": {
+    "right": "6 squares on each side",
+    "mistake": "Draws 12 squares: forgets the scale."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Both sides must change the same way.",
+   "ask": "Which shape has every side doubled?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Choosing a shape where only one side changed."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each square represents 5 m.",
+   "ask": "How many meters is each square?",
+   "look_for": {
+    "right": "20 m and 15 m",
+    "mistake": "Writing 4 m and 3 m: counts squares only."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each square represents 3 cm.",
+   "ask": "How many squares make 30 cm?",
+   "look_for": {
+    "right": "10 squares by 2 squares",
+    "mistake": "Draws 30 by 6 squares."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turning a shape does not change it.",
+   "ask": "What are the sides of B?",
+   "look_for": {
+    "right": "False. B is 6 by 2: both sides × 2. Turning keeps the shape.",
+    "mistake": "Saying True because B is turned."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the squares for each scale.",
+   "ask": "How many 3 cm squares make 12 cm?",
+   "look_for": {
+    "right": "4 · 3 · 1",
+    "mistake": "Multiplies 12 by the scale."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Each square represents 4 m.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "b) 20 m",
+    "mistake": "Choosing a) 9 m: adds 5 + 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many 2 cm squares make 10 cm?",
+   "look_for": {
+    "right": "1: 5 squares · 2: 5 squares by 2 squares · 3: 130 cm",
+    "mistake": "Writing 26 cm for 3: finds the perimeter in squares only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 8 squares in real centimeters?",
+   "look_for": {
+    "right": "1: 5 squares · 2: 5 squares by 2 squares · 3: 130 cm",
+    "mistake": "Writing 20 squares for 1: multiplies 10 × 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Did both sides change the same way?",
+   "look_for": {
+    "right": "1: 4 · 2: No. Only the height changed.",
+    "mistake": "Writing 16 for 1: multiplies 8 × 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each square represents 4 m.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "b) 20 m",
+    "mistake": "Choosing a) 9 m: adds 5 + 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each square represents 5 cm.",
+   "ask": "What is 15 ÷ 5?",
+   "look_for": {
+    "right": "3 squares on each side",
+    "mistake": "Draws 15 squares on each side."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each square represents 10 m.",
+   "ask": "How many squares long is the field?",
+   "look_for": {
+    "right": "60 m",
+    "mistake": "Writing 6 m: counts squares only."
+   }
+  },
+  {
+   "n": 20,
+   "say": "A scale drawing changes every side the same way.",
+   "ask": "Which shape is stretched?",
+   "look_for": {
+    "right": "B, C and E (D is stretched)",
+    "mistake": "Circling D: thinks bigger is always a scale drawing."
+   }
+  },
+  {
+   "n": 21,
+   "say": "A wall can be half a square.",
+   "ask": "What is 3 ÷ 2?",
+   "look_for": {
+    "right": "False. 1 1/2 squares",
+    "mistake": "Saying True: thinks only whole squares work."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each square represents 2 m.",
+   "ask": "How many squares long and wide is the room?",
+   "look_for": {
+    "right": "12 m and 8 m",
+    "mistake": "Writing 6 m and 4 m: counts squares only."
+   }
+  }
+ ]
+}

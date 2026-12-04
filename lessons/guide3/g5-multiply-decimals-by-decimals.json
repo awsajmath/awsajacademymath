@@ -1,0 +1,149 @@
+{
+ "slug": "g5-multiply-decimals-by-decimals",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply a decimal by a decimal.",
+   "ask": "What is 0.1 × 0.1?",
+   "look_for": {
+    "right": "0.01, one hundredth.",
+    "mistake": "Writes 0.1: thinks tenths × tenths gives tenths, not hundredths."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is greater, 0.8 or 0.75?",
+   "look_for": {
+    "right": "1: 42 · 2: > · 3: 14,070 · 4: 48 m²",
+    "mistake": "Choosing 0.75 because 75 > 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 2,345 × 6?",
+   "look_for": {
+    "right": "1: 42 · 2: > · 3: 14,070 · 4: 48 m²",
+    "mistake": "Forgetting to add the carried digits."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 0.3 × 4?",
+   "look_for": {
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
+    "mistake": "Writes 0.12: thinks tenths × a whole number gives hundredths, not 12 tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 hundredths as a decimal?",
+   "look_for": {
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
+    "mistake": "Writes 1.2: reads 12 hundredths as 12 tenths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Use a whole-number fact, then think about tenths and hundredths.",
+   "ask": "What is 3 tenths × 4 tenths?",
+   "look_for": {
+    "right": "12 hundredths = 0.12.",
+    "mistake": "Writes 1.2: thinks tenths × tenths gives tenths, not hundredths."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The overlap shows the product.",
+   "ask": "What is 0.3 × 0.4?",
+   "look_for": {
+    "right": "12 hundredths. 0.3 × 0.4 = 0.12.",
+    "mistake": "Writes 1.2: thinks tenths × tenths gives tenths, not hundredths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Tenths times tenths gives hundredths.",
+   "ask": "What is 1.2 × 0.3?",
+   "look_for": {
+    "right": "36. 1.2 × 0.3 = 0.36.",
+    "mistake": "Writes 3.6: uses 12 × 3 = 36 but puts 1 decimal place, not 2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Estimate first, then use a whole-number fact.",
+   "ask": "What is 2.4 × 0.2?",
+   "look_for": {
+    "right": "0.4. 48. 0.48.",
+    "mistake": "Writes 4.8: puts 1 decimal place, not 2; the estimate 0.4 shows it is too big."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use the whole-number fact 12 × 25 first.",
+   "ask": "How much does Max pay?",
+   "look_for": {
+    "right": "300. QR 3.00",
+    "mistake": "Writing QR 30."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1.3 × 0.2?",
+   "look_for": {
+    "right": "1: False (0.09), True, True (20 hundredths = 0.2) · 2: 26. 0.26. · 3: No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
+    "mistake": "Writes 2.6: uses 13 × 2 = 26 but puts 1 decimal place, not 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 0.3 × 0.2 equal to 0.6?",
+   "look_for": {
+    "right": "1: False (0.09), True, True (20 hundredths = 0.2) · 2: 26. 0.26. · 3: No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
+    "mistake": "Agreeing with Kim."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 0.6 × 0.3?",
+   "look_for": {
+    "right": "1: 0.18 · 2: 28. 0.28.",
+    "mistake": "Writes 1.8: thinks tenths × tenths gives tenths, not hundredths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Shade 2 columns and 3 rows.",
+   "ask": "What is 0.2 × 0.3?",
+   "look_for": {
+    "right": "0.06",
+    "mistake": "Writes 0.6: counts 6 squares but calls them tenths, not hundredths."
+   }
+  },
+  {
+   "n": 15,
+   "say": "35 × 4 = 140.",
+   "ask": "What is 3.5 × 0.4?",
+   "look_for": {
+    "right": "b) 1.4 (35 × 4 = 140, 1.40)",
+    "mistake": "Chooses 14: uses 35 × 4 = 140 but moves the point 1 place, not 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find the cost, then subtract from QR 5.",
+   "ask": "How much change does Ella get?",
+   "look_for": {
+    "right": "2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
+    "mistake": "Stopping at QR 3.60."
+   }
+  }
+ ]
+}

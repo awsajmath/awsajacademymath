@@ -1,0 +1,23 @@
+{"slug": "pk-represent-9-and-10",
+ "slides": [
+  {"n": 1, "say": "Today we show 9 and 10 in different ways.", "ask": "How do you show 10 on a frame?", "look_for": {"right": "Fill every box: the ten frame is full.", "mistake": "Leaves a gap and calls it 10."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What happens first: egg or chick?", "look_for": {"right": "1: 5 · 2: the brick · 3: the egg (right) · 4: 7", "mistake": "Circles the chick first."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is 1 more than 6?", "look_for": {"right": "1: 5 · 2: the brick · 3: the egg (right) · 4: 7", "mistake": "Circles 6: forgets the 1 more."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many stars?", "look_for": {"right": "A: 10 · B: 8", "mistake": "Misses a star and says 9."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many fingers in all?", "look_for": {"right": "A: 10 · B: 8", "mistake": "Counts again from 1 when asked how many."}},
+  {"n": 6, "say": "Count to check; the last number is how many.", "ask": "How many in a full ten frame?", "look_for": {"right": "There are 10 in all.", "mistake": "Counts a gap as a counter."}},
+  {"n": 7, "say": "I count the dots and show my fingers.", "ask": "How many dots?", "look_for": {"right": "9: 5 and 4. Show 5 fingers and 4 fingers.", "mistake": "Shows 10 fingers."}},
+  {"n": 8, "say": "I show 10 on the ten frame.", "ask": "Is every box full?", "look_for": {"right": "10 counters: the ten frame is full.", "mistake": "Leaves a gap."}},
+  {"n": 9, "say": "This plate is 5, so start at 6.", "ask": "How many dots?", "look_for": {"right": "10: 5 and 5. Show all 10 fingers.", "mistake": "Counts the first plate again from 1."}},
+  {"n": 10, "say": "Show 9 on the bead string.", "ask": "How many beads stay back?", "look_for": {"right": "9 beads across: 5 red and 4 blue.", "mistake": "Pushes all 10 beads."}},
+  {"n": 11, "say": "Show 10 on the bead string.", "ask": "How many red and how many blue?", "look_for": {"right": "10 beads: 5 red and 5 blue.", "mistake": "Counts every bead from 1."}},
+  {"n": 12, "say": "Count the cubes and find the number card.", "ask": "Which card is it?", "look_for": {"right": "9: 5 and 4. Find the card 9.", "mistake": "Picks the 10 card."}},
+  {"n": 13, "say": "Say the number cards in order.", "ask": "Which number card is missing?", "look_for": {"right": "9", "mistake": "Says 11: says the number after 10, not before."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 10 for 9 counters."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many fingers?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 9 fingers: misses one."}},
+  {"n": 16, "say": "Show 10 on the ten frame, then make 9.", "ask": "How do you make 9?", "look_for": {"right": "Fills the ten frame, then takes 1 off: 9.", "mistake": "Leaves gaps in the frame."}},
+  {"n": 17, "say": "Draw 9 counters on the ten frame.", "ask": "How many boxes are empty?", "look_for": {"right": "9 counters drawn, one box empty.", "mistake": "Fills all 10 boxes."}},
+  {"n": 18, "say": "Count each picture, then match.", "ask": "How many fingers?", "look_for": {"right": "Ten frame to 10; fingers to 9.", "mistake": "Joins both pictures to the same number."}},
+  {"n": 19, "say": "Look at the beads on each string.", "ask": "Which string shows 9?", "look_for": {"right": "The bottom bead string: 9 across, 1 left.", "mistake": "Circles the top string with 10."}},
+  {"n": 20, "say": "Draw 10 things.", "ask": "How do you know there are 10?", "look_for": {"right": "10 things drawn, like 2 rows of 5.", "mistake": "Draws 11: does not stop counting at 10."}}
+ ]}

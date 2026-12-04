@@ -1,0 +1,185 @@
+{
+ "slug": "g4-solve-problems-with-multiplication",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose a quick way to multiply and solve word problems.",
+   "ask": "What is a quick way to find 37 × 99?",
+   "look_for": {
+    "right": "37 × 100, then take away 37.",
+    "mistake": "Takes away 1, not 37."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 12 and 20 · 3: 769 · 4: 5:45",
+    "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 12 and 20 · 3: 769 · 4: 5:45",
+    "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 100 × 35?",
+   "look_for": {
+    "right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×",
+    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 100 × 35?",
+   "look_for": {
+    "right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×",
+    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How does 37 × 100 help us find 37 × 99?",
+   "look_for": {
+    "right": "Take away 1 lot of 37.",
+    "mistake": "Takes away 1, not 37."
+   }
+  },
+  {
+   "n": 7,
+   "say": "12 flights of the same distance means ×.",
+   "ask": "How far does the plane fly?",
+   "look_for": {
+    "right": "17,964 miles",
+    "mistake": "Writes 1,509: adds 1,497 + 12 instead of multiplying."
+   }
+  },
+  {
+   "n": 8,
+   "say": "37 × 99 is 37 × 100, take away 1 lot of 37.",
+   "ask": "What is 37 × 99?",
+   "look_for": {
+    "right": "3,663",
+    "mistake": "Takes away 1: writes 3,699."
+   }
+  },
+  {
+   "n": 9,
+   "say": "6 × 3 = 18, so we multiply by 6, then by 3.",
+   "ask": "What is 152 × 18?",
+   "look_for": {
+    "right": "2,736",
+    "mistake": "Multiplies by 6, then adds 3: writes 915."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find 23 × 100, then take away 1 lot of 23.",
+   "ask": "What is 23 × 99?",
+   "look_for": {
+    "right": "2,277",
+    "mistake": "Takes away 1: writes 2,299."
+   }
+  },
+  {
+   "n": 11,
+   "say": "101 is 1 more than 100, so we add 1 lot.",
+   "ask": "What is 43 × 101?",
+   "look_for": {
+    "right": "4,343",
+    "mistake": "Takes away 43 instead of adding."
+   }
+  },
+  {
+   "n": 12,
+   "say": "3 × 4 = 12, so we multiply by 3, then by 4.",
+   "ask": "What is 121 × 12?",
+   "look_for": {
+    "right": "1,452",
+    "mistake": "Multiplies by 3, then adds 4: writes 367."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find each group, then add the two totals.",
+   "ask": "How much do they raise in all?",
+   "look_for": {
+    "right": "QR 1,340",
+    "mistake": "Stops at 1,020: forgets the 8 children."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "1: 4,059 · 2: b) 3,168 · 3: 20,979 · 4: False. 4,500 − 45 = 4,455.",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "1: 4,059 · 2: b) 3,168 · 3: 20,979 · 4: False. 4,500 − 45 = 4,455.",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 51 × 99?",
+   "look_for": {
+    "right": "1: 5,100 − 51 = 5,049 · 2: 39,474 + 1,462 = 40,936",
+    "mistake": "Takes away 1: writes 5,099."
+   }
+  },
+  {
+   "n": 17,
+   "say": "5 days of 134 dinners means ×.",
+   "ask": "How many dinners in 5 days?",
+   "look_for": {
+    "right": "670 dinners",
+    "mistake": "Writes 139: adds 134 + 5 instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "2 × 4 = 8, so we multiply by 2, then by 4.",
+   "ask": "What is 235 × 8?",
+   "look_for": {
+    "right": "1,880",
+    "mistake": "Multiplies by 2, then adds 4: writes 474."
+   }
+  },
+  {
+   "n": 19,
+   "say": "26 × 16 is one more lot of 26.",
+   "ask": "What is 26 × 16?",
+   "look_for": {
+    "right": "390 + 26 = 416",
+    "mistake": "Adds 1: writes 391."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work out both, then subtract.",
+   "ask": "Which goes further, and how much further?",
+   "look_for": {
+    "right": "The truck goes 801 km further.",
+    "mistake": "Guesses they are the same because the digits are the same."
+   }
+  }
+ ]
+}

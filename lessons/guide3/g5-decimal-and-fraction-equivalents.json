@@ -1,0 +1,185 @@
+{
+ "slug": "g5-decimal-and-fraction-equivalents",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write fractions as decimals.",
+   "ask": "How do we turn 2/5 into a decimal?",
+   "look_for": {
+    "right": "Make the denominator 100: 40/100 = 0.4.",
+    "mistake": "Writing 2/5 as 2.5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How long is it from 9:40 to 10:15?",
+   "look_for": {
+    "right": "1: 9 · 2: 35 · 3: 2,859 · 4: 47,000",
+    "mistake": "Writing 75 minutes by subtracting 940 from 1015."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 47,362 to the nearest thousand?",
+   "look_for": {
+    "right": "1: 9 · 2: 35 · 3: 2,859 · 4: 47,000",
+    "mistake": "Writing 48,000."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 2/5 in tenths?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
+    "mistake": "Writes 2/10 for B: changes the denominator but not the numerator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 1/2 as a decimal?",
+   "look_for": {
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
+    "mistake": "Writes 1.2 for C: writes the 1 and the 2 of 1/2 as a decimal."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make the denominator 10, 100 or 1,000, then read the decimal.",
+   "ask": "What is 9/100 as a decimal?",
+   "look_for": {
+    "right": "0.09",
+    "mistake": "Writes 0.9: puts 9 hundredths in the tenths place."
+   }
+  },
+  {
+   "n": 7,
+   "say": "7 of the 10 parts are shaded.",
+   "ask": "What is 7/10 as a decimal?",
+   "look_for": {
+    "right": "7/10 = 0.7",
+    "mistake": "Writes 0.07: puts 7 tenths in the hundredths place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "9 small squares out of 100 are shaded.",
+   "ask": "What is 9/100 as a decimal?",
+   "look_for": {
+    "right": "9/100 = 0.09",
+    "mistake": "Writes 0.9: reads 9 small squares as 9 full columns, 9 tenths."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply 5 by 20 to make 100.",
+   "ask": "What is 2/5 as a decimal?",
+   "look_for": {
+    "right": "× 20: 40/100 = 0.40 = 0.4",
+    "mistake": "Writes 0.25: writes the 2 and the 5 of 2/5 as a decimal."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply 20 by 5 to make 100.",
+   "ask": "What is 7/20 as a decimal?",
+   "look_for": {
+    "right": "× 5: 35/100 = 0.35",
+    "mistake": "Writes 0.7: reads 7/20 as 7 tenths without making 100 first."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Divide 200 by 2 to make 100.",
+   "ask": "What is 73/100 as a decimal?",
+   "look_for": {
+    "right": "÷ 2: 73/100 = 0.73",
+    "mistake": "Writes 1.46: reads 146 as hundredths without halving 200 first."
+   }
+  },
+  {
+   "n": 12,
+   "say": "8 × 125 = 1,000.",
+   "ask": "What is 1/8 as a decimal?",
+   "look_for": {
+    "right": "× 125: 125/1 ,000 = 0.125",
+    "mistake": "Writes 0.18: writes the 1 and the 8 of 1/8 as a decimal."
+   }
+  },
+  {
+   "n": 13,
+   "say": "3 hundredths has a 0 in the tenths place.",
+   "ask": "Is 3/100 equal to 0.3?",
+   "look_for": {
+    "right": "No. 3 hundredths is 0.03.",
+    "mistake": "Says yes: puts 3 hundredths in the tenths place, as 0.3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many hundredths are shaded?",
+   "look_for": {
+    "right": "1: 23/100 = 0.23 · 2: 0.3. 0.09. 0.41. · 3: 60/100 = 0.6. 44/100 = 0.44. · 4: × 125: 375/1 ,000 = 0.375",
+    "mistake": "Writing 23/100 as 2.3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 3/8 as a decimal?",
+   "look_for": {
+    "right": "1: 23/100 = 0.23 · 2: 0.3. 0.09. 0.41. · 3: 60/100 = 0.6. 44/100 = 0.44. · 4: × 125: 375/1 ,000 = 0.375",
+    "mistake": "Writes 0.38 for 4: writes the 3 and the 8 of 3/8 as a decimal."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 17/20 as a decimal?",
+   "look_for": {
+    "right": "1: 85/100 = 0.85 · 2: 274/1 ,000 = 0.274",
+    "mistake": "Writes 0.17 for 1: reads 17 as hundredths without making 100 first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Read each decimal by its place.",
+   "ask": "What is 0.07 as a fraction?",
+   "look_for": {
+    "right": "7/10 . 7/100 .",
+    "mistake": "Writing 7/10 for 0.07."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Make each choice out of 100, then compare.",
+   "ask": "Which are equal to 0.75?",
+   "look_for": {
+    "right": "a) 3/4 and b) 75/100",
+    "mistake": "Circles c) 7/5: reads the digits 7 and 5 as 0.75."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change each fraction to hundredths.",
+   "ask": "Is 2/5 equal to 0.25?",
+   "look_for": {
+    "right": "True. False ( 2/5 = 0.4). True ( 94/200 = 47/100 = 0.47).",
+    "mistake": "Saying true for 2/5 = 0.25."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Change 3/5 into hundredths.",
+   "ask": "Which is greater, 3/5 or 0.58?",
+   "look_for": {
+    "right": "3/5 . 3/5 = 60/100 = 0.6, and 0.6 > 0.58.",
+    "mistake": "Choosing 0.58 because 58 > 3."
+   }
+  }
+ ]
+}

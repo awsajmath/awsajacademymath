@@ -1,0 +1,158 @@
+{
+ "slug": "g2-the-2-4-and-8-times-tables",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we double to link the 2, 4 and 8 times-tables.",
+   "ask": "If 3 × 2 = 6, what is 3 × 4?",
+   "look_for": {
+    "right": "12, because double 6 is 12.",
+    "mistake": "Adds 2 instead of doubling: writes 8."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3 × 5?",
+   "look_for": {
+    "right": "1: 15 · 2: 3 · 3: 4 · 4: 65 dh",
+    "mistake": "Writes 8 for 3 × 5: adds."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many right angles does a square have?",
+   "look_for": {
+    "right": "1: 15 · 2: 3 · 3: 4 · 4: 65 dh",
+    "mistake": "Writes 4 dh for box 4: counts the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 6 + 6?",
+   "look_for": {
+    "right": "A: 10 · B: 12 · C: 12",
+    "mistake": "Writes 7 for 5 × 2: adds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 3 × 4?",
+   "look_for": {
+    "right": "A: 10 · B: 12 · C: 12",
+    "mistake": "Writes 7 for 3 × 4: adds."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The 4s are double the 2s, and the 8s are double the 4s.",
+   "ask": "If 5 × 4 = 20, what is 5 × 8?",
+   "look_for": {
+    "right": "40, because double 20 is 40.",
+    "mistake": "Doubles both numbers: writes 10 × 8."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Double the rows: 2 rows, then 4 rows, then 8 rows.",
+   "ask": "What is 8 × 3?",
+   "look_for": {
+    "right": "6; 12; 24",
+    "mistake": "Writes 4 × 3 = 7: adds 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "7 × 2 = 14, so double 14, then double again.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "28; 56",
+    "mistake": "Doubles the 7, not the 14."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use 5 × 4 to help find 5 × 8.",
+   "ask": "What is 5 × 8?",
+   "look_for": {
+    "right": "20; 40",
+    "mistake": "Writes 5 × 8 = 30: adds 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "To divide by 8, halve 3 times.",
+   "ask": "What is 48 ÷ 8?",
+   "look_for": {
+    "right": "24; 12; 6. 48 ÷ 8 = 6.",
+    "mistake": "Halves only twice and writes 12."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count in 8s: 8, 16, 24, 32.",
+   "ask": "Which numbers are multiples of 8?",
+   "look_for": {
+    "right": "a) 16 and c) 32",
+    "mistake": "Circles 20: it is in the 4s, not the 8s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 4 × 8 in problem 1?",
+   "look_for": {
+    "right": "1: 16; 32 · 2: 24; 72 · 3: 40; 80 · 4: b) 6 × 8 · 5: 28 stickers",
+    "mistake": "Writes 4 × 8 = 24: adds 8 to 16."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many stickers are left in problem 5?",
+   "look_for": {
+    "right": "1: 16; 32 · 2: 24; 72 · 3: 40; 80 · 4: b) 6 × 8 · 5: 28 stickers",
+    "mistake": "Stops at 48 and forgets the 20 she used."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 5 × 8?",
+   "look_for": {
+    "right": "1: 24; 48 · 2: 10; 20; 40",
+    "mistake": "Writes 6 × 8 = 36: adds 24 + 12."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Ask how many 8s make 40.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "5; 8",
+    "mistake": "Writes 32: does 40 − 8."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use doubles to check each fact.",
+   "ask": "Is 7 × 4 = 24 true?",
+   "look_for": {
+    "right": "True, False (28), True",
+    "mistake": "Circles True for 7 × 4 = 24."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use 4 × 6 to check Tiny.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "24; double 24 is 48, so 8 × 6 = 48",
+    "mistake": "Agrees with Tiny: 46 is close to 48."
+   }
+  }
+ ]
+}

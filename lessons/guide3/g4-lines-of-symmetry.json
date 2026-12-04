@@ -1,0 +1,176 @@
+{
+ "slug": "g4-lines-of-symmetry",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find and draw lines of symmetry on 2D shapes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find and draw lines of symmetry on 2D shapes.",
+    "mistake": "Thinks any line that cuts a shape into 2 equal parts is a line of symmetry."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is 120° acute, right or obtuse?",
+   "look_for": {
+    "right": "1: 63 · 2: 20 · 3: obtuse · 4: 0.25",
+    "mistake": "Says acute: thinks 120° is small."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is 120° acute, right or obtuse?",
+   "look_for": {
+    "right": "1: 63 · 2: 20 · 3: obtuse · 4: 0.25",
+    "mistake": "Says acute: thinks 120° is small."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "5: Yes · 6: B · 7: 6",
+    "mistake": "Says no: does not try to fold."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "5: Yes · 6: B · 7: 6",
+    "mistake": "Says no: does not try to fold."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we check a line of symmetry?",
+   "look_for": {
+    "right": "Fold the shape on the line: the 2 halves must match.",
+    "mistake": "Thinks 2 equal parts are enough."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Fold up and down, then side to side.",
+   "ask": "How many lines of symmetry does a rectangle have?",
+   "look_for": {
+    "right": "2 (1 vertical, 1 horizontal)",
+    "mistake": "Writes 4: counts the diagonals too."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Fold on the line and check that the halves match.",
+   "ask": "Is Tiny's line a line of symmetry?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Says yes: thinks equal parts are enough."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A square has 2 diagonal lines too.",
+   "ask": "How many lines of symmetry does a square have?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 2: forgets the diagonals."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each square needs a partner the same distance from the line.",
+   "ask": "Which squares do you shade?",
+   "look_for": {
+    "right": "The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
+    "mistake": "Shades the squares at the wrong distance from the line."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Fold each shape in your mind.",
+   "ask": "Which shapes have a line of symmetry?",
+   "look_for": {
+    "right": "B, C and E",
+    "mistake": "Circles a shape with no matching halves."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Try a line up and down first.",
+   "ask": "Where is a line of symmetry on each shape?",
+   "look_for": {
+    "right": "A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal.",
+    "mistake": "Draws a diagonal on a rectangle."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Fold on the diagonal: the halves do not match.",
+   "ask": "Is the diagonal a line of symmetry?",
+   "look_for": {
+    "right": "No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold.",
+    "mistake": "Says yes: thinks equal halves are enough."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 1 vertical line · 2: Yes · 3: the mirror image below the line (8 squares shaded) · 4: 6 · 5: d) 5 · 6: for example a kite, with its 1 line",
+    "mistake": "Draws a diagonal line on a rectangle."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1 vertical line · 2: Yes · 3: the mirror image below the line (8 squares shaded) · 4: 6 · 5: d) 5 · 6: for example a kite, with its 1 line",
+    "mistake": "Draws a diagonal line on a rectangle."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many lines of symmetry are there?",
+   "look_for": {
+    "right": "1",
+    "mistake": "Draws a diagonal that does not fold to match."
+   }
+  },
+  {
+   "n": 17,
+   "say": "More than 1 means 2 or more.",
+   "ask": "Which shapes have more than 1 line of symmetry?",
+   "look_for": {
+    "right": "B and D",
+    "mistake": "Circles a shape with only 1 line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Equal parts must also match when we fold.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "match",
+    "mistake": "Writes equal: does not check that the parts match."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Fold on the slanted line in your mind.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Circles Yes: thinks any line in the middle works."
+   }
+  }
+ ]
+}

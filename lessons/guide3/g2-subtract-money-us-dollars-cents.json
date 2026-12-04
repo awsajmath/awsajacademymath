@@ -1,0 +1,194 @@
+{
+ "slug": "g2-subtract-money-us-dollars-cents",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we subtract money in riyals and dirhams.",
+   "ask": "What is QR 5 − QR 2?",
+   "look_for": {
+    "right": "QR 3",
+    "mistake": "Adding the dirhams instead of subtracting."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 100 − 35?",
+   "look_for": {
+    "right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 30",
+    "mistake": "Writing 75: forgetting the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 6 × 5?",
+   "look_for": {
+    "right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 30",
+    "mistake": "Writing 11: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 100 − 40?",
+   "look_for": {
+    "right": "A: 60 · B: 100 dh · C: QR 4",
+    "mistake": "Writes 70 for A: counts 100 as a jump, so takes only 3 tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many dirhams make 1 riyal?",
+   "look_for": {
+    "right": "A: 60 · B: 100 dh · C: QR 4",
+    "mistake": "Writes 10 for B: thinks 10 dirhams make 1 riyal."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Subtract the riyals, then subtract the dirhams.",
+   "ask": "What is 50 dh − 10 dh?",
+   "look_for": {
+    "right": "40 dh",
+    "mistake": "Adding the dirhams instead of subtracting."
+   }
+  },
+  {
+   "n": 7,
+   "say": "QR 5 − QR 2, then 50 dh − 10 dh.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 3 and 40 dh",
+    "mistake": "Writing 60 dh: adding the dirhams."
+   }
+  },
+  {
+   "n": 8,
+   "say": "20 dh − 50 dh is not enough, so exchange QR 1.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 3 and 70 dh",
+    "mistake": "Writing 30 dh: 50 − 20."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count on from QR 3 and 65 dh to QR 5.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "QR 1 and 35 dh",
+    "mistake": "Writing QR 2 and 35 dh."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count back from QR 8.",
+   "ask": "What is QR 8 − QR 5 and 75 dh?",
+   "look_for": {
+    "right": "QR 2 and 25 dh",
+    "mistake": "Writing QR 3 and 75 dh."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Take the price of the cap from what Omar has.",
+   "ask": "How much money is left?",
+   "look_for": {
+    "right": "QR 2 and 15 dh",
+    "mistake": "Adding the price."
+   }
+  },
+  {
+   "n": 12,
+   "say": "50 dh − 60 dh is not enough, so exchange QR 1.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "QR 1 and 90 dh",
+    "mistake": "Writing QR 2 and 10 dh: 60 − 50."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the answer in problem 1?",
+   "look_for": {
+    "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
+    "mistake": "Writing QR 11: adding."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How much money does Huda have left?",
+   "look_for": {
+    "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
+    "mistake": "Subtracting only one price."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 4 and 35 dh",
+    "mistake": "Writing QR 8 and 115 dh: adding."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Take away QR 2 and 50 dh.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 3 and 25 dh",
+    "mistake": "Writing QR 8 and 25 dh: adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "5 − 7 is not enough, so exchange a ten.",
+   "ask": "What is 85 dh − 37 dh?",
+   "look_for": {
+    "right": "48 dh",
+    "mistake": "Writing 52: doing 7 − 5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "50 dh − 60 dh is not enough, so exchange QR 1.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "QR 1 and 90 dh",
+    "mistake": "Circling QR 2 and 10 dh."
+   }
+  },
+  {
+   "n": 19,
+   "say": "QR 6 − QR 2 is QR 4, then take 40 dh.",
+   "ask": "Is it true?",
+   "look_for": {
+    "right": "False. QR 6 − QR 2 and 40 dh = QR 3 and 60 dh.",
+    "mistake": "Circles true: takes 40 dh from nothing, not from a riyal."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The amounts are close, so count on.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "15 dh. Count on: the amounts are close.",
+    "mistake": "Counting back from QR 4 and 85 dh."
+   }
+  },
+  {
+   "n": 21,
+   "say": "80 dh − 90 dh is not enough, so exchange QR 1.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "QR 2 and 90 dh",
+    "mistake": "Writing QR 3 and 10 dh."
+   }
+  }
+ ]
+}

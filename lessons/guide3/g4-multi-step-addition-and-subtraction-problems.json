@@ -1,0 +1,203 @@
+{
+ "slug": "g4-multi-step-addition-and-subtraction-problems",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to solve a problem with 2 steps: I draw a bar model and find the hidden step first.",
+    "mistake": "Adds the two numbers it sees and skips the hidden step."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 2/3 in sixths?",
+   "look_for": {
+    "right": "1: 54 · 2: 4 sixths (4/6) · 3: 100 · 4: 20 cm",
+    "mistake": "Writes 2 sixths: does not double the top number."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 2/3 in sixths?",
+   "look_for": {
+    "right": "1: 54 · 2: 4 sixths (4/6) · 3: 100 · 4: 20 cm",
+    "mistake": "Writes 2 sixths: does not double the top number."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many more does Dora have?",
+   "look_for": {
+    "right": "5: 5,105 · 6: 15 · 7: 280",
+    "mistake": "Writes 75: adds instead of finding the difference."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many more does Dora have?",
+   "look_for": {
+    "right": "5: 5,105 · 6: 15 · 7: 280",
+    "mistake": "Writes 75: adds instead of finding the difference."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "The hidden step, from a bar model.",
+    "mistake": "Answers with the first number it finds."
+   }
+  },
+  {
+   "n": 7,
+   "say": "First find Tuesday, then add both days.",
+   "ask": "How many pages does Eva read altogether?",
+   "look_for": {
+    "right": "Tuesday 44 pages. Altogether 82 pages.",
+    "mistake": "Writes 44: stops at Tuesday."
+   }
+  },
+  {
+   "n": 8,
+   "say": "First find Tuesday, then add both days.",
+   "ask": "How many people visit on both days?",
+   "look_for": {
+    "right": "Tuesday 348. Both days 1,000.",
+    "mistake": "Writes 956: adds 652 + 304."
+   }
+  },
+  {
+   "n": 9,
+   "say": "First find the children, then add.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Children: 5,105. All: 12,219. Tiny added the two numbers.",
+    "mistake": "Agrees with Tiny: adds 7,114 + 2,009."
+   }
+  },
+  {
+   "n": 10,
+   "say": "First find the other number, then subtract.",
+   "ask": "What is the difference between the numbers?",
+   "look_for": {
+    "right": "The other number is 2,100. Difference 1,300.",
+    "mistake": "Writes 2,100: stops at the other number."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add what Mo spends, then find what is left.",
+   "ask": "Can Mo buy the phone?",
+   "look_for": {
+    "right": "QR 548 spent, QR 452 left. No: 452 is less than 479.",
+    "mistake": "Says yes: compares 1,000 with 479."
+   }
+  },
+  {
+   "n": 12,
+   "say": "First find the children, then compare.",
+   "ask": "How many more adults than children?",
+   "look_for": {
+    "right": "Children 6,550. 2,500 more adults.",
+    "mistake": "Writes 6,550: stops at the children."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Take off the 40 extra, then halve.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
+    "mistake": "Agrees with Tiny: does not check the total."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 41 pages left · 2: Family A has QR 60 more · 3: Whitney 250, Jack 500, Amir 150",
+    "mistake": "Skips the hidden step."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 41 pages left · 2: Family A has QR 60 more · 3: Whitney 250, Jack 500, Amir 150",
+    "mistake": "Skips the hidden step."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many laps does Huda run altogether?",
+   "look_for": {
+    "right": "1: Tuesday 45 + 8 = 53. Altogether 45 + 53 = 98 laps. · 2: The other number is 2,600. Difference 2,600 − 900 = 1,700.",
+    "mistake": "Writes 53: stops at the hidden step."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Take off the 40 extra, then halve.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
+    "mistake": "Agrees with Tiny: does not check the total."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find Ben first.",
+   "ask": "How many stickers are there altogether?",
+   "look_for": {
+    "right": "Ben 325. Altogether 575.",
+    "mistake": "Writes 325: stops at Ben."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the part first.",
+   "ask": "What is the difference between the parts?",
+   "look_for": {
+    "right": "550. Difference 200.",
+    "mistake": "Stops at the missing part."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the boys first.",
+   "ask": "How many more boys than girls?",
+   "look_for": {
+    "right": "Boys 812. 174 more boys.",
+    "mistake": "Writes 812: stops at the boys."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Draw a bar first.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "The other number is 2,700. Difference 800.",
+    "mistake": "Writes 2,700: stops at the other number."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Take off the difference first, then halve.",
+   "ask": "What are the two numbers?",
+   "look_for": {
+    "right": "5,284 ÷ 2 = 2,642. The numbers are 2,642 and 3,842.",
+    "mistake": "Halves 6,484 first."
+   }
+  }
+ ]
+}

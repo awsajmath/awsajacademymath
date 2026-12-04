@@ -1,0 +1,194 @@
+{
+ "slug": "g4-percentages-as-decimals",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to write a percent as a decimal and a decimal as a percent.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to write a percent as a decimal and a decimal as a percent.",
+    "mistake": "Mixes up tenths and hundredths: says 4% is 0.4."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3 tenths as a percent?",
+   "look_for": {
+    "right": "1: 48 · 2: 30% · 3: 810 · 4: 102",
+    "mistake": "Writes 3%: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 3 tenths as a percent?",
+   "look_for": {
+    "right": "1: 48 · 2: 30% · 3: 810 · 4: 102",
+    "mistake": "Writes 3%: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 34 hundredths as a decimal?",
+   "look_for": {
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
+    "mistake": "Writes 3.4: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 34 hundredths as a decimal?",
+   "look_for": {
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
+    "mistake": "Writes 3.4: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What does percent mean?",
+   "look_for": {
+    "right": "Out of 100: 10% is 10 hundredths, which is 0.1.",
+    "mistake": "Thinks 10% is 0.01 or 1.0."
+   }
+  },
+  {
+   "n": 7,
+   "say": "10% is 10 out of 100, which is 1 tenth.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "10%. 30%. 0.5.",
+    "mistake": "Writes 0.05 for 50%."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the shaded squares out of 100.",
+   "ask": "What is the shaded part as a percent and a decimal?",
+   "look_for": {
+    "right": "45. 45% = 0.45.",
+    "mistake": "Writes 4.5: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Let's read the chart in hundredths.",
+   "ask": "What is 0.67 as a percent?",
+   "look_for": {
+    "right": "67. 67%.",
+    "mistake": "Writes 6.7%: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 10,
+   "say": "5% is 5 hundredths.",
+   "ask": "Which decimal is equal to 5%?",
+   "look_for": {
+    "right": "b) 0.05 (5 hundredths)",
+    "mistake": "Picks a) 0.5: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "6 tenths is 60 hundredths.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
+    "mistake": "Agrees with Tiny: writes 6%."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change each decimal to a percent first.",
+   "ask": "Which sign goes in each box?",
+   "look_for": {
+    "right": "0.34 < 87% (34%). 0.24 < 42% (24%). 60% = 0.6.",
+    "mistake": "Compares 0.24 and 42% as 24 and 0.42."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
+    "mistake": "Mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
+    "mistake": "Mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are 30% and 7% as decimals?",
+   "look_for": {
+    "right": "1: 0.3 (or 0.30). 0.07. · 2: = and =",
+    "mistake": "Writes 0.7 for 7%: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 16,
+   "say": "6 tenths is 60 hundredths.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
+    "mistake": "Agrees with Tiny: writes 6%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change each decimal to a percent first.",
+   "ask": "Which sign goes in each box?",
+   "look_for": {
+    "right": "0.34 < 87% (34%). 0.24 < 42% (24%). 60% = 0.6.",
+    "mistake": "Compares 0.24 and 42% as 24 and 0.42."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 0 holds the tenths place.",
+   "ask": "What are 7% and 0.81 changed?",
+   "look_for": {
+    "right": "0.07. 81%.",
+    "mistake": "Writes 0.7 for 7%."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change every card to a percent.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "0.03 (3%), 13%, 30%, 0.33 (33%).",
+    "mistake": "Puts 0.33 first: thinks fewer digits is smaller."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Equal is not greater.",
+   "ask": "Which decimals are greater than 50%?",
+   "look_for": {
+    "right": "0.6 (60%), 0.55 (55%) and 0.9 (90%). Not 0.5 (equal to 50%), 0.49 or 0.05.",
+    "mistake": "Circles 0.5: thinks equal is greater."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Show it on a hundred square.",
+   "ask": "Is Sam right?",
+   "look_for": {
+    "right": "No. 4% = 4 hundredths = 0.04. 0.4 is 4 tenths = 40%.",
+    "mistake": "Agrees with Sam: mixes up tenths and hundredths."
+   }
+  }
+ ]
+}

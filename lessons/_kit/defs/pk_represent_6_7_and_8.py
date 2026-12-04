@@ -64,8 +64,9 @@ L = dict(
         dict(stars=3, prompt="Make 8. Draw more counters.", svg=_w(tenframe(6, s=64)), a="2 counters drawn in the bottom row (5 and 3 more = 8)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. How many are in the top row?", multistep=False, svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
-             work="", a="7: top row 5 and 2 below; the full top row is 5"),
+        # picture fixes (4 Dec): one paper task (draw); "how many in the top row?" is asked aloud (teacher note)
+        dict(wide=True, prompt="Draw 7 counters on the ten frame. Fill the top row first.", svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
+             work="", a="7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)"),
     ],
 )
 L["warm4"] = [
@@ -100,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>New picture, new number:</b> “The dots look different. Both ten frames show 7.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. A ten frame and counters on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill the top row first, say 5 and a bit. Leave matching (★★) and making 8 (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child builds 7 the five-wise way: top row 5 and 2 below.</li><li>“The top row is full. How many is that?” (5)</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On paper: the child draws 7 counters the five-wise way: top row 5 and 2 below.</li><li>“The top row is full. How many is that?” (5)</li></ul>
 <h4>Show call</h4><p>Show a full top row and 2 below. “How many? How do you know?” Then: “How many ways can you show 7?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___. 5 and ___ more.” “The top row is full. That is 5.”</p>
@@ -186,7 +187,7 @@ attach(L,
             watch="Drawing 8 more. Response: “There are 6. We need 8. Count on.”", reveals="Counts on from 6 to make 8. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we build 7 on the ten frame.", steps=["Count the dots: 7.", "Fill the top row: 5.", "Put 2 more below.", "Say: “The top row is 5.”"],
+        _gd(intro="In this problem we draw 7 on the ten frame.", steps=["Count the dots: 7.", "Draw the top row: 5.", "Draw 2 more below.", "Say: “The top row is 5.”"],
             tools=[{"k": "tenframe", "count": 7}],
             point="Build 7 five-wise; see the full row as 5.", reveals="Fills the top row first, 2 below; says 5 for the full row without counting.",
             ell="Frame: “There are 7. 5 and 2 more.”", tier2="Allow real counters on a real ten frame.",
@@ -376,6 +377,6 @@ fill_teacher(L, {
     "ido": [(None, _R5), (None, _R5)],
     "wedo": [(None, None), (None, _R5), (None, _C), (None, "Reteach the prerequisite: count in a ring. Put a sticker on the first dot, then count round to it."), (None, _R5)],
     "youdo": [(None, _R5), (None, None), (None, None), (None, _R5), (None, _C), (None, "Reteach the prerequisite: count on from 6. Put 6 counters, then add 1 at a time: 7, 8.")],
-    "exit": [("“Build 7. The top row is full. How many is that?”", None)],
+    "exit": [("“Draw 7. Fill the top row first. The top row is full. How many is that?”", None)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Color n. Fill the top row first." problems

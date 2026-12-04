@@ -1,0 +1,203 @@
+{
+ "slug": "g5-compare-and-order-any-integers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare and order big numbers.",
+   "ask": "Which column do we look at first?",
+   "look_for": {
+    "right": "The greatest place value column, after we line up the ones.",
+    "mistake": "Looking at the first digit on the left without lining up the ones."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many cm are in 3 m?",
+   "look_for": {
+    "right": "1: 63 · 2: 300 · 3: 12,039 · 4: 4",
+    "mistake": "Writing 30 cm."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 8,113 + 3,926?",
+   "look_for": {
+    "right": "1: 63 · 2: 300 · 3: 12,039 · 4: 4",
+    "mistake": "Forgetting to carry: 11,039."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is greatest: 96,211, 96,121 or 92,611?",
+   "look_for": {
+    "right": "5: < · 6: 96,211 · 7: M",
+    "mistake": "Choosing 96,121."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which column is the 7 in for 7,021,340?",
+   "look_for": {
+    "right": "5: < · 6: 96,211 · 7: M",
+    "mistake": "Saying hundred thousands."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Line up the ones, then compare from the greatest place.",
+   "ask": "Why is 132,812 greater than 73,421?",
+   "look_for": {
+    "right": "It has 1 hundred thousand and 73,421 has none.",
+    "mistake": "Comparing the first digits: 7 > 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Line up the ones first.",
+   "ask": "Is 73,421 greater or less than 132,812?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Agreeing with Tiny because 7 > 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The digits match until the hundreds.",
+   "ask": "Which number has more hundreds?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writing < because 162 ends in a bigger digit."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Compare the millions first, then the next column.",
+   "ask": "Which number is greatest?",
+   "look_for": {
+    "right": "C, D, A, B (1,345,000, 1,287,943, 1,287,394, 987,654)",
+    "mistake": "Putting B first because 987,654 starts with 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The millions and hundred thousands match.",
+   "ask": "Which ten thousands digit is greater?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writing < because 903 > 150."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the digits first.",
+   "ask": "Which number has more digits?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writing < because 3 < 3 and 2 < 9."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The thousands digit must make 12_,345 less than 127,345.",
+   "ask": "Which digits work?",
+   "look_for": {
+    "right": "0 to 6 (not 7, 8 or 9)",
+    "mistake": "Writing 7, 8 or 9."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Compare the thousands first.",
+   "ask": "Which mountain is tallest?",
+   "look_for": {
+    "right": "A, C, B, D (8,849 m, 8,611 m, 6,190 m, 5,895 m)",
+    "mistake": "Ordering from shortest to tallest."
+   }
+  },
+  {
+   "n": 14,
+   "say": "10,000,000 has 8 digits.",
+   "ask": "Is 9,999,999 less than 10,000,000?",
+   "look_for": {
+    "right": "True. 9,999,999 has 7 digits; 10,000,000 has 8.",
+    "mistake": "Saying false because 9 > 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which column do you compare first?",
+   "look_for": {
+    "right": "1: > · 2: < · 3: =",
+    "mistake": "Comparing the last digits."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "When do you write =?",
+   "look_for": {
+    "right": "1: > · 2: < · 3: =",
+    "mistake": "Writing = when only the first digits match."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which is smaller, 3,218,000 or 3,281,000?",
+   "look_for": {
+    "right": "1: < · 2: B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)",
+    "mistake": "Writing > by looking at the 8 in 3,218,000."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the digits first, then compare.",
+   "ask": "Which number is smallest?",
+   "look_for": {
+    "right": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
+    "mistake": "Putting D first because 690,210 starts with 6."
+   }
+  },
+  {
+   "n": 19,
+   "say": "2,500,000 is 2 and a half million.",
+   "ask": "Which numbers are greater?",
+   "look_for": {
+    "right": "2,500,001 and 3,000,000",
+    "mistake": "Circling 2,050,000."
+   }
+  },
+  {
+   "n": 20,
+   "say": "All start with 1 million.",
+   "ask": "Which is smallest?",
+   "look_for": {
+    "right": "b) 1,001,110",
+    "mistake": "Choosing a) because it ends in 1."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Descending means greatest to smallest.",
+   "ask": "Is Mona right?",
+   "look_for": {
+    "right": "False. It is ascending: smallest to greatest.",
+    "mistake": "Mixing up ascending and descending."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The hundred thousands digit must be more than 6.",
+   "ask": "Which digits work?",
+   "look_for": {
+    "right": "7, 8 or 9",
+    "mistake": "Writing 6, which makes them equal."
+   }
+  }
+ ]
+}
