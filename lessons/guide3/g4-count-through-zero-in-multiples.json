@@ -1,0 +1,194 @@
+{
+ "slug": "g4-count-through-zero-in-multiples",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to count forwards and backwards in multiples through zero.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to count forwards and backwards in multiples through zero.",
+    "mistake": "Copies the positive numbers: counts 9, 5, 1, −1, −5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 653 − 248?",
+   "look_for": {
+    "right": "1: 56 · 2: 405 · 3: 350 · 4: 24",
+    "mistake": "Writes 415: takes 3 from 8 in the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 653 − 248?",
+   "look_for": {
+    "right": "1: 56 · 2: 405 · 3: 350 · 4: 24",
+    "mistake": "Writes 415: takes 3 from 8 in the ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 2, 1, 0, ___?",
+   "look_for": {
+    "right": "5: −1 · 6: 9 · 7: 5",
+    "mistake": "Writes 1: counts up again after 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 2, 1, 0, ___?",
+   "look_for": {
+    "right": "5: −1 · 6: 9 · 7: 5",
+    "mistake": "Writes 1: counts up again after 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we keep the same when we count through 0?",
+   "look_for": {
+    "right": "The jump: the same step each time.",
+    "mistake": "Changes the jump at 0."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count back in 2s and keep the same jump through 0.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−2, −4, −6, −8",
+    "mistake": "Writes 2, 4 after 0: counts up again."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the step first: 20 ÷ 4 = 5.",
+   "ask": "What are the step and the missing numbers?",
+   "look_for": {
+    "right": "5; −5, −10",
+    "mistake": "Writes the step as 4: counts the jumps, not the size."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Split the 5 into 2 and 3 to land on 0.",
+   "ask": "What are the next 3 numbers?",
+   "look_for": {
+    "right": "−3, −8, −13",
+    "mistake": "Writes −5 first: thinks the count must land on 0 and 5."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count back in 3s through 0.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−3, −6, −9, −12",
+    "mistake": "Writes −2 or −4: changes the jump at 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The numbers get smaller, so the count goes backwards.",
+   "ask": "What are the next 3 numbers?",
+   "look_for": {
+    "right": "−28, −30, −32; backwards (decreasing)",
+    "mistake": "Circles forwards: thinks −26 is bigger than −24."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each jump: plus 3 each time.",
+   "ask": "Does the count go forwards in 3s?",
+   "look_for": {
+    "right": "True: +3 each time, through 0.",
+    "mistake": "Circles False: thinks the jump changes at 0."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count up in 3s from −15 to 0.",
+   "ask": "How many minutes until she reaches 0 m?",
+   "look_for": {
+    "right": "5 minutes (−15, −12, −9, −6, −3, 0)",
+    "mistake": "Writes 15: counts the meters, not the jumps."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 0, −2, −4, −6 · 2: 6, 0, −6 · 3: −3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
+    "mistake": "Copies the positive numbers instead of keeping the same jump."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0, −2, −4, −6 · 2: 6, 0, −6 · 3: −3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
+    "mistake": "Copies the positive numbers instead of keeping the same jump."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the next 3 numbers after −20, −15, −10?",
+   "look_for": {
+    "right": "1: 0, −4, −8, −12 · 2: −5, 0, 5",
+    "mistake": "Writes −15, −20, −25: counts the wrong way."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Counting on, the numbers go up.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−8, −4, 4",
+    "mistake": "Counts the wrong way: writes −16 after −12."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The numbers get bigger by 2.",
+   "ask": "What are the next 3 numbers?",
+   "look_for": {
+    "right": "−10, −8, −6",
+    "mistake": "Writes −14, −16, −18: thinks the count goes down."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Keep the same jump of 4 through 0.",
+   "ask": "Which number comes next?",
+   "look_for": {
+    "right": "b) −3",
+    "mistake": "Picks a) −1: copies the 1 and adds a minus sign."
+   }
+  },
+  {
+   "n": 20,
+   "say": "There is more than 1 answer.",
+   "ask": "Which numbers do you say?",
+   "look_for": {
+    "right": "10, −5, −10",
+    "mistake": "Circles −3 or 1: they are not in the count."
+   }
+  },
+  {
+   "n": 21,
+   "say": "2 is 2 away from 0.",
+   "ask": "What are the next 2 numbers?",
+   "look_for": {
+    "right": "−3, −8. 2 takes him to 0, then 3 more takes him to −3.",
+    "mistake": "Writes −5: thinks the count must land on −5."
+   }
+  }
+ ]
+}

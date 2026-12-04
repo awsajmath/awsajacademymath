@@ -1,0 +1,194 @@
+{
+ "slug": "g4-divide-by-10-100-and-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let's read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to divide by 10, 100 and 1,000: every digit moves 1, 2 or 3 places to the right.",
+    "mistake": "Moves the digits the wrong number of places: says 5,000 ÷ 100 = 500."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is the smaller number: 7,050 or 7,005?",
+   "look_for": {
+    "right": "1: 63 · 2: 50 · 3: 7,005 · 4: QR 12",
+    "mistake": "Circles 7,050: compares the ones, 0 and 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is the smaller number: 7,050 or 7,005?",
+   "look_for": {
+    "right": "1: 63 · 2: 50 · 3: 7,005 · 4: QR 12",
+    "mistake": "Circles 7,050: compares the ones, 0 and 5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 5 in 2,050?",
+   "look_for": {
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
+    "mistake": "Writes 5: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the value of the 5 in 2,050?",
+   "look_for": {
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
+    "mistake": "Writes 5: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What happens to the digits when we divide by 100?",
+   "look_for": {
+    "right": "Every digit moves 2 places to the right.",
+    "mistake": "Moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Dividing by 100 moves every digit 2 places to the right.",
+   "ask": "What is 2,400 ÷ 100?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Writes 240: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Dividing by 10 moves every digit 1 place to the right.",
+   "ask": "What is 380 ÷ 10?",
+   "look_for": {
+    "right": "38",
+    "mistake": "Writes 380: does not move the digits."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Every digit moves 1 place to the right.",
+   "ask": "What is 150 ÷ 10?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writes 150: does not move the digits."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Every digit moves 2 places to the right.",
+   "ask": "What is 7,000 ÷ 100?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writes 700: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Dividing by 100 is 2 places, not 1.",
+   "ask": "What is 5,000 ÷ 100?",
+   "look_for": {
+    "right": "No. 5,000 ÷ 100 = 50",
+    "mistake": "Agrees with Tiny: moves the 5 only 1 place."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Undo the division: multiply 23 by 10.",
+   "ask": "What number divided by 10 makes 23?",
+   "look_for": {
+    "right": "230: 23 × 10 = 230",
+    "mistake": "Writes 2.3: divides instead of multiplying."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4,700 ÷ 100?",
+   "look_for": {
+    "right": "1: 47 · 2: 450: every digit moves 1 place right",
+    "mistake": "Writes 470: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Dividing by 100 is 2 places, not 1.",
+   "ask": "What is 5,000 ÷ 100?",
+   "look_for": {
+    "right": "No. 5,000 ÷ 100 = 50",
+    "mistake": "Agrees with Tiny: moves the 5 only 1 place."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Undo the division: multiply 23 by 10.",
+   "ask": "What number divided by 10 makes 23?",
+   "look_for": {
+    "right": "230: 23 × 10 = 230",
+    "mistake": "Writes 2.3: divides instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Dividing by 100 is 2 places.",
+   "ask": "What is 3,600 ÷ 100?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Writes 360: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work it out first.",
+   "ask": "Is 4,000 ÷ 100 equal to 400?",
+   "look_for": {
+    "right": "False: 4,000 ÷ 100 = 40 (2 places)",
+    "mistake": "Says True: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 20,
+   "say": "More than one is right.",
+   "ask": "Which ones equal 60?",
+   "look_for": {
+    "right": "600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000",
+    "mistake": "Circles 6,000 ÷ 10: it makes 600."
+   }
+  },
+  {
+   "n": 21,
+   "say": "To change cm to m, divide by 100.",
+   "ask": "How long is the rope in m?",
+   "look_for": {
+    "right": "9 m (900 ÷ 100)",
+    "mistake": "Writes 90 m: divides by 10."
+   }
+  }
+ ]
+}

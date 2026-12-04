@@ -47,7 +47,7 @@ L = dict(
              a="5 cubes. “The mass of the ball is 5 cubes.”",
              notes="Put a ball on the scale. ASK: 'Will we need more or fewer cubes than the apple?' Children predict. Add cubes until level. "
                    "Count: 5. SAY: 'The ball is heavier. It needs more cubes.'"),
-        dict(prompt="Which needs more cubes?", svg=side(caption(one("feather", 130), "big"), caption(one("shell", 70), "small"), gap=60),
+        dict(prompt="Which needs more cubes?", svg=side(caption(scale("feather", "cube", "level", s=80), "big feather"), caption(scale("shell", ["cube"] * 3, "level", s=80), "small shell"), gap=50),
              a="the small shell needs more cubes; it is heavier",
              notes="Show a big feather and a small shell (or pebble). ASK: 'Which will need more cubes to balance?' Children predict. "
                    "Test both. SAY: 'The shell needs more cubes. Big is not always heavier.'"),
@@ -319,7 +319,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes on your fingers.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 1 cube. “The mass of the strawberry is 1 cube.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 cubes. “The mass of the ball is 5 cubes.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['cube', 'cube', 'cube', 'cube', 'cube']}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to the small shell needs more cubes; it is heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['leaf'], 'right': ['cube', 'cube']}),
+        dict(mode='point', prompt='Point to the one that needs more cubes.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the small shell: it needs 3 cubes, the feather needs 1; the shell is heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['shell'], 'right': ['cube', 'cube', 'cube']}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube', 'cube']}),

@@ -271,7 +271,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting from a flat picture with no solid to check. Mixing up vertex, edge and face.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the faces of a cube: 6.</li><li>Name a cylinder.</li><li>Count the vertices of a triangle: 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not count faces with a system (touch and mark each one), run the WR TA pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
+<div class="dnm"><b>Gate:</b> if a student can not count faces with a system (touch and mark each one), run the WR instructional assistant pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex (vertices)</b> = a corner point where edges meet</li><li><b>edge</b> = a line where 2 faces meet</li><li><b>face</b> = a flat surface on a 3D shape</li></ul>
 <h4>Teacher words</h4><ul><li>“Point to a vertex. Edges meet here.”</li><li>“Put a sticker on each vertex you count.”</li><li>“Turn the shape. Is there a vertex you can not see?”</li><li>“Does a sphere have a corner point? How many vertices?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
@@ -295,7 +295,7 @@ for p, g in zip(L["prereq"], [
         tools=[S3("cube", ["faces"])],
         point="Count faces with a system: a cube has 6 faces.", say="“Touch each face once. How many?”", ell="Frame: “A cube has ___ faces.”",
         tier2="Hold a real cube; put a sticky dot on each face.", watch="Writing 3 (only the faces in the picture). Response: “Turn it. Where are the others?”",
-        stuck="Gate: if counting faces is not secure, run the TA pre-teach first."),
+        stuck="Gate: if counting faces is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find the cylinder.", steps=["Look at A and B.", "A cylinder has 2 circle faces and a curved surface.", "Circle B."],
         tools=[S3s("cone", "cylinder")],
         point="Name a cylinder.", say="“Which is a cylinder? How do you know?”", ell="Point to each shape as you say its name.",

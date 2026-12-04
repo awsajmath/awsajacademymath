@@ -1,0 +1,20 @@
+{"slug": "k-patterns-with-2d-and-3d-shapes",
+ "slides": [
+  {"n": 1, "say": "Today we will find patterns with shapes.", "ask": "What will we learn today?", "look_for": {"right": "Find the part that repeats and say what comes next.", "mistake": "Copies the last shape."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 7 · 2: A · 3: 9 · 4: the sphere (in the middle)", "mistake": "Counts a ball twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 7 + 2?", "look_for": {"right": "1: 7 · 2: A · 3: 9 · 4: the sphere (in the middle)", "mistake": "Writes 8 (counts 7 again)."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "Which is a 3D shape: A or B?", "look_for": {"right": "A: B (the pyramid) · B: cube · C: up", "mistake": "A: circles A, a flat shape, not the 3D one."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What word comes next?", "look_for": {"right": "A: B (the pyramid) · B: cube · C: up", "mistake": "C: says down, copies the last word."}},
+  {"n": 6, "say": "Let's learn 3 words: pattern, repeat, next.", "ask": "What does “pattern” mean?", "look_for": {"right": "Pattern means shapes in an order.", "mistake": "Says a pattern is any group of shapes."}},
+  {"n": 7, "say": "Let's say the pattern together.", "ask": "What is the next shape?", "look_for": {"right": "square (square, triangle repeats)", "mistake": "Circles triangle: copies the last shape."}},
+  {"n": 8, "say": "3D shapes make a pattern.", "ask": "Which 2 shapes come next?", "look_for": {"right": "A (pyramid, sphere)", "mistake": "Chooses B (cube, pyramid): skips the sphere after the pyramid."}},
+  {"n": 9, "say": "Let's find the part that repeats.", "ask": "What is the next shape?", "look_for": {"right": "cone", "mistake": "Circles cylinder: copies the last shape."}},
+  {"n": 10, "say": "Let's find the part that repeats.", "ask": "Can you draw the next shape?", "look_for": {"right": "circle (circle, circle, square repeats)", "mistake": "Draws a square: thinks 1 circle comes before each square."}},
+  {"n": 11, "say": "Let's check Tiny's pattern.", "ask": "Is Tiny correct?", "look_for": {"right": "No. cube, pyramid, sphere does not repeat in the same order.", "mistake": "Says Yes: sees the same 3 shapes, misses the order."}},
+  {"n": 12, "say": "Let's draw a pattern.", "ask": "Can you draw a pattern: rectangle, square, triangle?", "look_for": {"right": "rectangle, square, triangle, rectangle, square, triangle", "mistake": "Draws rectangle, triangle, square: changes the order."}},
+  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "1: blue circle, yellow circle · 2: square · 3: B (square) · 4: A (triangle, circle) · 5: cylinder · 6: circle, circle, square, circle, circle, square", "mistake": "Box 1: draws 2 blue circles, misses the color change."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: blue circle, yellow circle · 2: square · 3: B (square) · 4: A (triangle, circle) · 5: cylinder · 6: circle, circle, square, circle, circle, square", "mistake": "Box 1: draws 2 blue circles, misses the color change."}},
+  {"n": 15, "say": "Show me what you learned today.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "1: circle, circle · 2: square, triangle", "mistake": "Box 1: draws a square, thinks 1 circle comes before each square."}},
+  {"n": 16, "say": "Let's check a row of shapes.", "ask": "Is this a repeating pattern?", "look_for": {"right": "No. triangle, square repeats, then square, square breaks it.", "mistake": "Circles Yes: looks at the start only."}},
+  {"n": 17, "say": "Let's make our own pattern.", "ask": "What is your pattern?", "look_for": {"right": "Any 2 shapes that repeat, like circle, square, circle, square.", "mistake": "Draws shapes with no order."}}
+ ]}

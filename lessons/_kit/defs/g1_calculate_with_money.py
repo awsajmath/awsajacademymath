@@ -88,7 +88,7 @@ L["guide"] = guide(
     avoid="Mixing QR and dh in one sum. Counting coins one by one as 1 each. Converting riyals to dirhams (not in this lesson).",
     strands=["addition (fluency)", "counting (last month)", "place value (last term)", "number line (last week)"],
     checks=["10 dh + 5 dh + 1 dh = 16 dirhams.", "QR 5 and QR 2 = QR 7.", "25 dh is worth more than 10 dh."],
-    gate="if a student counts each coin as 1, stop: run the TA pre-teach (sort coins by value, then count from the biggest).",
+    gate="if a student counts each coin as 1, stop: run the instructional assistant pre-teach (sort coins by value, then count from the biggest).",
     vocab=[("price", "how much something costs"), ("total", "all the money added together"), ("difference", "how much more one has")],
     words=["“What is the price? Read the tag.”", "“Spend and total mean add.”", "“Who has more? How much more?”", "“Riyals or dirhams? Keep them apart.”"],
     routine="Read the tags, say the unit, add (or count up), say the total with the unit.",
@@ -123,7 +123,7 @@ attach(L, {
           "Frame: “There is QR 7.”", "Count on with fingers from 5.", "Writing 2 (2 notes). Response: “Read each note.”", tools=[M(bills=[5, 2])]),
         N("In this problem we compare 2 coins.", "The number on the coin is its value, not its size.", ["Read each coin.", "25 is more than 10.", "Circle 25 dh."],
           "Frame: “25 dh is worth more.”", "Show 25 counters and 10 counters.", "Choosing by size. Response: “Read the number.”",
-          stuck="Gate: if coin values are not secure, run the TA pre-teach first.", tools=[M(coins=[10, 25])]),
+          stuck="Gate: if coin values are not secure, run the instructional assistant pre-teach first.", tools=[M(coins=[10, 25])]),
     ],
     "ido": [
         N("In this problem Ali buys 2 toys.", "Spend means add the prices. Riyals add to riyals.", ["Read the tags: QR 5 and QR 2.", "Start at 5.", "Count on 2: 6, 7.", "QR 7."],

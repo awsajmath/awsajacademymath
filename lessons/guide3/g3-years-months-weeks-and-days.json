@@ -1,0 +1,22 @@
+{"slug": "g3-years-months-weeks-and-days",
+ "slides": [
+  {"n": 1, "say": "Today we change between years, months, weeks and days.", "ask": "How many days are in 1 week?", "look_for": {"right": "7 days.", "mistake": "Thinks every month is exactly 4 weeks."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42 · 2: 750 g · 3: 18 cm · 4: 26", "mistake": "Writes 34 for 54 − 28: takes 4 from 8."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 450 g + 300 g?", "look_for": {"right": "1: 42 · 2: 750 g · 3: 18 cm · 4: 26", "mistake": "Writes 9 cm for the perimeter: adds only 2 sides."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which month comes after February?", "look_for": {"right": "5: March · 6: 7 · 7: 28", "mistake": "Writes 5 for problem 6: counts only school days."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 7 × 4?", "look_for": {"right": "5: March · 6: 7 · 7: 28", "mistake": "Writes 11 for problem 7: adds 7 + 4."}},
+  {"n": 6, "say": "Weeks to days, multiply by 7; days to weeks, divide by 7.", "ask": "How many days are in 3 weeks?", "look_for": {"right": "21 days: 7 × 3 = 21.", "mistake": "Writes 10: adds 7 + 3."}},
+  {"n": 7, "say": "There are 7 days in each week.", "ask": "What is 3 × 7?", "look_for": {"right": "21", "mistake": "Writes 10: adds 3 + 7."}},
+  {"n": 8, "say": "There are 12 months in each year.", "ask": "What is 2 × 12?", "look_for": {"right": "24", "mistake": "Writes 14: adds 2 + 12."}},
+  {"n": 9, "say": "A leap year comes every 4 years.", "ask": "What is 2020 + 4?", "look_for": {"right": "2024: yes", "mistake": "Says no: thinks a leap year comes every year."}},
+  {"n": 10, "say": "Let's change the weeks and years into days and months.", "ask": "How many days are in 1 week?", "look_for": {"right": "<; =", "mistake": "Writes > for 1 week and 8 days: thinks a week is longer."}},
+  {"n": 11, "say": "Let's find each Friday in September.", "ask": "What is the third Friday?", "look_for": {"right": "September 19", "mistake": "Writes the third day, September 3."}},
+  {"n": 12, "say": "Let's use the months list.", "ask": "How many days does June have?", "look_for": {"right": "May and July", "mistake": "Circles April or June: they have 30 days."}},
+  {"n": 13, "say": "Amir goes to camp for 2 weeks and 3 days.", "ask": "How many days are in 2 weeks?", "look_for": {"right": "17 days (14 + 3)", "mistake": "Writes 5 days: adds 2 + 3."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 5 × 7?", "look_for": {"right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3", "mistake": "Says true for 3: thinks a month is 4 weeks."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How many leap jumps from 2020 to 2032?", "look_for": {"right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3", "mistake": "Writes 31 days for June: does not check the list."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42; 5 · 2: Yes, 2040 − 2016 = 24 and 24 ÷ 4 = 6", "mistake": "Writes 6 years for 60 months: divides by 10."}},
+  {"n": 17, "say": "Days to weeks: divide by 7.", "ask": "What is 56 ÷ 7?", "look_for": {"right": "8", "mistake": "Writes 49: subtracts 7."}},
+  {"n": 18, "say": "Change the weeks and years first.", "ask": "How many days are in 2 weeks?", "look_for": {"right": ">; <", "mistake": "Writes > for 20 months and 2 years: thinks 20 is more than 2."}},
+  {"n": 19, "say": "Tiny says 2 months is the same as 61 days.", "ask": "Which 2 months make 61 days?", "look_for": {"right": "b) sometimes true: March + April is 31 + 30 = 61", "mistake": "Picks a) always true: forgets months have different days."}}
+ ]}

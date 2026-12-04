@@ -1,0 +1,23 @@
+{"slug": "g3-calculate-with-money-us-dollars-cents",
+ "slides": [
+  {"n": 1, "say": "Today we add and subtract amounts of money.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "100 dirhams make QR 1.", "mistake": "Says 10 dirhams make QR 1."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 8?", "look_for": {"right": "1: 48 · 2: 350 · 3: 275 · 4: 5", "mistake": "Writes 340 for 347: rounds down every time."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 523 − 248?", "look_for": {"right": "1: 48 · 2: 350 · 3: 275 · 4: 5", "mistake": "Writes 325 for 523 − 248: takes the smaller digit from the bigger."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many riyals is 135 dh?", "look_for": {"right": "5: QR 1 and 35 dh · 6: QR 6 and 42 dh · 7: 27", "mistake": "Writes QR 13 and 5 dh for 135 dh: splits at the tens."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is QR 1 more than QR 5 and 42 dh?", "look_for": {"right": "5: QR 1 and 35 dh · 6: QR 6 and 42 dh · 7: 27", "mistake": "Writes QR 5 and 43 dh for problem 6: adds 1 dh, not QR 1."}},
+  {"n": 6, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 3 and 19 dh + QR 1 and 54 dh?", "look_for": {"right": "QR 4 and 73 dh", "mistake": "Adds riyals to dirhams, like 3 + 19."}},
+  {"n": 7, "say": "I add the riyals, then the dirhams.", "ask": "What is 19 dh + 54 dh?", "look_for": {"right": "QR 4 and 73 dh", "mistake": "Writes QR 4 and 37 dh: swaps the dirham digits."}},
+  {"n": 8, "say": "The dirhams make more than 100, so I exchange.", "ask": "What is 65 dh + 50 dh?", "look_for": {"right": "QR 4 and 15 dh", "mistake": "Leaves QR 3 and 115 dh: does not exchange 100 dh for QR 1."}},
+  {"n": 9, "say": "I count up from 252 dh to 500 dh.", "ask": "What do the 3 jumps add to?", "look_for": {"right": "248 dh (QR 2 and 48 dh)", "mistake": "Writes 352 dh: takes the smaller digit from the bigger."}},
+  {"n": 10, "say": "Let's subtract the riyals, then the dirhams.", "ask": "What is 80 dh − 30 dh?", "look_for": {"right": "QR 3 and 50 dh", "mistake": "Writes QR 3 and 5 dh: drops the 0 in 50."}},
+  {"n": 11, "say": "Let's add in columns, all in dirhams.", "ask": "What is 5 ones + 8 ones?", "look_for": {"right": "583 dh = QR 5 and 83 dh", "mistake": "Writes 573: forgets the exchanged ten."}},
+  {"n": 12, "say": "Nadia pays QR 10 for a QR 6 and 75 dh book.", "ask": "How much change does Nadia get?", "look_for": {"right": "QR 3 and 25 dh", "mistake": "Writes QR 4 and 25 dh: counts QR 6 to QR 10 as 4 riyals."}},
+  {"n": 13, "say": "The whole is QR 8 and 50 dh, and one part is QR 5 and 20 dh.", "ask": "What is the missing part?", "look_for": {"right": "QR 3 and 30 dh", "mistake": "Adds and writes QR 13 and 70 dh."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 30 dh + 50 dh?", "look_for": {"right": "1: QR 6 and 80 dh · 2: QR 4 and 40 dh · 3: QR 6 and 25 dh · 4: QR 3 and 75 dh", "mistake": "Writes QR 5 and 125 dh for box 3: does not exchange."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How much does Ali spend in all?", "look_for": {"right": "1: QR 6 and 80 dh · 2: QR 4 and 40 dh · 3: QR 6 and 25 dh · 4: QR 3 and 75 dh", "mistake": "Takes only one price from QR 10 for box 4."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is QR 6 − QR 3 and 45 dh?", "look_for": {"right": "1: QR 3 and 78 dh · 2: QR 2 and 55 dh", "mistake": "Writes QR 3 and 45 dh for box 2: takes away only the riyals."}},
+  {"n": 17, "say": "Subtract in columns, all in dirhams.", "ask": "Is there enough in the ones to take 8?", "look_for": {"right": "467 dh = QR 4 and 67 dh", "mistake": "Writes 533: takes the smaller digit from the bigger."}},
+  {"n": 18, "say": "Find QR 10 − QR 4 and 35 dh, then circle it.", "ask": "What is QR 4 and 35 dh + QR 5 and 65 dh?", "look_for": {"right": "b) QR 5 and 65 dh", "mistake": "Circles a) QR 6 and 65 dh: forgets one riyal goes to dirhams."}},
+  {"n": 19, "say": "Check the sum of QR 3 and 60 dh and QR 2 and 50 dh.", "ask": "What is 60 dh + 50 dh?", "look_for": {"right": "False. The total is QR 6 and 10 dh.", "mistake": "Circles True: loses the 100 dh that makes QR 1."}},
+  {"n": 20, "say": "Find what we add to QR 4 and 65 dh to make QR 7.", "ask": "How much takes 65 dh to QR 1?", "look_for": {"right": "QR 2 and 35 dh", "mistake": "Adds and writes QR 11 and 65 dh."}}
+ ]}

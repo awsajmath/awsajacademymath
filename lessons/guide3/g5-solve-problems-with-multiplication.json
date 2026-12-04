@@ -1,0 +1,203 @@
+{
+ "slug": "g5-solve-problems-with-multiplication",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose a quick way to multiply and solve word problems.",
+   "ask": "What is a quick way to find 63 × 99?",
+   "look_for": {
+    "right": "63 × 100, then take away 63.",
+    "mistake": "Takes away 99 instead of one group of 63."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is greater, 0.7 or 0.65?",
+   "look_for": {
+    "right": "1: 42 · 2: 7,303 · 3: 3,700,000 · 4: >",
+    "mistake": "Writing < because 65 > 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,508 + 2,795?",
+   "look_for": {
+    "right": "1: 42 · 2: 7,303 · 3: 3,700,000 · 4: >",
+    "mistake": "Writing 3,800,000 for box 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What times 4 makes 28?",
+   "look_for": {
+    "right": "5: 340 · 6: 600 · 7: 7",
+    "mistake": "Writing 3,400 for problem 5: adds two zeros."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 6 × 100?",
+   "look_for": {
+    "right": "5: 340 · 6: 600 · 7: 7",
+    "mistake": "Writing 60 for problem 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Look at the numbers first, then pick the quickest way.",
+   "ask": "How can we find 342 × 12 quickly?",
+   "look_for": {
+    "right": "342 × 10 + 342 × 2 = 4,104",
+    "mistake": "Multiplies 342 × 1 and 342 × 2 and adds."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Split 12 into 10 and 2.",
+   "ask": "What is 342 × 2?",
+   "look_for": {
+    "right": "3,420; 684; 4,104",
+    "mistake": "Writing 3,422: adds 2 instead of 342 × 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "99 is 1 less than 100.",
+   "ask": "What is 6,300 − 63?",
+   "look_for": {
+    "right": "6,300; 6,300 − 63 = 6,237",
+    "mistake": "Writing 6,201: takes away 99."
+   }
+  },
+  {
+   "n": 9,
+   "say": "× 5 is the same as × 10, then halve.",
+   "ask": "What is half of 6,280?",
+   "look_for": {
+    "right": "6,280; 6,280 ÷ 2 = 3,140",
+    "mistake": "Writing 6,280: forgets to halve."
+   }
+  },
+  {
+   "n": 10,
+   "say": "16 is 8 × 2, so put the 2 and 6 together.",
+   "ask": "What is 2 × 6?",
+   "look_for": {
+    "right": "12; 96",
+    "mistake": "Writing 8 for 2 × 6: adds."
+   }
+  },
+  {
+   "n": 11,
+   "say": "19 is 1 less than 20.",
+   "ask": "What is 24 × 20?",
+   "look_for": {
+    "right": "QR 480; QR 480 − QR 24 = QR 456",
+    "mistake": "Writing QR 461: takes away 19."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each one with a quick way.",
+   "ask": "Is 45 × 99 the same as 4,500 − 45?",
+   "look_for": {
+    "right": "True; True; False (45 × 99 = 4,500 − 45)",
+    "mistake": "Saying True for 45 × 99 = 4,500 − 99."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 514 × 10?",
+   "look_for": {
+    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 12; 144 · 3: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "mistake": "Writing QR 6,000 for 3: forgets to adjust."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much less than QR 2,000 is each laptop?",
+   "look_for": {
+    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 12; 144 · 3: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "mistake": "Writing QR 5,999 for 3: takes away only QR 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 5,300 − 53?",
+   "look_for": {
+    "right": "5,300; 5,247",
+    "mistake": "Writing 5,299: takes away 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each one with a quick way.",
+   "ask": "Is 45 × 99 the same as 4,500 − 45?",
+   "look_for": {
+    "right": "True; True; False (45 × 99 = 4,500 − 45)",
+    "mistake": "Saying True for 45 × 99 = 4,500 − 99."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Multiply by 10, then halve.",
+   "ask": "What is half of 860?",
+   "look_for": {
+    "right": "860; 430",
+    "mistake": "Writing 860: forgets to halve."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply by 10, then halve.",
+   "ask": "What is 1,260 ÷ 2?",
+   "look_for": {
+    "right": "630",
+    "mistake": "Writing 6,300: forgets to halve."
+   }
+  },
+  {
+   "n": 19,
+   "say": "99 is 1 less than 100.",
+   "ask": "What do we take away from 3,700?",
+   "look_for": {
+    "right": "b) 3,700 − 37 (= 3,663)",
+    "mistake": "Choosing a) 3,700 − 99."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Double 44, then multiply by 3.",
+   "ask": "What is 44 × 6?",
+   "look_for": {
+    "right": "264 seats (44 × 6 = 44 × 2 × 3 = 88 × 3 = 264)",
+    "mistake": "Writing 50: adds 44 + 6."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Split 32 into 8 × 4.",
+   "ask": "What is 4 × 25?",
+   "look_for": {
+    "right": "4; 4; 800. 32 = 8 × 4 and 4 × 25 = 100, so 32 × 25 = 8 × 100 = 800.",
+    "mistake": "Writing 8,000: adds too many zeros."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Split 1,010 into 1,000 and 10.",
+   "ask": "What is 32 × 10?",
+   "look_for": {
+    "right": "32,320 boxes",
+    "mistake": "Writing 32,032: uses 1 × 32 for the tens."
+   }
+  }
+ ]
+}

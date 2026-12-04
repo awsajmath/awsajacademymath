@@ -75,8 +75,8 @@ L = dict(
         dict(stars=3, prompt="Draw the other part. Make 5.", svg=dish(1, "date", s=54, W=330, H=170), a="4 dates drawn (1 and 4 make 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show the parts of 5.", svg=line_of("counter", 5, s=80, gap=30), work="",
-             a="any 2 parts, for example 3 and 2: “The whole is 5. 3 is a part and 2 is a part.”"),
+        dict(wide=True, prompt="Show 2 parts of 5. Color some red. Color the rest yellow.", svg=_rings(5, s=80, gap=24), work="",
+             a="any 2 parts, for example 3 red and 2 yellow: “The whole is 5. 3 is a part and 2 is a part.”"),
     ],
 )
 L["youdo"][1]["svg"] = _w(L["youdo"][1]["svg"])
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Number sentences and the + sign. Counting from 1 every time.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: 0, the rectangle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flash 3 dots: “How many? Do not count.”</li><li>Count 5 apples.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise small amounts, go back to Step 3 dot plates, 1 to 3 first.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot subitize small amounts, go back to Step 3 dot plates, 1 to 3 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of them together</li><li><b>part</b> = some of the whole</li><li><b>in all</b> = count all of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“What is the whole?”</li><li>“What are the parts?”</li></ul>
 <h4>Resources</h4><p>Real fruit or toys, hoops or string loops, 5 bean bags and a bucket (cauldron), two-color beans or counters in a cup, dabbers and paper, Room on the Broom (book).</p>""",
@@ -122,7 +122,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "dots", "n": 3}],
         point="We can see 3 without counting: 3 dots make a triangle shape.", say="“How many? Do not count. How did you see it?”", ell="Frame: “I can see 3.”",
         tier2="Flash a real dot plate.", watch="Counting each dot. Response: “Just look. What shape do the dots make? A triangle is 3.”",
-        stuck="Gate: if subitising to 3 is not secure, flash dot plates 1 to 3 first."),
+        stuck="Gate: if subitizing to 3 is not secure, flash dot plates 1 to 3 first."),
     _gd(intro="We count the apples.", steps=["Touch each apple.", "Say one number for each.", "Say the last number: 5."],
         tools=[{"k": "counters", "n": 5, "color": "red"}],
         point="Count 5 objects: one number for each apple. The last number is how many.", say="“How many apples? How do you know?”", ell="Frame: “There are 5 apples.”",
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Show the parts of 5.",
-        steps=["Split the 5 counters into 2 groups.", "Say: “The whole is 5. ___ is a part and ___ is a part.”", "Move them. Ask: “Still 5?”"],
+        steps=["Color some counters red.", "Color the rest yellow.", "Say: “The whole is 5. ___ is a part and ___ is a part.”", "With real counters: move them. Ask: “Still 5?”"],
         tools=[{"k": "counters", "n": 5}],
         point="See a whole and 2 parts; the whole stays the same when the parts change.", reveals="Names both parts and keeps the whole at 5.",
         ell="Frame: “The whole is ___.”", tier2="Let the child use 2 hoops.",
@@ -362,10 +362,10 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the parts.', correct_when='Points to 1 is a part and 3 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [1, 3], 'start': 'whole'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 in and 2 out. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'beanbag'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many bean bags are in the bucket.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 in and 2 out. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'beanbag'}),
         dict(mode='point', prompt='Point to the parts.', correct_when='Points to 4 red and 1 yellow. The whole is 5.', tool={'k': 'counters', 'n': 5}),
         dict(mode='point', prompt='Point to 3 parts.', correct_when='Points to 2, 2 and 1. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [2, 2, 1], 'start': 'whole'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 is a part and 0 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [4, 0], 'start': 'whole', 'kind': 'date'}),
+        dict(mode='hold_up', card='yesno', prompt='Is 0 a part?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: 4 is a part and 0 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [4, 0], 'start': 'whole', 'kind': 'date'}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),

@@ -1,0 +1,176 @@
+{
+ "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare and order decimals with the same number of decimal places.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare and order decimals with the same number of decimal places.",
+    "mistake": "Starts with the last digit: says 0.299 > 0.312 because 9 is more than 2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 9 thousandths as a decimal?",
+   "look_for": {
+    "right": "1: 9 · 2: 0.009 · 3: 6 · 4: 138",
+    "mistake": "Writes 0.9 or 0.09: puts the 9 in the wrong place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 9 thousandths as a decimal?",
+   "look_for": {
+    "right": "1: 9 · 2: 0.009 · 3: 6 · 4: 138",
+    "mistake": "Writes 0.9 or 0.09: puts the 9 in the wrong place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the order from smallest: 52, 25, 205?",
+   "look_for": {
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
+    "mistake": "Puts 205 before 52: reads the first digit only."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the order from smallest: 52, 25, 205?",
+   "look_for": {
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
+    "mistake": "Puts 205 before 52: reads the first digit only."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which column do we look at first?",
+   "look_for": {
+    "right": "The column with the greatest value: start at the left.",
+    "mistake": "Starts with the last digit."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start at the greatest column: the tenths.",
+   "ask": "Which sign goes between 0.712 and 0.199?",
+   "look_for": {
+    "right": "> (7 tenths are more than 1 tenth)",
+    "mistake": "Writes <: looks at the 9s."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The tenths and hundredths match, so look at the thousandths.",
+   "ask": "Which sign goes between 0.814 and 0.816?",
+   "look_for": {
+    "right": "< (tenths and hundredths are the same; 4 thousandths are less than 6 thousandths)",
+    "mistake": "Writes >: thinks 4 is more than 6."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The tenths match, so the hundredths decide.",
+   "ask": "Which bag has a smaller mass?",
+   "look_for": {
+    "right": "sugar (0 hundredths are less than 4 hundredths)",
+    "mistake": "Picks flour: looks at the thousandths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Ascending means smallest first.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "0.358, 0.385, 0.538, 0.853",
+    "mistake": "Puts the numbers greatest first."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The tenths decide first.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3 tenths are more than 2 tenths, so 0.312 is greater.",
+    "mistake": "Agrees with Tiny: looks at the 9s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Descending means greatest first.",
+   "ask": "What is the order from greatest?",
+   "look_for": {
+    "right": "3.639, 3.631, 3.628, 3.624",
+    "mistake": "Puts the numbers smallest first."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Starts with the last digit, not the greatest column."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Starts with the last digit, not the greatest column."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
+    "mistake": "Starts with the last digit: puts 0.209 first."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Descending means greatest first.",
+   "ask": "What is the order from greatest?",
+   "look_for": {
+    "right": "3.639, 3.631, 3.628, 3.624",
+    "mistake": "Puts the numbers smallest first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The shortest is the smallest number.",
+   "ask": "What is the order from shortest?",
+   "look_for": {
+    "right": "1.985 km, 2.002 km, 2.212 km, 2.214 km",
+    "mistake": "Puts 1.985 last: thinks more 9s is bigger."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find where the 9 is.",
+   "ask": "Which number is the greatest?",
+   "look_for": {
+    "right": "c) 0.917",
+    "mistake": "Picks b) 0.791: looks at the last digit."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use the column name in your reason.",
+   "ask": "Which is greater, 0.565 or 0.556?",
+   "look_for": {
+    "right": "0.565. The tenths are the same. 6 hundredths are more than 5 hundredths.",
+    "mistake": "Picks 0.556 for its 6 thousandths."
+   }
+  }
+ ]
+}

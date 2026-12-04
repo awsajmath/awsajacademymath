@@ -1,0 +1,176 @@
+{
+ "slug": "g5-read-and-interpret-pie-charts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read pie charts.",
+   "ask": "What does the whole circle show?",
+   "look_for": {
+    "right": "The total: all the data.",
+    "mistake": "Thinking each sector is the same size."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1 tenth of 250?",
+   "look_for": {
+    "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
+    "mistake": "Writing 2.5 or 2,500."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 130° + what = 180°?",
+   "look_for": {
+    "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
+    "mistake": "Writing 60."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3/8 of 56?",
+   "look_for": {
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Writing 7, only 1 eighth."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is the blue part more or less than half?",
+   "look_for": {
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Saying more because 3 and 8 look big."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find the fraction of the circle, then the fraction of the total.",
+   "ask": "What is 3/5 of 30?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writing 6, only 1 fifth."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Compare each sector with half and a quarter.",
+   "ask": "Did more than half choose football?",
+   "look_for": {
+    "right": "1. More. 2. Less.",
+    "mistake": "Guessing without comparing with half."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 1/5 of 30, then 3/5.",
+   "ask": "How many chose blue?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writing 6, only 1 fifth."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Add the fractions, then find 5/8 of 56.",
+   "ask": "How many chose mango or apple?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Writing 7, only 1 eighth."
+   }
+  },
+  {
+   "n": 10,
+   "say": "5 palm trees is 1 part of the circle.",
+   "ask": "How many trees are there altogether?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writing 5 or 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Lemon is 1/8, so the rest is 7/8.",
+   "ask": "What fraction did not choose lemon?",
+   "look_for": {
+    "right": "7/8",
+    "mistake": "Writing 1/8."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The same fraction of a bigger total is more.",
+   "ask": "Is the statement true?",
+   "look_for": {
+    "right": "False. A: 3/8 of 64 = 24. B: 3/8 of 96 = 36.",
+    "mistake": "Saying true because the sectors look the same."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which fruit did the most children choose?",
+   "look_for": {
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
+    "mistake": "Choosing the smallest sector."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction chose grapes?",
+   "look_for": {
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
+    "mistake": "Writing 2/6."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many children have 1 TV?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writing 20, only 1 fifth."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find each amount out of 40.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circling c) without checking."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add the fractions for 1 and 2 TVs.",
+   "ask": "What fraction have fewer than 3 TVs?",
+   "look_for": {
+    "right": "5/10 = 1/2",
+    "mistake": "Including 3 TVs."
+   }
+  },
+  {
+   "n": 18,
+   "say": "30 red counters is 2 parts.",
+   "ask": "How many yellow counters are there?",
+   "look_for": {
+    "right": "45 (1 part = 15)",
+    "mistake": "Writing 30 by copying red."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find 3/8 of each total.",
+   "ask": "Where did more children choose football?",
+   "look_for": {
+    "right": "30; 21; School A",
+    "mistake": "Choosing School B because the sector looks bigger."
+   }
+  }
+ ]
+}

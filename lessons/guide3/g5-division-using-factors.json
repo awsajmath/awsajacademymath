@@ -1,0 +1,203 @@
+{
+ "slug": "g5-division-using-factors",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide using factors.",
+   "ask": "How can we divide by 30?",
+   "look_for": {
+    "right": "Divide by 10, then divide by 3.",
+    "mistake": "Dividing by 10 and then by 20."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the perimeter of a 9 cm by 6 cm rectangle?",
+   "look_for": {
+    "right": "1: 56 · 2: 30 · 3: 4 · 4: 3,500,000",
+    "mistake": "Writing 54, the area."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,456,789 to the nearest 100,000?",
+   "look_for": {
+    "right": "1: 56 · 2: 30 · 3: 4 · 4: 3,500,000",
+    "mistake": "Writing 3,400,000."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What are the factor pairs of 30?",
+   "look_for": {
+    "right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210",
+    "mistake": "Writing 2 × 28."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 840 ÷ 4?",
+   "look_for": {
+    "right": "5: 15, 10, 6 · 6: 39 (390 ÷ 10) · 7: 210",
+    "mistake": "Writing 420."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split the divisor into a factor pair and divide twice.",
+   "ask": "Why does 10 × 3 help with ÷ 30?",
+   "look_for": {
+    "right": "We can divide by 10, then by 3.",
+    "mistake": "Using 10 + 20 = 30 and dividing by 10 and 20."
+   }
+  },
+  {
+   "n": 7,
+   "say": "List the factor pairs of 30.",
+   "ask": "Which pair is easiest?",
+   "look_for": {
+    "right": "1 and 30, 2 and 15, 3 and 10, 5 and 6. Use 3 and 10.",
+    "mistake": "Missing 5 × 6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Divide by 10, then by 3.",
+   "ask": "What is 390 ÷ 30?",
+   "look_for": {
+    "right": "39, then 13. 390 ÷ 30 = 13",
+    "mistake": "Writing 39 and stopping."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Two factor pairs give the same answer.",
+   "ask": "What is 720 ÷ 24?",
+   "look_for": {
+    "right": "120, 30 and 60, 30. 720 ÷ 24 = 30",
+    "mistake": "Using 20 + 4 = 24."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Divide by 10, then by 2.",
+   "ask": "What is 260 ÷ 20?",
+   "look_for": {
+    "right": "26, 13. 260 ÷ 20 = 13",
+    "mistake": "Writing 26 and stopping."
+   }
+  },
+  {
+   "n": 11,
+   "say": "14 = 2 × 7, not 10 × 4.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 10 × 4 = 40, not 14. 14 = 2 × 7: 2,100 ÷ 2 = 1,050, 1,050 ÷ 7 = 150.",
+    "mistake": "Agreeing because 10 + 4 = 14."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check that each pair multiplies to 32.",
+   "ask": "Which ways work?",
+   "look_for": {
+    "right": "5,440 ÷ 4 ÷ 8 and 5,440 ÷ 2 ÷ 4 ÷ 4 (4 × 8 = 32, 2 × 4 × 4 = 32). Answer 170.",
+    "mistake": "Circling 16 and 16, which make 256."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Divide by 10, then by 4.",
+   "ask": "What is 360 ÷ 40?",
+   "look_for": {
+    "right": "9 (360 ÷ 10 = 36, 36 ÷ 4 = 9)",
+    "mistake": "Writing 36 and stopping."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 360 ÷ 30?",
+   "look_for": {
+    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
+    "mistake": "Dividing by 10 only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much is 1 laptop?",
+   "look_for": {
+    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
+    "mistake": "Dividing by 10 and 8."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 864 ÷ 24?",
+   "look_for": {
+    "right": "36 (÷ 4, then ÷ 6: 216, then 36)",
+    "mistake": "Dividing by 20 and 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Divide by 4, then by 6.",
+   "ask": "What is 480 ÷ 24?",
+   "look_for": {
+    "right": "120, 20. 480 ÷ 24 = 20",
+    "mistake": "Writing 120 and stopping."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Divide by 10, then by 6.",
+   "ask": "What is 240 ÷ 60?",
+   "look_for": {
+    "right": "24, 4. 240 ÷ 60 = 4",
+    "mistake": "Writing 24 and stopping."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide by 5, then by 3.",
+   "ask": "What is 1,275 ÷ 15?",
+   "look_for": {
+    "right": "85 (1,275 ÷ 5 = 255, 255 ÷ 3 = 85)",
+    "mistake": "Dividing by 10 and 5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check that each pair multiplies to 36.",
+   "ask": "Which ways work?",
+   "look_for": {
+    "right": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 (6 × 6 = 36, 9 × 4 = 36). Answer 84.",
+    "mistake": "Circling 30 and 6."
+   }
+  },
+  {
+   "n": 21,
+   "say": "4 × 4 = 16, but 10 × 6 = 60.",
+   "ask": "Who is correct?",
+   "look_for": {
+    "right": "Dora. 4 × 4 = 16, but 10 × 6 = 60. 2,560 ÷ 4 = 640, 640 ÷ 4 = 160.",
+    "mistake": "Choosing Mo because 10 + 6 = 16."
+   }
+  },
+  {
+   "n": 22,
+   "say": "15 = 3 × 5.",
+   "ask": "Is Tommy correct?",
+   "look_for": {
+    "right": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
+    "mistake": "Choosing a) because 5 + 10 = 15."
+   }
+  }
+ ]
+}

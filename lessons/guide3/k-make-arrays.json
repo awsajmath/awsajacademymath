@@ -1,0 +1,22 @@
+{"slug": "k-make-arrays",
+ "slides": [
+  {"n": 1, "say": "Today we will make arrays.", "ask": "What will we learn today?", "look_for": {"right": "I can make an array in equal rows and columns.", "mistake": "Mixes rows and columns."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70", "mistake": "Counts a counter twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 19 or 15?", "look_for": {"right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70", "mistake": "Circles 15."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 8 · B: 20 · C: 6", "mistake": "A: writes 7: counts in 1s, not 2s."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many counters?", "look_for": {"right": "A: 8 · B: 20 · C: 6", "mistake": "B: writes 16: counts in 1s, not 5s."}},
+  {"n": 6, "say": "Let's learn 3 words: row, column and array.", "ask": "What does “row” mean?", "look_for": {"right": "A row goes across.", "mistake": "Mixes rows and columns."}},
+  {"n": 7, "say": "Let's loop the rows of stars.", "ask": "How many rows are there?", "look_for": {"right": "3 rows of 5. 15 altogether.", "mistake": "Says 5 rows: counts the columns."}},
+  {"n": 8, "say": "Let's loop the columns.", "ask": "How many columns are there?", "look_for": {"right": "5 columns of 3. 15 altogether.", "mistake": "Says 3 columns: counts the rows."}},
+  {"n": 9, "say": "Let's loop each column of apples.", "ask": "How many columns are there?", "look_for": {"right": "4 columns (of 3)", "mistake": "Writes 3: counts the rows."}},
+  {"n": 10, "say": "Let's decide if it is an array.", "ask": "Is it an array?", "look_for": {"right": "No. The rows are not equal (5 and 4).", "mistake": "Circles Yes: does not check the rows are equal."}},
+  {"n": 11, "say": "Let's draw an array for the birds.", "ask": "Can you draw the array?", "look_for": {"right": "5 rows of 2 (or 2 rows of 5). 10 altogether.", "mistake": "Draws 2 rows of 2."}},
+  {"n": 12, "say": "Turn to page 4 and start at the star.", "ask": "How many rows of candies are there?", "look_for": {"right": "1: 3 rows (of 4) · 2: right (3 equal rows of 3)", "mistake": "Writes 4 (the columns)."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 rows (of 4) · 2: right (3 equal rows of 3)", "mistake": "Writes 4 (the columns)."}},
+  {"n": 14, "say": "Show me what you learned today.", "ask": "How many are there in all?", "look_for": {"right": "2 rows of 4. 8 altogether.", "mistake": "Says 4 rows of 2: mixes up rows and columns."}},
+  {"n": 15, "say": "Let's draw an array for the birds.", "ask": "Can you draw the array?", "look_for": {"right": "5 rows of 2 (or 2 rows of 5). 10 altogether.", "mistake": "Draws 2 rows of 2."}},
+  {"n": 16, "say": "Let's count the rows and the counters.", "ask": "How many counters?", "look_for": {"right": "2 rows of 5. 10 altogether.", "mistake": "Writes 2: counts rows, not counters."}},
+  {"n": 17, "say": "Let's count the rows in 10s.", "ask": "What numbers do you say?", "look_for": {"right": "4 rows of 10. 40 altogether.", "mistake": "Writes 4 altogether: counts rows, not in 10s."}},
+  {"n": 18, "say": "Let's count the columns of cakes.", "ask": "How many columns?", "look_for": {"right": "6 columns of 2", "mistake": "Writes 2 columns of 6."}},
+  {"n": 19, "say": "Let's draw our own array.", "ask": "Can you draw an array?", "look_for": {"right": "3 rows of 2 dots. 6 altogether.", "mistake": "Draws rows that are not equal."}}
+ ]}

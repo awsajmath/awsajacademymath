@@ -1,0 +1,194 @@
+{
+ "slug": "g5-angles-in-polygons",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the sum of the angles in a polygon.",
+   "ask": "How many triangles fit in a pentagon from 1 vertex?",
+   "look_for": {
+    "right": "3 triangles, so 3 × 180° = 540°.",
+    "mistake": "Drawing lines from the center and counting 5 triangles."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 9 × 12?",
+   "look_for": {
+    "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
+    "mistake": "Writing 98 or 118."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many grams is 2 kg 500 g?",
+   "look_for": {
+    "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
+    "mistake": "Writing 2,005 or 250."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What do the angles in a quadrilateral add to?",
+   "look_for": {
+    "right": "5: 180 · 6: 360 · 7: 540",
+    "mistake": "Saying 180."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 180 × 3?",
+   "look_for": {
+    "right": "5: 180 · 6: 360 · 7: 540",
+    "mistake": "Writing 360 or 480."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split the polygon into triangles from 1 vertex.",
+   "ask": "How many triangles does a hexagon make?",
+   "look_for": {
+    "right": "4 triangles, because 6 − 2 = 4.",
+    "mistake": "Saying 6 triangles, one per side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Draw lines from 1 vertex.",
+   "ask": "How many triangles are in the pentagon?",
+   "look_for": {
+    "right": "3; 3, 540",
+    "mistake": "Counting 5 triangles."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 sides make 4 triangles.",
+   "ask": "What is 4 × 180°?",
+   "look_for": {
+    "right": "4; 4, 720",
+    "mistake": "Writing 1,080° from 6 × 180°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A regular pentagon has 5 equal angles.",
+   "ask": "What is 540 ÷ 5?",
+   "look_for": {
+    "right": "108",
+    "mistake": "Dividing 360 by 5: 72°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Triangles are always sides − 2.",
+   "ask": "How many triangles does a heptagon make?",
+   "look_for": {
+    "right": "heptagon: 5, 900°; octagon: 6, 1,080°",
+    "mistake": "Using 7 triangles for 7 sides."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Lines from the center add an extra 360° in the middle.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°.",
+    "mistake": "Agreeing with 900°."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The 5 angles add to 540°.",
+   "ask": "What is p?",
+   "look_for": {
+    "right": "96 + 128 + 135 + 109 = 468; 540 − 468 = 72",
+    "mistake": "Using 360° as the sum, so the angles do not fit."
+   }
+  },
+  {
+   "n": 13,
+   "say": "A hexagon has 6 sides, so 4 triangles.",
+   "ask": "Which is the sum for a hexagon?",
+   "look_for": {
+    "right": "b) 720°",
+    "mistake": "Choosing 1,080° from 6 × 180°."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many triangles fit in a hexagon?",
+   "look_for": {
+    "right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 210, 150 (90 + 60 + 60 = 210)",
+    "mistake": "Dividing 1,440 by 8 instead of 10."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 1,440 ÷ 10?",
+   "look_for": {
+    "right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 210, 150 (90 + 60 + 60 = 210)",
+    "mistake": "Forgetting to divide, and writing 1,440°."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many triangles fit in an octagon?",
+   "look_for": {
+    "right": "1: 6; 6, 1,080 · 2: 135",
+    "mistake": "Using 8 triangles: 1,440°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A heptagon has 7 sides.",
+   "ask": "How many triangles does it make?",
+   "look_for": {
+    "right": "5; 5, 900",
+    "mistake": "Using 7 triangles: 1,260°."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 6 angles of a regular hexagon are equal.",
+   "ask": "What is 720 ÷ 6?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Dividing 360 by 6: 60°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add the 5 angles, then subtract from 720°.",
+   "ask": "What do the 5 angles add to?",
+   "look_for": {
+    "right": "612; 612, 108",
+    "mistake": "Using 540° for a hexagon."
+   }
+  },
+  {
+   "n": 20,
+   "say": "We can only share the sum equally when the shape is regular.",
+   "ask": "Which angle can you find?",
+   "look_for": {
+    "right": "a; 108 (A is regular: equal angles)",
+    "mistake": "Choosing b and dividing by 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Dani used 10 triangles instead of 8.",
+   "ask": "How many triangles does a decagon make?",
+   "look_for": {
+    "right": "8; 8, 1,440",
+    "mistake": "Agreeing with 1,800°."
+   }
+  }
+ ]
+}

@@ -100,7 +100,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Color the cars red. Color the balls blue. Count each group. Find the total.", svg=CB,
              work=fr("{S} cars") + fr("{S} balls") + fr("Total: {S}"), a="cars 3, balls 4, total 7"),
         dict(stars=2, prompt="Count each group. Find the total.", svg=MT(mix(("bear", 3), (("ball", YEL), 4), (C, 2), cols=3, s=44, cell=58), [("bear", None, "bears"), ("ball", YEL, "balls"), ("car", RED, "cars")]), a="bears 3, balls 4, cars 2, total 9"),
-        dict(stars=2, prompt="Count each group. Circle the group with more.", svg=hoops([[("balloon", None)] * 5, [("banana", None)] * 7], labels=["balloons", "bananas"], w=220, h=170, s=40, per=4),
+        dict(stars=2, wide=True, prompt="Count each group. Circle the group with more.", svg=hoops([[("balloon", None)] * 5, [("banana", None)] * 7], labels=["balloons", "bananas"], w=260, h=200, s=54, per=4),
              work=choices(["balloons", "bananas"]), a="bananas (7 is more than 5)"),
         dict(stars=2, prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 7, [("star", None)] * 5], labels=["cookies", "stars"], w=220, h=170, s=40, per=4), a="cookies 7, stars 5, total 12"),
         dict(stars=3, prompt="Circle the one in the wrong group.", svg=hoops([[("dog", None)] * 3, [("cat", None), ("cat", None), ("dog", None), ("cat", None)]], labels=["dogs", "cats"], w=210, h=150, s=42),
@@ -220,7 +220,7 @@ _p = dict(stars=2, prompt="Color the cars red. Color the boats blue. Count each 
           svg=vehicles_row("cbbcbcb"), work=frs("Cars {B} Boats {B}", "In all {B}"),
           a="Cars 3, boats 4, in all 7",
           guide=_gd(intro="In this problem the cars and boats are mixed up in one row. We sort them by coloring.",
-              point="★★ This is the test format: coloring sorts the row into 2 groups. Each thing gets one color, so we can count each group "
+              point="★★ This is the assessment format: coloring sorts the row into 2 groups. Each thing gets one color, so we can count each group "
                     "and no thing is counted twice. The 2 groups together are all the things: 3 and 4 make 7.",
               steps=["Point to each picture: “car” or “boat”?", "Color every car red.", "Color every boat blue.",
                      "Count the red ones: 3. Write 3.", "Count the blue ones: 4. Write 4.", "Count them all: 7. Write 7."],

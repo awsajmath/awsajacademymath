@@ -1,0 +1,185 @@
+{
+ "slug": "g4-add-fractions-within-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to make the denominators the same and add fractions.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to make the denominators the same and add fractions.",
+    "mistake": "Adds the tops and the bottoms: writes 1/2 + 1/4 = 2/6."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is the prime number: 9, 15, 17, 21?",
+   "look_for": {
+    "right": "1: 56 · 2: 17 · 3: 5/8 > 3/8 · 4: 337",
+    "mistake": "Circles 9, 15 or 21: thinks every odd number is prime."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is the prime number: 9, 15, 17, 21?",
+   "look_for": {
+    "right": "1: 56 · 2: 17 · 3: 5/8 > 3/8 · 4: 337",
+    "mistake": "Circles 9, 15 or 21: thinks every odd number is prime."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1/3 = ___ /6?",
+   "look_for": {
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
+    "mistake": "Writes 1/6: changes only the denominator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1/3 = ___ /6?",
+   "look_for": {
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
+    "mistake": "Writes 1/6: changes only the denominator."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is 1/3 + 1/6?",
+   "look_for": {
+    "right": "2/6 + 1/6 = 3/6",
+    "mistake": "Writes 2/9: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Cut each third into 2, so all the parts are sixths.",
+   "ask": "What is 1/3 + 1/6?",
+   "look_for": {
+    "right": "2/6 + 1/6 = 3/6",
+    "mistake": "Writes 2/9: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 8,
+   "say": "12 is a multiple of 4, so 3/4 is 9/12.",
+   "ask": "What is 3/4 + 1/12?",
+   "look_for": {
+    "right": "9/12 + 1/12 = 10/12",
+    "mistake": "Writes 4/16: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5 times 4 is 20, so 2/5 is 8/20.",
+   "ask": "What is 7/20 + 2/5?",
+   "look_for": {
+    "right": "2/5 = 8/20; 7/20 + 8/20 = 15/20",
+    "mistake": "Writes 9/25: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 10,
+   "say": "1/4 is 2/8, so we add eighths.",
+   "ask": "What is 1/4 + 3/8?",
+   "look_for": {
+    "right": "2/8 + 3/8 = 5/8",
+    "mistake": "Writes 4/12: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 11,
+   "say": "2/5 is 4/10, so we add tenths.",
+   "ask": "What is 2/5 + 3/10?",
+   "look_for": {
+    "right": "4/10 + 3/10 = 7/10",
+    "mistake": "Writes 5/15: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1/3 is 3/9, so we add ninths.",
+   "ask": "What is 1/3 + 1/9?",
+   "look_for": {
+    "right": "1/3 = 3/9; 3/9 + 1/9 = 4/9",
+    "mistake": "Writes 2/12: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 13,
+   "say": "1/2 is 2/4, so we add quarters.",
+   "ask": "What is 1/2 + 1/4?",
+   "look_for": {
+    "right": "No. 2/4 + 1/4 = 3/4.",
+    "mistake": "Agrees with Tiny: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)",
+    "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)",
+    "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 1/4 + 1/8?",
+   "look_for": {
+    "right": "1: 2/8 + 1/8 = 3/8 · 2: 6/9 + 2/9 = 8/9",
+    "mistake": "Writes 2/12: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 17,
+   "say": "2/3 is 4/6, so we add sixths.",
+   "ask": "What is 2/3 + 1/6?",
+   "look_for": {
+    "right": "4/6 + 1/6 = 5/6",
+    "mistake": "Writes 3/9: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1/2 is 3/6, so change it first.",
+   "ask": "What is 1/6 + 1/2?",
+   "look_for": {
+    "right": "1/6 + 3/6 = 4/6",
+    "mistake": "Writes 2/8: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add the two amounts and write liter.",
+   "ask": "How much is in the jug now?",
+   "look_for": {
+    "right": "2/8 + 5/8 = 7/8 liter",
+    "mistake": "Writes 6/12 liter: adds the tops and the bottoms."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the total, then compare it with 1/2.",
+   "ask": "Is Mo right?",
+   "look_for": {
+    "right": "Yes. 4/10 + 1/10 = 5/10, and 5/10 = 1/2.",
+    "mistake": "Says No because 1/2 is not in tenths."
+   }
+  }
+ ]
+}

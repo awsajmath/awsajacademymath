@@ -1,0 +1,185 @@
+{
+ "slug": "g4-two-way-tables",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and complete two-way tables.",
+   "ask": "How do we read a cell in a two-way table?",
+   "look_for": {
+    "right": "Find the row and the column, then read where they meet.",
+    "mistake": "Reads only the row and picks the wrong column."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 8 × 9?",
+   "look_for": {
+    "right": "1: 72 · 2: 9:40 · 3: 85° · 4: 825",
+    "mistake": "Writes 63 or 81 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 8 × 9?",
+   "look_for": {
+    "right": "1: 72 · 2: 9:40 · 3: 85° · 4: 825",
+    "mistake": "Writes 63 or 81 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many blue pencils are there?",
+   "look_for": {
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box A: reads the pens row."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many blue pencils are there?",
+   "look_for": {
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box A: reads the pens row."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find a missing part?",
+   "look_for": {
+    "right": "Total − the known parts = the missing part.",
+    "mistake": "Adds the part to the total."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the Art row and the Girls column.",
+   "ask": "How many girls go to Art club?",
+   "look_for": {
+    "right": "11 girls",
+    "mistake": "Reads 5: uses the Boys column."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The total is 20, so a is 20 − 14.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 34: adds 20 + 14."
+   }
+  },
+  {
+   "n": 9,
+   "say": "b is the total of the Boys column.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "19",
+    "mistake": "Writes 20: uses the row total."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the Girls row and the Car column.",
+   "ask": "How many girls go by car?",
+   "look_for": {
+    "right": "12 girls",
+    "mistake": "Reads 13: uses the Bus column."
+   }
+  },
+  {
+   "n": 11,
+   "say": "a is a part; b is a total.",
+   "ask": "What are a and b?",
+   "look_for": {
+    "right": "a = 13; b = 28",
+    "mistake": "Writes b = 15: does not add the column."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The grand total counts each child once.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. The grand total is 36.",
+    "mistake": "Circles True: adds the totals twice."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find a line with only 1 gap first.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "Boys walk 8; girls by bus 15; walk total 19",
+    "mistake": "Starts with a line that has 2 gaps."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How many Grade 4 children like bananas?",
+   "look_for": {
+    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "mistake": "Reads 18: uses the Grade 3 row."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many Grade 4 children like bananas?",
+   "look_for": {
+    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "mistake": "Reads 18: uses the Grade 3 row."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many boys go by bus?",
+   "look_for": {
+    "right": "18 boys",
+    "mistake": "Reads 13: uses the Girls row."
+   }
+  },
+  {
+   "n": 17,
+   "say": "a is a part; b is the Cat column total.",
+   "ask": "What are a and b?",
+   "look_for": {
+    "right": "16; 27",
+    "mistake": "Writes b = 11: does not add the column."
+   }
+  },
+  {
+   "n": 18,
+   "say": "How many more means subtract.",
+   "ask": "How many more Grade 4 children like bananas?",
+   "look_for": {
+    "right": "b) 13",
+    "mistake": "Circles c) 29: does not subtract."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each child is counted once in the grand total.",
+   "ask": "Why is Mo wrong?",
+   "look_for": {
+    "right": "36; 2",
+    "mistake": "Writes 72: adds the totals twice."
+   }
+  },
+  {
+   "n": 20,
+   "say": "a is a part; b is the Swimming total.",
+   "ask": "What are a and b?",
+   "look_for": {
+    "right": "13; 20",
+    "mistake": "Writes a = 31: adds instead of subtracting."
+   }
+  }
+ ]
+}

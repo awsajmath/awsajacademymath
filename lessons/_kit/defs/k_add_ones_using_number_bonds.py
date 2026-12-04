@@ -82,7 +82,7 @@ L["guide"] = guide(
     avoid="Crossing the ten (later step). Counting all from 1. Dropping the ten (16 + 2 = 8).",
     strands=["counting (fluency)", "count on (last week)", "number bonds (last month)", "shape (last term)"],
     checks=["4 + 5 = 9.", "5 + 4 = 9.", "15 is 1 ten and 5 ones."],
-    gate="if bonds within 10 are not fluent, stay here. Run the TA pre-teach: part-whole with cubes, all the bonds to 6, then to 10.",
+    gate="if bonds within 10 are not fluent, stay here. Run the instructional assistant pre-teach: part-whole with cubes, all the bonds to 6, then to 10.",
     vocab=[("number bond", "2 parts that make a whole"), ("ten", "a full ten frame"), ("ones", "the counters that are not in the full ten")],
     words=["“What bond do you already know?”", "“Where is the full ten? Is it whole?”", "“Only the ones change. How many ones?”",
            "“So the answer is 10 more.”"],
@@ -121,7 +121,7 @@ attach(L, {
         N("In this problem we count a teen number.", "A full ten frame is 10, and 5 more is 15: 1 ten and 5 ones.",
           ["Touch the full frame: 10.", "Count on: 11, 12, 13, 14, 15.", "Write 15."], "Frame: “1 ten and 5 ones is 15.”",
           "Two ten frames with counters.", "Counting from 1. Response: “The full frame is 10. Start at 10.”",
-          stuck="Gate: if bonds within 10 are not fluent, run the TA pre-teach first.", tools=[TF2(15, 0)]),
+          stuck="Gate: if bonds within 10 are not fluent, run the instructional assistant pre-teach first.", tools=[TF2(15, 0)]),
     ],
     "ido": [
         N("In this problem we add 2 ones to 16.", "6 + 2 = 8. The full ten stays, so 16 + 2 = 18, 10 more than 8.",

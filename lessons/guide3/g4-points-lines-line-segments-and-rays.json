@@ -1,0 +1,167 @@
+{
+ "slug": "g4-points-lines-line-segments-and-rays",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we draw and name points, lines, line segments and rays.",
+   "ask": "How is a ray different from a line?",
+   "look_for": {
+    "right": "A ray has 1 endpoint and 1 arrow; a line has 2 arrows.",
+    "mistake": "Calls every straight path a line."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 702 − 358?",
+   "look_for": {
+    "right": "1: 54 · 2: 0.3 (or 0.30) · 3: 344 · 4: 5",
+    "mistake": "Writes 456 in box 3: takes the small digit from the big one."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 702 − 358?",
+   "look_for": {
+    "right": "1: 54 · 2: 0.3 (or 0.30) · 3: 344 · 4: 5",
+    "mistake": "Writes 456 in box 3: takes the small digit from the big one."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many vertices does a hexagon have?",
+   "look_for": {
+    "right": "5: 6 vertices · 6: 5 sides · 7: B",
+    "mistake": "Counts the sides, not the corners."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many vertices does a hexagon have?",
+   "look_for": {
+    "right": "5: 6 vertices · 6: 5 sides · 7: B",
+    "mistake": "Counts the sides, not the corners."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many endpoints does a line segment have?",
+   "look_for": {
+    "right": "2 endpoints and no arrows.",
+    "mistake": "Calls a line segment a line."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Look at the ends for dots or arrows.",
+   "ask": "What is this called?",
+   "look_for": {
+    "right": "line segment CD",
+    "mistake": "Says line: does not look at the ends."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We name a ray from its endpoint.",
+   "ask": "What is the name of the ray?",
+   "look_for": {
+    "right": "ray PQ",
+    "mistake": "Writes QP: starts at the arrow end."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A line goes past both points, with 2 arrows.",
+   "ask": "What did we draw?",
+   "look_for": {
+    "right": "A line through A and B with an arrow at each end",
+    "mistake": "Stops at A and B: draws a line segment."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the arrows on each one.",
+   "ask": "Which one is the ray?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circles C: picks the line with 2 arrows."
+   }
+  },
+  {
+   "n": 11,
+   "say": "C is the endpoint, so the arrow goes past D.",
+   "ask": "Where does the arrow go?",
+   "look_for": {
+    "right": "A ray that starts at C, goes through D, with an arrow past D",
+    "mistake": "Puts the arrow at C."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each side with 2 endpoints is a line segment.",
+   "ask": "How many line segments are there?",
+   "look_for": {
+    "right": "5 line segments",
+    "mistake": "Forgets the line segment inside the shape."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look at the ends, not the letters.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. It is a ray.",
+    "mistake": "Says Yes because it has 2 letters."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "Which one is the line in problem 1?",
+   "look_for": {
+    "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
+    "mistake": "Circles a curved path: it is not straight."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which one is the line in problem 1?",
+   "look_for": {
+    "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
+    "mistake": "Circles a curved path: it is not straight."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which one is the ray?",
+   "look_for": {
+    "right": "1: C · 2: A straight segment from R to S, no arrows",
+    "mistake": "Circles A: picks the line with 2 arrows."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count each side once.",
+   "ask": "How many line segments are there?",
+   "look_for": {
+    "right": "6 line segments",
+    "mistake": "Counts 7: counts the top side twice."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The ray has 1 arrow; the line segment has none.",
+   "ask": "Which one has an arrow?",
+   "look_for": {
+    "right": "Ray MN (arrow past N); line segment NP (no arrows)",
+    "mistake": "Puts an arrow on the line segment NP."
+   }
+  }
+ ]
+}

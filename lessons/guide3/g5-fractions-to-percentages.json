@@ -1,0 +1,194 @@
+{
+ "slug": "g5-fractions-to-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we change fractions to percentages.",
+   "ask": "How do we change a fraction to a percent?",
+   "look_for": {
+    "right": "Make the denominator 100, then read the hundredths as %.",
+    "mistake": "Writing the numerator as the percent: 3/5 = 3%."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 25 × 4?",
+   "look_for": {
+    "right": "1: 100 · 2: 300 · 3: 7 · 4: 4,930",
+    "mistake": "Writing 90 or 1,000."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "If 3b = 21, what is b?",
+   "look_for": {
+    "right": "1: 100 · 2: 300 · 3: 7 · 4: 4,930",
+    "mistake": "Writing 18 or 63."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What times 5 makes 100?",
+   "look_for": {
+    "right": "5: 20 · 6: 17% · 7: 6",
+    "mistake": "Writing 95."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many eighths are in 3 fourths?",
+   "look_for": {
+    "right": "5: 20 · 6: 17% · 7: 6",
+    "mistake": "Writing 3 or 8."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make the denominator 100, and do the same to the numerator.",
+   "ask": "What is 4/10 as a percent?",
+   "look_for": {
+    "right": "40%",
+    "mistake": "Writing 4%."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Multiply top and bottom by 10.",
+   "ask": "What is 4/10 as a percent?",
+   "look_for": {
+    "right": "× 10 top and bottom: 40 hundredths = 40%.",
+    "mistake": "Writing 4% or 14%."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply top and bottom by 20.",
+   "ask": "What is 3/5 as a percent?",
+   "look_for": {
+    "right": "× 20 top and bottom: 60 hundredths = 60%.",
+    "mistake": "Writing 3% or 35%."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply top and bottom by 25.",
+   "ask": "What is 1/4 as a percent?",
+   "look_for": {
+    "right": "× 25: 25 hundredths = 25%.",
+    "mistake": "Writing 4% or 14%."
+   }
+  },
+  {
+   "n": 10,
+   "say": "3 tenths is 30 hundredths.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3 tenths = 30 hundredths = 30%.",
+    "mistake": "Agreeing with 3%."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Multiply top and bottom by 5.",
+   "ask": "What is 17/20 as a percent?",
+   "look_for": {
+    "right": "c) 85% (× 5: 85 hundredths).",
+    "mistake": "Choosing 17% or 37%."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check each one.",
+   "ask": "What is 7/10 as a percent?",
+   "look_for": {
+    "right": "True. False (70%). True.",
+    "mistake": "Saying true for 7%."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 7/10 as a percent?",
+   "look_for": {
+    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dora. × 2 top and bottom: 36 hundredths = 36%.",
+    "mistake": "Writing 7%."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Who is right, Juan or Dora?",
+   "look_for": {
+    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dora. × 2 top and bottom: 36 hundredths = 36%.",
+    "mistake": "Choosing Juan by using the numerator."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 7/10 as a percent?",
+   "look_for": {
+    "right": "70 hundredths = 70%.",
+    "mistake": "Writing 7%."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Each column is 10 hundredths.",
+   "ask": "What is 9/10 as a percent?",
+   "look_for": {
+    "right": "9 columns shaded. 90%.",
+    "mistake": "Shading 9 small squares: 9%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Hundredths are already a percent.",
+   "ask": "What is 43/100 as a percent?",
+   "look_for": {
+    "right": "43%",
+    "mistake": "Writing 0.43%."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Multiply top and bottom by 25.",
+   "ask": "What is 3/4 as a percent?",
+   "look_for": {
+    "right": "× 25: 75 hundredths = 75%.",
+    "mistake": "Writing 34%."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change each fraction to hundredths.",
+   "ask": "Which fractions equal 20%?",
+   "look_for": {
+    "right": "1/5 , 2/10 , 20/100 . Not 2/100 (2%).",
+    "mistake": "Circling 2/100."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Change 2/5 to a percent, add, then subtract from 100%.",
+   "ask": "What percent walk?",
+   "look_for": {
+    "right": "2/5 = 40%. 40% + 37% = 77%. 100% − 77% = 23% walk.",
+    "mistake": "Writing 61% by using 2% for 2/5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Multiply top and bottom by 20.",
+   "ask": "What is 3/5 as a percent?",
+   "look_for": {
+    "right": "× 20: 60 hundredths = 60%.",
+    "mistake": "Writing 35%."
+   }
+  }
+ ]
+}

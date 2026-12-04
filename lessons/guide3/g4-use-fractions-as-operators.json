@@ -1,0 +1,176 @@
+{
+ "slug": "g4-use-fractions-as-operators",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see that × a fraction and of give the same answer.",
+   "ask": "Is 1/3 × 6 the same as 1/3 of 6?",
+   "look_for": {
+    "right": "Yes: both are 2.",
+    "mistake": "Thinks × always makes a number bigger."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 quarter · 4: 235",
+    "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 quarter · 4: 235",
+    "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box A: takes away instead of sharing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 12 ÷ 3?",
+   "look_for": {
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box A: takes away instead of sharing."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is 1/3 of 6?",
+   "look_for": {
+    "right": "2: 6 ÷ 3 = 2, the same as 1/3 × 6.",
+    "mistake": "Says × makes it bigger: writes 18."
+   }
+  },
+  {
+   "n": 7,
+   "say": "6 lots of 1 third is 6 thirds.",
+   "ask": "What are 1/3 × 6 and 1/3 of 6?",
+   "look_for": {
+    "right": "2. 2.",
+    "mistake": "Writes 6/18: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 1 part, then 2 parts.",
+   "ask": "What are 2/3 of 6 and 2/3 × 6?",
+   "look_for": {
+    "right": "4. 4.",
+    "mistake": "Writes 2: finds only 1 part."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A quarter of 12 is less than 12.",
+   "ask": "What are 1/4 × 12 and 1/4 of 12?",
+   "look_for": {
+    "right": "3. 3.",
+    "mistake": "Writes 48: multiplies 4 × 12."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Only the numerator is multiplied.",
+   "ask": "What are 3/4 × 12 and 3/4 of 12?",
+   "look_for": {
+    "right": "9. 9.",
+    "mistake": "Writes 36/48: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 11,
+   "say": "7 ÷ 5 is not a whole number.",
+   "ask": "Which way is easier?",
+   "look_for": {
+    "right": "1/5 × 7 = 7/5 = 1 2/5: multiplying is easier.",
+    "mistake": "Picks of, then gets stuck on 7 ÷ 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find 1 fifth, then 2 fifths.",
+   "ask": "How much does Mona drink?",
+   "look_for": {
+    "right": "300 ml",
+    "mistake": "Writes 150: finds only 1 part."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 · 4: 2/3 of 9, 9 × 2/3 and 18/3 · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18.",
+    "mistake": "Writes 80: multiplies 4 × 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 · 4: 2/3 of 9, 9 × 2/3 and 18/3 · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18.",
+    "mistake": "Writes 80: multiplies 4 × 20."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Are 3/5 of 10 and 10 × 3/5 the same?",
+   "look_for": {
+    "right": "6. 6. Same.",
+    "mistake": "Says different: thinks × and of are not the same."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work out each one before you circle.",
+   "ask": "Which ones are true?",
+   "look_for": {
+    "right": "True. False (6). True.",
+    "mistake": "Says 3/4 of 8 = 8 is true."
+   }
+  },
+  {
+   "n": 17,
+   "say": "15 tenths is the same as 1 and a half.",
+   "ask": "What is 3/10 of 5?",
+   "look_for": {
+    "right": "c) both: 15/10 = 1 1/2",
+    "mistake": "Circles d) 15: forgets the tenths."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find each day's boxes first, then subtract.",
+   "ask": "How many boxes are left?",
+   "look_for": {
+    "right": "45 boxes",
+    "mistake": "Adds the fractions first and gets lost."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find 1 fifth of 25, then 4 fifths.",
+   "ask": "What is 4/5 of 25?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: finds only 1 part."
+   }
+  }
+ ]
+}

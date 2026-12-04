@@ -1,0 +1,167 @@
+{
+ "slug": "g5-metric-measures",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose the best metric unit.",
+   "ask": "Which units measure mass?",
+   "look_for": {
+    "right": "g, kg and t.",
+    "mistake": "Using cm or mL for mass."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 34 × 26?",
+   "look_for": {
+    "right": "1: 72 · 2: 4 · 3: 45 · 4: 884",
+    "mistake": "Writing 680 by forgetting the ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,500 ÷ 100?",
+   "look_for": {
+    "right": "1: 72 · 2: 4 · 3: 45 · 4: 884",
+    "mistake": "Writing 450."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is a unit of mass?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Choosing mL."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is longer, 1 m or 1 km?",
+   "look_for": {
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
+    "mistake": "Choosing 1 m."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Small things use small units, big things use big units.",
+   "ask": "What unit is best for a glass of water?",
+   "look_for": {
+    "right": "mL",
+    "mistake": "Choosing L."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Sort each unit into length, mass or capacity.",
+   "ask": "Is mL a unit of length?",
+   "look_for": {
+    "right": "Length: mm, cm, m, km. Mass: g, kg, t. Capacity: mL, L.",
+    "mistake": "Putting mL with length."
+   }
+  },
+  {
+   "n": 8,
+   "say": "A car is very heavy.",
+   "ask": "What unit is best for a car?",
+   "look_for": {
+    "right": "car: t. apple: g. bag of rice: kg.",
+    "mistake": "Choosing g."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A glass holds a small amount.",
+   "ask": "What unit is best?",
+   "look_for": {
+    "right": "mL (about 200 mL)",
+    "mistake": "Choosing L."
+   }
+  },
+  {
+   "n": 10,
+   "say": "A door is about 2 of one unit tall.",
+   "ask": "Which estimate is best?",
+   "look_for": {
+    "right": "c) 2 m",
+    "mistake": "Choosing 2 cm."
+   }
+  },
+  {
+   "n": 11,
+   "say": "A km is far too long for a desk.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. A km is far too long. Use cm or m (about 120 cm).",
+    "mistake": "Agreeing with km."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Capacity is the most a glass can hold.",
+   "ask": "Is the capacity 150 mL?",
+   "look_for": {
+    "right": "True. False (150 mL is the volume of water in it now).",
+    "mistake": "Saying true for 150 mL."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Which units measure length?",
+   "look_for": {
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
+    "mistake": "Circling g or mL."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how long is a soccer field?",
+   "look_for": {
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
+    "mistake": "Agreeing with 100 km."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What unit is best for a soccer field?",
+   "look_for": {
+    "right": "1: mL · 2: m (about 100 m). A km is 1,000 m: too long.",
+    "mistake": "Choosing km."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Think about each object.",
+   "ask": "Is a door about 2 km tall?",
+   "look_for": {
+    "right": "True. False (about 2 m). True.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Match each object to a unit.",
+   "ask": "What unit is best for a road?",
+   "look_for": {
+    "right": "km. kg. L. m.",
+    "mistake": "Choosing m for the road."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A gram is very light.",
+   "ask": "Is Huan right?",
+   "look_for": {
+    "right": "No. A gram is very light, so the number is huge (about 1,000,000 g). Use t (about 1 t) or kg.",
+    "mistake": "Agreeing with grams."
+   }
+  }
+ ]
+}

@@ -144,7 +144,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Number line: one big jump, then a small jump back. Partition jottings (500 + 300, 2 + 5).</p>
 <h4>Avoid</h4><p>A fixed rule like “always − 1”. Dropping the unit (“6” for 6 thousands). The column method when a mental way is faster.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>9 + 7 = 16 at once (number bonds).</li><li>1 less than 1,000 is 999.</li><li>8,030 = 8,000 + 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if number bonds to 20 are not fluent, practice them first (TA pre-teach: partition to jump on a number line, 1,700 − 490).</div>""",
+<div class="dnm"><b>Gate:</b> if number bonds to 20 are not fluent, practice them first (instructional assistant pre-teach: partition to jump on a number line, 1,700 − 490).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts: 502 = 500 + 2</li><li><b>adjust</b> = change it a little to fix it: + 100, then − 1</li><li><b>column method</b> = ones under ones; start with the ones</li></ul>
 <h4>Routine</h4><p>Read it → choose: fact, partition, round and adjust, or column → jump it on the line → say it → check.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>8 + 4 = 12, so 80 + 40, 800 + 400, 8,000 + 4,000.</li><li>Partition: 502 + 305 = 800 + 7.</li><li>Round and adjust: 4,368 + 99 = 4,368 + 100 − 1.</li></ol>

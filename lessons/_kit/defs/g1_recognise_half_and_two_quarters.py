@@ -259,7 +259,7 @@ L = dict(
 )
 
 # ---------- Guide D (Y2 Sum B1 Step 12), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 12 · Recognise the equivalence of a half and two-quarters"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 12 · Recognize the equivalence of a half and two-quarters"
 L["guide_url"] = "https://drive.google.com/file/d/1ugv5ZINaEGLFgGqBp8_tz-4_orMlNFa0/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Cut the same whole into 2 or into 4 equal parts: 1 half and 2 quarters cover the same amount: “1/2 is equivalent to 2/4. They are the same amount.”</p>

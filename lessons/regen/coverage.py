@@ -1,0 +1,317 @@
+"""Coverage of the Regenerate engine on the Counting and Place Value lessons.
+
+Reads (never writes) the CPV lesson definitions in lessons/_kit/defs (the lesson
+list comes from lessons/intervention/pathways.json) and sorts every lesson problem
+(Check, I Do, We Do, You Do, Exit ticket; not the warm-up review) into one of the
+engine's problem types, or "not yet" (word problems, true or false, drawing,
+matching and other types that need a checked bank).
+
+    python3 lessons/regen/coverage.py [--json OUT.json]
+"""
+import argparse, html, importlib, io, json, re, sys, contextlib
+from pathlib import Path
+from collections import Counter, defaultdict
+
+sys.dont_write_bytecode = True
+ROOT = Path(__file__).resolve().parents[2]
+KIT = ROOT / "lessons" / "_kit"
+
+# Not safe to regenerate yet: reasoning, word problems, drawing, matching.
+NOT_YET = re.compile(r"True or False|Tiny|Ron says|Explain|why|Draw|Build|fingers|Match|Sort|Colou?r |different way|pattern|"
+                     r"Show me|Show \d|Say|Is .* correct|Find 2 |plates|Which one|odd|even|double|Throw|Flip|Roll|Put the|"
+                     r"Who |How many gaps|How many now|Estimate|How many ones in|tens =|each bag|balloons|stickers|How many more|altogether|in all|left\?", re.I)
+RULES = [  # first match wins
+    ("times10", r"(×|÷) ?(10|100|1,000)\b|one-tenth|10 times (the size|greater)|times the size"),
+    ("round", r"\bRound [\d,]+|rounds to|nearest (10|100|1,000)"),
+    ("digitvalue", r"value of the \d|what is the \d worth"),
+    ("sequence", r"Complete the number line|Fill in the number line|Fill the gaps"),
+    ("numberline", r"arrow|number line|halfway"),
+    ("order", r"smallest to greatest|greatest to smallest|in order|\bOrder\b"),
+    ("compare", r"[<>]|or =|Which (number )?is (greater|less|bigger|smaller)|Circle the (bigger|greater|smaller)"),
+    ("moreless", r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b"),
+    ("partition", r"\bPartition\b|expanded form|= \s*\+|Find the whole"),
+    ("numwords", r"numeral for"),
+    ("sequence", r"\bCount (on|back|in \d)\b|number track|What comes (after|before)|missing number|Keep counting|comes next"),
+    ("tensones", r"Write the number shown|tens and .*ones|Write the number\.? \| \[PIC\]|How many .*(blocks|counters)\?|The number is"),
+    ("count", r"How many|Count the|\bCount\.|Touch and count"),
+]
+RULES = [(t, re.compile(p, re.I)) for t, p in RULES]
+
+# Matched by a rule above but not the generator's skill (handoff/regen-engine/MATCH_AUDIT.md, 4 Dec): these stay
+# "not yet" (no corner button). The comment on each line says what the problems really are.
+EXCLUDE = {
+    "count": [
+        r"each field|inside|outside|on the log|in the pool|other field|could each|hiding|The whole is|Count the whole|Circle the whole",  # part-whole
+        r"Count each part|each tray|Count 5 and 5|other wing|in and out|\d+ here, \d+ there|How many blue make",                        # number bonds
+        r"Do not count|Show how many|Circle how many (dots|candles)",                                                                 # subitizing
+        r" gets \d+|now\?|swims away|drives away|taken away|take 1 out|not circled",                                                   # + and - stories
+        r"Find zero|empty spaces|Count the gaps",                                                                                     # zero, bonds to 10
+        r"tens\?|full tens|groups of ten|Count the tens|in the ten\b|ones in|how many tens|ones make|tens and \d+ is",                 # place value
+        r"jumps|intervals|in (2|3|5|10)s\b|on each plate|points for each|\d+ = (10|20) \+|greatest first",                            # other skills
+        r"Circle the words?\b|Write the numbers\.|could \w+ have|Jar B|more than \d+ cubes",                                          # words, sequences, reasoning
+        r"How many \w+\? How many dots|1\. Count .* 2\. Find|Count the cars\. Count the counters",                                    # two counts to match
+        r"Count the straws",                                                                                                         # bundles of ten (place value)
+    ],
+    "sequence": [
+        r"Count on \d+\.|How many (cubes|crabs|pencils)|10 \+ = \d+|What number is shown|\d+ hundreds =",                             # count on n, count, place value
+        r"Find .* on the number track|Circle the number \d|does not belong|in both counts|What do you see|interval|÷",                # find, reasoning, intervals
+        r"What comes after ten thousands|Find the missing numbers\. \| \[PIC\]|^\| Count in (10|100)s\. \[PIC\]$|How many\? Count in", # names, parts, how many
+    ],
+    "numberline": [
+        r"^(?!.*arrow).*halfway|Which arrow|Circle the arrow|Where does \d+ go|could it be|could each arrow|can the number be|closer|left or right|close to",  # halfway, estimating
+        r"Compare them|Circle the greater|smallest to greatest|Count in \d+s|missing numbers|1 more and 1 less|where do the numbers go|Is the arrow at",      # other skills
+    ],
+    "order": [r"Write the numerals in order|Circle all the numbers that fit|ascending order\? Circle|missing digit|Use two cards|Make 3 different|Count each group"],
+    "compare": [r"make (it|each one) true|Make \d+ > ___ true|Circle the sign|\d \+ \d|\+ \d"],
+    "moreless": [r"(more|less) than is \d|digit (that )?changes?|digit changed|1 less each time|1 more each time|more ten than"],
+    "partition": [r"in \d ways|\d ways to|new ways?|Break 1 ten|Exchange 1 hundred|= \+ \d[1-9]\b|Find the whole|^\| *= \d|\| \d+ \+ \d+ =|Use (2|all 3) cards"],
+    "tensones": [r"in words|Exchange|broken into|Break|hidden|Use the cards|\d{2} tens|\d tens and 1\d ones|\d{2} ones",
+                 r"\d+ is tens|\d+ has tens|is tens and|tens and ones in \d+|How many counters\? Write the number|space is empty"],
+    "times10": [r"arrow|is times the size|Circle all|Is .* the same as|\| *[×÷] \d"],
+    "round": [r"smallest and|greatest whole|What could the number be|digits that work|round to \d|rounds to [\d,]+ \(|rounds to [\d,]+ to the|Which (number )?rounds|Does \d"],
+    "numwords": [r"numeral for [\d, +]+\.|numeral for each word"],  # K word pairs to 10: two asks, below the teens tier
+}
+EXCLUDE = {t: re.compile("|".join("(?:%s)" % p for p in v), re.I) for t, v in EXCLUDE.items()}
+# the same, read from the lesson's own answer (match audit, 4 Dec): "0 tens and 9 ones" is a 1-digit number, not tens and ones
+EXCLUDE_ANSWER = {"tensones": re.compile(r"^\s*0 tens", re.I)}
+
+
+# Problem families (lessons/regen/types/<family>_rules.json), checked BEFORE NOT_YET and RULES, because their
+# wording ("True or False", "Tiny", "Match", "Sort", "Estimate") is what NOT_YET holds back. Each file:
+#   {"rules": [{"type": t, "match": regex, "exclude"?: regex, "grades": "K G1 ...",
+#               "number"?: regex with one group (the problem's own number, for its tier),
+#               "params"?: {name: [regex, group, "int" | "str"]} (or a fixed value)}]}
+FAMILY_RULES = []
+for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json")):
+    for _r in json.loads(_f.read_text())["rules"]:
+        FAMILY_RULES.append(dict(_r, family=_f.stem.replace("_rules", ""), match_rx=re.compile(_r["match"], re.I),
+                                 exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None))
+FAMILY_BY_TYPE = {}
+for _r in FAMILY_RULES:
+    FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
+
+
+def family_rule(text, grade):
+    for r in FAMILY_RULES:
+        if r["match_rx"].search(text) and not (r["exclude_rx"] and r["exclude_rx"].search(text)):
+            return r if grade in r["grades"].split() else None
+    return None
+
+
+def cpv_lessons():
+    d = json.loads((ROOT / "lessons/intervention/pathways.json").read_text())
+    cpv = [s for s in d["strands"] if s["id"] == "counting-place-value"][0]
+    return [(r["grade"], L) for r in cpv["rungs"] for st in r["steps"] for L in st["lessons"]]
+
+
+def rows():
+    sys.path.insert(0, str(KIT))
+    defs = {}
+    for f in sorted((KIT / "defs").glob("*.py")):
+        for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
+            defs.setdefault(m.group(1), f.stem)
+    out, skipped = [], []
+    for grade, lid in cpv_lessons():
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                importlib.import_module("defs")
+                L = importlib.import_module("defs." + defs[lid]).L
+        except Exception as e:  # a lesson file that does not import on its own
+            skipped.append((lid, type(e).__name__))
+            continue
+        for part in ["prereq", "ido", "wedo", "youdo", "exit"]:
+            for k, p in enumerate(L.get(part) or []):
+                if not isinstance(p, dict):
+                    continue
+                t = (p.get("prompt") or "") + " | " + (p.get("work") or p.get("q") or "")
+                t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
+                t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+                ans = p.get("a")
+                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(str(ans)),
+                                pic=bool(p.get("svg")) or "[PIC]" in t))
+    return out, skipped
+
+
+GRADES = {"count": "PK K G1", "moreless": "K G1 G2 G3 G4 G5", "tensones": "K G1 G2 G3 G4 G5", "partition": "K G1 G2 G3 G4 G5",
+          "compare": "PK K G1 G2 G3 G4 G5", "order": "K G1 G2 G3 G4 G5", "numberline": "PK K G1 G2 G3 G4 G5", "round": "G2 G3 G4 G5",
+          "digitvalue": "G1 G2 G3 G4 G5", "times10": "G3 G4 G5", "sequence": "PK K G1 G2 G3 G4 G5", "numwords": "K G1 G2 G3 G4 G5"}
+
+
+def classify(text, grade, answer=""):
+    fr = family_rule(text, grade)
+    if fr:
+        return fr["type"]
+    if any(r["match_rx"].search(text) for r in FAMILY_RULES):
+        return None  # a family's wording, but not its grade or excluded
+    if NOT_YET.search(text):
+        return None
+    for t, rx in RULES:
+        if rx.search(text):
+            if t in EXCLUDE and EXCLUDE[t].search(text):
+                return None
+            if t in EXCLUDE_ANSWER and EXCLUDE_ANSWER[t].search(answer or ""):
+                return None
+            return t if grade in GRADES[t].split() else None
+    return None
+
+
+def _ints(s):
+    return [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*\d|\d", s)]
+
+
+def key_number(t, text, answer):
+    """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
+    m = None
+    if t == "est_half":  # the halfway number itself (the lesson's line is in its picture)
+        n = _ints(answer)
+        return n[0] if n else None
+    for r in FAMILY_BY_TYPE.get(t, []):
+        if r.get("number") and r["match_rx"].search(text):
+            m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
+            if m:
+                return int(m.group(1).replace(",", ""))
+    if t == "moreless":
+        m = re.search(r"than ([\d,]+)", text)
+    elif t == "round":
+        m = re.search(r"Round ([\d,]+)", text)
+    elif t == "digitvalue":
+        m = re.search(r" in ([\d,]+)", text)
+    elif t == "partition":
+        m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
+    elif t == "times10":  # the first ask: the bigger of its start number and its answer
+        P = wording_params(t, text)
+        m = re.search(r"(?:times|one-tenth|one tenth|one-hundredth) the size of ([\d,]+)|([\d,]+) ?[×÷] ?(?:10|100|1,000)\b", text, re.I)
+        if m:
+            n = int((m.group(1) or m.group(2)).replace(",", ""))
+            f = 10 ** P.get("power", 1)
+            return max(n, n * f) if P.get("op") == "×" else n
+        m = None
+    if m:
+        return int(m.group(1).replace(",", ""))
+    m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", answer)
+    if m:  # "4 tens and 5 ones" is 45
+        return 100 * int(m.group(1) or 0) + 10 * int(m.group(2)) + int(m.group(3))
+    if t in ("count", "tensones", "numwords", "numberline"):
+        n = _ints(answer)
+        if n:
+            return n[0] if t == "count" else max(n)
+    n = _ints(text + " " + answer)
+    return max(n) if n else None
+
+
+# Lesson problems that ask to circle or point, on the types that have the circle form (params.form 'circle', Tim 4 Dec):
+# the student circles one of 2 to 4 numbers in place instead of writing in boxes. A circle that is only a step
+# ("Circle 13 and 19 on the line. Write <, > or =.") keeps the written answer.
+CIRCLE_TYPES = ("count", "compare", "digitvalue")
+CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
+CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
+
+
+def wording_params(t, text):
+    """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first"""
+    P = {}
+    for r in FAMILY_BY_TYPE.get(t, []):
+        if r["match_rx"].search(text):
+            for name, how in (r.get("params") or {}).items():
+                if not isinstance(how, list):
+                    P[name] = how
+                    continue
+                m = re.search(how[0], text, re.I)
+                if m:
+                    v = m.group(how[1])
+                    P[name] = int(v.replace(",", "")) if how[2] == "int" else v
+            return P
+    if t == "moreless":
+        m = re.search(r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b", text)
+        if m:
+            P.update(delta=int(m.group(1).replace(",", "")), dir=m.group(2))
+    elif t == "round":
+        m = re.search(r"nearest (10|100|1,000|10,000|100,000)\b", text)
+        P["place"] = int(m.group(1).replace(",", "")) if m else 10
+    elif t == "times10":  # the prompt's own words first, then its work line ("361 × 10 = 3,610. 361 × 100 =")
+        prompt = text.split(" | ")[0]
+        m = re.search(r"(×|÷) ?(10|100|1,000)\b", prompt)
+        w = re.search(r"\b(10|100|1,000) times the size", prompt)
+        if w and not m:
+            P.update(op="×", power=len(w.group(1).replace(",", "")) - 1)
+            return P
+        if not m and re.search(r"one-?tenth|one tenth|one-hundredth", prompt, re.I):
+            P.update(op="÷", power=2 if "hundredth" in prompt else 1)
+            return P
+        m = m or re.search(r"(×|÷) ?(10|100|1,000)\b", text)
+        if m:
+            P.update(op=m.group(1), power=len(m.group(2).replace(",", "")) - 1)
+        elif re.search(r"one-?tenth|one tenth", text, re.I):
+            P.update(op="÷", power=1)
+        elif re.search(r"one-hundredth", text, re.I):
+            P.update(op="÷", power=2)
+        else:
+            m = re.search(r"(10|100|1,000) times", text)
+            P.update(op="×", power=len(m.group(1).replace(",", "")) - 1 if m else 1)
+    elif t == "sequence":
+        m = re.search(r"in ([\d,]+)s\b", text)
+        P["step"] = int(m.group(1).replace(",", "")) if m else 1
+    elif t == "order":
+        P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
+    if t in CIRCLE_TYPES and CIRCLE.search(text) and not CIRCLE_NOT.search(text):
+        # "Circle the number", "Circle the greater number", "Circle the value of the 6 in 462": circle in place (DESIGN_RULES 2)
+        P["form"] = "circle"
+        if t == "compare":
+            P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
+    return P
+
+
+def params_for(t, text, grade, answer):
+    """the regen params for one lesson problem: grade, the wording's parameters and n, its own number
+    (tiers_for() turns n into params.tier)"""
+    P = dict(grade=grade)
+    P.update(wording_params(t, text))
+    P["n"] = key_number(t, text, answer)
+    return P
+
+
+def tiers_for(items):
+    """items: [(type, params with n)] -> the same params with tier set from n (one node call for all)"""
+    import subprocess
+    req = [dict(type=t, params={k: v for k, v in P.items() if k != "n"}, n=P.get("n")) for t, P in items]
+    out = json.loads(subprocess.run(["node", str(Path(__file__).resolve().parent / "tier_for.js")], input=json.dumps(req),
+                                    capture_output=True, text=True, check=True).stdout)
+    res = []
+    for (t, P), tier in zip(items, out):
+        Q = {k: v for k, v in P.items() if k != "n"}
+        if tier is not None:
+            Q["tier"] = tier
+        res.append(Q)
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--json")
+    a = ap.parse_args()
+    rs, skipped = rows()
+    by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
+    samples = defaultdict(list)
+    for r in rs:
+        t = classify(r["text"], r["grade"], r["answer"])
+        total_grade[r["grade"]] += 1
+        key = t or "not yet"
+        by_type[key] += 1
+        by_grade[r["grade"]][key] += 1
+        if t:
+            lessons[t].add(r["lesson"])
+        if len(samples[key]) < 4:
+            samples[key].append(r["grade"] + " " + r["lesson"] + " " + r["part"] + ": " + r["text"][:110])
+    covered = sum(v for k, v in by_type.items() if k != "not yet")
+    res = dict(problems=len(rs), covered=covered, lessons=len(cpv_lessons()), skipped_lessons=skipped,
+               by_type=dict(by_type.most_common()), lessons_by_type={k: len(v) for k, v in lessons.items()},
+               by_grade={g: dict(c) for g, c in by_grade.items()}, total_by_grade=dict(total_grade), samples=samples)
+    print(f"{covered} of {len(rs)} CPV lesson problems ({100 * covered / len(rs):.0f}%) match a generator; {len(skipped)} lessons skipped")
+    for k, v in by_type.most_common():
+        print(f"  {k:12} {v:5}  lessons: {len(lessons.get(k, ()))}")
+    if a.json:
+        Path(a.json).write_text(json.dumps(res, indent=1))
+
+
+if __name__ == "__main__":
+    main()

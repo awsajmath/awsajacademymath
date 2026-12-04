@@ -47,7 +47,7 @@ L = dict(
     wrm="WRM Year 3 · Summer Block 4 · Step 3",
     prereq=[
         dict(q=f'Is this a right angle?{vis(ang(90, L=110, arc=False))}{yes_no()}', a="Yes", slide="Is this a right angle?"),
-        dict(q=big("8 {B} 5"), a=">", slide="Write <, > or =. 8 ___ 5"),
+        dict(q=big("8 {B} 5"), a=">", slide="Write &lt;, &gt; or =. 8 ___ 5"),
         dict(q=f'Circle the greater number.{choices(["34", "43"])}', a="43", slide="Circle the greater number: 34 or 43."),
     ],
     intro=dict(
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Is the angle acute or obtuse?", svg=BIG(ang(70, rot=10)), work=AO, a="acute"),
         dict(stars=1, prompt="Is the angle acute or obtuse?", svg=BIG(ang(150, rot=5)), work=AO, a="obtuse"),
         dict(stars=1, wide=True, prompt="Circle all the obtuse angles.", svg=BIG(angles((100, 0), (20, 10), (145, 0), (60, 30))), a="A and C"),
-        dict(stars=2, prompt="Write <, > or =.", svg=BIG(lettered([ang(50, L=100), ang(120, L=100)], gap=30)), work=fr("A {B} B"), a="A < B (acute is less than obtuse)"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=BIG(lettered([ang(50, L=100), ang(120, L=100)], gap=30)), work=fr("A {B} B"), a="A < B (acute is less than obtuse)"),
         dict(stars=2, prompt="Is the angle between the hands acute or obtuse?", svg=BIG(clock(4, 0)), work=AO, a="obtuse"),
         dict(stars=2, wide=True, prompt="Circle True or False for each one.",
              work=tf_rows("An acute angle is smaller than a right angle.", "Longer lines make a greater angle.", "An obtuse angle is greater than a right angle."),
@@ -84,7 +84,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Is the angle between the hands acute or obtuse?", svg=BIG(clock(10, 0)), work=AO, a="acute"),
-        dict(wide=True, prompt="Angle A is acute. Angle B is obtuse. Write <, > or =.", work=fr("A {B} B"), a="A < B"),
+        dict(wide=True, prompt="Angle A is acute. Angle B is obtuse. Write &lt;, &gt; or =.", work=fr("A {B} B"), a="A < B"),
     ],
 )
 L["student_intro"] = "In this lesson we will compare angles with a right angle. We say acute or obtuse."
@@ -98,7 +98,7 @@ L["guide"] = guide(
     avoid="Degrees and the protractor (later). Judging by line length or by how the angle is turned.",
     strands=["multiply (fluency)", "angles (last week)", "add (last month)", "fractions (last term)"],
     checks=["A square corner is a right angle.", "8 > 5.", "43 is greater than 34."],
-    gate="if finding a right angle is not secure, go back to the last step. Run the TA pre-teach: test angles with the checker and sort them.",
+    gate="if finding a right angle is not secure, go back to the last step. Run the instructional assistant pre-teach: test angles with the checker and sort them.",
     vocab=[("acute angle", "smaller than a right angle"), ("obtuse angle", "greater than a right angle, less than a half turn"),
            ("right angle", "a quarter turn: a square corner")],
     words=["“Is it smaller or greater than a right angle?”", "“How do you know? Show me with the checker.”", "“Do longer lines make a bigger angle?”",

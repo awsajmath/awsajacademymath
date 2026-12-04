@@ -1,0 +1,158 @@
+{
+ "slug": "g5-equivalent-fractions-decimals-and-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write the same amount as a fraction, a decimal and a percent.",
+   "ask": "What does 56% mean?",
+   "look_for": {
+    "right": "56 out of 100, which is 0.56.",
+    "mistake": "Writing 56% as 5.6."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 50% of 36?",
+   "look_for": {
+    "right": "1: 8 · 2: 18 · 3: 35 · 4: 3.5",
+    "mistake": "Writing 50 or 36.5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 5.2 − 1.7?",
+   "look_for": {
+    "right": "1: 8 · 2: 18 · 3: 35 · 4: 3.5",
+    "mistake": "Writing 4.5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What does 31% mean?",
+   "look_for": {
+    "right": "5: 100 · 6: 80 · 7: 10",
+    "mistake": "Saying 31 out of 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many hundredths are in 0.1?",
+   "look_for": {
+    "right": "5: 100 · 6: 80 · 7: 10",
+    "mistake": "Saying 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Hundredths are the bridge between fractions, decimals and percents.",
+   "ask": "What is 0.56 as a percent?",
+   "look_for": {
+    "right": "56%",
+    "mistake": "Writing 0.56%."
+   }
+  },
+  {
+   "n": 7,
+   "say": "56 out of 100 squares are shaded.",
+   "ask": "What is 56/100 as a decimal?",
+   "look_for": {
+    "right": "56% = 56/100 = 0.56",
+    "mistake": "Writing 5.6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply 5 by 20 to make 100.",
+   "ask": "What is 4/5 as a percent?",
+   "look_for": {
+    "right": "× 20: 80/100 = 0.8 = 80%",
+    "mistake": "Writing 4.5% or 45%."
+   }
+  },
+  {
+   "n": 9,
+   "say": "9% is 9 hundredths.",
+   "ask": "What is 9% as a decimal?",
+   "look_for": {
+    "right": "9/100 = 0.09 (not 0.9)",
+    "mistake": "Writing 0.9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "7 tenths is 70 hundredths.",
+   "ask": "What is 0.7 as a percent?",
+   "look_for": {
+    "right": "7/10 = 70/100 = 70%",
+    "mistake": "Writing 7%."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change 0.4 into a percent.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "No. 0.4 = 40%, and 14% is less than 40%.",
+    "mistake": "Agreeing because 14 > 4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change each amount to hundredths.",
+   "ask": "Which are equal to 75%?",
+   "look_for": {
+    "right": "0.75, 3/4 , 75/100 .",
+    "mistake": "Circling 7.5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 0.45 as a percent?",
+   "look_for": {
+    "right": "1: 31% = 31/100 = 0.31 · 2: 45% · 3: 0.27 · 4: 50%; 3/10 ; 0.25 · 5: b) 0.03 · 6: Ali 85%, Bea 84%, Cal 80%. Ali scored the most.",
+    "mistake": "Writing 4.5%."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Who scored the most?",
+   "look_for": {
+    "right": "1: 31% = 31/100 = 0.31 · 2: 45% · 3: 0.27 · 4: 50%; 3/10 ; 0.25 · 5: b) 0.03 · 6: Ali 85%, Bea 84%, Cal 80%. Ali scored the most.",
+    "mistake": "Choosing Cal because 4 fifths looks big."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which is greater, 35% or 0.6?",
+   "look_for": {
+    "right": "1: 0.36 = 36/100 · 2: 0.6 (0.6 = 60%, which is greater than 35%).",
+    "mistake": "Choosing 35% because 35 > 6."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Make the denominator 100.",
+   "ask": "What is 3/4 as a percent?",
+   "look_for": {
+    "right": "75/100 = 0.75 = 75%",
+    "mistake": "Writing 34%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Divide 44 and 100 by 4.",
+   "ask": "What is 44/100 in simplest form?",
+   "look_for": {
+    "right": "0.44. 44/100 = 11/25 (÷ 4).",
+    "mistake": "Writing 22/50 and stopping."
+   }
+  }
+ ]
+}

@@ -132,7 +132,7 @@ attach(L, {
         N("In this problem we sort and count.", "Riyals 11, dirhams 75.", ["Riyals: 10, 11.", "Dirhams: 50, 75.", "QR 11 and 75 dh."], "Partner says the stem.",
           "Sort into 2 trays.", "Writing 86. Response: “Sort first.”", tools=[CO((10, 1), (50, 25))]),
         N("In this problem the money is written.", "Find the QR words first, then the dh words.", ["Riyals: QR 10, QR 5: QR 15.", "Dirhams: 25, 35, 36.", "QR 15 and 36 dh."],
-          "Read the list; point to each QR.", "Lay real money for the list.", "Writing 51. Response: “Which are riyals?”", reveals="Reads a written list (test format).",
+          "Read the list; point to each QR.", "Lay real money for the list.", "Writing 51. Response: “Which are riyals?”", reveals="Reads a written list (assessment format).",
           tools=[CO((10, 5), (25, 10, 1))]),
         N("In this problem a note is missing.", "The riyals make QR 15; QR 10 and QR 5 make 15.", ["Look at the riyals: QR 15.", "10 + ? = 15.", "QR 5."],
           "Frame: “The missing note is ___.”", "Use a part-whole: 15 is the whole, 10 is a part.", "Writing QR 15. Response: “What goes with 10 to make 15?”",

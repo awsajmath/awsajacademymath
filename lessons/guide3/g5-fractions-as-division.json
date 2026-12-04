@@ -1,0 +1,194 @@
+{
+ "slug": "g5-fractions-as-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see that a fraction is a division.",
+   "ask": "What division is 3/4?",
+   "look_for": {
+    "right": "3 ÷ 4",
+    "mistake": "Writing 4 ÷ 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1,476 ÷ 4?",
+   "look_for": {
+    "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
+    "mistake": "Writes 311: does not carry the remainders to the next digit."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3 quarters of 12?",
+   "look_for": {
+    "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
+    "mistake": "Writes 3: finds only 1 quarter of 12."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 1 one?",
+   "look_for": {
+    "right": "5: 3 · 6: 10 · 7: 0.75",
+    "mistake": "Says 100: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 3/4 as a decimal?",
+   "look_for": {
+    "right": "5: 3 · 6: 10 · 7: 0.75",
+    "mistake": "Writes 3.4: puts a point between the 3 and the 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The numerator is divided by the denominator.",
+   "ask": "If 4 children share 3 pizzas, how much does each get?",
+   "look_for": {
+    "right": "3/4 of a pizza",
+    "mistake": "Writing 4/3 of a pizza."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each child gets 1 slice of each pizza.",
+   "ask": "What is 3 ÷ 4?",
+   "look_for": {
+    "right": "3/4 of a pizza",
+    "mistake": "Writes 4/3: divides the children by the pizzas."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "What is 1 ÷ 2?",
+   "look_for": {
+    "right": "0.5",
+    "mistake": "Writes 0.2: puts the 2 after the point, not 5 tenths."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Exchange, then keep dividing.",
+   "ask": "What is 3 ÷ 4?",
+   "look_for": {
+    "right": "0.75",
+    "mistake": "Writes 1.3: does 4 ÷ 3, not 3 ÷ 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The top is divided by the bottom.",
+   "ask": "What is 2/3 as a division?",
+   "look_for": {
+    "right": "2 ÷ 3, 4 ÷ 7 and 3/5",
+    "mistake": "Writing 3 ÷ 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use short division.",
+   "ask": "What is 4 ÷ 5?",
+   "look_for": {
+    "right": "0.8",
+    "mistake": "Writing 1.25 by doing 5 ÷ 4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Share the 22 dates equally, then share the dates that are left.",
+   "ask": "How many dates does each child get?",
+   "look_for": {
+    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
+    "mistake": "Writing 5 r 2 and stopping."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look at which number Tiny divides by.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
+    "mistake": "Agreeing with 5 ÷ 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/3 as a division?",
+   "look_for": {
+    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9. 7/10. · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
+    "mistake": "Writes 3 ÷ 1: divides the bottom by the top."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 12 ÷ 5 as a mixed number?",
+   "look_for": {
+    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9. 7/10. · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
+    "mistake": "Writes 5/12: puts the children on top."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1 ÷ 8 as a decimal?",
+   "look_for": {
+    "right": "1: 1 ÷ 8 = 0.125 · 2: 7 ÷ 3 = 2 1/3 dates",
+    "mistake": "Writes 8: does 8 ÷ 1, not 1 ÷ 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Share the 22 dates equally, then share the dates that are left.",
+   "ask": "How many dates does each child get?",
+   "look_for": {
+    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
+    "mistake": "Writing 5 r 2 and stopping."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at which number Tiny divides by.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
+    "mistake": "Agreeing with 5 ÷ 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Turn the division into a fraction.",
+   "ask": "Which is the same as 7 ÷ 8?",
+   "look_for": {
+    "right": "b) 7/8",
+    "mistake": "Picks a) 8/7: puts the 8 on top."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check each one.",
+   "ask": "What is 5 ÷ 8?",
+   "look_for": {
+    "right": "True. False (5 ÷ 8 = 0.625). True.",
+    "mistake": "Saying true for 1.6 by doing 8 ÷ 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find each share as a decimal.",
+   "ask": "Who gets more pizza each?",
+   "look_for": {
+    "right": "3 ÷ 4 = 0.75. 4 ÷ 5 = 0.8. The 5 friends each get more (0.8 > 0.75).",
+    "mistake": "Choosing the 4 friends because 3/4 has smaller numbers."
+   }
+  }
+ ]
+}

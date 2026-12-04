@@ -43,6 +43,18 @@ def fold_sq(u=170, col="#4f97dd"):
     return cut("sq_diag", u, col, sc=False)
 
 
+def opened_sq(u=150, col="#4f97dd", col2="#9cc6ef"):
+    """the same paper square opened again after folding corner to corner: still 1 square, the fold line shows the
+    2 triangles inside it (picture fixes, 4 Dec: a fold does not make 2 separate pieces)."""
+    pad = 10
+    a, b = pad, pad + u
+    body = (f'<polygon points="{a},{a} {b},{a} {b},{b}" fill="{col}"/>'
+            f'<polygon points="{a},{a} {a},{b} {b},{b}" fill="{col2}"/>'
+            f'<line x1="{a}" y1="{a}" x2="{b}" y2="{b}" stroke="{INK}" stroke-width="3"/>'
+            f'<rect x="{a}" y="{a}" width="{u}" height="{u}" fill="none" stroke="{INK}" stroke-width="3"/>')
+    return svg._svg(u + 2 * pad, u + 2 * pad, body)
+
+
 def sq4(u=80, col="#f28c28"):
     return pic([P(rect(x, y, 1, 1), col) for x in (0, 1.15) for y in (0, 1.15)], u=u)
 
@@ -87,7 +99,7 @@ L = dict(
              a="a shape with 4 sides that leans (or the rectangle again)",
              notes="Partners have the 2 cut triangles. ASK: 'Can you find one more way?' Children try. Count the sides of each new shape. "
                    "Show the leaning shape: 'It has 4 sides.' Someone may put the rectangle back together: 'Yes! The pieces go back.'"),
-        dict(prompt="Fold the square corner to corner. What shapes do you see?", svg=side(fold_sq(150), arrow(), pieces("2tri_sq", 100, 30, "#4f97dd"), gap=30),
+        dict(prompt="Fold the square corner to corner. Open it. What shapes do you see?", svg=side(fold_sq(150), arrow(), opened_sq(150), gap=30),
              a="2 triangles",
              notes="Children fold a paper square so the corners meet. Open it. ASK: 'What shapes can you see?' Children trace the fold line. "
                    "All say: 'I can see 2 triangles inside the square.'"),

@@ -195,7 +195,8 @@ def _btn(shape, holes, cx, cy, h, col):
         b = f'<circle cx="{cx}" cy="{cy}" r="{h*0.82}" fill="{c}" {K}/><circle cx="{cx}" cy="{cy}" r="{h*0.6}" fill="none" stroke="{INK}" stroke-width="1.2" opacity="0.5"/>'
     pts = [(-0.2, 0), (0.2, 0)] if holes == 2 else [(-0.2, -0.2), (0.2, -0.2), (-0.2, 0.2), (0.2, 0.2)]
     if shape == "heart": pts = [(x, y - 0.05) for x, y in pts]
-    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.1:.1f}" fill="white" stroke="{INK}" stroke-width="1.2"/>' for dx, dy in pts)
+    # picture fixes (4 Dec): bigger holes with a firm edge, so "2 holes" and "4 holes" can be counted on paper
+    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.13:.1f}" fill="white" stroke="{INK}" stroke-width="1.8"/>' for dx, dy in pts)
 
 
 def _shadow(kind):
@@ -354,8 +355,10 @@ def scarf(pat=None, w=360, h=90, stripes_done=0):
     guides = ""
     if stripes_done:
         u = 40
-        for i in range(int(w / (2 * u)) + 1):
-            x = 4 + 14 + i * 2 * u
+        n = max(stripes_done + 1, int((w + u) / (2 * u)))          # only whole stripes (picture fixes, Dec: no cut-off last slot)
+        m = (w - (2 * n - 1) * u) / 2                                 # centered, so the white edges match the white gaps
+        for i in range(n):
+            x = 4 + m + i * 2 * u
             if i < stripes_done:
                 guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="{RED}"/>'
             else:

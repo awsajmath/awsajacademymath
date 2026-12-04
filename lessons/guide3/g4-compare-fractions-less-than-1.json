@@ -1,0 +1,185 @@
+{
+ "slug": "g4-compare-fractions-less-than-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to compare two fractions.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to compare two fractions.",
+    "mistake": "Thinks a bigger denominator means a bigger fraction."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Sara has 3 times as many as Ali, who has 4: how many?",
+   "look_for": {
+    "right": "1: 420 · 2: 550 · 3: 12 · 4: 7,500",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Sara has 3 times as many as Ali, who has 4: how many?",
+   "look_for": {
+    "right": "1: 420 · 2: 550 · 3: 12 · 4: 7,500",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 2/5 = ___ /20?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
+    "mistake": "Writes 2/20: changes only the denominator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 2/5 = ___ /20?",
+   "look_for": {
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
+    "mistake": "Writes 2/20: changes only the denominator."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which is greater, 1/3 or 1/7?",
+   "look_for": {
+    "right": "1/3, because thirds are bigger parts.",
+    "mistake": "Says 1/7, because 7 is greater than 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The denominators are the same, so compare the numerators.",
+   "ask": "Which sign goes between 2/5 and 4/5?",
+   "look_for": {
+    "right": "2/5 < 4/5",
+    "mistake": "Writes >: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The numerators are the same, so look at the size of the parts.",
+   "ask": "Which sign goes between 1/3 and 1/7?",
+   "look_for": {
+    "right": "1/3 > 1/7",
+    "mistake": "Writes <: thinks 1/7 is bigger because 7 is bigger."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5 times 2 is 10, so 3/5 is 6/10.",
+   "ask": "Which is greater, 7/10 or 3/5?",
+   "look_for": {
+    "right": "3/5 = 6/10, so 7/10 > 3/5",
+    "mistake": "Changes only the denominator: writes 3/5 = 3/10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The denominators are the same.",
+   "ask": "Which sign goes between 3/8 and 7/8?",
+   "look_for": {
+    "right": "3/8 < 7/8",
+    "mistake": "Writes >: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The numerators are the same, so find the bigger parts.",
+   "ask": "Which sign goes between 3/10 and 3/4?",
+   "look_for": {
+    "right": "3/10 < 3/4",
+    "mistake": "Writes >: thinks 3/10 is bigger because 10 is bigger."
+   }
+  },
+  {
+   "n": 12,
+   "say": "5 times 3 is 15, so 2/5 is 6/15.",
+   "ask": "Which sign goes between 2/5 and 7/15?",
+   "look_for": {
+    "right": "2/5 = 6/15, so 2/5 < 7/15",
+    "mistake": "Writes 2/5 = 2/15: changes only the denominator."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Fifths are bigger than ninths.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 4/5 > 4/9 (fifths are bigger than ninths).",
+    "mistake": "Agrees with Tiny: thinks 4/9 is bigger because 9 is bigger."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: Shade 1 and 3 quarters: 1/4 < 3/4 · 2: Shade 1 quarter and 1 third: 1/4 < 1/3 · 3: 4/10 < 4/7 and 5/9 < 5/6 · 4: Esther. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11.",
+    "mistake": "Thinks a bigger denominator means a bigger fraction."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: Shade 1 and 3 quarters: 1/4 < 3/4 · 2: Shade 1 quarter and 1 third: 1/4 < 1/3 · 3: 4/10 < 4/7 and 5/9 < 5/6 · 4: Esther. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11.",
+    "mistake": "Thinks a bigger denominator means a bigger fraction."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which is greater, 3/4 or 5/8?",
+   "look_for": {
+    "right": "1: 3/4 = 6/8, so 3/4 > 5/8 · 2: 3/10 > 3/23",
+    "mistake": "Says 5/8: compares only the numerators."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Same bottom number, so look at the top numbers.",
+   "ask": "Which signs go in the 2 boxes?",
+   "look_for": {
+    "right": "7/9 > 4/9 and 5/12 < 7/12",
+    "mistake": "Writes < for 7/9 and 4/9: reads the sign the wrong way."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Line up the bars: the same length means the same amount.",
+   "ask": "Which is greater, 2/3 or 5/6?",
+   "look_for": {
+    "right": "2/3 = 4/6, so 2/3 < 5/6",
+    "mistake": "Says 2/3: thinks thirds are bigger, so 2/3 is greater."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Do the same to the top and the bottom, then compare.",
+   "ask": "Which signs go in the 2 boxes?",
+   "look_for": {
+    "right": "2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5",
+    "mistake": "Changes only the denominators."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check if each fraction is more or less than one half.",
+   "ask": "Which is greater, 3/18 or 7/10?",
+   "look_for": {
+    "right": "3/18 < 1/2 and 7/10 > 1/2, so 3/18 < 7/10",
+    "mistake": "Says 3/18: thinks 3/18 is bigger because 18 is bigger."
+   }
+  }
+ ]
+}

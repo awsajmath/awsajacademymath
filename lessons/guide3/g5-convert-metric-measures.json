@@ -1,0 +1,194 @@
+{
+ "slug": "g5-convert-metric-measures",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we convert metric measures.",
+   "ask": "Do we multiply or divide to go from a big unit to a small unit?",
+   "look_for": {
+    "right": "Multiply, because there are more of the small units.",
+    "mistake": "Dividing when going from big to small."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the best unit for a bag of rice?",
+   "look_for": {
+    "right": "1: 84 · 2: kg · 3: 7 eighths · 4: 8,225",
+    "mistake": "Choosing t, which is far too big."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 2,346 + 5,879?",
+   "look_for": {
+    "right": "1: 84 · 2: kg · 3: 7 eighths · 4: 8,225",
+    "mistake": "Forgetting to carry: 7,115."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3.4 × 1,000?",
+   "look_for": {
+    "right": "5: 3,400 · 6: 25 · 7: 1 m",
+    "mistake": "Choosing 340."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which is longest: 1 cm, 1 m or 1 mm?",
+   "look_for": {
+    "right": "5: 3,400 · 6: 25 · 7: 1 m",
+    "mistake": "Choosing 1 mm."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Big to small, multiply; small to big, divide.",
+   "ask": "How many meters are in 1 km?",
+   "look_for": {
+    "right": "1,000 m",
+    "mistake": "Saying 100 m."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Use the ladder to convert.",
+   "ask": "What is 4 km in meters?",
+   "look_for": {
+    "right": "4,000 m (× 1,000). 4 km (÷ 1,000). 300 cm (× 100).",
+    "mistake": "Writing 400 m."
+   }
+  },
+  {
+   "n": 8,
+   "say": "3 bags of 200 g each.",
+   "ask": "What is 600 g in kg?",
+   "look_for": {
+    "right": "600 g. 600 ÷ 1,000 = 0.6 kg.",
+    "mistake": "Writing 6 kg."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Say each fact together.",
+   "ask": "How many mL are in 1 L?",
+   "look_for": {
+    "right": "1,000 g. 1,000 mL. 100 cm. 10 mm.",
+    "mistake": "Saying 100 mL."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Big to small, multiply; small to big, divide.",
+   "ask": "What is 250 cm in meters?",
+   "look_for": {
+    "right": "3,400 m (× 1,000). 2.5 m (÷ 100).",
+    "mistake": "Writing 25,000 m by multiplying."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change to the same unit first.",
+   "ask": "Is 15 cm more or less than 1.5 m?",
+   "look_for": {
+    "right": "15 cm < 150 cm. 5,100 mL = 5,100 mL. 101 cm > 100 cm.",
+    "mistake": "Writing > because 15 > 1.5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Meters to kilometers is small to big.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km).",
+    "mistake": "Agreeing to multiply by 1,000."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "Do you multiply or divide for kg to g?",
+   "look_for": {
+    "right": "1: 2,000 m. 700 cm. · 2: 5,000 g. 3,000 mL. · 3: 2,500 g. 500 mL. 125 cm. · 4: 1,300 kg. 1,300,000 g.",
+    "mistake": "Dividing for big to small."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 1.3 t in kg?",
+   "look_for": {
+    "right": "1: 2,000 m. 700 cm. · 2: 5,000 g. 3,000 mL. · 3: 2,500 g. 500 mL. 125 cm. · 4: 1,300 kg. 1,300,000 g.",
+    "mistake": "Writing 130 kg."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1.5 m in cm?",
+   "look_for": {
+    "right": "1: 4,000 m. 900 cm. · 2: 1.5 m = 150 cm. 1.5 m is greater.",
+    "mistake": "Saying 15 cm is greater."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Change to the same unit first.",
+   "ask": "Is 15 cm more or less than 1.5 m?",
+   "look_for": {
+    "right": "15 cm < 150 cm. 5,100 mL = 5,100 mL. 101 cm > 100 cm.",
+    "mistake": "Writing > because 15 > 1.5."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Meters to kilometers is small to big.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km).",
+    "mistake": "Agreeing to multiply by 1,000."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Small to big, divide.",
+   "ask": "What is 6,000 g in kg?",
+   "look_for": {
+    "right": "6 kg. 8 cm.",
+    "mistake": "Writing 600 kg."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change to the same unit first.",
+   "ask": "Is 300 m more or less than 1 km?",
+   "look_for": {
+    "right": "300 m < 1,000 m. 4,200 g = 4,200 g. 60 mm > 50 mm.",
+    "mistake": "Writing > because 300 > 1."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Change each to cm or mm.",
+   "ask": "Which are equal to 1.5 m?",
+   "look_for": {
+    "right": "150 cm and 1,500 mm (0.15 km = 150 m).",
+    "mistake": "Circling 0.15 km."
+   }
+  },
+  {
+   "n": 21,
+   "say": "× 100 then × 10 is the same as × 1,000.",
+   "ask": "Who is right?",
+   "look_for": {
+    "right": "Both. × 100 then × 10 is the same as × 1,000. 1.05 m = 1,050 mm.",
+    "mistake": "Choosing only Amir."
+   }
+  }
+ ]
+}

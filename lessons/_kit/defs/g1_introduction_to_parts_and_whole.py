@@ -117,7 +117,7 @@ L["guide"] = guide(
     avoid="Naming fractions (half, quarter, “one out of two”): not this step.",
     strands=["add facts", "length", "count in 10s", "shape"],
     checks=["Point to the whole in a part-whole model.", "Join 3 cubes and 2 cubes.", "A slice is a part of a pizza."],
-    gate="if students cannot point to the whole and the parts on a part-whole model, stay here. Run the TA pre-teach: a 6-cube tower, the whole is 6, the colors are the parts.",
+    gate="if students cannot point to the whole and the parts on a part-whole model, stay here. Run the instructional assistant pre-teach: a 6-cube tower, the whole is 6, the colors are the parts.",
     vocab=[("whole", "all of it"), ("part", "a piece of the whole"), ("not a part", "not in the whole")],
     words=["“What is the whole here?”", "“Is this a part of the whole? How do you know?”", "“If the house is the whole, what is a part?”",
            "“Which is the whole and which is the part on the model?”"],
@@ -146,7 +146,7 @@ finish(L, {
     "prereq": [
         N("In this problem we find the whole.", "In a part-whole model the whole is the big circle: it holds all the parts.", ["Find the big circle.", "It is joined to both parts.", "Write 10."],
           "Frame: “The whole is ___.”", "Part-whole mat with cubes.", "Circling 6. Response: “Which circle holds all of it?”", tools=[PW(10, [6, 4])],
-          stuck="Gate: if this is not secure, run the TA pre-teach first."),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we join 3 cubes and 2 cubes.", "Joining the parts makes the whole: 5.", ["Count 3.", "Count on 2: 4, 5.", "Write 5."], "Frame: “3 and 2 make ___.”",
           "Snap real cubes together.", "Writing 32. Response: “Join them. Count them all.”", tools=[CU(5)]),
         N("In this problem we say if a slice is a part or the whole.", "A slice is a piece of the pizza: a part.", ["The pizza is the whole.", "A slice is a piece.", "Circle part."],

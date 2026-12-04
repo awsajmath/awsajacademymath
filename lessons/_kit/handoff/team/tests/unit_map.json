@@ -122,7 +122,7 @@
    "built": 6,
    "step_titles": [
     "Find 1, 2 and 3",
-    "Subitise 1, 2 and 3",
+    "Subitize 1, 2 and 3",
     "Represent 1, 2 and 3",
     "1 more",
     "1 less",
@@ -165,7 +165,7 @@
    "built": 7,
    "step_titles": [
     "Find 4 and 5",
-    "Subitise 4 and 5",
+    "Subitize 4 and 5",
     "Represent 4 and 5",
     "1 more",
     "1 less",
@@ -210,12 +210,12 @@
    "step_titles": [
     "Introduce zero",
     "Find 0 to 5",
-    "Subitise 0 to 5",
+    "Subitize 0 to 5",
     "Represent 0 to 5",
     "1 more",
     "1 less",
     "Composition",
-    "Conceptual subitising to 5"
+    "Conceptual subitizing to 5"
    ],
    "ccss_grade": [
     "K.CC.A.3",
@@ -264,7 +264,7 @@
     "Double to 8 (find a double)",
     "Double to 8 (make a double)",
     "Combine 2 groups",
-    "Conceptual subitising"
+    "Conceptual subitizing"
    ],
    "ccss_grade": [
     "K.CC.A.3",
@@ -309,7 +309,7 @@
     "Find 9 and 10",
     "Compare numbers to 10",
     "Represent 9 and 10",
-    "Conceptual subitising to 10",
+    "Conceptual subitizing to 10",
     "1 more",
     "1 less",
     "Composition to 10",
@@ -691,7 +691,7 @@
    "steps": 7,
    "built": 6,
    "step_titles": [
-    "Recognise and name 3-D shapes",
+    "Recognize and name 3-D shapes",
     "Find 2-D shapes within 3-D shapes",
     "Use 3-D shapes for tasks",
     "3-D shapes in the environment",
@@ -786,7 +786,7 @@
     "Create own pattern rules",
     "Explore own pattern rules",
     "Replicate and build scenes and constructions",
-    "Visualise from different positions",
+    "Visualize from different positions",
     "Describe positions",
     "Give instructions to build",
     "Explore mapping",
@@ -866,7 +866,7 @@
     "Count objects",
     "Count objects from a larger group",
     "Represent objects",
-    "Recognise numbers as words",
+    "Recognize numbers as words",
     "Verbal counting patterns",
     "Count on from any number",
     "1 more",
@@ -1451,9 +1451,9 @@
    "steps": 5,
    "built": 1,
    "step_titles": [
-    "Recognise and name 3D shapes",
+    "Recognize and name 3D shapes",
     "Sort 3D shapes",
-    "Recognise and name 2D shapes",
+    "Recognize and name 2D shapes",
     "Sort 2D shapes",
     "Patterns with 2D and 3D shapes"
    ],
@@ -1734,7 +1734,7 @@
    "built": 10,
    "step_titles": [
     "Numbers to 20",
-    "Recognise tens and ones",
+    "Recognize tens and ones",
     "Use a place value chart",
     "Partition numbers to 100",
     "Write numbers to 100 in words",
@@ -2015,7 +2015,7 @@
     "Count vertices on 3D shapes",
     "Sort 3D shapes",
     "Make patterns with 2D and 3D shapes",
-    "Recognise 2D and 3D shapes"
+    "Recognize 2D and 3D shapes"
    ],
    "ccss_grade": [
     "1.G.A.1"
@@ -2061,13 +2061,13 @@
    "step_titles": [
     "Introduction to parts and whole",
     "Equal and unequal parts",
-    "Recognise a half",
+    "Recognize a half",
     "Find a half",
-    "Recognise a quarter",
+    "Recognize a quarter",
     "Find a quarter",
     "Find the whole",
     "Unit fractions",
-    "Recognise three quarters"
+    "Recognize three quarters"
    ],
    "ccss_grade": [
     "1.G.A.3"
@@ -2837,8 +2837,8 @@
    "steps": 7,
    "built": 5,
    "step_titles": [
-    "Recognise and describe 2D shapes",
-    "Recognise and describe 3D shapes",
+    "Recognize and describe 2D shapes",
+    "Recognize and describe 3D shapes",
     "Make 3D shapes",
     "Turns and angles",
     "Draw polygons",
@@ -3968,7 +3968,7 @@
    "steps": 18,
    "built": 12,
    "step_titles": [
-    "Recognise equivalent fractions",
+    "Recognize equivalent fractions",
     "Find fractions equivalent to a unit fraction",
     "Find fractions equivalent to a non-unit fraction",
     "Convert improper fractions to mixed numbers",
@@ -4260,8 +4260,8 @@
    "steps": 7,
    "built": 4,
    "step_titles": [
-    "Kilograms and kilometres",
-    "Millimetres and millilitres",
+    "Kilograms and kilometers",
+    "Millimeters and milliliters",
     "Convert units of length",
     "Metric measures",
     "Convert between metric and imperial units",
@@ -5188,7 +5188,7 @@
     "Convert metric measures",
     "Metric measures",
     "Calculate with metric measures",
-    "Miles and kilometres",
+    "Miles and kilometers",
     "Imperial measures"
    ],
    "ccss_grade": [

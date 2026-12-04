@@ -39,8 +39,8 @@ L = dict(
         dict(multistep=False, prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=svg.stack(svg.dots(8, per_row=8, r=11, gap=30), cbar(4, whole=8), gap=14),
              work=fr("1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
              notes="Point to the whole: 8. Count the boxes: 4 equal parts. Each box has 2. So 1/4 of 8 is 2."),
-        dict(prompt="Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", svg=cbar(3, fill=[4, None, None], whole="?"),
-             work=fr("1/3 of {S} = 4"), a="12 sweets. 1/3 of 12 = 4.",
+        dict(prompt="Ron eats 1/3 of the candies. He eats 4. Find how many candies there were.", svg=cbar(3, fill=[4, None, None], whole="?"),
+             work=fr("1/3 of {S} = 4"), a="12 candies. 1/3 of 12 = 4.",
              notes="We know a PART: 4. 1/3 means 3 equal parts. Copy 4 into each box: 4, 8, 12. The whole is 12."),
         dict(prompt="Find the whole.", svg=cbar(4, num=[5, None, None, None], whole="?"),
              work=fr("1/4 of {S} = 5"), a="20. 5, 10, 15, 20.",
@@ -133,7 +133,7 @@ attach(L, {
           ["Point to the whole: 8.", "Count the parts: 4.", "Count one part: 2.", "Write 2 and 2."], "Frame: “The whole is 8. Each part is 2.”",
           "Share 8 counters on a 4-box bar mat.", "Writing 4 (the number of parts). Response: “How many in each part?”",
           say="“The whole is split into 4 equal parts. Each part is 2.”", tools=[BM(4, 2, 8), {"k": "fractionbar", "den": 4, "shaded": 1}]),
-        N("In this problem we know one part: 4 sweets.", "4 is one part of 3 equal parts. Copy it: 4, 8, 12. The whole is 12.",
+        N("In this problem we know one part: 4 candies.", "4 is one part of 3 equal parts. Copy it: 4, 8, 12. The whole is 12.",
           ["Is 4 a part or the whole? A part.", "1/3: draw 3 boxes.", "Copy 4 into each box.", "Count: 4, 8, 12. Write 12."],
           "Frame: “One part is 4, so the whole is 12.”", "Put 4 counters in each box of a 3-box mat; count them all.",
           "Writing 1 or 2 (a third of 4). Response: “4 is a PART. Build up to the whole.”", student="“The whole is 12.”",
@@ -283,7 +283,7 @@ _sb(L, {
     ],
     "ido": [
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "barbuilder", "story": "The whole is 8. It has 4 equal parts. Find 1 part.", "target": {"mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}}, {"k": "fractionbar", "den": 4, "shaded": 1}],
-        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "barbuilder", "story": "Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "barbuilder", "story": "Ron eats 1/3 of the candies. He eats 4. Find how many candies there were.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
     ],
     "wedo": [
@@ -363,7 +363,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): Each part is 2. a quarter of 8 = 2.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 4, 'each': 2, 'total': '?', 'answer': 8}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many sweets on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 12 sweets. a third of 12 = 4.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 3, 'each': 4, 'total': '?', 'answer': 12}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many candies on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 12 candies. a third of 12 = 4.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 3, 'each': 4, 'total': '?', 'answer': 12}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[19, 20, 21], answer=20, correct_when='Shows 20 (the number cards): 20. 5, 10, 15, 20.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 4, 'each': 5, 'total': '?', 'answer': 20}),
     ],
     "wedo": [

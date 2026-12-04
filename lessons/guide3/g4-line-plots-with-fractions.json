@@ -1,0 +1,203 @@
+{
+ "slug": "g4-line-plots-with-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to show fraction data on a line plot and use it to add and subtract.",
+    "mistake": "Adds each column once, not each X: misses repeated values."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3/10 as a decimal?",
+   "look_for": {
+    "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
+    "mistake": "Writes 3.10 or 0.03."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 3/10 as a decimal?",
+   "look_for": {
+    "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
+    "mistake": "Writes 3.10 or 0.03."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many X marks are above 2/4?",
+   "look_for": {
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
+    "mistake": "Counts the X marks above another value."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many X marks are above 2/4?",
+   "look_for": {
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
+    "mistake": "Counts the X marks above another value."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we compare two lengths?",
+   "look_for": {
+    "right": "Subtract: longest minus shortest.",
+    "mistake": "Adds the two lengths."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Put one X for each bug, and stack the X marks.",
+   "ask": "How many X marks go above 3/8?",
+   "look_for": {
+    "right": "1/8: 1 X · 3/8: 3 X · 5/8: 1 X · 7/8: 1 X",
+    "mistake": "Puts only 1 X above 3/8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Difference means subtract: longest minus shortest.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "7/8 − 2/8 = 5/8 inch",
+    "mistake": "Writes 9/8: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each X is one bug, so add 3/8 three times.",
+   "ask": "What is the total length?",
+   "look_for": {
+    "right": "9/8 = 1 1/8 inches",
+    "mistake": "Writes 3/8: counts only one bug."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Put one X for each amount.",
+   "ask": "How many X marks go above each value?",
+   "look_for": {
+    "right": "1/4: 1 X · 2/4: 2 X · 3/4: 1 X · 1: 1 X · 1 1/4: 1 X",
+    "mistake": "Puts the X above the wrong quarter."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Subtract the wholes, then the quarters.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "1 3/4 − 1/4 = 1 2/4 inches",
+    "mistake": "Writes 2: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count only the X marks to the right of 4/8.",
+   "ask": "How many leaves are longer than 4/8 inch?",
+   "look_for": {
+    "right": "4 leaves",
+    "mistake": "Counts the X marks at 4/8 too."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the longest and shortest first.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 7/8 − 3/8 = 4/8.",
+    "mistake": "Agrees with Tiny: uses the wrong shortest value."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
+    "mistake": "Adds each column once, not each X."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
+    "mistake": "Adds each column once, not each X."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the difference between the longest and the shortest?",
+   "look_for": {
+    "right": "1: 1/8: 1 X · 4/8: 2 X · 6/8: 1 X · 2: 6/8 − 2/8 = 4/8 inch",
+    "mistake": "Writes 8/8: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 17,
+   "say": "6 values, so 6 X marks.",
+   "ask": "How many X marks go above each value?",
+   "look_for": {
+    "right": "1/2: 1 X · 1: 3 X · 1 1/2: 1 X · 2: 1 X",
+    "mistake": "Puts only 1 X above 1."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Longest minus shortest.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "7/8 − 3/8 = 4/8 inch",
+    "mistake": "Writes 10/8: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add 2/8 for each eraser.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "8/8 = 1 inch",
+    "mistake": "Writes 2/8: counts only one eraser."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Subtract the wholes, then the quarters.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "2 3/4 − 1 1/4 = 1 2/4 inches",
+    "mistake": "Writes 4: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the X marks first: 4.",
+   "ask": "What is the total laps?",
+   "look_for": {
+    "right": "2/8 + 3/8 + 3/8 + 6/8 = 14/8 = 1 6/8 laps",
+    "mistake": "Writes 11/8: adds each column once."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Do part 1 first.",
+   "ask": "How much longer is the longest than 4/8 inch?",
+   "look_for": {
+    "right": "1. 7/8 inch 2. 7/8 − 4/8 = 3/8 inch",
+    "mistake": "Uses 5/8 as the longest."
+   }
+  }
+ ]
+}

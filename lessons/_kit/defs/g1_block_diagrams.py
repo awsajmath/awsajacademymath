@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Counting grid lines. Pictograms where 1 picture is many (a later grade).",
     strands=["addition (fluency)", "data (last week)", "subtraction (last month)", "doubles (last term)"],
     checks=["A column of 6 blocks.", "The tallest tower.", "9 − 7 = 2."],
-    gate="the lesson rests on 1 block is 1. If that is not secure, run the TA pre-teach: count blocks with a finger, then read the scale.",
+    gate="the lesson rests on 1 block is 1. If that is not secure, run the instructional assistant pre-teach: count blocks with a finger, then read the scale.",
     vocab=[("block diagram", "columns of blocks: 1 block is 1"), ("scale", "the numbers up the side"), ("column", "the blocks for one thing")],
     words=["“Each block is 1. Point to the top of the column. Read across to the scale.”", "“Which column is tallest? So which is most popular?”",
            "“How many more? Look at the gap between the 2 columns.”", "“Find the number on the scale first, then shade up to it.”"],
@@ -123,7 +123,7 @@ attach(L, {
     "prereq": [
         N("In this problem we count the shaded blocks.", "Each block is 1, so 6 blocks is 6.", ["Touch each block.", "Count: 6."], "Frame: “There are 6 blocks.”",
           "Build the column with 6 cubes.", "Writing 7 (counting a line). Response: “Count the blocks.”", tools=[{"k": "barchart", "cats": ["A"], "vals": [6], "step": 1, "max": 8}, CT(6)],
-          stuck="Gate: if 1 block is 1 is not secure, run the TA pre-teach first."),
+          stuck="Gate: if 1 block is 1 is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we find the tallest tower.", "The tallest has the most blocks: B, 7.", ["Look at the tops.", "B is highest.", "Circle B."],
           "Frame: “B is the tallest.”", "Build 3 cube towers.", "Circling A (first). Response: “Which top is highest?”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}, CT(7)]),
         N("In this problem we subtract 7 from 9.", "9 − 7: count on from 7 to 9: 2.", ["Start at 7.", "Count on: 8, 9.", "2 jumps: 2."],

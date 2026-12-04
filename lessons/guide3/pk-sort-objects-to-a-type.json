@@ -1,0 +1,21 @@
+{"slug": "pk-sort-objects-to-a-type",
+ "slides": [
+  {"n": 1, "say": "Today we sort things into groups.", "ask": "What does sort mean?", "look_for": {"right": "Put things that are the same together.", "mistake": "Puts things in groups with no rule."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which crayon is green?", "look_for": {"right": "1: the green crayon · 2: 2 · 3: the ball · 4: the frog", "mistake": "Circles a crayon of a different color."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one does not belong?", "look_for": {"right": "1: the green crayon · 2: 2 · 3: the ball · 4: the frog", "mistake": "Circles one that is the same as the others."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Are the leaf and stone the same?", "look_for": {"right": "A: different · B: green; red", "mistake": "Says same because both are from outside."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What color is each leaf?", "look_for": {"right": "A: different · B: green; red", "mistake": "Names the shape, not the color."}},
+  {"n": 6, "say": "We sort things that are the same.", "ask": "What is a group?", "look_for": {"right": "Things that are together.", "mistake": "Says \"these are\" but not \"these are not\"."}},
+  {"n": 7, "say": "I pick one thing and ask a question.", "ask": "Is it a leaf?", "look_for": {"right": "Leaves and not leaves.", "mistake": "Uses 2 rules at once, like leaves and red."}},
+  {"n": 8, "say": "I point to each hoop and say why.", "ask": "How have I sorted them?", "look_for": {"right": "3 leaves in one hoop; the rest in the other.", "mistake": "Puts a stick in the leaf hoop because it is brown."}},
+  {"n": 9, "say": "Sort the last 2 things.", "ask": "Is it a leaf?", "look_for": {"right": "The leaf in the leaf hoop; the stick in the other hoop.", "mistake": "Puts the stick with the leaves: both come from trees."}},
+  {"n": 10, "say": "Now the rule is brown.", "ask": "Is it brown?", "look_for": {"right": "Brown: brown leaf, acorn, stick. Not brown: green leaf, stone, red leaf.", "mistake": "Puts all the leaves together: uses the old rule."}},
+  {"n": 11, "say": "Sort the buttons: red and not red.", "ask": "Is it red?", "look_for": {"right": "Red: 3 buttons. Not red: blue, yellow, green.", "mistake": "Makes a group for each color, not 2 groups."}},
+  {"n": 12, "say": "Tidy up: animals in one box, cars in the other.", "ask": "Where does this go?", "look_for": {"right": "Animals: cow, sheep, cat. Cars: 3 cars.", "mistake": "Sorts by color, not by animal or car."}},
+  {"n": 13, "say": "The same things can be sorted another way.", "ask": "How else can you sort them?", "look_for": {"right": "Stones and not stones, or smooth and not smooth.", "mistake": "Sorts the same way again."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "Is it an acorn?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves", "mistake": "Circles one acorn and stops."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many leaves did you circle?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves", "mistake": "Circles only the green leaf, not the red and brown."}},
+  {"n": 16, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "The 3 cars: these are cars, these are not.", "mistake": "Sorts but cannot say the rule."}},
+  {"n": 17, "say": "Look at the picture on each hoop.", "ask": "Is it a leaf or a stone?", "look_for": {"right": "Leaves to the leaf hoop, stones to the stone hoop.", "mistake": "Draws a line to the hoop with the same color."}},
+  {"n": 18, "say": "This hoop has fruit.", "ask": "What else belongs?", "look_for": {"right": "Any fruit drawn in the hoop.", "mistake": "Draws a thing that is not fruit, like a ball."}}
+ ]}

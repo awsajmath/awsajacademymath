@@ -49,7 +49,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Count the groups. Add the groups.", svg=P([2, 2, 2]), work=frs("{B} groups of {B}", "2 + 2 + 2 = {B}"),
-             a="3 groups of 2; 6", notes="3 plates, 2 sweets on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
+             a="3 groups of 2; 6", notes="3 plates, 2 candies on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
         dict(prompt="Add the groups. Count in 5s.", svg=P([5, 5, 5, 5], kind="apple", s=30), work=fr("5 + 5 + 5 + 5 = {B}"), a="20",
              notes="4 groups of 5. One 5 for each plate. Count in 5s: 5, 10, 15, 20."),
     ],
@@ -60,9 +60,9 @@ L = dict(
              a="B", notes="3 + 3 is 2 groups of 3. B has 2 plates with 3 on each."),
         dict(prompt="Add the groups. Count in 2s.", svg=P([2, 2, 2, 2, 2], kind="ball", s=30), work=fr("2 + 2 + 2 + 2 + 2 = {B}"), a="10",
              notes="5 groups of 2. Count in 2s: 2, 4, 6, 8, 10."),
-        dict(prompt="Jack says: “2 + 2 + 2 + 2 = 8.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
+        dict(prompt="Jack says: “Each plate has 2. There are 8 sweets.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
              a="False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
-             notes="One plate has 3. The groups are not equal, so we cannot write 2 four times. The total is 9."),
+             notes="One plate has 3, so not every plate has 2. The groups are not equal. The total is 9, not 8."),
     ],
     youdo=[
         dict(stars=1, prompt="Add the groups.", svg=P([2, 2, 2, 2]), work=fr("2 + 2 + 2 + 2 = {B}"), a="8"),
@@ -246,7 +246,7 @@ _support(L, {
         S(c["w3"][0], c["w3"][1], "“5 groups of 2. 2, 4, 6, 8, 10.”", [EG(5, 2, "balls"), NL(10, 2)]),
         S(["Put 2, 3, 2, 2 counters on 4 plates.", "Count each plate.", "One plate has 3: not equal.", "Count all: 9."],
           ["Draw 4 circles with 2, 3, 2, 2 dots.", "Write the number under each.", "Is every number 2? No."],
-          "“Jack wrote 2 four times. Is every group 2?”", [{"k": "counters", "n": 9}, NL(10, 1)]),
+          "“Jack says each plate has 2. Is every group 2?”", [{"k": "counters", "n": 9}, NL(10, 1)]),
     ],
     "youdo": [
         S(c["y1"][0], c["y1"][1], "“4 groups of 2. 2, 4, 6, 8.”", [EG(4, 2), NL(10, 2)]),

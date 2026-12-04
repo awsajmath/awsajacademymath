@@ -7,7 +7,7 @@ from lessons import yes_no, _gd
 from defs._cc_b1 import w4, big, choices, vis, fr, row
 from defs._yb14_b import row3, hoops3, vstack, hstack, _sol
 
-CURVED, FLAT = "curved surface", "flat faces"
+CURVED, FLAT = "curved surface", "only flat faces"   # picture fixes (4 Dec): a cylinder has flat faces too, as in the 3-D twin lesson
 LET = "Write the letters in the hoops."
 
 
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting faces, edges or vertices (later). Color as the final rule.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, counting, compare, shape.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a sphere.</li><li>Find a curved surface.</li><li>See what is different (color).</li></ul>
-<div class="dnm"><b>Gate:</b> if shape names are not secure, sorting turns into guessing. Run the TA pre-teach: 4 cylinders and 1 cone, 4 cubes and 1 sphere. “Which is the odd one out? Why?”</div>""",
+<div class="dnm"><b>Gate:</b> if shape names are not secure, sorting turns into guessing. Run the instructional assistant pre-teach: 4 cylinders and 1 cone, 4 cubes and 1 sphere. “Which is the odd one out? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put things that are the same in a group</li><li><b>flat face</b> = a flat surface; it does not roll</li><li><b>curved surface</b> = a round surface; it can roll</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the same in this group?”</li><li>“Flat face or curved surface? Show me.”</li><li>“Which one is the odd one out? Why?”</li><li>“Can you sort them a different way?”</li></ul>
 <h4>Routine</h4><p>Feel it, name it, choose the group, say the rule. Choral, partner, alone.</p>""",

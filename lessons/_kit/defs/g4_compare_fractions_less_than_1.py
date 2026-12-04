@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Cross-multiplying tricks. Adding or subtracting fractions (a later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, multiply, multiplicative comparison, rounding.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent fractions: 2/5 = 8/20.</li><li>Name the numerator.</li><li>Position against one half: 3/8 is less than 1/2.</li></ul>
-<div class="dnm"><b>Gate:</b> if equivalent fractions are shaky, students cannot find a common denominator. Run the TA pre-teach: 10 cubes, “3 cubes or 7 cubes?”, then each cube is a tenth: 3/10 and 7/10.</div>""",
+<div class="dnm"><b>Gate:</b> if equivalent fractions are shaky, students cannot find a common denominator. Run the instructional assistant pre-teach: 10 cubes, “3 cubes or 7 cubes?”, then each cube is a tenth: 3/10 and 7/10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = find which is greater or smaller</li><li><b>greater than</b> = &gt;: the open side faces the greater fraction</li><li><b>less than</b> = &lt;: the point faces the smaller fraction</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Then just compare the numerators.”</li><li>“Same numerator: which has the smaller parts?”</li><li>“How can we make the denominators the same?”</li><li>“Is each fraction more or less than one half?”</li></ul>
 <h4>Routine</h4><p>Read it, model it on bars, say the structure, solve it, justify it.</p>""",

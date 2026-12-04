@@ -43,7 +43,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Circle the best unit to measure the crayon.", svg=icon("crayon"), work=UNITS(), a="cm"),
-        dict(prompt="Write <, > or =.", work=f'<p class="big">1 m {BOX} 1 cm</p>', a=">", calc=False),
+        dict(prompt="Write &lt;, &gt; or =.", work=f'<p class="big">1 m {BOX} 1 cm</p>', a=">", calc=False),
         dict(prompt="1. Write 7 cm in mm. 2. Circle the longer length.", wide=True,
              work=frame(f'7 cm = {BOX} mm') + choices(["7 cm", "65 mm"]), a="70 mm, so 7 cm is longer"),
     ],
@@ -57,7 +57,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the best unit to measure the door.", svg=icon("door"), work=UNITS(), a="m"),
         dict(stars=1, prompt="Circle the best unit to measure the eraser.", svg=icon("eraser"), work=UNITS(), a="cm"),
-        dict(stars=1, prompt="Write <, > or =.", work=f'<p class="big">1 cm {BOX} 1 mm</p>', a=">", calc=False),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=f'<p class="big">1 cm {BOX} 1 mm</p>', a=">", calc=False),
         dict(stars=2, prompt="Complete.", work=f'<p class="big">{BOX} cm = 1 m</p>', a="100", calc=False),
         dict(stars=2, prompt="Order the lengths. Start with the shortest.", wide=True,
              work='<p class="big">3 m &nbsp;&nbsp; 2 cm &nbsp;&nbsp; 98 cm</p>' + frame(f'{BOX}, {BOX}, {BOX}'), a="2 cm, 98 cm, 3 m"),
@@ -70,13 +70,13 @@ L = dict(
              a="No. You can, but the number is very big. The best unit is m."),
     ],
     exit=[
-        dict(prompt="Write <, > or =.", work=f'<p class="big">50 cm {BOX} 1 m</p>', a="< (1 m = 100 cm)", calc=False),
+        dict(prompt="Write &lt;, &gt; or =.", work=f'<p class="big">50 cm {BOX} 1 m</p>', a="< (1 m = 100 cm)", calc=False),
         dict(prompt="1. Write 8 cm in mm. 2. Circle the longer length.",
              work=frame(f'8 cm = {BOX} mm') + choices(["94 mm", "8 cm"]), a="80 mm, so 94 mm is longer"),
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 4 · Metres, centimetres and millimetres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 4 · Meters, centimeters and millimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1Kkrd-lKrhfUDkPlNoGrDVuU4J42pgdwe/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>mm, cm and m are three units of length, smallest to largest, and we choose the unit that fits the object: “I would measure the ___ in ___.”</p>
@@ -167,7 +167,7 @@ finish(L, {
              steps=["1. Think of a real eraser.", "2. Hold it by a ruler.", "3. Circle the unit."],
              tell="“Is it tiny, small or long?”", ell="Frame: “I would measure the eraser in ___.”",
              tier2="Real eraser on a ruler.", watch="Circling m. Response: “Is an eraser as long as a meter stick?”"),
-        dict(intro="Write <, > or = for 1 cm and 1 mm.", point="1 cm = 10 mm, so 1 cm > 1 mm.",
+        dict(intro="Write &lt;, &gt; or = for 1 cm and 1 mm.", point="1 cm = 10 mm, so 1 cm > 1 mm.",
              steps=["1. 1 cm is 10 mm.", "2. 10 mm is more than 1 mm.", "3. Write >."],
              tell="“Same number. Look at the units.”", ell="Frame: “1 cm is greater than 1 mm.”",
              tier2="Point to 1 cm and 1 mm on a ruler.", watch="Writing =. Response: “Which unit is bigger?”"),

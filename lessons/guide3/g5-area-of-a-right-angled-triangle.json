@@ -1,0 +1,203 @@
+{
+ "slug": "g5-area-of-a-right-angled-triangle",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the area of a right-angled triangle.",
+   "ask": "How is the triangle linked to a rectangle?",
+   "look_for": {
+    "right": "It is half of a rectangle.",
+    "mistake": "Forgetting to halve."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 6,482 to the nearest hundred?",
+   "look_for": {
+    "right": "1: 66 · 2: 6,500 · 3: 6,311 · 4: 9",
+    "mistake": "Writing 6,400."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is half of 18?",
+   "look_for": {
+    "right": "1: 66 · 2: 6,500 · 3: 6,311 · 4: 9",
+    "mistake": "Writing 8 or 36."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is half of 24?",
+   "look_for": {
+    "right": "5: 24 · 6: 12 · 7: 15",
+    "mistake": "Writing 48 by doubling."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 30 ÷ 2?",
+   "look_for": {
+    "right": "5: 24 · 6: 12 · 7: 15",
+    "mistake": "Writing 60 or 16."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Area = base × height ÷ 2.",
+   "ask": "Why do we divide by 2?",
+   "look_for": {
+    "right": "The triangle is half of the rectangle.",
+    "mistake": "Forgetting to divide by 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the rectangle, then take half.",
+   "ask": "What is half of 24?",
+   "look_for": {
+    "right": "24. 12.",
+    "mistake": "Giving 24 for the triangle."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Use the 2 sides that meet at the right angle.",
+   "ask": "What is 8 × 6 ÷ 2?",
+   "look_for": {
+    "right": "8 × 6 ÷ 2 = 24 square cm",
+    "mistake": "Using the long side: 10 × 8 ÷ 2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "5 cm is the slanted side.",
+   "ask": "Is Huda right?",
+   "look_for": {
+    "right": "Yes. 4 cm and 3 cm meet at the right angle. 5 cm is the slanted side. Area = 6 square cm.",
+    "mistake": "Saying no, all 3 sides must be used."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the rectangle first.",
+   "ask": "What is half of 18?",
+   "look_for": {
+    "right": "18. 9 square cm.",
+    "mistake": "Giving 18 for the triangle."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use the 2 sides at the right angle.",
+   "ask": "What is 12 × 5 ÷ 2?",
+   "look_for": {
+    "right": "12 × 5 ÷ 2 = 30 square mm",
+    "mistake": "Using 13 mm, the slanted side."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The right angle is between 6 cm and 8 cm.",
+   "ask": "Which calculation finds the area?",
+   "look_for": {
+    "right": "a) 6 × 8 ÷ 2 = 24 square cm",
+    "mistake": "Choosing c), the perimeter."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Do not forget to halve.",
+   "ask": "Is 40 square cm right?",
+   "look_for": {
+    "right": "False · True",
+    "mistake": "Saying true to 40, the rectangle."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the area of the first triangle?",
+   "look_for": {
+    "right": "1: 8. 4 square cm. · 2: 9 × 6 ÷ 2 = 27 square cm · 3: 3, 6 and 9 square cm. When the base goes up by 1 cm, the area goes up by 3 square cm.",
+    "mistake": "Forgetting to halve."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What happens to the area when the base goes up by 1 cm?",
+   "look_for": {
+    "right": "1: 8. 4 square cm. · 2: 9 × 6 ÷ 2 = 27 square cm · 3: 3, 6 and 9 square cm. When the base goes up by 1 cm, the area goes up by 3 square cm.",
+    "mistake": "Saying the area goes up by 6."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 10 × 6 ÷ 2?",
+   "look_for": {
+    "right": "10 × 6 ÷ 2 = 30 square cm",
+    "mistake": "Writing 60, forgetting to halve."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 6 × 4 ÷ 2?",
+   "look_for": {
+    "right": "6 × 4 ÷ 2 = 12 square cm",
+    "mistake": "Writing 24."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The triangle is half of the rectangle.",
+   "ask": "What is half of 10?",
+   "look_for": {
+    "right": "5 square cm",
+    "mistake": "Writing 20 by doubling."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 7 × 4 ÷ 2?",
+   "look_for": {
+    "right": "7 × 4 ÷ 2 = 14 square m",
+    "mistake": "Writing 28 square m."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Multiply the 2 sides and halve.",
+   "ask": "Which ones make 12?",
+   "look_for": {
+    "right": "a), b) and c)",
+    "mistake": "Choosing d) because 4 × 3 = 12, forgetting to halve."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Double the area to get the rectangle.",
+   "ask": "What is the height?",
+   "look_for": {
+    "right": "The rectangle is 40 square cm. 8 × ___ = 40, so the height is 5 cm.",
+    "mistake": "Dividing 20 by 8 and getting 2.5."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 5 × 4 ÷ 2?",
+   "look_for": {
+    "right": "5 × 4 ÷ 2 = 10 square cm",
+    "mistake": "Writing 20."
+   }
+  }
+ ]
+}

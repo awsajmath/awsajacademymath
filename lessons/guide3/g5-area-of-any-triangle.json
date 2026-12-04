@@ -1,0 +1,203 @@
+{
+ "slug": "g5-area-of-any-triangle",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the area of any triangle.",
+   "ask": "What is the rule for the area of a triangle?",
+   "look_for": {
+    "right": "Base × perpendicular height ÷ 2.",
+    "mistake": "Using a slanted side as the height."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 6.2 − 2.5?",
+   "look_for": {
+    "right": "1: 96 · 2: 28 · 3: 3.7 · 4: 15",
+    "mistake": "Writing 4.3 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3 quarters of 20?",
+   "look_for": {
+    "right": "1: 96 · 2: 28 · 3: 3.7 · 4: 15",
+    "mistake": "Writing 5, only 1 quarter."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 9 × 4 ÷ 2?",
+   "look_for": {
+    "right": "5: 6 · 6: 18 · 7: 21",
+    "mistake": "Writing 36, forgetting to halve."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is half of 42?",
+   "look_for": {
+    "right": "5: 6 · 6: 18 · 7: 21",
+    "mistake": "Writing 84 or 22."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Any triangle is half of a rectangle.",
+   "ask": "Which height do we use?",
+   "look_for": {
+    "right": "The perpendicular height, straight up from the base.",
+    "mistake": "Using a slanted side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 6 × 3 ÷ 2?",
+   "look_for": {
+    "right": "6 × 3 ÷ 2 = 9 square cm",
+    "mistake": "Writing 18."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 cm is a slanted side, not the height.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 6 cm is a slanted side. The height is 4 cm: 7 × 4 ÷ 2 = 14 square cm.",
+    "mistake": "Agreeing with 21 square cm."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The height meets the base at a right angle.",
+   "ask": "What are the base and the height?",
+   "look_for": {
+    "right": "base 6 cm, height 4 cm, area 12 square cm",
+    "mistake": "Using 7 cm, the slanted side."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 8 × 5 ÷ 2?",
+   "look_for": {
+    "right": "8 × 5 ÷ 2 = 20 square cm",
+    "mistake": "Writing 40."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 10 × 6 ÷ 2?",
+   "look_for": {
+    "right": "10 × 6 ÷ 2 = 30 square m",
+    "mistake": "Writing 60 square m."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The height is 4 cm, not the slanted 5 cm.",
+   "ask": "Which calculation is right?",
+   "look_for": {
+    "right": "a) 9 × 4 ÷ 2 = 18 square cm",
+    "mistake": "Choosing c), forgetting to halve."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Double the area to get the rectangle.",
+   "ask": "What is the height?",
+   "look_for": {
+    "right": "The rectangle is 24 square cm. 8 × ___ = 24, so the height is 3 cm.",
+    "mistake": "Writing 1.5 by dividing 12 by 8."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 6 × 4 ÷ 2?",
+   "look_for": {
+    "right": "1: 6 × 4 ÷ 2 = 12 square cm · 2: 12 × 5 ÷ 2 = 30 square cm · 3: The rectangle is 48 square cm. 12 × 4 = 48, so the height is 4 cm.",
+    "mistake": "Forgetting to halve."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the height when the area is 24 and the base is 12?",
+   "look_for": {
+    "right": "1: 6 × 4 ÷ 2 = 12 square cm · 2: 12 × 5 ÷ 2 = 30 square cm · 3: The rectangle is 48 square cm. 12 × 4 = 48, so the height is 4 cm.",
+    "mistake": "Writing 2 by dividing 24 by 12."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 8 × 6 ÷ 2?",
+   "look_for": {
+    "right": "8 × 6 ÷ 2 = 24 square cm",
+    "mistake": "Using the slanted 7 cm side."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 10 × 3 ÷ 2?",
+   "look_for": {
+    "right": "10 × 3 ÷ 2 = 15 square cm",
+    "mistake": "Writing 30."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The height meets the base at a right angle.",
+   "ask": "What is the height?",
+   "look_for": {
+    "right": "base 8 cm, height 3 cm",
+    "mistake": "Choosing 5 cm, the slanted side."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 9 × 8 ÷ 2?",
+   "look_for": {
+    "right": "9 × 8 ÷ 2 = 36 square m",
+    "mistake": "Writing 72."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Base 6 and height 4 make a rectangle of 24.",
+   "ask": "Is the area 24?",
+   "look_for": {
+    "right": "False · True",
+    "mistake": "Saying true for 24."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The height can sit outside the triangle.",
+   "ask": "What is 4 × 6 ÷ 2?",
+   "look_for": {
+    "right": "4 × 6 ÷ 2 = 12 square cm",
+    "mistake": "Thinking we cannot use a height outside the shape."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use base × height ÷ 2.",
+   "ask": "What is 5 × 4 ÷ 2?",
+   "look_for": {
+    "right": "5 × 4 ÷ 2 = 10 square cm",
+    "mistake": "Writing 20."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g5-multiply-decimals-by-integers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply a decimal by a whole number.",
+   "ask": "What is 0.4 × 3?",
+   "look_for": {
+    "right": "12 tenths = 1.2.",
+    "mistake": "Writes 0.12: thinks 12 tenths is 0.12."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3,762 to the nearest 100?",
+   "look_for": {
+    "right": "1: 49 · 2: 3,800 · 3: 1,692 · 4: 120 minutes",
+    "mistake": "Writes 3,700: rounds down when the tens digit is 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 47 × 36?",
+   "look_for": {
+    "right": "1: 49 · 2: 3,800 · 3: 1,692 · 4: 120 minutes",
+    "mistake": "Forgetting to add the carried digits."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 28 × 3?",
+   "look_for": {
+    "right": "5: 84 · 6: 1 · 7: 4",
+    "mistake": "Writing 64 by forgetting to carry."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many tenths are in 0.4?",
+   "look_for": {
+    "right": "5: 84 · 6: 1 · 7: 4",
+    "mistake": "Says 40: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Exchange 10 tenths for 1 one.",
+   "ask": "What is 0.4 × 3?",
+   "look_for": {
+    "right": "1.2",
+    "mistake": "Writing 0.12."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the tenths, then exchange 10 tenths for 1 one.",
+   "ask": "What is 0.6 × 4?",
+   "look_for": {
+    "right": "24 tenths = 2.4",
+    "mistake": "Writes 0.24: reads 24 tenths as 24 hundredths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply the ones and the tenths.",
+   "ask": "What is 2.4 × 3?",
+   "look_for": {
+    "right": "7.2",
+    "mistake": "Writes 6.12: writes 12 tenths as .12 and does not exchange."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Line up the decimal point.",
+   "ask": "What is 2.83 × 3?",
+   "look_for": {
+    "right": "8.49",
+    "mistake": "Writes 849: forgets the decimal point."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use 7 × 6 = 42 and think about tenths and hundredths.",
+   "ask": "What are 0.6 × 7 and 0.06 × 7?",
+   "look_for": {
+    "right": "4.2 and 0.42",
+    "mistake": "Writes 42 and 4.2: forgets that 0.6 is 6 tenths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Alex runs 3.3 km each day for 3 days.",
+   "ask": "How far does Alex run in all?",
+   "look_for": {
+    "right": "9.9 km",
+    "mistake": "Writes 99 km: forgets the decimal point."
+   }
+  },
+  {
+   "n": 12,
+   "say": "There is a 0 in the tenths.",
+   "ask": "What is 4.01 × 6?",
+   "look_for": {
+    "right": "24.06",
+    "mistake": "Writes 24.6: drops the 0 in the tenths."
+   }
+  },
+  {
+   "n": 13,
+   "say": "21.3 is 213 ÷ 10.",
+   "ask": "What are 21.3 × 4 and 2.13 × 4?",
+   "look_for": {
+    "right": "85.2 and 8.52",
+    "mistake": "Writing 852 for both."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 0.7 × 2?",
+   "look_for": {
+    "right": "1: 1.4 · 2: 9.6 · 3: 19.44 · 4: No. 3.4 is 34 ÷ 10, so the answer is 136 ÷ 10 = 13.6. Estimate: 3 × 4 = 12, so 1,360 is far too big.",
+    "mistake": "Writes 0.14 for item 1: reads 14 tenths as 14 hundredths."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3.4 × 4 equal to 1,360?",
+   "look_for": {
+    "right": "1: 1.4 · 2: 9.6 · 3: 19.44 · 4: No. 3.4 is 34 ÷ 10, so the answer is 136 ÷ 10 = 13.6. Estimate: 3 × 4 = 12, so 1,360 is far too big.",
+    "mistake": "Agreeing with Amir."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 4.3 × 4?",
+   "look_for": {
+    "right": "1: 17.2 · 2: 1.5 and 0.15",
+    "mistake": "Writes 16.12: writes 12 tenths as .12 and does not exchange."
+   }
+  },
+  {
+   "n": 17,
+   "say": "21.3 is 213 ÷ 10.",
+   "ask": "What are 21.3 × 4 and 2.13 × 4?",
+   "look_for": {
+    "right": "85.2 and 8.52",
+    "mistake": "Writing 852 for both."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each one.",
+   "ask": "Is 0.6 × 7 equal to 42?",
+   "look_for": {
+    "right": "True (8 × 3 = 24 hundredths), False (0.6 × 7 = 4.2), True (15 tenths × 2 = 30 tenths)",
+    "mistake": "Says true for 0.6 × 7 = 42: forgets the answer is in tenths."
+   }
+  },
+  {
+   "n": 19,
+   "say": "There is a 0 in the tenths.",
+   "ask": "What is 2.09 × 6?",
+   "look_for": {
+    "right": "12.54",
+    "mistake": "Forgetting to carry: 12.04."
+   }
+  },
+  {
+   "n": 20,
+   "say": "52 × 4 = 208.",
+   "ask": "What is 5.2 × 4?",
+   "look_for": {
+    "right": "a) 20.8",
+    "mistake": "Picks c) 208: forgets that 5.2 has tenths."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the mass of 4 jars, then add the rice.",
+   "ask": "What is the total mass?",
+   "look_for": {
+    "right": "3.25 × 4 = 13 kg. 13 + 2.5 = 15.5 kg",
+    "mistake": "Stopping at 13 kg."
+   }
+  }
+ ]
+}

@@ -85,7 +85,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Carry the 1”: say “exchange 10 ones for 1 ten”. Writing the 2-digit number from the left.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, length, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The value of the 5 in 252 is 50.</li><li>45 + 20 = 65 (add tens).</li><li>Column addition of two 3-digit numbers: 156 + 263 = 419.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say the value of each digit, rebuild 252 with base 10 first. Lining up depends on value. TA pre-teach: 252 + 23 with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say the value of each digit, rebuild 252 with base 10 first. Lining up depends on value. instructional assistant pre-teach: 252 + 23 with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line up</b> = ones under ones, tens under tens</li><li><b>value</b> = what a digit is worth</li><li><b>exchange</b> = swap 10 ones for 1 ten</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of each digit?”</li><li>“Which column does this digit go in? How do you know?”</li><li>“Do you need to make an exchange?”</li></ul>
 <h4>Routine</h4><p>Say the value of each digit, line up from the ones, add ones then tens then hundreds, exchange when there are 10 or more, read the answer back.</p>""",

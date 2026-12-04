@@ -1,0 +1,158 @@
+{
+ "slug": "g4-convert-units-of-length",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to convert mm, cm, m and km by multiplying or dividing by 10, 100 or 1,000.",
+    "mistake": "Multiplies when going from small units to big units."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the missing number in 0.63 ___ 0.7?",
+   "look_for": {
+    "right": "1: 63 · 2: 0.6 · 3: < · 4: 802",
+    "mistake": "Writes >: thinks 0.63 is bigger because 63 is bigger than 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the missing number in 0.63 ___ 0.7?",
+   "look_for": {
+    "right": "1: 63 · 2: 0.6 · 3: < · 4: 802",
+    "mistake": "Writes >: thinks 0.63 is bigger because 63 is bigger than 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1 km = ___ m?",
+   "look_for": {
+    "right": "5: 70 · 6: 600 · 7: 1,000",
+    "mistake": "Writes 100: mixes up the km fact with the m and cm fact."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1 km = ___ m?",
+   "look_for": {
+    "right": "5: 70 · 6: 600 · 7: 1,000",
+    "mistake": "Writes 100: mixes up the km fact with the m and cm fact."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "100 cm.",
+    "mistake": "Says 10: mixes it up with mm and cm."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Big marks are cm and small marks are mm.",
+   "ask": "How long is the pencil in mm?",
+   "look_for": {
+    "right": "7 cm 4 mm = 74 mm",
+    "mistake": "Writes 11: adds 7 + 4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 m is 100 cm, so multiply by 100.",
+   "ask": "What is 6 m in cm?",
+   "look_for": {
+    "right": "600 cm",
+    "mistake": "Writes 60: multiplies by 10."
+   }
+  },
+  {
+   "n": 9,
+   "say": "1,000 mm is 1 m, so divide by 1,000.",
+   "ask": "What is 4,000 mm in m?",
+   "look_for": {
+    "right": "4 m",
+    "mistake": "Writes 400: divides by 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "1 cm is 10 mm, and 100 cm is 1 m.",
+   "ask": "What are 8 cm in mm and 350 cm in m?",
+   "look_for": {
+    "right": "80 mm; 3 m 50 cm",
+    "mistake": "Writes 35 m: divides 350 by 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "1 m is 100 cm.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "500 cm; 9 m",
+    "mistake": "Writes 50 cm: multiplies by 10."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 m is 100 cm, so 2 m is 200 cm.",
+   "ask": "Which length is equal to 2 m?",
+   "look_for": {
+    "right": "b) 200 cm",
+    "mistake": "Picks a) 20 cm: multiplies by 10."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10 mm is 1 cm, so divide by 10.",
+   "ask": "What is 45 mm in cm?",
+   "look_for": {
+    "right": "False. 45 mm = 4.5 cm.",
+    "mistake": "Agrees with Tiny: multiplies by 10."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: True, False, True · 6: 150 cm, 1,800 mm, 2 m · 7: 200 cm; 155 cm",
+    "mistake": "Uses the wrong fact, like 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: True, False, True · 6: 150 cm, 1,800 mm, 2 m · 7: 200 cm; 155 cm",
+    "mistake": "Uses the wrong fact, like 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 16.5 m in cm?",
+   "look_for": {
+    "right": "1: 1,650 cm · 2: 52 m",
+    "mistake": "Writes 165: multiplies by 10, not 100."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the fact for these 2 units.",
+   "ask": "How many mm are in 1 m?",
+   "look_for": {
+    "right": "1,000; 1,000. Multiply by 100 is m to cm.",
+    "mistake": "Agrees with Tiny: says 100."
+   }
+  }
+ ]
+}

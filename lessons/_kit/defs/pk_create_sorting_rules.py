@@ -61,8 +61,8 @@ L = dict(
                                                                  btns([("round4", GRN, 1), ("square2", PUR, 1), ("star2", RED, 1)], s=80, gap=40), gap=26),
              a="the square button (middle). My rule is: all square.",
              notes="ASK: 'What is my rule?' (all square). Hold up each button below: 'Does it belong?' A child adds the square one."),
-        dict(prompt="Make a rule for pens and pencils.", svg=row(["pencil", "pen", "crayon", "pencil", "pen"], s=90, gap=30),
-             a="for example: all pencils; all blue",
+        dict(prompt="Make a rule for pens and pencils.", svg=row(["pencil", "pen", "pencil", "pen", "pencil"], s=90, gap=30),
+             a="for example: all pencils; all pens",
              notes="ASK: 'How could we sort the pens and pencils? What will the rule be?' A child makes a rule and sorts. Others guess the rule."),
     ],
     youdo=[
@@ -146,7 +146,7 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "shapes2d", "shapes": ["square", "square", "square", "circle", "square"]}], point="Use a rule to choose what belongs: only a button that is square fits.", say="“Does it belong? How do you know?”", student="“It belongs. It is square.”",
         ell="Thumbs up or down for each button.", tier2="Trace each shape first.", watch="Choosing the red star (red like the set). Response: “The rule is square, not red. Is it square?”"),
     _gd(intro="Make your own rule for pens and pencils.", steps=["Choose a rule.", "Sort to your rule.", "Say: “My rule is ___.”", "Friends guess."],
-        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "yellow"}, {"kind": "cube", "n": 2, "color": "blue"}, {"kind": "cube", "n": 1, "color": "red"}], "label": "Sorting hoops: 2 pencils, 2 pens, 1 crayon"}], point="A sorting rule must fit every thing in the group.", say="“What will the rule be? Does every one fit? How do you know?”", student="“My rule is: all pencils.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "yellow"}, {"kind": "cube", "n": 2, "color": "blue"}], "label": "Sorting hoops: 3 pencils, 2 pens"}], point="A sorting rule must fit every thing in the group.", say="“What will the rule be? Does every one fit? How do you know?”", student="“My rule is: all pencils.”",
         ell="Frame: “My rule is: all ___.”", tier2="Offer 2 rule cards: pencils, blue.", watch="A rule that some do not fit. Response: “Check each one. Does it fit the rule?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -221,8 +221,8 @@ _add26(L, {
                         "“3 are fruit. The car is not fruit, so it does not belong.”", [_O([{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "apple", "n": 1, "color": "orange"}, {"kind": "car", "n": 1, "color": "blue"}])])),
         (None, None, _S(["Put square buttons in a hoop.", "Hold each button below next to the hoop: square?", "Put the square one in."], ["Trace each button below.", "Thumbs up for the square one."],
                         "“The rule is all square, so only a square button belongs.”", [{"k": "shapes2d", "shapes": ["square", "square", "square", "circle", "square"]}])),
-        (None, None, _S(["Put pens, pencils and a crayon on the table.", "Choose a rule: all pencils.", "Put only the pencils in the hoop."], ["Draw a hoop.", "Draw the things that fit your rule in it."],
-                        "“My rule must fit every one in the hoop.”", [_O([_C("yellow", 2), _C("blue", 2), _C("red")], "Sorting hoops: 2 pencils, 2 pens, 1 crayon")])),
+        (None, None, _S(["Put pens and pencils on the table.", "Choose a rule: all pencils.", "Put only the pencils in the hoop."], ["Draw a hoop.", "Draw the things that fit your rule in it."],
+                        "“My rule must fit every one in the hoop.”", [_O([_C("yellow", 3), _C("blue", 2)], "Sorting hoops: 3 pencils, 2 pens")])),
     ],
     "youdo": [
         (None, None, _S(["Put 3 toy ducks and a ball in a line.", "Put the ducks together. The ball is left."], ["Point to each picture: duck?", "Circle the one that is not a duck."],
@@ -290,7 +290,7 @@ set_best(L, {
         [b.S2("circle", "circle", "circle", "circle"), _R(["round", "round", "round", "square"], [1, 1, 1, 0], "round")],
         [_O("Picture counters: fruit and a car", ("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "orange"), ("car", 1, "blue")), _R(["apple", "pear", "orange", "car"], [1, 1, 1, 0], "fruit")],
         [b.S2("square", "square", "square", "circle", "square"), _R(["square", "circle", "square"], [1, 0, 1], "square")],
-        [_O("Sorting hoops: 2 pencils, 2 pens, 1 crayon", ("cube", 2, "yellow"), ("cube", 2, "blue"), ("cube", 1, "red")), _R(["pencil", "pencil", "pen", "pen", "crayon"], [1, 1, 0, 0, 0], "pencils")],
+        [_O("Sorting hoops: 3 pencils, 2 pens", ("cube", 3, "yellow"), ("cube", 2, "blue")), _R(["pencil", "pen", "pencil", "pen", "pencil"], [1, 0, 1, 0, 1], "pencils")],
     ],
     "youdo": [
         [_O("Picture counters: 3 the same, 1 odd one out", ("fish", 3, "yellow"), ("ball", 1, "red")), _R(["duck", "duck", "ball", "duck"], [1, 1, 0, 1], "ducks")],
@@ -312,7 +312,7 @@ set_support_tools(L, {
     "wedo": [(b.S2("circle", "circle", "circle", "circle"), _R(["round", "round", "round", "square"], [1, 1, 1, 0], "round")),
              (_O("Picture counters: fruit and a car", ("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "orange"), ("car", 1, "blue")), _R(["apple", "pear", "orange", "car"], [1, 1, 1, 0], "fruit")),
              (b.S2("square", "square", "square", "circle", "square"), _R(["square", "circle", "square"], [1, 0, 1], "square")),
-             (_O("Sorting hoops: 2 pencils, 2 pens, 1 crayon", ("cube", 2, "yellow"), ("cube", 2, "blue"), ("cube", 1, "red")), _R(["pencil", "pencil", "pen", "pen", "crayon"], [1, 1, 0, 0, 0], "pencils"))],
+             (_O("Sorting hoops: 3 pencils, 2 pens", ("cube", 3, "yellow"), ("cube", 2, "blue")), _R(["pencil", "pen", "pencil", "pen", "pencil"], [1, 0, 1, 0, 1], "pencils"))],
     "youdo": [(_O("Picture counters: 3 the same, 1 odd one out", ("fish", 3, "yellow"), ("ball", 1, "red")), _R(["duck", "duck", "ball", "duck"], [1, 1, 0, 1], "ducks")),
               (_O("Sorting hoops: 3 red, 1 blue", ("cube", 3, "red"), ("cube", 1, "blue")), _R(["red", "red", "blue", "red"], [1, 1, 0, 1], "red")),
               (b.S2("circle", "circle", "circle", "square", "circle"), _R(["square", "circle"], [0, 1], "round")), (b.DC(4), b.DC(4, "dice"))],
@@ -342,7 +342,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to all the buttons are round', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'circle', 'circle']}),
         dict(mode='point', prompt='Point to the odd one out.', correct_when='Points to the car. It is not a fruit.', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 1, 'color': 'red'}, {'kind': 'apple', 'n': 1, 'color': 'green'}, {'kind': 'apple', 'n': 1, 'color': 'orange'}, {'kind': 'car', 'n': 1, 'color': 'blue'}], 'label': 'Picture counters: fruit and a car'}),
         dict(mode='point', prompt='Point to the button that can go in my set.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the square button (middle). My rule is: all square.', tool={'k': 'shapes2d', 'shapes': ['square', 'square', 'square', 'circle', 'square']}),
-        dict(mode='build', prompt='Make a rule for pens and pencils.', correct_when='Builds it: for example: all pencils; all blue', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 2, 'color': 'yellow'}, {'kind': 'cube', 'n': 2, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'red'}], 'label': 'Sorting hoops: 2 pencils, 2 pens, 1 crayon'}),
+        dict(mode='build', prompt='Make a rule for pens and pencils.', correct_when='Builds it: for example: all pencils; all pens', tool=_R(["pencil", "pen", "pencil", "pen", "pencil"], [1, 0, 1, 0, 1], "pencils")),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the odd one out.', correct_when='Points to the ball', tool={'k': 'objects', 'items': [{'kind': 'fish', 'n': 3, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'red'}], 'label': 'Picture counters: 3 the same, 1 odd one out'}),

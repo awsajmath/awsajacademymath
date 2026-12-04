@@ -1,0 +1,212 @@
+{
+ "slug": "g5-read-and-write-numbers-to-10000000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write numbers up to 10,000,000 in words.",
+   "ask": "How do we read 1,250,341?",
+   "look_for": {
+    "right": "One million, two hundred fifty thousand, three hundred forty-one.",
+    "mistake": "Reading each digit on its own."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which are factors of 12?",
+   "look_for": {
+    "right": "1: 24 · 2: 1, 2, 6, 12 · 3: 2,000 · 4: 0.5",
+    "mistake": "Circling 5 or 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which is greater, 0.45 or 0.5?",
+   "look_for": {
+    "right": "1: 24 · 2: 1, 2, 6, 12 · 3: 2,000 · 4: 0.5",
+    "mistake": "Choosing 0.45 because 45 > 5."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Where do the commas go in 4326509?",
+   "look_for": {
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
+    "mistake": "Writing 432,650,9."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the 2 worth in 2,046,143?",
+   "look_for": {
+    "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
+    "mistake": "Saying 2,000."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read each group of 3 digits, then say its name.",
+   "ask": "What is the name of the first group in 1,250,341?",
+   "look_for": {
+    "right": "Millions.",
+    "mistake": "Saying thousands."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read each group, then say million or thousand.",
+   "ask": "What is 1,250,341 in words?",
+   "look_for": {
+    "right": "one million, two hundred fifty thousand, three hundred forty-one",
+    "mistake": "Leaving out the word thousand."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The thousands group is 046.",
+   "ask": "What is two million, forty-six thousand, one hundred forty-three in digits?",
+   "look_for": {
+    "right": "2,046,143",
+    "mistake": "Writing 2,46,143."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Finish the ones group.",
+   "ask": "What is 3,140,256 in words?",
+   "look_for": {
+    "right": "three million, one hundred forty thousand, two hundred fifty-six",
+    "mistake": "Leaving out the word thousand."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The thousands part is 326,000.",
+   "ask": "What is 4,326,509 in words?",
+   "look_for": {
+    "right": "326,000; four million, three hundred twenty-six thousand, five hundred nine",
+    "mistake": "Saying five hundred ninety for 509."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write each group of 3 digits.",
+   "ask": "What is five million, three hundred seventeen thousand, four hundred eighteen?",
+   "look_for": {
+    "right": "5,317,418",
+    "mistake": "Writing 5,317,481."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Half a million is 500,000.",
+   "ask": "What is three and a half million?",
+   "look_for": {
+    "right": "500,000; 3,500,000",
+    "mistake": "Writing 3,050,000."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Read each group of 3 digits.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "True",
+    "mistake": "Saying false because of the zeros."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 2,615,307 in words?",
+   "look_for": {
+    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: seven million, three hundred sixty-two thousand, forty-five",
+    "mistake": "Saying three hundred seventy for 307."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 5,408,190 in words?",
+   "look_for": {
+    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: seven million, three hundred sixty-two thousand, forty-five",
+    "mistake": "Saying four hundred eighty thousand."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is two million, eighty-three thousand, twelve in digits?",
+   "look_for": {
+    "right": "1: 2,083,012; 500,000 · 2: four million, five hundred five thousand, six hundred four",
+    "mistake": "Writing 2,83,12."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The ones group is 060.",
+   "ask": "What is four million, two hundred thousand, sixty in digits?",
+   "look_for": {
+    "right": "4,200,060",
+    "mistake": "Writing 4,200,600."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Write one part for each digit that is not 0.",
+   "ask": "What is 3,704,215 in expanded form?",
+   "look_for": {
+    "right": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+    "mistake": "Writing 3 + 7 + 4 + 2 + 1 + 5."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Thirteen thousand is 013 in the thousands group.",
+   "ask": "Which is six million, thirteen thousand, thirty?",
+   "look_for": {
+    "right": "b) 6,013,030",
+    "mistake": "Choosing 6,130,030."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Half a million is 500,000.",
+   "ask": "Which numbers are greater than half a million?",
+   "look_for": {
+    "right": "550,000 and 1,500,000",
+    "mistake": "Circling 499,000."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Read each group of 3 digits.",
+   "ask": "What is 9,080,800 in words?",
+   "look_for": {
+    "right": "nine million, eighty thousand, eight hundred",
+    "mistake": "Saying nine million, eight hundred thousand."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Seventy thousand is 070 in the thousands group.",
+   "ask": "What is the correct number?",
+   "look_for": {
+    "right": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
+    "mistake": "Agreeing with 1,700,012."
+   }
+  },
+  {
+   "n": 23,
+   "say": "505 is one thousands part.",
+   "ask": "Why do we say five hundred five thousand?",
+   "look_for": {
+    "right": "thousands. The 3 digits between the commas make one number: 505 thousand.",
+    "mistake": "Reading 505 as two numbers."
+   }
+  }
+ ]
+}

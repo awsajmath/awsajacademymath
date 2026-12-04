@@ -1,0 +1,23 @@
+{"slug": "g3-multiply-by-100",
+ "slides": [
+  {"n": 1, "say": "Today we multiply by 100 and use place value to explain it.", "ask": "How many places does each digit move when we × 100?", "look_for": {"right": "2 places to the left.", "mistake": "Moves the digits only 1 place, which is × 10."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 6?", "look_for": {"right": "1: 54 · 2: 340 · 3: QR 10 and 50 dh · 4: 2:50", "mistake": "Writes 3,400 for 34 × 10: moves the digits 2 places."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How much is QR 5 and QR 5?", "look_for": {"right": "1: 54 · 2: 340 · 3: QR 10 and 50 dh · 4: 2:50", "mistake": "Writes QR 60 for the money: adds 50 dh as QR 50."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What are 4 hundreds worth?", "look_for": {"right": "5: 400 · 6: 100 · 7: 300", "mistake": "Writes 20 for 10 × 10: adds instead of multiplies."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is the 3 in 1,350 worth?", "look_for": {"right": "5: 400 · 6: 100 · 7: 300", "mistake": "Writes 30 for the 3 in 1,350: reads the wrong place."}},
+  {"n": 6, "say": "× 100 is × 10, then × 10 again: each digit moves 2 places left.", "ask": "What do ones become when we × 100?", "look_for": {"right": "Ones become hundreds.", "mistake": "Says add two zeros without moving the digits."}},
+  {"n": 7, "say": "I count 4 groups of 100.", "ask": "What is 4 × 100?", "look_for": {"right": "400", "mistake": "Writes 104: adds 4 + 100."}},
+  {"n": 8, "say": "I move each digit of 14 two places to the left.", "ask": "What is 14 × 100?", "look_for": {"right": "1,400", "mistake": "Writes 140: moves only 1 place, which is × 10."}},
+  {"n": 9, "say": "There are 7 boxes with 100 crayons in each.", "ask": "Which ways show 7 groups of 100?", "look_for": {"right": "100 × 7 and 7 × 100 (700 crayons)", "mistake": "Circles 100 + 7: adds 7, not 7 groups."}},
+  {"n": 10, "say": "Let's multiply 5 by 1, then 10, then 100.", "ask": "What do you notice?", "look_for": {"right": "5, 50, 500", "mistake": "Writes 5,000 for 5 × 100: moves 3 places."}},
+  {"n": 11, "say": "Let's move every counter 2 columns to the left.", "ask": "What is 29 × 100?", "look_for": {"right": "2,900", "mistake": "Draws 2 hundreds and 9 tens: moves only 1 column."}},
+  {"n": 12, "say": "Sara has 6 notes of QR 100.", "ask": "How much money does Sara have?", "look_for": {"right": "QR 600", "mistake": "Writes QR 106: adds 6 + 100."}},
+  {"n": 13, "say": "Let's work out both sides, then compare.", "ask": "Which is bigger, 4,500 or 450?", "look_for": {"right": "45 × 100 > 45 × 10 (4,500 > 450)", "mistake": "Writes <: the sign faces the wrong way."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 32 × 100?", "look_for": {"right": "1: 200, 800 · 2: 3,200 · 3: 65, 30 · 4: 36", "mistake": "Writes 320 for 32 × 100: moves only 1 place."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is Kim's number 36?", "look_for": {"right": "1: 200, 800 · 2: 3,200 · 3: 65, 30 · 4: 36", "mistake": "Circles 38: 3,800 is more than 3,750."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 27 × 100?", "look_for": {"right": "1: 2,700 · 2: = (6,000 = 6,000)", "mistake": "Writes > because × 100 seems bigger: does not work both sides out."}},
+  {"n": 17, "say": "8 boxes have 100 pencils each.", "ask": "How many pencils in all?", "look_for": {"right": "800 pencils", "mistake": "Writes 108: adds 8 + 100."}},
+  {"n": 18, "say": "Work out each side before you write the sign.", "ask": "What is 30 × 10?", "look_for": {"right": "= and =", "mistake": "Writes >: thinks the side with more zeros is bigger."}},
+  {"n": 19, "say": "Move each digit 2 places to the left.", "ask": "What is 12 × 100?", "look_for": {"right": "900, 1,200", "mistake": "Writes 120 for 12 × 100: moves only 1 place."}},
+  {"n": 20, "say": "Eva has 17 hundreds and Ron has 15 hundreds and 8 tens.", "ask": "Who has the bigger number?", "look_for": {"right": "Eva: 1,700; Ron: 1,580; Eva by 120.", "mistake": "Compares 17 and 15 only and forgets Ron's 8 tens."}}
+ ]}

@@ -146,7 +146,7 @@ attach(L, {
           tools=[CO((10, 10), (50, 50))]),
         N("In this problem the money is written, not drawn.", "Notes 10, 15. Coins 50, 75, 100 dh: QR 1. QR 16.", ["Underline the notes.", "Notes: QR 15.", "Coins: 100 dh = QR 1.", "QR 16."],
           "Read the list aloud together.", "Lay play money for the list first.", "Adding 10 + 5 + 50 + 25 + 25 as riyals. Response: “Which are notes? Which are coins?”",
-          reveals="Reads a written list (test format).", tools=[CO((10, 5), (50, 25, 25))]),
+          reveals="Reads a written list (assessment format).", tools=[CO((10, 5), (50, 25, 25))]),
         N("In this problem we choose the total.", "Notes QR 6; coins 50, 75, 100 dh is QR 1; QR 7.", ["Notes: 5, 6.", "Coins: QR 1.", "Circle QR 7."],
           "Read each choice aloud.", "Count with play money.", "Circling QR 106 (100 dh as QR 100). Response: “100 dh is QR 1.”", tools=[CO((5, 1), (50, 25, 25))]),
         N("In this problem we check Tiny.", "4 coins of 25 dh are 100 dh, QR 1, not QR 4. QR 11: false.", ["Coins: 25, 50, 75, 100 dh.", "That is QR 1.", "QR 10 + QR 1 = QR 11.", "False."],

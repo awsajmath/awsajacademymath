@@ -1,0 +1,194 @@
+{
+ "slug": "g4-complements-to-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the number that adds to a decimal to make 1 whole.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the number that adds to a decimal to make 1 whole.",
+    "mistake": "Makes each digit add to 10: writes 0.43 + 0.67 = 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3 quarters as a decimal?",
+   "look_for": {
+    "right": "1: 56 · 2: 180 · 3: 4 · 4: 0.75",
+    "mistake": "Writes 0.34: uses the 3 and the 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 3 quarters as a decimal?",
+   "look_for": {
+    "right": "1: 56 · 2: 180 · 3: 4 · 4: 0.75",
+    "mistake": "Writes 0.34: uses the 3 and the 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 21 + ___ = 100?",
+   "look_for": {
+    "right": "5: 3 · 6: 79 · 7: 20",
+    "mistake": "Writes 89: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 21 + ___ = 100?",
+   "look_for": {
+    "right": "5: 3 · 6: 79 · 7: 20",
+    "mistake": "Writes 89: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is the complement of 0.2 to 1?",
+   "look_for": {
+    "right": "0.8, because 0.2 + 0.8 = 1.",
+    "mistake": "Writes 8: forgets the decimal point."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The whole square is 1, so find the part that is not shaded.",
+   "ask": "What do we add to 0.3 to make 1?",
+   "look_for": {
+    "right": "0.7",
+    "mistake": "Writes 0.07 or 7: puts the digit in the wrong place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Use the bond 43 + 57 = 100.",
+   "ask": "What do we add to 0.43 to make 1?",
+   "look_for": {
+    "right": "57; 0.57",
+    "mistake": "Writes 0.67: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the bond 744 + 256 = 1,000.",
+   "ask": "What do we add to 0.744 to make 1?",
+   "look_for": {
+    "right": "256; 0.256",
+    "mistake": "Writes 0.366: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the squares that are not shaded.",
+   "ask": "What do we add to 0.35 to make 1?",
+   "look_for": {
+    "right": "0.65",
+    "mistake": "Writes 0.75: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The bar is 1 whole, so find the missing part.",
+   "ask": "What do we add to 0.49 to make 1?",
+   "look_for": {
+    "right": "0.51",
+    "mistake": "Writes 0.61: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 12,
+   "say": "22 hundredths and 88 hundredths make more than 100 hundredths.",
+   "ask": "What do we add to 0.22 to make 1?",
+   "look_for": {
+    "right": "False. 22 + 88 = 110 hundredths, more than 1. 0.22 + 0.78 = 1.",
+    "mistake": "Agrees with Tiny: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 13,
+   "say": "6 tenths and 4 tenths make 10 tenths.",
+   "ask": "What is the complement of 0.6 to 1?",
+   "look_for": {
+    "right": "a) 0.4",
+    "mistake": "Picks b) 0.04: puts the 4 in the hundredths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "mistake": "Makes each digit add to 10: writes 0.88 for 0.12."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "mistake": "Makes each digit add to 10: writes 0.88 for 0.12."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What do we add to 0.58 to make 1?",
+   "look_for": {
+    "right": "1: 0.42; 42 · 2: 0.615 m",
+    "mistake": "Writes 0.52: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The hundredths must make 100.",
+   "ask": "What do we add to 0.25 to make 1?",
+   "look_for": {
+    "right": "0.75",
+    "mistake": "Writes 0.85: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the bond to 100 first.",
+   "ask": "What do we add to 0.64 to make 1?",
+   "look_for": {
+    "right": "36; 0.36",
+    "mistake": "Writes 0.46: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count how many places come after the point.",
+   "ask": "What do we add to 0.01 to make 1?",
+   "look_for": {
+    "right": "0.99; 0.001",
+    "mistake": "Writes 0.09: thinks 0.01 + 0.09 = 1."
+   }
+  },
+  {
+   "n": 20,
+   "say": "With 3 decimal places, make 1,000.",
+   "ask": "What do we add to 0.236 to make 1?",
+   "look_for": {
+    "right": "0.764",
+    "mistake": "Writes 0.874: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 21,
+   "say": "QR 1 is the whole, so find the part that is left.",
+   "ask": "How much money is left?",
+   "look_for": {
+    "right": "QR 0.35",
+    "mistake": "Writes QR 0.45: makes each digit add to 10."
+   }
+  }
+ ]
+}

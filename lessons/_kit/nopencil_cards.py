@@ -35,6 +35,7 @@ def needs(L):
             for g, items in (e.get('groups') or {}).items():
                 for w in items:
                     if (e.get('pics') or {}).get(w): pics.setdefault(w, e['pics'][w])
+    nums.update(x for x in L.get('np_numbers') or [] if isinstance(x, int))   # numbers the lesson builds or matches (no card choice), so the set is whole
     out = [('num', n, str(n)) for n in sorted(nums) if n <= 20]
     if any(n > 20 for n in nums):                 # G2: bigger numbers are made with digit cards (2 sets) and arrow cards
         out += [('digit', d, str(d)) for d in list(range(10)) * 2]
@@ -43,7 +44,7 @@ def needs(L):
              'morefewer': [('more', 'more'), ('fewer', 'fewer')]}
     for c in pairs: out += [('pair', k, lab) for k, lab in PAIRS[c]]
     out += [('word', svg, w) for w, svg in words]
-    out += [('pic', svg, w) for w, svg in pics.items()]
+    out += [('pic', svg, w) for w, svg in pics.items() if w not in [x for x, _ in words]]   # no second card with the same name
     return out
 
 

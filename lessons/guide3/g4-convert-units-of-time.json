@@ -1,0 +1,158 @@
+{
+ "slug": "g4-convert-units-of-time",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to convert units of time.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to convert units of time.",
+    "mistake": "Uses 100 for time: thinks 1 hour is 100 minutes."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 702 − 358?",
+   "look_for": {
+    "right": "1: 56 · 2: 650 · 3: 18 · 4: 344",
+    "mistake": "Writes 456: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 702 − 358?",
+   "look_for": {
+    "right": "1: 56 · 2: 650 · 3: 18 · 4: 344",
+    "mistake": "Writes 456: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1 hour = ___ minutes?",
+   "look_for": {
+    "right": "5: 60 · 6: 60 · 7: 7",
+    "mistake": "Says 100: thinks time uses tens."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1 hour = ___ minutes?",
+   "look_for": {
+    "right": "5: 60 · 6: 60 · 7: 7",
+    "mistake": "Says 100: thinks time uses tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do to change to a smaller unit?",
+   "look_for": {
+    "right": "Multiply.",
+    "mistake": "Divides when changing to a smaller unit."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Time does not use tens: 24, 12, 52 and 365.",
+   "ask": "How many hours are in 1 day?",
+   "look_for": {
+    "right": "24 hours. 12 months. 52 weeks. 365 days (366 in a leap year).",
+    "mistake": "Says 12 hours: mixes up a day and a half day."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Weeks to days is a smaller unit, so multiply by 7.",
+   "ask": "How many days are in 3 weeks?",
+   "look_for": {
+    "right": "21. 3 × 7 = 21 days.",
+    "mistake": "Writes 10: adds 3 + 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count in 7s and see how many days are left over.",
+   "ask": "How many weeks and days are in 52 days?",
+   "look_for": {
+    "right": "7 weeks and 3 days (7 × 7 = 49, 52 − 49 = 3).",
+    "mistake": "Writes 5 weeks and 2 days: reads 52 as digits."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each year is 12 months, so multiply by 12.",
+   "ask": "What are the missing months?",
+   "look_for": {
+    "right": "36, 48 (× 12).",
+    "mistake": "Counts on in 10s: writes 30, 40."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each minute is 60 seconds.",
+   "ask": "How many seconds are in 5 minutes?",
+   "look_for": {
+    "right": "300 (5 × 60).",
+    "mistake": "Writes 500: uses 100 seconds."
+   }
+  },
+  {
+   "n": 12,
+   "say": "60 minutes make 1 hour, so divide by 60.",
+   "ask": "How many hours are in 180 minutes?",
+   "look_for": {
+    "right": "3 (180 ÷ 60).",
+    "mistake": "Writes 1.8: divides by 100."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check each fact: time does not use 100.",
+   "ask": "Is 1 hour equal to 100 minutes?",
+   "look_for": {
+    "right": "False (60 minutes). True. True.",
+    "mistake": "Circles True: thinks time uses 100."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: 4 weeks and 2 days. · 6: c) 6 hours · 7: No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: 4 weeks and 2 days. · 6: c) 6 hours · 7: No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many seconds are in 7 minutes?",
+   "look_for": {
+    "right": "1: 420 · 2: 6 weeks and 3 days",
+    "mistake": "Writes 700: uses 100 seconds in a minute."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change to the same unit first, then compare.",
+   "ask": "Who is faster?",
+   "look_for": {
+    "right": "5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eva is faster.",
+    "mistake": "Chooses Mo: thinks the bigger number is faster."
+   }
+  }
+ ]
+}

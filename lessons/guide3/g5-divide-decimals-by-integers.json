@@ -1,0 +1,194 @@
+{
+ "slug": "g5-divide-decimals-by-integers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide decimals by whole numbers.",
+   "ask": "Where does the decimal point go in the answer?",
+   "look_for": {
+    "right": "Above the decimal point in the number we divide.",
+    "mistake": "Leaving out the decimal point."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many minutes from 3:45 to 4:20?",
+   "look_for": {
+    "right": "1: 48 · 2: 3/5 · 3: 35 minutes · 4: 28 cm",
+    "mistake": "Writing 75 minutes."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the perimeter of a 7 cm square?",
+   "look_for": {
+    "right": "1: 48 · 2: 3/5 · 3: 35 minutes · 4: 28 cm",
+    "mistake": "Writing 49, the area."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 1 one?",
+   "look_for": {
+    "right": "5: 12 · 6: 10 · 7: 32",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 96 ÷ 3?",
+   "look_for": {
+    "right": "5: 12 · 6: 10 · 7: 32",
+    "mistake": "Writing 3.2 or 302."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Share each column, starting with the biggest.",
+   "ask": "What do we do with tenths left over?",
+   "look_for": {
+    "right": "Exchange them for hundredths and keep sharing.",
+    "mistake": "Dropping the remainder."
+   }
+  },
+  {
+   "n": 7,
+   "say": "24 ÷ 2 = 12.",
+   "ask": "What is 2.4 ÷ 2?",
+   "look_for": {
+    "right": "1.2 and 0.12",
+    "mistake": "Writing 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Share each column into 3 groups.",
+   "ask": "How long is each piece?",
+   "look_for": {
+    "right": "1.32 m",
+    "mistake": "Writing 132 m."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Exchange the 1 one for 10 tenths.",
+   "ask": "What is 5.28 ÷ 4?",
+   "look_for": {
+    "right": "1.32",
+    "mistake": "Writing 1.2 and dropping the remainder."
+   }
+  },
+  {
+   "n": 10,
+   "say": "There are no tenths to share.",
+   "ask": "What is 4.08 ÷ 4?",
+   "look_for": {
+    "right": "1.02",
+    "mistake": "Writing 1.2 and missing the 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use short division.",
+   "ask": "What is 6.45 ÷ 3?",
+   "look_for": {
+    "right": "2.15",
+    "mistake": "Writing 21.5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Exchange the leftover tenths.",
+   "ask": "What is 4.2 ÷ 4?",
+   "look_for": {
+    "right": "1.05",
+    "mistake": "Writing 1.5 or 1.2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Use 36 ÷ 6 = 6.",
+   "ask": "What is 0.36 ÷ 6?",
+   "look_for": {
+    "right": "0.6 and 0.06",
+    "mistake": "Writing 0.6."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 3.9 ÷ 3?",
+   "look_for": {
+    "right": "1: 1.3 · 2: 2.2 · 3: No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths place.",
+    "mistake": "Writing 13."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 4.12 ÷ 2 equal to 2.6?",
+   "look_for": {
+    "right": "1: 1.3 · 2: 2.2 · 3: No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths place.",
+    "mistake": "Agreeing with Jo and missing the 0."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 7.32 ÷ 3?",
+   "look_for": {
+    "right": "1: 2.44 · 2: 20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
+    "mistake": "Writing 2.4 and dropping the remainder."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the whole-number fact.",
+   "ask": "Is 0.72 ÷ 9 equal to 0.8?",
+   "look_for": {
+    "right": "True (54 ÷ 6 = 9), False (0.72 ÷ 9 = 0.08), True (36 ÷ 4 = 9)",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Share the counters into 4 groups.",
+   "ask": "What is 8.4 ÷ 4?",
+   "look_for": {
+    "right": "2.1",
+    "mistake": "Writing 2.4."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use short division.",
+   "ask": "What is 25.6 ÷ 8?",
+   "look_for": {
+    "right": "3.2",
+    "mistake": "Writing 32."
+   }
+  },
+  {
+   "n": 20,
+   "say": "There is a 0 in the tenths.",
+   "ask": "What is 18.48 ÷ 6?",
+   "look_for": {
+    "right": "b) 3.08",
+    "mistake": "Choosing 3.8."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Divide, then subtract.",
+   "ask": "How much does each friend have left?",
+   "look_for": {
+    "right": "9.75 ÷ 5 = QR 1.95. 1.95 − 0.80 = QR 1.15 left",
+    "mistake": "Subtracting before dividing."
+   }
+  }
+ ]
+}

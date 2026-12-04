@@ -23,7 +23,7 @@ def other(half, cols, rows, vline, cell=34):
     return paper(cols=cols, rows=rows, cell=cell, draw=[dict(p=half, fill="blue")], vline=vline)
 
 
-TRI_H = [(4, 1), (4, 6), (1.5, 6)]                         # half of a triangle (left of the line x = 4)
+TRI_H = [(4, 1), (4, 6), (2, 6)]                           # half of a triangle (left of the line x = 4); base 2 squares (picture fixes: corner on a grid point)
 HOUSE_H = [(4, 1), (4, 6), (1, 6), (1, 3)]                 # half of a house shape
 RECT_H = [(1, 2), (4, 2), (4, 5), (1, 5)]                  # half of a rectangle
 ARROW_H = [(4, 1), (4, 6), (3, 6), (3, 3.5), (1, 3.5)]     # half of an arrow
@@ -70,7 +70,7 @@ L = dict(
              notes="SAY: “The dashed line splits it into 2 equal parts.” ASK: “How many parts do we color for a half?” (1.) Partners color 1 part."),
         dict(prompt="Draw a line to split the shape in half.", svg=one("cross", size=170, fill="#cdeac0", write=True), a="a line across the middle or up and down the middle",
              notes="ASK: “Fold it in your head. Do the parts match?” Try 2 lines: up and down and across. Both work."),
-        dict(prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right: the corner at (6.5, 6)",
+        dict(prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right: the corner at (6, 6)",
              notes="SAY: “The red line is the fold. The other half is the same, on the other side.” Count squares from the line together: 2 and a half across."),
     ],
     youdo=[
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The fraction symbol ½. Half of a group of objects (a later step). “The biggest piece.”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, length, counting, compare.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recognize a half (yesterday).</li><li>Equal or not equal parts.</li><li>Pick the shape that shows a half.</li></ul>
-<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, stay here. Run the TA pre-teach: fold and cut paper shapes and lay the parts on top of each other.</div>""",
+<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, stay here. Run the instructional assistant pre-teach: fold and cut paper shapes and lay the parts on top of each other.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>half</b> = 1 of 2 equal parts</li><li><b>equal parts</b> = parts that are the same size</li><li><b>fold</b> = bend it so one part is on top of the other</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? Now split it into 2 equal parts.”</li><li>“Fold it. Do the parts sit on top of each other?”</li><li>“Can you split it in half a different way?”</li></ul>
 <h4>Routine</h4><p>Fold it, open it, say it (“2 equal parts”), draw the line. Choral, partner, on your own.</p>""",
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         steps=["Look at the big part.", "Look at the small part.", "Are they the same size? No."], tools=[tool("rectangle")],
         point="Equal means the same size.", say="“Is one part bigger?”", ell="Show “equal” with level hands.", tier2="Lay the 2 paper parts on top of each other.",
         watch="Saying yes because there are 2 parts. Response: “Is one part bigger?”",
-        stuck="Gate: if equal parts is shaky, run the TA pre-teach (fold and cut paper shapes) first."),
+        stuck="Gate: if equal parts is shaky, run the instructional assistant pre-teach (fold and cut paper shapes) first."),
     _gd(intro="In this problem we find the square that shows a half.",
         steps=["Look at square A.", "Look at square B.", "Circle the square with equal parts."], tools=[tool("square")],
         point="The shaded part and the white part must be equal.", say="“Is the shaded part the same size as the white part?”",
@@ -419,7 +419,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use paper to show a line to split the book in half.', correct_when='Builds it: a line across the middle (or up and down the middle)', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
         dict(mode='build', prompt='Use paper to show half of the rectangle.', correct_when='Builds it: color one of the 2 parts', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2, 'shade': 1}),
         dict(mode='build', prompt='Use paper to show a line to split the shape in half.', correct_when='Builds it: a line across the middle or up and down the middle', tool={'k': 'partition', 'shape': 'square', 'parts': 2}),
-        dict(mode='build', prompt='Use counters to show the other half of the triangle.', correct_when='Builds it: a matching half on the right: the corner at (6.5, 6)', tool={'k': 'grid', 'cols': 8, 'rows': 7}),
+        dict(mode='build', prompt='Use counters to show the other half of the triangle.', correct_when='Builds it: a matching half on the right: the corner at (6, 6)', tool={'k': 'grid', 'cols': 8, 'rows': 7}),
     ],
     "youdo": [
         dict(mode='build', prompt='Use paper to show a line to split the ball in half.', correct_when='Builds it: any line through the middle', tool={'k': 'partition', 'shape': 'circle', 'parts': 2}),

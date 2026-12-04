@@ -1,0 +1,194 @@
+{
+ "slug": "g5-solve-problems-with-two-unknowns",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find 2 unknowns from a sum and a difference, using a bar model.",
+   "ask": "If a + b = 30 and a is 4 more, what do we do first?",
+   "look_for": {
+    "right": "Take away the difference: 30 − 4 = 26.",
+    "mistake": "Halves the sum: a = 15, b = 15."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many meters are in 2 km?",
+   "look_for": {
+    "right": "1: 8 · 2: 2,000 · 3: 3,913 · 4: 4.7",
+    "mistake": "Writing 200 for box 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 6,432 − 2,519?",
+   "look_for": {
+    "right": "1: 8 · 2: 2,000 · 3: 3,913 · 4: 4.7",
+    "mistake": "Writing 4,087: takes the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 32 − 2?",
+   "look_for": {
+    "right": "5: 6 · 6: a · 7: 10",
+    "mistake": "Writing 11 for problem 7: does 32 ÷ 3 first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "If a is 5 more than b, which bar is longer?",
+   "look_for": {
+    "right": "5: 6 · 6: a · 7: 10",
+    "mistake": "Choosing b for problem 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Take away the difference, halve, then add the difference back.",
+   "ask": "What are the two bars equal to after we take away 4?",
+   "look_for": {
+    "right": "26, so each bar is 13.",
+    "mistake": "Forgets to add the 4 back to a."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Take away the 4 first.",
+   "ask": "What is 26 ÷ 2?",
+   "look_for": {
+    "right": "26; 13; 17",
+    "mistake": "Writing a = 13 and b = 17: adds 4 to the wrong one."
+   }
+  },
+  {
+   "n": 8,
+   "say": "q is double p, so there are 3 equal parts.",
+   "ask": "What is 36 ÷ 3?",
+   "look_for": {
+    "right": "12; 12; 24",
+    "mistake": "Dividing by 2: p = 18."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The second bag has 2 more bananas.",
+   "ask": "What do 2 bananas cost?",
+   "look_for": {
+    "right": "banana QR 2; apple QR 1",
+    "mistake": "Writing banana QR 4: forgets there are 2 extra bananas."
+   }
+  },
+  {
+   "n": 10,
+   "say": "d is the smaller one.",
+   "ask": "What is 16 ÷ 2?",
+   "look_for": {
+    "right": "16; 8; 12",
+    "mistake": "Writing d = 12 and c = 8: swaps them."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Draw 2 bars; one has 13 more.",
+   "ask": "What is 51 − 13?",
+   "look_for": {
+    "right": "51 − 13 = 38, 38 ÷ 2 = 19: f = 19, e = 32",
+    "mistake": "Writing e = 19: forgets to add the 13 back."
+   }
+  },
+  {
+   "n": 12,
+   "say": "x is 3 times y, so there are 4 equal parts.",
+   "ask": "What is 16 ÷ 4?",
+   "look_for": {
+    "right": "a) y = 4 (4 equal parts, 16 ÷ 4)",
+    "mistake": "Choosing b) y = 8: halves 16."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Tiny halved without taking away the difference.",
+   "ask": "What is 40 − 6?",
+   "look_for": {
+    "right": "False. The bars are not equal. 40 − 6 = 34, 34 ÷ 2 = 17: b = 17, a = 23.",
+    "mistake": "Saying True: halves 40."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 17 − 5?",
+   "look_for": {
+    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: 2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
+    "mistake": "Writing 720 g for 4: thinks 3 parts = 240 g."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many parts is 240 g?",
+   "look_for": {
+    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: 2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
+    "mistake": "Writing 12 and 28 for 3: halves 40 first."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 13 − 5?",
+   "look_for": {
+    "right": "b = 4; a = 9",
+    "mistake": "Writing 6.5 and 6.5: halves 13."
+   }
+  },
+  {
+   "n": 17,
+   "say": "s is half of r, so there are 3 equal parts.",
+   "ask": "What is 18 ÷ 3?",
+   "look_for": {
+    "right": "s = 6; r = 12",
+    "mistake": "Writing s = 9: halves 18."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check each pair: y must be double x.",
+   "ask": "Is 2 double 4?",
+   "look_for": {
+    "right": "x = 3, y = 6 and x = 5, y = 10",
+    "mistake": "Circling x = 4, y = 2: x is double y."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The second set has 2 more rulers.",
+   "ask": "What do 2 rulers cost?",
+   "look_for": {
+    "right": "2 rulers = QR 6, so 1 ruler = QR 3; 1 pen = QR 6",
+    "mistake": "Writing ruler QR 6: forgets there are 2 extra rulers."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The difference is 56.",
+   "ask": "What is 184 − 56?",
+   "look_for": {
+    "right": "184 − 56 = 128, 128 ÷ 2 = 64: y = 64, x = 120",
+    "mistake": "Writing x = 64 and y = 120: swaps them."
+   }
+  },
+  {
+   "n": 21,
+   "say": "q is double p, so there are 3 equal parts.",
+   "ask": "What is 30 ÷ 3?",
+   "look_for": {
+    "right": "p = 10; q = 20",
+    "mistake": "Writing p = 15: halves 30."
+   }
+  }
+ ]
+}

@@ -29,7 +29,7 @@ L = dict(
     ccss="K.MD (readiness: time words)",
     wrm="WRM Year 1 · Summer Block 6 · Step 1",
     prereq=[
-        dict(q=wq("What do we do first?", rc(["bed", "wake"], s=120)) + choices(["bed", "wake up"]), a="wake up", slide="What do we do first: go to bed or wake up?"),
+        dict(q=wq("In the morning, what do we do first?", rc(["bed", "wake"], s=120)) + choices(["bed", "wake up"]), a="wake up", slide="In the morning, what do we do first: go to bed or wake up?"),
         dict(q=wq("What number comes <b>after</b> 6?") + choices([5, 7]), a="7", slide="What number comes after 6: 5 or 7?"),
         dict(q=wq("What number comes <b>before</b> 9?") + choices([8, 10]), a="8", slide="What number comes before 9: 8 or 10?"),
     ],

@@ -88,7 +88,7 @@ L["guide"] = guide(
     avoid="Degrees and the protractor (later). Calling only “L” shapes right angles.",
     strands=["multiply (fluency)", "turns (last week)", "subtract (last month)", "add (last term)"],
     checks=["4 quarter turns make a full turn.", "A rectangle has 4 corners.", "2 quarter turns make a half turn."],
-    gate="if quarter and half turns are not secure, go back to turns (the last step). Run the TA pre-teach: make the checker and test the corners of a book.",
+    gate="if quarter and half turns are not secure, go back to turns (the last step). Run the instructional assistant pre-teach: make the checker and test the corners of a book.",
     vocab=[("angle", "the turn between 2 lines that meet"), ("right angle", "a quarter turn: a square corner"),
            ("right-angle checker", "a folded paper corner to test angles")],
     words=["“Does the checker fit exactly?”", "“Is it still a right angle when it is turned?”", "“How many right angles make a full turn?”",

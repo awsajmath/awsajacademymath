@@ -1,0 +1,22 @@
+{"slug": "k-subtraction-take-away-cross-out-how-many-left",
+ "slides": [
+  {"n": 1, "say": "Today we will take away by crossing out.", "ask": "What will we learn today?", "look_for": {"right": "Take away by crossing out and count how many are left.", "mistake": "Counts the crossed-out ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars are there?", "look_for": {"right": "1: 7 · 2: the triangle (on the right) · 3: 20 · 4: 70", "mistake": "Counts a star twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the biggest number?", "look_for": {"right": "1: 7 · 2: the triangle (on the right) · 3: 20 · 4: 70", "mistake": "Circles 8 (the biggest digit)."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "How many apples are there?", "look_for": {"right": "A: 6 · B: 5 · C: 1", "mistake": "Counts an apple twice."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is the other part?", "look_for": {"right": "A: 6 · B: 5 · C: 1", "mistake": "C: writes 7, adds 4 and 3."}},
+  {"n": 6, "say": "Let's learn 3 words: take away, left, whole.", "ask": "What does “take away” mean?", "look_for": {"right": "Take away means some go away.", "mistake": "Thinks take away means more come."}},
+  {"n": 7, "say": "Here are 5 birds.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 2.", "mistake": "Says 5: gives the whole, not how many are left."}},
+  {"n": 8, "say": "Here are 7 apples.", "ask": "What goes in the box?", "look_for": {"right": "Cross out 5. First 7, then 5 taken away, now 2.", "mistake": "Crosses out 4 or 6: miscounts the ones that go."}},
+  {"n": 9, "say": "6 children are on the bus.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 4.", "mistake": "Writes 2: counts the children who got off."}},
+  {"n": 10, "say": "Here are 7 cars.", "ask": "Is Tiny right?", "look_for": {"right": "False. Now there are 5.", "mistake": "Agrees with Tiny: adds 7 and 2, does not take away."}},
+  {"n": 11, "say": "A ten frame has 8 counters.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 5.", "mistake": "Writes 2: counts the empty squares."}},
+  {"n": 12, "say": "A full ten frame has 10 counters.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 6.", "mistake": "Writes 4: counts the ones taken away."}},
+  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "What goes in the box?", "look_for": {"right": "1: Now there are 4. · 2: Now there are 3. · 3: 5 − 4 = 1 · 4: Cross out 4. First 9, then 4 taken away, now 5.", "mistake": "Box 1: writes 5, forgets the frog that jumps away."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Now there are 4. · 2: Now there are 3. · 3: 5 − 4 = 1 · 4: Cross out 4. First 9, then 4 taken away, now 5.", "mistake": "Box 1: writes 5, forgets the frog that jumps away."}},
+  {"n": 15, "say": "Show me what you learned today.", "ask": "What goes in the box?", "look_for": {"right": "Cross out 4. Now there are 2.", "mistake": "Writes 4: counts the crossed-out cookies."}},
+  {"n": 16, "say": "A full ten frame has 10 counters.", "ask": "What goes in the box?", "look_for": {"right": "Now there are 6.", "mistake": "Writes 4: counts the ones taken away."}},
+  {"n": 17, "say": "Here are 8 candies.", "ask": "Is Kim right?", "look_for": {"right": "True. 8 take away 3 leaves 5.", "mistake": "Circles False without counting."}},
+  {"n": 18, "say": "3 are left and 2 were taken away.", "ask": "How many were there first?", "look_for": {"right": "5", "mistake": "Writes 1: takes 2 from 3 instead of adding."}},
+  {"n": 19, "say": "Let's finish the story.", "ask": "What goes in the box?", "look_for": {"right": "2", "mistake": "Writes 8: adds 5 and 3."}}
+ ]}

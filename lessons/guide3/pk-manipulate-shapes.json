@@ -1,0 +1,18 @@
+{"slug": "pk-manipulate-shapes",
+ "slides": [
+  {"n": 1, "say": "Today we slide, turn and flip shapes to fit.", "ask": "Is a turned triangle still a triangle?", "look_for": {"right": "Yes, it is still a triangle.", "mistake": "Thinks a turned shape is a new shape."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many cookies are left?", "look_for": {"right": "1: 5 · 2: 4 cookies · 3: 12 · 4: the blue circle", "mistake": "Counts all 6 cookies, not the ones left."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after red?", "look_for": {"right": "1: 5 · 2: 4 cookies · 3: 12 · 4: the blue circle", "mistake": "Circles red: repeats the last color."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one is the triangle?", "look_for": {"right": "A: the triangle (on the right) · B: the 2 triangles", "mistake": "Circles the square: does not count the corners."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Is the turned one a triangle?", "look_for": {"right": "A: the triangle (on the right) · B: the 2 triangles", "mistake": "Circles only the triangle that points up."}},
+  {"n": 6, "say": "We can slide, turn or flip a shape.", "ask": "Is it still the same shape?", "look_for": {"right": "Yes, it is still the same shape.", "mistake": "Thinks a flipped shape is a different shape."}},
+  {"n": 7, "say": "I slide the square and turn the triangle.", "ask": "Where does the triangle go?", "look_for": {"right": "Turn the triangle point up, then slide it onto the roof.", "mistake": "Calls the turned triangle a new shape."}},
+  {"n": 8, "say": "I flip the shape over.", "ask": "Does it fit now?", "look_for": {"right": "Flip the shape over; then it fits the boat.", "mistake": "Turns it again and again, but never flips it."}},
+  {"n": 9, "say": "Let's make a square with 2 triangles.", "ask": "Which way must the triangle go?", "look_for": {"right": "Turn it so its square corner is at the bottom right.", "mistake": "Leaves a gap and says it fits."}},
+  {"n": 10, "say": "Count the sides of the space.", "ask": "Which piece fits the space?", "look_for": {"right": "The triangle: turn it to fit.", "mistake": "Picks the square: does not count the sides."}},
+  {"n": 11, "say": "Let's post the triangle.", "ask": "Which slot does it go in?", "look_for": {"right": "The triangle slot (in the middle); turn it point up.", "mistake": "Pushes hard instead of turning it."}},
+  {"n": 12, "say": "Make your own picture with 4 pieces.", "ask": "How did you move each shape?", "look_for": {"right": "Any picture: I turned it, I slid it or I flipped it.", "mistake": "Says moved it, not slide, turn or flip."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which shape fits the space?", "look_for": {"right": "1: the triangle · 2: the square slot (on the right) · 3: the square and the triangle · 4: the blue-green piece", "mistake": "Circles the rectangle for the space."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which piece needs a flip?", "look_for": {"right": "1: the triangle · 2: the square slot (on the right) · 3: the square and the triangle · 4: the blue-green piece", "mistake": "Circles the triangle slot for the square."}},
+  {"n": 15, "say": "Choose a shape and make it fit.", "ask": "How did you move it?", "look_for": {"right": "The triangle: I turned it.", "mistake": "Circles the square: does not match the 3 sides."}}
+ ]}

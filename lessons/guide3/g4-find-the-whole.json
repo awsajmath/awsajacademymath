@@ -1,0 +1,185 @@
+{
+ "slug": "g4-find-the-whole",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the whole when I know a fraction of it.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the whole when I know a fraction of it.",
+    "mistake": "Divides the part by the denominator: says if 2/7 is 20, the whole is 20 ÷ 7."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which number is a factor of 24: 5, 7 or 8?",
+   "look_for": {
+    "right": "1: 54 · 2: 30 · 3: 633 · 4: 8",
+    "mistake": "Picks 5 or 7: does not check the times tables."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which number is a factor of 24: 5, 7 or 8?",
+   "look_for": {
+    "right": "1: 54 · 2: 30 · 3: 633 · 4: 8",
+    "mistake": "Picks 5 or 7: does not check the times tables."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "5: 30 · 6: 10 · 7: 5",
+    "mistake": "Writes 80: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "5: 30 · 6: 10 · 7: 5",
+    "mistake": "Writes 80: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "If 1/4 is 5, what is the whole?",
+   "look_for": {
+    "right": "5 × 4 = 20.",
+    "mistake": "Writes 5: thinks the part is the whole."
+   }
+  },
+  {
+   "n": 7,
+   "say": "1 part is 5, and there are 4 parts.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: thinks the part is the whole."
+   }
+  },
+  {
+   "n": 8,
+   "say": "2 parts are 6, so 1 part is 3.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "3. 3 × 5 = 15.",
+    "mistake": "Writes 30: multiplies 6 by 5 without finding 1 part."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Write 8 in each part of the bar.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "8, 8. The whole is 24.",
+    "mistake": "Writes 8: thinks the part is the whole."
+   }
+  },
+  {
+   "n": 10,
+   "say": "3 parts are 30, so 1 part is 10.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "10. 40.",
+    "mistake": "Writes 120: multiplies 30 by 4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "20 is 2 parts, not 1 part.",
+   "ask": "Is Ali right?",
+   "look_for": {
+    "right": "No. 2 parts are 20, so 1 part is 20 ÷ 2 = 10. The whole is 10 × 7 = 70.",
+    "mistake": "Agrees with Ali: divides 20 by 7."
+   }
+  },
+  {
+   "n": 12,
+   "say": "3,000 m is 2 parts, so 1 part is 1,500 m.",
+   "ask": "How long is the race?",
+   "look_for": {
+    "right": "4,500 m (3,000 ÷ 2 = 1,500, 1,500 × 3 = 4,500)",
+    "mistake": "Writes 9,000 m: multiplies 3,000 by 3."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 30 · 2: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 3: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
+    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 30 · 2: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 3: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
+    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the whole if 1/5 is 9?",
+   "look_for": {
+    "right": "1: 45 (9 × 5) · 2: 4. 28 (4 × 7).",
+    "mistake": "Divides 9 by 5 instead of multiplying."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find 1 part first.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "15. 45.",
+    "mistake": "Writes 90: multiplies 30 by 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Multiply 1 part by the denominator.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "56 (7 × 8)",
+    "mistake": "Writes 15: adds 7 + 8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find 1 part first in each one.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "True. False (18). True.",
+    "mistake": "Says True for 2/3 is 12: multiplies 12 by 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The 100 ml left is 1 quarter.",
+   "ask": "How much juice was in the full bottle?",
+   "look_for": {
+    "right": "100 ml is 1/4. Whole: 100 × 4 = 400 ml.",
+    "mistake": "Writes 133 ml: uses the 3/4 for the 100 ml."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the whole, then take away the books.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "600 ÷ 2 = 300. Whole: 300 × 5 = QR 1,500. Left: 1,500 − 600 = QR 900.",
+    "mistake": "Stops at QR 1,500 and does not find what is left."
+   }
+  }
+ ]
+}

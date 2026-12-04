@@ -1,0 +1,22 @@
+{"slug": "g3-comparison-sum-and-difference",
+ "slides": [
+  {"n": 1, "say": "Today we find the total and the difference from a graph.", "ask": "Do we add or subtract for how many more?", "look_for": {"right": "We subtract to find how many more.", "mistake": "Adds for every question."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 6?", "look_for": {"right": "1: 54 · 2: 6:00 · 3: 16 · 4: 227", "mistake": "Writes 8:00 for 18:00: reads the 8."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 503 − 276?", "look_for": {"right": "1: 54 · 2: 6:00 · 3: 16 · 4: 227", "mistake": "Writes 373 for 503 − 276: takes the smaller digit from the bigger."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many more is 9 than 4?", "look_for": {"right": "5: 5 · 6: 6 · 7: >", "mistake": "Writes 13 for problem 5: adds instead of compares."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What does the scale go up in?", "look_for": {"right": "5: 5 · 6: 6 · 7: >", "mistake": "Writes 3 for problem 6: counts gridlines, not the scale."}},
+  {"n": 6, "say": "Read the scale, read the values, then add or subtract.", "ask": "What do we do for in all?", "look_for": {"right": "We add for in all.", "mistake": "Reads the bars without checking the scale."}},
+  {"n": 7, "say": "I find how many more hours on Monday than Friday.", "ask": "What is 7 − 3?", "look_for": {"right": "4", "mistake": "Writes 10: adds instead of subtracts."}},
+  {"n": 8, "say": "I add the hours for every day.", "ask": "How many hours on Thursday?", "look_for": {"right": "19 hours", "mistake": "Skips Thursday because its bar is 0."}},
+  {"n": 9, "say": "Each picture shows 4 points.", "ask": "How many points does Team C have?", "look_for": {"right": "13", "mistake": "Writes 3: counts the pictures, not the points."}},
+  {"n": 10, "say": "Let's compare Team A and Team C.", "ask": "Which row is longer?", "look_for": {"right": "< (6 is less than 13)", "mistake": "Circles greater than: points the sign the wrong way."}},
+  {"n": 11, "say": "Let's add the points for all 4 teams.", "ask": "How many points does each picture show?", "look_for": {"right": "6 + 6 + 13 + 7 = 32 points", "mistake": "Writes 8: adds the pictures, not the points."}},
+  {"n": 12, "say": "Find how many more votes for Green than Blue.", "ask": "Is the Green bar on 12 or between 12 and 16?", "look_for": {"right": "5", "mistake": "Reads Green as 12, on the gridline below."}},
+  {"n": 13, "say": "Now do the problems on page 4.", "ask": "How many children chose banana?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Writes 10 for banana: counts gridlines, not the scale."}},
+  {"n": 14, "say": "Let's check your answers.", "ask": "What is half of 46?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Says True for box 4: thinks the tallest bar is more than half."}},
+  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 5 − 3?", "look_for": {"right": "1: 2 · 2: 11", "mistake": "Writes 8 for box 1: adds instead of subtracts."}},
+  {"n": 16, "say": "Find how many fewer chose grape than orange.", "ask": "What is 8 − 6?", "look_for": {"right": "2", "mistake": "Writes 14: adds; fewer also means subtract."}},
+  {"n": 17, "say": "Compare apple and orange.", "ask": "Which bar is taller?", "look_for": {"right": "> (12 is greater than 8)", "mistake": "Circles less than: points the sign the wrong way."}},
+  {"n": 18, "say": "Add each pair of fruits.", "ask": "What is 12 + 8?", "look_for": {"right": "a) apple and orange", "mistake": "Circles c: apple and grape make 18, not 20."}},
+  {"n": 19, "say": "Add apple and grape, then compare with orange.", "ask": "What is 18 − 8?", "look_for": {"right": "10 more", "mistake": "Stops at 18: does not compare with orange."}}
+ ]}

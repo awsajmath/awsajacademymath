@@ -55,11 +55,56 @@ def shifted(num, k):
     return ip + ("." + fp if fp else "")
 
 
+HOP_GAP = 7                  # px: each hop starts this far past a column center and lands this far before the next
+HOP_HEAD_L, HOP_HEAD_W = 13, 7.5
+
+
+def _halo(x, y, t, fs, fill=ORANGE, anchor="middle"):
+    """text with a white edge, readable where it crosses the decimal line or a column guide."""
+    return (f'<text x="{x:.1f}" y="{y:.1f}" font-family="{F}" font-size="{fs}" font-weight="700" fill="{fill}" '
+            f'text-anchor="{anchor}" stroke="white" stroke-width="6" stroke-linejoin="round" paint-order="stroke">{t}</text>')
+
+
+def hop(x1, x2, yb, ry, color=ORANGE, sw=3):
+    """One hop: half an ellipse above the line yb from x1 to x2, height ry. The arrowhead's tip is exactly the arc's
+    end point; the head lies along the chord from the point on the arc one head length back, and the stroke stops
+    inside the head, so the head sits on the end of the curve. Returns (svg, tip, start)."""
+    import math
+    cx, rx = (x1 + x2) / 2, abs(x2 - x1) / 2
+    s = 1 if x2 > x1 else -1
+    P = lambda t: (cx - s * rx * math.cos(t), yb - ry * math.sin(t))   # t = 0 at x1, pi at x2
+    tip = P(math.pi)
+    lo, hi = 0.0, math.pi
+    for _ in range(60):
+        m = (lo + hi) / 2
+        q = P(m)
+        if math.hypot(tip[0] - q[0], tip[1] - q[1]) > HOP_HEAD_L: lo = m
+        else: hi = m
+    base = P(lo)
+    stop = P(lo + 0.25 * (math.pi - lo))
+    d = f'M {x1:.2f} {yb:.2f} A {rx:.2f} {ry:.2f} 0 0 {1 if s > 0 else 0} {stop[0]:.2f} {stop[1]:.2f}'
+    ux, uy = (tip[0] - base[0]) / HOP_HEAD_L, (tip[1] - base[1]) / HOP_HEAD_L
+    px, py = -uy, ux
+    pts = (f'{tip[0]:.2f},{tip[1]:.2f} {base[0] + px * HOP_HEAD_W:.2f},{base[1] + py * HOP_HEAD_W:.2f} '
+           f'{base[0] - px * HOP_HEAD_W:.2f},{base[1] - py * HOP_HEAD_W:.2f}')
+    return (f'<path data-hop="1" d="{d}" fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round"/>'
+            f'<polygon data-hophead="1" points="{pts}" fill="{color}"/>')
+
+
+def _tw(t, fs):
+    """rough width in px of bold Andika text."""
+    return sum(.36 if c in ",.:;! " else .62 if c.isupper() or c in "×÷?" else .55 for c in t) * fs
+
+
 def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, rh=60, band=70, model=False):
-    """Place value chart: num in the top row, num × 10^k (k < 0: ÷) in the bottom row, with an arrow from every
-    digit to its new column. The decimal point is a fixed dot on the Ones | Tenths line in both rows.
-    Zeros that only hold a place are gray on top and orange in the answer. show=False leaves the bottom row
-    empty for students to write in. span = (highest, lowest) exponent of the columns."""
+    """Place value chart: num in the top row, num × 10^k (k < 0: ÷) in the row under it. The decimal point is a
+    fixed dot on the Ones | Tenths line in both rows. Zeros that only hold a place are gray on top and orange in the
+    answer. show=False leaves the bottom row empty for students to write in. span = (highest, lowest) exponent.
+    Tim, 4 Dec (handoff/mockups/hops/variant-1b): the leading digit (ringed) hops one place at a time, one
+    semicircle per place, each hop labeled "× 10" or "÷ 10" and the move named above ("× 100: 2 places left"); the
+    caption says every digit moves. Hops never touch: each starts HOP_GAP px past a column center and lands HOP_GAP px
+    before the next. When op hides the answer ("× ?", "? 10") the hops are labeled "?" and the move is not named.
+    arrows=False draws no hops (students draw them): the chart keeps its old layout with op beside the rows."""
     ds = _digits(num)
     real = _real(ds)
     moved = {e + k: d for e, d in ds if e in real}
@@ -69,13 +114,37 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
         span = (max(exps), min(exps))
     hi, lo = span
     cols = list(range(hi, lo - 1, -1))
-    lw = 112 if op else 12
+    hops = bool(arrows and k)
+    n = abs(k)
+    hide = bool(op and "?" in op)
+    word = "left" if k > 0 else "right"
+    places = f"{n} place{'s' if n != 1 else ''} {word}"
+    if hops:
+        opt = op or (("× " if k > 0 else "÷ ") + f"{10 ** n:,}")
+        big = opt if hide else f"{opt}: {places}"
+        cap = ("Every digit moves the same number of places." if hide else f"Every digit moves {places}.")
+        bfs, cfs = 24, 18
+        chart_w = cw * len(cols)
+        need = max(_tw(big, bfs) + 4, _tw(cap, cfs))
+        lw = 12 + max(0, (need - chart_w) / 2)
+    else:
+        lw = 112 if op else 12
     hh = 42
-    y1 = 4 + hh
-    y2 = y1 + rh + band
-    Wd = lw + cw * len(cols) + 8
-    H = y2 + rh + 8
+    r = cw / 2
+    if hops:
+        hop_band = (r - HOP_GAP) + 10 + 30 + 34                     # hops, per-hop labels, the big label
+        yband = 4 + hh
+        y1 = yband + hop_band
+        y2 = y1 + rh
+        H = y2 + rh + 12 + cfs + 6
+        Wd = max(lw * 2 + chart_w, lw + chart_w + 8)
+    else:
+        y1 = 4 + hh
+        y2 = y1 + rh + band
+        H = y2 + rh + 8
+        Wd = lw + cw * len(cols) + 8
     x = lambda e: lw + (hi - e) * cw
+    cxe = lambda e: x(e) + cw / 2
     body = ""
     for e in cols:
         lab, fill = PV[e]
@@ -83,32 +152,36 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
         body += _t(x(e) + cw / 2, 4 + hh / 2 + 8, lab, 21 if len(lab) < 4 else 18)
         for yy in (y1, y2):
             body += f'<rect x="{x(e)}" y="{yy}" width="{cw}" height="{rh}" fill="white" stroke="#222" stroke-width="2"/>'
-        if e != hi:
+        if hops:                                                       # the columns carry on through the hop band
+            if e != hi:
+                body += f'<line x1="{x(e)}" y1="{4 + hh}" x2="{x(e)}" y2="{y1}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
+        elif e != hi:
             body += f'<line x1="{x(e)}" y1="{y1 + rh}" x2="{x(e)}" y2="{y2}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
+    if hops:
+        for xx in (x(hi), x(lo) + cw):
+            body += f'<line x1="{xx}" y1="{4 + hh}" x2="{xx}" y2="{y1}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
     # the decimal point: fixed on the Ones | Tenths line
     if hi >= 0 > lo:
         px = x(-1)
         body += f'<line x1="{px}" y1="4" x2="{px}" y2="{y2 + rh}" stroke="#222" stroke-width="3.5"/>'
         for yy in (y1, y2):
-            body += f'<circle cx="{px}" cy="{yy + rh * 0.74}" r="7" fill="#222"/>'
+            body += f'<circle cx="{px}" cy="{yy + rh * 0.74}" r="12" fill="#222"/>'   # Tim, 4 Dec: about 3x
     # top row
     for e, d in ds:
         body += _t(x(e) + cw / 2, y1 + rh / 2 + fs * 0.36, d, fs, fill="#222" if e in real else GREY)
-    # arrows
-    if arrows and k:
-        for e, d in ds:
-            if e not in real:
-                continue
-            x1, x2 = x(e) + cw / 2, x(e + k) + cw / 2
-            ya, yb = y1 + rh + 6, y2 - 6
-            import math
-            a = math.atan2(yb - ya, x2 - x1)
-            # the line runs into the head along the arrow (it used to stop straight above the tip, so the heads looked bent)
-            body += f'<line x1="{x1:.1f}" y1="{ya}" x2="{x2 - 10 * math.cos(a):.1f}" y2="{yb - 10 * math.sin(a):.1f}" stroke="{ORANGE}" stroke-width="3"/>'
-            p1 = (x2 - 16 * math.cos(a - 0.45), yb - 16 * math.sin(a - 0.45))
-            p2 = (x2 - 16 * math.cos(a + 0.45), yb - 16 * math.sin(a + 0.45))
-            body += f'<polygon points="{x2:.1f},{yb} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}" fill="{ORANGE}"/>'
-    if op:
+    if hops:
+        step = 1 if k > 0 else -1
+        e0 = max(real)                                                  # the leading digit hops
+        yb = y1 - 4
+        for i in range(n):
+            a, b = cxe(e0 + i * step), cxe(e0 + (i + 1) * step)
+            d = -1 if b < a else 1                                      # direction on the page
+            body += hop(a + d * HOP_GAP, b - d * HOP_GAP, yb, r - HOP_GAP)
+            body += _halo((a + b) / 2, yb - (r - HOP_GAP) - 10, "?" if hide else ("× 10" if k > 0 else "÷ 10"), 17)
+        body += _halo(x(hi) + 2, yb - (r - HOP_GAP) - 40, big, bfs, anchor="start")
+        body += f'<circle cx="{cxe(e0):.1f}" cy="{y1 + rh / 2:.1f}" r="{rh / 2 - 9}" fill="none" stroke="{ORANGE}" stroke-width="2.5"/>'
+        body += _t(lw + chart_w / 2, y2 + rh + 12 + cfs * .8, cap, cfs, w="400", fill="#333")
+    elif op:
         body += _t(lw / 2 + 2, y1 + rh + band / 2 + 10, op, 28, fill=ORANGE)
     # bottom row (model=True with show=False: the row is part of the model, its places in grey; strand tests write below)
     if model and not show:

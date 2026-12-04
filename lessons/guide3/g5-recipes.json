@@ -1,0 +1,194 @@
+{
+ "slug": "g5-recipes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we scale recipes up and down.",
+   "ask": "What do we do to every ingredient?",
+   "look_for": {
+    "right": "Multiply or divide it by the same number.",
+    "mistake": "Changing only one ingredient."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "If red : blue is 2 : 3 and there are 10 red, how many blue?",
+   "look_for": {
+    "right": "1: 54 · 2: 15 · 3: 2,500 · 4: 15",
+    "mistake": "Writing 11 by adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many grams is 2 kg 500 g?",
+   "look_for": {
+    "right": "1: 54 · 2: 15 · 3: 2,500 · 4: 15",
+    "mistake": "Writing 2,005 or 250."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many apples go with 12 lemons?",
+   "look_for": {
+    "right": "5: 3 · 6: 2 · 7: 300 g",
+    "mistake": "Writing 48 by multiplying."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is double 150 g?",
+   "look_for": {
+    "right": "5: 3 · 6: 2 · 7: 300 g",
+    "mistake": "Writing 250 g."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiply or divide every amount by the same number.",
+   "ask": "What is 2 × 600 mL?",
+   "look_for": {
+    "right": "1,200 mL",
+    "mistake": "Doubling only the onions."
+   }
+  },
+  {
+   "n": 7,
+   "say": "8 people is double 4 people.",
+   "ask": "How much water for 8 people?",
+   "look_for": {
+    "right": "4 onions; 1,200 mL water",
+    "mistake": "Doubling only the onions."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 1 person first.",
+   "ask": "How many carrots for 6 people?",
+   "look_for": {
+    "right": "2 carrots; 12 carrots",
+    "mistake": "Writing 8 by adding 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Double 4 people, then add 2 people.",
+   "ask": "How much flour for 10 people?",
+   "look_for": {
+    "right": "400 g; 100 g; 500 g",
+    "mistake": "Writing 2,000 g by using × 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "6 people is 3 times 2 people.",
+   "ask": "How much rice and water?",
+   "look_for": {
+    "right": "450 g rice; 900 mL water",
+    "mistake": "Multiplying only the rice."
+   }
+  },
+  {
+   "n": 11,
+   "say": "6 people is half of 12 people.",
+   "ask": "How much flour for 6 people?",
+   "look_for": {
+    "right": "÷ 2; 150 g",
+    "mistake": "Writing 600 g by doubling."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Every ingredient is doubled.",
+   "ask": "Is Ali right?",
+   "look_for": {
+    "right": "600 · False: every ingredient is doubled, 4 eggs AND 600 mL milk",
+    "mistake": "Agreeing with 300 mL milk."
+   }
+  },
+  {
+   "n": 13,
+   "say": "9 people is 3 times 3 people.",
+   "ask": "How many tomatoes for 9 people?",
+   "look_for": {
+    "right": "b) 18 (× 3)",
+    "mistake": "Choosing 12 by adding 6."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many grams of chickpeas for 4 people?",
+   "look_for": {
+    "right": "1: 200 g · 2: 400 g; 4 eggs · 3: × 3; 24 g tea; 1,200 mL milk · 4: 16 (200 ÷ 50 = 4; 4 × 4 = 16)",
+    "mistake": "Writing 102 g by adding 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much tea and milk for 12 cups?",
+   "look_for": {
+    "right": "1: 200 g · 2: 400 g; 4 eggs · 3: × 3; 24 g tea; 1,200 mL milk · 4: 16 (200 ÷ 50 = 4; 4 × 4 = 16)",
+    "mistake": "Multiplying only the tea."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How much butter and oats for 5 flapjacks?",
+   "look_for": {
+    "right": "100 g; 180 g",
+    "mistake": "Halving only the butter."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Halve every amount.",
+   "ask": "What are the amounts for 2 people?",
+   "look_for": {
+    "right": "100 g; 1 egg; 150 mL",
+    "mistake": "Halving only the flour."
+   }
+  },
+  {
+   "n": 18,
+   "say": "6 people is double 3 people.",
+   "ask": "Which amounts are for 6 people?",
+   "look_for": {
+    "right": "4 eggs and 300 g flour",
+    "mistake": "Circling 150 g flour."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find 2 people, then add it to 4 people.",
+   "ask": "How much butter for 6 people?",
+   "look_for": {
+    "right": "60 g; 180 g (120 + 60)",
+    "mistake": "Writing 122 g by adding 2."
+   }
+  },
+  {
+   "n": 20,
+   "say": "4 waffles is half of 8 waffles.",
+   "ask": "Is Mo right?",
+   "look_for": {
+    "right": "False. 4 waffles need 100 mL milk. Mo has only 70 mL.",
+    "mistake": "Checking only the flour."
+   }
+  },
+  {
+   "n": 21,
+   "say": "240 g is 4 times 60 g.",
+   "ask": "How many cookies can Amir make?",
+   "look_for": {
+    "right": "24 (240 ÷ 60 = 4; 6 × 4 = 24)",
+    "mistake": "Writing 4 and not multiplying by 6."
+   }
+  }
+ ]
+}

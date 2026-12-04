@@ -1,0 +1,176 @@
+{
+ "slug": "g5-solve-multi-step-problems",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we plan the steps to solve a word problem and check we answered the question.",
+   "ask": "What can you work out first?",
+   "look_for": {
+    "right": "A small fact I need for the next step.",
+    "mistake": "Uses the numbers in the order they appear and does one step only."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which number has only 2 factors: 21, 23 or 27?",
+   "look_for": {
+    "right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)",
+    "mistake": "Circling 27 because it is odd."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many hundredths are in 0.3?",
+   "look_for": {
+    "right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)",
+    "mistake": "Writes 3 for box 3: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many centimeters are in 4 m?",
+   "look_for": {
+    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
+    "mistake": "Choosing + for problem 6: adds 6 + 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which operation finds the eggs in 4 boxes?",
+   "look_for": {
+    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
+    "mistake": "Writes 40 for problem 7: uses 10 cm in a meter, not 100."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read it twice, then do one step at a time.",
+   "ask": "What does left or spare tell us to do?",
+   "look_for": {
+    "right": "Subtract.",
+    "mistake": "Adds whenever there are 2 numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the boxes of each fruit first.",
+   "ask": "How many 25 kg boxes make 300 kg?",
+   "look_for": {
+    "right": "300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
+    "mistake": "Adds 300 + 600 and stops."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find all the seats first, then subtract the people.",
+   "ask": "How many seats are on 6 coaches?",
+   "look_for": {
+    "right": "55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
+    "mistake": "Stops at 466 seats: answers a different question."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the length of one tile first.",
+   "ask": "What is 40 ÷ 5?",
+   "look_for": {
+    "right": "40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+    "mistake": "Uses 4 m as 4 cm."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the bags left first.",
+   "ask": "How many bags are left?",
+   "look_for": {
+    "right": "16 − 9 = 7 bags · 7 × 12 = 84 candies",
+    "mistake": "Takes 9 candies, not 9 bags: writes 183."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many pencils are in 5 packs?",
+   "look_for": {
+    "right": "1: 5 × 8 = 40 · 40 − 26 = 14 pencils · 2: 9 × 12 = 108 · 108 − 85 = 23 seats · 3: 3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles · 4: 5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more",
+    "mistake": "Dividing by 8 for 3: forgets Noor."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many people share the marbles?",
+   "look_for": {
+    "right": "1: 5 × 8 = 40 · 40 − 26 = 14 pencils · 2: 9 × 12 = 108 · 108 − 85 = 23 seats · 3: 3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles · 4: 5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more",
+    "mistake": "Writing 108 for 2: stops after the first step."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Do they eat 9 candies or 9 bags?",
+   "look_for": {
+    "right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes",
+    "mistake": "Writing 84 for 1: takes away 9 bags."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Find the cost of each fruit first.",
+   "ask": "What do 6 apples cost?",
+   "look_for": {
+    "right": "6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17",
+    "mistake": "Writing QR 3: adds the prices only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "15 minutes is a quarter of an hour.",
+   "ask": "How far does the car go in 1 hour?",
+   "look_for": {
+    "right": "13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles",
+    "mistake": "Writing 39 miles: does 13 × 3."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find the total cost, then compare with QR 20.",
+   "ask": "What do 7 pens cost?",
+   "look_for": {
+    "right": "7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
+    "mistake": "Saying Yes: forgets the pencils."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find what they save in 1 week first.",
+   "ask": "How much do they save each week?",
+   "look_for": {
+    "right": "3 + 4 = QR 7 a week · 7 × 13 = QR 91",
+    "mistake": "Writing QR 39: counts Ron only."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find what they save in 1 week first.",
+   "ask": "How many 7s are in 343?",
+   "look_for": {
+    "right": "3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks",
+    "mistake": "Divides 343 by 3 or by 4 only."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Every child needs a bottle, so round the packs up.",
+   "ask": "How many packs of 9 do we need?",
+   "look_for": {
+    "right": "Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper.",
+    "mistake": "Using 29 packs of 9: leaves 7 children out."
+   }
+  }
+ ]
+}

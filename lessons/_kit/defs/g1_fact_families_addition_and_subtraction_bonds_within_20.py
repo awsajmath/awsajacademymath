@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Demanding instant recall: a quick working-out strategy is enough. The word “commutative”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, compare, shapes, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 6 + 4 = 10.</li><li>Parts make the whole: 8 and 2 make 10.</li><li>Subtract a part: 10 − 7 = 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are shaky, stay there: build them on one ten frame first (TA pre-teach), then go to 20.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are shaky, stay there: build them on one ten frame first (instructional assistant pre-teach), then go to 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: the top circle</li><li><b>part</b> = some of the whole</li><li><b>fact family</b> = 3 numbers, 4 facts</li></ul>
 <h4>Teacher words</h4><ul><li>“Which number is the whole? Which are the parts?”</li><li>“Can you write that fact another way?”</li><li>“In a subtract fact, which number comes first?”</li></ul>
 <h4>Routine</h4><p>See it on the ten frames, put it in the part-whole model, say the stem, write the 4 facts. Choral, partner, alone.</p>""",

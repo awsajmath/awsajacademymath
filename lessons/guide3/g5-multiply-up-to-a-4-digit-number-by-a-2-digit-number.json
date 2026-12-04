@@ -1,0 +1,158 @@
+{
+ "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply a 4-digit number by a 2-digit number.",
+   "ask": "What goes in the ones when we multiply by the tens?",
+   "look_for": {
+    "right": "A 0 as a placeholder.",
+    "mistake": "Forgetting the placeholder 0."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the value of the 6 in 365,021?",
+   "look_for": {
+    "right": "1: 63 · 2: 60,000 · 3: 34 · 4: 8,381",
+    "mistake": "Saying 6,000."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,562 + 3,819?",
+   "look_for": {
+    "right": "1: 63 · 2: 60,000 · 3: 34 · 4: 8,381",
+    "mistake": "Writing 7,371 by forgetting to carry."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 147 × 6?",
+   "look_for": {
+    "right": "5: 882 · 6: 720 · 7: 43,452",
+    "mistake": "Writing 642 by forgetting to carry."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 × 60?",
+   "look_for": {
+    "right": "5: 882 · 6: 720 · 7: 43,452",
+    "mistake": "Writing 72."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiply by the ones, then by the tens, then add.",
+   "ask": "What is 1,207 × 6?",
+   "look_for": {
+    "right": "7,242",
+    "mistake": "Forgetting the carried 4: 7,202."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Add the 2 partial products.",
+   "ask": "What is 1,207 × 36?",
+   "look_for": {
+    "right": "7,242 + 36,210 = 43,452",
+    "mistake": "Writing 3,621 for 1,207 × 30 and missing the 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Estimate first: 4,000 × 30 = 120,000.",
+   "ask": "What is 4,267 × 34?",
+   "look_for": {
+    "right": "120,000; 17,068 + 128,010 = 145,078",
+    "mistake": "Missing the placeholder 0 in the second row."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Work out 356 × 7, then 356 × 40.",
+   "ask": "What is 356 × 47?",
+   "look_for": {
+    "right": "2,492; 14,240; 16,732",
+    "mistake": "Writing 1,424 for 356 × 40 without the 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Work out 1,235 × 3, then 1,235 × 50.",
+   "ask": "What is 1,235 × 53?",
+   "look_for": {
+    "right": "3,705; 61,750; 65,455",
+    "mistake": "Missing the placeholder 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "7 × 4 = 28.",
+   "ask": "Is Eva correct?",
+   "look_for": {
+    "right": "True. 7 × 4 = 28, so the ones digit is 8 (3,257 × 4 = 13,028).",
+    "mistake": "Saying false without checking the ones."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 4,036 × 24?",
+   "look_for": {
+    "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
+    "mistake": "Missing the placeholder 0."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the best estimate for 2,031 × 29?",
+   "look_for": {
+    "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
+    "mistake": "Rounding 29 down to 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 312 × 23?",
+   "look_for": {
+    "right": "1: 936; 6,240; 7,176 · 2: 2,580",
+    "mistake": "Writing 1,560 by missing the 0 in 6,240."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work out both products.",
+   "ask": "Which sign goes in the box?",
+   "look_for": {
+    "right": "< (46,139 < 58,899)",
+    "mistake": "Choosing > because 37 > 29."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find all the spaces, then subtract the cars.",
+   "ask": "How many empty spaces are there?",
+   "look_for": {
+    "right": "3,910; 2,660",
+    "mistake": "Stopping at 3,910."
+   }
+  },
+  {
+   "n": 17,
+   "say": "1,000 × 10 = 10,000.",
+   "ask": "Is Dexter right?",
+   "look_for": {
+    "right": "False; 10,000",
+    "mistake": "Saying true."
+   }
+  }
+ ]
+}

@@ -89,7 +89,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure liquid in liters. We find what each line is worth, then read the level."
 finish_warm(L, WARM4, "Give cubes for box 1, a dial scale picture for box 2, a number line in 5s for box 3 and a ten frame for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in litres"
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in liters"
 L["guide_url"] = "https://drive.google.com/file/d/1tsrI5Ozt4g53ZzWoq-YbdazlGO-Aio0G/view"
 L["guide"] = guide(
     one="Liters measure big amounts of liquid; read the liter scale by finding what each line is worth first: “Each line is worth ___ L. The volume of ___ in the ___ is ___ liters.”",

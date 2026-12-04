@@ -1,0 +1,23 @@
+{"slug": "g3-compare-numbers-to-10000",
+ "slides": [
+  {"n": 1, "say": "Today we compare numbers to 10,000 with <, > and =.", "ask": "Which place do we look at first?", "look_for": {"right": "The thousands, then the next place if they are the same.", "mistake": "Starts with the ones on the right."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 46 + 37?", "look_for": {"right": "1: 83 · 2: 3,046 · 3: 50 · 4: 60 dh", "mistake": "Writes 346 for box 2: leaves out the 0 hundreds."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Is 47 closer to 40 or 50?", "look_for": {"right": "1: 83 · 2: 3,046 · 3: 50 · 4: 60 dh", "mistake": "Writes 40 for box 3: reads the tens digit only."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many hundreds are in 509?", "look_for": {"right": "5: 5 · 6: 523 · 7: >", "mistake": "Circles 352 for 6 because of the 2 ones."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Which is greater, 145 or 129?", "look_for": {"right": "5: 5 · 6: 523 · 7: >", "mistake": "Writes < for 7 because 9 ones is more than 5."}},
+  {"n": 6, "say": "Line up the digits and find the first place that is different.", "ask": "Which is greater, 4,751 or 4,758?", "look_for": {"right": "4,758, because 8 ones is more than 1 one.", "mistake": "Compares the first digits only and says they are equal."}},
+  {"n": 7, "say": "I start with the thousands.", "ask": "Which has more thousands?", "look_for": {"right": "3,400: 3 thousands is greater than 2 thousands", "mistake": "Picks 2,500 because 5 hundreds is more than 4."}},
+  {"n": 8, "say": "The thousands, hundreds and tens are the same, so I look at the ones.", "ask": "Which is less, 1 or 8?", "look_for": {"right": "<: 1 one < 8 ones", "mistake": "Writes >: points the sign the wrong way."}},
+  {"n": 9, "say": "Tiny says 902 > 1,650 because 9 is greater than 1.", "ask": "How many thousands does 902 have?", "look_for": {"right": "Disagree. 902 < 1,650", "mistake": "Agrees with Tiny: compares the first digits, not the places."}},
+  {"n": 10, "say": "The thousands are the same, so we look at the hundreds.", "ask": "Which has more hundreds?", "look_for": {"right": ">: 7 hundreds > 5 hundreds", "mistake": "Writes < because of the ones."}},
+  {"n": 11, "say": "Check each number against 4,500.", "ask": "Is 4,499 greater than 4,500?", "look_for": {"right": "7,000 and 4,526", "mistake": "Circles 4,499: sees the 9s and thinks it is bigger."}},
+  {"n": 12, "say": "Read it as a sentence: 4,720 is ___ 4,635.", "ask": "Which has more hundreds?", "look_for": {"right": "is greater than", "mistake": "Circles is less than: reads the sign the wrong way."}},
+  {"n": 13, "say": "Car A costs QR 4,789 and car B costs QR 4,795.", "ask": "Which has more tens?", "look_for": {"right": "Car B: 9 tens is greater than 8 tens", "mistake": "Picks car A because 9 ones is more than 5 ones."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Does 800 have any thousands?", "look_for": {"right": "1: < · 2: < · 3: > · 4: 6, 7, 8 or 9", "mistake": "Writes < for 5,100 and 800 because 8 is more than 5."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why can the missing digit be 6?", "look_for": {"right": "1: < · 2: < · 3: > · 4: 6, 7, 8 or 9", "mistake": "Writes only 7, 8, 9 for box 4: does not try 6."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which has more tens, 7,050 or 7,005?", "look_for": {"right": "1: <: 6 tens < 7 tens · 2: 7,050", "mistake": "Says 7,050 and 7,005 are equal: same digits."}},
+  {"n": 17, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Circles 6,201 because 1 looks like the end."}},
+  {"n": 18, "say": "Check if 4,512 > 4,521 is true.", "ask": "Which has more tens?", "look_for": {"right": "False: 4,512 < 4,521", "mistake": "Circles True because 2 ones is more than 1 one."}},
+  {"n": 19, "say": "Compare 2,500 m and 2,060 m, hundreds after thousands.", "ask": "Which has more hundreds?", "look_for": {"right": "> (5 hundreds > 0 hundreds)", "mistake": "Writes < because 6 is more than 5."}},
+  {"n": 20, "say": "Use each card once to make the greatest number.", "ask": "Which digit goes in the thousands?", "look_for": {"right": "7,541", "mistake": "Writes 1,457: makes the smallest number."}}
+ ]}

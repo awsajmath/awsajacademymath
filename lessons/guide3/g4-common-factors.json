@@ -1,0 +1,158 @@
+{
+ "slug": "g4-common-factors",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the common factors of two numbers.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the common factors of two numbers.",
+    "mistake": "Lists multiples instead of factors, or misses 1 as a common factor."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 524 − 267?",
+   "look_for": {
+    "right": "1: 48 · 2: 700 · 3: 257 · 4: QR 0.90",
+    "mistake": "Writes 343: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 524 − 267?",
+   "look_for": {
+    "right": "1: 48 · 2: 700 · 3: 257 · 4: QR 0.90",
+    "mistake": "Writes 343: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is 4 a factor of 30?",
+   "look_for": {
+    "right": "5: 1, 3, 5, 15 · 6: No: 30 ÷ 4 = 7 r 2 · 7: Yes: 1 × 13 = 13",
+    "mistake": "Says yes: thinks every even number is a factor of 30."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is 4 a factor of 30?",
+   "look_for": {
+    "right": "5: 1, 3, 5, 15 · 6: No: 30 ÷ 4 = 7 r 2 · 7: Yes: 1 × 13 = 13",
+    "mistake": "Says yes: thinks every even number is a factor of 30."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is a common factor?",
+   "look_for": {
+    "right": "A factor of both numbers, like 4 for 12 and 16.",
+    "mistake": "Gives a multiple of both numbers, like 48."
+   }
+  },
+  {
+   "n": 7,
+   "say": "List the factors of each number, then find the ones in both lists.",
+   "ask": "What are the common factors of 14 and 21?",
+   "look_for": {
+    "right": "1 and 7",
+    "mistake": "Writes 7 only: forgets 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Check if each number is a factor of 9, of 15, or both.",
+   "ask": "Where does each factor go in the Venn diagram?",
+   "look_for": {
+    "right": "Factors of 9 only: 9. Both: 1, 3. Factors of 15 only: 5, 15",
+    "mistake": "Puts 3 in the 15 only part: forgets 3 is a factor of 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "List the common factors, then pick the greatest.",
+   "ask": "What is the greatest common factor of 16 and 24?",
+   "look_for": {
+    "right": "Common factors 1, 2, 4, 8. The greatest common factor is 8",
+    "mistake": "Writes 4: stops before finding 8."
+   }
+  },
+  {
+   "n": 10,
+   "say": "List the factors of 10 and of 15.",
+   "ask": "What are the common factors of 10 and 15?",
+   "look_for": {
+    "right": "10: 1, 2, 5, 10. 15: 1, 3, 5, 15. Common factors: 1 and 5",
+    "mistake": "Writes 5 only: forgets 1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check if each number is a factor of 12, of 18, or both.",
+   "ask": "Where does each factor go in the Venn diagram?",
+   "look_for": {
+    "right": "Factors of 12 only: 4, 12. Both: 1, 2, 3, 6. Factors of 18 only: 9, 18",
+    "mistake": "Puts 6 in the 12 only part: forgets 3 × 6 = 18."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look for a common factor other than 1.",
+   "ask": "Which pairs have only one common factor?",
+   "look_for": {
+    "right": "9 and 10, 7 and 11 (their only common factor is 1)",
+    "mistake": "Circles 6 and 8: forgets 2 is a factor of both."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The bag size must be a factor of 20 and of 28.",
+   "ask": "Which bag sizes work for both?",
+   "look_for": {
+    "right": "2 or 4: common factors of 20 and 28",
+    "mistake": "Circles 5: it is a factor of 20 but not of 28."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the common factors of 20 and 32?",
+   "look_for": {
+    "right": "1: 1, 2 and 4 · 2: 14 (common factors 1, 2, 7, 14)",
+    "mistake": "Forgets 1, or writes 4 only."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check each factor of 15 with 45.",
+   "ask": "Is Mo right?",
+   "look_for": {
+    "right": "Agree: 15 is a factor of 45, so 1, 3, 5 and 15 are factors of 45",
+    "mistake": "Disagrees: does not check that 15 is a factor of 45."
+   }
+  }
+ ]
+}

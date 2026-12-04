@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="Rounding by looking only at the riyals without the line (QR 6 and 55 dh is not about QR 6). Saying an estimate is “wrong” because it is not exact.",
     strands=["multiplication (fluency)", "money (last week)", "rounding (last month)", "subtraction (last term)"],
     checks=["46 rounds to 50.", "Halfway between QR 6 and QR 7 is QR 6 and 50 dh.", "QR 3 and 40 dh = 340 dh."],
-    gate="if students cannot find the halfway point, rounding is guesswork: mark halfway on the line first (TA pre-teach), then judge which end is closer.",
+    gate="if students cannot find the halfway point, rounding is guesswork: mark halfway on the line first (instructional assistant pre-teach), then judge which end is closer.",
     vocab=[("estimate", "a close answer, not exact"), ("round", "change to the nearest riyal or 10 dh"), ("halfway", "the middle of 2 numbers")],
     words=["“Which 2 riyals is it between?”", "“Where is halfway?”", "“Is it before or past halfway? So which end is closer?”", "“About how much is the total?”"],
     routine="Find the 2 ends, mark halfway, place the amount, say which end is closer, write “about QR ___”.",
@@ -121,7 +121,7 @@ attach(L, {
           tools=[NLT(600, 700, 650)]),
         N("In this problem we convert to dirhams.", "QR 3 = 300 dh, + 40 dh = 340 dh.", ["QR 3 = 300 dh.", "+ 40 = 340."],
           "Frame: “QR 3 and 40 dh = 340 dh.”", "Build it with notes and coins.", "Writing 34. Response: “How many dirhams in QR 3?”",
-          stuck="Gate: if halfway is not secure, run the TA pre-teach first.", tools=[C((1, 1, 1), (25, 10, 5))]),
+          stuck="Gate: if halfway is not secure, run the instructional assistant pre-teach first.", tools=[C((1, 1, 1), (25, 10, 5))]),
     ],
     "ido": [
         N("In this problem we round to the nearest riyal.", "QR 6 and 55 dh is between QR 6 and QR 7; it is past halfway (QR 6 and 50 dh), so closer to QR 7.",

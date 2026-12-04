@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="Reading the number as the minutes (“2 minutes past”). Saying “15 past” or “30 past”: keep quarter past and half past.",
     strands=["counting in 5s (fluency)", "addition (last month)", "time (last week)", "fractions (last term)"],
     checks=["30, 35, 40, 45, 50, 55.", "The minute hand is the long hand.", "Quarter past 4."],
-    gate="if counting in 5s to 60 is not quick, stop: run the TA pre-teach (count in 5s round the clock) first.",
+    gate="if counting in 5s to 60 is not quick, stop: run the instructional assistant pre-teach (count in 5s round the clock) first.",
     vocab=[("minute hand", "the long hand"), ("minutes past", "after the hour"), ("minutes to", "before the next hour")],
     words=["“Each number is 5 minutes.”", "“The minute hand points to ___. Count in 5s.”", "“Right side or left side? Past or to?”",
            "“Look at the hour hand. Which hour?”"],
@@ -111,7 +111,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: minute hand, minutes
                       point="The long hand shows the minutes. Each number is 5 minutes, so we count in 5s. Right side: minutes past. Left side: minutes to.",
                       ell="Hold up a clock. Trace the long hand: “minute hand”. Sweep the right side: “past”. Sweep the left side: “to”. Students echo.",
                       student="“The minute hand points to 2. It is 10 minutes past 2.” Choral, partner, alone.",
-                      tier2="Use the labelled face. Touch each number and count 5, 10, 15 before reading the time.")
+                      tier2="Use the labeled face. Touch each number and count 5, 10, 15 before reading the time.")
 
 T = tool
 attach(L, {
@@ -124,7 +124,7 @@ attach(L, {
           tools=[T(2, 15)]),
         N("In this problem we read quarter past.", "Minute hand on 3 is a quarter of the way round: quarter past.", ["Minute hand on 3.", "Hour hand just after 4.", "Quarter past 4."],
           "Frame: “It is quarter past ___.”", "Shade a quarter of the clock.", "Saying quarter past 3. Response: “Look at the short hand.”",
-          stuck="Gate: if counting in 5s is not secure, run the TA pre-teach first.", tools=[T(4, 15)]),
+          stuck="Gate: if counting in 5s is not secure, run the instructional assistant pre-teach first.", tools=[T(4, 15)]),
     ],
     "ido": [
         N("In this problem we read a time past the hour.", "Each number is 5 minutes. Minute hand on 2: 5, 10. Right side, so past.",
@@ -147,14 +147,14 @@ attach(L, {
           ["Count 5, 10, 15, 20: the 4.", "Draw the long hand to 4.", "Draw the short hand just after 3."], "Frame: “The long hand points to 4.”",
           "Set a real clock first, then copy it.", "Long hand on 20 or on 3. Response: “20 minutes is 4 fives.”", tools=[T(3, 20)]),
         N("In this problem we check what Tiny says.", "The number 2 means 2 fives: 10 minutes. So Tiny is wrong.", ["Minute hand on 2.", "2 fives is 10.", "False: 10 minutes past 6."],
-          "Frame: “It is false because ___.”", "Count in 5s on the labelled face.", "Circling true. Response: “Is each number 1 minute or 5 minutes?”", tools=[T(6, 10)]),
+          "Frame: “It is false because ___.”", "Count in 5s on the labeled face.", "Circling true. Response: “Is each number 1 minute or 5 minutes?”", tools=[T(6, 10)]),
     ],
     "youdo": [
         N("In this problem we read a time past the hour.", "Minute hand on 1: 5 minutes past 8.", ["Point to the minute hand.", "Count in 5s: 5.", "Past. Hour: 8."],
           "Frame: “It is 5 minutes past 8.”", "Use the labels outside the face.", "Writing 1 minute past 8. Response: “Each number is 5 minutes.”",
           tell="“Count in 5s. Then look at the short hand.”", tools=[T(8, 5)]),
         N("In this problem we read a time past the hour.", "Minute hand on 5: 25 minutes past 1.", ["Count 5, 10, 15, 20, 25.", "Right side: past.", "Hour: 1."],
-          "Frame: “It is 25 minutes past 1.”", "Give a labelled clock to compare.", "Writing 25 minutes past 2. Response: “The short hand is just after 1.”",
+          "Frame: “It is 25 minutes past 1.”", "Give a labeled clock to compare.", "Writing 25 minutes past 2. Response: “The short hand is just after 1.”",
           tell="“Touch each number as you count.”", tools=[T(1, 25)]),
         N("In this problem we draw the hands.", "10 minutes is 2 fives: long hand on 2. Short hand just after 11.", ["Count to 10: the 2.", "Long hand to 2.", "Short hand just after 11."],
           "Frame: “The long hand points to 2.”", "Set a real clock first.", "Long hand on 10. Response: “10 minutes is 2 fives.”",
@@ -169,7 +169,7 @@ attach(L, {
           ["Count back from 12: 11, 10, 9, 8, 7.", "Long hand to 7.", "Short hand nearly at 6."], "Frame: “The long hand points to 7.”",
           "Count the left side aloud on a real clock.", "Long hand on 5. Response: “To is on the left side.”", tell="“To: count back from the 12.”", tools=[T(5, 35)]),
         N("In this problem we explain a mistake.", "The number is how many fives, not the minutes: 4 fives is 20 minutes.", ["Look at the minute hand: 4.", "4 fives is 20.", "No. It is 20 minutes past 10."],
-          "Frame: “Sam is not correct because ___.”", "Count in 5s on the labelled face.", "Saying yes. Response: “Is each number 1 minute or 5 minutes?”",
+          "Frame: “Sam is not correct because ___.”", "Count in 5s on the labeled face.", "Saying yes. Response: “Is each number 1 minute or 5 minutes?”",
           tell="“Count in 5s to check.”", reveals="Knows why we count in 5s. Skip if overloaded.", tools=[T(10, 20)]),
         N("In this problem we write a time 2 ways.", "Minute hand on 9: quarter to 6 is also 15 minutes to 6.", ["Minute hand on 9: quarter to.", "Count to 12: 5, 10, 15.", "15 minutes to 6."],
           "Frame: “Quarter to 6 is 15 minutes to 6.”", "Shade the last quarter of the clock.", "Writing quarter past 6. Response: “Left side: to.”",

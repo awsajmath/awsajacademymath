@@ -15,6 +15,8 @@ PIE = lambda d, k, r=64: pies(d, k, n=1, r=r)
 GRID = lambda rows, cols, k, s=50: NC(gshape([[(r, c)] for r in range(rows) for c in range(cols)], s=s, shade=range(k)))
 SENT = lambda: fr(f'There are {BOX} equal parts.') + fr(f'{BOX} parts are shaded.')
 LOTS = lambda n, d, k=None: xeq([(n, d), "is", "box" if k is None else str(k), "lots of", (1, d)], fs=34, write=k is None)
+# the same sentence as text, for a problem that also has a picture (the slide drops a picture-style sentence)
+LOTF = lambda n, d: fr(f"<span style=\"white-space:nowrap\">{n}/{d} is {BOX} lots of 1/{d}</span>")
 FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
 
 L = dict(
@@ -55,7 +57,7 @@ L = dict(
     wedo=[
         dict(prompt="Write the fraction that is shaded.", svg=GRID(2, 2, 3, s=64), work=FR(), a="4 equal parts. 3 are shaded. 3/4"),
         dict(prompt="Shade 3/8 of the bar.", svg=BAR(8, 0, w=300, h=130, write=True), work="", a="Any 3 of the 8 parts shaded."),
-        dict(prompt="Complete the sentence.", svg=BAR(4, 3), work=LOTS(3, 4), a="3"),
+        dict(prompt="Complete the sentence.", svg=BAR(4, 3), work=LOTF(3, 4), a="3"),
         dict(prompt="Circle True or False. A fraction can only have 1 part shaded.", svg=BAR(3, 2),
              work=choices(["True", "False"]), a="False. 2/3 has 2 parts shaded."),
     ],
@@ -76,7 +78,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.", svg=BAR(7, 5, w=300, h=120), work=FR(), a="5/7"),
-        dict(prompt="Complete.", svg=BAR(6, 5, w=280, h=110), work=LOTS(5, 6), a="5"),
+        dict(prompt="Complete.", svg=BAR(6, 5, w=280, h=110), work=LOTF(5, 6), a="5"),
     ],
 )
 
@@ -89,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Saying a numerator can only be 1. Naming fractions of unequal parts. Comparing fractions (later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 2-digit numbers, money in dirhams, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a unit fraction: 1/4.</li><li>Count equal parts: 6.</li><li>Equal parts: No.</li></ul>
-<div class="dnm"><b>Gate:</b> if students think a fraction can only shade 1 part, stop. Show 2 of 3 shaded and name it 2/3 first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students think a fraction can only shade 1 part, stop. Show 2 of 3 shaded and name it 2/3 first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>denominator</b> = all the equal parts</li><li><b>numerator</b> = the parts we count</li><li><b>non-unit fraction</b> = numerator more than 1</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts altogether? That is the denominator.”</li><li>“How many parts are shaded? That is the numerator.”</li><li>“Is the numerator 1? No? Then it is a non-unit fraction.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it.</p>""",

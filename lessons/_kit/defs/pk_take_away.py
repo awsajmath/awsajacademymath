@@ -5,6 +5,7 @@ now there are 8 left; 8 take away 3 is 5; 5 take away 2 is 3; 3 take away 1 is 2
 left."; adult-led learning: fingers, ten frames, Splash! small-world stories, Ten Currant Buns with more than one bun,
 a treasure game with hidden objects) and its Guide D teaching guide. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, hand
+from defs._pk_b5 import ahand
 from defs._pk_b7 import (wb, V, finish, attach, warm_guide, gdict, _gd, tf, cards, group, plate, panel, story, opts)
 
 TF = lambda n: {"k": "tenframe", "count": n}
@@ -23,7 +24,8 @@ L = dict(
     prereq=[
         dict(q=f'Count the buns. Circle how many.{V(stack(plate(7, "bun", s=58, per=4), cards([6, 7, 8], w=84, h=96, fs=56, gap=30), gap=30))}',
              a="7", slide="Count the buns. Circle how many."),
-        dict(q=f'5 fingers. Put 1 down. Circle the hand.{V(stack(hand(5, s=130), opts(hand(4, s=110), hand(3, s=110), gap=40), gap=24))}',
+        # picture fixes (4 Dec): the approved hands (thumb folded for 4), the choices as big as the open hand above them
+        dict(q=f'5 fingers. Put 1 down. Circle the hand.{V(stack(ahand(5, 150, "brown"), opts(ahand(4, 150, "light"), ahand(3, 150, "dark"), gap=40), gap=24))}',
              a="the hand with 4 fingers (on the left)", slide="Show 5 fingers. Put 1 down. Circle the hand."),
     ],
     intro=dict(

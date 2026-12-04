@@ -1,0 +1,167 @@
+{
+ "slug": "g5-place-value-within-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we look at tenths, hundredths and thousandths.",
+   "ask": "How many thousandths make 1 hundredth?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 4,236 ÷ 6?",
+   "look_for": {
+    "right": "1: 56 · 2: 706 · 3: 4,000,000 · 4: 0.7",
+    "mistake": "Writing 76 and missing the 0."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,748,215 to the nearest million?",
+   "look_for": {
+    "right": "1: 56 · 2: 706 · 3: 4,000,000 · 4: 0.7",
+    "mistake": "Writing 3,000,000."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 0.5?",
+   "look_for": {
+    "right": "5: 1 · 6: 5 · 7: 4",
+    "mistake": "Saying 50."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "0.34 is 3 tenths and how many hundredths?",
+   "look_for": {
+    "right": "5: 1 · 6: 5 · 7: 4",
+    "mistake": "Saying 34."
+   }
+  },
+  {
+   "n": 6,
+   "say": "10 of one place make 1 of the place to the left.",
+   "ask": "How many hundredths make 1 tenth?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count each column.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "0, 3, 5, 2. 0.352.",
+    "mistake": "Writing 352."
+   }
+  },
+  {
+   "n": 8,
+   "say": "10 counters make 1 counter to the left.",
+   "ask": "How many thousandths make 1 hundredth?",
+   "look_for": {
+    "right": "1; 1; 1",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 9,
+   "say": "There are no tenths.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "0.063. There are no tenths, so we write 0 in the tenths.",
+    "mistake": "Writing 0.63."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Write one part for each digit.",
+   "ask": "How do you partition 0.381?",
+   "look_for": {
+    "right": "0.3 + 0.08 + 0.001",
+    "mistake": "Writing 0.3 + 0.8 + 0.1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "There are 0 hundredths.",
+   "ask": "Which digit goes in the hundredths?",
+   "look_for": {
+    "right": "0, 2, 0, 8",
+    "mistake": "Writing 0.28."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the first number?",
+   "look_for": {
+    "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.358 (0 ones, then 3, 5, 8 from the smallest).",
+    "mistake": "Putting the digits in the wrong columns."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the smallest number you can make?",
+   "look_for": {
+    "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.358 (0 ones, then 3, 5, 8 from the smallest).",
+    "mistake": "Writing 0.853."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "1: 0.463 · 2: 0.5 + 0.07 + 0.003",
+    "mistake": "Writing 4.63 or 463."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The 9 is in the hundredths.",
+   "ask": "What is the 9 worth?",
+   "look_for": {
+    "right": "0.09 (9 hundredths)",
+    "mistake": "Saying 0.9."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Hundredths is the second place after the point.",
+   "ask": "Which have 3 hundredths?",
+   "look_for": {
+    "right": "a) and b). 0.3 has 3 tenths. 0.703 has 3 thousandths.",
+    "mistake": "Circling 0.3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "0.07 is 7 hundredths.",
+   "ask": "Is 0.07 equal to 7 tenths?",
+   "look_for": {
+    "right": "False (7 hundredths). True. True.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 18,
+   "say": "0.1 is 10 hundredths.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "10; 7. 0.1 is 10 hundredths, so 0.1 is greater.",
+    "mistake": "Agreeing that 0.07 is greater."
+   }
+  }
+ ]
+}

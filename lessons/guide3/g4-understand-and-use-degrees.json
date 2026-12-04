@@ -1,0 +1,194 @@
+{
+ "slug": "g4-understand-and-use-degrees",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use degrees to measure turns.",
+   "ask": "How many degrees are in a full turn?",
+   "look_for": {
+    "right": "360°: a quarter turn is 90°.",
+    "mistake": "Says a full turn is 100°."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 8 × 7?",
+   "look_for": {
+    "right": "1: 56 · 2: 120 · 3: 0.7 · 4: 831",
+    "mistake": "Writes 54 or 63 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 8 × 7?",
+   "look_for": {
+    "right": "1: 56 · 2: 120 · 3: 0.7 · 4: 831",
+    "mistake": "Writes 54 or 63 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the size and direction of the turn?",
+   "look_for": {
+    "right": "5: quarter turn clockwise · 6: 180 · 7: C",
+    "mistake": "Gives only the size, not the direction."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the size and direction of the turn?",
+   "look_for": {
+    "right": "5: quarter turn clockwise · 6: 180 · 7: C",
+    "mistake": "Gives only the size, not the direction."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How many degrees is a quarter turn?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Says 25°: thinks a full turn is 100°."
+   }
+  },
+  {
+   "n": 7,
+   "say": "A full turn goes all the way around.",
+   "ask": "How many degrees are in a full turn?",
+   "look_for": {
+    "right": "360°",
+    "mistake": "Writes 100."
+   }
+  },
+  {
+   "n": 8,
+   "say": "A quarter turn is 360 split into 4 equal parts.",
+   "ask": "How many degrees is a quarter turn?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Writes 25: uses 100 as the full turn."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A three-quarter turn is 3 quarter turns.",
+   "ask": "How many degrees is a three-quarter turn?",
+   "look_for": {
+    "right": "270°",
+    "mistake": "Writes 180: counts only 2 quarters."
+   }
+  },
+  {
+   "n": 10,
+   "say": "A half turn is half of 360°.",
+   "ask": "How many degrees is a half turn?",
+   "look_for": {
+    "right": "180°",
+    "mistake": "Writes 50: uses 100 as the full turn."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turn clockwise from north.",
+   "ask": "Which way does Tiny face now?",
+   "look_for": {
+    "right": "east",
+    "mistake": "Writes west: turns counterclockwise."
+   }
+  },
+  {
+   "n": 12,
+   "say": "From 12 to 3 is a quarter turn.",
+   "ask": "How many degrees does the hand turn?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Writes 3 or 15: counts numbers or minutes."
+   }
+  },
+  {
+   "n": 13,
+   "say": "An obtuse angle is between 90° and 180°.",
+   "ask": "Which angle is between 90° and 180°?",
+   "look_for": {
+    "right": "c) 135°",
+    "mistake": "Circles d) 200°: it is more than 180°."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How many degrees is a quarter turn?",
+   "look_for": {
+    "right": "1: 90°; 180° · 2: 270° · 3: acute, right, obtuse, obtuse · 4: 270°; three-quarter turn",
+    "mistake": "Writes 25 and 50: uses 100 as the full turn."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many degrees is a quarter turn?",
+   "look_for": {
+    "right": "1: 90°; 180° · 2: 270° · 3: acute, right, obtuse, obtuse · 4: 270°; three-quarter turn",
+    "mistake": "Writes 25 and 50: uses 100 as the full turn."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which angles are acute, right or obtuse?",
+   "look_for": {
+    "right": "89° acute, 91° obtuse, 174° obtuse, 90° right",
+    "mistake": "Names 89° or 91° as right."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A half turn faces the other way.",
+   "ask": "Which way does Ali face now?",
+   "look_for": {
+    "right": "west",
+    "mistake": "Writes north: turns only a quarter."
+   }
+  },
+  {
+   "n": 18,
+   "say": "From 12 to 6 is a half turn.",
+   "ask": "How many degrees does the hand turn?",
+   "look_for": {
+    "right": "180°",
+    "mistake": "Writes 30: counts minutes."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A full turn is 360°.",
+   "ask": "Which ones are true?",
+   "look_for": {
+    "right": "True, False, True",
+    "mistake": "Circles True for 300°."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Compare 360° and 300°.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 360° is a full turn; 300° stops 60° short.",
+    "mistake": "Circles True: thinks they are the same."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Turn clockwise: north, east, south, west.",
+   "ask": "How many degrees does Sara turn?",
+   "look_for": {
+    "right": "270°",
+    "mistake": "Writes 90: turns counterclockwise."
+   }
+  }
+ ]
+}

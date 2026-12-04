@@ -76,7 +76,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure liquid in milliliters. We read the scale on a beaker."
 finish_warm(L, WARM4, "Give cubes for box 1, 5 rods and 2 cubes for box 2, a number line for box 3 and ten rods for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in millilitres"
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in milliliters"
 L["guide_url"] = "https://drive.google.com/file/d/1whQ1SJZMkCo18lZLC1_us1myaFEGai8m/view"
 L["guide"] = guide(
     one="The volume of a liquid is read on the scale of a beaker in milliliters (mL): find the interval, then read the level: “Each line is worth ___. The volume is ___ mL.”",

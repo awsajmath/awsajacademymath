@@ -1,0 +1,194 @@
+{
+ "slug": "g5-angles-in-a-triangle",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a missing angle in a triangle.",
+   "ask": "What do the 3 angles in a triangle add to?",
+   "look_for": {
+    "right": "They add to 180°.",
+    "mistake": "Saying 360°, the sum for a quadrilateral."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which angle is acute?",
+   "look_for": {
+    "right": "1: 42 · 2: C · 3: 28 square cm · 4: 7/9",
+    "mistake": "Choosing the biggest-looking angle, not the one less than 90°."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the area of a 7 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 42 · 2: C · 3: 28 square cm · 4: 7/9",
+    "mistake": "Adding the sides: 11 or 22."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 180 − 139?",
+   "look_for": {
+    "right": "5: 139 · 6: 41 · 7: 55°",
+    "mistake": "Getting 51 or 49 when subtracting."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Why is a = 55° on the straight line?",
+   "look_for": {
+    "right": "5: 139 · 6: 41 · 7: 55°",
+    "mistake": "Writing 125° because a looks like it matches."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The 3 angles inside a triangle add to 180°.",
+   "ask": "How do we find the missing angle?",
+   "look_for": {
+    "right": "Add the 2 angles we know, then take the total from 180°.",
+    "mistake": "Taking each angle from 360°."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Add the 3 angles.",
+   "ask": "What is 70 + 50 + 60?",
+   "look_for": {
+    "right": "180°",
+    "mistake": "Adding wrong and getting 170°."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add 92 and 47, then take that from 180°.",
+   "ask": "What is x?",
+   "look_for": {
+    "right": "92 + 47 = 139; x = 180° − 139° = 41°",
+    "mistake": "Taking only one angle from 180°: 88°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The square corner shows 90°.",
+   "ask": "What is p?",
+   "look_for": {
+    "right": "90 + 32 = 122; p = 180° − 122° = 58°",
+    "mistake": "Forgetting the right angle: p = 148°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add 65 and 45, then subtract from 180.",
+   "ask": "What is x?",
+   "look_for": {
+    "right": "x = 180° − 110° = 70°",
+    "mistake": "Writing 110°, the sum, as the answer."
+   }
+  },
+  {
+   "n": 11,
+   "say": "One angle is a right angle, 90°.",
+   "ask": "What is y?",
+   "look_for": {
+    "right": "y = 180° − 118° = 62°",
+    "mistake": "Forgetting the right angle: y = 152°."
+   }
+  },
+  {
+   "n": 12,
+   "say": "An obtuse angle is more than 90°.",
+   "ask": "Can two obtuse angles fit in one triangle?",
+   "look_for": {
+    "right": "False. 2 obtuse angles are more than 180° together.",
+    "mistake": "Saying true because the triangle can be stretched."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The 3 angles must add to exactly 180°.",
+   "ask": "Which set adds to 180°?",
+   "look_for": {
+    "right": "b) 90°, 45°, 45° (they add to 180°)",
+    "mistake": "Choosing a) because the angles look close."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 180 − 110?",
+   "look_for": {
+    "right": "1: a = 180° − 110° = 70° · 2: b = 180° − 140° = 40° · 3: d = 180° − 110° = 70° · 4: 180 − 90 = 90; 90 ÷ 2 = 45°",
+    "mistake": "Forgetting the right angle in a right triangle."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How do you find two equal angles when one is 90°?",
+   "look_for": {
+    "right": "1: a = 180° − 110° = 70° · 2: b = 180° − 140° = 40° · 3: d = 180° − 110° = 70° · 4: 180 − 90 = 90; 90 ÷ 2 = 45°",
+    "mistake": "Writing 90° for each of the 2 equal angles."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is x?",
+   "look_for": {
+    "right": "x = 85°",
+    "mistake": "Taking only 58 from 180: 122°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The square corner is 90°.",
+   "ask": "What is c?",
+   "look_for": {
+    "right": "c = 180° − 135° = 45°",
+    "mistake": "Forgetting the right angle: c = 135°."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add each set and look for 180°.",
+   "ask": "Which sets add to 180°?",
+   "look_for": {
+    "right": "50°, 60°, 70° · 100°, 40°, 40° · 60°, 60°, 60° (each adds to 180°)",
+    "mistake": "Choosing 90°, 80°, 20°, which adds to 190°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Tiny forgot one angle.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Tiny left out 60°: x = 180 − 105 = 75°.",
+    "mistake": "Agreeing with 135° and forgetting the 60°."
+   }
+  },
+  {
+   "n": 20,
+   "say": "x and y together are 120°, and y is 2 parts.",
+   "ask": "What are x and y?",
+   "look_for": {
+    "right": "x + y = 180 − 60 = 120; 3 equal parts: 40. x = 40°, y = 80°",
+    "mistake": "Splitting 120 into 2 equal parts: 60° and 60°."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The square corner is 90°.",
+   "ask": "What is p?",
+   "look_for": {
+    "right": "p = 53°",
+    "mistake": "Forgetting the right angle: p = 143°."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to add decimals in columns.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to add decimals in columns.",
+    "mistake": "Does not exchange: writes 0.85 + 0.26 = 0.1011."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 632 − 258?",
+   "look_for": {
+    "right": "1: 54 · 2: 374 · 3: 370 · 4: 48 cm²",
+    "mistake": "Writes 426: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 632 − 258?",
+   "look_for": {
+    "right": "1: 54 · 2: 374 · 3: 370 · 4: 48 cm²",
+    "mistake": "Writes 426: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?",
+   "look_for": {
+    "right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth",
+    "mistake": "Picks 4: reads the digit, not its place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the 4 in 1.45 worth: 4, 0.4 or 0.04?",
+   "look_for": {
+    "right": "5: 743 · 6: b) 0.4 (4 tenths) · 7: 1 tenth",
+    "mistake": "Picks 4: reads the digit, not its place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which place do we add first?",
+   "look_for": {
+    "right": "The hundredths, the smallest place.",
+    "mistake": "Starts with the ones and forgets to exchange."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start with the hundredths, the smallest place.",
+   "ask": "What is 4.45 + 3.21?",
+   "look_for": {
+    "right": "7.66",
+    "mistake": "Puts the point in the wrong place: writes 76.6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "5 and 6 hundredths make 11 hundredths, so we exchange 10 of them.",
+   "ask": "What is 0.85 + 0.26?",
+   "look_for": {
+    "right": "1.11",
+    "mistake": "Writes 0.1011: does not exchange."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We exchange in the hundredths and the tenths, and the ones make 10.",
+   "ask": "What is 7.75 + 2.46?",
+   "look_for": {
+    "right": "10.21",
+    "mistake": "Writes 9.1111: does not exchange."
+   }
+  },
+  {
+   "n": 10,
+   "say": "7 and 8 hundredths make 15, so exchange 10 hundredths for 1 tenth.",
+   "ask": "What is 5.67 + 2.58?",
+   "look_for": {
+    "right": "8.25",
+    "mistake": "Writes 7.1115: does not exchange."
+   }
+  },
+  {
+   "n": 11,
+   "say": "9 and 4 tenths make 13 tenths, so the ones cross 10.",
+   "ask": "What is 8.95 + 4.43?",
+   "look_for": {
+    "right": "13.38",
+    "mistake": "Writes 12.38: forgets the exchanged 1 one."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find both totals first, then compare them.",
+   "ask": "Which sign goes between the 2 totals?",
+   "look_for": {
+    "right": "> (5.43 > 5.24)",
+    "mistake": "Compares only the first numbers: picks < because 0.64 is less than 5.01."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Line up the decimal points and add the money.",
+   "ask": "What is the total cost?",
+   "look_for": {
+    "right": "QR 16.95",
+    "mistake": "Puts the point in the wrong place: writes QR 169.5."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
+    "mistake": "Does not exchange 10 hundredths for 1 tenth."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
+    "mistake": "Does not exchange 10 hundredths for 1 tenth."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4.45 + 3.78?",
+   "look_for": {
+    "right": "8.23",
+    "mistake": "Writes 7.1113: does not exchange."
+   }
+  },
+  {
+   "n": 17,
+   "say": "7 and 6 hundredths make 13, so we exchange.",
+   "ask": "What is 2.37 + 1.46?",
+   "look_for": {
+    "right": "3.83",
+    "mistake": "Writes 3.713: does not exchange."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Start with the hundredths and exchange when you get 10 or more.",
+   "ask": "What is 3.14 + 5.78?",
+   "look_for": {
+    "right": "8.92",
+    "mistake": "Writes 8.812: does not exchange."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add each pair and compare the total with 5.50.",
+   "ask": "Which additions make 5.5?",
+   "look_for": {
+    "right": "2.25 + 3.25 and 1.9 + 3.6",
+    "mistake": "Circles 2.8 + 2.8: it makes 5.6, not 5.5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "A 0 at the end does not change the value.",
+   "ask": "Is Tiny right about 1.62 + 1.18?",
+   "look_for": {
+    "right": "False. 1.62 + 1.18 = 2.80, and 2.80 = 2.8.",
+    "mistake": "Agrees with Tiny: thinks 2.80 and 2.8 are different numbers."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Add each place and check the answer.",
+   "ask": "Is 2.43 + 1.42 = 3.85 true?",
+   "look_for": {
+    "right": "True (3 ones, 8 tenths, 5 hundredths)",
+    "mistake": "Mixes up tenths and hundredths, gets 3.58 and circles False."
+   }
+  }
+ ]
+}

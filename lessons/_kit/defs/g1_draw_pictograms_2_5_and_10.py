@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="The × sign; quarter symbols; keys other than 2, 5 and 10.",
     strands=["addition (fluency)", "mass (last week)", "time (last month)", "place value (last term)"],
     checks=["Count in 10s to 40.", "Count in 5s to 25.", "Half of 4."],
-    gate="if counting in 2s, 5s and 10s or half of an even number is not secure, practise on the number track first; the key depends on it.",
+    gate="if counting in 2s, 5s and 10s or half of an even number is not secure, practice on the number track first; the key depends on it.",
     vocab=[("key", "tells what 1 symbol is worth"), ("represents", "stands for"), ("half symbol", "half of the key")],
     words=["“What does the key show? What does 1 circle represent?”", "“These numbers are big. Is 1 circle each the best way? Why not?”",
            "“Count in 5s: how many circles?”", "“What is half of the key?”"],
@@ -132,7 +132,7 @@ attach(L, {
           "Number track in 5s.", "Writing 21. Response: “Count in 5s.”", tools=[SC(5, 30)]),
         N("In this problem we halve 4.", "4 in 2 equal parts: 2 and 2.", ["Share 4 cubes into 2 groups.", "Each group: 2."], "Frame: “Half of 4 is 2.”",
           "4 cubes, 2 plates.", "Writing 8 (double). Response: “Half: share into 2.”", tools=[CT(4)],
-          stuck="Gate: if skip counting is not secure, practise on the number track first."),
+          stuck="Gate: if skip counting is not secure, practice on the number track first."),
     ],
     "ido": [
         N("In this problem the key is 5.", "Each circle is 5 votes, so 15 is 3 circles and 20 is 4 circles.", ["Read the key: 1 circle = 5.", "Tennis 5: 1 circle.",

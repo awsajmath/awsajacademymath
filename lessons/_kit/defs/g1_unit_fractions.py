@@ -153,7 +153,7 @@ L["guide"] = guide(
     avoid="Naming a fraction when the parts are not equal. Teaching non-unit fractions (2/3) as new learning: only to say “not a unit fraction”.",
     strands=["addition (fluency)", "shape (last term)", "place value (last month)", "number line (last week)"],
     checks=["A triangle in 4 equal parts.", "1/2 of 10 = 5.", "1 big and 1 small part: not equal."],
-    gate="if equal parts is not secure, a fraction cannot be named. Run the TA pre-teach: fold a paper strip into equal parts, shade 1.",
+    gate="if equal parts is not secure, a fraction cannot be named. Run the instructional assistant pre-teach: fold a paper strip into equal parts, shade 1.",
     vocab=[("equal parts", "the same size"), ("unit fraction", "1 equal part"), ("numerator", "the top number")],
     words=["“Are the parts equal? How many equal parts?”", "“How many parts are shaded?”", "“What goes on top? What goes on the bottom?”",
            "“Is this a unit fraction? How do you know?”"],
@@ -193,7 +193,7 @@ attach(L, {
         N("In this problem we check if the parts are equal.", "One part is bigger, so the parts are not equal.",
           ["Look at the 2 parts.", "Same size? No.", "Circle no."], "Frame: “The parts are not equal.”",
           "Cut the 2 parts out of paper and lay one on the other.", "Circling yes because there are 2 parts. Response: “Same size? Check.”",
-          stuck="Gate: if equal parts is not secure, run the TA pre-teach first.", tools=[{"k": "shapes2d", "shape": "rectangle"}]),
+          stuck="Gate: if equal parts is not secure, run the instructional assistant pre-teach first.", tools=[{"k": "shapes2d", "shape": "rectangle"}]),
     ],
     "ido": [
         N("In this problem Amir shades 1 part of a triangle.", "The triangle has 4 equal parts and 1 is shaded, so 1/4 is shaded.",

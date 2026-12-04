@@ -10,6 +10,27 @@ from defs._yb35 import (dice, vis, big, fr, frs, choices, TF, w4, domino, dbl_fr
 from defs._k_w09 import tfn
 from defs._k_w11 import tower
 from defs.k_number_bonds_to_10 import pw
+import svg as _svgm
+from defs._k_picfix import hand_pair, hands_row, dashbox
+
+
+def hands(a, b, s=1.0):
+    """picture fixes (4 Dec): a child's 2 hands from the approved hand set (finger order 1 index, 2 adds middle,
+    3 adds ring, 4 adds little, 5 open hand); a fingers up on one hand, b on the other."""
+    return hand_pair(a, b, s=146 * s)
+
+
+def again_hands(n, s=1.0):
+    """the same again, left for the child: one hand showing n and an empty dashed box where the other hand goes."""
+    h = 146 * s
+    return _svgm.side_by_side(hands_row([n], s=h, tones=["brown"], sides=["L"]), dashbox(h * 0.75, h, "?"), gap=10)
+
+
+def again_box(p):
+    """the same again, left for the child: picture p and an empty dashed box the same size to draw it again."""
+    import re
+    w = float(re.search(r'width="([\d.]+)"', p).group(1)); h = float(re.search(r'height="([\d.]+)"', p).group(1))
+    return _svgm.side_by_side(p, dashbox(w, h, "?"), gap=14)
 
 DS = lambda n="{B}", r="{B}": fr(f"Double {n} is {r}.")
 AS = lambda n="{B}", r="{B}": fr(f"{n} + {n} = {r}")
@@ -61,7 +82,7 @@ L = dict(
              work=TF + DS(3), a="False. Double 3 is 6."),
     ],
     youdo=[
-        dict(stars=1, prompt="Make the same again. Complete.", svg=arrow_pair(hands(2, 0, s=0.7), hands(2, 2, s=0.7)),
+        dict(stars=1, wide=True, prompt="Draw the same again in the box. Complete.", svg=arrow_pair(hands(2, 0, s=0.9), again_hands(2, s=0.9)),
              work=DS(2), a="Double 2 is 4."),
         dict(stars=1, prompt="Make the same again. Complete.", svg=arrow_pair(dice(4, s=26), dice(4, 4, s=26)),
              work=DS(4), a="Double 4 is 8."),
@@ -79,7 +100,7 @@ L = dict(
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Make the same again. Complete.", svg=arrow_pair(ringed([2], "star", s=44), ringed([2, 2], "star", s=44)),
+        dict(wide=True, prompt="Draw the same again in the box. Complete.", svg=arrow_pair(ringed([2], "star", s=44), again_box(ringed([2], "star", s=44))),
              work=DS(2), a="Double 2 is 4."),
         dict(wide=True, prompt="Draw the same on the empty ten frame. Complete.", svg=TF2(5, cell=48),
              work=AS(5) + DS(5), a="5 + 5 = 10. Double 5 is 10."),
@@ -95,7 +116,7 @@ L["guide"] = guide(
     avoid="The × symbol and the word “times”. Doubles past 10 before doubles to 10 are secure.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "count to 100 (last week)"],
     checks=["Equal groups: 3 and 2 are not equal.", "Count 2 groups: 2 + 2 = 4.", "Count fingers on 2 hands: 7."],
-    gate="if a child cannot add a small number to itself by counting all, build 3 + 3 and 5 + 5 with two ten frames before naming them doubles (TA pre-teach: number piece snap).",
+    gate="if a child cannot add a small number to itself by counting all, build 3 + 3 and 5 + 5 with two ten frames before naming them doubles (instructional assistant pre-teach: number piece snap).",
     vocab=[("double", "the same group again, then count them all"), ("same", "equal: not more, not fewer"), ("in all", "all of them counted")],
     words=["“Make the same group again.”", "“How many in all now?”", "“Double ___ is ___. Say it with me.”", "“Is this a double? How do you know?”"],
     routine="Build it, copy it, count all, say “Double ___ is ___.” Choral, partner, on your own.",
@@ -181,7 +202,7 @@ fin(L, {
           ["Count the frame: 7.", "Draw 7 on the empty frame.", "Count on from 7: 14. Write 14."], "Frame: “Double 7 is 14.”",
           "Count on with a number track.", "Losing count past 10. Response: “Start at 7. Touch each one.”",
           tell="“Fill the top row first, then 2 more.”", tools=[TF10(14)]),
-        N("In this problem we write the same number twice.", "★★ The same number in both boxes makes 8: 4 + 4 = 8 (a test format).",
+        N("In this problem we write the same number twice.", "★★ The same number in both boxes makes 8: 4 + 4 = 8 (an assessment format).",
           ["Share 8 counters into 2 rows the same.", "Each row has 4.", "Write 4 and 4."], "Frame: “4 + 4 = 8.”",
           "8 real counters: share them into 2 rows.", "Writing 5 + 3. Response: “Are 5 and 3 the same number?”",
           tell="“Both boxes have the same number.”", tools=[TF10(8)]),

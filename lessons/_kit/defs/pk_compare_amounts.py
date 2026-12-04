@@ -39,7 +39,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How many? Touch and count.{V(row(["ball", "ball", "ball"], s=90, gap=30))}', a="3", slide="How many? Touch and count."),
-        dict(q=f'Show me: put these into 2 groups.{V(row([("sock", RED), ("sock", YEL), ("sock", RED), ("sock", YEL)], s=86, gap=26))}', a="red socks and yellow socks", slide="Show me: put these into 2 groups."),
+        dict(q=f'Circle the <b>red</b> socks.{V(row([("sock", RED), ("sock", YEL), ("sock", RED), ("sock", YEL)], s=86, gap=26))}', a="the 2 red socks (1st and 3rd)", slide="Circle the red socks."),
     ],
     intro=dict(
         vocab=[("more", "the set with some left over"), ("fewer", "the set with not as many"), ("the same", "no more, no fewer")],
@@ -62,7 +62,7 @@ L = dict(
              a="more strawberries; fewer oranges",
              notes="ASK: 'Which set has more?' Children point. ASK: 'How do you know?' A child lines them up. All say: 'There are more strawberries. There are fewer oranges.' "
                    "Point out: the oranges are big, but there are fewer of them."),
-        dict(prompt="Which set has more?", svg=sets(("acorn", 4), ("leaf", 4), s=72, per=2),
+        dict(prompt="Which set has more, or are they the same?", svg=sets(("acorn", 4), ("leaf", 4), s=72, per=2),
              a="the same amount",
              notes="ASK: 'Which set has more?' Line them up: each acorn has a leaf. SAY: 'No more, no fewer. These sets have the same amount.'"),
         dict(prompt="Grab a handful. Who has more?", svg=side(frame(grid_of("cube", 5, per=3, s=60, gap=12, col=BLU), pad=12), frame(grid_of("cube", 2, per=3, s=60, gap=12, col=RED), pad=12), gap=50),
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "counters", "n": 3}], point="Count up to 5. One number for each ball. The last number tells how many.", say="“How many are in this set? How do you know?”", ell="Frame: “There are 3.”",
         tier2="Put a counter on each ball as you count.", watch="Touching one twice. Response: “One number for each. Put a counter on it as you count.”",
         stuck="Gate: if counting is not secure, compare by looking and lining up only."),
-    _gd(intro="Put the socks into 2 groups.", steps=["Look at the colors.", "Red socks here.", "Yellow socks there."],
+    _gd(intro="Find the red socks. (With real socks: put them into 2 groups.)", steps=["Look at the colors.", "Find each red sock.", "Circle the red socks: 2."],
         point="Sort into two sets: things that are the same go together.", say="“Put these into two groups. Why do these go together?”", ell="Frame: “These are red. These are yellow.”",
         tier2="Use real socks.", watch="Making pairs instead. Response: “What is the same about the red ones? Put all the red ones together.”"),
 ]): p["guide"] = g
@@ -336,7 +336,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'countmat', 'n': 3, 'kind': 'ball', 'layout': 'line'}),
-        dict(mode='build', prompt='Show me: put these into 2 groups.', correct_when='Builds it: red socks and yellow socks', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 2, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to the red socks.', choices=[1, 2, 3, 4], answers=[1, 3], at=[1, 3], correct_when='Points to the 2 red socks (1st and 3rd)', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 2, 'color': 'yellow'}]}),
     ],
     "ido": [
         dict(mode='say', prompt='Tell me what you see.', frame='The ___ is ___.', correct_when='Says it (or points while the adult says it): more red socks; fewer yellow socks', tool={'k': 'matchline', 'a': 6, 'b': 2, 'kind_a': 'sock', 'kind_b': 'sock'}),
@@ -344,7 +344,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the set that has more.', correct_when='Points to more strawberries; fewer oranges', tool={'k': 'matchline', 'a': 3, 'b': 5, 'kind_a': 'orange', 'kind_b': 'strawberry', 'spread': 'tricky'}),
-        dict(mode='point', prompt='Point to the set that has more.', correct_when='Points to the same amount', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'acorn', 'kind_b': 'leaf'}),
+        dict(mode='tap', card='word', prompt='Which set has more, or are they the same?', choices=['acorns', 'leaves', 'the same'], answer='the same', correct_when='Taps “the same”: 4 acorns and 4 leaves, the same amount', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'acorn', 'kind_b': 'leaf'}),
         dict(mode='say', prompt='Who has more?', frame='It is ___.', correct_when='Says it (or points while the adult says it): the blue set has more', tool={'k': 'matchline', 'a': 5, 'b': 2, 'kind_a': 'cube', 'kind_b': 'cube'}),
         dict(mode='build', prompt='Make the sets the same.', correct_when='Builds it: 1 more spoon makes them the same', tool={'k': 'matchline', 'a': 4, 'b': 3, 'kind_a': 'cup', 'kind_b': 'spoon'}),
     ],
@@ -352,7 +352,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the set with more.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the set of 6 apples (bottom)', tool={'k': 'matchline', 'a': 3, 'b': 6, 'kind_a': 'apple', 'kind_b': 'apple', 'spread': 'tricky'}),
         dict(mode='point', prompt='Point to the set with fewer.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the set with 1 fish (top)', tool={'k': 'matchline', 'a': 1, 'b': 4, 'kind_a': 'fish', 'kind_b': 'fish'}),
         dict(mode='point', prompt='Point to the set with more.', correct_when='Points to lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs (more)', tool={'k': 'matchline', 'a': 4, 'b': 2, 'kind_a': 'cup', 'kind_b': 'spoon'}),
-        dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 balls drawn', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'ball', 'kind_b': 'ball'}),
+        dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 balls drawn', tool={'k': 'matchline', 'a': 3, 'b': 0, 'kind_a': 'ball', 'kind_b': 'ball'}),
     ],
     "exit": [
         dict(mode='build', prompt='Show the set with more, then show the set with fewer.', correct_when='Builds it: the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”', tool={'k': 'matchline', 'a': 5, 'b': 2, 'kind_a': 'duck', 'kind_b': 'duck'}),

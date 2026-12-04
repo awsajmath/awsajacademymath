@@ -181,7 +181,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we convert km and m.", "4,000 m; 900 cm.", "1. Multiply by 1,000 and by 100.", "Read it aloud.", "Allow the ladder.",
-          "Dividing. Note it; reteach big to small: multiply.", reveals="Converts km to m and m to cm (test type)."),
+          "Dividing. Note it; reteach big to small: multiply.", reveals="Converts km to m and m to cm (assessment type)."),
         N("In this problem we compare.", "1.5 m = 150 cm > 15 cm.", "1. Convert. 2. Compare.", "Read it aloud.", "Allow the ladder.",
           "Choosing 15 cm. Note it; reteach the same unit first.", reveals="Converts before comparing."),
     ],

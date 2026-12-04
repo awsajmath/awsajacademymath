@@ -90,7 +90,7 @@ L["guide"] = guide(
     avoid="Amounts that do not share into 4. Three quarters (a later lesson). Division symbols.",
     strands=["addition (fluency)", "place value (last term)", "tens and ones (last week)", "subtract tens (last month)"],
     checks=["Half of 8 is 4.", "A square in 4 equal parts, 1 shaded: a quarter.", "8 counters on 4 plates: 2 each."],
-    gate="if students cannot share equally into 4, stay here. Run the TA pre-teach: 20 counters dealt one at a time onto 4 plates.",
+    gate="if students cannot share equally into 4, stay here. Run the instructional assistant pre-teach: 20 counters dealt one at a time onto 4 plates.",
     vocab=[("quarter", "1 of 4 equal parts or groups"), ("equal groups", "the same number in each group"), ("altogether", "the whole amount")],
     words=["“How many are there altogether?”", "“Share them equally into 4 groups.”", "“How many in each group? That one group is the quarter.”",
            "“Can you halve it, then halve again?”"],
@@ -131,7 +131,7 @@ attach(L, {
         N("In this problem we share 8 counters onto 4 plates.", "Equal groups have the same number: 8 shares into 2, 2, 2 and 2.",
           ["Draw 1 counter on each plate.", "Go round again.", "Stop at 8. Count: 2 on each."], "Frame: “2 on each plate.”",
           "Give 8 real counters and 4 plates.", "Drawing 8 on one plate. Response: “Share them: one on each plate.”", tools=[EG(4, 2), CT(8)],
-          stuck="Gate: if sharing into 4 is not secure, run the TA pre-teach (20 counters onto 4 plates)."),
+          stuck="Gate: if sharing into 4 is not secure, run the instructional assistant pre-teach (20 counters onto 4 plates)."),
     ],
     "ido": [
         N("In this problem we share 20 counters into 4 equal groups.", "Dealing one at a time keeps the 4 groups equal; 1 group of 5 is a quarter of 20.",

@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting on in ones without making the ten. The column layout is only another way to write the same sum (tests use it): ones under ones, tens under tens.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: tens and ones, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the instructional assistant pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make a ten</b> = fill up to 10 first</li><li><b>split</b> = break a number into 2 parts</li><li><b>across a 10</b> = go past a ten</li></ul>
 <h4>Teacher words</h4><ul><li>“Does this cross a ten?”</li><li>“How do you make a ten to help?”</li><li>“Which ten did you make first?”</li></ul>
 <h4>Routine</h4><p>Bond, split, make the ten, add the rest. Say the stem each time.</p>""",
@@ -108,7 +108,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Have a clock with hands ready to show the time.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bond to 10 for 8.", say="“8 needs how many to make 10?”", ell="Frame: “8 and 2 make 10.”", tier2="Fill a ten frame with 8 counters.",
-        watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),
+        watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the instructional assistant pre-teach first."),
     _gd(point="Split a number into 2 parts.", say="“5 is 4 and ___.”", ell="Teach “split”: chop with your hand.", tier2="Split 5 cubes into 4 and 1.",
         watch="Writing 9. Response: “5 is the whole. 4 is one part.”"),
     _gd(point="10 + ones.", say="“10 and 3 more?”", ell="Read “ten plus three is thirteen”.", tier2="Full frame and 3 counters.",

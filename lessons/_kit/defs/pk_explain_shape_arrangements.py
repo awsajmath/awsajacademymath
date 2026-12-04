@@ -66,7 +66,7 @@ L = dict(
              a="“The blue square is next to the red triangle.” (also next to the yellow circle, above the purple circle)",
              notes="SAY: 'Find the blue square.' A child points. SAY: 'I need another shape to help me.' Point to the red triangle: "
                    "'The blue square is next to the red triangle.' All say it. ASK: 'Is there another shape next to it?' (the yellow circle)"),
-        dict(prompt="Where is the blue square now? Use 2 shapes.", svg=MAT,
+        dict(prompt="Where is the blue square? Use 2 shapes.", svg=MAT,
              a="“The blue square is between the red triangle and the yellow circle.”",
              notes="Point to the triangle, then the circle. SAY: 'The blue square is in the middle. It is between the red triangle and the yellow circle.' "
                    "Children put one hand on each side: 'between'. All say the sentence."),
@@ -290,11 +290,11 @@ L["warm4_guides"] = [
           watch="Counting only one side. Response: “Count all the dots, both sides.”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
           support=_S(["Put a red counter on each dot on one side and a blue counter on each dot on the other.", "Count all the counters: 6."], ["Draw the domino.", "Tick each dot as you count."],
                      "“3 and 3, the same on both sides: 6.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
-    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 3 towers.", "Find the tower that goes up highest.", "Circle the red tower."],
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Find the tower that goes up higher.", "Circle the red tower."],
           point="Taller means it goes up higher. The towers stand on the same line.", ell="Frame: “The red tower is taller.” Hand up high: tall.", tier2="Build the towers with real cubes.",
-          watch="Circling the tower with fewer cubes. Response: “Which one goes up highest?”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}, {"name": "green", "len": 4, "color": "green"}], "unit": "cubes"}],
-          support=_S(["Build towers of 3, 6 and 4 cubes on the table.", "Put a hand flat on top of each one.", "The highest hand is on the red tower."], ["Draw a line along the top of each tower.", "Circle the tower with the highest line."],
-                     "“The red tower goes up highest, so it is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}, {"name": "green", "len": 4, "color": "green"}], "unit": "cubes", "units": True}])),
+          watch="Circling the tower with fewer cubes. Response: “Which one goes up higher?”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}], "unit": "cubes"}],
+          support=_S(["Build towers of 3 and 6 cubes on the table.", "Put a hand flat on top of each one.", "The higher hand is on the red tower."], ["Draw a line along the top of each tower.", "Circle the tower with the higher line."],
+                     "“The red tower goes up higher, so it is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}], "unit": "cubes", "units": True}])),
 ]
 
 
@@ -354,7 +354,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Hold up the same number of fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'fingers', 'n': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cars on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 cars', tool={'k': 'objects', 'kind': 'car', 'n': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 (3 and 3: a double)', tool={'k': 'dotcards', 'n': 6, 'layout': 'domino', 'parts': [3, 3]}),
-        dict(mode='point', prompt='Point to the taller tower.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the red tower (in the middle)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'blue', 'len': 3, 'color': 'blue'}, {'name': 'red', 'len': 6, 'color': 'red'}, {'name': 'green', 'len': 4, 'color': 'green'}], 'unit': 'cubes'}),
+        dict(mode='point', prompt='Point to the taller tower.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the red tower (on the right)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'blue', 'len': 3, 'color': 'blue'}, {'name': 'red', 'len': 6, 'color': 'red'}], 'unit': 'cubes'}),
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the rectangle.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the rectangle (in the middle)', tool={'k': 'shapes2d', 'shapes': ['circle', 'rectangle', 'triangle'], 'show': ['sides'], 'hideNames': True}),

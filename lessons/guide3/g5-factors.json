@@ -1,0 +1,176 @@
+{
+ "slug": "g5-factors",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find all the factors of a number.",
+   "ask": "What is a factor?",
+   "look_for": {
+    "right": "A whole number that divides another number exactly.",
+    "mistake": "Thinking factors are the multiples."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3 − 1 1/8?",
+   "look_for": {
+    "right": "1: 4,306 · 2: 7,766 · 3: 1 7/8 · 4: 650 mL",
+    "mistake": "Writes 2 1/8: takes 1 from 3 and keeps the 1/8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1 L − 350 mL?",
+   "look_for": {
+    "right": "1: 4,306 · 2: 7,766 · 3: 1 7/8 · 4: 650 mL",
+    "mistake": "Writes 750 mL: regroups wrong in 1,000 − 350."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is a factor pair of 12?",
+   "look_for": {
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
+    "mistake": "Writes 2 × 5: that makes 10, not 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is any left over when 20 is shared into 5 groups?",
+   "look_for": {
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
+    "mistake": "Saying yes."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Factors come in pairs that multiply to the number.",
+   "ask": "What are the factor pairs of 6?",
+   "look_for": {
+    "right": "1 × 6 and 2 × 3",
+    "mistake": "Forgetting 1 and 6."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Look at the 2 arrays.",
+   "ask": "What are the factors of 6?",
+   "look_for": {
+    "right": "1, 2, 3 and 6",
+    "mistake": "Leaving out 1 and 6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the pairs that make 18.",
+   "ask": "What are the factors of 18?",
+   "look_for": {
+    "right": "1, 2, 3, 6, 9, 18",
+    "mistake": "Missing 2 and 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Work in order and stop when the pairs meet.",
+   "ask": "What times 8 makes 24?",
+   "look_for": {
+    "right": "2 × 12, 3 × 8, 4 × 6. Factors: 1, 2, 3, 4, 6, 8, 12, 24.",
+    "mistake": "Missing 4 × 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Complete the pairs for 20.",
+   "ask": "What are the factors of 20?",
+   "look_for": {
+    "right": "2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",
+    "mistake": "Writes 3 as a factor: 20 ÷ 3 leaves 2 over."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the pairs that make 25.",
+   "ask": "What are the factors of 25?",
+   "look_for": {
+    "right": "1, 5 and 25",
+    "mistake": "Writing 5 twice."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find what number times 4 makes 12.",
+   "ask": "Is 4 a factor of 12?",
+   "look_for": {
+    "right": "Yes. 4 is a factor of 12 because 4 × 3 = 12.",
+    "mistake": "Says no: does not find 4 × 3 = 12."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Think about what kind of number a factor is.",
+   "ask": "Is 2.5 a factor of 15?",
+   "look_for": {
+    "right": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
+    "mistake": "Saying yes because 2.5 × 6 = 15."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What are the factors of 12?",
+   "look_for": {
+    "right": "1: 2 and 8 · 2: 2 × 6, 3 × 4. Factors: 1, 2, 3, 4, 6, 12. · 3: 5, 15, 3, 30, 2 · 4: 1 × 40, 2 × 20, 4 × 10, 5 × 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40. · 5: They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10.",
+    "mistake": "Lists 1, 2, 6, 12 for item 2: misses the pair 3 × 4."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Are 20, 30 and 40 factors of 10?",
+   "look_for": {
+    "right": "1: 2 and 8 · 2: 2 × 6, 3 × 4. Factors: 1, 2, 3, 4, 6, 12. · 3: 5, 15, 3, 30, 2 · 4: 1 × 40, 2 × 20, 4 × 10, 5 × 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40. · 5: They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10.",
+    "mistake": "Mixing up factors and multiples."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What are the factors of 32?",
+   "look_for": {
+    "right": "1: 1, 2, 4, 8, 16, 32 · 2: No. Factors are whole numbers. 11 has only 1 and 11.",
+    "mistake": "Lists 1, 2, 16, 32: stops before the pair 4 × 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Try to find a pair of numbers that makes 11.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "No. 11 has two factors: 1 and 11.",
+    "mistake": "Agreeing that 11 has no factors."
+   }
+  },
+  {
+   "n": 18,
+   "say": "List the factors in pairs.",
+   "ask": "Which number has more factors?",
+   "look_for": {
+    "right": "64 has 7 factors. 48 has 10 factors: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. 48 has more.",
+    "mistake": "Choosing 64 because it is bigger."
+   }
+  },
+  {
+   "n": 19,
+   "say": "A number with only 2 factors is prime.",
+   "ask": "What is Eva's number?",
+   "look_for": {
+    "right": "23 (factors 1 and 23).",
+    "mistake": "Choosing 21, which is 3 × 7."
+   }
+  }
+ ]
+}

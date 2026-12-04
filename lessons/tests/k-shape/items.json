@@ -585,6 +585,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cubes.",
        "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -622,6 +624,8 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Sort the shapes. Write the letters in the hoops.",
        "form_prompt": "Sort the shapes. Write the letters in the hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -659,6 +663,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -696,12 +702,14 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Circle the label for this group.",
        "form_prompt": "Circle the label for this group.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "rectangles",
+        "triangles",
         "squares"
        ],
        "answer": "squares",
@@ -711,10 +719,10 @@
        "paper_answer": "squares",
        "answer_full": "squares (some are turned: 4 sides, all the same)",
        "points": 1,
-       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "rectangles squares",
+       "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-4.png",
@@ -735,6 +743,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "The repeating pattern is ___, ___. Circle.",
        "form_prompt": "The repeating pattern is ___, ___. Circle.",
        "form": "as on paper",
@@ -774,6 +784,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Draw a rectangle. Use the dots.",
        "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -810,6 +822,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the squares in the rectangle.",
        "form_prompt": "Count the squares in the rectangle.",
        "form": "as on paper",
@@ -1346,6 +1360,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cubes.",
        "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1383,6 +1399,8 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Sort the shapes. Write the letters in the hoops.",
        "form_prompt": "Sort the shapes. Write the letters in the hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1420,6 +1438,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1457,12 +1477,14 @@
         "K.G.A.2",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
        "prompt": "Circle the label for this group.",
        "form_prompt": "Circle the label for this group.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "rectangles",
+        "triangles",
         "squares"
        ],
        "answer": "squares",
@@ -1472,10 +1494,10 @@
        "paper_answer": "squares",
        "answer_full": "squares (some are turned: 4 sides, all the same)",
        "points": 1,
-       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "rectangles squares",
+       "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-4.png",
@@ -1496,6 +1518,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Draw a rectangle. Use the dots.",
        "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1532,6 +1556,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the squares in the rectangle.",
        "form_prompt": "Count the squares in the rectangle.",
        "form": "as on paper",
@@ -2148,6 +2174,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cone.",
        "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2185,6 +2213,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Color the flat shapes blue. Color the solid shapes red.",
        "form_prompt": "Color the flat shapes blue. Color the solid shapes red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2222,6 +2252,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the name.",
        "form_prompt": "Circle the name.",
        "form": "as on paper",
@@ -2262,6 +2294,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the name.",
        "form_prompt": "Circle the name.",
        "form": "as on paper",
@@ -2301,6 +2335,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Count the sides.",
        "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
@@ -2337,6 +2373,8 @@
        "ccss": [
         "K.G.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
        "prompt": "Complete the triangle. Draw the last side.",
        "form_prompt": "Complete the triangle. Draw the last side. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2373,6 +2411,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape the 2 rectangles make.",
        "form_prompt": "Circle the shape the 2 rectangles make.",
        "form": "as on paper",
@@ -2401,7 +2441,7 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "week": "W30",
         "problem": "You Do 1",
-        "helper": "join"
+        "helper": "stacked_q"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2412,6 +2452,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the triangles in the square.",
        "form_prompt": "Count the triangles in the square.",
        "form": "as on paper",

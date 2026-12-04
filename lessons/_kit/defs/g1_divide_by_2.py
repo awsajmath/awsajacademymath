@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Remainders and formal short division. Saying ÷ 2 means “take away 2”.",
     strands=["multiply (last week)", "count in 2s (last month)", "add facts (fluency)", "add tens (last term)"],
     checks=["Count in 2s: 6.", "6 × 2 = 12.", "Counters ringed in 2s: yes, groups of 2."],
-    gate="if counting in 2s or 2 times facts are not secure, stay here. Count pairs of counters aloud: 2, 4, 6 (TA pre-teach).",
+    gate="if counting in 2s or 2 times facts are not secure, stay here. Count pairs of counters aloud: 2, 4, 6 (instructional assistant pre-teach).",
     vocab=[("divide", "split into equal groups: ÷"), ("grouping", "make groups of 2"), ("sharing", "split into 2 equal groups")],
     words=["“Is this sharing or grouping? How do you know?”", "“How many groups of 2?”", "“How many in each group?”",
            "“You know 12 × 2 = 24. So what is 24 ÷ 2?”"],

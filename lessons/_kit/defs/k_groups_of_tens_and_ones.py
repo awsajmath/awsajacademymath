@@ -5,7 +5,7 @@ Pictures are our own: full ten frames and loose counters, packs of 10 pencils, t
 boxes for base 10. Year build yb01."""
 import svg
 from lessons import _gd
-from defs._k_w09 import tfn, trk, rods
+from defs._k_w09 import tfn, trk, rods, b10
 from defs._k_w10 import draw_box
 from defs._yb01 import (w4, wpics, wshape, wcmp, tens_ones, pencil_packs, group, vis, big, fr, frs, beside)
 
@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Count the pencils. Complete.", svg=pencil_packs(2, 8),
              work=TO, a="2 tens and 8 ones (28)",
              notes="Each pack says 10. Count the packs: 10, 20. Count on: 21 … 28."),
-        dict(prompt="Count the tens and ones. Complete.", svg=tens_ones(4, 7),
+        dict(prompt="Count the tens and ones. Complete.", svg=b10(47, s=28, flat=True),
              work=TO, a="4 tens and 7 ones (47)",
              notes="A rod is 1 ten. Count the rods: 10, 20, 30, 40. Count on the cubes: 41 … 47."),
     ],

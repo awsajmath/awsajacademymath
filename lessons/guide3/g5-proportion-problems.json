@@ -1,0 +1,194 @@
+{
+ "slug": "g5-proportion-problems",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve proportion problems.",
+   "ask": "What do we do to both amounts?",
+   "look_for": {
+    "right": "The same × or ÷.",
+    "mistake": "Adding the same number to both."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many meters are in 3 km?",
+   "look_for": {
+    "right": "1: 54 · 2: 3,000 · 3: 45 · 4: 3 fifths",
+    "mistake": "Writing 300."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 180 − 135?",
+   "look_for": {
+    "right": "1: 54 · 2: 3,000 · 3: 45 · 4: 3 fifths",
+    "mistake": "Writing 55 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many pens are in 3 packs?",
+   "look_for": {
+    "right": "5: 30 · 6: 3 · 7: 8.04",
+    "mistake": "Writing 13 by adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 2.68 × 3?",
+   "look_for": {
+    "right": "5: 30 · 6: 3 · 7: 8.04",
+    "mistake": "Writing 6.84 by forgetting to carry."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Do the same × to both lines.",
+   "ask": "If 1 pen costs QR 0.50, what do 4 pens cost?",
+   "look_for": {
+    "right": "QR 2.00",
+    "mistake": "Writing QR 4.50 by adding."
+   }
+  },
+  {
+   "n": 7,
+   "say": "12 pens is 3 times 4 pens.",
+   "ask": "What do 12 pens cost?",
+   "look_for": {
+    "right": "QR 8.04",
+    "mistake": "Writing QR 10.68 by adding 8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the cost of 1 roll first.",
+   "ask": "What do 5 rolls cost?",
+   "look_for": {
+    "right": "QR 1.25",
+    "mistake": "Writing QR 2.75 by adding 2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change 0.3 kg to grams first.",
+   "ask": "How much flour for 2 cakes?",
+   "look_for": {
+    "right": "100 g",
+    "mistake": "Writing 0.1 g."
+   }
+  },
+  {
+   "n": 10,
+   "say": "6 books is 3 times 2 books.",
+   "ask": "What do 6 books cost?",
+   "look_for": {
+    "right": "QR 54",
+    "mistake": "Writing QR 22 by adding 4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the cost of 1 apple first.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 apple costs QR 0.30, so 2 apples cost QR 0.60. Tiny halved the price.",
+    "mistake": "Agreeing with QR 0.75."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the pencils in 1 box first.",
+   "ask": "How many pencils in 7 boxes?",
+   "look_for": {
+    "right": "84",
+    "mistake": "Writing 40 by adding 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "2 stickers is a quarter of 8 stickers.",
+   "ask": "What do 2 stickers cost?",
+   "look_for": {
+    "right": "b) QR 1",
+    "mistake": "Choosing QR 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What do 5 notebooks cost?",
+   "look_for": {
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "mistake": "Writing QR 8 by adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much sugar for 3 cakes?",
+   "look_for": {
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "mistake": "Writing 0.3 g."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What do 5 juices cost?",
+   "look_for": {
+    "right": "1: QR 4.00 (1 juice: QR 0.80) · 2: QR 10.50",
+    "mistake": "Writing QR 4.40 by adding 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "2 stickers is a quarter of 8 stickers.",
+   "ask": "What do 2 stickers cost?",
+   "look_for": {
+    "right": "b) QR 1",
+    "mistake": "Choosing QR 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "2 tickets is half of 4 tickets.",
+   "ask": "What do 2 tickets cost?",
+   "look_for": {
+    "right": "QR 10",
+    "mistake": "Writing QR 18 by taking away 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Multiply QR 6 by the kilograms.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "2 kg cost QR 12 · 10 kg cost QR 60 · 5 kg cost QR 30",
+    "mistake": "Circling 3 kg cost QR 9."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find the cost of 3 eggs first.",
+   "ask": "What do 9 eggs cost?",
+   "look_for": {
+    "right": "QR 7.20",
+    "mistake": "Writing QR 7.80 by adding 3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the cost of 1 pen at each shop.",
+   "ask": "Which shop is cheaper for 1 pen?",
+   "look_for": {
+    "right": "Shop B. A: QR 1.50 for 1 pen. B: QR 1.40 for 1 pen.",
+    "mistake": "Choosing Shop A because QR 6 is less."
+   }
+  }
+ ]
+}

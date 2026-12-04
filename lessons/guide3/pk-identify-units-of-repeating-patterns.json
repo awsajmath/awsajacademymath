@@ -1,0 +1,20 @@
+{"slug": "pk-identify-units-of-repeating-patterns",
+ "slides": [
+  {"n": 1, "say": "Today we find the repeat in a pattern.", "ask": "What is the repeat?", "look_for": {"right": "The part that comes again and again.", "mistake": "Thinks the repeat is the whole line."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which pencil is longer?", "look_for": {"right": "1: 5 · 2: the top pencil · 3: the top plates (3 and 3) · 4: the square (on the right)", "mistake": "Circles the shorter pencil."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which share is fair?", "look_for": {"right": "1: 5 · 2: the top pencil · 3: the top plates (3 and 3) · 4: the square (on the right)", "mistake": "Circles plates that do not have the same number."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What comes after red?", "look_for": {"right": "A: the blue counter · B: the small shell (on the right)", "mistake": "Circles red again."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which shell is small?", "look_for": {"right": "A: the blue counter · B: the small shell (on the right)", "mistake": "Circles the big shell."}},
+  {"n": 6, "say": "The repeat is the part that comes again and again.", "ask": "Where does the repeat start again?", "look_for": {"right": "When the first thing comes again.", "mistake": "Stops the repeat too soon."}},
+  {"n": 7, "say": "I find the repeat in the buttons.", "ask": "What is the repeat?", "look_for": {"right": "The repeat is pink, yellow, blue.", "mistake": "Takes out only pink, yellow."}},
+  {"n": 8, "say": "The acorns change size.", "ask": "What is the repeat?", "look_for": {"right": "The repeat is big acorn, small acorn.", "mistake": "Says there is no pattern: all the same color."}},
+  {"n": 9, "say": "Let's find the fruit repeat.", "ask": "What is the repeat?", "look_for": {"right": "Apple, banana, pear.", "mistake": "Moves apple, banana only."}},
+  {"n": 10, "say": "Let's do clap, clap, jump.", "ask": "How many claps?", "look_for": {"right": "Clap, clap, jump.", "mistake": "Says clap, jump: one clap only."}},
+  {"n": 11, "say": "Snap the cube train into repeats.", "ask": "How many repeats?", "look_for": {"right": "3 repeats of red, yellow, yellow.", "mistake": "Snaps off 2 cubes: red, yellow."}},
+  {"n": 12, "say": "Listen: drum, bell, bell.", "ask": "Where does it start again?", "look_for": {"right": "After drum, bell, bell: the next drum.", "mistake": "Loops drum, bell: misses the second bell."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "What is the repeat?", "look_for": {"right": "1: the stone, shell card (on the left) · 2: green, red, blue; green, red, blue", "mistake": "Circles stone, stone."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "What color is first?", "look_for": {"right": "1: the stone, shell card (on the left) · 2: green, red, blue; green, red, blue", "mistake": "Colors out of order."}},
+  {"n": 15, "say": "Show the repeat and say it.", "ask": "What is the repeat?", "look_for": {"right": "Red, blue, blue. The repeat is red, blue, blue.", "mistake": "Takes out red, blue: misses a blue."}},
+  {"n": 16, "say": "Draw a loop around 1 repeat.", "ask": "Where does the repeat stop?", "look_for": {"right": "A loop around yellow, yellow, green.", "mistake": "Loops 2 cubes: leaves out the green."}},
+  {"n": 17, "say": "Draw the repeat: big ball, small ball.", "ask": "Which ball is small?", "look_for": {"right": "A big ball, then a small ball.", "mistake": "Draws 2 balls the same size."}}
+ ]}

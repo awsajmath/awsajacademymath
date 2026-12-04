@@ -1,0 +1,185 @@
+{
+ "slug": "g5-translations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we translate points and shapes and describe the slide.",
+   "ask": "What changes when we move a shape right or left?",
+   "look_for": {
+    "right": "The x-coordinate changes; the shape keeps its size.",
+    "mistake": "Thinks a translation can turn or flip the shape."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many centimeters are in 7 m?",
+   "look_for": {
+    "right": "1: 8 · 2: 700 · 3: 55° · 4: 7,118",
+    "mistake": "Writing 70 for box 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 180° − 90° − 35°?",
+   "look_for": {
+    "right": "1: 8 · 2: 700 · 3: 55° · 4: 7,118",
+    "mistake": "Writing 145° for box 3: takes away only 35°."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is 2 left of 1?",
+   "look_for": {
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
+    "mistake": "Writing 3 for problem 6: counts right."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Is a translation a slide, a flip or a turn?",
+   "look_for": {
+    "right": "5: (2, −3) · 6: −1 · 7: slide",
+    "mistake": "Writing (2, 3) for problem 5: drops the negative sign."
+   }
+  },
+  {
+   "n": 6,
+   "say": "A translation slides a shape; every vertex moves the same way.",
+   "ask": "What changes when we move up or down?",
+   "look_for": {
+    "right": "The y-coordinate.",
+    "mistake": "Thinks up and down change x."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count from a point on P to the same point on Q.",
+   "ask": "How many squares right does P move?",
+   "look_for": {
+    "right": "5 squares right and 2 squares up",
+    "mistake": "Counting the gap between the shapes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Move each vertex 4 right and 3 down.",
+   "ask": "Where does the vertex at (−4, 1) go?",
+   "look_for": {
+    "right": "New vertices (0, −2), (2, −2), (0, 1).",
+    "mistake": "Moves 3 right and 4 down: swaps the moves."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Right changes x; down changes y.",
+   "ask": "What is 3 − 5?",
+   "look_for": {
+    "right": "(6, −2)",
+    "mistake": "Writing (6, 2): forgets to count past 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Use corresponding vertices, not the gap.",
+   "ask": "How far does one corner of A move to the same corner of B?",
+   "look_for": {
+    "right": "No. Tiny counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
+    "mistake": "Saying Yes: counts the gap between the shapes."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Move each vertex 3 left and 2 up.",
+   "ask": "Where does the vertex at (1, −4) go?",
+   "look_for": {
+    "right": "New vertices (−2, −2), (1, −2), (1, 0), (−2, 0).",
+    "mistake": "Moves 3 right: mixes up left and right."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Label the axes, then plot A and B.",
+   "ask": "Where is A (0, 5)?",
+   "look_for": {
+    "right": "x across, y up, origin (0, 0) at the corner; A on the y-axis at 5; B on the x-axis at 3.",
+    "mistake": "Plots A on the x-axis at 5: swaps x and y."
+   }
+  },
+  {
+   "n": 13,
+   "say": "A translation keeps the shape the same way round.",
+   "ask": "Which shape is flipped?",
+   "look_for": {
+    "right": "B and D. C is flipped, so it is not a translation.",
+    "mistake": "Circling C: it is the same size."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 2 − 3?",
+   "look_for": {
+    "right": "1: 5 squares right · 2: (1, 1) · 3: a) (3, −1) · 4: New vertices (−2, 1), (−2, −3), (2, −2), (2, 0).",
+    "mistake": "Writing (3, 5) for 3: adds 3 instead of taking it away."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Where does (−5, 5) go after 3 right and 4 down?",
+   "look_for": {
+    "right": "1: 5 squares right · 2: (1, 1) · 3: a) (3, −1) · 4: New vertices (−2, 1), (−2, −3), (2, −2), (2, 0).",
+    "mistake": "Moving some vertices but not others for 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 4 − 6?",
+   "look_for": {
+    "right": "1: (4, −2) · 2: 4 squares right and 3 squares down",
+    "mistake": "Writing (4, 2) for 1: forgets to count past 0."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Move each vertex 6 left.",
+   "ask": "What is 1 − 6?",
+   "look_for": {
+    "right": "New vertices (−5, 1), (−4, 5), (−3, 4).",
+    "mistake": "Moves 6 right instead."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Use a corresponding vertex.",
+   "ask": "How far right does one corner move?",
+   "look_for": {
+    "right": "5 squares right and 4 squares up",
+    "mistake": "Counting the gap between the shapes."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think about what a translation does.",
+   "ask": "Does a translation turn a shape?",
+   "look_for": {
+    "right": "False. True. False (up and down change y).",
+    "mistake": "Saying True for up and down change x."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work backwards: do the opposite moves.",
+   "ask": "What is −1 + 4?",
+   "look_for": {
+    "right": "Work backwards: 4 right, 2 down. −1 + 4 = 3, 3 − 2 = 1. It started at (3, 1).",
+    "mistake": "Writing (−5, 5): moves the same way again."
+   }
+  }
+ ]
+}

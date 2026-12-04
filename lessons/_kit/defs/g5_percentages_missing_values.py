@@ -90,7 +90,7 @@ L["guide"] = guide(
     avoid="Multiplying by the percent number (210 × 30); finding a percent OF the part (this is the reverse of the last 2 lessons); 1% when 50%, 25% or 10% is simpler.",
     strands=["divide (fluency)", "percentages (last week)", "equations (last month)", "decimals (last term)"],
     checks=["10% of 350 = 35.", "4 lots of 25% make 100%.", "70 × 10 = 700."],
-    gate="if students cannot say how many lots of a percent fit in 100%, fold paper strips into halves and quarters first (TA pre-teach).",
+    gate="if students cannot say how many lots of a percent fit in 100%, fold paper strips into halves and quarters first (instructional assistant pre-teach).",
     vocab=[("the whole", "100%: all of the amount"), ("lots of", "how many copies"), ("missing value", "the number we must find")],
     words=["“How many lots of ___% are in 100%?”", "“If you know ___%, how can you find 10%? Then 100%?”", "“What is the simplest percent to find first?”",
            "“Is the whole bigger than the part?”"],

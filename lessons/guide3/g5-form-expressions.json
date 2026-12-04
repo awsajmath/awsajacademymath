@@ -1,0 +1,158 @@
+{
+ "slug": "g5-form-expressions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we write expressions with letters.",
+   "ask": "What does a letter stand for?",
+   "look_for": {
+    "right": "A number we do not know yet.",
+    "mistake": "Thinking the letter is a fixed number, like n = 14."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3/4 of 20?",
+   "look_for": {
+    "right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°",
+    "mistake": "Writing 5, only 1 fourth."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the other angle on a straight line with 110°?",
+   "look_for": {
+    "right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°",
+    "mistake": "Taking from 90°."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 more than 10?",
+   "look_for": {
+    "right": "5: 17 · 6: 13 · 7: 4",
+    "mistake": "Writing 30 by multiplying."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 4 + 4 + 4 as 3 × something?",
+   "look_for": {
+    "right": "5: 17 · 6: 13 · 7: 4",
+    "mistake": "Writing 12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count the cubes, then the ones.",
+   "ask": "What expression do 2 cubes and 3 ones make?",
+   "look_for": {
+    "right": "2x + 3",
+    "mistake": "Writing 5x by adding the cubes and the ones."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Rosie grows 3 cm.",
+   "ask": "What is Rosie's new height?",
+   "look_for": {
+    "right": "h + 3",
+    "mistake": "Writing 3h."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the cubes, then the ones.",
+   "ask": "What is the expression?",
+   "look_for": {
+    "right": "2 cubes and 3 ones. 2x + 3",
+    "mistake": "Writing 5x."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Max catches 2 more frogs.",
+   "ask": "What is the expression?",
+   "look_for": {
+    "right": "f + 2",
+    "mistake": "Writing 2f."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count 3 cubes and 3 ones.",
+   "ask": "What is the expression?",
+   "look_for": {
+    "right": "3 cubes and 3 ones. 3x + 3",
+    "mistake": "Writing 6x."
+   }
+  },
+  {
+   "n": 11,
+   "say": "× 2 and + 2 give different outputs.",
+   "ask": "Is 2x the same as x + 2?",
+   "look_for": {
+    "right": "2x and x + 2. They are not the same.",
+    "mistake": "Saying they are the same."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Put cubes with cubes and ones with ones.",
+   "ask": "What is 3y + 2y?",
+   "look_for": {
+    "right": "5y + 4",
+    "mistake": "Writing 9y by adding the 4 too."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What expression do the cubes make?",
+   "look_for": {
+    "right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 3x + 2",
+    "mistake": "Adding the cubes and the ones."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is double n?",
+   "look_for": {
+    "right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 3x + 2",
+    "mistake": "Writing n + 2 for double n."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 3a + a + a?",
+   "look_for": {
+    "right": "1: y + 5 · 2y · 2: 5a + 2",
+    "mistake": "Writing 3a + 2a + 2 = 7a."
+   }
+  },
+  {
+   "n": 16,
+   "say": "n + 3 is 1 cube and 3 ones.",
+   "ask": "Is n + 3 the same as 3n?",
+   "look_for": {
+    "right": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.",
+    "mistake": "Saying yes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add all 4 sides.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "a + b + a + b = 2a + 2b",
+    "mistake": "Writing ab or a + b."
+   }
+  }
+ ]
+}

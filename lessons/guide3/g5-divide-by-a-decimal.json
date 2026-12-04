@@ -1,0 +1,194 @@
+{
+ "slug": "g5-divide-by-a-decimal",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide by a decimal.",
+   "ask": "What does 1 ÷ 0.2 ask?",
+   "look_for": {
+    "right": "How many 0.2s fit in 1? Five.",
+    "mistake": "Thinking dividing always makes the answer smaller."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is larger, 0.38 or 0.4?",
+   "look_for": {
+    "right": "1: 72 · 2: b) 0.4 · 3: 1,058 · 4: 24 cm³",
+    "mistake": "Choosing 0.38 because 38 > 4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the volume of a 4 by 3 by 2 cuboid?",
+   "look_for": {
+    "right": "1: 72 · 2: b) 0.4 · 3: 1,058 · 4: 24 cm³",
+    "mistake": "Adding: 9 cm³."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 2.4?",
+   "look_for": {
+    "right": "5: 5 · 6: 6 · 7: 24",
+    "mistake": "Writing 4 tenths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 0.6 × 10?",
+   "look_for": {
+    "right": "5: 5 · 6: 6 · 7: 24",
+    "mistake": "Writing 0.60."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make the divisor a whole number by multiplying both numbers by 10.",
+   "ask": "What is 3.6 ÷ 0.4 as whole numbers?",
+   "look_for": {
+    "right": "36 ÷ 4 = 9",
+    "mistake": "Multiplying only the divisor: 3.6 ÷ 4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the groups of 0.2 in 1.",
+   "ask": "How many 0.2s are in 1?",
+   "look_for": {
+    "right": "5. 1 ÷ 0.2 = 5.",
+    "mistake": "Writing 0.2 or 0.5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "12 tenths ÷ 3 tenths.",
+   "ask": "What is 1.2 ÷ 0.3?",
+   "look_for": {
+    "right": "4. 1.2 ÷ 0.3 = 4.",
+    "mistake": "Writing 0.4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply both numbers by 10.",
+   "ask": "What is 36 ÷ 4?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writing 0.9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the color groups.",
+   "ask": "How many groups of 0.12 are in 0.48?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writing 0.4."
+   }
+  },
+  {
+   "n": 11,
+   "say": "There are 2 halves in each whole.",
+   "ask": "How many 0.5s are in 2?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writing 1 by halving 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply both numbers by 10.",
+   "ask": "What is 48 ÷ 6?",
+   "look_for": {
+    "right": "48 ÷ 6 = 8",
+    "mistake": "Writing 0.8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Multiply both by 100.",
+   "ask": "What is 300 ÷ 25?",
+   "look_for": {
+    "right": "12 coins",
+    "mistake": "Writing 0.75 by multiplying."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many 0.5s are in 1?",
+   "look_for": {
+    "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
+    "mistake": "Writing 0.5."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3 ÷ 0.5 equal to 1.5?",
+   "look_for": {
+    "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
+    "mistake": "Agreeing with Ben by halving."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 24 ÷ 3?",
+   "look_for": {
+    "right": "1: 24 ÷ 3 = 8 · 2: 3 (6 tenths ÷ 2 tenths = 3)",
+    "mistake": "Writing 0.8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Multiply both by 100.",
+   "ask": "What is 300 ÷ 25?",
+   "look_for": {
+    "right": "12 coins",
+    "mistake": "Writing 0.75 by multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count the color groups.",
+   "ask": "What is 0.36 ÷ 0.12?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writing 0.3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Make whole numbers first.",
+   "ask": "Is 1.5 ÷ 0.5 equal to 0.3?",
+   "look_for": {
+    "right": "True (56 ÷ 7), False (15 ÷ 5 = 3), True (40 ÷ 2)",
+    "mistake": "Saying true for 0.3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Multiply both by 10.",
+   "ask": "What is 60 ÷ 2?",
+   "look_for": {
+    "right": "b) 30 (60 ÷ 2)",
+    "mistake": "Choosing 3 or 12."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the money left, then divide.",
+   "ask": "How many stickers can Sara buy?",
+   "look_for": {
+    "right": "5 − 2.20 = QR 2.80. 2.80 ÷ 0.35 = 280 ÷ 35 = 8 stickers",
+    "mistake": "Dividing QR 5 by 0.35 and forgetting the pen."
+   }
+  }
+ ]
+}

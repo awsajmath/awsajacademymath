@@ -130,7 +130,7 @@ L = dict(
              work=PF + PF, a="1 and 5, the whole is 6. 3 and 3, the whole is 6."),
         dict(stars=3, prompt="Tiny says: the whole is 7. Is Tiny right?", svg=crow(7, 2, split=True),
              work=yes_no() + f'<p class="frame">Whole: {SBOX}</p>', a="No. 7 is a part. 2 is a part. The whole is 9."),
-        dict(stars=3, prompt="All 6 balls went in the hoop!", svg=hoop_throw(6, 0, kind="ball", col=ORG),
+        dict(stars=3, prompt="All 6 balls went in the hoop! 0 balls are out.", svg=hoops(many("ball", 6, ORG), [], labels=("in the hoop", "out"), per=3),
              work=PF, a="6 is a part. 0 is a part. The whole is 6."),
     ],
     exit=[
@@ -159,7 +159,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The part-whole model diagram (Step 2) and any + or = sentence (Step 3).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (earlier grade), compare (last week), count back (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one color in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the TA pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
+<div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the instructional assistant pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>in all</b> = all of them together</li></ul>
 <h4>Teacher words</h4><ul><li>“Where is the whole? Where are the parts?”</li><li>“How many in this part? How many in all?”</li><li>“If I swap the parts, is the whole the same?”</li><li>“Can zero be a part? Show me.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -187,7 +187,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cover the yellow counters with a card.", watch="Saying 6 (counting all). Response: “Only the red ones. Touch the red.”"),
     _gd(point="A number is made of 2 smaller numbers.", say="“5 is made of 2 and what?”", ell="Gesture: two hands apart for the 2 groups. Frame: “5 is made of 2 and ___.”",
         tier2="Break a tower of 5 cubes into 2 and 3, then join it back.", watch="Writing 5 or 7. Response: “2 are here. How many are in the other group?”",
-        stuck="Gate: if counting a small set is not reliable, run the TA pre-teach (7 sheep into 2 fields) before the main lesson."),
+        stuck="Gate: if counting a small set is not reliable, run the instructional assistant pre-teach (7 sheep into 2 fields) before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, in all.", point="The whole is all of it. A part is some of it. The parts join to make the whole.",
                        ell="Pre-teach 3 words only: whole, part, in all. Gesture: one big circle with your arms for “whole”, one hand for “part”.",
@@ -274,7 +274,8 @@ def _pt(p, txt):
 _pt(L["ido"][0], "Swapping the parts does not change the whole: no cube is added or taken away, so the count is still 5.")
 _pt(L["ido"][1], "A random split still has 2 parts and 1 whole. The whole is the biggest because it holds both parts.")
 _pt(L["wedo"][2], "Zero can be a part: an empty hoop is a part with nothing in it, so the whole is all in the other part.")
-_pt(L["youdo"][6], "★★★ The whole is bigger than each part, because the whole holds both parts: 7 red and 2 yellow is 9.")
+_pt(L["youdo"][5], "★★★ The whole is bigger than each part, because the whole holds both parts: 7 red and 2 yellow is 9.")
+_pt(L["youdo"][6], "★★★ Zero can be a part: 6 balls are in the hoop and 0 are out. The parts are 6 and 0, so the whole is 6.")
 
 # ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
 from lessons import _gd

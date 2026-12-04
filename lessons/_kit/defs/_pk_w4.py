@@ -3,7 +3,7 @@
 calculation); w4(L, boxes) puts 4 boxes on a lesson and rewrites its warm-up notes to match."""
 import re
 from lessons import _gd
-from defs._pk_a import (one, choose, side, stack, numcards, line_of, grid_of, hand, balance, container, pattern, pos,
+from defs._pk_a import (lettered, one, choose, side, stack, numcards, line_of, grid_of, hand, balance, container, pattern, pos,
                         fiveframe, pkpic, INK)
 from defs._pk_b1 import bigsmall, target as _target
 from defs._pk_b4 import W, F, die, sky, plate_of, qbox, shape
@@ -19,7 +19,7 @@ PAPER = "#fdfdfd"      # near-white: the sheet takes pure white outlined boxes f
 def _opts(kinds, s=80, cols=None, gap=22):
     """pictures side by side, each on its own near-white card (to circle one)."""
     cols = cols or [None] * len(kinds)
-    return side(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
+    return lettered(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
 
 
 def _qbox(s=68):
@@ -49,7 +49,9 @@ def dots(n):
 
 
 def fingers(n):
-    return _box("Count the fingers.", hand(n, s=140), str(n), "Count the fingers.", "Number", "fluency",
+    # picture fixes (4 Dec): the approved hand set (handoff/mockups/hands/hands.js), not the old block hand
+    from defs._hands import ahand
+    return _box("Count the fingers.", ahand(n, 140), str(n), "Count the fingers.", "Number", "fluency",
                 "counting fingers", "show the same fingers on your hand and count them")
 
 
@@ -82,6 +84,7 @@ def same(target, kinds, when="last month"):
 def more(kind, a, b, word="more", when="last month"):
     big = "left" if (a > b) == (word == "more") else "right"
     return _box(f'Circle the set with <b>{word}</b>.',
+                # a compare question: the two sets ARE the choices, so they are circled in place, no letters (DESIGN_RULES 2)
                 side(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
                 f"the set on the {big} ({max(a, b) if word == 'more' else min(a, b)} {_pl(kind)})", f"Circle the set with {word}.",
                 "Compare amounts", when, "compare amounts", "line the two sets up one to one: the set with some left over has more")
@@ -150,10 +153,12 @@ def shape_pick(target, kinds, name, when="last month"):
                 f"Circle the {name}.", "Shapes", when, "shapes", "trace each shape with a finger and count its corners")
 
 
-def position(item, where, ref, other, word=None, when="last month"):
+def position(item, where, ref, other, word=None, when="last month", kind=None, s=None):
+    """kind: the picture to draw when it is not the item's name (e.g. "catbody", a whole cat for "cat")."""
     word = word or where
+    k = kind or item
     return _box(f'Circle the {item} <b>{word}</b> the {ref}.',
-                side(F(pos(item, other, ref, W=170, H=140)), F(pos(item, where, ref, W=170, H=140)), gap=24),
+                side(F(pos(k, other, ref, W=170, H=140, s=s)), F(pos(k, where, ref, W=170, H=140, s=s)), gap=24),
                 f"the second picture (the {item} is {word} the {ref})", f"Circle the {item} {word} the {ref}.", "Position",
                 when, "position", f"put a real {item} {word} a {ref}")
 

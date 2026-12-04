@@ -79,7 +79,7 @@ L["guide"] = guide(
     avoid="Adding or subtracting the denominators. Leaving 4/12 unsimplified. Mixed numbers (later steps).",
     strands=["multiply facts", "expressions", "coordinates", "subtract"],
     checks=["Same denominator: 7/9 − 4/9 = 3/9.", "Equivalent fractions: 1/4 = 3/12.", "Is 12 a multiple of 4?"],
-    gate="if students cannot do 7/9 − 4/9 keeping the denominator, stay here: 2/5 + 1/5 on a bar of 5 and 5/6 − 2/6 on a bar of 6 (TA pre-teach).",
+    gate="if students cannot do 7/9 − 4/9 keeping the denominator, stay here: 2/5 + 1/5 on a bar of 5 and 5/6 − 2/6 on a bar of 6 (instructional assistant pre-teach).",
     vocab=[("denominator", "the bottom number: the equal parts in 1 whole"), ("equivalent fractions", "same value: 1/4 = 3/12"),
            ("simplify", "divide the numerator and the denominator by the same number")],
     words=["“Do the fractions have the same denominator?”", "“Is one denominator a multiple of the other?”",

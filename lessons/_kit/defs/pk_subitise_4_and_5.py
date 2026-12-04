@@ -22,8 +22,8 @@ L = dict(
     id="PK_Subitise_4_and_5", warm_h=30, check_h=46,
     tools=["dots", "tenframe", "counters", "timer"],
     grade="PK4",
-    title="Subitise 4 and 5",
-    slug="pk-subitise-4-and-5",  # keep the live URL
+    title="Subitize 4 and 5",
+    slug="pk-subitise-4-and-5",  # keep the live URL (old title "Subitise 4 and 5", UK spelling)
     ican="I can see 4 and 5 without counting.",
     ccss="K.CC.B.5",
     wrm="WRM Reception · Autumn Block 5 · Step 2",
@@ -35,8 +35,9 @@ L = dict(
              a="the banana", slide="Circle what comes next.", strand="Patterns", when="last month"),
     ],
     prereq=[
-        dict(q=f'Look at the dots. Show how many on your fingers.{V(P("3tri", 150))}', a="3 (shows 3 fingers)", slide="Look at the dots. Show how many on your fingers."),
-        dict(q=f'Touch and count the cars.{V(line_of("car", 4, s=70, gap=24))}', a="4", slide="Touch and count the cars."),
+        # picture fixes (4 Dec): number cards to circle, so the paper check can be marked; the fingers stay in the teacher note
+        dict(q=f'Look at the dots. Circle how many.{V(stack(P("3tri", 150), numcards([3, 4, 5], w=70, h=84, fs=56, gap=30, write=False), gap=20))}', a="3 (the first card). Then shows 3 fingers", slide="Look at the dots. Circle how many."),
+        dict(q=f'Touch and count the cars. Circle how many.{V(stack(line_of("car", 4, s=70, gap=24), numcards([3, 4, 5], w=70, h=84, fs=56, gap=30, write=False), gap=20))}', a="4 (in the middle)", slide="Touch and count the cars. Circle how many."),
     ],
     intro=dict(
         vocab=[("subitize", "see how many in a flash"), ("without counting", "no touching, no 1, 2, 3"), ("same", "the same number")],
@@ -82,14 +83,17 @@ L = dict(
              a="5 dots in any arrangement; a partner sees 5 without counting"),
     ],
     exit=[
-        dict(wide=True, prompt="Look at the dots. Show how many on your fingers.", svg=side(P(P4_SLANT, 190), P("5scat", 190), gap=80), work="",
-             a="4 (the slant), then 5 (the scattered plate), shown on fingers without counting"),
+        # picture fixes (4 Dec): number cards under each plate to circle; showing it on fingers stays in the teacher note
+        dict(wide=True, prompt="Look at the dots. Circle how many.",
+             svg=side(stack(P(P4_SLANT, 170), numcards([3, 4, 5], w=60, h=72, fs=48, gap=18, write=False), gap=16),
+                      stack(P("5scat", 170), numcards([3, 4, 5], w=60, h=72, fs=48, gap=18, write=False), gap=16), gap=70), work="",
+             a="4 (the slant plate), then 5 (the scattered plate), seen without counting. Then shown on fingers"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
 
 # ---------- Guide D (Reception Aut B5 Step 2), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 2 · Subitise 4 and 5"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 2 · Subitize 4 and 5"
 L["guide_url"] = "https://drive.google.com/file/d/1ESzQpZlIBppj2dcRA_A_eEqjKck6LXDg/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Children see 4 and 5 in a flash, without counting, and show them on their fingers: “I can see ___ without counting.”</p>
@@ -97,7 +101,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Paper dot plates flashed for 2 seconds, then hidden. Fingers show the number.</p>
 <h4>Avoid</h4><p>Leaving the plate up so children count one by one. Numbers past 5. Writing numerals.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, easy then harder. 3 minutes. Read each question aloud; children point first, then color or circle. Rotate: shapes, patterns.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>See 3 dots in a flash and show 3 fingers.</li><li>Touch and count 4 cars.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>See 3 dots in a flash, circle 3 and show 3 fingers.</li><li>Touch and count 4 cars, circle 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot subitize 3, pause. Flash plates of 1, 2 and 3 only, then build to 4 with the dice pattern.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subitize</b> = see how many in a flash</li><li><b>without counting</b> = no touching, no 1, 2, 3</li><li><b>same</b> = the same number</li></ul>
 <h4>Teacher words</h4><ul><li>“How many? Show me on your fingers.”</li><li>“How did you see it?”</li><li>“Where are the 2? Where are the 3?”</li></ul>
@@ -108,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Thinks a new arrangement is a new number:</b> “Different place, same number.” Count once to check.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Counters and a five frame on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: see 4, see 5. Leave the plates with 5 (★★) and drawing 5 dots (★★★) until 4 and 5 are seen in a flash.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Cover both plates. Show the 4 plate for 2 seconds: child shows 4 fingers. Then the 5 plate: 5 fingers.</li><li>If time: “How did you see it?”</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On paper: circle 4 under the slant plate and 5 under the scattered plate.</li><li>Then cover both plates. Show the 4 plate for 2 seconds: child shows 4 fingers. Then the 5 plate: 5 fingers.</li><li>If time: “How did you see it?”</li></ul>
 <h4>Show call</h4><p>Show 2 plates of 5 in different arrangements. “Are they the same number? How do you know?” A child says the groups they see.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see ___ without counting.” “I can subitize ___.” “I saw ___ and ___.”</p><h4>Support</h4><p>Counters on a five frame to copy the plate, then count once to check.</p>
@@ -123,11 +127,11 @@ L["learn_guide"] = _gd(intro="In this lesson we will see 4 and 5 without countin
 D = lambda n: [{"k": "dotcards", "n": n}, {"k": "fingers", "n": n}]
 attach(L, {
     "prereq": [
-        _gd(intro="Look at the plate. How many dots?", steps=["Look at the dots.", "Say how many: 3.", "Show 3 fingers."],
+        _gd(intro="Look at the plate. How many dots?", steps=["Look at the dots.", "Say how many: 3.", "Circle 3.", "Show 3 fingers."],
             tools=D(3), point="3 dots make a shape we know, a triangle, so we just see 3.", say="“How many? Show me.”", ell="Show 3 fingers and say “three” together.",
             tier2="Flash a real dice on 3 several times.",
             watch="Counting the dots one by one. Response: flash it faster: “What shape did you see? A triangle of 3.”"),
-        _gd(intro="Here are some cars. Touch and count.", steps=["Touch each car.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+        _gd(intro="Here are some cars. Touch and count.", steps=["Touch each car.", "Count: 1, 2, 3, 4.", "Say: “4.” Circle 4."],
             tools=[{"k": "counters", "n": 4, "color": "red"}], point="Touch each car once and say one number. The last number tells how many: 4.", say="“How many cars?”",
             ell="Frame: “There are 4 cars.”", tier2="Move 4 toy cars into a line as you count.",
             watch="Touching a car twice. Response: “One number for each car.”",

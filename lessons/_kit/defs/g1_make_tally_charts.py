@@ -2,7 +2,7 @@
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 1 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: tally marks in five-bar gates, mixed sets of shapes
 and fruit to sort and tally, tally charts with Tally and Total columns, big and uncluttered for SPED / ELL Grade 1
-students. Test format added (CCSS Measurement and Data test Q8, 1.MD.C.4): count a picture set of shapes into a tally
+students. Assessment format added (CCSS Measurement and Data test Q8, 1.MD.C.4): count a picture set of shapes into a tally
 chart, then which is more, how many in all, how many more. Year build yb36 (24 Nov)."""
 import svg
 from lessons import yes_no
@@ -77,7 +77,7 @@ L = dict(
              notes="ASK: “How many in a gate?” (5.) “6 is 5 and 1 more.”"),
         dict(prompt="Count the shapes. Complete the tally chart.", wide=True, svg=svg.stack(mixed(SH6, per=9, s=42, seed=7), dtable(TCOLS, [["square", None, None], ["triangle", None, None], ["circle", None, None]], widths=TW), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
              work="",
-             a="square 6, triangle 8, circle 4", notes="Test format: count each shape, cross it off, draw its mark. Check: 6 + 8 + 4 = 18 shapes."),
+             a="square 6, triangle 8, circle 4", notes="Assessment format: count each shape, cross it off, draw its mark. Check: 6 + 8 + 4 = 18 shapes."),
         dict(prompt="Are there more triangles or squares? Circle.", svg=CH6, work=choices(["triangles", "squares"]), a="triangles (8 is more than 6)",
              notes="Read the totals: 8 and 6. ASK: “Which is more?”"),
     ],
