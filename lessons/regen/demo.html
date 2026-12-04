@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Regenerate engine demo (Counting and Place Value)</title>
+<style>
+@font-face{font-family:Andika;src:url(../player/fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(../player/fonts/andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Lexend;src:url(../player/fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(../player/fonts/lexend-700.woff) format('woff');font-weight:700}
+:root{--navy:#1F4E8C;--purple:#6A3FA0;--orange:#C45500;--red:#C62828;--ink:#111;--line:#d6dce6}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Andika,sans-serif;color:var(--ink);background:#eef1f5;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);flex:none;flex-wrap:wrap}
+header h1{font-family:Lexend;font-size:17px;margin:0 8px 0 0;color:var(--navy)}
+header label{font-size:13px;color:#444;display:flex;align-items:center;gap:5px}
+select,input{font-family:Andika;font-size:15px;padding:4px 6px;border:1.5px solid #9aa7ba;border-radius:7px;background:#fff}
+input#code{width:64px;font-family:Lexend;font-weight:700;color:var(--navy);text-align:center}
+.btn{font-family:Lexend;font-size:13px;font-weight:700;border:1.6px solid var(--navy);color:var(--navy);background:#fff;border-radius:9px;padding:5px 11px;cursor:pointer}
+.btn.on{background:var(--navy);color:#fff}
+.btn.purple{border-color:var(--purple);color:var(--purple)}.btn.purple.on,.btn.purple.fill{background:var(--purple);color:#fff}
+.tabs{display:flex;gap:6px;margin-left:auto}
+main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
+.note{font-size:12px;color:#666}
+/* problem cards */
+.row4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:100%}
+.card{background:#fff;border:2px solid var(--navy);border-radius:10px;display:flex;flex-direction:column;min-height:0;position:relative;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;color:#fff;background:var(--navy);font-family:Lexend;font-weight:700;font-size:14px}
+.bar small{font-family:Andika;font-weight:400;font-size:12px;opacity:.9}
+.bar.orig{background:#455a75}.bar.easier{background:#2E7D32}.bar.harder{background:#B23B12}
+.code{background:#fff;color:var(--navy);border-radius:8px;padding:0 7px;font-size:12px}
+.body{flex:1;display:flex;flex-direction:column;padding:10px 12px;min-height:0}
+.story{font-size:17px;color:#333;margin-bottom:2px}
+.prompt{font-size:21px;line-height:1.25;font-weight:700}
+.frame{font-size:calc(26px * var(--fs, 1));text-align:center;margin:8px 0;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:nowrap}
+.frame.words{font-size:21px;white-space:normal;font-weight:700;color:#333}
+.pic{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 0}
+.pic svg{width:100%;height:100%}
+.ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
+.pic.focus{flex-direction:column;font-weight:700}
+.src{font-size:11.5px;color:#666;border-top:1px dashed #bbb;margin-top:8px;padding-top:4px;line-height:1.3}
+.src b{color:#333}
+.keynote{font-size:12px;color:var(--red);text-align:center;margin-top:3px}
+/* joined digit box (DESIGN_RULES 1): thick outer border, dashed dividers */
+.jb{display:inline-flex;border:2.5px solid #222;border-radius:4px;background:#fff;flex:none}
+.jb .dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--red);font-family:Andika}
+.jb .dc+.dc{border-left:2px dashed #888}
+.jb .cm{position:absolute;left:-.32em;bottom:-.42em;color:#111;font-weight:700}
+.jb .pc{position:absolute;left:-.22em;bottom:-.22em;width:.4em;height:.4em;border-radius:50%;border:1.6px solid #555;background:#fff}
+.jb .pc.on{background:var(--red);border-color:var(--red)}
+.jb.sym .dc{color:var(--red)}
+.plus{font-size:1em;align-self:center}
+/* example */
+.ex{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:14px;height:100%}
+.ex .card{border-color:var(--purple)}.ex .bar{background:var(--purple)}
+.steps{background:#faf8fd;border:2px solid var(--purple);border-radius:10px;padding:12px;display:flex;flex-direction:column;min-height:0}
+.steps h3{margin:0 0 8px;font-family:Lexend;font-size:16px;color:var(--purple);display:flex;justify-content:space-between}
+.steps h3 span{font-size:13px;background:#ece5f6;border-radius:9px;padding:2px 9px}
+.st{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;border:1.6px dashed #cfc3e3;border-radius:9px;padding:7px 9px;margin-bottom:7px;min-height:44px;font-size:16px}
+.st .num{width:24px;height:24px;border-radius:50%;border:1.8px solid #b9a8d6;color:#9a87bd;font-family:Lexend;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.st .chg{border-left:2px solid #ddd;padding-left:8px;color:#555;font-size:14px;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.st.done{border-style:solid;border-color:#ddd;color:#888}.st.done .num{background:#b9a8d6;color:#fff;border-color:#b9a8d6}
+.st.now{border:2px solid var(--orange);background:#fff4ec;color:var(--orange);font-weight:700}.st.now .num{background:var(--orange);border-color:var(--orange);color:#fff}
+.st.now .chg{color:#222;border-color:var(--orange)}
+.st.empty .txt,.st.empty .chg{visibility:hidden}
+.say{font-size:13.5px;color:#1F5FA8;background:#e7f0fb;border-radius:8px;padding:6px 9px;margin:4px 0 8px;min-height:44px}
+.say b{font-family:Lexend;font-size:11px;letter-spacing:.03em;color:#333;display:block}
+.sbtns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto}
+.sbtns .btn{padding:8px}.sbtns .next{grid-column:1/3;background:var(--purple);color:#fff;border-color:var(--purple)}
+/* practice page (A4) */
+.pages{display:flex;gap:18px;justify-content:center;align-items:flex-start;height:100%}
+.pagewrap{width:calc(210mm * var(--s));height:calc(297mm * var(--s));flex:none;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.page{width:210mm;height:297mm;background:#fff;padding:10mm 11mm 12mm;position:relative;display:flex;flex-direction:column;transform:scale(var(--s));transform-origin:0 0}
+.page .top{display:flex;font-size:15px;align-items:flex-end}
+.page .top span.l{flex:1;border-bottom:1.5px solid #222;margin:0 6mm 0 2mm;height:16px}.page .top span.d{width:38mm;border-bottom:1.5px solid #222;margin-left:2mm;height:16px}
+.page h2{font-family:Lexend;font-size:21px;text-align:center;margin:4mm 0 1mm}
+.page .sub{text-align:center;font-size:12.5px;color:#555;margin-bottom:2mm}
+.page .lvl{position:absolute;right:11mm;top:22mm;font-family:Lexend;font-size:12px;border:1.5px solid var(--navy);color:var(--navy);border-radius:10px;padding:1px 9px}
+.page .keytag{position:absolute;left:11mm;top:22mm;font-family:Lexend;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:1px 9px}
+.page .rule{border-top:2px solid #222;margin:0 0 3mm}
+.page .grid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3mm;min-height:0}
+.page .pc2{border:1.6px solid var(--navy);padding:2.5mm 3.5mm;position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.page .n{display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;flex:none;margin-bottom:1mm}
+.page .stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}
+.page .prompt{font-size:17px}.page .story{font-size:14px}.page .frame{font-size:20px;margin:1mm 0}.page .frame.words{font-size:16px}
+.page .ans{font-size:19px}
+.page .secband{grid-column:1/3;font-family:Lexend;font-weight:700;font-size:13px;color:#333;border-bottom:1.5px solid #999;padding:1mm 0}
+.page .foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
+.printbar{position:absolute;right:16px;bottom:14px;display:flex;gap:8px}
+@media print{
+  header,.printbar,.notprint{display:none!important} body{background:#fff} main{padding:0;overflow:visible}
+  .pages{display:block}.pagewrap{--s:1!important;box-shadow:none;page-break-after:always}
+  @page{size:A4;margin:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Regenerate engine demo</h1>
+  <label>Type <select id="type"></select></label>
+  <label>Option <select id="opt"></select></label>
+  <label>Version code <input id="code" value="v7" aria-label="Version code"></label>
+  <button class="btn" id="newcode" title="A new code makes new problems">New code</button>
+  <div class="tabs">
+    <button class="btn" data-view="types">Original, Same, Easier, Harder</button>
+    <button class="btn purple" data-view="example">Example</button>
+    <button class="btn" data-view="practice">Practice page + key</button>
+    <button class="btn" id="keybtn">Show key</button>
+  </div>
+</header>
+<main id="main"></main>
+<script src="regen.js"></script>
+<script>
+'use strict';
+// The lesson's own problems (Original), drawn by the same engine from their numbers.
+// "exact" = the lesson problem's numbers; "modeled" = the same kind of problem, picture style from the engine.
+const DEMO = [
+  { type: 'count', opts: [{ label: 'K, count objects', params: { grade: 'K' }, values: { n: 7, obj: 'counters', show: 'frame', layout: 3 }, src: 'KG · Count objects (modeled on its We Do: counters in a ten frame)' },
+                          { label: 'PK, count to 5', params: { grade: 'PK' }, values: { n: 3, obj: 'balls', show: 'frame', layout: 1 }, src: 'PK4 · Find 1, 2 and 3 · Check 2: "Touch and count the balls." (exact number)' }] },
+  { type: 'moreless', opts: [{ label: 'G2, 10 more', params: { grade: 'G2', delta: 10, dir: 'more', tier: 3 }, values: { n: 461, m: 471, pic: true }, src: 'Grade 2 · Find 1, 10 or 100 more or less · We Do 1: "Find 10 more than 461." (exact)' },
+                             { label: 'G2, 10 less (exchange)', params: { grade: 'G2', delta: 10, dir: 'less', tier: 3 }, values: { n: 208, m: 198, pic: false }, src: 'Grade 2 · Find 1, 10 or 100 more or less · We Do 3: "Find 10 less than 208." (exact; picture left out at this level)' },
+                             { label: 'K, 1 more', params: { grade: 'K', delta: 1, dir: 'more' }, values: { n: 6, m: 7, pic: true }, src: 'KG · 1 more (modeled)' },
+                             { label: 'G4, 1,000 less', params: { grade: 'G4', delta: 1000, dir: 'less' }, values: { n: 45318, m: 44318, pic: true }, src: 'Grade 4 · 10, 100, 1,000, 10,000, 100,000 more or less (modeled)' }] },
+  { type: 'tensones', opts: [{ label: 'G3, hundreds, tens, ones', params: { grade: 'G3', tier: 3 }, values: { n: 523 }, src: 'Grade 3 · Represent numbers to 1,000 · We Do 3: "Write the number shown." 523 (exact)' },
+                             { label: 'G1, tens and ones', params: { grade: 'G1' }, values: { n: 47 }, src: 'Grade 1 · Recognise tens and ones (modeled)' }] },
+  { type: 'partition', opts: [{ label: 'K, tens and ones', params: { grade: 'K', tier: 2 }, values: { n: 35, pic: true }, src: 'KG · Partition into tens and ones · We Do 2: "Partition 35 into tens and ones." (exact)' },
+                              { label: 'G3, partition 259', params: { grade: 'G3', tier: 3 }, values: { n: 259, pic: true }, src: 'Grade 3 · Partition numbers to 1,000: "Partition 259." (exact)' }] },
+  { type: 'compare', opts: [{ label: 'K, count and compare', params: { grade: 'K', tier: 1 }, values: { a: 7, b: 9, pic: true }, src: 'KG · Less than, greater than, equal to · We Do 1: 7 and 9 (exact)' },
+                            { label: 'G2, compare to 1,000', params: { grade: 'G2', tier: 6 }, values: { a: 538, b: 583, pic: false }, src: 'Grade 2 · Compare numbers to 1,000: 538 and 583 (exact)' }] },
+  { type: 'order', opts: [{ label: 'K, smallest to greatest', params: { grade: 'K', dir: 'up', tier: 0 }, values: { shown: [6, 9, 3], sorted: [3, 6, 9], dir: 'up' }, src: 'KG · Order objects and numbers · We Do 2: 3, 6, 9 (numbers exact; card order modeled)' },
+                          { label: 'G1, greatest to smallest', params: { grade: 'G1', dir: 'down' }, values: { shown: [61, 68, 64], sorted: [68, 64, 61], dir: 'down' }, src: 'Grade 1 · Order objects and numbers: 68, 64, 61 (numbers exact)' }] },
+  { type: 'numberline', opts: [{ label: 'K, 0 to 20', params: { grade: 'K' }, values: { a: 0, step: 1, count: 20, labels: [0, 10, 20], at: 8 }, src: 'KG · Use a number line to 20 · I Do 1: arrow at 8 (exact)' },
+                               { label: 'G2, 0 to 1,000', params: { grade: 'G2' }, values: { a: 0, step: 100, count: 10, labels: [0, 10], at: 6 }, src: 'Grade 2 · Number line to 1,000 (modeled)' }] },
+  { type: 'round', opts: [{ label: 'G3, nearest 10', params: { grade: 'G3', place: 10, tier: 3 }, values: { n: 144, ans: 140 }, src: 'Grade 3 · Round to the nearest 10 · I Do 3: "Round 144 to the nearest 10." (exact)' },
+                          { label: 'G4, nearest 1,000', params: { grade: 'G4', place: 1000 }, values: { n: 21075, ans: 21000 }, src: 'Grade 4 · Round to the nearest 10, 100 or 1,000: 21,075 (exact)' }] },
+  { type: 'digitvalue', opts: [{ label: 'G2, value of a digit', params: { grade: 'G2', tier: 3 }, values: { n: 462, k: 1, chart: false }, src: 'Grade 2 · Partition numbers to 1,000 · We Do 3: the 6 in 462 (exact)' },
+                               { label: 'G4, value of a digit', params: { grade: 'G4' }, values: { n: 83145, k: 3, chart: false }, src: 'Grade 4: the 3 in 83,145 (exact)' }] },
+  { type: 'times10', opts: [{ label: 'G4, ÷ 10 (one-tenth)', params: { grade: 'G4', op: '÷', power: 1 }, values: { a: '830', ans: '83' }, src: 'Grade 4 · 10 times and one-tenth of a digit\'s value: one-tenth the size of 830 (exact)' },
+                            { label: 'G4, × 100', params: { grade: 'G4', op: '×', power: 2 }, values: { a: '513', ans: '51300' }, src: 'Grade 4 · Powers of 10 · I Do 1: 513 × 100 (exact)' },
+                            { label: 'G5, ÷ 100 (decimals)', params: { grade: 'G5', op: '÷', power: 2, tier: 4 }, values: { a: '47', ans: '0.47' }, src: 'Grade 5 (stretch): decimal answer with circles (modeled)' }] },
+  { type: 'sequence', opts: [{ label: 'G1, count in 5s', params: { grade: 'G1', step: 5 }, values: { seq: [15, 20, 25, 30, 35, 40], blanks: [3, 4], back: false }, src: 'Grade 1 · Count in 2s, 5s and 10s (modeled)' },
+                             { label: 'K, count back in 1s', params: { grade: 'K', step: 1, tier: 2 }, values: { seq: [16, 15, 14, 13, 12, 11], blanks: [4], back: true }, src: 'KG · Count backwards within 20 (modeled)' }] },
+  { type: 'numwords', opts: [{ label: 'G2, words to numerals', params: { grade: 'G2' }, values: { n: 947 }, src: 'Grade 2 · Read and write numbers to 1,000 in words (modeled)' },
+                             { label: 'G5, millions', params: { grade: 'G5' }, values: { n: 4505604 }, src: 'Grade 5 · Read and write numbers to 10,000,000 (modeled)' }] }
+];
+const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
+const q = new URLSearchParams(location.search);
+const st = { type: q.get('type') || 'moreless', opt: +(q.get('opt') || 0), code: q.get('code') || 'v7', view: q.get('view') || 'types', key: q.get('key') === '1', step: +(q.get('step') || 1) };
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// ---- joined digit boxes (one per number), sized for the grade, shrunk only to fit one line
+function boxHTML(b, fill, cm, key) {
+  if (b.symbol) return '<span class="jb sym" style="font-size:' + cm * 0.62 + 'cm"><span class="dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + (key ? esc(fill) : '') + '</span></span>';
+  let h = '<span class="jb" style="font-size:' + cm * 0.62 + 'cm">';
+  for (let i = 0; i < b.n; i++) {
+    let mark = '';
+    if (i > 0 && b.commas.indexOf(i - 1) >= 0) mark += '<span class="cm">,</span>';
+    if (i > 0 && b.point) mark += '<span class="pc' + (key && b.pointAt === i - 1 ? ' on' : '') + '"></span>';
+    h += '<span class="dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + mark + (key ? esc(fill[i]) : '') + '</span>';
+  }
+  return h + '</span>';
+}
+function answerHTML(p, key, scale, avail) {
+  const total = p.boxes.reduce((a, b) => a + b.n, 0) + (p.boxes.length - 1) * 0.8;
+  let cm = p.boxSize * (scale || 1);
+  if (avail) cm = Math.min(cm, avail / total / 37.8);
+  const join = p.type === 'partition' ? '+' : ',';
+  return p.boxes.map((b, i) => boxHTML(b, p.answerParts[i], cm, key)).join('<span class="plus">' + join + '</span>');
+}
+function frameHTML(p, key, cm, avail) {
+  if (!p.frame) return '';
+  if (p.type === 'numwords') return '<div class="frame words">' + esc(p.frame) + '</div>';
+  if (p.type === 'partition' || p.type === 'compare' || p.type === 'times10') {
+    // the answer boxes sit inside the frame line
+    const left = p.frame.split('[]')[0].replace(/=\s*$/, '= ');
+    const textW = (p.type === 'compare' ? p.frame.replace('[]', '').length : left.length + (p.boxes.length - 1) * 2) * 15 * cm;
+    const room = avail ? avail - textW : null;
+    if (p.type === 'compare') return '<div class="frame">' + esc(p.frame.split('[]')[0]) + answerHTML(p, key, cm, room) + esc(p.frame.split('[]')[1]) + '</div>';
+    return '<div class="frame">' + esc(left) + answerHTML(p, key, cm, room) + '</div>';
+  }
+  if (p.type === 'order') return '<div class="frame" style="gap:.9em;font-size:calc(' + (p.frame.length > 22 ? 18 : 26) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map((x) => '<span>' + esc(x) + '</span>').join('') + '</div>';
+  return '<div class="frame">' + esc(p.frame) + '</div>';
+}
+function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(p.type) >= 0; }
+function problemHTML(p, opts) {
+  opts = opts || {};
+  const cm = opts.scale || 1;
+  // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)
+  const big = !p.picture;
+  const fr = frameHTML(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
+  return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
+    '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
+    (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + esc(p.focus) + '</div>' : '') + '</div>') +
+    (inFrame(p) ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, opts.avail) + '</div>') +
+    (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
+}
+function current() { const d = DEMO.find((x) => x.type === st.type); return d.opts[Math.min(st.opt, d.opts.length - 1)]; }
+
+function renderTypes() {
+  const o = current(), orig = Regen.build(st.type, o.params, o.values);
+  const cards = [['original', orig]].concat(['same', 'easier', 'harder'].map((lv) => [lv, Regen.generate(st.type, o.params, lv, st.code)]));
+  $('#main').innerHTML = '<div class="row4">' + cards.map(([lv, p]) => {
+    return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
+      (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +
+      '<div class="body">' + problemHTML(p, { key: st.key, scale: 0.85, avail: 290 }) +
+      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src) : '<b>Answer:</b> ' + esc(p.answer) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
+  }).join('') + '</div>';
+}
+function renderExample() {
+  const o = current(), p = Regen.example(st.type, o.params, st.code), n = p.steps.length, k = Math.max(1, Math.min(st.step, n));
+  const done = k === n;
+  const rows = p.steps.map((s, i) => '<div class="st ' + (i + 1 < k ? 'done' : i + 1 === k ? 'now' : 'empty') + '"><span class="num">' + (i + 1) + '</span><span class="txt">' + esc(s.text) + '</span><span class="chg">' + esc(s.change) + '</span></div>').join('');
+  $('#main').innerHTML = '<div class="ex"><div class="card"><div class="bar"><span>Example: watch first <small>' + esc(p.gradeLabel) + '</small></span><button class="btn" style="padding:2px 10px" onclick="st.view=\'types\';render()">Back to the problem</button></div>' +
+    '<div class="body">' + problemHTML(p, { key: done, scale: 1, avail: 520 }) + '</div></div>' +
+    '<div class="steps"><h3>Show steps <span>Step ' + k + ' of ' + n + '</span></h3>' + rows +
+    '<div class="say"><b>SAY</b>' + esc(p.steps[k - 1].say) + '</div>' +
+    '<div class="sbtns"><button class="btn next" id="nx">' + (done ? 'Done' : 'Next step →') + '</button><button class="btn purple" id="bk">← Back a step</button><button class="btn purple" id="so">Start over</button></div></div></div>';
+  $('#nx').onclick = () => { if (st.step < n) { st.step++; render(); } };
+  $('#bk').onclick = () => { if (st.step > 1) { st.step--; render(); } };
+  $('#so').onclick = () => { st.step = 1; render(); };
+}
+function pageHTML(pg, o, key) {
+  const title = Regen.TYPES[st.type].label, grade = Regen.GRADE_LABEL[o.params.grade];
+  return '<div class="pagewrap"><div class="page">' +
+    '<div class="top">Name:<span class="l"></span>Date:<span class="d"></span></div>' +
+    (key ? '<span class="keytag">Key</span>' : '') + '<span class="lvl">' + (pg.level === 'mixed' ? 'Mixed' : LEVEL_NAME[pg.level]) + '</span>' +
+    '<h2>Practice page</h2><div class="sub">' + esc(title) + ' · ' + esc(o.label.replace(/^(PK|K|G\d), /, '')) + ' · ' + pg.count + ' problems, easy to hard</div><div class="rule"></div>' +
+    '<div class="grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
+    pg.problems.map((p) => '<div class="pc2"><span class="n">' + p.number + '</span><span class="stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300 }) + '</div>').join('') +
+    '</div><div class="foot"><span>' + esc(grade) + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+}
+function renderPractice() {
+  const o = current(), pg = Regen.practicePage([{ type: st.type, params: o.params }], { count: 8, level: 'mixed' }, st.code);
+  const avail = $('#main').clientHeight - 6, s = Math.min(0.62, avail / 1123);
+  $('#main').innerHTML = '<div class="pages" style="--s:' + s.toFixed(3) + '">' + pageHTML(pg, o, false) + pageHTML(pg, o, true) + '</div>' +
+    '<div class="printbar notprint"><button class="btn" onclick="window.print()">Print PDF + key</button></div>';
+}
+// the focus picture fills its space (DESIGN_RULES 3), up to 2.2 times its drawn size
+function fitPictures() {
+  document.querySelectorAll('.pic svg').forEach((svg) => {
+    const w = +svg.getAttribute('width'), h = +svg.getAttribute('height');
+    svg.style.maxWidth = (w * 2.2) + 'px'; svg.style.maxHeight = (h * 2.2) + 'px';
+  });
+}
+function render() {
+  document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === st.view));
+  $('#keybtn').classList.toggle('on', st.key); $('#keybtn').style.display = st.view === 'types' ? '' : 'none';
+  $('#code').value = st.code;
+  try {
+    if (st.view === 'example') renderExample(); else if (st.view === 'practice') renderPractice(); else renderTypes();
+  } catch (e) { $('#main').innerHTML = '<p>' + esc(e.message) + '</p>'; }
+  fitPictures();
+}
+function fillOpts() {
+  const d = DEMO.find((x) => x.type === st.type);
+  $('#opt').innerHTML = d.opts.map((o, i) => '<option value="' + i + '">' + esc(o.label) + '</option>').join('');
+  $('#opt').value = Math.min(st.opt, d.opts.length - 1);
+}
+$('#type').innerHTML = DEMO.map((d) => '<option value="' + d.type + '">' + esc(Regen.TYPES[d.type].label) + '</option>').join('');
+$('#type').value = st.type; fillOpts();
+$('#type').onchange = (e) => { st.type = e.target.value; st.opt = 0; st.step = 1; fillOpts(); render(); };
+$('#opt').onchange = (e) => { st.opt = +e.target.value; st.step = 1; render(); };
+$('#code').onchange = (e) => { try { st.code = Regen.codeOf(e.target.value); st.step = 1; } catch (err) { alert(err.message); } render(); };
+$('#newcode').onclick = () => { st.code = 'v' + (Regen.parseCode(st.code) + 1); st.step = 1; render(); };
+$('#keybtn').onclick = () => { st.key = !st.key; render(); };
+document.querySelectorAll('[data-view]').forEach((b) => { b.onclick = () => { st.view = b.dataset.view; st.step = 1; render(); }; });
+window.addEventListener('resize', () => { if (st.view === 'practice') render(); });
+render();
+</script>
+</body>
+</html>

@@ -99,3 +99,5 @@ Finished branches: `warmup-audit`, `preskills-pilot`, `regenerate-mockups`, `ans
 
 - 4 Dec: us-titles-wording merged to main (6d97b6ed7). Follow-up branch wording-2 (UK words like "tick", assessment re-render wording) given to the same session. assessment-player blocked on dark-mode contrast (lessonlist 10 fails) and quiz slide size; fixes sent.
 - 4 Dec: Tim asked for before/after mockups of 10 simplification ideas (Today button, 3-line Guide, 6-button toolbar, print pack, assessment week list, lesson part bar, one problem per slide, same pictures, stems on slide, pacing as class setting). Coordinator agents are making them.
+- 4 Dec: regen-engine merged to main (new files in lessons/regen/ and handoff/regen-engine/; regen_test 0 failed). Player wiring not built yet.
+- 4 Dec: drive-export merged to main (drive_export.py, drive_blocks.json, test, manifest; uploads nothing; 16 tests OK). Fix block names from Drive before the upload.

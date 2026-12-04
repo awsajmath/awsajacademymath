@@ -285,6 +285,7 @@
     inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
     const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
     if (!W || !H || !kids.length) return;
+    inn.style.width = W + 'px';                              // the blocks line up on the area, never wider than it
     const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
       const cap = e.matches(FILL_INSTR) ? FILL_TEXT : e.matches(FILL_PIC) ? FILL_MAX : FILL_LINE;
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
@@ -328,6 +329,10 @@
       cells.forEach(c => {
         c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script'); if (!a) return;
         const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
+        if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
+          av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
+          if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
+        }
         a.style.top = a.style.bottom = '';
         fillBlocks(a);                                       // centered in the whole box, like the warm-up
         if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom

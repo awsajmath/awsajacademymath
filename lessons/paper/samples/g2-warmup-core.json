@@ -1,0 +1,414 @@
+{
+ "format": "awsaj-paper/1",
+ "about": "SAMPLE warm-up in the paper item format (handoff/assessment-player/PAPER_ITEM_FORMAT.md), for the paper player mockups and tests. Made from the warm-up audit mockup (branch warmup-audit). Not a real class paper.",
+ "paper": {
+  "kind": "warm-up",
+  "title": "Warm-up",
+  "subtitle": "Compare numbers to 1,000 · Core",
+  "grade": "G2",
+  "minutes": 10
+ },
+ "sections": [
+  {
+   "title": "Quick facts",
+   "color": "#D9731A",
+   "items": [
+    {
+     "id": "G2W03-core-1",
+     "n": 1,
+     "prompt": "40 + 7 =",
+     "kind": "number",
+     "boxes": 2,
+     "answer": "47",
+     "paper_answer": "47",
+     "answer_full": "40 + 7 = 47",
+     "read_aloud": "Say: \"40 plus 7 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "40 + 7"
+      },
+      {
+       "do": "Work it out",
+       "change": "40 + 7 = 47"
+      }
+     ]
+    },
+    {
+     "id": "G2W03-core-2",
+     "n": 2,
+     "prompt": "80 + 3 =",
+     "kind": "number",
+     "boxes": 2,
+     "answer": "83",
+     "paper_answer": "83",
+     "answer_full": "80 + 3 = 83",
+     "read_aloud": "Say: \"80 plus 3 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "80 + 3"
+      },
+      {
+       "do": "Work it out",
+       "change": "80 + 3 = 83"
+      }
+     ]
+    },
+    {
+     "id": "G2W03-core-3",
+     "n": 3,
+     "prompt": "60 + 5 =",
+     "kind": "number",
+     "boxes": 2,
+     "answer": "65",
+     "paper_answer": "65",
+     "answer_full": "60 + 5 = 65",
+     "read_aloud": "Say: \"60 plus 5 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "60 + 5"
+      },
+      {
+       "do": "Work it out",
+       "change": "60 + 5 = 65"
+      }
+     ]
+    },
+    {
+     "id": "G2W03-core-4",
+     "n": 4,
+     "prompt": "8 + 7 =",
+     "kind": "number",
+     "boxes": 2,
+     "answer": "15",
+     "paper_answer": "15",
+     "answer_full": "8 + 7 = 15",
+     "read_aloud": "Say: \"8 plus 7 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "8 + 7"
+      },
+      {
+       "do": "Work it out",
+       "change": "8 + 7 = 15"
+      }
+     ]
+    },
+    {
+     "id": "G2W03-core-5",
+     "n": 5,
+     "prompt": "9 + 9 =",
+     "kind": "number",
+     "boxes": 2,
+     "answer": "18",
+     "paper_answer": "18",
+     "answer_full": "9 + 9 = 18",
+     "read_aloud": "Say: \"9 plus 9 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "9 + 9"
+      },
+      {
+       "do": "Work it out",
+       "change": "9 + 9 = 18"
+      }
+     ]
+    },
+    {
+     "id": "G2W03-core-6",
+     "n": 6,
+     "prompt": "14 − 6 =",
+     "kind": "number",
+     "boxes": 1,
+     "answer": "8",
+     "paper_answer": "8",
+     "answer_full": "14 − 6 = 8",
+     "read_aloud": "Say: \"14 take away 6 equals what?\" Point to the boxes.",
+     "ccss": [
+      "2.OA.B.2"
+     ],
+     "supports": {
+      "visual": [
+       "Draw dots for the smaller number. Count on from the bigger number."
+      ],
+      "concrete": [
+       "Show the bigger number with base-ten blocks, add the ones, count on."
+      ],
+      "tools": [
+       {
+        "k": "numberline"
+       }
+      ]
+     },
+     "steps": [
+      {
+       "do": "Read the fact",
+       "change": "14 − 6"
+      },
+      {
+       "do": "Work it out",
+       "change": "14 − 6 = 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Review",
+   "color": "#1F4E8C",
+   "items": [
+    {
+     "id": "G2W03-core-7",
+     "n": 7,
+     "prompt": "Find 10 more than 352.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 946 220\" width=\"946\" height=\"220\"><rect class=\"h\" x=\"10\" y=\"10\" width=\"200\" height=\"200\" fill=\"#8BC34A\" stroke=\"#33691E\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"30\" x2=\"210\" y2=\"30\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"50\" x2=\"210\" y2=\"50\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"90\" x2=\"210\" y2=\"90\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"150\" y1=\"10\" x2=\"150\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"150\" x2=\"210\" y2=\"150\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"170\" x2=\"210\" y2=\"170\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"190\" y1=\"10\" x2=\"190\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#33691E\" stroke-width=\"1\"/><rect class=\"h\" x=\"230\" y=\"10\" width=\"200\" height=\"200\" fill=\"#8BC34A\" stroke=\"#33691E\" stroke-width=\"3\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"30\" x2=\"430\" y2=\"30\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"50\" x2=\"430\" y2=\"50\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"70\" x2=\"430\" y2=\"70\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"310\" y1=\"10\" x2=\"310\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"90\" x2=\"430\" y2=\"90\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"330\" y1=\"10\" x2=\"330\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"110\" x2=\"430\" y2=\"110\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"350\" y1=\"10\" x2=\"350\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"130\" x2=\"430\" y2=\"130\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"370\" y1=\"10\" x2=\"370\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"430\" y2=\"150\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"390\" y1=\"10\" x2=\"390\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"170\" x2=\"430\" y2=\"170\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"410\" y1=\"10\" x2=\"410\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#33691E\" stroke-width=\"1\"/><rect class=\"h\" x=\"450\" y=\"10\" width=\"200\" height=\"200\" fill=\"#8BC34A\" stroke=\"#33691E\" stroke-width=\"3\"/><line x1=\"470\" y1=\"10\" x2=\"470\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"30\" x2=\"650\" y2=\"30\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"490\" y1=\"10\" x2=\"490\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"50\" x2=\"650\" y2=\"50\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"510\" y1=\"10\" x2=\"510\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"70\" x2=\"650\" y2=\"70\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"530\" y1=\"10\" x2=\"530\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"90\" x2=\"650\" y2=\"90\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"550\" y1=\"10\" x2=\"550\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"110\" x2=\"650\" y2=\"110\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"570\" y1=\"10\" x2=\"570\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"130\" x2=\"650\" y2=\"130\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"590\" y1=\"10\" x2=\"590\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"150\" x2=\"650\" y2=\"150\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"610\" y1=\"10\" x2=\"610\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"170\" x2=\"650\" y2=\"170\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"630\" y1=\"10\" x2=\"630\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"450\" y1=\"190\" x2=\"650\" y2=\"190\" stroke=\"#33691E\" stroke-width=\"1\"/><rect class=\"t\" x=\"680\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"712\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"744\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"776\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"808\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"pp-add\" x=\"840\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"o\" x=\"886\" y=\"170\" width=\"20\" height=\"20\" fill=\"#E53935\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><rect class=\"o\" x=\"914\" y=\"170\" width=\"20\" height=\"20\" fill=\"#E53935\" stroke=\"#7f1d1d\" stroke-width=\"3\"/></svg>",
+     "kind": "number",
+     "boxes": 3,
+     "answer": "362",
+     "paper_answer": "362",
+     "steps": [
+      {
+       "do": "Count the blocks",
+       "change": "352",
+       "light": [
+        ".h",
+        ".t",
+        ".o"
+       ],
+       "say": "Say: \"Count the blocks with me: 3 hundreds, 5 tens, 2 ones. 352.\""
+      },
+      {
+       "do": "Look at the tens",
+       "change": "5 tens",
+       "light": [
+        ".t"
+       ],
+       "say": "Say: \"10 more changes the tens. How many tens? 5 tens.\""
+      },
+      {
+       "do": "10 more: add 1 ten",
+       "change": "5 tens → 6 tens",
+       "light": [
+        ".pp-add"
+       ],
+       "say": "Say: \"Add 1 ten. Now there are 6 tens.\""
+      },
+      {
+       "do": "Read the new number",
+       "change": "362",
+       "say": "Say: \"3 hundreds, 6 tens, 2 ones. 362.\""
+      }
+     ],
+     "read_aloud": "Say: \"Find 10 more than 352.\" Point to the blocks.",
+     "ccss": [
+      "2.NBT.B.8"
+     ],
+     "picture_alt": "3 hundred flats, 5 ten rods, 2 ones",
+     "supports": {
+      "tools": [
+       {
+        "k": "pvchart"
+       }
+      ]
+     }
+    },
+    {
+     "id": "G2W03-core-8",
+     "n": 8,
+     "prompt": "How many?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 662 220\" width=\"662\" height=\"220\"><rect class=\"h\" x=\"10\" y=\"10\" width=\"200\" height=\"200\" fill=\"#8BC34A\" stroke=\"#33691E\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"30\" x2=\"210\" y2=\"30\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"50\" x2=\"210\" y2=\"50\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"90\" x2=\"210\" y2=\"90\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"150\" y1=\"10\" x2=\"150\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"150\" x2=\"210\" y2=\"150\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"170\" x2=\"210\" y2=\"170\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"190\" y1=\"10\" x2=\"190\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"10\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#33691E\" stroke-width=\"1\"/><rect class=\"h\" x=\"230\" y=\"10\" width=\"200\" height=\"200\" fill=\"#8BC34A\" stroke=\"#33691E\" stroke-width=\"3\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"30\" x2=\"430\" y2=\"30\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"50\" x2=\"430\" y2=\"50\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"70\" x2=\"430\" y2=\"70\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"310\" y1=\"10\" x2=\"310\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"90\" x2=\"430\" y2=\"90\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"330\" y1=\"10\" x2=\"330\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"110\" x2=\"430\" y2=\"110\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"350\" y1=\"10\" x2=\"350\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"130\" x2=\"430\" y2=\"130\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"370\" y1=\"10\" x2=\"370\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"430\" y2=\"150\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"390\" y1=\"10\" x2=\"390\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"170\" x2=\"430\" y2=\"170\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"410\" y1=\"10\" x2=\"410\" y2=\"210\" stroke=\"#33691E\" stroke-width=\"1\"/><line x1=\"230\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#33691E\" stroke-width=\"1\"/><rect class=\"t\" x=\"460\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"492\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"524\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"t\" x=\"556\" y=\"10\" width=\"20\" height=\"200\" fill=\"#FFC107\" stroke=\"#8D6E00\" stroke-width=\"3\"/><rect class=\"o\" x=\"602\" y=\"170\" width=\"20\" height=\"20\" fill=\"#E53935\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><rect class=\"o\" x=\"630\" y=\"170\" width=\"20\" height=\"20\" fill=\"#E53935\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><rect class=\"o\" x=\"602\" y=\"142\" width=\"20\" height=\"20\" fill=\"#E53935\" stroke=\"#7f1d1d\" stroke-width=\"3\"/></svg>",
+     "kind": "number",
+     "boxes": 3,
+     "answer": "243",
+     "paper_answer": "243",
+     "steps": [
+      {
+       "do": "Count the hundreds",
+       "change": "200",
+       "light": [
+        ".h"
+       ]
+      },
+      {
+       "do": "Count on the tens",
+       "change": "210, 220, 230, 240",
+       "light": [
+        ".t"
+       ]
+      },
+      {
+       "do": "Count on the ones",
+       "change": "241, 242, 243",
+       "light": [
+        ".o"
+       ]
+      }
+     ],
+     "read_aloud": "Say: \"How many?\" Point to the blocks.",
+     "ccss": [
+      "2.NBT.A.1"
+     ],
+     "picture_alt": "2 hundred flats, 4 ten rods, 3 ones"
+    },
+    {
+     "id": "G2W03-core-9",
+     "n": 9,
+     "prompt": "What time is it?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"300\" height=\"300\"><circle cx=\"150\" cy=\"150\" r=\"140\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"7\"/><line x1=\"150.0\" y1=\"18.0\" x2=\"150.0\" y2=\"28.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"163.8\" y1=\"18.7\" x2=\"163.3\" y2=\"23.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"177.4\" y1=\"20.9\" x2=\"176.4\" y2=\"25.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"190.8\" y1=\"24.5\" x2=\"189.2\" y2=\"29.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"203.7\" y1=\"29.4\" x2=\"201.7\" y2=\"34.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"216.0\" y1=\"35.7\" x2=\"211.0\" y2=\"44.3\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"227.6\" y1=\"43.2\" x2=\"224.6\" y2=\"47.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"51.9\" x2=\"235.0\" y2=\"55.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"248.1\" y1=\"61.7\" x2=\"244.4\" y2=\"65.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"256.8\" y1=\"72.4\" x2=\"252.7\" y2=\"75.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"264.3\" y1=\"84.0\" x2=\"255.7\" y2=\"89.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"270.6\" y1=\"96.3\" x2=\"266.0\" y2=\"98.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"275.5\" y1=\"109.2\" x2=\"270.8\" y2=\"110.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"279.1\" y1=\"122.6\" x2=\"274.2\" y2=\"123.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"281.3\" y1=\"136.2\" x2=\"276.3\" y2=\"136.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"282.0\" y1=\"150.0\" x2=\"272.0\" y2=\"150.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"281.3\" y1=\"163.8\" x2=\"276.3\" y2=\"163.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"279.1\" y1=\"177.4\" x2=\"274.2\" y2=\"176.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"275.5\" y1=\"190.8\" x2=\"270.8\" y2=\"189.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"270.6\" y1=\"203.7\" x2=\"266.0\" y2=\"201.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"264.3\" y1=\"216.0\" x2=\"255.7\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"256.8\" y1=\"227.6\" x2=\"252.7\" y2=\"224.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"248.1\" y1=\"238.3\" x2=\"244.4\" y2=\"235.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"238.3\" y1=\"248.1\" x2=\"235.0\" y2=\"244.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"227.6\" y1=\"256.8\" x2=\"224.6\" y2=\"252.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"216.0\" y1=\"264.3\" x2=\"211.0\" y2=\"255.7\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"203.7\" y1=\"270.6\" x2=\"201.7\" y2=\"266.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"190.8\" y1=\"275.5\" x2=\"189.2\" y2=\"270.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"177.4\" y1=\"279.1\" x2=\"176.4\" y2=\"274.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"163.8\" y1=\"281.3\" x2=\"163.3\" y2=\"276.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"150.0\" y1=\"282.0\" x2=\"150.0\" y2=\"272.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"136.2\" y1=\"281.3\" x2=\"136.7\" y2=\"276.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"122.6\" y1=\"279.1\" x2=\"123.6\" y2=\"274.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"109.2\" y1=\"275.5\" x2=\"110.8\" y2=\"270.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"96.3\" y1=\"270.6\" x2=\"98.3\" y2=\"266.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"84.0\" y1=\"264.3\" x2=\"89.0\" y2=\"255.7\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"72.4\" y1=\"256.8\" x2=\"75.4\" y2=\"252.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"61.7\" y1=\"248.1\" x2=\"65.0\" y2=\"244.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"51.9\" y1=\"238.3\" x2=\"55.6\" y2=\"235.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"43.2\" y1=\"227.6\" x2=\"47.3\" y2=\"224.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"35.7\" y1=\"216.0\" x2=\"44.3\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"29.4\" y1=\"203.7\" x2=\"34.0\" y2=\"201.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"24.5\" y1=\"190.8\" x2=\"29.2\" y2=\"189.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"20.9\" y1=\"177.4\" x2=\"25.8\" y2=\"176.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"18.7\" y1=\"163.8\" x2=\"23.7\" y2=\"163.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"18.0\" y1=\"150.0\" x2=\"28.0\" y2=\"150.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"18.7\" y1=\"136.2\" x2=\"23.7\" y2=\"136.7\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"20.9\" y1=\"122.6\" x2=\"25.8\" y2=\"123.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"24.5\" y1=\"109.2\" x2=\"29.2\" y2=\"110.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"29.4\" y1=\"96.3\" x2=\"34.0\" y2=\"98.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"35.7\" y1=\"84.0\" x2=\"44.3\" y2=\"89.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"43.2\" y1=\"72.4\" x2=\"47.3\" y2=\"75.4\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"51.9\" y1=\"61.7\" x2=\"55.6\" y2=\"65.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"61.7\" y1=\"51.9\" x2=\"65.0\" y2=\"55.6\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"72.4\" y1=\"43.2\" x2=\"75.4\" y2=\"47.3\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"84.0\" y1=\"35.7\" x2=\"89.0\" y2=\"44.3\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"96.3\" y1=\"29.4\" x2=\"98.3\" y2=\"34.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"109.2\" y1=\"24.5\" x2=\"110.8\" y2=\"29.2\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"122.6\" y1=\"20.9\" x2=\"123.6\" y2=\"25.8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"136.2\" y1=\"18.7\" x2=\"136.7\" y2=\"23.7\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"200.0\" y=\"74.4\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">1</text><text x=\"236.6\" y=\"111.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">2</text><text x=\"250.0\" y=\"161.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">3</text><text x=\"236.6\" y=\"211.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">4</text><text x=\"200.0\" y=\"247.6\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">5</text><text x=\"150.0\" y=\"261.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">6</text><text x=\"100.0\" y=\"247.6\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><text x=\"63.4\" y=\"211.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">8</text><text x=\"50.0\" y=\"161.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">9</text><text x=\"63.4\" y=\"111.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">10</text><text x=\"100.0\" y=\"74.4\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">11</text><text x=\"150.0\" y=\"61.0\" font-family=\"Andika,sans-serif\" font-size=\"32\" text-anchor=\"middle\">12</text><line class=\"hour\" x1=\"150\" y1=\"150\" x2=\"106.2\" y2=\"193.8\" stroke=\"#222\" stroke-width=\"11\" stroke-linecap=\"round\"/><line class=\"minute\" x1=\"150\" y1=\"150\" x2=\"150.0\" y2=\"258.0\" stroke=\"#1F4E8C\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"150\" r=\"10\" fill=\"#222\"/></svg>",
+     "kind": "choice",
+     "choices": [
+      "7:30",
+      "8:30",
+      "7:00"
+     ],
+     "answer": "7:30",
+     "mistakes": {
+      "8:30": "read the hour hand as the next hour",
+      "7:00": "read the minute hand on the 6 as o'clock"
+     },
+     "steps": [
+      {
+       "do": "The short hand: the hour",
+       "change": "past 7",
+       "light": [
+        ".hour"
+       ]
+      },
+      {
+       "do": "The long hand: the minutes",
+       "change": "on the 6: 30",
+       "light": [
+        ".minute"
+       ]
+      },
+      {
+       "do": "Hour, then minutes",
+       "change": "A, 7:30"
+      }
+     ],
+     "read_aloud": "Say: \"What time is it?\" Point to the clock.",
+     "ccss": [
+      "2.MD.C.7"
+     ]
+    },
+    {
+     "id": "G2W03-core-10",
+     "n": 10,
+     "prompt": "Circle the greater number.",
+     "kind": "circle",
+     "choices": [
+      "58",
+      "85"
+     ],
+     "answer": "85",
+     "steps": [
+      {
+       "do": "Compare the tens first",
+       "change": "5 tens, 8 tens"
+      },
+      {
+       "do": "8 tens is more",
+       "change": "85 > 58"
+      },
+      {
+       "do": "Circle the greater number",
+       "change": "85"
+      }
+     ],
+     "read_aloud": "Say: \"Circle the greater number.\" Point to each number.",
+     "ccss": [
+      "2.NBT.A.4"
+     ],
+     "nowrite": {
+      "mode": "point",
+      "prompt": "Point to the greater number."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1975 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "unit",
+ "unit": "PK.CC.1",
+ "name": "Match, Sort & Compare",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-pk-match-sort-compare",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-pk-match-sort-compare/standard-w01.json",
+     "key": "quiz-cpv-pk-match-sort-compare/standard-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Match_objects",
+       "title": "Match objects"
+      },
+      {
+       "id": "PK_Match_pictures_and_objects",
+       "title": "Match pictures and objects"
+      },
+      {
+       "id": "PK_Identify_a_set",
+       "title": "Identify a set"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01",
+        "rule": "review",
+        "msg": "nothing taught before this week in the strand: no review"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 1",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 2",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the pencil",
+       "accept": [
+        "the pencil"
+       ],
+       "paper_answer": "the pencil",
+       "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
+       "points": 1,
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the match.",
+       "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the duck",
+       "answer_full": "the duck (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 4",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each one to its shadow. Draw a line.",
+       "form_prompt": "Match each one to its shadow. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "teddy to teddy shadow, duck to duck shadow, mug to mug shadow",
+       "answer_full": "teddy to teddy shadow, duck to duck shadow, mug to mug shadow",
+       "points": 1,
+       "help": "Say: \"Match each one to its shadow. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its shadow. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each object to its card. Draw a line.",
+       "form_prompt": "Match each object to its card. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "apple to the apple card, car to the car card, fish to the fish card",
+       "answer_full": "apple to the apple card, car to the car card, fish to the fish card",
+       "points": 1,
+       "help": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 6",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the one that does not belong.",
+       "form_prompt": "Circle the one that does not belong. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pencil",
+       "answer_full": "the pencil",
+       "points": 1,
+       "help": "Say: \"Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Identify_a_set",
+        "title": "Identify a set",
+        "url": "/lessons/pk-identify-a-set/",
+        "problem": "You Do 6",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Is it a set? Say why.",
+       "form_prompt": "Is it a set? Say why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no. The pencil does not belong. Take it out and put in a drink.",
+       "points": 1,
+       "help": "Say: \"Is it a set? Say why.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is it a set? Say why.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Identify_a_set",
+        "title": "Identify a set",
+        "url": "/lessons/pk-identify-a-set/",
+        "problem": "Exit ticket 1",
+        "helper": "lunchbox"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-pk-match-sort-compare/standard-w02.json",
+     "key": "quiz-cpv-pk-match-sort-compare/standard-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Sort_objects_to_a_type",
+       "title": "Sort objects to a type"
+      },
+      {
+       "id": "PK_Explore_sorting_techniques",
+       "title": "Explore sorting techniques"
+      },
+      {
+       "id": "PK_Create_sorting_rules",
+       "title": "Create sorting rules"
+      },
+      {
+       "id": "PK_Compare_amounts",
+       "title": "Compare amounts"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 1",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare standard W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Sort. Say: “These are ___. These are not ___.”",
+       "form_prompt": "Sort. Say: “These are ___. These are not ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cars and not cars",
+       "answer_full": "cars and not cars (or any one clear rule)",
+       "points": 1,
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "Exit ticket 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle all the round buttons.",
+       "form_prompt": "Circle all the round buttons. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 round buttons",
+       "answer_full": "the 3 round buttons",
+       "points": 1,
+       "help": "Say: \"Circle all the round buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the round buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Explore_sorting_techniques",
+        "title": "Explore sorting techniques",
+        "url": "/lessons/pk-explore-sorting-techniques/",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form_prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the blue button",
+       "accept": [
+        "the blue button"
+       ],
+       "paper_answer": "the blue button",
+       "answer_full": "the blue button",
+       "points": 1,
+       "help": "Say: \"My rule is: all red. Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"My rule is: all red. Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Create_sorting_rules",
+        "title": "Create sorting rules",
+        "url": "/lessons/pk-create-sorting-rules/",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Show the set with more. Show the set with fewer.",
+       "form_prompt": "Show the set with more. Show the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "answer_full": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "points": 1,
+       "help": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "Exit ticket 1",
+        "helper": "rows2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Match_objects"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match. Draw a line.",
+       "form_prompt": "Match. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "ball to ball, cat to cat, apple to apple",
+       "answer_full": "ball to ball, cat to cat, apple to apple",
+       "points": 1,
+       "help": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-standard-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Match_pictures_and_objects"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each object to its card. Draw a line.",
+       "form_prompt": "Match each object to its card. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "apple to the apple card, car to the car card, fish to the fish card",
+       "answer_full": "apple to the apple card, car to the car card, fish to the fish card",
+       "points": 1,
+       "help": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 6",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-pk-match-sort-compare/priority-w01.json",
+     "key": "quiz-cpv-pk-match-sort-compare/priority-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Match_objects",
+       "title": "Match objects"
+      },
+      {
+       "id": "PK_Match_pictures_and_objects",
+       "title": "Match pictures and objects"
+      },
+      {
+       "id": "PK_Identify_a_set",
+       "title": "Identify a set"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01",
+        "rule": "review",
+        "msg": "nothing taught before this week in the strand: no review"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 1",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 2",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the pencil",
+       "accept": [
+        "the pencil"
+       ],
+       "paper_answer": "the pencil",
+       "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
+       "points": 1,
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the match.",
+       "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the duck",
+       "answer_full": "the duck (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 4",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each one to its shadow. Draw a line.",
+       "form_prompt": "Match each one to its shadow. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "teddy to teddy shadow, duck to duck shadow, mug to mug shadow",
+       "answer_full": "teddy to teddy shadow, duck to duck shadow, mug to mug shadow",
+       "points": 1,
+       "help": "Say: \"Match each one to its shadow. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its shadow. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each object to its card. Draw a line.",
+       "form_prompt": "Match each object to its card. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "apple to the apple card, car to the car card, fish to the fish card",
+       "answer_full": "apple to the apple card, car to the car card, fish to the fish card",
+       "points": 1,
+       "help": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 6",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the one that does not belong.",
+       "form_prompt": "Circle the one that does not belong. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pencil",
+       "answer_full": "the pencil",
+       "points": 1,
+       "help": "Say: \"Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Identify_a_set",
+        "title": "Identify a set",
+        "url": "/lessons/pk-identify-a-set/",
+        "problem": "You Do 6",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Is it a set? Say why.",
+       "form_prompt": "Is it a set? Say why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no. The pencil does not belong. Take it out and put in a drink.",
+       "points": 1,
+       "help": "Say: \"Is it a set? Say why.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is it a set? Say why.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Identify_a_set",
+        "title": "Identify a set",
+        "url": "/lessons/pk-identify-a-set/",
+        "problem": "Exit ticket 1",
+        "helper": "lunchbox"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-pk-match-sort-compare/priority-w02.json",
+     "key": "quiz-cpv-pk-match-sort-compare/priority-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Sort_objects_to_a_type",
+       "title": "Sort objects to a type"
+      },
+      {
+       "id": "PK_Explore_sorting_techniques",
+       "title": "Explore sorting techniques"
+      },
+      {
+       "id": "PK_Create_sorting_rules",
+       "title": "Create sorting rules"
+      },
+      {
+       "id": "PK_Compare_amounts",
+       "title": "Compare amounts"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 1",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare priority W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Sort. Say: “These are ___. These are not ___.”",
+       "form_prompt": "Sort. Say: “These are ___. These are not ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cars and not cars",
+       "answer_full": "cars and not cars (or any one clear rule)",
+       "points": 1,
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "Exit ticket 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle all the round buttons.",
+       "form_prompt": "Circle all the round buttons. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 round buttons",
+       "answer_full": "the 3 round buttons",
+       "points": 1,
+       "help": "Say: \"Circle all the round buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the round buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Explore_sorting_techniques",
+        "title": "Explore sorting techniques",
+        "url": "/lessons/pk-explore-sorting-techniques/",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form_prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the blue button",
+       "accept": [
+        "the blue button"
+       ],
+       "paper_answer": "the blue button",
+       "answer_full": "the blue button",
+       "points": 1,
+       "help": "Say: \"My rule is: all red. Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"My rule is: all red. Circle the one that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Create_sorting_rules",
+        "title": "Create sorting rules",
+        "url": "/lessons/pk-create-sorting-rules/",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Show the set with more. Show the set with fewer.",
+       "form_prompt": "Show the set with more. Show the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "answer_full": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "points": 1,
+       "help": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "Exit ticket 1",
+        "helper": "rows2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Match_objects"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match. Draw a line.",
+       "form_prompt": "Match. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "ball to ball, cat to cat, apple to apple",
+       "answer_full": "ball to ball, cat to cat, apple to apple",
+       "points": 1,
+       "help": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-priority-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Match_pictures_and_objects"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each object to its card. Draw a line.",
+       "form_prompt": "Match each object to its card. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "apple to the apple card, car to the car card, fish to the fish card",
+       "answer_full": "apple to the apple card, car to the car card, fish to the fish card",
+       "points": 1,
+       "help": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each object to its card. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_pictures_and_objects",
+        "title": "Match pictures and objects",
+        "url": "/lessons/pk-match-pictures-and-objects/",
+        "problem": "You Do 6",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-pk-match-sort-compare/essential-w01.json",
+     "key": "quiz-cpv-pk-match-sort-compare/essential-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Match_objects",
+       "title": "Match objects"
+      },
+      {
+       "id": "PK_Sort_objects_to_a_type",
+       "title": "Sort objects to a type"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 13,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01",
+        "rule": "review",
+        "msg": "nothing taught before this week in the strand: no review"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 1",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 2",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W01 6",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the pencil",
+       "accept": [
+        "the pencil"
+       ],
+       "paper_answer": "the pencil",
+       "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
+       "points": 1,
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the match.",
+       "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the duck",
+       "answer_full": "the duck (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 4",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Match. Draw a line.",
+       "form_prompt": "Match. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "ball to ball, cat to cat, apple to apple",
+       "answer_full": "ball to ball, cat to cat, apple to apple",
+       "points": 1,
+       "help": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Sort. Say: “These are ___. These are not ___.”",
+       "form_prompt": "Sort. Say: “These are ___. These are not ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cars and not cars",
+       "answer_full": "cars and not cars (or any one clear rule)",
+       "points": 1,
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "Exit ticket 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle all the acorns.",
+       "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 acorns",
+       "answer_full": "the 3 acorns",
+       "points": 1,
+       "help": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "You Do 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle all the star buttons.",
+       "form_prompt": "Circle all the star buttons. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 star buttons",
+       "answer_full": "the 3 star buttons",
+       "points": 1,
+       "help": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "You Do 2",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-pk-match-sort-compare/essential-w02.json",
+     "key": "quiz-cpv-pk-match-sort-compare/essential-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Compare_amounts",
+       "title": "Compare amounts"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 10,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-match-sort-compare essential W02 6",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Show the set with more. Show the set with fewer.",
+       "form_prompt": "Show the set with more. Show the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "answer_full": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+       "points": 1,
+       "help": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "Exit ticket 1",
+        "helper": "rows2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Circle the set with more.",
+       "form_prompt": "Circle the set with more. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "the set of 6 apples",
+       "answer_full": "the set of 6 apples (bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Circle the set with fewer.",
+       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the set with 1 fish",
+       "answer_full": "the set with 1 fish (top)",
+       "points": 1,
+       "help": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Match each mug to a spoon. Circle the set with more.",
+       "form_prompt": "Match each mug to a spoon. Circle the set with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs",
+       "answer_full": "lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs (more)",
+       "points": 1,
+       "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Compare_amounts",
+        "title": "Compare amounts",
+        "url": "/lessons/pk-compare-amounts/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Sort_objects_to_a_type"
+       },
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Match each one to its hoop. Draw a line.",
+       "form_prompt": "Match each one to its hoop. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "leaves to the leaf hoop, stones to the stone hoop",
+       "answer_full": "leaves to the leaf hoop, stones to the stone hoop",
+       "points": 1,
+       "help": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-match-sort-compare-essential-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "PK_Match_objects"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.MD.B.3"
+       ],
+       "prompt": "Circle the match.",
+       "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red apple",
+       "answer_full": "the red apple (middle); the green apple is a different color",
+       "points": 1,
+       "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Match_objects",
+        "title": "Match objects",
+        "url": "/lessons/pk-match-objects/",
+        "problem": "You Do 6",
+        "helper": "find_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
