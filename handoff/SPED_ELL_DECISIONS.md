@@ -302,3 +302,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **No sound button:** written notes for each step only.
 - **All problems (Tim, 4 Dec, later):** "step by step demonstration (atomisation of steps) done with visuals and explanation for all problems". Each step is one small idea with a visual (hop, highlighted digit or box, column step, bar model, circled group, clock hand, coin total) and a written note. Owner: simplify-player (`lessons/player/probsteps.js`).
 - **Fast facts and small problems:** step by step works there too; when the problem area is too small, Steps opens that problem full screen to play the steps, and closing returns to the same spot.
+- **Fit rule:** steps play on the problem if they fit, otherwise in a full screen pop-up; if they are still too tall, the view scrolls, and each Next auto-scrolls the current step into view.
