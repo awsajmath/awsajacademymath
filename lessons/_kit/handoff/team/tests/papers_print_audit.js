@@ -1,7 +1,7 @@
 // python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/papers_print_audit.js PORT   (about 10 min)
 // every landed paper's print view (student paper): a drawing past its card (over other content) or a drawing shown
 // smaller than 8 mm (missing); pages (warm-ups and homework: ONE page, Tim 4 Dec), blank space at the top of a page or
-// between its blocks (over 8 mm), and a nearly empty page (under 40% used) when a paper needs more than one
+// between its blocks (over 8 mm), and a page other than the last more than 15% empty (at minimum sizes) when a paper needs more than one
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), dir = ROOT + '/lessons/papers';
 const files = fs.readdirSync(dir).flatMap(s => fs.readdirSync(path.join(dir, s)).filter(f => /\.json$/.test(f) && f !== 'parts.json').map(f => `lessons/papers/${s}/${f}`));
@@ -21,12 +21,15 @@ const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
       pgs.forEach((pg, i) => { const pb = pg.querySelector('.pbody'), r = pb.getBoundingClientRect(), kids = [...pb.children].filter(k => !k.matches('.pans')).map(k => k.getBoundingClientRect());   // the homework answer strip sits at the bottom on purpose
         if (kids.length && kids[0].top - r.top > 8 * MM) out.blank.push('p' + (i + 1) + ' top');
         kids.forEach((k, j) => { if (j && k.top - kids[j - 1].bottom > 8 * MM) out.blank.push('p' + (i + 1) + ' gap'); });
-        const used = kids.length ? kids[kids.length - 1].bottom - kids[0].top : 0;
-        if (pgs.length > 1 && used < 0.4 * r.height) out.thin.push('p' + (i + 1) + ' ' + Math.round(100 * used / r.height) + '%'); });
+        // every page but the last: no more than 15% of it left empty below the questions (as printed)
+        const bottom = kids.length ? kids[kids.length - 1].bottom : r.top;
+        if (i < pgs.length - 1 && r.bottom - bottom > 0.15 * r.height) out.thin.push('p' + (i + 1) + ' ' + Math.round(100 * (r.bottom - bottom) / r.height) + '% empty');
+        // and at the questions' minimum sizes (before the drawings grow into the room): reported, not a fail
+        const f = (window.__fit || [])[i]; if (f && i < pgs.length - 1 && f.need_mm < 0.85 * f.room_mm) out.minThin = (out.minThin || 0) + 1; });
       out.fit = window.__fit; return out; });
-    n++; if (r.pages > 1) bad.pages.push(f + ' ' + r.pages + ' pages ' + JSON.stringify(r.fit)); if (r.blank.length) bad.blank.push(f + ' ' + r.blank.join(',')); if (r.thin.length) bad.thin.push(f + ' ' + r.thin.join(','));
+    n++; if (r.minThin) bad.minThin = (bad.minThin || 0) + 1; if (r.pages > 1) bad.pages.push(f + ' ' + r.pages + ' pages ' + JSON.stringify(r.fit)); if (r.blank.length) bad.blank.push(f + ' ' + r.blank.join(',')); if (r.thin.length) bad.thin.push(f + ' ' + r.thin.join(','));
     if (r.over.length) bad.over.push(f + ' Q' + r.over.join(',')); if (r.missing.length) bad.missing.push(f + ' Q' + r.missing.join(','));
   }
-  console.log('papers_print_audit: ' + JSON.stringify({ papers: n, over: bad.over.length, missing: bad.missing.length, overOnePage: bad.pages.length, blank: bad.blank.length, nearlyEmpty: bad.thin.length, overList: bad.over.slice(0, 8), missingList: bad.missing.slice(0, 8), blankList: bad.blank.slice(0, 8), thinList: bad.thin.slice(0, 8) }, null, 1));
+  console.log('papers_print_audit: ' + JSON.stringify({ papers: n, over: bad.over.length, missing: bad.missing.length, overOnePage: bad.pages.length, blank: bad.blank.length, pageOver15Empty: bad.thin.length, under85AtMinimumSizes: bad.minThin || 0, overList: bad.over.slice(0, 8), missingList: bad.missing.slice(0, 8), blankList: bad.blank.slice(0, 8), thinList: bad.thin.slice(0, 8) }, null, 1));
   if (process.argv.includes('--list')) console.log(bad.pages.join('\n'));
   await b.close(); process.exit(bad.over.length || bad.missing.length || bad.blank.length || bad.thin.length ? 1 : 0); })();

@@ -173,6 +173,21 @@ const shown = p => p.evaluate(() => document.body.innerText);
       await ctx.close();
     }
   }
+  { // the one shared clock (Tim, 4 Dec): lessons/paper/clock.js is the same file as lessons/_kit/clock.js (not on the live site),
+    // and every clock in a paper is drawn with it (hour hand blue, minute hand red), on slides and in print, at 4.5 cm or more
+    ok(fs.readFileSync(path.join(ROOT, 'lessons/paper/clock.js'), 'utf8') === fs.readFileSync(path.join(ROOT, 'lessons/_kit/clock.js'), 'utf8'), 'clock.js: the paper player copy is the same as lessons/_kit/clock.js');
+    const C = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json';
+    const p = await open(b, C + '&layout=aplus');
+    const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /Circle 8:00/.test(x.textContent));
+      return s ? { n: s.querySelectorAll('svg.aclock').length, old: s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, blue: !!s.querySelector('svg.aclock line[stroke="#1565C0"]'), red: !!s.querySelector('svg.aclock line[stroke="#D32F2F"]') } : null; });
+    ok(r && r.n === 2 && r.old === 0 && r.blue && r.red, `slides: the clocks are the shared clock ${JSON.stringify(r)}`);
+    await p.context().close();
+    const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
+    await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+    const w = await q.evaluate(() => [...document.querySelectorAll('.page svg.aclock')].map(x => Math.round(x.getBoundingClientRect().width * 25.4 / 96)));
+    ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
+    await ctx.close();
+  }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key
     const H = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json&print=sheet.html';
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g2-compare-numbers-to-1000/homework-core.json'), 'utf8'));

@@ -137,13 +137,32 @@
     return parts;
   }
 
+  /* the shared clock (Tim, 4 Dec: one clock drawing everywhere; hour hand blue and short, minute hand red, numbers
+     never hidden): an older clock drawing in a paper (a face with 12, 3, 6 and 9, and two hands from the centre) is
+     read for its time and drawn again with window.AwsajClock.clockSVG (lessons/paper/clock.js) */
+  const isClockSvg = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.indexOf('>' + n + '<') >= 0);
+  function newClock(sv) {
+    if (!window.AwsajClock || !isClockSvg(sv) || /class="aclock"/.test(sv)) return sv;
+    const c = sv.match(/<circle[^>]*\bcx="([\d.]+)"[^>]*\bcy="([\d.]+)"/); if (!c) return sv;
+    const cx = +c[1], cy = +c[2], hands = [];
+    sv.replace(/<line\b[^>]*>/g, ln => { const g = k => { const m = ln.match(new RegExp('\\b' + k + '="([-\\d.]+)"')); return m ? +m[1] : NaN; };
+      let [x1, y1, x2, y2] = ['x1', 'y1', 'x2', 'y2'].map(g); if (Math.hypot(x2 - cx, y2 - cy) < Math.hypot(x1 - cx, y1 - cy)) [x1, y1, x2, y2] = [x2, y2, x1, y1];
+      if (Math.hypot(x1 - cx, y1 - cy) < 1.5) hands.push({ len: Math.hypot(x2 - cx, y2 - cy), w: g('stroke-width') || 1, ang: (Math.atan2(x2 - cx, cy - y2) * 180 / Math.PI + 360) % 360 });
+      return ln; });
+    if (hands.length !== 2) return sv;
+    hands.sort((a, b) => a.len - b.len);                     // the hour hand is the shorter one
+    const m = Math.round(hands[1].ang / 6) % 60; let h = Math.round((hands[0].ang - m * 0.5) / 30) % 12; if (h <= 0) h += 12;
+    return window.AwsajClock.clockSVG(h, m, { size: 200 });
+  }
+  const clocksIn = x => String(x == null ? '' : x).replace(/<svg\b[\s\S]*?<\/svg>/g, newClock);
+
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
-    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: it.svg || '', kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.slice() : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
+    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
       work: typeof it.work === 'string' ? it.work : null };
@@ -404,7 +423,7 @@
 html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ptools{font:16px Lexend,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px}
 .ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
-.page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 11mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+.page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 9mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
 @media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
 .hdr{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:flex-end;gap:4mm;font:400 11pt Lexend,sans-serif;margin-bottom:2mm}.hsc{margin-left:auto;display:flex;align-items:center;gap:1.5mm}.hsc .sbox{margin:0}.hdr span{display:inline-block;border-bottom:0.4mm solid #111;margin-left:1.5mm}
 .ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
@@ -416,7 +435,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:0}.sbar span{font-weight:400;margin-left:3mm}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
 .pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
-.gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-aline{flex:1;justify-content:flex-end}
+.pp-card[data-fact="1"]{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.pp-card[data-fact="1"] .pp-aline{flex:1;justify-content:flex-start}
+.gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
@@ -438,7 +458,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
 .pp-circle{flex-wrap:wrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
-.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}.pp-chsvg.clk svg{flex:none;width:35mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
+.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
+.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -507,7 +529,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
         c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs') && line <= 18 ? 1 : '';
         // a clock: a circle with 12, 3, 6 and 9 on it
-        c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<')) ? 35 : 15;
+        c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
           const sv = fg.querySelector('svg'), vb = (sv && sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
           const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
@@ -516,14 +538,32 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
       pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg svg');
         if (sv.length && !isClock(x.innerHTML)) { x.classList.add('pcx'); x.dataset.n = sv.length; x.dataset.min = 15;
-          x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1))); } });
-      pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); x.closest('.pp-card').dataset.wide = 1; x.closest('.pp-card').dataset.force = 1; } });
+          x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1)));
+          // long thin things to compare (pencils, ribbons): one under the other from the same left edge (DESIGN_RULES 2)
+          if (+x.dataset.ar > 4) { x.classList.add('pstack'); x.style.setProperty('--n', sv.length); }
+          // four or more roundish pictures: two to a row (a 2 x 2 block fits a half-width card)
+          else if (sv.length >= 4 && +x.dataset.ar <= 1.6) { x.classList.add('p2'); x.style.setProperty('--r', Math.ceil(sv.length / 2)); } } });
+      pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); } });
+      // each card's narrowest width (mm) that keeps its drawings at their minimum size (and labels at 3.5 mm)
+      pg.querySelectorAll('.pp-card').forEach(c => { let w = 0;
+        c.querySelectorAll('.pp-fig').forEach(fg => { const sv = fg.querySelector('svg'); if (!sv) return;
+          const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1), hmin = Math.max(+fg.dataset.min, (+fg.dataset.lab || 0) * 3.5);
+          w = Math.max(w, Math.min(hmin * ar, 186)); });
+        c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
+          w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
     }
     pagesEl.innerHTML = printOrig;
     const young = document.body.classList.contains('pyoung');
     const want = c => [...c.querySelectorAll('.pp-fig, .pp-circle.pcx')].map(fg => {
+      if (fg.matches('.pstack')) {     // stacked: each as wide as 4 cm to the card's width (at most 15 cm)
+        const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, cw = c.clientWidth - 8 * PX;
+        return { fg, w: n * Math.min(cw, 150 * PX) / ar + (n - 1) * 2 * PX, m: n * Math.min(cw, 40 * PX) / ar + (n - 1) * 2 * PX, tooNarrow: false }; }
+      if (fg.matches('.p2')) {         // two to a row
+        const r = Math.ceil(+fg.dataset.n / 2), ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - 3 * PX) / 2;
+        return { fg, w: r * Math.min(per, 45 * PX) / ar + (r - 1) * 2 * PX, m: r * 20 * PX / ar + (r - 1) * 2 * PX, tooNarrow: false }; }   // roundish: 2 cm each at least
       if (fg.matches('.pcx')) {        // picture choices side by side: each at least 2.5 cm wide, at most 4.5 cm
         const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - (n - 1) * 3 * PX) / n;
         const wmax = Math.min(per, 45 * PX) / ar, wmin = 25 * PX / ar;
@@ -533,19 +573,23 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
-      return { fg, w: Math.max(w, +fg.dataset.min === 35 ? 35 * PX : 0, lab), m: Math.max(+fg.dataset.min === 35 ? 35 * PX : m, lab),
+      return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
         // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
         tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
     // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
     const lay = (pg, cols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
+      let gi = 0;
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
-        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
-        let run = 0; [...g.children].forEach((c, i, a) => { const full = !gf && (cols === 2 && !!c.dataset.wide || !!c.dataset.force);   // 3 to a row: wide cards share the row too
+        // cols: one number for every review block, or a list (one per review block)
+        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
+        // a card takes the full row only when its drawings cannot keep their minimum size in one column
+        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && +c.dataset.minw > colMM;
+        let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)
-          const end = i === a.length - 1 || (cols === 2 && a[i + 1].dataset.wide || a[i + 1].dataset.force);
+          const end = i === a.length - 1 || isFull(a[i + 1]);
           c.style.gridColumn = !gf && !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
       cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
@@ -571,12 +615,16 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       C.forEach(x => x.F.forEach(f => { const v = figH(f, h, capOf(x, f, capped)); f.fg.style.setProperty('--fh', v + 'px'); grown += f.w > f.m ? (v - f.m) / (f.w - f.m) : 1; n++; }));
       const gs = [...pb.querySelectorAll(':scope > .grid:not(.gf)')];
       const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
-      if (gs.length) gs[gs.length - 1].classList.add('gstretch');
+      // the spare height goes into the last review block (cards taller, content spread), unless it is most of the page
+      if (gs.length && room - total(h, capped) < 0.3 * room) gs[gs.length - 1].classList.add('gstretch');
       return res;
     };
-    const best = pg => { let r = null, c0 = 2;
-      for (const c of [2, 3]) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
-      return Object.assign(lay(pg, c0), { cols: c0 }); };
+    const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
+      const nG = pg.querySelectorAll('.pbody > .grid:not(.gf)').length;
+      const combos = nG && nG <= 4 ? [...Array(1 << nG).keys()].map(k => [...Array(nG).keys()].map(i => (k >> i) & 1 ? 3 : 2)) : [2, 3];
+      let r = null, c0 = combos[0];
+      for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
+      return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
     const first = pagesEl.querySelector('.page');
     if (!best(first).ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
@@ -603,20 +651,21 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         made.forEach(pg => pagesEl.appendChild(pg));
         const sa = pg1.querySelector('.pans'); if (sa && made.length) made[made.length - 1].querySelector('.pbody').appendChild(sa);
         const R = [pg1, ...made].map(best);
-        return { ok: R.every(r => r.ok), fill: Math.min(...R.map(r => r.need / r.room)) };
+        return { ok: R.every(r => r.ok), pages: R, fill: Math.min(...R.map(r => r.need / r.room)) };
       };
       const cut = np => { const at = []; let acc = 0, k = 1;
         hts.forEach((h, i) => { acc += h; if (k < np && acc >= total * k / np && i < cards.length - 1) { at.push(i + 1); k++; } });
         while (at.length < np - 1) at.push(cards.length); return at; };
-      // two pages: the cut by height, and the cuts near it; the one that fills its emptier page most (never nearly empty)
-      let done = false;
-      { const c0 = cut(2)[0], cands = [];
-        for (let d = 0; d <= 4; d++) [c0 - d, c0 + d].forEach(c => { if (c >= 1 && c < cards.length && cands.indexOf(c) < 0) cands.push(c); });
-        let bestCut = null, bestFill = -1;
-        for (const c of cands) { const r = build([c]); if (r.ok && r.fill > bestFill) { bestFill = r.fill; bestCut = c; } if (r.ok && r.fill >= 0.6) break; }
-        if (bestCut != null) { build([bestCut]); done = true; } }
-      for (let np = 3; !done && np <= 4 && np <= cards.length; np++) done = build(cut(np)).ok;
-      if (!done) build(cut(Math.min(4, cards.length)));
+      // pages filled in order: each page takes as many questions as fit at their minimum sizes (so no page but the last
+      // is left part-empty); the drawings then grow into what is left on each page
+      const bounds = []; let start = 0, done = false;
+      while (!done && bounds.length < 3) {
+        let end = cards.length;
+        for (; end > start + 1; end--) { const r = build(bounds.concat(end < cards.length ? [end] : [])); if (r.pages[bounds.length].ok) break; }
+        if (end >= cards.length) { done = true; break; }
+        bounds.push(end); start = end;
+      }
+      build(bounds); done = true;
     }
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
