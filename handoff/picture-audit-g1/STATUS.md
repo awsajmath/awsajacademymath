@@ -4,10 +4,10 @@ Branch `picture-audit-g1`. Report: `handoff/picture-audit/G1.md`. Report only, n
 
 ## Done
 - All G1 assessments (unit, rung, strand sections).
-- Lesson pages: 99 of 128 lessons (slides with answers shown, sheet, extra, No-writing cards).
+- Lesson pages: 105 of 128 lessons (slides with answers shown, sheet, extra, No-writing cards).
 
 ## Left
-- 29 lessons (every `lessons/g1-*` folder not in the report table).
+- 23 lessons (every `lessons/g1-*` folder not in the report table).
 
 ## Method (this pass)
 - Every slide captured at 1366x768 with answers shown, every printed page of sheet, extra and cards; viewed by eye on contact sheets, single images zoomed when needed.
