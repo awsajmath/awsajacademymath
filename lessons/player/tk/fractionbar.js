@@ -6,8 +6,8 @@
    Each bar is one whole cut into den equal parts (1 to 100); shaded parts fill from the start (more than one whole adds
    wholes to that bar, up to 8). shaded "?" with an answer: that bar opens empty and its fraction shows "?" until Show answer.
    Touch: tap a part to shade it or unshade it, drag across parts to shade them, tap a bar's fraction to pick that bar (or show
-   its "?"), drag a bar's fraction off the tool to take the bar away. Under the picture: Parts − / +, Shaded − / +,
-   which bar, Add a bar; behind the gear: Cut each part in 2, the fraction on each part, Take this bar away.
+   its "?"), drag a bar's fraction off the tool to take the bar away. Under the picture: Parts − / +, Shaded − / + (one
+   row); behind the gear: which bar, Add a bar, Cut each part in 2, the fraction on each part, Take this bar away.
    Steps (Show steps): the problem data's steps ({ say, bar, cut } cuts a bar into more parts keeping its shading;
    { say, bar, shade } shades that many parts), else one part at a time up to the answer. */
 (function () {
@@ -60,12 +60,13 @@
     hasAnswer: ctx => ctx.s.m.some(m => m.tgt != null),
     read: () => [],
     controls(ctx) {
-      const s = ctx.s, m = s.m[s.b], c = cnt(m), one = s.m.length > 1, nm = one ? ` (bar ${s.b + 1})` : '';
+      // one row under the picture (Parts, Shaded) for the bar picked (tap a bar's fraction to pick it; it is outlined)
+      const s = ctx.s, m = s.m[s.b], c = cnt(m), one = s.m.length > 1, nm = one ? ` ${s.b + 1}` : '';
       return [
-        one ? { t: 'seg', k: 'bar', label: 'Bar', val: s.b, opts: s.m.map((x, i) => [i, String(i + 1)]), pick: v => { s.b = +v; } } : null,
-        { t: 'step', k: 'den', label: 'Parts' + nm, val: m.d, min: 1, max: 100, inc: () => def.recut(ctx, s.b, m.d + 1), dec: () => def.recut(ctx, s.b, m.d - 1) },
-        { t: 'step', k: 'sh', label: 'Shaded' + nm, val: c, html: isHid(ctx, s.b) && !c ? '?' : String(c), min: 0, max: MAXW * m.d, inc: () => def.setN(ctx, s.b, cnt(s.m[s.b]) + 1), dec: () => def.setN(ctx, s.b, cnt(s.m[s.b]) - 1) },
-        { t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', dis: s.m.length >= MAXB, why: 'Up to 6 bars', run: () => { s.m.push(bar({ den: m.d, shaded: 0 })); s.b = s.m.length - 1; } },
+        one ? { t: 'seg', k: 'bar', label: 'Bar', val: s.b, opt: true, opts: s.m.map((x, i) => [i, String(i + 1)]), pick: v => { s.b = +v; } } : null,
+        { t: 'step', k: 'den', label: one ? 'Bar' + nm + ' parts' : 'Parts', val: m.d, min: 1, max: 100, inc: () => def.recut(ctx, s.b, m.d + 1), dec: () => def.recut(ctx, s.b, m.d - 1) },
+        { t: 'step', k: 'sh', label: 'Shaded', val: c, html: isHid(ctx, s.b) && !c ? '?' : String(c), min: 0, max: MAXW * m.d, inc: () => def.setN(ctx, s.b, cnt(s.m[s.b]) + 1), dec: () => def.setN(ctx, s.b, cnt(s.m[s.b]) - 1) },
+        { t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', opt: true, dis: s.m.length >= MAXB, why: 'Up to 6 bars', run: () => { s.m.push(bar({ den: m.d, shaded: 0 })); s.b = s.m.length - 1; } },
         { t: 'btn', k: 'cut', label: 'Cut each part in 2', ic: 'split', opt: true, dis: m.d * 2 > 100, why: 'Up to 100 parts in a bar', run: () => def.recut(ctx, s.b, m.d * 2) },
         { t: 'btn', k: 'lab', label: 'Fraction on each part', ic: 'eye', opt: true, on: s.lab, run: () => { s.lab = !s.lab; } },
         { t: 'btn', k: 'rm', label: 'Take this bar away', ic: 'trash', opt: true, dis: s.m.length <= 1, why: 'There is only one bar', run: () => def.drop(s, s.b) },
@@ -179,7 +180,7 @@
     help: [
       { demo: 'paint', say: 'Tap a part to shade it. Drag across a bar to shade many parts.', show: ctx => ({ pts: [def.partC(ctx, 0, 0), def.partC(ctx, 0, Math.floor(ctx.s.m[0].d / 2)), def.partC(ctx, 0, ctx.s.m[0].d - 1)] }) },
       { demo: 'step', say: 'Use Parts − and + to cut the bar into more or fewer equal parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="den"][data-cd="1"]')] }) },
-      { demo: 'tap', say: 'Add a bar to compare: each bar can have its own parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="add"]')] }) },
+      { demo: 'tap', say: 'Add a bar (in the gear) to compare: each bar can have its own parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-t="gear"]')] }) },
       { demo: 'field', say: 'Tap a ? to see the fraction, or tap Show answer.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '.qbox') || def.partC(ctx, 0, 0)] }) },
     ],
     tips: ['Load this problem puts every bar of the problem one above the other: a ½ bar above a tenths bar shows ½ = 5/10.',

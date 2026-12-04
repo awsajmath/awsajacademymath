@@ -438,8 +438,12 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar.wy-short2 .wy-bl .wy-b .ic, .wy-bar.wy-short2 .wy-bl .wy-eye svg { display: none; }
 .wy-bar.wy-short2 .wy-gearb .wl { display: none; }
 .wy-bar.wy-short3 > .wyfb .wyfbw { display: none; }
-/* a narrow bar keeps one row: hidden Answer / Steps give their room back (they hold their place only where there is room) */
-@container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; } .wy-bl { flex-wrap: nowrap; } .wy-b .ic { display: none; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
+/* still too wide (a narrow tab): the bar takes two rows (a tab has height to spare) */
+.wy-bar.wy-short4 { flex-wrap: wrap; }
+/* a narrow bar: hidden Answer / Steps give their room back (they hold their place only where there is room) */
+@container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; }
+  /* the bar in the column beside the picture (A+): the left buttons keep one row, without icons */
+  .wyt.wy-side .wy-bl { flex-wrap: nowrap; } .wyt.wy-side .wy-b .ic { display: none; } .wyt.wy-side .wy-b.wy-gearb .ic, .wyt.wy-side .wy-bar > .wyfb .ic { display: block; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
 
 /* the gear's panel: over the tool, above the bar, big buttons in groups, a big Close */
 .wy-gear { position: absolute; left: 0; right: 0; top: 0; z-index: 8; display: flex; align-items: flex-end; justify-content: center; padding: 12px;
@@ -447,7 +451,7 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wyt.mounted .wy-gear { border-radius: 0; }
 .wy-gear[hidden] { display: none; }
 .wy-gp { width: min(900px, 100%); max-height: 100%; overflow: auto; background: var(--win); border: 2px solid var(--line); border-radius: 24px; box-shadow: var(--shadow);
-  padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 14px; animation: wyRise .15s ease-out; }
+  padding: 10px 16px 14px; display: flex; flex-direction: column; gap: 8px; animation: wyRise .15s ease-out; }
 .wy-gh { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .wy-gh b { font: 700 24px var(--ui); }
 .wy-gt { font: 700 16px var(--ui); color: var(--muted); margin: 0 0 8px 2px; }

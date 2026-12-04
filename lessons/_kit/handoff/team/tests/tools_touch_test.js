@@ -253,7 +253,7 @@ async function shots(b) {
     const { ctx, p } = await open(b); await tool(p, k);
     await p.evaluate(async ([k, C, cfg]) => { const c = eval(C)(k); const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
       window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; c.v.bar.querySelector('[data-t="load"]').click(); }, [k, C, probs[k]]);
-    await p.waitForTimeout(300);
+    await p.waitForTimeout(2200);       // the "loaded" note has gone
     for (let i = 0; i < z; i++) { await p.evaluate(([k, C]) => { const c = eval(C)(k); c.setZoom(c.z + 0.15); }, [k, C]); await p.waitForTimeout(400); }
     await p.screenshot({ path: path.join(SHOTS, `${k}_${z ? 'aplus' : 'normal'}.png`) });
     if (!z) { await p.evaluate(([k, C]) => eval(C)(k).v.bar.querySelector('[data-t="gear"]').click(), [k, C]); await p.waitForTimeout(250); await p.screenshot({ path: path.join(SHOTS, `${k}_gear.png`) }); }

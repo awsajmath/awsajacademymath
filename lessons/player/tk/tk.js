@@ -373,6 +373,10 @@
   function toast(host, msg) {
     host.querySelectorAll('.wy-toast').forEach(t => t.remove());
     const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    // over the picture, never over the tool's bottom bar (Start again, Show answer) or its own buttons
+    const bar = host.querySelector(':scope > .wy-bar'), top = host.querySelector(':scope > .wy-top');
+    const say = host.querySelector(':scope > .wy-say:not([hidden])');
+    if (bar && !host.classList.contains('wy-side')) t.style.bottom = (bar.offsetHeight + (top ? top.offsetHeight : 0) + (say ? say.offsetHeight : 0) + 12) + 'px';
     setTimeout(() => t.remove(), 1900);
   }
 
@@ -466,15 +470,17 @@
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
   }
-  // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only
+  // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only,
+  // else (a narrow tab) two rows
   function barRow(ctx) {
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3'); if (one()) return;
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
-    bar.classList.add('wy-short3');
+    bar.classList.add('wy-short3'); if (one()) return;
+    bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
     `${o.dis ? ' disabled' : ''}${o.adis ? ' aria-disabled="true"' : ''}${o.hid ? ' hidden' : ''}${o.pr != null ? ` aria-pressed="${o.pr}"` : ''}>${icon(ic)}<span class="wl">${w}</span>${o.ws ? `<span class="ws">${o.ws}</span>` : ''}</button>`;
@@ -483,18 +489,18 @@
     const g = ctx.v.gear, opts = ctx.def.controls ? ctlHTML(ctx, true) : '';
     g.innerHTML = `<div class="wy-gp" role="dialog" aria-label="More buttons"><div class="wy-gh"><b>More</b>` +
       `<button type="button" class="wy-b wy-gx" data-t="gear" aria-label="Close" title="Close">${icon('close')}<span class="wl">Close</span></button></div>` +
-      (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') +
       `<div class="wy-gg"><div class="wy-gt">Buttons</div><div class="wy-gr">` +
       BB('undo', 'undo', 'Undo', { dis: !ctx.hist.length && !ctx.stp, title: 'Undo the last move' }) +
       BB('ink', 'pencil', ctx.ink.on ? 'Stop drawing' : 'Draw (pen)', { cls: 'wyink', pr: !!ctx.ink.on, title: 'Draw on this tool' }) +
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      `</div></div></div>`;
+      `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
     ctx.gearOn = on == null ? !ctx.gearOn : !!on;
-    ctx.v.gear.hidden = !ctx.gearOn; ctx.v.gear.style.bottom = (ctx.root.classList.contains('wy-side') ? 0 : ctx.v.bar.offsetHeight) + 'px';
+    // the panel covers the whole tool (the bar too: a short band has no room to spare); a tap anywhere outside it closes it
+    ctx.v.gear.hidden = !ctx.gearOn; ctx.v.gear.style.bottom = '0px';
     if (ctx.gearOn) { closePops(); paintGear(ctx); const f = ctx.v.gear.querySelector('.wy-gx'); if (f) f.focus({ preventScroll: true }); }
     paintBar(ctx);
   }

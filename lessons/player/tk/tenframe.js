@@ -6,7 +6,7 @@
    count over 20) draw one ten frame per 10, two to a row. With no set-up: one empty ten frame (the old slide piece).
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap an empty box = a counter; tap a counter = flip it red /
    yellow; drag a counter to another box (onto a counter = swap), drag it off the tool = take it away. Under the picture:
-   Counters − / + (hold to go faster) and, with two colors, New counters Red | Yellow; behind the gear: Five frame | Ten
+   Counters − / + (hold to go faster); behind the gear: New counters Red | Yellow, Five frame | Ten
    frame, Frames − / +, Fill every frame, Empty every frame. Show steps: count in fives, then how many more make 10. */
 (function () {
   'use strict';
@@ -53,7 +53,7 @@
       const s = ctx.s, z = per(s), n = N(s);
       return [
         { t: 'step', k: 'n', label: 'Counters', val: n, min: 0, max: 10 * z, inc: () => def.add(ctx), dec: () => def.takeLast(ctx) },
-        { t: 'seg', k: 'paint', label: 'New counters', val: s.paint, opt: !s.two, opts: [[1, '<i class="wy-sh" style="--sw:#e53935;border-radius:50%"></i> Red'], [2, '<i class="wy-sh" style="--sw:#fdd835;border-radius:50%"></i> Yellow']], pick: v => { s.paint = +v; s.two = s.two || +v === 2; } },
+        { t: 'seg', k: 'paint', label: 'New counters', val: s.paint, opt: true, opts: [[1, '<i class="wy-sh" style="--sw:#e53935;border-radius:50%"></i> Red'], [2, '<i class="wy-sh" style="--sw:#fdd835;border-radius:50%"></i> Yellow']], pick: v => { s.paint = +v; s.two = s.two || +v === 2; } },
         { t: 'seg', k: 'five', label: 'Frame', val: s.five ? 1 : 0, opt: true, opts: [[1, 'Five frame'], [0, 'Ten frame']], pick: v => { def.shape(s, !!+v); } },
         { t: 'step', k: 'fr', label: 'Frames', val: s.nf, min: 1, max: 10, opt: true, inc: () => def.frames(s, s.nf + 1), dec: () => { if (def.frames(s, s.nf - 1) === false) { ctx.toast('Take the counters out of the last frame first'); return false; } } },
         { t: 'btn', k: 'fill', label: 'Fill every frame', ic: 'fill', opt: true, dis: n === s.f.length, why: 'Every frame is full', run: () => { s.f = s.f.map(x => x || s.paint); } },
