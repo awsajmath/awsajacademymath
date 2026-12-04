@@ -79,12 +79,12 @@
    "ask": "What is 300 ÷ 30?",
    "look_for": {
     "right": "10; 10",
-    "mistake": "Writes 100 or 1."
+    "mistake": "Writes 100: does 300 ÷ 3 and forgets that 30 is 3 tens."
    }
   },
   {
    "n": 10,
-   "say": "15 tens is 150.",
+   "say": "The fact is done: 3 × 5 tens = 15 tens.",
    "ask": "What is 3 × 50?",
    "look_for": {
     "right": "150",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "7 × 8 is 56, and tens times tens is hundreds.",
+   "say": "Use the basic fact first, then think about the place.",
    "ask": "What is 70 × 80?",
    "look_for": {
     "right": "56; 56 hundreds; 5,600",
@@ -205,7 +205,7 @@
    "ask": "What is 4,800 ÷ 80?",
    "look_for": {
     "right": "6; 60; 60",
-    "mistake": "Writes 6 or 600."
+    "mistake": "Writes 600: divides 4,800 by 8, not by 80."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "What is 5,400 ÷ 90?",
    "look_for": {
     "right": "6; 60; 60",
-    "mistake": "Writes 6 or 600."
+    "mistake": "Writes 600: divides 5,400 by 9, not by 90."
    }
   },
   {

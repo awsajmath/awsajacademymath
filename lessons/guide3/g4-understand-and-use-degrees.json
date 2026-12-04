@@ -61,7 +61,7 @@
    "ask": "How many degrees are in a full turn?",
    "look_for": {
     "right": "360°",
-    "mistake": "Writes 100."
+    "mistake": "Writes 100: thinks a full turn is 100 degrees, like 100%."
    }
   },
   {

@@ -61,7 +61,7 @@
    "ask": "What is 12.3 to the nearest whole number?",
    "look_for": {
     "right": "12",
-    "mistake": "Writes 12.0 or 13."
+    "mistake": "Writes 13: rounds up because 12.3 is more than 12."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 6.97 to the nearest whole number?",
    "look_for": {
     "right": "7",
-    "mistake": "Writes 6.10 or 6."
+    "mistake": "Writes 6: drops the decimal part instead of rounding."
    }
   },
   {
