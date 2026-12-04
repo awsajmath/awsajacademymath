@@ -386,3 +386,100 @@ def add_take(a, b, c, s=40):
             out += (f'<g data-cross="{i}"><line x1="{cx - d:.1f}" y1="{cy - d:.1f}" x2="{cx + d:.1f}" y2="{cy + d:.1f}" stroke="{INK}" stroke-width="3.2"/>'
                     f'<line x1="{cx - d:.1f}" y1="{cy + d:.1f}" x2="{cx + d:.1f}" y2="{cy - d:.1f}" stroke="{INK}" stroke-width="3.2"/></g>')
     return _svg(16 + per * p, 16 + math.ceil(n / per) * p, out)
+
+
+# ---------------------------------------------------------------- Grade 3 (muldiv_g3.py)
+PV_COL = {1000: '#8e5bc5', 100: BLU, 10: GRN, 1: RED}
+
+
+def pv_counter(cx, cy, val, s=50):
+    """A place value counter: a circle labelled with its value (1, 10, 100). data-val is what solve() adds up."""
+    lab = f'{val:,}'
+    fs = 22 if len(lab) <= 2 else 20
+    return (f'<g data-obj="pv" data-val="{val}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{s * .47:.1f}" fill="{PV_COL[val]}" stroke="{INK}" stroke-width="1.8"/>'
+            + text(cx, cy + fs * .36, lab, fs, fill='#fff') + '</g>')
+
+
+def pv_grid(vals, per_row=None, s=50):
+    """Place value counters in rows (per_row in a row), in the order given."""
+    n = len(vals)
+    per_row = per_row or min(n, 5)
+    p = s + 6
+    b = ''.join(pv_counter(6 + p / 2 + (i % per_row) * p, 6 + p / 2 + (i // per_row) * p, v, s) for i, v in enumerate(vals))
+    return _svg(12 + per_row * p, 12 + math.ceil(n / per_row) * p, b)
+
+
+def pv_rows(groups, s=48):
+    """One equal group per row (a box, data-grp), each a number shown as counters: hundreds, then tens, then ones.
+    groups: [(h, t, o)]."""
+    p = s + 5
+    n = max(h + t + o for h, t, o in groups)
+    W = 16 + n * p + 8
+    b = ''
+    for r, (h, t, o) in enumerate(groups):
+        y = 8 + r * (p + 12)
+        b += (f'<g data-grp="{r}"><rect x="3" y="{y - 4:.1f}" width="{W - 6:.1f}" height="{p + 8:.1f}" rx="10" fill="{PLATE}" stroke="{INK}" stroke-width="2"/>'
+              + ''.join(pv_counter(12 + p / 2 + i * p, y + p / 2, v, s) for i, v in enumerate([100] * h + [10] * t + [1] * o)) + '</g>')
+    return _svg(W, 8 + len(groups) * (p + 12), b)
+
+
+def arrays(k, r, c, s=34, col=BLU):
+    """k equal arrays side by side (each a box, data-grp): k × r × c counters."""
+    p = s * 1.18
+    aw, ah = c * p + 12, r * p + 12
+    gap = 16
+    W = k * aw + (k - 1) * gap + 6
+    b = ''
+    for g in range(k):
+        x0 = 3 + g * (aw + gap)
+        b += (f'<g data-grp="{g}"><rect x="{x0:.1f}" y="3" width="{aw:.1f}" height="{ah:.1f}" rx="8" fill="{PLATE}" stroke="{INK}" stroke-width="2"/>'
+              + ''.join(obj('counter', x0 + 6 + p / 2 + j * p, 9 + p / 2 + i * p, s, col) for i in range(r) for j in range(c)) + '</g>')
+    return _svg(W, ah + 6, b)
+
+
+def split_array(r, c1, c2, s=34):
+    """r rows: c1 blue counters, a gap, then c2 red counters in each row (one fact split into 2 easier facts)."""
+    p = s * 1.18
+    gap = 16
+    b = ''
+    for i in range(r):
+        for j in range(c1 + c2):
+            x = 8 + p / 2 + j * p + (gap if j >= c1 else 0)
+            b += f'<g data-obj="counter" data-part="{"a" if j < c1 else "b"}">{_counter(x, 8 + p / 2 + i * p, s, BLU if j < c1 else RED)}</g>'
+    return _svg(16 + (c1 + c2) * p + gap, 16 + r * p, b)
+
+
+def array_cross(r, c, x, s=38, kind='counter'):
+    """r rows (bags) of c, the last x crossed out (eaten, used or given away)."""
+    p = s * 1.2
+    out = ''
+    n = r * c
+    for i in range(n):
+        cx, cy = 8 + p / 2 + (i % c) * p, 8 + p / 2 + (i // c) * p
+        out += obj(kind, cx, cy, s, RED)
+        if i >= n - x:
+            d = s * .42
+            out += (f'<g data-cross="{i}"><line x1="{cx - d:.1f}" y1="{cy - d:.1f}" x2="{cx + d:.1f}" y2="{cy + d:.1f}" stroke="{INK}" stroke-width="3.4"/>'
+                    f'<line x1="{cx - d:.1f}" y1="{cy + d:.1f}" x2="{cx + d:.1f}" y2="{cy - d:.1f}" stroke="{INK}" stroke-width="3.4"/></g>')
+    return _svg(16 + c * p, 16 + r * p, out)
+
+
+def io_table(ins, outs, rule=None, fs=26):
+    """An input-output table: a row In and a row Out (outs[i] None = '?'). rule: a label shown above it, or None."""
+    n = len(ins)
+    lw, cw, h = 74, 66, 50
+    y0 = 6 + (h if rule else 0)
+    W = lw + n * cw + 8
+    b = ''
+    if rule:
+        b += (f'<rect x="{lw + 4}" y="4" width="{n * cw}" height="{h - 8}" rx="8" fill="#fff8e1" stroke="{INK}" stroke-width="2"/>'
+              + text(lw + 4 + n * cw / 2, 4 + (h - 8) / 2 + fs * .36, f'Rule: {rule}', fs))
+    for r, (lab, vals) in enumerate((('In', ins), ('Out', outs))):
+        y = y0 + r * h
+        b += f'<rect x="4" y="{y}" width="{lw}" height="{h}" fill="#e8eef8" stroke="{INK}" stroke-width="2"/>' + text(4 + lw / 2, y + h / 2 + fs * .36, lab, fs)
+        for i, v in enumerate(vals):
+            x = lw + 4 + i * cw
+            attr = f'data-{"in" if r == 0 else "out"}="{i}:{"" if v is None else v}"'
+            b += (f'<rect {attr} x="{x}" y="{y}" width="{cw}" height="{h}" fill="#fff" stroke="{INK}" stroke-width="2"/>'
+                  + text(x + cw / 2, y + h / 2 + fs * .36, '?' if v is None else str(v), fs, fill=RED if v is None else INK))
+    return _svg(W, y0 + 2 * h + 6, b)

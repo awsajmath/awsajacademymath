@@ -113,6 +113,7 @@ RULES = [('remainder', 'remainder'), ('flexible partition', 'divflex'), ('divide
 
 
 def skill_of(title, grade):
+    if grade == 'G3': return G3.skill_of(title)              # Phase 2: Grade 3 skills (bank/muldiv_g3.py)
     t = title.lower()
     for k, v in RULES:
         if k in t: return v
@@ -121,6 +122,7 @@ def skill_of(title, grade):
 
 def make(skill, grade, level, rng, title=''):
     sup = level == 'Support'
+    if skill in G3.GEN: return G3.GEN[skill](grade, level, sup, rng, title)
     return GEN[skill](grade, level, sup, rng, title)
 
 
@@ -237,7 +239,7 @@ def _circle_multiple(grade, level, sup, rng, m, skill='multiples'):
 
 
 def _frames_count(grade, level, sup, rng, m, k, skill='multiples'):
-    pic = P.frames(k, 10) if m == 10 else P.frames(k, 5) if m == 5 else P.groups([2] * k, 'counter')
+    pic = P.frames(k, 10) if m == 10 else P.frames(k, 5) if m == 5 else P.groups([m] * k, 'counter')   # groups of m (was pairs for every m)
     what = {10: 'ten frames', 5: 'five frames', 2: 'pairs'}.get(m, 'groups')
     return mk(skill, grade, level, 'How many counters?', dig(m * k), pic,
               mistakes=f'{k}: counted the {what}, not the counters. {m * k - m}: missed one.',
@@ -919,6 +921,7 @@ def _num(v): return f'{v:,}' if v >= 1000 else str(v)
 def solve(it):
     c, a, pic = it['calc'], it['answer'], it.get('picture') or ''
     v = c['v']
+    if v.startswith('g3_'): return G3.solve_g3(it)
     if v == 'count': return _num(n_obj(pic))
     if v == 'equal':
         good = [i for i, o in enumerate(a['options']) if len(set(grp_counts(o))) == 1]
@@ -1026,3 +1029,9 @@ def solve(it):
         ok = [i for i, o in enumerate(c['opts']) if int(o) >= c['d']]
         return ok[0] if len(ok) == 1 else -1
     raise KeyError(v)
+
+
+# Grade 3 skills live in bank/muldiv_g3.py (imported last: it uses the helpers above).
+from . import muldiv_g3 as G3  # noqa: E402
+
+SKILLS.update(G3.SKILLS)
