@@ -72,8 +72,8 @@ def _outer_svgs(s):
         out.append((j, k)); i = k
 
 
-def clocks_on_paper(L, mm=38, maxw=170):
-    """Tim, 4 Dec: every analog clock is at least 3.5 cm across on paper. Gives each clock picture in a lesson's problems
+def clocks_on_paper(L, mm=45, maxw=170):
+    """Tim, 4 Dec: every analog clock is at least 4.5 cm across on paper (clock.py). Gives each clock picture in a lesson's problems
     (warm-up, check, I Do, We Do, You Do, exit) a minimum printed height of mm. A picture holding a clock and more
     (2 clocks side by side, a clock and a time line) gets it too, so its clocks stay large."""
     parts = []

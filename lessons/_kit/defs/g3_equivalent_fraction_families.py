@@ -16,18 +16,10 @@ pic = lambda *s: col(*s, gap=14)
 
 
 def _clock(h, m, r=100):
-    """a plain clock face: 12 numbers, hour and minute hands."""
-    import math
-    cx = cy = r + 6
-    b = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="#222" stroke-width="4"/>'
-    for k in range(1, 13):
-        a = math.radians(k * 30 - 90)
-        b += f'<text x="{cx + 0.78*r*math.cos(a):.1f}" y="{cy + 0.78*r*math.sin(a) + 8:.1f}" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">{k}</text>'
-    am = math.radians(m * 6 - 90); ah = math.radians((h % 12 + m / 60) * 30 - 90)
-    b += f'<line x1="{cx}" y1="{cy}" x2="{cx + 0.62*r*math.cos(am):.1f}" y2="{cy + 0.62*r*math.sin(am):.1f}" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round"/>'
-    b += f'<line x1="{cx}" y1="{cy}" x2="{cx + 0.42*r*math.cos(ah):.1f}" y2="{cy + 0.42*r*math.sin(ah):.1f}" stroke="#222" stroke-width="7" stroke-linecap="round"/>'
-    b += f'<circle cx="{cx}" cy="{cy}" r="6" fill="#222"/>'
-    return svg._svg(2 * cx, 2 * cy, b)
+    """the ONE shared clock (clock.py, Tim 4 Dec), drawn 2r + 12 px wide."""
+    from clock import clock_svg
+    return clock_svg(h, m, size=2 * r + 12)
+
 
 
 def _pvchart(digits, w=92, h=56):

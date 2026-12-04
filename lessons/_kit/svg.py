@@ -356,25 +356,17 @@ import re as _re
 
 
 def clock(h, m, r=62, label=False):
-    """A plain analog clock face showing h:m (12 numbers, minute ticks, short hour hand, long minute hand)."""
-    c = r + 6
-    b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="#222" stroke-width="3"/>'
-    for i in range(60):
-        a = _m.radians(i * 6)
-        r1 = r - (9 if i % 5 == 0 else 5)
-        b += (f'<line x1="{c + r1 * _m.sin(a):.1f}" y1="{c - r1 * _m.cos(a):.1f}" x2="{c + (r - 2) * _m.sin(a):.1f}" '
-              f'y2="{c - (r - 2) * _m.cos(a):.1f}" stroke="#222" stroke-width="{2 if i % 5 == 0 else 1}"/>')
-    am = _m.radians(m * 6)
-    ah = _m.radians((h % 12) * 30 + m * 0.5)
-    b += f'<line x1="{c}" y1="{c}" x2="{c + r * .5 * _m.sin(ah):.1f}" y2="{c - r * .5 * _m.cos(ah):.1f}" stroke="#222" stroke-width="6" stroke-linecap="round"/>'
-    b += f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * _m.sin(am):.1f}" y2="{c - r * .8 * _m.cos(am):.1f}" stroke="#1f4e8c" stroke-width="4" stroke-linecap="round"/>'
-    b += f'<circle cx="{c}" cy="{c}" r="5" fill="#222"/>'
-    b += clock_numbers(c, c, r, 9)
-    H = 2 * c
+    """A plain analog clock face showing h:m: the ONE shared clock (clock.py, Tim 4 Dec), drawn 2r + 12 px wide."""
+    from clock import clock_svg
+    s = clock_svg(h, m, size=2 * r + 12)
     if label:
-        b += f'<text x="{c}" y="{H + 24}" {_F} font-size="22" font-weight="700" text-anchor="middle">{h}:{m:02d}</text>'
-        H += 32
-    return _svg(2 * c, H, b)
+        c = r + 6
+        body = s[s.index('>') + 1:s.rindex('</svg>')]
+        inner = f'<svg x="0" y="0" width="{2 * c}" height="{2 * c}" viewBox="0 0 200 200">{body}</svg>'
+        inner += f'<text x="{c}" y="{2 * c + 24}" {_F} font-size="22" font-weight="700" text-anchor="middle">{h}:{m:02d}</text>'
+        return _svg(2 * c, 2 * c + 32, inner)
+    return s
+
 
 
 _NUM_TEXT = _re.compile(r'<text\b([^>]*)>\s*((?:[1-9]|1[0-2]|[1-5][05]|60|I{1,3}|IV|VI{0,3}|IX|XI{0,2}))\s*</text>')

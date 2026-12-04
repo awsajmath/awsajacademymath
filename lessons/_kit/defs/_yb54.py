@@ -329,18 +329,10 @@ def checker(s=90):
 
 
 def clock(h, m, r=90, fs=22):
-    """a clock face with hands (the angle between the hands)."""
-    c = r + 10
-    b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="{INK}" stroke-width="4"/>'
-    for k in range(1, 13):
-        a = math.radians(90 - k * 30)
-        b += T(c + (r - 22) * math.cos(a), c - (r - 22) * math.sin(a) + fs * 0.36, k, fs)
-    am = math.radians(90 - m * 6)
-    ah = math.radians(90 - (h % 12) * 30 - m * 0.5)
-    b += f'<line x1="{c}" y1="{c}" x2="{c + (r - 30) * math.cos(am):.1f}" y2="{c - (r - 30) * math.sin(am):.1f}" stroke="{BLU}" stroke-width="6" stroke-linecap="round"/>'
-    b += f'<line x1="{c}" y1="{c}" x2="{c + (r - 50) * math.cos(ah):.1f}" y2="{c - (r - 50) * math.sin(ah):.1f}" stroke="{RED}" stroke-width="8" stroke-linecap="round"/>'
-    b += f'<circle cx="{c}" cy="{c}" r="6" fill="{INK}"/>'
-    return nc(svg._svg(2 * c, 2 * c, svg.lift_numbers(b)))
+    """a clock face with hands (the angle between the hands): the ONE shared clock (clock.py, Tim 4 Dec)."""
+    from clock import clock_svg
+    return nc(clock_svg(h, m, size=2 * r + 20))
+
 
 
 def shape_angles(kind, s=150):

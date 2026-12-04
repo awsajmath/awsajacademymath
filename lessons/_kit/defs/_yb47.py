@@ -28,24 +28,11 @@ def _box(cx, cy, w=64, h=46):
 
 # ---------------------------------------------------------------- time
 def clock(h=None, m=0, r=110, write=False):
-    """a big analog clock: numbers 1 to 12, minute marks; h None = no hands (draw the hands)."""
-    c = r + 8
-    b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="{INK}" stroke-width="5" data-cell="0"/>'
-    for i in range(60):
-        a = math.radians(i * 6)
-        r1 = r - (14 if i % 5 == 0 else 7)
-        b += (f'<line x1="{c + r1 * math.sin(a):.1f}" y1="{c - r1 * math.cos(a):.1f}" x2="{c + (r - 3) * math.sin(a):.1f}" '
-              f'y2="{c - (r - 3) * math.cos(a):.1f}" stroke="{INK}" stroke-width="{3 if i % 5 == 0 else 1.4}"/>')
-    if h is not None:
-        am = math.radians(m * 6)
-        ah = math.radians((h % 12) * 30 + m * 0.5)
-        b += (f'<line x1="{c}" y1="{c}" x2="{c + r * .5 * math.sin(ah):.1f}" y2="{c - r * .5 * math.cos(ah):.1f}" stroke="{INK}" '
-              f'stroke-width="9" stroke-linecap="round"/>'
-              f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * math.sin(am):.1f}" y2="{c - r * .8 * math.cos(am):.1f}" stroke="{BLU}" '
-              f'stroke-width="6" stroke-linecap="round"/>')
-    b += f'<circle cx="{c}" cy="{c}" r="7" fill="{INK}" data-cell="0"/>'
-    b += svg.clock_numbers(c, c, r, 14, round(r * 0.24))   # over the hands, with a white edge: a hand never hides a number
-    return svgw(2 * c, 2 * c, b, write)
+    """a big analog clock: the ONE shared clock (clock.py, Tim 4 Dec); h None = no hands (draw the hands)."""
+    from clock import clock_svg
+    s = clock_svg(h or 12, m, size=2 * r + 16, hands=h is not None)
+    return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
+
 
 
 def _sun(cx, cy, r=24):

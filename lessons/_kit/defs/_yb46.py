@@ -23,6 +23,10 @@ def clock(h=None, m=0, r=120, write=False, sides=False, fives=False, five_blanks
     """a big analog clock. h None = no hands (students draw them: write=True marks it as a picture to draw on).
     sides: shade the right half "past" (green) and the left half "to" (orange). fives: minute numbers 5 to 60 in blue
     outside the face; five_blanks: those minute numbers left as empty boxes to write in. label: text under the clock."""
+    if not (sides or fives or five_blanks or label) and nums:   # the ONE shared clock (clock.py, Tim 4 Dec)
+        from clock import clock_svg
+        s = clock_svg(h or 12, m, size=2 * r + 16, hands=h is not None)
+        return W(s) if write else nc(s)
     out_r = r + (34 if fives else 0)
     c = out_r + 8
     b = ""
