@@ -457,10 +457,11 @@ def turnsize(grade, level, rng):
     cw = True if sup else rng.random() < .6
     start = 'N' if sup else rng.choice(D.DIRS)
     right, wrong, opts = _turn_opts(start, q, cw, sup)
-    way = '' if sup else (' clockwise' if cw else ' counterclockwise')
+    if sup: rng.shuffle(opts)                             # the right arrow is not always in the middle
+    way = ' clockwise' if cw else ' counterclockwise'      # always say which way: a quarter turn either way is a different arrow
     return mk('turnsize', grade, level, f'The arrow points {UP[start]}. Circle it after a {QNAME[q]}{way}.',
               circle([D.arrow_only(o, 170, 170) for o in opts], opts.index(right)), '', focus=False,
-              read=f'The arrow points {UP[start]}. It makes a {QNAME[q]}{way or " clockwise"}. Circle the arrow now.',
+              read=f'The arrow points {UP[start]}. It makes a {QNAME[q]}{way}. Circle the arrow now.',
               mistakes='Half turn and quarter turn mixed up: a half turn points the other way.' + (' Or turned the wrong way.' if not sup else ''),
               say=f'Point {UP[start]} with your arm. Turn {"clockwise" if cw else "counterclockwise"}, {q} quarter{"s" if q > 1 else ""}.',
               stuck='Stand up. Face the front. Turn with the student: a quarter turn, a half turn. Reteach: describe turns.',
