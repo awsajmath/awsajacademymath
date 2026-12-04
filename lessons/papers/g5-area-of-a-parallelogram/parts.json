@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-area-of-a-parallelogram",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-area-of-a-parallelogram/warmup-core.json",
+    "support": "lessons/papers/g5-area-of-a-parallelogram/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-area-of-a-parallelogram/homework-core.json",
+    "support": "lessons/papers/g5-area-of-a-parallelogram/homework-support.json"
+   }
+  }
+ ]
+}

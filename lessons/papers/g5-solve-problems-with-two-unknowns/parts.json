@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-solve-problems-with-two-unknowns",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-solve-problems-with-two-unknowns/warmup-core.json",
+    "support": "lessons/papers/g5-solve-problems-with-two-unknowns/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-solve-problems-with-two-unknowns/homework-core.json",
+    "support": "lessons/papers/g5-solve-problems-with-two-unknowns/homework-support.json"
+   }
+  }
+ ]
+}

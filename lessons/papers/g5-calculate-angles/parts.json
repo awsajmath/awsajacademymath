@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-calculate-angles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-calculate-angles/warmup-core.json",
+    "support": "lessons/papers/g5-calculate-angles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-calculate-angles/homework-core.json",
+    "support": "lessons/papers/g5-calculate-angles/homework-support.json"
+   }
+  }
+ ]
+}

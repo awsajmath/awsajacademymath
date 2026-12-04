@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-add-or-multiply",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-add-or-multiply/warmup-core.json",
+    "support": "lessons/papers/g5-add-or-multiply/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-add-or-multiply/homework-core.json",
+    "support": "lessons/papers/g5-add-or-multiply/homework-support.json"
+   }
+  }
+ ]
+}

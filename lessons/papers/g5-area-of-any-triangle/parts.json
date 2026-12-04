@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-area-of-any-triangle",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-area-of-any-triangle/warmup-core.json",
+    "support": "lessons/papers/g5-area-of-any-triangle/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-area-of-any-triangle/homework-core.json",
+    "support": "lessons/papers/g5-area-of-any-triangle/homework-support.json"
+   }
+  }
+ ]
+}

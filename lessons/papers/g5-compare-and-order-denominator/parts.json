@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-compare-and-order-denominator",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-denominator/warmup-core.json",
+    "support": "lessons/papers/g5-compare-and-order-denominator/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-denominator/homework-core.json",
+    "support": "lessons/papers/g5-compare-and-order-denominator/homework-support.json"
+   }
+  }
+ ]
+}

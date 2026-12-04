@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-compare-and-order-numerator",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-numerator/warmup-core.json",
+    "support": "lessons/papers/g5-compare-and-order-numerator/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-numerator/homework-core.json",
+    "support": "lessons/papers/g5-compare-and-order-numerator/homework-support.json"
+   }
+  }
+ ]
+}

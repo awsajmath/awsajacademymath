@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-solve-1-step-equations",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-solve-1-step-equations/warmup-core.json",
+    "support": "lessons/papers/g5-solve-1-step-equations/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-solve-1-step-equations/homework-core.json",
+    "support": "lessons/papers/g5-solve-1-step-equations/homework-support.json"
+   }
+  }
+ ]
+}

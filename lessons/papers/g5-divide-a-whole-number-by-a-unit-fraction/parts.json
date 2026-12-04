@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-divide-a-whole-number-by-a-unit-fraction",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-divide-a-whole-number-by-a-unit-fraction/warmup-core.json",
+    "support": "lessons/papers/g5-divide-a-whole-number-by-a-unit-fraction/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-divide-a-whole-number-by-a-unit-fraction/homework-core.json",
+    "support": "lessons/papers/g5-divide-a-whole-number-by-a-unit-fraction/homework-support.json"
+   }
+  }
+ ]
+}
