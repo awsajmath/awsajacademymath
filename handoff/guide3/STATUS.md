@@ -70,6 +70,7 @@ G3 part B: 30 of 70 done (next: g3-patterns-on-the-multiplication-table)
   - g1-find-three-quarters slide 12 (We Do 4) and its Extra copy: the choices are labeled A to D but the answer says "b) 6" (lowercase). The lines say "b) 6" as the slide does.
   - Some slugs say "us-dollars-cents" or "pound" but the slides use riyals and dirhams. g1-measure-in-centimetres measures with cubes, not centimeters.
   - g1-recognise-tens-and-ones Extra 7: "Tiny says the number is 14" but the answer is 86, so the picture must carry the real number.
+- Stopped early because usage ran out. Still to do (4 lessons): g1-use-arrays, g1-use-lines-of-symmetry-to-complete-shapes, g1-write-numbers-to-100-in-expanded-form, g1-write-numbers-to-100-in-words.
 
 ## G2
 
