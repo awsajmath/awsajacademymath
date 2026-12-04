@@ -28,7 +28,13 @@ Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, 
   - `coverage_strands.py` stops on this strand: `coverage.py` `rows()` does `prompt + " | " + work`, and lesson `G2_Multiples_of_10` has a work field that is `True`. Fix: use `w if isinstance(w, str) else ""`. I ran coverage with that patch outside the repo.
   - `demo_strands.html`: problems with no picture draw the frame at 1.6 times size, so long equations run out of the card (`multdiv-tens.png`, `multdiv-orderops.png`, `multdiv-compare.png` Harder). Many answer boxes outside a frame also run past the card edge (`multdiv-factors.png`). Fix: scale `--fs` down with the frame length, and let `.ans` wrap.
 
-### Questions for Tim (multdiv)
+### Answers from Tim (Tim, 4 Dec)
+1. Factors: G3 and G4 keep one box per factor (done, no change). G5 asks for factor pairs: one pair of joined boxes per pair, and the number of boxes may not hint how many factors there are (a fixed set of pair rows with a "some rows may be empty" note, or another fair layout that can be tested). **To do.** Note: the shared runner needs every answer part to be digits with one box per digit, so empty rows cannot be blank answers. This needs either a runner change or a layout such as "write 0 in a row you do not need".
+2. Remainders: only "6 r 3". Done (this is how `multdiv_remainder` already works).
+3. Column multiplication key: show both partial-product rows and the total in red. **To do.** The engine and demo have no key picture yet; plan: `meta.keyPicture` from `multdiv.js`, and the demo shows it in the key view (shared-pieces owner).
+- Also to do: checks for 1 and 3 in `multdiv_test.js`, a new `multdiv-factors.png` and a key shot of a 2-digit column problem.
+
+### Questions for Tim (multdiv, answered above)
 1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
 2. Division with remainders in G5: write the answer as `6 r 3` only, or also as a fraction or decimal? Recommendation: `6 r 3` only for now; fractions and decimals belong to the Fractions strand.
 3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
