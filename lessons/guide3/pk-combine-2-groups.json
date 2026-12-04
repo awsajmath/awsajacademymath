@@ -18,6 +18,6 @@
   {"n": 16, "say": "Count each group.", "ask": "How many in all?", "look_for": {"right": "2 and 5 make 7.", "mistake": "Says 5, the bigger group."}},
   {"n": 17, "say": "Count both mats.", "ask": "How many in all?", "look_for": {"right": "6 in all.", "mistake": "Circles 4, one mat only."}},
   {"n": 18, "say": "4 here and 1 here.", "ask": "How many in all?", "look_for": {"right": "5 in all.", "mistake": "Circles 4 and forgets the 1."}},
-  {"n": 19, "say": "Draw 1 fish here.", "ask": "How many fish in all?", "look_for": {"right": "1 fish drawn: 6 in all.", "mistake": "Draws 6 fish."}},
+  {"n": 19, "say": "Draw 1 fish here.", "ask": "How many fish in all?", "look_for": {"right": "1 fish drawn: 6 in all.", "mistake": "Says 5: forgets to count the new fish."}},
   {"n": 20, "say": "Count the flowers.", "ask": "How many flowers in all?", "look_for": {"right": "8 in all.", "mistake": "Circles 5, one group only."}}
  ]}
