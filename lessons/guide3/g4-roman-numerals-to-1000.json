@@ -120,6 +120,51 @@
   },
   {
    "n": 14,
+   "say": "Use the key.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "CCC; D",
+    "mistake": "Writing CCCCC for 500."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Look at the order.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: 40; 60 · 2: CCC; D · 3: 700; 900 · 4: b) CDXLIV · 5: True, True, False (MC = 1,100) · 6: 465; 150; 465 − 150 = 315 pages",
+    "mistake": "Writing 1,100 for CM."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Partition first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "b) CDXLIV",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check the order.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "True, True, False (MC = 1,100)",
+    "mistake": "Circling True for MC = 900."
+   }
+  },
+  {
+   "n": 18,
+   "say": "2 steps: read, then subtract.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "465; 150; 465 − 150 = 315 pages",
+    "mistake": "Subtracting the letters."
+   }
+  },
+  {
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is XL?",
    "look_for": {
@@ -128,7 +173,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 683 in Roman numerals?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Change both to numbers first.",
    "ask": "Which sign goes between CCXL and CCLX?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Let's explain why 40 is written XL.",
    "ask": "Why is 40 XL, not XXXX?",
    "look_for": {

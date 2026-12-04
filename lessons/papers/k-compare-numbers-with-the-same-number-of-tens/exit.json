@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare numbers with the same number of tens",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_numbers_with_the_same_number_of_tens-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "85 ___ 87\n99 ___ 91",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "1.NBT.B.2, 1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare numbers with the same number of tens",
+    "url": "lessons/k-compare-numbers-with-the-same-number-of-tens/",
+    "problem": "Exit 1"
+   },
+   "answer": "85 < 87 · 99 > 91",
+   "answer_full": "85 < 87 · 99 > 91",
+   "work": "<p class=\"big\">85 <span class=\"box sm\"></span> 87</p><p class=\"big\">99 <span class=\"box sm\"></span> 91</p>",
+   "teacher": {
+    "introduce": "In this problem we write 2 signs.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Compare_numbers_with_the_same_number_of_tens-exit-2",
+   "n": 2,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "64 ___ 4 ones and 6 tens",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "1.NBT.B.2, 1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare numbers with the same number of tens",
+    "url": "lessons/k-compare-numbers-with-the-same-number-of-tens/",
+    "problem": "Exit 2"
+   },
+   "answer": "64 = 64 (=)",
+   "answer_full": "64 = 64 (=)",
+   "work": "<p class=\"big\">64 <span class=\"box sm\"></span> 4 ones and 6 tens</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 64 and tens and ones.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

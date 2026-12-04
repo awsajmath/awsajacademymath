@@ -129,6 +129,33 @@
   },
   {
    "n": 15,
+   "say": "Points under points.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
+    "mistake": "Writing 9.49 (mixes places)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "1 digit in each square.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "12.63",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add all 4 sides.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
+    "mistake": "Writing 13.8 (2 sides only)."
+   }
+  },
+  {
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4.45 + 3.78?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "7 and 6 hundredths make 13, so we exchange.",
    "ask": "What is 2.37 + 1.46?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Start with the hundredths and exchange when you get 10 or more.",
    "ask": "What is 3.14 + 5.78?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Add each pair and compare the total with 5.50.",
    "ask": "Which additions make 5.5?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "A 0 at the end does not change the value.",
    "ask": "Is Tiny right about 1.62 + 1.18?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Add each place and check the answer.",
    "ask": "Is 2.43 + 1.42 = 3.85 true?",
    "look_for": {

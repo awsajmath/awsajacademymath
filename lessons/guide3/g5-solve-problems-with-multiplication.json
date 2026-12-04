@@ -114,21 +114,48 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 514 × 10?",
    "look_for": {
-    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 12; 144 · 3: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "right": "5,140; 5,140 + 5,140 + 514 = 10,794",
     "mistake": "Writing QR 6,000 for 3: forgets to adjust."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How much less than QR 2,000 is each laptop?",
+   "say": "2 steps: × 10, then halve.",
+   "ask": "What is 86 × 5?",
    "look_for": {
-    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 12; 144 · 3: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
-    "mistake": "Writing QR 5,999 for 3: takes away only QR 1."
+    "right": "860; 430",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 15,
+   "say": "Split 36 into 12 × 3.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 860; 430 · 3: 12; 144 · 4: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "mistake": "Writing 12 × 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Round to QR 2,000, then adjust.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much less than QR 2,000 is each laptop?",
+   "look_for": {
+    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 860; 430 · 3: 12; 144 · 4: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "mistake": "Writing QR 5,999 for 3: takes away only QR 1."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 5,300 − 53?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Check each one with a quick way.",
    "ask": "Is 45 × 99 the same as 4,500 − 99?",
    "look_for": {
@@ -146,16 +173,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "Multiply by 10, then halve.",
-   "ask": "What is half of 860?",
-   "look_for": {
-    "right": "860; 430",
-    "mistake": "Writing 860: forgets to halve."
-   }
-  },
-  {
-   "n": 18,
+   "n": 20,
    "say": "Multiply by 10, then halve.",
    "ask": "What is 1,260 ÷ 2?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "99 is 1 less than 100.",
    "ask": "What do we take away from 3,700?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Double 44, then multiply by 3.",
    "ask": "What is 44 × 6?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Look for a factor of 32 that makes 100 with 25.",
    "ask": "What is 4 × 25?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Split 1,010 into 1,000 and 10.",
    "ask": "What is 32 × 10?",
    "look_for": {

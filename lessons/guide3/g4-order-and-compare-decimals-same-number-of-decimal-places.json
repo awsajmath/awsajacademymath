@@ -114,21 +114,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
+    "right": ">. >.",
     "mistake": "Starts with the last digit, not the greatest column."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use the chart.",
+   "ask": "Which number is greater?",
    "look_for": {
-    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Starts with the last digit, not the greatest column."
+    "right": "0.458 (5 hundredths are more than 0 hundredths)",
+    "mistake": "Circling 0.406 for the 6."
    }
   },
   {
    "n": 15,
+   "say": "A 0 at the end does not change the value.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "<. =. >.",
+    "mistake": "0.63 &gt; 0.7 because 63 &gt; 7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Start with the ones when there are ones.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "<. >. <.",
+    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count on in thousandths.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: >. >. · 2: 0.458 (5 hundredths are more than 0 hundredths) · 3: <. =. >. · 4: <. >. <. · 5: 1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Starts with the last digit, not the greatest column."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the order from smallest?",
    "look_for": {
@@ -137,16 +173,7 @@
    }
   },
   {
-   "n": 16,
-   "say": "Descending means greatest first.",
-   "ask": "What is the order from greatest?",
-   "look_for": {
-    "right": "3.639, 3.631, 3.628, 3.624",
-    "mistake": "Puts the numbers smallest first."
-   }
-  },
-  {
-   "n": 17,
+   "n": 20,
    "say": "The shortest is the smallest number.",
    "ask": "What is the order from shortest?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find where the 9 is.",
    "ask": "Which number is the greatest?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Use the column name in your reason.",
    "ask": "Which is greater, 0.565 or 0.556?",
    "look_for": {

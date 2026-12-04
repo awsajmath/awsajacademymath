@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many mm make 3 cm?",
    "look_for": {
-    "right": "A: 30 mm · B: 4 · C: 27",
+    "right": "5: 30 mm · 6: 4 · 7: 27",
     "mistake": "Writes 3 for A: keeps the cm number and forgets 10 mm in each."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 72 − 45?",
    "look_for": {
-    "right": "A: 30 mm · B: 4 · C: 27",
+    "right": "5: 30 mm · 6: 4 · 7: 27",
     "mistake": "Writing 33: doing 5 − 2."
    }
   },
@@ -129,6 +129,24 @@
   },
   {
    "n": 15,
+   "say": "Use the grid.",
+   "ask": "How much rope is left?",
+   "look_for": {
+    "right": "2 m = 200 cm. 200 − 65 = 135 cm. 135 − 40 = 95 cm.",
+    "mistake": "Doing only one cut (135)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check where it starts before you agree.",
+   "ask": "Is Omar right?",
+   "look_for": {
+    "right": "No. It starts at 2, not 0. 7 − 2 = 5 cm.",
+    "mistake": "Agreeing with Omar."
+   }
+  },
+  {
+   "n": 17,
    "say": "Let's check your You Do answers.",
    "ask": "How much rope is left?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Work alone, then tick how you feel.",
    "ask": "What is 5 cm − 20 mm?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "2 − 6 is not enough, so exchange a ten.",
    "ask": "What is 82 cm − 36 cm?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "20 mm is 2 cm, and 1 m is 100 cm.",
    "ask": "Is 6 cm − 20 mm = 4 mm true?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Take away the ones, then the tens.",
    "ask": "What is 65 cm − 23 cm?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Not enough ones, so exchange a ten.",
    "ask": "What is 94 cm − 57 cm?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Change 30 mm into cm first.",
    "ask": "What is 8 cm − 30 mm?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "1 m is 100 cm, so it is 100 − 25.",
    "ask": "How long is the ribbon now?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Measure each side from 0, then subtract.",
    "ask": "What is the difference?",
    "look_for": {

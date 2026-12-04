@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply up to a 4-digit number by a 2-digit number",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number-exit-1",
+   "n": 1,
+   "prompt": "Find 312 × 23. Complete the column method.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture.",
+   "ccss": "5.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply up to a 4-digit number by a 2-digit number",
+    "url": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "936; 6,240; 7,176",
+   "answer_full": "936; 6,240; 7,176",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 434 311\" width=\"434\" height=\"311\"><rect x=\"46\" y=\"3\" width=\"52\" height=\"34\" fill=\"#e8d9f0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"72.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"98\" y=\"3\" width=\"52\" height=\"34\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"124.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"150\" y=\"3\" width=\"52\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"176.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"202\" y=\"3\" width=\"52\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"254\" y=\"3\" width=\"52\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"280.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"46\" y=\"37\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"98\" y=\"37\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"150\" y=\"37\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"176.0\" y=\"76.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"202\" y=\"37\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"228.0\" y=\"76.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"254\" y=\"37\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"280.0\" y=\"76.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"46\" y=\"91\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"98\" y=\"91\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"150\" y=\"91\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"202\" y=\"91\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"228.0\" y=\"130.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"254\" y=\"91\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"280.0\" y=\"130.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"23.0\" y=\"130.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"38\" y1=\"145\" x2=\"312\" y2=\"145\" stroke=\"#222\" stroke-width=\"3.2\"/><rect x=\"46\" y=\"145\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"98\" y=\"145\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"150\" y=\"145\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"157.0\" y=\"152.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"202\" y=\"145\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"209.0\" y=\"152.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"254\" y=\"145\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"261.0\" y=\"152.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><text x=\"320.0\" y=\"182.2\" font-family=\"Andika, sans-serif\" font-size=\"20.4\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">312 × 3</text><rect x=\"46\" y=\"199\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"98\" y=\"199\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"105.0\" y=\"206.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"150\" y=\"199\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"157.0\" y=\"206.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"202\" y=\"199\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"209.0\" y=\"206.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"254\" y=\"199\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"261.0\" y=\"206.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><text x=\"320.0\" y=\"236.2\" font-family=\"Andika, sans-serif\" font-size=\"20.4\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">312 × 20</text><line x1=\"38\" y1=\"253\" x2=\"312\" y2=\"253\" stroke=\"#222\" stroke-width=\"3.2\"/><rect x=\"46\" y=\"253\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"98\" y=\"253\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"105.0\" y=\"260.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"150\" y=\"253\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"157.0\" y=\"260.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"202\" y=\"253\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"209.0\" y=\"260.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"254\" y=\"253\" width=\"52\" height=\"54\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"261.0\" y=\"260.0\" width=\"38.0\" height=\"40.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we use the column method.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number-exit-2",
+   "n": 2,
+   "prompt": "43 × 6 = 258. Find 43 × 60.",
+   "kind": "number",
+   "answer_line": "43 × 60 = ___",
+   "read_aloud": "Say: \"43 × 6 = 258. Find 43 × 60.\"",
+   "ccss": "5.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply up to a 4-digit number by a 2-digit number",
+    "url": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "2,580",
+   "answer_full": "2,580",
+   "work": "<p class=\"frame\">43 × 60 = <span class=\"box\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we multiply by tens.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

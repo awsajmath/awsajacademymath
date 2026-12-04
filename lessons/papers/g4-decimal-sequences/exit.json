@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Decimal sequences",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Decimal_sequences-exit-1",
+   "n": 1,
+   "prompt": "Find the rule. Find the next term.",
+   "kind": "text",
+   "answer_line": "Rule: add ___",
+   "read_aloud": "Say: \"Find the rule. Find the next term.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Decimal sequences",
+    "url": "lessons/g4-decimal-sequences/",
+    "problem": "Exit 1"
+   },
+   "answer": "add 0.03; 2.45",
+   "answer_full": "add 0.03; 2.45",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 590 154\" width=\"590\" height=\"154\"><rect x=\"6.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"61.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2.36</text><path d=\"M 74.2 68 Q 139.0 14 203.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"203.8,70 189.8,62 199.8,52\" fill=\"#C0392B\"/><rect x=\"162.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"217.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2.39</text><path d=\"M 230.2 68 Q 295.0 14 359.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"359.8,70 345.8,62 355.8,52\" fill=\"#C0392B\"/><rect x=\"318.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"373.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2.42</text><path d=\"M 386.2 68 Q 451.0 14 515.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"515.8,70 501.8,62 511.8,52\" fill=\"#C0392B\"/><rect x=\"474.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"1\"/></svg>",
+   "work": "<p class=\"frame\">Rule: add <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "We find the rule and the next term.",
+    "ell": "Frame: “The sequence is increasing. The rule is add 0.03. The next term is ___.”",
+    "tier2": "Number line: write + 0.03 above each jump, then count on from the last term."
+   }
+  },
+  {
+   "id": "G4_Decimal_sequences-exit-2",
+   "n": 2,
+   "prompt": "Find the rule. Find the next term.",
+   "kind": "text",
+   "answer_line": "Rule: subtract ___",
+   "read_aloud": "Say: \"Find the rule. Find the next term.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Decimal sequences",
+    "url": "lessons/g4-decimal-sequences/",
+    "problem": "Exit 2"
+   },
+   "answer": "subtract 0.6; 17.2",
+   "answer_full": "subtract 0.6; 17.2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 590 154\" width=\"590\" height=\"154\"><rect x=\"6.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"61.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">19</text><path d=\"M 74.2 68 Q 139.0 14 203.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"203.8,70 189.8,62 199.8,52\" fill=\"#C0392B\"/><rect x=\"162.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"217.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">18.4</text><path d=\"M 230.2 68 Q 295.0 14 359.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"359.8,70 345.8,62 355.8,52\" fill=\"#C0392B\"/><rect x=\"318.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"373.0\" y=\"121.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">17.8</text><path d=\"M 386.2 68 Q 451.0 14 515.8 68\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"3.2\"/><polygon points=\"515.8,70 501.8,62 511.8,52\" fill=\"#C0392B\"/><rect x=\"474.0\" y=\"72\" width=\"110.0\" height=\"74\" rx=\"10\" fill=\"#ffffff\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"1\"/></svg>",
+   "work": "<p class=\"frame\">Rule: subtract <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "We find the rule and the next term.",
+    "ell": "Frame: “The sequence is decreasing. The rule is subtract 0.6. The next term is ___.”",
+    "tier2": "Number line: write − 0.6 above each jump, then count back from the last term."
+   }
+  }
+ ]
+}

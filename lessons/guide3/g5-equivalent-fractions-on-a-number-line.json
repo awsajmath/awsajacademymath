@@ -123,21 +123,48 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 2/4 simplified?",
    "look_for": {
-    "right": "1: 2/4 = 1/2 · 2: 2/3 = 4/6 · 3: 2/8 = 1/4 · 4: 9/12 = 3/4 · 5: 8/10 = 4/5 · 6: 12/8 = 1 4/8 = 1 1/2",
+    "right": "2/4 = 1/2",
     "mistake": "Writes 2/5 in 1: counts the 5 marks, not the 4 intervals."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 12/8 as a mixed number?",
+   "say": "Count the gaps, not the marks.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 2/4 = 1/2 · 2: 2/3 = 4/6 · 3: 2/8 = 1/4 · 4: 9/12 = 3/4 · 5: 8/10 = 4/5 · 6: 12/8 = 1 4/8 = 1 1/2",
-    "mistake": "Writing 1 4/8 and not simplifying."
+    "right": "2/3 = 4/6",
+    "mistake": "Counting the marks (4)."
    }
   },
   {
    "n": 16,
+   "say": "Count carefully: 12 gaps.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "9/12 = 3/4",
+    "mistake": "Counting the marks instead of the gaps."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count the gaps, not the marks.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "12/8 = 1 4/8 = 1 1/2",
+    "mistake": "Writing 12/16 (counting 0 to 2 as one whole)."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 12/8 as a mixed number?",
+   "look_for": {
+    "right": "1: 2/4 = 1/2 · 2: 2/3 = 4/6 · 3: 9/12 = 3/4 · 4: 12/8 = 1 4/8 = 1 1/2",
+    "mistake": "Writing 1 4/8 and not simplifying."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 6/10 in its simplest form?",
    "look_for": {
@@ -146,7 +173,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
+   "say": "Count the gaps.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "2/8 = 1/4",
+    "mistake": "Counting the marks instead of the gaps."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count the gaps, not the marks.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "8/10 = 4/5",
+    "mistake": "Counting the marks instead of the gaps."
+   }
+  },
+  {
+   "n": 22,
    "say": "Count on in 2/3 each time.",
    "ask": "What is 6/3?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Each eighth is 2 sixteenths.",
    "ask": "Where does 3/16 go?",
    "look_for": {
