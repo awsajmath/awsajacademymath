@@ -25,7 +25,7 @@
 - **Questions are numbered; choices are lettered.** Check problems continue the Warm-up numbers (for example 5, 6, 7).
 - **Warm-up picture problems:** option 4 (`mockups/stacking/option-5.png` combines both).
 - **Wrong choices are common mistakes**, and the key names the mistake (for example "37 = tens and ones swapped").
-- **When the choices ARE the question, circle them in place** (Tim, 4 Dec). For "Circle the greater number", "Which is longer?", "Circle the odd one out" and similar, the things being compared are the focus. Show them **big, in the center of the card, side by side on the same line, at the same size**, with even space between them. The student circles the right one; there are **no letters and no list at the bottom**. Use the A, B, C list only when the choices are possible answers to work out (for example, a time, a total or a measure).
+- **When the choices ARE the question, circle them in place** (Tim, 4 Dec). For "Circle the greater number", "Which is longer?", "Circle the odd one out" and similar, the things being compared are the focus. Show them **big, in the center of the card, side by side on the same line, at the same size**, with even space between them. The student circles the right one; there are **no letters and no list at the bottom**. **Length comparisons** ("Which is longer?"): at easier levels, line the objects up, starting at the same left line; at harder levels they may be side by side or offset, so students must reason or measure (Tim, 4 Dec). Use the A, B, C list only when the choices are possible answers to work out (for example, a time, a total or a measure).
 
 ## 3. Spacing and layout
 - **One question per problem.** Split problems that ask two things.

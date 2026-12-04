@@ -84,3 +84,16 @@ Every new piece has **the same options and the same teacher wording format as th
 - Intervention rung lessons and tools.
 
 The options are Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access, Show steps, Show answer and teacher wording. Reuse the lesson code for them; don't make new versions.
+
+## Warm-up, homework and fluency decisions (Tim, 4 Dec, after the warm-up audit)
+Report: `handoff/warmup-audit/REPORT.md` on branch `warmup-audit`.
+1. **Quick facts row:** 6 facts on Core (1.2 cm boxes), 4 on Support.
+2. **Fluency pace:** follows the school week (this week's step in the fluency sequence) plus spaced review, AND the teacher can set a lower fluency level for the class.
+3. **PK4, G4 and G5 fluency sequences:** the helper's drafts are approved as drafts. Tim: **most of our G4 and G5 students don't know any of the facts in the four operations**, so the G4 and G5 sequences must start from the beginning: addition and subtraction facts first, then multiplication and division, with no assumed facts. **G4 and G5 must meet division facts written three ways:** the division sign (12 ÷ 3), the fraction bar (12 over 3), and the long division bracket (3 with 12 inside). Mix all three in the Quick facts rows.
+4. **The lesson's Check merges into the warm-up**, as its "today's prerequisite" card; the decision point after it still names the reteach page.
+5. **Weekly quiz day:** the full warm-up stays (warm-up and quiz both).
+6. **Fluency Bee worksheet:** not used as it is. It's there for teachers to cut and use as they see fit. Our Quick facts row is the fluency practice.
+7. **Homework:** Core 8 Facts + 3 This year + 3 Before; Support 6 + 3 + 2. One page, answers printed upside down. No Arabic line.
+8. **Intervention rung papers:** no grade printed (the rung name only); the box size follows the rung's level.
+9. **White Rose Flashback 4:** we don't use it. Where its problem sequences and visuals are good, we may take or replicate them in our warm-ups and homework (the site is private).
+10. **"Which is longer?":** both layouts, depending on level and difficulty. Easier: lined up, starting at the same left line. Harder: objects not aligned (side by side or offset), so students must reason or measure.
