@@ -1,0 +1,194 @@
+{
+ "slug": "g5-ratio-and-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we link ratios and fractions.",
+   "ask": "How is a ratio different from a fraction?",
+   "look_for": {
+    "right": "A ratio compares part to part; a fraction compares part to whole.",
+    "mistake": "Thinking 1 : 2 is 1/2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many edges does a cube have?",
+   "look_for": {
+    "right": "1: 8 · 2: 600 · 3: 12 · 4: 6,403",
+    "mistake": "Saying 6 or 8."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,605 + 2,798?",
+   "look_for": {
+    "right": "1: 8 · 2: 600 · 3: 12 · 4: 6,403",
+    "mistake": "Writing 5,393 by forgetting to carry."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is red to blue?",
+   "look_for": {
+    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
+    "mistake": "Writing 5 : 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many parts does 2 : 3 have altogether?",
+   "look_for": {
+    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
+    "mistake": "Saying 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count the whole first.",
+   "ask": "If red : yellow is 3 : 4, what fraction is red?",
+   "look_for": {
+    "right": "3/7",
+    "mistake": "Writing 3/4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count all the parts.",
+   "ask": "What fraction is red?",
+   "look_for": {
+    "right": "3 : 4; 7 parts; red is 3/7 , yellow is 4/7",
+    "mistake": "Writing 3/4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 : 2 has 3 parts.",
+   "ask": "Is blue 1/2 of the bar?",
+   "look_for": {
+    "right": "No. 3 parts altogether, so blue is 1/3 .",
+    "mistake": "Saying yes."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The rest is 9 − 4 = 5.",
+   "ask": "What is apples to pears?",
+   "look_for": {
+    "right": "4 : 5",
+    "mistake": "Writing 4 : 9."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count all the parts.",
+   "ask": "What fraction is green?",
+   "look_for": {
+    "right": "5 parts; 2/5",
+    "mistake": "Writing 2/3."
+   }
+  },
+  {
+   "n": 11,
+   "say": "1 + 2 + 4 = 7 parts.",
+   "ask": "What fraction is C?",
+   "look_for": {
+    "right": "1/7 , 2/7 , 4/7",
+    "mistake": "Writing 4/3 or 4/1."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 : 2 has 3 parts.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 1 : 2 has 3 parts, so the first part is 1/3 .",
+    "mistake": "Agreeing that 1 : 2 is 1/2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The rest is 3 quarters.",
+   "ask": "What is blue to white?",
+   "look_for": {
+    "right": "b) 1 : 3",
+    "mistake": "Choosing 1 : 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What fraction is red?",
+   "look_for": {
+    "right": "1: 1 : 3; red is 1/4 · 2: 5 parts; 3/5 · 3: 5/9 · 4: True · True · False ( 3/6 )",
+    "mistake": "Writing 1/3, the ratio as a fraction."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction is girls?",
+   "look_for": {
+    "right": "1: 1 : 3; red is 1/4 · 2: 5 parts; 3/5 · 3: 5/9 · 4: True · True · False ( 3/6 )",
+    "mistake": "Writing 5/4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What fraction is blue?",
+   "look_for": {
+    "right": "5; 2/5",
+    "mistake": "Writing 2/3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Add the parts.",
+   "ask": "How many parts are there altogether?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Saying 5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The rest is 7 − 2 = 5.",
+   "ask": "What is red to white?",
+   "look_for": {
+    "right": "2 : 5",
+    "mistake": "Writing 2 : 7."
+   }
+  },
+  {
+   "n": 19,
+   "say": "3 : 5 has 8 parts.",
+   "ask": "Which are true?",
+   "look_for": {
+    "right": "a), c) and d)",
+    "mistake": "Circling b) 3/5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "1 : 3 has 4 parts.",
+   "ask": "How much juice is there?",
+   "look_for": {
+    "right": "1/4 is juice. 400 ÷ 4 = 100 ml of juice.",
+    "mistake": "Writing 133 ml by using 1/3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "1 : 2 has 3 parts.",
+   "ask": "Is 1 : 2 the same as 1/2?",
+   "look_for": {
+    "right": "False. There are 3 parts, so it is 1/3 .",
+    "mistake": "Saying true."
+   }
+  }
+ ]
+}

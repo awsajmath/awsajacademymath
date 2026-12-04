@@ -226,3 +226,40 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Problems that ask students to circle or point get a "circle the answer" form (tap to circle on screen, pencil circle on paper).
 - Missing counting objects (pom-poms, beads and others) are drawn first in our own style; Tim sees a picture sheet before they are used.
 - Mixed numbers in answer keys read "2 3/4" (meta.answerText); treated as a bug fix.
+
+## Fluency: full 12 × 12 facts (Tim, 4 Dec)
+- Grade 4 and Grade 5 fluency sequences each cover ALL multiplication facts up to 12 × 12 during the year, after the addition and subtraction facts, with spaced review.
+- Grade 5 also covers ALL the matching division facts (from the 12 × 12 table), written three ways (÷ sign, fraction bar, long-division bracket).
+- The times-table facts start in Grade 3 (Tim): after addition and subtraction facts, G3 begins the multiplication facts and their matching division facts (within 100), working toward 12 × 12.
+- Grade 2 starts the 2, 5 and 10 times tables (equal groups and skip counting, then the facts), after its addition and subtraction facts (Tim).
+- A coverage check lists every fact per grade and fails if one is missing.
+
+## Clock size (Tim, 4 Dec)
+- Analog clocks are too small on the papers. Every clock (lessons, warm-ups, homework, practice) is at least 3.5 cm across on paper and fills at least 60% of its space; the numbers are large and never hidden by the hands; the hour hand is thick and clearly shorter. One shared clock drawing everywhere.
+
+## Mixed skills in Quick facts (Tim, 4 Dec)
+- The Quick facts row and homework Facts mix this week's fluency facts with rotating mental number skills (+10, +100, bonds, rounding, x10 and so on), like Mr Barton's Plenty in 20. Design: handoff/warmups-all/MIXED_SKILLS.md.
+
+## Fluency is interleaved, not blocked (Tim, 4 Dec)
+- Keep the content and times-table plan, but do NOT do addition and subtraction first in any grade. From week 1, every Quick facts row and homework Facts section mixes operations (add and subtract facts, the grade's times tables, rotating mental skills), with new facts in small sets and older ones spaced back (interleaving and spaced retrieval). G4 and G5 still assume nothing and grow every operation in parallel to the full 12 x 12 (G5 also every division fact).
+
+## Operations and algebra back to the end of each grade; 8th strand (Tim, 4 Dec)
+- Move the operations lessons and units, with any algebra, back to the end of each grade, as they were before the resequence (they had been moved next to Multiplication and Division).
+- They become an 8th and final strand in the Intervention pathway.
+- Report first (branch ops-algebra-strand, handoff/ops-algebra-strand/REPORT.md); Tim approves the list before data changes.
+
+## When a class falls behind (Tim, 4 Dec)
+- Catch-up per teacher only (no shared school calendar). Today follows the last lesson the teacher taught (a Taught mark), per pathway. If behind the calendar, a gentle "N lessons behind" opens suggestions: lessons safe to combine or skip (those Priority/Essential pacing leave out), a one-tap switch to Priority pacing, or jump to the calendar lesson. This week and assessments follow the teacher's position; the calendar's assessment shows as due.
+
+## Intervention tracker for grade-level teachers (Tim, 4 Dec; mockups first)
+- A grade-level class runs an intervention strand only while the grade-level units it follows are taught. Grade-level teachers with an intervention group see a tracker: day N of M, the level assessment day, the end date and the day they rejoin grade level. Intervention-only teachers do not get it (My class: "I teach: Grade level / Grade level with an intervention group / Intervention only").
+- Start level is set per strand (Grade 1, 2, 3 ... Intervention, usually from the pre-assessment), with a per-strand "Include prerequisite lessons" switch. The dates are worked out from start level + prerequisites + pacing.
+- Groups move through several levels within one grade-level unit (levels differ in size: e.g. 2 lessons, then 8, inside a 7-lesson unit). The plan flows level to level, with each level's assessment placed; the rest carries into the strand's next unit, or the group rejoins grade level at the class grade. The teacher can "Move up now" or hold.
+- If the plan runs past the unit, it says so and offers: skip prerequisites, start a level higher, carry into the next unit, or switch to Priority pacing, each with new dates.
+
+## Slide language help switches (Tim, 4 Dec)
+- Two switches: "I can" and "Say it", each on or off, in More and pinnable. "Say it" starts on when My class has an ELL group, off otherwise, then follows the teacher's choice (remembered on the device). No stems on grid slides.
+
+- Approved (Tim, 4 Dec, after the report): a new last block "Operations and Algebra" before Enrichment (21 lessons: PK 2, G2 2, G3 4, G4 4, G5 9; earlier versions never had them at the end, Tim chose the end anyway). Lesson in/out list as recommended; G1 equal-sign lessons stay in Addition and Subtraction (no K or G1 level); G5 "Add or multiply?" joins, Projects stays last in the new strand; the OA domain assessment stays after Multiplication and Division; strand 3 renamed "Multiplication and Division" (slug kept); new units go in the record template Sheet first; 30 new strand placement items reviewed by Tim before Forms.
+- Update (Tim, 4 Dec): clocks bigger, at least 4.5 cm on paper and 70% of their space on slides. Blue hour hand (short, thick), red minute hand (long), matching the clock tool (Tim confirmed); they still differ by length and thickness in grayscale. One shared clock drawing (picture-fixes).
+- Review lessons (Tim, 4 Dec): a review copy keeps its own slot labeled Review, moves to the last slot of its week, and never counts as a unit lesson (fixes the jumbled weeks; lesson counts unchanged).

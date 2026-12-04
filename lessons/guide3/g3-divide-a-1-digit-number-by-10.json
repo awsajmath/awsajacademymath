@@ -1,0 +1,23 @@
+{"slug": "g3-divide-a-1-digit-number-by-10",
+ "slides": [
+  {"n": 1, "say": "Today we divide a 1-digit number by 10: the ones become tenths.", "ask": "What is 1 ÷ 10?", "look_for": {"right": "1 tenth, 0.1.", "mistake": "Says 10: multiplies instead of divides."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 4?", "look_for": {"right": "1: 28 · 2: 0.3 · 3: 3,694 · 4: 65 dh", "mistake": "Writes 0.03 for 3 tenths: puts the 3 in the hundredths."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How do we write 3 tenths as a decimal?", "look_for": {"right": "1: 28 · 2: 0.3 · 3: 3,694 · 4: 65 dh", "mistake": "Writes 4 dh for box 4: counts the coins, not the dirhams."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 30 ÷ 10?", "look_for": {"right": "A: 3 · B: 10 · C: 30", "mistake": "Writes 300 for 30 ÷ 10: multiplies instead."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many tenths make 1 one?", "look_for": {"right": "A: 3 · B: 10 · C: 30", "mistake": "Writes 3 for 300 ÷ 10: moves the digit 2 places."}},
+  {"n": 6, "say": "To divide by 10, the digit moves one place to the right.", "ask": "Where does the 3 go in 3 ÷ 10?", "look_for": {"right": "To the tenths: 0.3.", "mistake": "Moves the digit left and writes 30."}},
+  {"n": 7, "say": "1 one is 10 tenths, so I share 10 tenths into 10 groups.", "ask": "Is each group bigger or smaller than 1?", "look_for": {"right": "0.1", "mistake": "Writes 10: multiplies by 10."}},
+  {"n": 8, "say": "Each row is 1 one, so 5 rows are 50 tenths.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.5", "mistake": "Writes 50: counts all the tenths, not 1 group."}},
+  {"n": 9, "say": "The 3 moves one place right, and 0 holds the ones.", "ask": "What goes in the ones place?", "look_for": {"right": "3 tenths: 3 ÷ 10 = 0.3", "mistake": "Writes 30: moves the digit the wrong way."}},
+  {"n": 10, "say": "4 ones are 40 tenths, shared into 10 groups.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.4", "mistake": "Writes 40: counts all the tenths."}},
+  {"n": 11, "say": "Move the 7 one place to the right.", "ask": "What goes in the ones place?", "look_for": {"right": "0.7", "mistake": "Writes 70: multiplies by 10."}},
+  {"n": 12, "say": "Dora shares into 10 parts, and Alex moves the digit.", "ask": "Do both ways give the same answer?", "look_for": {"right": "c) both", "mistake": "Circles one name: thinks only one way works."}},
+  {"n": 13, "say": "Work out each side before you compare.", "ask": "What is 2 ÷ 10 and 10 ÷ 2?", "look_for": {"right": "< (0.2 is less than 5)", "mistake": "Writes =: thinks the same numbers give the same answer."}},
+  {"n": 14, "say": "Now divide by 10 on page 4.", "ask": "What is 6 ÷ 10?", "look_for": {"right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 5 ÷ 10 and 5 tenths", "mistake": "Writes 60 for 6 ÷ 10: moves the digit left."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is 0.05 not equal to 0.5?", "look_for": {"right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 5 ÷ 10 and 5 tenths", "mistake": "Writes 0.08 for box 3: thinks ? is 0.8 moved again."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What number divided by 10 is 0.8?", "look_for": {"right": "1: 0.7 and 8 · 2: 6 tenths; 6 ÷ 10 = 0.6", "mistake": "Writes .6 with no 0 in the ones."}},
+  {"n": 17, "say": "9 ones divided by 10 is 9 tenths.", "ask": "How many places after the point are tenths?", "look_for": {"right": "9 tenths; 9 ÷ 10 = 0.9", "mistake": "Writes 0.09: puts the 9 in the hundredths."}},
+  {"n": 18, "say": "Check each number sentence.", "ask": "Is 60 smaller than 6?", "look_for": {"right": "True, False (6 ÷ 10 = 0.6), True", "mistake": "Circles True for 6 ÷ 10 = 60."}},
+  {"n": 19, "say": "Work out each side, then compare.", "ask": "What is 7 ÷ 10 and 3 ÷ 10?", "look_for": {"right": "> (0.7 > 0.3) and = (0.4 = 0.4)", "mistake": "Writes < for the first: compares 0.3 as bigger."}},
+  {"n": 20, "say": "Add the rice first, then share it into 10 bags.", "ask": "How much rice is there in all?", "look_for": {"right": "4 + 3 = 7 kg; 7 ÷ 10 = 0.7 kg in each bag", "mistake": "Divides only 4 kg or 3 kg by 10."}}
+ ]}
