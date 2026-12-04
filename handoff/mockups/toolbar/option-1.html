@@ -13,13 +13,14 @@
 #tb .lbl{font:700 11px Lexend;color:var(--c-star);writing-mode:vertical-rl;transform:rotate(180deg);margin-right:2px}
 #tbClosed{position:fixed;right:12px;top:72px;height:56px;z-index:15;box-shadow:var(--shadow)}
 /* teacher wording: a card under the strip; it collapses to a tab on the right edge */
-#tw{position:fixed;right:12px;top:148px;bottom:calc(var(--bar) + 12px);width:340px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;z-index:14}
+#tw{position:fixed;right:12px;top:148px;bottom:calc(var(--bar) + 12px);width:364px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;z-index:14}
 #tw .th{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-bottom:1px solid var(--c-line);font-weight:700;font-size:15px;color:var(--c-acc)}
 #tw .th .sp{flex:1}
 #tw .tbody{padding:10px 12px;overflow:auto}
 #twClosed{position:fixed;right:12px;top:148px;width:56px;height:250px;writing-mode:vertical-rl;padding:12px 0;z-index:14;box-shadow:var(--shadow)}
 #twClosed .lu{transform:none}
-#tw .th{white-space:nowrap}
+#tw .th{white-space:nowrap;gap:6px;padding-left:10px}
+#tw .th .ctl{padding:0 10px}
 body:not(.tools-closed) #tbClosed,body.tools-closed #tb{display:none}
 body:not(.words-closed) #twClosed,body.words-closed #tw{display:none}
 </style></head>
