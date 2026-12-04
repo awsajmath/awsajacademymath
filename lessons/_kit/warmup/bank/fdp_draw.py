@@ -259,46 +259,41 @@ def obj(kind, cx, cy, s):
     return f'<g data-obj="1">{inner}</g>'
 
 
-def _block(per):
-    """rows x cols for one group of `per` objects (compact, a little wider than tall)."""
-    rows = 1 if per <= 4 else 2 if per <= 10 else 3
-    return rows, -(-per // rows)
-
-
-def groups(n, g, kind='counter', ring=True, W=460, H=230, cross=0):
-    """n objects in g equal groups, each group in a blue ring (ring=False: the groups are only spaced apart).
-    cross: the last `cross` objects of every group are crossed out (taken). Laid out to fill W x H."""
+def groups(n, g, kind='counter', ring=True, s=56, aspect=1.6, cross=0):
+    """n objects in g equal groups, each group in a blue ring (ring=False: one block, no rings). The groups are laid out
+    in the rows that come closest to `aspect` (width to height) and the drawing is tight to them, so it fills the card.
+    cross: the last `cross` objects of every group are crossed out (taken)."""
     per = n // g
-    rows, cols = _block(per)
+    gap, pad, sp = s * .18, 11, 16
     best = None
-    for grow in range(1, g + 1):                       # groups per row of groups
-        gcol = -(-g // grow)
-        for s in range(64, 20, -1):
-            gap = s * .18; gw = cols * s + (cols - 1) * gap + 22; gh = rows * s + (rows - 1) * gap + 22
-            tw = gcol * gw + (gcol - 1) * 16; th = grow * gh + (grow - 1) * 16
-            if tw <= W - 12 and th <= H - 12:
-                if not best or s > best[0]: best = (s, grow, gcol, gw, gh, gap, tw, th)
-                break
-    s, grow, gcol, gw, gh, gap, tw, th = best
-    X0, Y0 = (W - tw) / 2, (H - th) / 2
+    for rows in (1, 2, 3):
+        cols = -(-per // rows)
+        if rows > 1 and cols < rows: continue
+        gw = cols * s + (cols - 1) * gap + 2 * pad; gh = rows * s + (rows - 1) * gap + 2 * pad
+        for grow in range(1, g + 1):
+            gcol = -(-g // grow)
+            tw = gcol * gw + (gcol - 1) * sp + 8; th = grow * gh + (grow - 1) * sp + 8
+            score = abs(math.log((tw / th) / aspect))
+            if not best or score < best[0]: best = (score, rows, cols, gw, gh, grow, gcol, tw, th)
+    _, rows, cols, gw, gh, grow, gcol, tw, th = best
     b = ''
     for gi in range(g):
         r_, c_ = divmod(gi, gcol)
         in_row = min(gcol, g - r_ * gcol)
-        gx = X0 + (gcol - in_row) * (gw + 16) / 2 + c_ * (gw + 16); gy = Y0 + r_ * (gh + 16)
+        gx = 4 + (gcol - in_row) * (gw + sp) / 2 + c_ * (gw + sp); gy = 4 + r_ * (gh + sp)
         if ring:
             b += f'<rect x="{gx:.1f}" y="{gy:.1f}" width="{gw:.1f}" height="{gh:.1f}" rx="{min(gw, gh) / 2.6:.1f}" fill="#f4f8fd" stroke="{RING}" stroke-width="3.4" data-grp="{gi}"/>'
         for i in range(per):
             rr, cc = divmod(i, cols)
             in_r = min(cols, per - rr * cols)
-            cx = gx + 11 + (cols - in_r) * (s + gap) / 2 + cc * (s + gap) + s / 2
-            cy = gy + 11 + rr * (s + gap) + s / 2
+            cx = gx + pad + (cols - in_r) * (s + gap) / 2 + cc * (s + gap) + s / 2
+            cy = gy + pad + rr * (s + gap) + s / 2
             b += obj(kind, cx, cy, s)
             if i >= per - cross:
                 m = s * .42
                 b += (f'<line x1="{cx - m:.1f}" y1="{cy - m:.1f}" x2="{cx + m:.1f}" y2="{cy + m:.1f}" stroke="{INK}" stroke-width="3.6" data-x="1"/>'
                       f'<line x1="{cx - m:.1f}" y1="{cy + m:.1f}" x2="{cx + m:.1f}" y2="{cy - m:.1f}" stroke="{INK}" stroke-width="3.6"/>')
-    return svg._svg(W, H, b)
+    return svg._svg(round(tw), round(th), b)
 
 
 def amount_bar(total, d, k, W=460, fs=32, unit=''):

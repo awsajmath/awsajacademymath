@@ -12,6 +12,7 @@ the sum); Core = the grade's numbers, a picture only where the question needs on
 """
 import re
 from fractions import Fraction
+from math import gcd
 
 from .. import items as I
 from . import fdp_draw as D
@@ -194,7 +195,7 @@ def make(skill, grade, level, rng, title=''):
             r, c = rng.choice([(2, 2), (2, 3), (2, 4), (3, 3), (3, 2)])
         else:
             r, c = rng.choice([(r, c) for r in (2, 3, 4) for c in (3, 4, 5, 6) if r * c <= 24 and r != c])
-        return mk(skill, g, level, 'How many squares are there?', DG(r * c), D.squares(r, c),
+        return mk(skill, g, level, 'How many squares?', DG(r * c), D.squares(r, c),
                   mistakes=f'{r + c}: added the rows and the columns. {r * c - c} or {r * c + c}: missed or counted a row twice.',
                   say=f'Count the rows. Count the squares in one row. {r} rows of {c}.', stuck=f'Count one row: {c}. Then count on a row at a time. Reteach: rows go across, columns go down.',
                   ell='Sweep across: "row". Sweep down: "column". Students sweep and echo.', tier2='Build it with square tiles, one row at a time.',
@@ -337,7 +338,7 @@ def make(skill, grade, level, rng, title=''):
             d = rng.choice([2, 3, 4] if unit else [3, 4]); per = rng.randint(2, 4 if d < 4 else 3)
         else:
             d = rng.choice([2, 3, 4, 5, 10] if unit else [3, 4, 5, 6, 8]); per = rng.randint(2, 9 if d <= 5 else 5)
-        k = 1 if unit else rng.randint(2, d - 1)
+        k = 1 if unit else rng.choice([x for x in range(2, d) if gcd(x, d) == 1])
         n = d * per
         kind = rng.choice(list(D.KINDS))
         pic = D.groups(n, d, kind) if sup else D.amount_bar(n, d, k)
@@ -357,7 +358,7 @@ def make(skill, grade, level, rng, title=''):
             d = rng.choice([3, 4]); per = rng.randint(2, 3); n = d * per
             kind = rng.choice(['cookie', 'date', 'apple'])
             things = D.KINDS[kind][0]
-            return mk(skill, g, level, f'There are {n} {things}. 1/{d} are eaten. How many are left?', DG(n - per), D.groups(n, d, kind),
+            return mk(skill, g, level, f'{n} {things}: 1/{d} are eaten. How many are left?', DG(n - per), D.groups(n, d, kind), read=f'There are {n} {things}. 1 {ORD[d][0]} of them are eaten. How many are left?',
                       mistakes=f'{per}: found the {things} eaten, not the ones left. {n - 1}: took away 1.',
                       say=f'1/{d} is 1 group. Take 1 group away. Count the rest.', stuck='Cover 1 group with your hand. Count the rest. Reteach: fractions of an amount.',
                       ell=f'Act it out: "eat" 1 group of counters. Point: "eaten", "left".', tier2=f'Use {n} counters on {d} plates; take 1 plate away.',
@@ -377,7 +378,7 @@ def make(skill, grade, level, rng, title=''):
                       steps=[S(f'{name} spent 1 part. {d - 1} parts are left.', f'{d - 1} parts = {left}'), S('Find 1 part.', f'{left} ÷ {d - 1} = {per}'),
                              S(f'The whole is {d} parts.', f'{d} × {per} = {per * d}'), S(f'{name} had {per * d} dirhams.', per * d)])
         if mode == 'left':
-            d = rng.choice([4, 5, 10]); per = rng.randint(2, 6); n = per * d; k = rng.randint(d // 2, d - 1)
+            d = rng.choice([4, 5, 10]); per = rng.randint(2, 6); n = per * d; k = rng.choice([x for x in range(d // 2, d) if gcd(x, d) == 1])
             return mk(skill, g, level, f'{name} walks {n} km. {he.capitalize()} has walked {k}/{d} of it. How far is left?', DG(n - k * per, 'km'), '', focus=False,
                       mistakes=f'{k * per}: found how far {he} has walked. {per}: found 1/{d} only.',
                       say=f'1/{d} of {n} is {per}. {d - k} parts are left.', stuck='Draw a bar in ' + str(d) + ' parts. Shade the parts walked. Reteach: reasoning with fractions of an amount.',
@@ -385,7 +386,7 @@ def make(skill, grade, level, rng, title=''):
                       calc=dict(n=n, d=d, k=k, mode='left'),
                       steps=[S(f'Find 1/{d} of {n}.', f'{n} ÷ {d} = {per}'), S(f'{d - k} parts are left.', f'{d} − {k} = {d - k}'),
                              S('Find those parts.', f'{d - k} × {per} = {(d - k) * per}'), S(f'{(d - k) * per} km is left.', (d - k) * per)])
-        d = rng.choice([3, 4, 5, 6, 8]); per = rng.randint(2, 6); n = per * d; k = rng.randint(1, d - 1)
+        d = rng.choice([3, 4, 5, 6, 8]); per = rng.randint(2, 6); n = per * d; k = rng.choice([x for x in range(1, d) if gcd(x, d) == 1])
         thing, c1, c2 = rng.choice([('balloons', 'red', 'blue'), ('cars', 'white', 'black'), ('cakes', 'iced', 'plain'), ('flowers', 'yellow', 'pink')])
         return mk(skill, g, level, f'There are {n} {thing}. {k}/{d} are {c1}. The rest are {c2}. How many are {c2}?', DG(n - k * per), '', focus=False,
                   mistakes=f'{k * per}: found the {c1} {thing}. {per}: found 1/{d} only.',
@@ -399,8 +400,8 @@ def make(skill, grade, level, rng, title=''):
         d = rng.choice([3, 4, 5, 6]) if sup else rng.choice([5, 6, 7, 8, 9, 10, 12])
         a = rng.randint(1, d - 1); r = d - a
         parts = [(a, d), '+', '?', '=', '1']
-        pic = D.expr_bar(parts, d, a, 0, 'add') if sup else D.expr(parts)
-        return mk(skill, g, level, 'What fraction makes 1 whole?', FR(r, d), pic,
+        pic = D.expr_bar(parts, d, a, 0, 'add') if sup else ''
+        return mk(skill, g, level, 'What fraction makes 1 whole?' if sup else f'{a}/{d} + ? = 1', FR(r, d), pic, focus=sup,
                   read=f'{fw(a, d)} plus what equals 1 whole?',
                   mistakes=f'{a}/{d}: wrote the part given. {r}/{d + r}: changed the denominator. 1/{d}: one part only.',
                   say=f'1 whole is {d}/{d}. How many more {ORD[d][1]} make {d}/{d}?', stuck=f'Count the white parts of a bar in {d}. Reteach: partition the whole.',
@@ -428,14 +429,13 @@ def make(skill, grade, level, rng, title=''):
                 a = d; b = rng.randint(1, d - 1)
             else:
                 a = rng.randint(3, d - 1); b = rng.randint(1, a - 1)
-            parts = [('1' if whole else (a, d)), '+' if add else '−', (b, d), '=', '?']
-            pic = D.expr(parts)
+            pic = ''
         r = a + b if add else a - b
         sign = '+' if add else '−'
         lead = '1' if whole else f'{a}/{d}'
-        prompt = 'Add.' if add else ('Take away from 1 whole.' if whole else 'Subtract.')
-        return mk(skill, g, level, prompt, FR(r, d), pic,
-                  read=f'{prompt} {words(f"{lead} {sign} {b}/{d}")} equals what?',
+        prompt = ('Add.' if add else 'Subtract.') if sup else f'{lead} {sign} {b}/{d} ='
+        return mk(skill, g, level, prompt, FR(r, d), pic, focus=sup,
+                  read=f'{words(f"{lead} {sign} {b}/{d}")} equals what?',
                   mistakes=(f'{r}/{d + d}: added the denominators too. ' if add else f'{r} over 0: subtracted the denominators too. ')
                   + (f'{b}/{d}: took away from 1, not from {d}/{d}.' if whole else f'{a + b if not add else abs(a - b)}/{d}: {"subtracted" if add else "added"}.'),
                   say=('Same denominator: add the numerators. The denominator stays the same.' if add else
@@ -672,6 +672,14 @@ def solve(it):
         if c['mode'] == 'whole': return str(c['left'] // (c['d'] - c['k']) * c['d'])
         if pic: assert len(_attrs(pic, 'data-obj')) == c['n'] and len(_attrs(pic, 'data-grp')) == c['d']
         return str(c['n'] - c['n'] // c['d'] * c['k'])
+    if sk in ('partwhole', 'add', 'sub') and not pic:       # Core: the sum is the prompt, e.g. '3/9 + 4/9 =', '1 − 2/8 ='
+        t = it['prompt']
+        m = re.fullmatch(r'(\d+)/(\d+) \+ \? = 1', t)
+        if m: return f'{int(m.group(2)) - int(m.group(1))}/{m.group(2)}'
+        m = re.fullmatch(r'(?:(\d+)/(\d+)|1) ([+−]) (\d+)/(\d+) =', t)
+        d = int(m.group(5)); x = int(m.group(1)) if m.group(1) else d
+        assert not m.group(2) or int(m.group(2)) == d
+        return f'{x + int(m.group(4)) if m.group(3) == "+" else x - int(m.group(4))}/{d}'
     if sk == 'partwhole':
         (an, d), = _raw(pic)
         assert 'data-num="1"' in pic
