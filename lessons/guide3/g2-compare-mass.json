@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Look at the unit first: kilograms are heavier than grams.",
-   "ask": "How many grams are in 1 kg?",
+   "ask": "Which is heavier, 5 g or 5 kg?",
    "look_for": {
-    "right": "1,000 g",
-    "mistake": "Comparing only the numbers."
+    "right": "5 kg is heavier than 5 g: kilograms are heavier.",
+    "mistake": "Says they are the same: looks only at the number 5."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "The numbers are the same, but kilograms are heavier.",
+   "say": "The numbers are the same, so look at the units.",
    "ask": "Which sign goes between 100 g and 100 kg?",
    "look_for": {
     "right": "100 g < 100 kg",
@@ -88,7 +88,7 @@
    "ask": "What is the mass?",
    "look_for": {
     "right": "400 g",
-    "mistake": "Writing 4, not 400."
+    "mistake": "Writes 500: reads the next number after the pointer."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1 kg is 1,000 g.",
+   "say": "Change 1 kg to grams, then compare.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
@@ -133,7 +133,7 @@
    "ask": "What is the order from lightest to heaviest?",
    "look_for": {
     "right": "1: the apple · 2: 5 kg > 2 kg · 3: 600 g · 4: 300 g < 3 kg · 5: 400 g, 1 kg, 3 kg",
-    "mistake": "Circling the melon as lighter."
+    "mistake": "5: writes 1 kg, 3 kg, 400 g: orders the numbers and not the units."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "1 kg is 1,000 g.",
+   "say": "Change 1 kg to grams, then compare.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
@@ -169,7 +169,7 @@
    "ask": "Which parcel is heavier?",
    "look_for": {
     "right": "B (700 g)",
-    "mistake": "Circles A: reads only the labeled numbers, not the small marks between them."
+    "mistake": "Circles A: thinks a pointer on the right side shows more."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "heavier; heavier",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Writes lighter: thinks 750 is bigger, so 750 g is heavier."
    }
   }
  ]
