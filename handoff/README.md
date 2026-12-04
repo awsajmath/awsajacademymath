@@ -52,6 +52,9 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 ## Merged to main (this session)
 - **Tool feedback** (`tool-feedback`, merged c597fb352): every tool has a labeled Feedback pill. The form opened from a tool has tool-specific tags. The no-player path now really sends. Tests: `toolfb_test.js` 247/0, menus_test 0 failed.
 
+## Parallel cloud sessions (started 4 Dec)
+There are 7 sessions, one per grade, titled "Picture audit PK4", "Picture audit K", "Picture audit G1" through "Picture audit G5". Each is a by-eye audit of every problem picture in its grade (phase 3 of `PICTURE_AUDIT_PLAN.md`). They only report. Each writes `handoff/picture-audit/<GRADE>.md` on its own branch, `picture-audit-<grade>`. When they finish, merge the reports together, show Tim a sample, then fix grade by grade.
+
 ## Audit fixes (Tim approved all, 4 Dec)
 - **Done:** `card-fixes` was merged into main (400feaff6). It fixes the 3 wrong G1 No-writing card answers (audit F1, F2).
 - **In progress:**
