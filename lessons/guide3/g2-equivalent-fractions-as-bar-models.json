@@ -105,7 +105,7 @@
    "say": "Look straight down the fraction wall.",
    "ask": "Is 1 half equivalent to 3 fifths?",
    "look_for": {
-    "right": "is not ( 3/5 is more than 1/2 )",
+    "right": "is not (3/5 is more than 1/2)",
     "mistake": "Saying is because the marks are close."
    }
   },
@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What fraction shows the same amount in problem 1?",
    "look_for": {
-    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A ( 6/8 ) and C ( 9/12 ). B does not work: 6 parts cannot make 3/4 .",
+    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A (6/8) and C (9/12). B does not work: 6 parts cannot make 3/4.",
     "mistake": "Shading 1 fourth for 1 half."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Which bars can show 3 fourths?",
    "look_for": {
-    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A ( 6/8 ) and C ( 9/12 ). B does not work: 6 parts cannot make 3/4 .",
+    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A (6/8) and C (9/12). B does not work: 6 parts cannot make 3/4.",
     "mistake": "Circling B."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Look straight down the fraction wall.",
    "ask": "Is 1 fourth equivalent to 2 tenths?",
    "look_for": {
-    "right": "is not ( 2/10 is less than 1/4 )",
+    "right": "is not (2/10 is less than 1/4)",
     "mistake": "Circling is because they look close."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Each one is the same amount as 1 half.",
    "ask": "How many fourths are the same as 1 half?",
    "look_for": {
-    "right": "2/4 , 3/6 , 4/8",
+    "right": "2/4, 3/6, 4/8",
     "mistake": "Writing 2 sixths: counting on by 1."
    }
   },

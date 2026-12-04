@@ -105,7 +105,7 @@
    "say": "Count on one quarter each mark.",
    "ask": "What are the missing fractions?",
    "look_for": {
-    "right": "1/4 , 2/4 , 3/4",
+    "right": "1/4, 2/4, 3/4",
     "mistake": "Writing 1 half in the middle."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Read each bag as a fraction, then compare.",
    "ask": "Which bag is the heaviest?",
    "look_for": {
-    "right": "b) B ( 3/4 kg)",
+    "right": "b) B (3/4 kg)",
     "mistake": "Circling C."
    }
   },

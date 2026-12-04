@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
    "ask": "How many minutes are in half an hour?",
    "look_for": {
-    "right": "1: 13 · 2: 30 · 3: &gt; (452 is greater than 425) · 4: 405",
+    "right": "1: 13 · 2: 30 · 3: > (452 is greater than 425) · 4: 405",
     "mistake": "Writing 50 or 15 minutes for half an hour."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check each warm-up box together.",
    "ask": "What is 395 + 10?",
    "look_for": {
-    "right": "1: 13 · 2: 30 · 3: &gt; (452 is greater than 425) · 4: 405",
+    "right": "1: 13 · 2: 30 · 3: > (452 is greater than 425) · 4: 405",
     "mistake": "Writing 3105 or 305 for 395 + 10."
    }
   },

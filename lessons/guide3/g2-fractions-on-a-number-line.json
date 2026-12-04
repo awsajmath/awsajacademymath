@@ -195,7 +195,7 @@
    "say": "Count the gaps, not the marks.",
    "ask": "Is Tom right?",
    "look_for": {
-    "right": "No. 5 equal gaps, so 1/5 . Tom counted the 6 marks.",
+    "right": "No. 5 equal gaps, so 1/5. Tom counted the 6 marks.",
     "mistake": "Agreeing with Tom."
    }
   }

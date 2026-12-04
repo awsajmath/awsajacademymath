@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
    "ask": "How many mm is 6 cm?",
    "look_for": {
-    "right": "1: 45 · 2: 60 · 3: 405 &lt; 450 · 4: 22",
+    "right": "1: 45 · 2: 60 · 3: 405 < 450 · 4: 22",
     "mistake": "Writing 6 or 600 for 6 cm."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check each warm-up box together.",
    "ask": "Which sign goes between 405 and 450?",
    "look_for": {
-    "right": "1: 45 · 2: 60 · 3: 405 &lt; 450 · 4: 22",
+    "right": "1: 45 · 2: 60 · 3: 405 < 450 · 4: 22",
     "mistake": "Saying 405 is more because of the 5 ones."
    }
   },

@@ -141,7 +141,7 @@
    "say": "Work alone, then tick how you feel.",
    "ask": "What fractions are the same as 1 half?",
    "look_for": {
-    "right": "2/4 , 3/6 , 4/8",
+    "right": "2/4, 3/6, 4/8",
     "mistake": "Writing 2 fourths, 2 sixths, 2 eighths."
    }
   },

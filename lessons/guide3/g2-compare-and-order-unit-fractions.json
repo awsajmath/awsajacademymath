@@ -96,7 +96,7 @@
    "say": "Eighths are smaller parts than thirds.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "False. 1/8 < 1/3 : eighths are smaller parts than thirds.",
+    "right": "False. 1/8 < 1/3: eighths are smaller parts than thirds.",
     "mistake": "Agreeing with Tiny."
    }
   },
@@ -105,7 +105,7 @@
    "say": "The smaller the denominator, the bigger the part.",
    "ask": "Which fraction is the greatest?",
    "look_for": {
-    "right": "1/2 , 1/4 , 1/6 , 1/10",
+    "right": "1/2, 1/4, 1/6, 1/10",
     "mistake": "Starting with 1 tenth."
    }
   },
@@ -141,7 +141,7 @@
    "say": "The biggest denominator is the smallest fraction.",
    "ask": "Which fraction is the smallest?",
    "look_for": {
-    "right": "1/9 , 1/7 , 1/5 , 1/2",
+    "right": "1/9, 1/7, 1/5, 1/2",
     "mistake": "Writing 1 half first."
    }
   },
@@ -168,7 +168,7 @@
    "say": "The biggest denominator is the smallest fraction.",
    "ask": "Which fraction is the smallest?",
    "look_for": {
-    "right": "1/9 , 1/7 , 1/3 , 1/2",
+    "right": "1/9, 1/7, 1/3, 1/2",
     "mistake": "Ordering by the denominators: 1 half first."
    }
   }
