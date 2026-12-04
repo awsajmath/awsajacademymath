@@ -639,6 +639,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
     const first = pagesEl.querySelector('.page');
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
+    // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
+    window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),
+      cards: [...b.querySelectorAll(':scope > .pp-card')].map(c => ({ n: (c.querySelector('.pp-n, .pp-num') || {}).textContent || '', h_mm: +(c.getBoundingClientRect().height / PX).toFixed(1),
+        w_mm: +(c.getBoundingClientRect().width / PX).toFixed(1), minw: +c.dataset.minw || 0, fact: c.dataset.fact || '', full: c.classList.contains('full'),
+        figs: [...c.querySelectorAll('.pp-fig, .pp-circle.pcx')].map(f => +(f.getBoundingClientRect().height / PX).toFixed(1)) })) })) };
     if (!r1.ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
       // repeats its bar; every later page has the title line and the footer
