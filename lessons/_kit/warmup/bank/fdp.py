@@ -9,6 +9,9 @@ picture shows (parts, shaded parts, marks, objects, groups) and works the answer
 
 Levels: Support = smaller denominators and amounts, a picture that shows the numbers (groups ringed, the bar under
 the sum); Core = the grade's numbers, a picture only where the question needs one.
+
+Phase 2: Grade 3 (35 lessons, WRM Year 4 Fractions and Decimals) in fdp_g3.py (drawings fdp_draw3.py): one skill per
+lesson (skill_of(title, 'G3')), the 'decimals' review domain (G3 content) and G3 'fractions' review for G4 and G5.
 """
 import re
 from fractions import Fraction
@@ -38,8 +41,8 @@ SKILLS = {
     'halfshape': 'circle the shape cut in halves / quarters / thirds (review)',
     'halfset': 'half / a quarter / a third of a small amount (review)',
 }
-REVIEW = {'halves': 'K', 'fractions': 'G1'}
-DOMAIN_NAME = {'halves': 'Halves and quarters', 'fractions': 'Fractions'}
+REVIEW = {'halves': 'K', 'fractions': 'G1', 'decimals': 'G3'}
+DOMAIN_NAME = {'halves': 'Halves and quarters', 'fractions': 'Fractions', 'decimals': 'Decimals'}
 
 ORD = {1: ('whole', 'wholes'), 2: ('half', 'halves'), 3: ('third', 'thirds'), 4: ('quarter', 'quarters'), 5: ('fifth', 'fifths'),
        6: ('sixth', 'sixths'), 7: ('seventh', 'sevenths'), 8: ('eighth', 'eighths'), 9: ('ninth', 'ninths'),
@@ -56,6 +59,7 @@ RULES = [('partition the whole', 'partwhole'), ('add fraction', 'add'), ('subtra
 
 
 def skill_of(title, grade):
+    if grade == 'G3': return G3.skill_of(title)               # Phase 2: Grade 3 has its own skills (fdp_g3.py)
     t = title.lower()
     for k, v in RULES:
         if k in t: return v
@@ -137,6 +141,7 @@ T2_STRIP = 'Fold a paper strip into the same number of equal parts and shade it 
 def make(skill, grade, level, rng, title=''):
     sup = level == 'Support'
     g = grade
+    if skill in G3.SKILLS3: return G3.make(skill, g, level, rng)
 
     if skill == 'unit':
         if sup:
@@ -541,7 +546,10 @@ def review(domain, grade, level, rng):
     if domain == 'halves':
         if gi >= 3: return make(rng.choice(['unitset', 'unit', 'whole']), grade, level, rng)
         return _review_k(rng.choice(['halfshape', 'halfset']), grade, level, rng)
+    if domain == 'decimals':                                   # Grade 3 content (tenths, hundredths) and later
+        return G3.make(rng.choice(G3.DEC_REVIEW), grade, level, rng)
     if domain == 'fractions':
+        if gi >= 4: return G3.make(rng.choice(G3.FRAC_REVIEW), grade, level, rng)
         if gi >= 3: return make(rng.choice(G2_SKILLS), grade, level, rng)
         if gi == 2: return _review_fr(grade, level, rng)
         return _review_k(rng.choice(['halfshape', 'halfset']), grade, level, rng)
@@ -592,6 +600,7 @@ def _equal(ps): return max(w for _, w in ps) / min(w for _, w in ps) < 1.02
 def solve(it):
     c, sk, pic = it['calc'], it['skill'], it.get('picture', '')
     a = it['answer']
+    if 'how' in c: return G3.solve(it)                        # Grade 3 skills (fdp_g3.py)
     if sk in ('unit', 'halfshape') and a['type'] == 'circle':
         good = []
         for i, o in enumerate(a['options']):
@@ -699,3 +708,7 @@ def solve(it):
             assert len(ps) == d and sum(s for s, _ in ps) == (xn + yn if ops[0] == '+' else xn)
         return f'{v}/{d}'
     raise KeyError(sk)
+
+
+from . import fdp_g3 as G3  # noqa: E402  (Grade 3 skills; imports this module)
+SKILLS.update(G3.SKILLS3)
