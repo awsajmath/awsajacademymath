@@ -180,6 +180,7 @@ async function run() {
     await ctx.addInitScript(() => { try { localStorage.clear(); localStorage.setItem('awsaj_aplus_guideOpen', 'false'); } catch (e) { } });
     const p = await ctx.newPage();
     for (const it of list) {
+      await p.goto('about:blank');            // a new hash on the same page would not reload it
       await p.goto(`${BASE}lessons/${it.lesson}/index.html#slide=${it.slide}`, { waitUntil: 'load' });
       await p.waitForTimeout(900);
       await p.evaluate(() => { const c = document.querySelector('.gclose, #guideClose, [title^="Close the guide"]'); if (c) c.click(); });
