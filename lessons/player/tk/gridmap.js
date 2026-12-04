@@ -120,7 +120,7 @@
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {};
-      let g = '';
+      let g = '', labs = '';
       if (s.coords) {
         g += `<rect class="gm-paper" x="${G.bx}" y="${G.by}" width="${G.gw}" height="${G.gh}"/>`;
         for (let i = 0; i <= s.C; i++) g += `<line class="gm-ln" x1="${G.bx + i * G.qx}" y1="${G.by}" x2="${G.bx + i * G.qx}" y2="${G.by + G.gh}"/>`;
@@ -128,8 +128,9 @@
         g += W3.arrow(G.bx, G.by + G.gh, G.bx + G.gw + 40, G.by + G.gh, { head: 18, w: 5, cls: 'gm-ax x' }) + W3.arrow(G.bx, G.by + G.gh, G.bx, G.by - 36, { head: 18, w: 5, cls: 'gm-ax y' });
         g += `<text class="gm-axx" x="${G.bx + G.gw + 40}" y="${G.by + G.gh + 30}" font-size="28" text-anchor="middle">x</text><text class="gm-axy" x="${G.bx + 26}" y="${G.by - 18}" font-size="28" text-anchor="middle" dominant-baseline="middle">y</text>`;
         const fs = clamp(G.q * 0.42, 15, 24);
-        for (let i = 0; i <= s.C; i++) g += `<text class="gm-axx" x="${G.bx + i * G.qx}" y="${G.by + G.gh + 24}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${i}</text>`;
-        for (let j = 1; j <= s.R; j++) g += `<text class="gm-axy" x="${G.bx - 16}" y="${G.by + (s.R - j) * G.qy}" font-size="${fs}" text-anchor="end" dominant-baseline="middle">${j}</text>`;
+        // the axis numbers: drawn last, over the character, with a halo (Tim, 4 Dec: the turtle on (3, 0) hid the 3)
+        for (let i = 0; i <= s.C; i++) labs += `<text class="gm-axx gm-num" x="${G.bx + i * G.qx}" y="${G.by + G.gh + 24}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${i}</text>`;
+        for (let j = 1; j <= s.R; j++) labs += `<text class="gm-axy gm-num" x="${G.bx - 16}" y="${G.by + (s.R - j) * G.qy}" font-size="${fs}" text-anchor="end" dominant-baseline="middle">${j}</text>`;
         for (let i = 0; i <= s.C; i++) for (let j = 0; j <= s.R; j++) { const [cx, cy] = this.at(s, G, i, j), c = s.col['c' + i + '_' + j]; g += `<g data-cell="${i}_${j}"><circle class="gm-pt${sel.cell === i + '_' + j ? ' hi' : ''}" cx="${cx}" cy="${cy}" r="${Math.min(22, G.q * 0.42)}"${c ? ` style="fill:${c};fill-opacity:.6"` : ''}/></g>`; }
       } else {
         for (let i = 0; i < s.C; i++) for (let j = 0; j < s.R; j++) { const [cx, cy] = this.at(s, G, i, j), c = s.col['c' + i + '_' + j]; g += `<g data-cell="${i}_${j}"><rect class="gm-sq${(i + j) % 2 ? ' b' : ''}${sel.cell === i + '_' + j ? ' hi' : ''}" x="${cx - G.qx / 2}" y="${cy - G.qy / 2}" width="${G.qx}" height="${G.qy}"${c ? ` style="fill:${c}"` : ''}/></g>`; }
@@ -150,7 +151,7 @@
         const [cx, cy] = this.at(s, G, s.x, s.y), body = T2().charSVG ? T2().charSVG(s.char, G.q * (s.coords ? 0.85 : 0.78), s.col.char) : '';
         g += `<g data-char="1" transform="translate(${cx} ${cy}) rotate(${['circle', 'square', 'triangle', 'heart'].includes(s.char) ? 0 : s.h * 90})"><circle class="w3-hit${sel.char ? ' sel' : ''}" r="${G.q * 0.48}"/>${body}</g>`;
       }
-      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.coords ? 'Coordinate grid' : 'Grid map'}">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.coords ? 'Coordinate grid' : 'Grid map'}">${g}${labs}</svg>`;
       size(ctx, G.W, G.H);
     },
     // one move on a state: a direction ('up' ...), 'f' / 'b' (forward / back), 'L' / 'R' (a quarter turn); false = blocked

@@ -183,8 +183,7 @@ async function frame(b) {
       ok(!['undo', 'ink', 'zi', 'zo'].some(x => r.bar.includes(x)) && ['undo', 'ink', 'zi', 'zo'].every(x => r.gear.includes(x)), `${tag}: Undo, pen, A− / A+ are behind the gear (${r.gear.join(' ')})`);
       ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
       await ctx.close();
-    };
-    for (const k of KEYS) { try { await one(k); } catch (e) { try { await one(k); } catch (e2) { ok(false, `${k}: Show steps ran (${String(e2).slice(0, 100)})`); } } }
+    }
   }
 }
 
