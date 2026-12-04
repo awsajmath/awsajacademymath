@@ -71,12 +71,13 @@ G3 part B: 11 of 70 done
 
 ## G2
 
-Lessons done: 97 / 149. Slides written: 2059. Checker (`--grade g2`): 0 failures.
+Lessons done: 104 / 149. Slides written: 2215. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
 - g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 - g2-number-line-to-100 slide 22 (also teacher notes): the answer says 27 is "a little before halfway between 20 and 30". 27 is a little PAST halfway (25). The guide says "past".
+- g2-read-time-on-a-digital-clock slide 3, warm-up box 2: the answer is just "20" for "What time does the clock show?" (it means 20 minutes past). A time would be clearer.
 
 ## G4
 70 / 150 lessons done, 1385 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
