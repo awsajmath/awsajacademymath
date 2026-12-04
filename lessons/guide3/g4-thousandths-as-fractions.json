@@ -7,7 +7,7 @@
    "ask": "How many thousandths make 1 whole?",
    "look_for": {
     "right": "1,000 thousandths.",
-    "mistake": "Thinks 9 thousandths is more than 1 hundredth."
+    "mistake": "Says 100: mixes up thousandths and hundredths."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What do 10 hundredths make?",
    "look_for": {
     "right": "5: 1 tenth · 6: 3/10 · 7: 10/100",
-    "mistake": "Circles 10 tenths in box 5."
+    "mistake": "Circles 10 tenths in box 5: copies the 10 and does not exchange."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What do 10 hundredths make?",
    "look_for": {
     "right": "5: 1 tenth · 6: 3/10 · 7: 10/100",
-    "mistake": "Circles 10 tenths in box 5."
+    "mistake": "Circles 10 tenths in box 5: copies the 10 and does not exchange."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "149/1000",
-    "mistake": "Counts one by one and loses count."
+    "mistake": "Writes 14/1000: counts each column and each box as 1 thin part."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What fraction is shaded in problem 1?",
    "look_for": {
     "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
-    "mistake": "Writes 35 hundredths: the whole is 1,000 parts."
+    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What fraction is shaded in problem 1?",
    "look_for": {
     "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
-    "mistake": "Writes 35 hundredths: the whole is 1,000 parts."
+    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "A column is 100 thousandths.",
+   "say": "Use 10 thousandths = 1 hundredth to help you.",
    "ask": "What are 1/100 and 3/10 in thousandths?",
    "look_for": {
     "right": "10/1000 and 300/1000",
@@ -169,7 +169,7 @@
    "ask": "Which is greater than 1/100?",
    "look_for": {
     "right": "b) 15/1000",
-    "mistake": "Circles a) 9/1000: 9 is less than 10."
+    "mistake": "Circles a) 9/1000: thinks 9 is greater than 1, like Sam."
    }
   },
   {
