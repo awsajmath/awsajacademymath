@@ -96,3 +96,7 @@ Automatic checks to build (`PICTURE_AUDIT_PLAN.md`, phase 2) and run on every pa
 - an arrow end misses its head;
 - a drawn count differs from the data;
 - choices are boxed cards or unlettered.
+
+## Slides: problems fill the space (Tim, 4 Dec)
+Every problem on a slide is **large and centered, using the full slide area** below the bar: the numbers, the picture and the answer box are scaled up together until the content fills the space (keep the slide's margins). Example: on G2 Compare numbers to 1,000 many slides ("153 ☐ 160", "Write a digit to make it true", "489 498 849 839", the Exit ticket cards, the You Do answer list) use a small part of the slide.
+**Exception:** when students need to work something out on the slide, keep a clear room-to-work area (the problem is still as large as possible in the rest). Report-first: the slide-size audit lists every small slide before any fix.
