@@ -10,10 +10,21 @@ screenshots were NOT run. Tim runs them in his own Claude Code before anything g
 | Grade | Python checks (verify, choice, land_papers --landed, publish --check) | Browser checks and screenshots | Commit |
 |---|---|---|---|
 | G2 | verify 0 failures (2,233 bank items, 3,576 facts, 0 fallback); choice 0 on G2 papers; land 0 problems; publish OK | NOT RUN | this commit |
+| G3 | verify 0 failures (2,164 bank items, 3,456 facts, 2,736 items, 576 papers, 0 fallback); choice 0 on G2 and G3 papers; land 0 problems (419 lessons, 1,676 papers); publish OK (0.90 of 1 GB) | One page measured in a real browser (raw.githack.com, paper player print view): 202 of 576 papers over one page, list in over-one-page-g3.txt, every paper in pagecount-g3-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G3/ | this commit |
 
 G2: paper_player_test fixture moved from g2-compare-numbers-to-1000 (the re-landed paper has no clock, and its answers
 changed) to g2-tell-the-time-to-the-minute homework Core (two "What time is it?" clocks; strip answers 1: 81, 9: 9:36).
 The 3 failures were fixture mismatches: the new paper is right. Still to confirm in a browser: 112/0.
+
+G3: all banks written (no fallback). Fixes on the way: fraction answers print as stacked boxes (whole, top, bottom) with
+a fraction bar (render.py sets frac_boxes, paper.js draws them; documented in PAPER_ITEM_FORMAT.md); quick facts pack
+densely and a Fill in the box fact puts its number sequence under its words. One page is the open item: 202 of 576
+papers spill onto a second page in the player (122 homework Core, 67 homework Support, 12 warm-up Core, 1 warm-up
+Support), by up to 99 mm. The cause is that warmup/fit.py (which the generator uses to swap cards so a page fits)
+does not model the player's real layout (2-column Fill in the box facts, wrapped prompts, full-width picture cards).
+Next: fit.py is being matched to the player, then G2 and G3 are re-rendered, re-landed and measured again. Papers
+that still do not fit after the swaps the generator already does need a content decision from Tim.
+Page count tool: handoff/warmups-all/pagecount.html?list=pagecount-g3.txt&n=8&all=1 (served from a pushed commit).
 
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
