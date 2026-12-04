@@ -39,6 +39,9 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .frame .jb{margin-bottom:.35em}
 .frame{font-size:calc(26px * var(--fs, 1));text-align:center;margin:8px 0;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:nowrap}
 .frame.words{font-size:21px;white-space:normal;font-weight:700;color:#333}
+.flines{display:flex;flex-direction:column;margin:4px 0}
+.flines .fl{min-width:0}
+.flines .frame{margin:5px 0}
 .pic{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 0}
 .pic svg{width:100%;height:100%}
 .ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
@@ -46,6 +49,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .src{font-size:11.5px;color:#666;border-top:1px dashed #bbb;margin-top:8px;padding-top:4px;line-height:1.3}
 .src b{color:#333}
 .ans:has(.cm){padding-bottom:.95em}
+.frame:has(.cm){padding-bottom:.55em}
 .keynote{font-size:12px;color:var(--red);text-align:center;margin-top:3px}
 .keynote.keyans{font-size:14px;font-weight:700;margin-top:6px}
 /* joined digit box (DESIGN_RULES 1): thick outer border, dashed dividers */
@@ -190,6 +194,16 @@ function answerHTML(p, key, scale, avail) {
 function textHTML(s) { return s ? '<span class="tx">' + esc(s).replace(/(\d+)\/(\d+)(,?)/g, (m, a, b, c) => '<span class="ftext"><span>' + a + '</span><i>' + b + '</i></span>' + (c ? '<span class="fcm">,</span>' : '')) + '</span>' : ''; }
 function frameHTML(p, key, cm, avail) {
   if (!p.frame) return '';
+  // several lines (a fact family): each line is its own equation, one under the other; its [] take the next boxes in order
+  if (p.frame.indexOf('\n') >= 0) {
+    let k = 0;
+    return '<div class="flines">' + p.frame.split('\n').map((line) => {
+      const h = line.split('[]').length - 1;
+      const sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
+      k += h;
+      return '<div class="fl">' + frameHTML(sub, key, cm, avail) + '</div>';
+    }).join('') + '</div>';
+  }
   const holes = p.frame.split('[]').length - 1;
   if (holes === 1) {
     const [a, b] = p.frame.split('[]');
@@ -315,10 +329,12 @@ function fitLines() {
     const need = R - L;
     if (need <= avail) return;
     let z = avail / need;
-    // below 70%, a row of answer boxes (or a frame holding boxes) wraps between its parts, never inside a box
-    if (z < 0.7 && (el.classList.contains('ans') || el.querySelector('.jb'))) {
-      el.style.flexWrap = 'wrap'; el.style.rowGap = '10px';
-      z = Math.min(1, avail / Math.max(...kids.map((k) => k.offsetWidth)), Math.max(0.7, z));
+    // a row of answer boxes may wrap below 70%, an equation holding boxes only below 55% (it reads best on one line);
+    // they wrap between their parts, never inside a box
+    const minZ = el.classList.contains('ans') ? 0.7 : 0.55;
+    if (z < minZ && (el.classList.contains('ans') || el.querySelector('.jb'))) {
+      el.style.flexWrap = 'wrap'; el.style.rowGap = el.querySelector('.cm') ? '26px' : '10px'; // room for a comma under a box
+      z = Math.min(1, avail / Math.max(...kids.map((k) => k.offsetWidth)), Math.max(minZ, z));
     }
     el.style.zoom = z.toFixed(3);
   });

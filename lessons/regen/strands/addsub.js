@@ -588,5 +588,256 @@
       { label: 'G1, double 3', params: { grade: 'G1', tier: 1 }, values: { n: 3, pic: true }, src: 'KG · Doubles · Exit: "Double 3 is ___. 3 + 3 =" (exact)' }]
   });
 
+
+  // ------------------------------------------------------------ 10. 1, 10 or 100 more or less (hundred square, blocks)
+  // rows of the hundred square (each row r*10+1 .. r*10+10); the start cell is yellow, the cell to find shows "?"
+  function hundredRows(first, nrows, start, target) {
+    var s = 46, body = '';
+    for (var r = 0; r < nrows; r++) for (var c = 0; c < 10; c++) {
+      var v = first + r * 10 + c, x = c * s, y = r * s, isS = v === start, isT = v === target, fs = v >= 100 ? 21 : 26;
+      body += '<g data-part="' + (isS ? 'start' : isT ? 'target' : 'cell') + '"><rect x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '" fill="' + (isS ? '#ffe08a' : isT ? '#e7f0fb' : '#fff') + '" stroke="' + (isS || isT ? NAVY : '#666') + '" stroke-width="' + (isS || isT ? 3 : 1.5) + '"/>' +
+        '<text x="' + (x + s / 2) + '" y="' + (y + s / 2 + fs * 0.36).toFixed(1) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + (isT ? ' fill="' + NAVY + '"' : '') + '>' + (isT ? '?' : v) + '</text></g>';
+    }
+    return svgWrap(10 * s + 4, nrows * s + 4, '<g transform="translate(2,2)">' + body + '</g>', 'hundred square');
+  }
+  // tiers: 1 more or less within 10, within 20, within 100; 10 more or less within 100, across 100; 100 more or less
+  var ML_TIERS = [{ d: 1, lo: 0, hi: 10, simple: 1 }, { d: 1, lo: 10, hi: 20, simple: 1 }, { d: 1, lo: 20, hi: 100, simple: 1 },
+    { d: 10, lo: 10, hi: 100, simple: 1 }, { d: 10, lo: 100, hi: 120 }, { d: 100, lo: 200, hi: 999 }];
+  Regen.register('addsub_moreless', {
+    label: '1, 10 or 100 more or less', grades: ['K', 'G1', 'G2'],
+    defaults: { K: 1, G1: 3, G2: 4 },
+    tiers: function () { return ML_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 800; tries++) {
+        var more = P.op ? P.op === 'more' : r() < 0.5, n = t.d === 100 ? ri(r, 101, 899) : ri(r, Math.max(1, t.lo - 10), t.hi), m = more ? n + t.d : n - t.d;
+        if (m < 1 || Math.max(n, m) <= t.lo || Math.max(n, m) > t.hi) continue;
+        if (t.d === 10 && n % 10 === 0 && r() < 0.7) continue;
+        if (t.d === 10 && t.lo >= 100 && Math.min(n, m) > 100) continue; // across 100
+        return { n: n, d: t.d, op: more ? 'more' : 'less' };
+      }
+      throw new Error('addsub_moreless');
+    },
+    build: function (v) {
+      var more = v.op === 'more', m = more ? v.n + v.d : v.n - v.d, lo = Math.min(v.n, m), hi = Math.max(v.n, m), pic, how;
+      if (v.d === 100) { pic = blocksGrid(v.n); how = (more ? 'Add' : 'Take away') + ' 1 hundred.'; }
+      else {
+        var first = Math.floor((lo - 1) / 10) * 10 + 1, rows = Math.floor((hi - 1) / 10) * 10 + 1 - first;
+        pic = hundredRows(first, rows / 10 + 1, v.n, m);
+        how = v.d === 10 ? (more ? '10 more: go down one row.' : '10 less: go up one row.') : (more ? '1 more: move one square right.' : '1 less: move one square left.');
+      }
+      var place = v.d === 1 ? 'ones' : v.d === 10 ? 'tens' : 'hundreds', wrongD = v.d === 1 ? 10 : v.d === 10 ? 1 : 10;
+      var wrong = more ? v.n + wrongD : v.n - wrongD;
+      return {
+        prompt: v.d === 100 ? 'Use the blocks.' : 'Use the hundred square.', frame: v.d + ' ' + v.op + ' than ' + fmt(v.n) + ' is []',
+        picture: pic, ans: [fmt(m)],
+        steps: [
+          { text: 'Find ' + fmt(v.n) + (v.d === 100 ? ' in the blocks.' : ' on the hundred square.'), change: 'start at ' + fmt(v.n), say: 'Put your finger on ' + fmt(v.n) + '.' },
+          { text: how, change: 'the ' + place + ' digit ' + (more ? 'goes up' : 'goes down') + ' by 1', say: (more ? 'One more ' : 'One less ') + place.replace(/s$/, '') + '. The other digits stay the same.' },
+          { text: 'Read the new number.', change: v.d + ' ' + v.op + ' than ' + fmt(v.n) + ' is ' + fmt(m), say: v.d + ' ' + v.op + ' than ' + fmt(v.n) + ' is ' + fmt(m) + '.' }],
+        mistake: wrong > 0 ? fmt(wrong) + ' = changed the ' + (wrongD === 10 && v.d === 1 ? 'tens' : wrongD === 1 ? 'ones' : 'tens') + ', not the ' + place + '.' : fmt(more ? v.n - v.d : v.n + v.d) + ' = found ' + v.d + (more ? ' less' : ' more') + ' instead.',
+        meta: { n: v.n, d: v.d, op: v.op, max: hi }
+      };
+    },
+    demo: [
+      { label: 'G1, 10 more than 32', params: { grade: 'G1', op: 'more' }, values: { n: 32, d: 10, op: 'more' }, src: 'Grade 1 · 10 more, 10 less · I Do: "Find 10 less and 10 more than 32." (exact; one question per problem, 10 more)' },
+      { label: 'G1, 1 less than 38', params: { grade: 'G1', tier: 2, op: 'less' }, values: { n: 38, d: 1, op: 'less' }, src: 'Grade 1 · Add and subtract 1s · prereq: "Find 1 less than 38." (exact)' },
+      { label: 'K, 1 less than 6', params: { grade: 'K', tier: 0, op: 'less' }, values: { n: 6, d: 1, op: 'less' }, src: 'KG · Missing number problems · prereq: "Write 1 less than 6." (exact)' }]
+  });
+
+  // ------------------------------------------------------------ 11. fact families (part-whole model, four facts)
+  var FF_TIERS = [{ lo: 3, hi: 5, simple: 1 }, { lo: 6, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { D: 2, simple: 1 }, { D: 3, simple: 1 }, { D: 4, simple: 1 }, { D: 5 }];
+  Regen.register('addsub_factfamily', {
+    label: 'Fact families: complete the four facts', grades: ['K', 'G1', 'G2', 'G4'],
+    defaults: { K: 1, G1: 2, G2: 3, G4: 5 },
+    tiers: function () { return FF_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 600; tries++) {
+        var w = t.D ? K.randD(r, t.D) : ri(r, t.lo, t.hi), a = t.D ? ri(r, Math.ceil(w * 0.15), Math.floor(w * 0.85)) : ri(r, 1, w - 1), b = w - a;
+        if (a === b || b < 1 || t.D && w <= 20) continue;
+        if (t.D > 2 && (a % 10 === 0 || b % 10 === 0) && r() < 0.8) continue;
+        return { a: a, b: b, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_factfamily');
+    },
+    build: function (v, P) {
+      var w = v.a + v.b, A = fmt(v.a), B = fmt(v.b), W = fmt(w), r = mulberry(v.ctx || 1);
+      return {
+        prompt: 'Complete the fact family for ' + A + ', ' + B + ' and ' + W + '.',
+        story: story(r, P, ['{name} writes a fact family.', '{name} uses a part-whole model.']),
+        // one fact per line (the demo draws them two by two); one box per fact
+        frame: A + ' + [] = ' + W + '\n' + B + ' + [] = ' + W + '\n' + W + ' ' + MINUS + ' ' + A + ' = []\n' + W + ' ' + MINUS + ' ' + B + ' = []',
+        picture: partWhole(W, A, B), ans: [B, A, B, A], join: ', ', leak: 'joined',
+        steps: [
+          { text: 'Find the whole and the two parts.', change: 'parts ' + A + ' and ' + B + ', whole ' + W, say: 'The parts are ' + A + ' and ' + B + '. The whole is ' + W + '.' },
+          { text: 'Part plus part makes the whole.', change: A + ' + ' + B + ' = ' + W + ', ' + B + ' + ' + A + ' = ' + W, say: 'We can add the parts in any order.' },
+          { text: 'Whole minus one part leaves the other part.', change: W + ' ' + MINUS + ' ' + A + ' = ' + B + ', ' + W + ' ' + MINUS + ' ' + B + ' = ' + A, say: 'Take one part away from the whole. The other part is left.' }],
+        mistake: W + ' = wrote the whole, not the missing part.',
+        meta: { a: v.a, b: v.b, max: w, answerText: B + ', ' + A + ', ' + B + ', ' + A }
+      };
+    },
+    demo: [
+      { label: 'G1, 9, 8 and 17', params: { grade: 'G1' }, values: { a: 9, b: 8 }, src: 'Grade 1 · Fact families within 20 · Exit: "Write the fact family for 9, 8 and 17." 9 + [] = 17 ... (exact)' },
+      { label: 'G1, 2, 15 and 17', params: { grade: 'G1' }, values: { a: 2, b: 15 }, src: 'Grade 1 · Fact families within 20 · You Do: "Complete the fact family for 2, 15 and 17." (exact)' },
+      { label: 'G4, 2,417, 6,834 and 9,251', params: { grade: 'G4' }, values: { a: 2417, b: 6834 }, src: 'Grade 4 · Inverse operations · I Do: "2,417 + 6,834 = 9,251. Write the other facts in the fact family." (exact)' }]
+  });
+
+  // ------------------------------------------------------------ 12. estimate by rounding (nearest 10, 100, 1,000)
+  function roundTo(n, u) { return Math.round(n / u) * u; }
+  var EST_TIERS = [{ u: 10, D: 2, simple: 1 }, { u: 100, D: 3, simple: 1 }, { u: 1000, D: 4, simple: 1 }, { u: 1000, D: 5 }];
+  Regen.register('addsub_estimate', {
+    label: 'Estimate: round, then add or subtract', grades: ['G2', 'G4'],
+    defaults: { G2: 1, G4: 2 },
+    tiers: function () { return EST_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 800; tries++) {
+        var op = P.op || (r() < 0.5 ? '+' : MINUS), a = K.randD(r, t.D), b = K.randD(r, t.D > 2 && r() < 0.35 ? t.D - 1 : t.D);
+        if (op !== '+' && a < b) { var x = a; a = b; b = x; }
+        var ok = [a, b].every(function (n) { return n % t.u !== 0 && n % t.u !== t.u / 2 && roundTo(n, t.u) > 0; });
+        if (!ok) continue;
+        var ra = roundTo(a, t.u), rb = roundTo(b, t.u);
+        if (op !== '+' && ra <= rb) continue;
+        if (nd(calc(ra, op === '+' ? '+' : '-', rb)) > t.D + 1) continue;
+        return { a: a, b: b, op: op };
+      }
+      throw new Error('addsub_estimate');
+    },
+    build: function (v, P) {
+      // round to the nearest 10 (2 digits), 100 (3 digits) or 1,000 (4 or more digits), as the lessons do
+      var add = v.op === '+', u = nd(Math.max(v.a, v.b)) <= 2 ? 10 : nd(Math.max(v.a, v.b)) === 3 ? 100 : 1000;
+      var ra = roundTo(v.a, u), rb = roundTo(v.b, u), res = add ? ra + rb : ra - rb, s = sym(add ? '+' : '-');
+      var dn = function (n) { return Math.floor(n / u) * u; }, up = function (n) { return Math.ceil(n / u) * u; };
+      var down = add ? dn(v.a) + dn(v.b) : dn(v.a) - dn(v.b), upv = add ? up(v.a) + up(v.b) : up(v.a) - up(v.b);
+      // the first common slip that gives a different number from the estimate
+      var slips = [[down, ' = rounded every number down.'], [upv, ' = rounded every number up.'], [add ? v.a + v.b : v.a - v.b, ' = worked out the exact answer, not an estimate.'],
+        [add ? ra + v.b : ra - v.b, ' = rounded only the first number.']].filter(function (x) { return x[0] > 0 && x[0] !== res; });
+      var mistake = fmt(slips[0][0]) + slips[0][1];
+      var rs = function (n, rn) { return fmt(n) + ' is nearer ' + fmt(rn) + ' than ' + fmt(rn > n ? rn - u : rn + u) + '.'; };
+      return {
+        prompt: 'Estimate ' + fmt(v.a) + ' ' + s + ' ' + fmt(v.b) + '. Round to the nearest ' + fmt(u) + '.',
+        frame: '[] ' + s + ' [] = []', picture: '', ans: [fmt(ra), fmt(rb), fmt(res)], join: ', ', leak: 'joined',
+        steps: [
+          { text: 'Round ' + fmt(v.a) + ' to the nearest ' + fmt(u) + '.', change: fmt(v.a) + ' → ' + fmt(ra), say: rs(v.a, ra) },
+          { text: 'Round ' + fmt(v.b) + ' to the nearest ' + fmt(u) + '.', change: fmt(v.b) + ' → ' + fmt(rb), say: rs(v.b, rb) },
+          { text: (add ? 'Add' : 'Subtract') + ' the rounded numbers.', change: fmt(ra) + ' ' + s + ' ' + fmt(rb) + ' = ' + fmt(res), say: 'The estimate is ' + fmt(res) + '.' }],
+        mistake: mistake,
+        meta: { a: v.a, b: v.b, op: v.op, u: u, max: Math.max(v.a, v.b), answerText: fmt(ra) + ' ' + s + ' ' + fmt(rb) + ' = ' + fmt(res), join: s }
+      };
+    },
+    demo: [
+      { label: 'G2, estimate 119 + 486', params: { grade: 'G2' }, values: { a: 119, b: 486, op: '+' }, src: 'Grade 2 · Estimate answers · I Do: "Estimate 119 + 486." (exact; round to the nearest 100)' },
+      { label: 'G2, estimate 705 − 194', params: { grade: 'G2' }, values: { a: 705, b: 194, op: MINUS }, src: 'Grade 2 · Estimate answers · You Do: "Estimate 705 − 194." (exact)' },
+      { label: 'G4, estimate 4,616 + 7,475', params: { grade: 'G4' }, values: { a: 4616, b: 7475, op: '+' }, src: 'Grade 4 · Round to check answers · I Do: "Estimate 4,616 + 7,475. Round to the nearest 1,000." (exact)' }]
+  });
+
+  // ------------------------------------------------------------ 13. how many were added or taken away? (first and now ten frames)
+  function firstNow(f, n, add) {
+    var s = 44, lw = 96, gap = 20, body = '', i;
+    [['first', 'First', f, []], ['now', 'Now', add ? n : f, null]].forEach(function (g, k) {
+      var y0 = k * (2 * s + gap);
+      body += '<text x="0" y="' + (y0 + s + 9) + '" font-size="26" font-weight="700" ' + F + '>' + g[1] + '</text><g data-part="' + g[0] + '">';
+      for (i = 0; i < 10; i++) {
+        var cx = lw + (i % 5) * s, cy = y0 + Math.floor(i / 5) * s;
+        body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
+        if (i < g[2]) {
+          var yellow = k === 1 && add && i >= f, crossed = k === 1 && !add && i >= n;
+          body += counter(cx + s / 2, cy + s / 2, s, yellow ? YEL : RED) + (crossed ? cross(cx + s / 2, cy + s / 2, s) : '');
+        }
+      }
+      body += '</g>';
+    });
+    return svgWrap(lw + 5 * s + 4, 4 * s + gap + 4, '<g transform="translate(2,2)">' + body + '</g>', 'first and now ten frames');
+  }
+  var CH_TIERS = [{ lo: 2, hi: 5, simple: 1 }, { lo: 6, hi: 10, c: [1, 2], simple: 1 }, { lo: 6, hi: 10, c: [3, 7] }];
+  Regen.register('addsub_change', {
+    label: 'How many were added or taken away?', grades: ['PK', 'K'],
+    defaults: { PK: 1, K: 1 },
+    tiers: function () { return CH_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 500; tries++) {
+        var add = P.op ? P.op === '+' : r() < 0.5, big = ri(r, t.lo, t.hi), c = t.c ? ri(r, t.c[0], t.c[1]) : ri(r, 1, big - 1), small = big - c;
+        if (small < 1 || c === small || c === big) continue;
+        return add ? { f: small, n: big, op: '+', ctx: Math.floor(r() * 1e9) } : { f: big, n: small, op: MINUS, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_change');
+    },
+    build: function (v, P) {
+      var add = v.op === '+', c = Math.abs(v.n - v.f), young = P.grade === 'PK', r = mulberry(v.ctx || 1);
+      return {
+        prompt: add ? 'How many were added?' : 'How many were taken away?',
+        story: story(r, P, add ? ['{name} adds some counters.', '{name} puts more counters in the ten frame.'] : ['{name} takes some counters away.', '{name} plays a take away game.']),
+        frame: young ? 'First ' + v.f + '. Now ' + v.n + '.' : v.f + ' ' + sym(v.op) + ' [] = ' + v.n,
+        picture: firstNow(v.f, v.n, add), ans: [String(c)],
+        steps: [
+          { text: 'Count the counters first.', change: 'first ' + v.f, say: 'First there ' + (v.f === 1 ? 'is 1.' : 'are ' + v.f + '.') },
+          { text: 'Count the counters now.', change: 'now ' + v.n, say: 'Now there ' + (v.n === 1 ? 'is 1.' : 'are ' + v.n + '.') },
+          add ? { text: 'Count the new yellow counters.', change: v.f + ' + ' + c + ' = ' + v.n, say: c + (c === 1 ? ' was added.' : ' were added.') }
+            : { text: 'Count the ones crossed out.', change: v.f + ' ' + MINUS + ' ' + c + ' = ' + v.n, say: c + (c === 1 ? ' was taken away.' : ' were taken away.') }],
+        mistake: v.n + (add ? ' = said how many now, not how many were added.' : ' = said how many are left, not how many were taken away.'),
+        meta: { f: v.f, n: v.n, op: v.op, max: Math.max(v.f, v.n) }
+      };
+    },
+    demo: [
+      { label: 'PK, first 3, now 5', params: { grade: 'PK', op: '+' }, values: { f: 3, n: 5, op: '+' }, src: 'PK4 · How many did I add? · You Do: "First 3 cubes. Now 5. Circle how many were added." (numbers exact, counters for cubes)' },
+      { label: 'PK, first 6, now 4', params: { grade: 'PK', op: MINUS }, values: { f: 6, n: 4, op: MINUS }, src: 'PK4 · How many did I take away? · We Do: "First 6 cubes. Now 4. How many were taken away?" (exact)' },
+      { label: 'K, first 6, now 9', params: { grade: 'K', op: '+', tier: 2 }, values: { f: 6, n: 9, op: '+' }, src: 'PK4 · How many did I add? · We Do: "First there were 6. Now there are 9. How many were added?" (exact)' }]
+  });
+
+  // ------------------------------------------------------------ 14. balance: a + b = c + [] (same sum, same difference)
+  // the bar picture: two bars of the same length, a | b on top and c | ? below (addition only)
+  function barPair(a, b, c, x) {
+    var W = 400, h = 60, tot = a + b, u = W / tot, body = '';
+    [['top', [a, b], [fmt(a), fmt(b)]], ['bottom', [c, x], [fmt(c), '?']]].forEach(function (row, k) {
+      var y = 6 + k * (h + 14), xx = 6;
+      row[1].forEach(function (val, i) {
+        var w = val * u;
+        body += '<g data-part="' + row[0] + (i + 1) + '"><rect x="' + xx.toFixed(2) + '" y="' + y + '" width="' + w.toFixed(2) + '" height="' + h + '" fill="' + (k ? PART : WHOLE) + '" stroke="#222" stroke-width="2"/>' +
+          '<text x="' + (xx + w / 2).toFixed(2) + '" y="' + (y + h / 2 + 10) + '" ' + F + ' font-size="26" font-weight="700" text-anchor="middle"' + (row[2][i] === '?' ? ' fill="' + NAVY + '"' : '') + '>' + row[2][i] + '</text></g>';
+        xx += w;
+      });
+    });
+    return svgWrap(W + 12, 2 * h + 26, body, 'two equal bars');
+  }
+  var BAL_TIERS = [{ D: 2, op: '+', simple: 1 }, { D: 2, op: MINUS, simple: 1 }, { D: 3 }, { D: 4 }];
+  Regen.register('addsub_balance', {
+    label: 'Missing number: both sides equal', grades: ['G4'],
+    defaults: { G4: 2 },
+    tiers: function () { return BAL_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 800; tries++) {
+        var op = t.op || P.op || (r() < 0.5 ? '+' : MINUS), a = K.randD(r, t.D), b = K.randD(r, r() < 0.4 ? Math.max(2, t.D - 1) : t.D);
+        if (op !== '+' && a <= b) { var y = a; a = b; b = y; }
+        var form = op === '+' ? 0 : ri(r, 1, 2), k = pick(r, [-4, -3, -2, -1, 1, 2, 3, 4, 5]);
+        if (r() < 0.3) { var base = form === 2 ? b : a, U = Math.pow(10, nd(base) - 1); k = Math.round(base / U) * U - base; if (!k) continue; } // to a round number
+        var c = form === 2 ? b + k : a + k, x = op === '+' ? a + b - c : form === 1 ? c - (a - b) : (a - b) + c;
+        if (c < 1 || x < 1 || a === b || [a, b, c].indexOf(x) >= 0 || nd(c) > t.D + (form === 2 ? 0 : 1)) continue;
+        if (op === '+' && (Math.min(c, x) / (a + b) < 0.2 || Math.min(a, b) / (a + b) < 0.2)) continue; // the bar parts hold their labels
+        return { a: a, b: b, c: c, op: op, form: form };
+      }
+      throw new Error('addsub_balance');
+    },
+    build: function (v) {
+      var add = v.op === '+', s = sym(add ? '+' : '-'), A = fmt(v.a), B = fmt(v.b), C = fmt(v.c);
+      var x = add ? v.a + v.b - v.c : v.form === 1 ? v.c - (v.a - v.b) : (v.a - v.b) + v.c, X = fmt(x);
+      var frame = v.form === 2 ? A + ' ' + s + ' ' + B + ' = [] ' + s + ' ' + C : A + ' ' + s + ' ' + B + ' = ' + C + ' ' + s + ' []';
+      var from = v.form === 2 ? v.b : v.a, k = v.c - from, K2 = Math.abs(k), dir = k > 0 ? ' more' : ' less';
+      var other = v.form === 2 ? v.a : v.b, otherX = add ? other - k : other + k;
+      var steps = [
+        { text: 'Compare ' + fmt(from) + ' and ' + C + '.', change: C + ' is ' + K2 + dir + ' than ' + fmt(from), say: C + ' is ' + K2 + dir + ' than ' + fmt(from) + '.' },
+        add ? { text: 'Same total: change the other number the other way.', change: B + (k > 0 ? ' ' + MINUS + ' ' : ' + ') + K2 + ' = ' + X, say: 'One number goes up, so the other goes down by the same.' }
+          : { text: 'Same difference: change the other number the same way.', change: fmt(other) + (k > 0 ? ' + ' : ' ' + MINUS + ' ') + K2 + ' = ' + X, say: 'Both numbers move the same way. The difference stays the same.' },
+        { text: 'Check that both sides are equal.', change: frame.replace('[]', X), say: 'Both sides are ' + fmt(add ? v.a + v.b : v.a - v.b) + '.' }];
+      var wrongX = add ? other + k : other - k;
+      return {
+        prompt: 'Find the missing number.', frame: frame, picture: add ? barPair(v.a, v.b, v.c, x) : '', ans: [X], steps: steps,
+        mistake: wrongX > 0 && wrongX !== x ? fmt(wrongX) + (add ? ' = changed both numbers the same way.' : ' = changed the numbers in opposite ways.') : fmt(add ? v.a + v.b : v.a - v.b) + ' = wrote the value of the left side.',
+        meta: { a: v.a, b: v.b, c: v.c, op: v.op, form: v.form, otherX: otherX, max: Math.max(v.a, v.b, v.c) }
+      };
+    },
+    demo: [
+      { label: 'G4, 47 + 74 = 46 + []', params: { grade: 'G4', tier: 0 }, values: { a: 47, b: 74, c: 46, op: '+', form: 0 }, src: 'Grade 4 · Find missing numbers · I Do: 47 + 74 = 46 + □ (exact)' },
+      { label: 'G4, 563 − 99 = [] − 100', params: { grade: 'G4' }, values: { a: 563, b: 99, c: 100, op: MINUS, form: 2 }, src: 'Grade 4 · Find missing numbers · We Do: 563 − 99 = □ − 100 (exact)' },
+      { label: 'G4, 2,342 − 676 = 2,542 − []', params: { grade: 'G4', tier: 3 }, values: { a: 2342, b: 676, c: 2542, op: MINUS, form: 1 }, src: 'Grade 4 · Find missing numbers · You Do: 2,342 − 676 = 2,542 − □ (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

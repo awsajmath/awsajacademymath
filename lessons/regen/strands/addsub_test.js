@@ -123,6 +123,77 @@ module.exports = {
       H.ok(+m[2] === a, 'addsub_double: both numbers the same');
       if (p.picture) H.ok(H.countFill(H.part(p.picture, 'left'), RED) === a && H.countFill(H.part(p.picture, 'right'), YEL) === a, 'addsub_double: two equal groups drawn');
       return { answer: [String(2 * a)], score: [[3, 6, 10, 20, 99].findIndex((x) => a <= x)] };
+    },
+    addsub_moreless(p, H) {
+      const m = /^(1|10|100) (more|less) than ([\d,]+) is \[\]$/.exec(p.frame), d = +m[1], more = m[2] === 'more', N = n(m[3]);
+      let ans;
+      if (d === 100) {
+        H.ok(H.readBlocks(p.picture) === N, 'addsub_moreless: the blocks show the start number');
+        ans = more ? N + 100 : N - 100;
+      } else {
+        // read the hundred square: every numbered cell, the start cell and the "?" cell; the ? cell's number comes from its row
+        const cells = [...p.picture.matchAll(/<g data-part="(start|target|cell)"><rect x="([\d.]+)" y="([\d.]+)"[^>]*\/><text[^>]*>([^<]+)<\/text><\/g>/g)]
+          .map((x) => ({ kind: x[1], c: Math.round(+x[2] / 46), r: Math.round(+x[3] / 46), t: x[4] }));
+        const nums = cells.filter((c) => c.kind !== 'target'), tg = cells.filter((c) => c.kind === 'target'), st = cells.filter((c) => c.kind === 'start');
+        H.ok(tg.length === 1 && tg[0].t === '?' && st.length === 1 && n(st[0].t) === N, 'addsub_moreless: one start cell and one ? cell');
+        const first = n(nums[0].t) - nums[0].c - 10 * nums[0].r;
+        H.ok(first % 10 === 1 && nums.every((c) => n(c.t) === first + c.c + 10 * c.r) && cells.length % 10 === 0, 'addsub_moreless: the hundred square rows count on in ones and tens');
+        ans = first + tg[0].c + 10 * tg[0].r;
+        H.ok(ans - N === (more ? d : -d), 'addsub_moreless: the ? cell is the right number of steps away');
+      }
+      const hi = Math.max(N, ans);
+      return { answer: [H.fmt(ans)], score: [d === 1 ? 0 : d === 10 ? 1 : 2, d === 1 ? (hi <= 10 ? 0 : hi <= 20 ? 1 : 2) : d === 10 && hi > 100 ? 1 : 0] };
+    },
+    addsub_factfamily(p, H) {
+      const pm = /^Complete the fact family for ([\d,]+), ([\d,]+) and ([\d,]+)\.$/.exec(p.prompt), a = n(pm[1]), b = n(pm[2]), w = n(pm[3]);
+      H.ok(a + b === w, 'addsub_factfamily: the parts make the whole');
+      const t = texts(p.picture);
+      H.ok(t.map(n).sort((x, y) => x - y).join() === [a, b, w].sort((x, y) => x - y).join() && n(texts(H.part(p.picture, 'whole'))[0]) === w, 'addsub_factfamily: the part-whole model shows the whole and both parts');
+      const lines = p.frame.split('\n');
+      H.ok(lines.length === 4, 'addsub_factfamily: four facts');
+      const ans = lines.map((L) => {
+        let m = /^([\d,]+) \+ \[\] = ([\d,]+)$/.exec(L);
+        if (m) return n(m[2]) - n(m[1]);
+        m = /^([\d,]+) − ([\d,]+) = \[\]$/.exec(L);
+        return n(m[1]) - n(m[2]);
+      });
+      return { answer: ans.map((x) => H.fmt(x)), score: [w <= 5 ? 0 : w <= 10 ? 1 : w <= 20 ? 2 : nd(w) + 1] };
+    },
+    addsub_estimate(p, H) {
+      const m = /^Estimate ([\d,]+) (\+|−) ([\d,]+)\. Round to the nearest ([\d,]+)\.$/.exec(p.prompt), a = n(m[1]), op = m[2], b = n(m[3]), u = n(m[4]);
+      H.ok(u === (Math.max(nd(a), nd(b)) <= 2 ? 10 : Math.max(nd(a), nd(b)) === 3 ? 100 : 1000), 'addsub_estimate: rounds to the place the lessons use');
+      H.ok(p.frame === '[] ' + op + ' [] = []', 'addsub_estimate: the frame has the sign');
+      const rnd = (x) => { const lo = x - (x % u); return x % u >= u / 2 ? lo + u : lo; };
+      const ra = rnd(a), rb = rnd(b);
+      return { answer: [H.fmt(ra), H.fmt(rb), H.fmt(calc(ra, op, rb))], score: [String(u).length, Math.max(nd(a), nd(b))] };
+    },
+    addsub_change(p, H) {
+      const add = p.prompt === 'How many were added?';
+      H.ok(add || p.prompt === 'How many were taken away?', 'addsub_change: the question verb');
+      let m = /^(\d+) (\+|−) \[\] = (\d+)$/.exec(p.frame), f, now;
+      if (m) { f = +m[1]; now = +m[3]; H.ok((m[2] === '+') === add, 'addsub_change: the sign matches the question'); }
+      else { m = /^First (\d+)\. Now (\d+)\.$/.exec(p.frame); f = +m[1]; now = +m[2]; }
+      const F1 = H.part(p.picture, 'first'), N1 = H.part(p.picture, 'now');
+      const red = (g) => H.countFill(g, RED), yel = (g) => H.countFill(g, YEL), xs = (g) => H.countFill(g, XS);
+      H.ok(red(F1) === f && !yel(F1) && !xs(F1), 'addsub_change: the first frame shows the first number');
+      let c;
+      if (add) { c = yel(N1); H.ok(red(N1) === f && red(N1) + c === now && !xs(N1), 'addsub_change: the now frame keeps the first ones and shows the added ones'); }
+      else { c = xs(N1); H.ok(red(N1) === f && !yel(N1) && red(N1) - c === now, 'addsub_change: the now frame crosses out the ones taken away'); }
+      return { answer: [String(c)], score: [Math.max(f, now) <= 5 ? 0 : 1, c >= 3 ? 1 : 0] };
+    },
+    addsub_balance(p, H) {
+      const f = p.frame.replace(/,/g, '');
+      let m = /^(\d+) (\+|−) (\d+) = (\d+) (\+|−) \[\]$/.exec(f), a, b, op, x;
+      if (m) { a = +m[1]; op = m[2]; b = +m[3]; const c = +m[4]; H.ok(m[5] === op, 'addsub_balance: the same sign on both sides'); x = op === '+' ? a + b - c : c - (a - b); }
+      else { m = /^(\d+) − (\d+) = \[\] − (\d+)$/.exec(f); a = +m[1]; op = '−'; b = +m[2]; x = a - b + +m[3]; }
+      if (p.picture) {
+        const w = (name) => +/width="([\d.]+)"/.exec(H.part(p.picture, name))[1], c = +m[4];
+        const T = w('top1') + w('top2'), B = w('bottom1') + w('bottom2');
+        H.ok(Math.abs(T - B) < 0.05 && Math.abs(w('top1') / T - a / (a + b)) < 0.002 && Math.abs(w('bottom1') / B - c / (a + b)) < 0.002, 'addsub_balance: two equal bars with parts sized by the numbers');
+        H.ok(texts(H.part(p.picture, 'bottom2'))[0] === '?' && n(texts(H.part(p.picture, 'top1'))[0]) === a, 'addsub_balance: the bar labels match');
+      }
+      H.ok(x > 0, 'addsub_balance: a positive missing number');
+      return { answer: [H.fmt(x)], score: [nd(a), op === '+' ? 0 : 1] };
     }
   },
   params: {
@@ -132,12 +203,28 @@ module.exports = {
     addsub_missing: [{}, { tier: 9, grades: ['G4'] }],
     addsub_three: [{}, { tier: 4, grades: ['G2'] }],
     addsub_compare: [{}, { tier: 1, grades: ['G1'] }],
+    addsub_moreless: [{ op: 'more' }, { op: 'less' }],
+    addsub_change: [{ op: '+' }, { op: '−' }],
+    addsub_estimate: [{ op: '+' }, { op: '−' }],
+    addsub_balance: [{}, { op: '+' }, { op: '−' }],
     addsub_tens: [{ op: '+', unit: 1 }, { op: '−', unit: 1 }, { op: '+', unit: 10 }, { op: '−', unit: 10 }, { op: '+', unit: 100, grades: ['G2'] }, { op: '−', unit: 100, grades: ['G2'] }],
     addsub_column: [{ op: '+' }, { op: '−' }, { op: '−', tier: 10, grades: ['G4'] }, { op: '+', tier: 3, grades: ['G3'] }]
+  },
+  // the common mistake in the key is a different number from the answer (a mistake that gives the answer is no mistake)
+  extra(H, runs) {
+    const R = H.R;
+    for (const type of Object.keys(R.TYPES).filter((t) => /^addsub_/.test(t))) for (const grade of R.TYPES[type].grades) for (const lv of ['easier', 'same', 'harder'])
+      for (let seed = 1; seed <= Math.max(5, runs / 3); seed++) {
+        const p = R.generate(type, { grade }, lv, seed), m = /^([\d,]+|[<>=])/.exec(p.key.mistake);
+        H.ok(!!m && m[1].replace(/,/g, '') !== p.answerParts[p.answerParts.length - 1], type + ': the common mistake differs from the answer');
+      }
   },
   pages: [
     [[{ type: 'addsub_objects', params: { grade: 'K', op: '+' } }, { type: 'addsub_bond', params: { grade: 'K' } }], { count: 8, level: 'mixed' }],
     [[{ type: 'addsub_column', params: { grade: 'G3', op: '−' } }], { count: 10, level: 'same' }],
+    [[{ type: 'addsub_moreless', params: { grade: 'G1' } }, { type: 'addsub_factfamily', params: { grade: 'G1' } }], { count: 8, level: 'mixed' }],
+    [[{ type: 'addsub_change', params: { grade: 'PK' } }], { count: 6, level: 'mixed' }],
+    [[{ type: 'addsub_estimate', params: { grade: 'G4' } }, { type: 'addsub_balance', params: { grade: 'G4' } }], { count: 8, level: 'mixed' }],
     [[{ type: 'addsub_numberline', params: { grade: 'G1', op: '−' } }, { type: 'addsub_missing', params: { grade: 'G1' } }, { type: 'addsub_three', params: { grade: 'G1' } }], { count: 9, layout: 'sections' }]
   ]
 };
