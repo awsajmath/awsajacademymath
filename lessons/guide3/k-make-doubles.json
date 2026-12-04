@@ -22,6 +22,5 @@
   {"n": 20, "say": "Let's double 4 with dice.", "ask": "What is double 4?", "look_for": {"right": "Double 10 is 20.", "mistake": "Writes 44: puts the two 4s side by side."}},
   {"n": 21, "say": "Jo doubles some cookies.", "ask": "How many were there first?", "look_for": {"right": "5. Double 5 is 10.", "mistake": "Writes 10: gives the total, not the first number."}},
   {"n": 22, "say": "Let's draw double 5.", "ask": "What is double 5?", "look_for": {"right": "5 + 5 = 10. Double 5 is 10.", "mistake": "Writes 55: puts the two 5s side by side."}},
-  {"n": 23, "say": "Tiny says double 3 is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. Double 3 is 6.", "mistake": "Circles True: adds 1 more, not 3 more."}},
-  {"n": 24, "say": "Let's check if it is a double.", "ask": "Is it a double?", "look_for": {"right": "No. 4 and 3 are not the same.", "mistake": "Circles Yes: sees 2 plates, not 4 and 3 cookies."}}
+  {"n": 23, "say": "Tiny says double 3 is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. Double 3 is 6.", "mistake": "Circles True: adds 1 more, not 3 more."}}
  ]}

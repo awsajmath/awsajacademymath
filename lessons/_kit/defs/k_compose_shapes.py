@@ -33,6 +33,18 @@ def join(a, b, sign_eq=True):
     return s
 
 
+def last_eq(s):
+    """picture fixes (4 Dec): the last + sign becomes =, so a + b = the joined shape."""
+    i = s.rfind('>+</text>')
+    return s if i < 0 else s[:i] + '>=</text>' + s[i + len('>+</text>'):]
+
+
+def stacked_q(a, b):
+    """picture fixes (4 Dec): 2 pieces one on top of the other (a small gap between), then = ?"""
+    q = svg._svg(50, 60, '<text x="25" y="46" font-family="Andika, sans-serif" font-size="44" font-weight="700" text-anchor="middle">?</text>')
+    return last_eq(plus(svg.stack(a, b, gap=10), q))
+
+
 SH = lambda *n: {"k": "shapes2d", "shapes": list(n)}
 
 W4, WARM = w4([
@@ -59,7 +71,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("join", "put shapes side by side, sides touching"), ("piece", "one small shape"), ("larger shape", "a big shape made of pieces")],
-        svg=plus(P(T1, "yellow"), P(T2, "yellow"), tiles([(T1, "yellow"), (T2, "yellow")], cell=C), sign="+"),
+        svg=last_eq(plus(P(T1, "yellow"), P(T2, "yellow"), tiles([(T1, "yellow"), (T2, "yellow")], cell=C), sign="+")),
         rule="Join small shapes side to side. They make a larger shape.",
         stem="___ and ___ make a ___.",
     ),
@@ -81,7 +93,7 @@ L = dict(
              notes="Join the 2 short straight sides. ASK: “How many sides does the new shape have?” (3: a triangle.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the shape the 2 rectangles make.", svg=join(P(rect(0, 0, 2, 1), "pink"), P(rect(0, 0, 2, 1), "pink")), work=choices(["square", "circle"]), a="square (one rectangle on top of the other)"),
+        dict(stars=1, prompt="Circle the shape the 2 rectangles make.", svg=stacked_q(P(rect(0, 0, 2, 1), "pink"), P(rect(0, 0, 2, 1), "pink")), work=choices(["square", "circle"]), a="square (one rectangle on top of the other)"),
         dict(stars=1, prompt="Count the triangles in the square.", svg=tiles([(T1, "yellow"), (T2, "yellow")], cell=90, mode="dash", out=SQ), work=fr("{S}"), a="2"),
         dict(stars=1, prompt="Count the squares in the big square.", svg=tiles([(sq(i, j), "blue") for i in range(2) for j in range(2)], cell=C, mode="dash", out=rect(0, 0, 2, 2)), work=fr("{S}"), a="4"),
         dict(stars=2, prompt="Count the triangles in the big triangle.", svg=tiles(BIGTRI4, cell=C, mode="dash", out=BIGTRI), work=fr("{S}"), a="4"),

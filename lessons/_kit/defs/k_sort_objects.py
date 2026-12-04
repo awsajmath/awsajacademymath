@@ -93,7 +93,7 @@ L = dict(
              notes="Touch each shape and say its name and color. Partners draw it in the box with the same picture on top. "
                    "ASK: “Why are the red circles not with the blue circles?”"),
         dict(prompt="Circle the rule.", svg=side(hoops([[("btn_round2", RED), ("btn_heart2", BLU), ("btn_square2", GRN)],
-                                                          [("btn_round4", BLU), ("btn_heart4", GRN), ("btn_square4", RED)]], w=200, h=200, s=56, per=2),
+                                                          [("btn_round4", BLU), ("btn_heart4", GRN), ("btn_square4", RED)]], w=230, h=230, s=76, per=2),
                                                     rules(["color", "shape", "holes"], cw=160, ch=110, vertical=True), gap=36),
              a="holes (2 holes and 4 holes)",
              notes="Find the sorting rule. ASK: “Is it color? Look: red and blue in one hoop.” “Is it shape?” Then: “Count the holes in each button.”"),
@@ -131,7 +131,8 @@ L = dict(
              a="shape (stars and circles)"),
         dict(wide=True, prompt="Circle another way to sort.", svg=stack(hoops([[("apple", RED, 1.0), ("apple", RED, 0.55)], [("apple", GRN, 1.0), ("apple", GRN, 0.55)]],
                                                                                labels=["red", "green"], w=220, h=140, s=56, per=2),
-                                                                         rules(["size", "kind"]), gap=22),
+                                                                         rules(["size", "kind"], s=74, cw=230, ch=160,
+                                                                               icon_map={"kind": [("apple", RED, 0.6), ("banana", None, 0.7)]}), gap=22),
              a="size (big apples and small apples)"),
     ],
 )

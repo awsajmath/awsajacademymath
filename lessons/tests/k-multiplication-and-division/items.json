@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.OA.3",
  "name": "Multiplication and Division",
  "grade": "K",
@@ -106,7 +106,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/standard-pre.pdf",
      "key": "k-multiplication-and-division/standard-pre-key.pdf",
      "pages": 2,
@@ -118,6 +118,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -154,6 +156,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -191,8 +195,10 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Make the same again. Complete.",
-       "form_prompt": "Make the same again. Complete. Double 2 is ___ .",
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -203,8 +209,8 @@
        "paper_answer": "Double 2 is 4",
        "answer_full": "Double 2 is 4.",
        "points": 1,
-       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
@@ -227,15 +233,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Draw the same on the empty ten frame. Complete.",
        "form_prompt": "Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 10",
+       "answer": "10.; 10",
        "accept": [
-        "10; 10",
-        "10, 10"
+        "10.; 10",
+        "10., 10"
        ],
        "paper_answer": "5 + 5 = 10",
        "answer_full": "5 + 5 = 10. Double 5 is 10.",
@@ -261,7 +269,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/standard-post.pdf",
      "key": "k-multiplication-and-division/standard-post-key.pdf",
      "pages": 3,
@@ -273,8 +281,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -283,13 +293,13 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-1.png",
@@ -310,6 +320,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -347,8 +359,10 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Make the same again. Complete.",
-       "form_prompt": "Make the same again. Complete. Double 2 is ___ .",
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -359,8 +373,8 @@
        "paper_answer": "Double 2 is 4",
        "answer_full": "Double 2 is 4.",
        "points": 1,
-       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
@@ -383,6 +397,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Make the same again. Complete.",
        "form_prompt": "Make the same again. Complete. Double 4 is ___ .",
        "form": "as on paper",
@@ -477,7 +493,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/priority-pre.pdf",
      "key": "k-multiplication-and-division/priority-pre-key.pdf",
      "pages": 2,
@@ -489,6 +505,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -525,6 +543,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -562,8 +582,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -572,13 +594,13 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-3.png",
@@ -596,7 +618,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/priority-post.pdf",
      "key": "k-multiplication-and-division/priority-post-key.pdf",
      "pages": 2,
@@ -608,6 +630,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -645,6 +669,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -681,6 +707,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back in 10s. Complete the track.",
        "form_prompt": "Count back in 10s. Complete the track.",
        "form": "as on paper",
@@ -688,8 +716,7 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10",
-        "50; 30; 10"
+        "50, 30, 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",
@@ -776,7 +803,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/essential-pre.pdf",
      "key": "k-multiplication-and-division/essential-pre-key.pdf",
      "pages": 2,
@@ -788,6 +815,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Fill the track. Count back in 10s.",
        "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -824,6 +853,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
        "form": "as on paper",
@@ -861,8 +892,10 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them.",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -871,13 +904,13 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "20 altogether",
-       "answer_full": "2 groups of 10. 20 altogether.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-3.png",
@@ -895,7 +928,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/essential-post.pdf",
      "key": "k-multiplication-and-division/essential-post-key.pdf",
      "pages": 2,
@@ -907,6 +940,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "How many counters?",
        "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -944,6 +979,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -980,6 +1017,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Count back in 10s. Complete the track.",
        "form_prompt": "Count back in 10s. Complete the track.",
        "form": "as on paper",
@@ -987,8 +1026,7 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10",
-        "50; 30; 10"
+        "50, 30, 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",

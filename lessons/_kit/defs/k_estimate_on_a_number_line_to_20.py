@@ -45,7 +45,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Find halfway on the 10 to 20 line.", svg=kline(10, 20, 1, boxes=(H,)), a="15",
              notes="Read the ends: 10 and 20. Count the marks from each end to the middle: 15. “15 is halfway.”"),
-        dict(wide=True, prompt="Use the top line. Estimate 13 and 19.",
+        dict(wide=True, prompt="3 is like 13. 9 is like 19. Draw arrows for 13 and 19 on the bottom line.",
              svg=stack2(kline(0, 10, 1, label_list=[0, 3, 5, 9, 10], arrows=[(3, ""), (9, "")]), kdraw(10, 20, 10, label_list=[10, 15, 20], room=72)),
              a="13 goes under the 3. 19 goes under the 9, close to 20.",
              notes="The lines are the same length. 3 is before halfway, so 13 is before 15. 9 is next to 10, so 19 is next to 20."),
