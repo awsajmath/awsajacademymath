@@ -65,6 +65,7 @@ h1{{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 
 .look{{border:1.6px dashed {BLUE};border-radius:3mm;padding:2mm 4mm;display:flex;align-items:center;gap:6mm;font-size:20px}}
 .look .lb{{font-family:Lexend;font-weight:700;color:{BLUE};font-size:15px}}
 .fam{{margin-top:auto;border-top:1.5px dashed #999;padding-top:1.5mm;display:flex;gap:5mm;align-items:center;font-size:13px;color:#444}}
+.fam ~ .foot{{display:none}}
 .fold{{flex:1;display:flex;gap:3mm;flex-wrap:wrap;transform:rotate(180deg);font-size:12px;color:#666}}
 .foot{{position:absolute;left:11mm;right:11mm;bottom:3mm;font-size:10px;color:#888;display:flex;justify-content:space-between}}
 .icons{{display:flex;gap:3mm;align-items:center}}
@@ -349,7 +350,7 @@ def g2_homework(level, key):
     p2 = f'<div class="grid" style="grid-template-columns:{cols}">{a}{b}{c}</div>'
     # Part 3 long ago: several domains
     if core:
-        d = card(n + 4, f'<div class="q">What time is it?</div><div class="vis">{clk(4, 30, .72)}</div>' + choices([('A', '4:30'), ('B', '5:30'), ('C', '6:20')], 'A', key),
+        d = card(n + 4, f'<div class="q">What time is it?</div><div class="vis">{clk(4, 30, .95)}</div>' + choices([('A', '4:30'), ('B', '5:30'), ('C', '6:20')], 'A', key),
                  '<b>G1 Time</b>. B = the next number; C = read the hands the wrong way round.', key)
         e = card(n + 5, '<div class="q">Circle one half.</div>' + circle_row([shape('rect_unequal', 38), shape('rect_half', 38), shape('rect_quarter', 38)], 1, key, 0),
                  '<b>G1 Fractions</b>. First shape = 2 parts, not equal; third = one quarter.', key)
