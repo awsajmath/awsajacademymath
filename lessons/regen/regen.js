@@ -222,20 +222,20 @@
   }
   // Number line: ticks, labels only where given, a down arrow on one tick.
   function numberLine(start, step, count, labels, arrowAt) {
-    var W = 620, L = 30, R = W - 30, y = 70, body = '', u = (R - L) / count;
+    var W = 620, L = 56, R = W - 56, y = 74, body = '', u = (R - L) / count;
     body += '<line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (R + 14) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
     for (var i = 0; i <= count; i++) {
       var x = L + i * u, big = labels.indexOf(i) >= 0;
       body += '<line x1="' + x + '" y1="' + (y - (big ? 12 : 8)) + '" x2="' + x + '" y2="' + (y + (big ? 12 : 8)) + '" stroke="#222" stroke-width="' + (big ? 2.5 : 1.8) + '"/>';
-      if (big) body += '<text x="' + x + '" y="' + (y + 36) + '" text-anchor="middle" font-size="20" font-family="Andika,sans-serif">' + fmt(start + i * step) + '</text>';
+      if (big) body += '<text x="' + x + '" y="' + (y + 44) + '" text-anchor="middle" font-size="30" font-weight="700" font-family="Andika,sans-serif">' + fmt(start + i * step) + '</text>';
     }
     if (arrowAt != null) {
       var ax = L + arrowAt * u;
       // the shaft ends exactly where the arrowhead's base starts
-      body += '<line x1="' + ax + '" y1="8" x2="' + ax + '" y2="' + (y - 26) + '" stroke="#1F4E8C" stroke-width="3.5"/>' +
-        '<polygon points="' + (ax - 9) + ',' + (y - 26) + ' ' + (ax + 9) + ',' + (y - 26) + ' ' + ax + ',' + (y - 13) + '" fill="#1F4E8C"/>';
+      body += '<line x1="' + ax + '" y1="8" x2="' + ax + '" y2="' + (y - 30) + '" stroke="#1F4E8C" stroke-width="5"/>' +
+        '<polygon points="' + (ax - 12) + ',' + (y - 30) + ' ' + (ax + 12) + ',' + (y - 30) + ' ' + ax + ',' + (y - 14) + '" fill="#1F4E8C"/>';
     }
-    return svgWrap(W, 112, body, 'number line');
+    return svgWrap(W, 128, body, 'number line');
   }
   // Place value chart with hops (variant 1b): the leading digit hops p places.
   function hopsChart(numStr, p, dir, cols) {
@@ -388,7 +388,7 @@
       steps.push({ text: 'Read the new number.', change: fmt(v.m), say: fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.' });
       var r = mulberry(v.ctx || 1);
       return {
-        prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)],
+        prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)], focus: v.pic ? '' : fmt(v.n),
         story: P.story ? storyName(r) + ' makes ' + fmt(v.n) + ' with ' + (v.n <= 999 ? 'blocks' : 'counters') + '.' : '',
         steps: steps,
         mistake: (dir === 'more' ? fmt(v.n + (k ? P.delta / 10 : 10)) : fmt(Math.max(0, v.n - (k ? P.delta / 10 : 10)))) + ' = the wrong place changed.',
@@ -673,7 +673,7 @@
         { text: 'Look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
         { text: 'Write the rounded number.', change: fmt(v.ans), say: fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.ans) + '.' }];
       return {
-        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', ans: [fmt(v.ans)], steps: steps,
+        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', ans: [fmt(v.ans)], focus: fmt(v.n), steps: steps,
         mistake: fmt(v.ans === lo ? hi : lo) + ' = rounded the wrong way.', meta: { n: v.n, ans: v.ans, max: v.n }
       };
     }
@@ -704,7 +704,7 @@
         { text: 'Name its place.', change: PLACE[v.k], say: 'The ' + d + ' is in the ' + PLACE[v.k] + ' place.' },
         { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '.', change: fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '.' }];
       return {
-        prompt: 'What is the value of the ' + d + ' in ' + fmt(v.n) + '?', picture: v.chart ? pvChart(v.n) : '', ans: [fmt(val)], steps: steps,
+        prompt: 'What is the value of the ' + d + ' in ' + fmt(v.n) + '?', picture: v.chart ? pvChart(v.n) : '', ans: [fmt(val)], focus: v.chart ? '' : fmt(v.n), steps: steps,
         mistake: d + ' = the digit, not its value.', meta: { n: v.n, k: v.k, max: v.n, pic: !!v.chart }
       };
     }
@@ -752,7 +752,7 @@
       return {
         prompt: 'Find ' + fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + '.', frame: fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + ' = []',
         picture: hopsChart(v.a, p, left ? 'left' : 'right', cols), ans: [fmtDec(v.ans)], steps: steps,
-        mistake: (left ? fmtDec(v.a) + '0' : fmtDec(v.a)) + ' = the digits did not move ' + p + ' places.',
+        mistake: (left ? fmtDec(v.a) + '0' : fmtDec(v.a)) + ' = the digits did not move ' + p + (p > 1 ? ' places.' : ' place.'),
         meta: { a: Number(v.a), ans: Number(v.ans), dec: /\./.test(v.a + v.ans), max: Math.max(Number(v.a), Number(v.ans)), sig: String(v.a).replace(/[.,0]/g, '').length }
       };
     }
@@ -873,7 +873,7 @@
     var a = answerFrom(core.ans, core.join);
     var p = {
       type: type, grade: P.grade, gradeLabel: GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
-      title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '',
+      title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '', focus: core.focus || '',
       answer: a.answer, answerParts: a.answerParts, answerDigits: a.answerDigits, boxes: a.boxes,
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,
       steps: core.steps, meta: core.meta, leak: core.leak || '', readAloud: [core.story, core.prompt, (core.frame || '').replace(/\[\]/g, 'blank')].filter(Boolean).join(' ')
