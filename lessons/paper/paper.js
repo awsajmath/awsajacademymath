@@ -268,7 +268,15 @@
       next: ['A problem most students missed: reteach it with its lesson (If stuck) before today\'s lesson.'],
       stuck: 'Say or show the first step. Reteach with its lesson if it is still hard.' },
     homework: { name: 'homework', col: '#6A4C93' },
-    review: { name: 'review lesson sheet', col: '#2E7D32' }
+    review: { name: 'review lesson sheet', col: '#2E7D32' },
+    // the lesson's Exit ticket as its own short paper (Tim, 4 Dec): half page, key, can feed a Form
+    'exit-ticket': { name: 'exit ticket', col: '#444444',
+      launch: ['Say: "Exit ticket. Show me what you learned today. Point, say or write."'],
+      routine: ['Students work alone, 3 to 5 minutes. Read each question aloud if needed.', 'Collect the tickets, or go over them on the board.'],
+      access: 'Point, say or write: every answer counts. The adult writes what the student says or shows.',
+      going_over: 'Go over each question with Show steps, then Show answer.',
+      next: ['Sort the tickets: got it, nearly, not yet. "Not yet": reteach with the lesson\'s I Do and We Do tomorrow (small group).'],
+      stuck: 'Say: "Show me with your finger." Note it; reteach tomorrow.' }
   };
   ['weekly-quiz', 'preskills', 'pre-assessment'].forEach(k => { KIND[k] = Object.assign({}, KIND.assessment, KIND[k]); });
   ['homework', 'review'].forEach(k => { KIND[k] = Object.assign({}, KIND['warm-up'], KIND[k]); });

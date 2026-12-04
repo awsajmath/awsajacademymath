@@ -38,7 +38,7 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 }
 ```
 
-`sections` is optional: a flat `"items": [...]` works too. `paper.kind` is one of `assessment`, `pre-assessment`, `preskills`, `weekly-quiz`, `warm-up`, `homework`, `review`; it picks the default teacher wording and the slide color. All paths are site paths from the repository root (with or without a leading `/`).
+`sections` is optional: a flat `"items": [...]` works too. `paper.kind` is one of `assessment`, `pre-assessment`, `preskills`, `weekly-quiz`, `warm-up`, `homework`, `review`, `exit-ticket` (the lesson's Exit ticket as its own short paper, `lessons/papers/<slug>/exit.json`, written by the lesson render); it picks the default teacher wording and the slide color. All paths are site paths from the repository root (with or without a leading `/`).
 
 ## One item (one slide)
 
@@ -92,3 +92,6 @@ From these sources, `help` and `read_aloud` become the teacher wording, `picture
 - Teacher wording per question (Guide): Introduce, Say (the read-aloud line), ELL access, Tier 2-3 access, If stuck (the source lesson), and in the key view "Going over it" with the steps.
 - Concrete/visual access card (picture way and hands-on way, with the tools), and a No writing access strip (point or say; the adult records what the student shows).
 - The Sheet view shows the paper PDF (student view) or the key PDF (key view).
+
+## Lesson papers and the part bar
+A lesson's papers live in `lessons/papers/<lesson-slug>/`: `warmup-core.json`, `warmup-support.json`, `homework-core.json`, `homework-support.json` (landed by `lessons/_kit/land_papers.py` from the warm-up builder) and `exit.json` (kind `exit-ticket`, written on every lesson render). `parts.json` (format `awsaj-parts/1`) lists them for the part bar, in lesson order (Warm-up, Exit ticket, Homework): `{lesson, parts: [{key, name, slides, levels: {core, support}}]}`, `slides` = questions + the title slide. After a render that writes `exit.json`, run `python3 lessons/_kit/land_papers.py --parts-only`. A deck opens at `lessons/paper/?src=<path>&back=lessons/<slug>/`; the paper player then sets `LESSON.partsNav` (`[{key, name, url, slides, level, levels, current}]`, the lesson first).
