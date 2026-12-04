@@ -77,21 +77,28 @@
     },
     // take the last move back: walk the moves again from the start, all but the last
     back(s) { const log = s.log.slice(0, -1); this.home(s); log.forEach(m => this.move(s, m === 'back' ? 'b' : m)); },
-    // Show steps: the route a part at a time ("3 down"), the last shows the moves and where it ends up; with no character,
-    // each point to plot
+    // Show steps: the route one square at a time (the character and its square lit, where it is now), or a part at a
+    // time on a long route; the last says where it ends up. With no character, each point to plot, lit
     steps(ctx) {
-      const s = ctx.s;
-      if (this.noChar(s)) return s.hidden.slice(0, 10).map(p => ({ say: `Plot (${p[0]}, ${p[1]}): ${p[0]} across, then ${p[1]} up`, run: S => { if (!S.plotted.some(q => q[0] === p[0] && q[1] === p[1])) S.plotted.push([p[0], p[1]]); } }));
+      const s = ctx.s, cell = (x, y) => `[data-cell="${x}_${y}"]`;
+      if (this.noChar(s)) return s.hidden.slice(0, 10).map(p => ({ say: `Plot (${p[0]}, ${p[1]}): ${p[0]} across, then ${p[1]} up`, hi: cell(p[0], p[1]), run: S => { if (!S.plotted.some(q => q[0] === p[0] && q[1] === p[1])) S.plotted.push([p[0], p[1]]); } }));
       let list = s.route && T2().parseRoute ? T2().parseRoute(s.route) : [];
       if (!list.length && s.goal) { const S = JSON.parse(JSON.stringify(s)); this.home(S); this.goTo(S, s.goal[0], s.goal[1]); list = S.log.map(m => m === 'back' ? 'b' : m); }
       if (!list.length) return [];
       const grp = []; list.forEach(m => { const l = grp[grp.length - 1]; if (l && l[0] === m) l[1]++; else grp.push([m, 1]); });
       const say = (m, n) => m === 'L' ? (n > 1 ? `Turn left ${n} times` : 'Turn left') : m === 'R' ? (n > 1 ? `Turn right ${n} times` : 'Turn right') : m === 'f' ? `${n} forward` : m === 'b' ? `${n} back` : `${n} ${m}`;
-      const G = grp.length > 10 ? [grp.slice(0, 9), grp.slice(9)] : null, groups = G ? G[0].concat([['*', G[1]]]) : grp;
-      return groups.map(([m, n], i) => ({
-        say: m === '*' ? n.map(([a, b]) => say(a, b)).join(', ') : say(m, n),
-        run: S => { if (!i) this.home(S); (m === '*' ? n : [[m, n]]).forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S, a); }); if (i === groups.length - 1) { S.rev.m = true; S.rev.p = true; } },
-      }));
+      // the parts: each square (a short route), else each run of one move, else the first 9 runs and the rest together
+      let parts;
+      if (list.length <= 10) { parts = []; grp.forEach(([m, n]) => { for (let k = 1; k <= n; k++) parts.push({ moves: [[m, 1]], say: say(m, k) }); }); }
+      else if (grp.length <= 10) parts = grp.map(([m, n]) => ({ moves: [[m, n]], say: say(m, n) }));
+      else parts = grp.slice(0, 9).map(([m, n]) => ({ moves: [[m, n]], say: say(m, n) })).concat([{ moves: grp.slice(9), say: grp.slice(9).map(([a, b]) => say(a, b)).join(', ') }]);
+      const S0 = JSON.parse(JSON.stringify(s)); this.home(S0);
+      return parts.map((p, i) => {
+        p.moves.forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S0, a); });
+        const at = this.posText(S0), x = S0.x, y = S0.y, last = i === parts.length - 1;
+        return { say: `${p.say}: ${s.coords ? 'at ' : ''}${at}${last ? `. It ends at ${at}` : ''}`, hi: ['[data-char]', cell(x, y)],
+          run: S => { if (!i) this.home(S); p.moves.forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S, a); }); if (last) { S.rev.m = true; S.rev.p = true; } } };
+      });
     },
     home(s) { s.x = s.st[0]; s.y = s.st[1]; s.h = s.h0; s.log = []; s.trail = [s.st.slice()]; },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, coords: s.coords, cols: s.C, rows: s.R, start: s.st, at: [s.x, s.y], face: WORD[s.h], moves: moveText(s.log), log: s.log.slice(), items: s.items.length, hidden: s.hidden.length, plotted: s.plotted.slice(), goal: s.goal, atGoal: !!(s.goal && s.goal[0] === s.x && s.goal[1] === s.y), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

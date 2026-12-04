@@ -69,11 +69,16 @@
       if (can(s) && ctx.shown('ok')) out.push(this.read(ctx)[0].val);
       return out;
     },
-    // Show steps: fill one box at a time with its cards, then check them
+    // Show steps: up to 9 cards, one card at a time (lit, into its box, how many are in that box now); more, one box at a
+    // time; then how many are in each box
     steps(ctx) {
       const s = ctx.s; if (!can(s)) return [];
-      const out = s.groups.map((g, k) => { const ids = s.items.map((_, i) => i).filter(i => right(s, i) === k); return ids.length ? { say: `${g}: ${ids.map(i => s.items[i]).join(', ')}`, run: S => { ids.forEach(i => { S.where[i] = k; }); } } : null; }).filter(Boolean);
-      return out.slice(0, 9).concat([{ say: 'Check each card', run: S => { S.rev.ok = true; } }]);
+      const ids = s.items.map((_, i) => i).filter(i => right(s, i) >= 0 && right(s, i) < s.groups.length), out = [], cnt = s.groups.map(() => 0);
+      if (ids.length <= 9) ids.forEach(i => { const k = right(s, i); cnt[k]++; const c = cnt[k];
+        out.push({ say: `${s.items[i]} goes in ${s.groups[k]}: ${c} in ${s.groups[k]}`, hi: `[data-card="${i}"]`, run: S => { S.where[i] = k; } }); });
+      else { let tot = 0; s.groups.forEach((g, k) => { const box = ids.filter(i => right(s, i) === k); if (!box.length) return; const prev = tot; tot += box.length; cnt[k] = box.length;
+        out.push({ say: `${g}: ${box.map(i => s.items[i]).join(', ')}. ${prev ? `${prev} + ${box.length} = ${tot}` : box.length} sorted`, hi: [`[data-box="${k}"] .w4-sbox`].concat(box.map(i => `[data-card="${i}"]`)), run: S => { box.forEach(i => { S.where[i] = k; }); } }); }); }
+      return out.slice(0, 9).concat([{ say: s.groups.map((g, k) => `${g}: ${cnt[k]}`).join('. '), hi: s.groups.map((_, k) => `[data-box="${k}"] .w4-sbox`), run: S => { S.rev.ok = true; } }]);
     },
     answer(ctx, on) { const s = ctx.s; if (!can(s)) return; if (on) { s.whereBefore = s.where.slice(); s.where = s.items.map((_, i) => right(s, i)); } else if (s.whereBefore) { s.where = s.whereBefore; delete s.whereBefore; } },
     summary: ctx => { const s = ctx.s; return { items: s.items.slice(), groups: s.groups.slice(), where: s.where.slice(), right: s.items.map((_, i) => right(s, i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

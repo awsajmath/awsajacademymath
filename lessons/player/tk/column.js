@@ -92,7 +92,15 @@
     // what the model shows (tools_touch_test): the two numbers (in the columns) and, at the last step, the answer
     shows(ctx) { const s = ctx.s, m = model(ctx), out = [s.a, s.b].filter(Boolean); if (m && ((s.mode === 'steps' && s.k >= m.steps.length - 1) || ctx.shown('r'))) out.push(String(m.answer)); return out; },
     // Show steps: the method's own steps, in the school's words
-    steps(ctx) { const s = ctx.s, m = model(ctx); if (!m || s.mode !== 'steps') return []; return m.steps.slice(1).map((st, i) => ({ say: st.cap, run: S => { S.k = i + 1; } })); },
+    // (Tim, 4 Dec) each step lights its column (or the new digits), and for + and − says the answer so far
+    steps(ctx) {
+      const s = ctx.s, m = model(ctx); if (!m || s.mode !== 'steps') return [];
+      const run = (s.op === '+' || s.op === '-') && !/\./.test(s.a + s.b), last = m.steps.length - 1;
+      const sofar = k => { const a = m.items.filter(it => it.k === 'ans' && !it.pre && it.s <= k); if (!a.length) return ''; const r = Math.max(...a.map(it => it.r)); return a.filter(it => it.r === r).sort((x, y) => x.c - y.c).map(it => it.t).join(''); };
+      const hi = ctx2 => ctx2.v.box.querySelector('.cm-band') ? '.cm-band' : '.cm-new';
+      return m.steps.slice(1).map((st, i) => { const k = i + 1, f = run && k < last ? sofar(k) : '';
+        return { say: st.cap + (f ? ` So far: ${f}.` : ''), run: S => { S.k = k; }, hi }; });
+    },
     note(ctx) {
       const s = ctx.s, m = model(ctx); if (!m) return `<span class="cm-err">${esc(ctx._err)}</span>`;
       let o = '';

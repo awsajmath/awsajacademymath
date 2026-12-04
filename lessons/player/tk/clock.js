@@ -112,26 +112,29 @@
       else if (cfg.digital === true && hit(parseTime(cfg.time))) delete cfg.digital;
       return cfg;
     },
-    // Show steps: the short hand, the long hand, the time; two clocks: hop to each o'clock, then the time between
+    // Show steps: the short hand, the long hand, the time (each lit); two clocks: the start, each hop on the time line
+    // (lit, with the minutes so far), then the end
     steps(ctx) {
       const s = ctx.s;
       if (s.ts.length < 2) {
         const t = s.ts[0], hr = h12(t), mm = t % 60;
         return [
-          { say: mm ? `The short hand is just past ${hr}` : `The short hand points to ${hr}`, run: S => { S.rev.hands = true; } },
-          { say: !mm ? 'The long hand points to 12: o\'clock' : mm % 5 ? `The long hand shows ${mm} minutes` : `The long hand points to ${mm / 5}: count by fives to ${mm} minutes`, run: () => { } },
-          { say: `It is ${clockTxt(t, s.ap)}`, run: S => { S.rev.d0 = true; } }];
+          { say: mm ? `The short hand is just past ${hr}: ${hr} hours` : `The short hand points to ${hr}: ${hr} o'clock`, hi: '[data-hand="h0"]', run: S => { S.rev.hands = true; } },
+          { say: !mm ? 'The long hand points to 12: 0 minutes' : mm % 5 ? `The long hand shows ${mm} minutes. ${hr} hours and ${mm} minutes` : `The long hand points to ${mm / 5}: ${mm / 5} × 5 = ${mm} minutes`, hi: '[data-hand="m0"]', run: () => { } },
+          { say: mm ? `${hr} hours and ${mm} minutes: it is ${clockTxt(t, s.ap)}` : `It is ${hr} o'clock: ${clockTxt(t, s.ap)}`, hi: '[data-q="d0"]', run: S => { S.rev.d0 = true; } }];
       }
       const pts = hopPts(s), n = pts.length - 1, [a, z] = span(s);
       // hops: each one a step (at most 7); a long time: the first hop, the whole hours together, the last hop
       const groups = n <= 7 ? pts.slice(1).map((_, k) => [k + 1, k + 1]) : [[1, 1], [2, n - 1], [n, n]];
-      const out = [{ say: `Start at ${clockTxt(a, s.ap)}`, run: S => { S.rev.d0 = true; } }];
-      groups.forEach(([k0, k1]) => {
-        const d = pts[k1] - pts[k0 - 1], last = k1 === n;
-        out.push({ say: `${minsTxt(d)} ${last && s.endQ ? 'more' : 'to'} ${last && s.endQ ? `makes ${clockTxt(pts[k1], false)}` : clockTxt(pts[k1], false)}`,
-          run: S => { for (let k = k0; k <= k1; k++) S.rev['s' + k] = true; } });
+      const out = [{ say: `Start at ${clockTxt(a, s.ap)}`, hi: ['[data-face="0"]', '[data-q="d0"]'], run: S => { S.rev.d0 = true; } }];
+      let tot = 0;
+      groups.forEach(([k0, k1], gi) => {
+        const d = pts[k1] - pts[k0 - 1], last = k1 === n, prev = tot; tot += d;
+        const hops = []; for (let k = k0; k <= k1; k++) hops.push(`[data-hop="${k}"]`);
+        out.push({ say: `${minsTxt(d)} ${last && s.endQ ? 'more makes' : 'to'} ${clockTxt(pts[k1], false)}${gi ? `. ${prev} + ${d} = ${tot} minutes` : ''}`,
+          hi: hops, run: S => { for (let k = k0; k <= k1; k++) S.rev['s' + k] = true; } });
       });
-      out.push({ say: s.endQ ? `It ends at ${clockTxt(z, s.ap)}` : `${minsTxt(z - a)} in all`, run: S => { S.rev.el = true; S.rev.d1 = true; S.rev.hands1 = true; } });
+      out.push({ say: s.endQ ? `It ends at ${clockTxt(z, s.ap)}` : `${minsTxt(z - a)} in all`, hi: s.endQ ? ['[data-face="1"]', '[data-q="d1"]'] : '[data-q="el"]', run: S => { S.rev.el = true; S.rev.d1 = true; S.rev.hands1 = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { times: s.ts.map(t => clockTxt(t, s.ap)), ts: s.ts.slice(), hands: s.hands, endQ: !!s.endQ, dig: s.dig, cur: s.cur, between: s.ts.length > 1 ? span(s)[1] - span(s)[0] : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -180,8 +183,9 @@
           if (on || k === pts.length - 1) g += `<text class="w2-ink" x="${px(t)}" y="${ly + 34}" font-size="${small ? 18 : 24}" text-anchor="middle" dominant-baseline="middle" font-weight="${on ? 400 : 700}">${on ? clockTxt(t, false) : '?'}</text>`;
           if (k && (endOn || ctx.shown('s' + k))) {
             const x1 = px(pts[k - 1]), x2 = px(t), bend = -Math.min(60, (x2 - x1) * 0.45);
-            g += W2.arrow(x1 + 3, ly - 6, x2 - 3, ly - 6, { bend, head: 14, w: 3.5, cls: 'ck-hop' });
+            g += `<g data-hop="${k}">` + W2.arrow(x1 + 3, ly - 6, x2 - 3, ly - 6, { bend, head: 14, w: 3.5, cls: 'ck-hop' });
             if (pts.length <= 8) { const [mx, my] = W2.arrowMid(x1, ly - 6, x2, ly - 6, bend); g += W2.qbox(mx, my - 18, Math.max(64, Math.min(110, x2 - x1 - 6)), 34, 's' + k, ctx.shown('s' + k) || ctx.shown('el'), (t - pts[k - 1]) + ' min', 18); }
+            g += '</g>';
           }
         });
         // the time between: a "?" under the time line (given when the end time is the "?")

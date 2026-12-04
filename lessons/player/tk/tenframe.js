@@ -68,13 +68,24 @@
         { t: 'btn', k: 'empty', label: 'Empty every frame', ic: 'trash', opt: true, dis: !n, why: 'The frames are empty', run: () => { s.f = s.f.map(() => 0); s.col = {}; } },
       ];
     },
-    // Show steps: count the full rows in fives, then the empty boxes (how many more make 10)
+    // Show steps: one row of 5 at a time (lit, with the running total), a frame at a time when there are many rows,
+    // then the empty boxes (how many more make 10)
     steps(ctx) {
       const s = ctx.s, n = N(s); if (!n) return [];
-      const fives = []; for (let k = 5; k <= n; k += 5) fives.push(k);
-      const say1 = fives.length && n > 5 ? `Count in fives: ${fives.join(', ')}${n % 5 ? `, then ${fives.length ? 'on to ' : ''}${n}` : ''}` : `Count the counters: ${n}`;
+      const z = per(s), pl = (k, w) => `${k} ${w}${k === 1 ? '' : 's'}`, rows = [];
+      for (let r = 0; r * 5 < s.f.length; r++) { const ids = []; for (let i = r * 5; i < r * 5 + 5 && i < s.f.length; i++) if (s.f[i]) ids.push(i); if (ids.length) rows.push({ ids, name: `Row ${r + 1}` }); }
+      let parts = rows;
+      if (rows.length > 8) { parts = []; for (let fi = 0; fi < s.nf; fi++) { const ids = []; for (let i = fi * z; i < fi * z + z; i++) if (s.f[i]) ids.push(i); if (ids.length) parts.push({ ids, name: `Frame ${fi + 1}` }); } }
+      let tot = 0;
+      const out = parts.map((p, k) => {
+        const prev = tot, c = p.ids.length, last = k === parts.length - 1; tot += c;
+        return { say: `${p.name}: ${pl(c, 'counter')}${k ? `. ${prev} + ${c} = ${tot}` : ''}`, hi: p.ids.map(i => `[data-ctr="${i}"]`), run: S => { if (last) S.rev.n = true; } };
+      });
       const to = s.five && s.nf === 1 ? 5 : Math.max(10, Math.ceil(n / 10) * 10), more = to - n;
-      return [{ say: say1, run: S => { S.rev.n = true; } }, { say: more ? `${more} more make ${to}` : `${n} fills the frame${n > 10 ? 's' : ''}`, run: S => { S.rev.m = true; } }];
+      const empty = []; for (let i = 0; i < Math.min(to, s.f.length) && empty.length < more; i++) if (!s.f[i]) empty.push(i);
+      out.push({ say: more ? `${pl(more, 'empty box')}: ${n} + ${more} = ${to}. ${more} more make ${to}` : `${n} fills the frame${n > 10 ? 's' : ''}`,
+        hi: more ? empty.map(i => `[data-box="${i}"]`) : '[data-ctr]', run: S => { S.rev.n = true; S.rev.m = true; } });
+      return out;
     },
     grow(s, need) { const z = per(s); while (s.f.length < need && s.nf < 10) { s.nf++; s.f = s.f.concat(new Array(z).fill(0)); } },
     setN(s, v) {    // v counters, filled in order (keeps the counters that stay)

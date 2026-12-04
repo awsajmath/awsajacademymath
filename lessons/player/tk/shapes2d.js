@@ -197,23 +197,28 @@
       if (hit >= 0) cfg.cur = hit;
       return cfg;
     },
-    // Show steps: count the sides, then the corners (one shape), or each shape in turn (the picked one last)
+    // Show steps: one shape: each side lit and counted (the running count), then the corners, the lines of symmetry and
+    // the right angles; more shapes: each shape in turn, lit (the picked one last)
     steps(ctx) {
-      const s = ctx.s, all = G => [G.sides.map((_, j) => j), G.verts.map((_, j) => j)], pl = (n, w) => `${n} ${w}${n === '1' ? '' : 's'}`;
+      const s = ctx.s, all = G => [G.sides.map((_, j) => j), G.verts.map((_, j) => j)], pl = (n, w) => `${n} ${w}${String(n) === '1' ? '' : 's'}`;
       const nm = i => s.hideNames && !ctx.shown('n' + i) ? `Shape ${i + 1}` : nameOf(s.shapes[i]).replace(/^./, c => c.toUpperCase());
       if (s.shapes.length === 1) {
-        const sh = s.shapes[0], G = geom(sh.n, sh.reg), f = G.info, [sm, vm] = all(G), list = n => Array.from({ length: Math.min(+n, 12) }, (_, k) => k + 1).join(', ');
-        const out = [
-          { say: G.curve === 'circle' || G.curve === 'oval' ? `A ${nameOf(sh)} has 1 curved side` : `Count the sides: ${list(f.sides)}${G.curve ? ' (1 is curved)' : ''}`, run: S => { S.shapes[0].sm = sm.slice(); S.rev.s0 = true; } },
-          { say: +f.verts ? `Count the corners: ${list(f.verts)}` : 'A curve has no corners: 0 corners', run: S => { S.shapes[0].vm = vm.slice(); S.rev.v0 = true; } }];
-        if (s.opt.sym || sh.sym) out.push({ say: f.sym === 'many' ? 'Fold on any line through the middle: it has many lines of symmetry' : `Fold on each dashed line: ${pl(f.sym, 'line')} of symmetry`, run: S => { S.shapes[0].sym = true; S.rev.y0 = true; } });
-        if (s.opt.ang && !G.curve) out.push({ say: `${pl(String(f.right), 'right angle')}`, run: S => { S.shapes[0].ang = vm.slice(); S.rev.a0 = true; } });
+        const sh = s.shapes[0], G = geom(sh.n, sh.reg), f = G.info, [sm, vm] = all(G), list = n => Array.from({ length: Math.min(+n, 12) }, (_, k) => k + 1).join(', '), out = [];
+        const ns = G.sides.length, round = G.curve === 'circle' || G.curve === 'oval';
+        if (round) out.push({ say: `A ${nameOf(sh)} has 1 curved side`, hi: '[data-s="0"] [data-side]', run: S => { S.shapes[0].sm = sm.slice(); S.rev.s0 = true; } });
+        else if (ns <= 6) sm.forEach(j => out.push({ say: j ? `Side ${j + 1}: ${j} + 1 = ${pl(j + 1, 'side')}` : 'Side 1: 1 side', hi: `[data-s="0"] [data-side="${j}"]`,
+          run: S => { S.shapes[0].sm = sm.slice(0, j + 1); if (j === ns - 1) S.rev.s0 = true; } }));
+        else out.push({ say: `Count the sides: ${list(f.sides)}${G.curve ? ' (1 is curved)' : ''}`, hi: '[data-s="0"] [data-side]', run: S => { S.shapes[0].sm = sm.slice(); S.rev.s0 = true; } });
+        out.push({ say: +f.verts ? `Count the corners: ${list(f.verts)}. ${pl(f.verts, 'corner')}` : 'A curve has no corners: 0 corners', hi: +f.verts ? '[data-s="0"] .sh-vx' : '[data-s="0"] .sh-body', run: S => { S.shapes[0].vm = vm.slice(); S.rev.v0 = true; } });
+        if (s.opt.sym || sh.sym) out.push({ say: f.sym === 'many' ? 'Fold on any line through the middle: it has many lines of symmetry' : `Fold on each dashed line: ${pl(f.sym, 'line')} of symmetry`, hi: '[data-s="0"] .sh-sym', run: S => { S.shapes[0].sym = true; S.rev.y0 = true; } });
+        if (s.opt.ang && !G.curve) out.push({ say: `${pl(String(f.right), 'right angle')}`, hi: '[data-s="0"] .sh-rt', run: S => { S.shapes[0].ang = vm.slice(); S.rev.a0 = true; } });
         return out;
       }
       const order = s.shapes.map((_, i) => i).filter(i => i !== s.cur).concat([s.cur]);
       return order.slice(-8).map(i => {
         const sh = s.shapes[i], G = geom(sh.n, sh.reg), f = G.info, [sm, vm] = all(G), sy = s.opt.sym || sh.sym;
         return { say: `${nm(i)}: ${pl(f.sides, G.curve === 'circle' || G.curve === 'oval' ? 'curved side' : 'side')} and ${pl(f.verts, 'corner')}${sy ? `, ${f.sym === 'many' ? 'many' : f.sym} line${f.sym === '1' ? '' : 's'} of symmetry` : ''}`,
+          hi: `[data-s="${i}"] .sh-body`,
           run: S => { const T = S.shapes[i]; S.cur = i; T.sm = sm.slice(); T.vm = vm.slice(); S.rev['s' + i] = true; S.rev['v' + i] = true; if (sy) { T.sym = true; S.rev['y' + i] = true; } } };
       });
     },

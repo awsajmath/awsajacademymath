@@ -78,14 +78,16 @@
       if (ctx.shown('k')) out.push(String(pairs(s.n).length));
       return out;
     },
-    // Show steps: each pair built as an array (a few at a time when there are many), then how many pairs
+    // Show steps: each pair (its card lit) built as an array, with how many pairs so far (a few at a time when there are
+    // many), then how many pairs
     steps(ctx) {
-      const s = ctx.s, ps = pairs(s.n), per = Math.ceil(ps.length / 8), out = [];
+      const s = ctx.s, ps = pairs(s.n), per = Math.ceil(ps.length / 8), out = [], pl = k => `${k} ${k === 1 ? 'pair' : 'pairs'}`;
       for (let i = 0; i < ps.length; i += per) {
-        const grp = ps.slice(i, i + per), last = grp[grp.length - 1];
-        out.push({ say: grp.map(p => `${p[0]} ${p[0] === 1 ? 'row' : 'rows'} of ${p[1]}: ${p[0]} × ${p[1]} = ${s.n}`).join('. '), run: S => { grp.forEach((p, j) => { S.rev['p' + (i + j)] = true; }); S.rows = last[0]; } });
+        const grp = ps.slice(i, i + per), last = grp[grp.length - 1], k = i + grp.length;
+        out.push({ say: grp.map(p => `${p[0]} ${p[0] === 1 ? 'row' : 'rows'} of ${p[1]}: ${p[0]} × ${p[1]} = ${s.n}`).join('. ') + `. ${pl(k)} so far`,
+          hi: grp.map((_, j) => `[data-pair="${i + j}"]`).concat(['[data-arr]']), run: S => { grp.forEach((p, j) => { S.rev['p' + (i + j)] = true; }); S.rows = last[0]; } });
       }
-      out.push({ say: `${s.n} has ${ps.length} factor ${ps.length === 1 ? 'pair' : 'pairs'}`, run: S => { S.rev.k = true; } });
+      out.push({ say: `${s.n} has ${ps.length} factor ${ps.length === 1 ? 'pair' : 'pairs'}`, hi: '[data-pair]', run: S => { S.rev.k = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s, ps = pairs(s.n); return { n: s.n, rows: s.rows, pairs: ps.map(p => p.join('x')), shown: ps.map((p, i) => ctx.shown('p' + i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

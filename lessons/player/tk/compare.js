@@ -13,7 +13,8 @@
   if (!document.getElementById('tk-css-compare')) {
     const st = document.createElement('style'); st.id = 'tk-css-compare';
     st.textContent = `.wyt[data-tool="compare"] [data-ck="sign"] .wy-seg button { font-size: calc(40px * var(--z)); font-weight: 700; min-width: 84px; justify-content: center; color: var(--ink); }
-.wyt[data-tool="compare"] [data-ck="sign"] .wy-seg button[aria-pressed="true"] { color: var(--accent-ink); }`;
+.wyt[data-tool="compare"] [data-ck="sign"] .wy-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+.wyt[data-tool="compare"] svg tspan.wy-shi { fill: var(--accent); stroke-width: 2px !important; }`;
     document.head.appendChild(st);
   }
   const Q = 34, PAD = 12, GAP = 20, SB = 140;
@@ -43,34 +44,41 @@
     setN(s, k, n) { if (n < 0) return false; s[k] = n; s.sign = ''; },
     // what the model shows (tools_touch_test): both numbers, and the right sign once it is shown
     shows(ctx) { const s = ctx.s, out = [String(s.a), String(s.b)]; if (ctx.shown('s')) out.push(right(s)); return out; },
-    // Show steps: compare place by place (or the fractions), then the sign
+    // Show steps (Tim, 4 Dec): one place a step from the biggest, both digits lit, with what we know so far; then the sign
     steps(ctx) {
       const s = ctx.s, r = right(s); if (!r) return [];
       const A = String(s.a).replace(/,/g, ''), B = String(s.b).replace(/,/g, ''), va = val(s.a), vb = val(s.b), out = [];
       const pl = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
-      const dec = /^\d+(\.\d+)?$/, fr = /^\d+\/\d+$/;
-      if (r === '=') out.push(`${s.a} and ${s.b} are the same amount`);
+      const dec = /^\d+(\.\d+)?$/, fr = /^\d+\/\d+$/, nums = ['[data-num="a"] rect', '[data-num="b"] rect'];
+      const add = (say, hi) => out.push({ say, run: () => { }, hi });
+      if (r === '=') add(`${s.a} and ${s.b} are the same amount.`, nums);
       else if (dec.test(A) && dec.test(B)) {
         const [ia0, da0 = ''] = A.split('.'), [ib0, db0 = ''] = B.split('.'), ia = ia0.replace(/^0+(?=\d)/, ''), ib = ib0.replace(/^0+(?=\d)/, '');
         const big = va > vb ? s.a : s.b;
-        if (ia.length !== ib.length) out.push(`${big} has more digits${da0 || db0 ? ' before the point' : ''}, so it is greater`);
-        else if (ia.length === 1 && !da0 && !db0) out.push(towers(s) ? `The towers: ${pl(va, 'cube')} and ${pl(vb, 'cube')}` : `${Math.min(va, vb)} comes before ${Math.max(va, vb)} when we count`);
+        if (ia.length !== ib.length) add(`${big} has more digits${da0 || db0 ? ' before the point' : ''}, so it is greater.`, va > vb ? nums[0] : nums[1]);
+        else if (ia.length === 1 && !da0 && !db0) add(towers(s) ? `The towers: ${pl(va, 'cube')} and ${pl(vb, 'cube')}.` : `${Math.min(va, vb)} comes before ${Math.max(va, vb)} when we count.`, towers(s) ? ['[data-tw] .cu-c'] : nums);
         else {
           const n = Math.max(da0.length, db0.length), x = ia + da0.padEnd(n, '0'), y = ib + db0.padEnd(n, '0');
           const IP = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions', 'ten millions'], DP = ['tenths', 'hundredths', 'thousandths', 'ten thousandths'];
-          let i = 0; while (i < x.length && x[i] === y[i]) i++;
-          const place = i < ia.length ? IP[ia.length - 1 - i] : DP[i - ia.length] || 'digits';
-          if (da0 || db0) out.push('Line up the decimal points');
-          if (i > 0) out.push(`The digits before the ${place} are the same`);
-          out.push(`The ${place}: ${x[i]} ${+x[i] < +y[i] ? 'is less than' : 'is greater than'} ${y[i]}`);
+          // the digit at place i (from the left) in each number's drawn digits (no commas; the point is a digit slot)
+          const at = (k, i, i0, il, d0) => { const z = i0.length - il.length; if (i < il.length) return `[data-dg="${k}${z + i}"]`; const j = i - il.length; return j < d0.length ? `[data-dg="${k}${i0.length + 1 + j}"]` : null; };
+          const hiAt = i => [at('a', i, ia0, ia, da0), at('b', i, ib0, ib, db0)].filter(Boolean);
+          let d = 0; while (d < x.length && x[d] === y[d]) d++;
+          const placeOf = i => i < ia.length ? IP[ia.length - 1 - i] : DP[i - ia.length] || 'digits';
+          const from = Math.max(0, d - 6);
+          if (from > 0) add(`The first ${from} digits are the same.`, Array.from({ length: from }, (_, i) => hiAt(i)).flat());
+          for (let i = from; i <= d && i < x.length; i++) {
+            const P = placeOf(i), cap = P[0].toUpperCase() + P.slice(1);
+            add(i < d ? `${cap}: ${x[i]} and ${y[i]}. The same, so far they are equal.` : `${cap}: ${x[i]} ${+x[i] < +y[i] ? 'is less than' : 'is greater than'} ${y[i]}. So ${s.a} ${WORD[r]} ${s.b}.`, hiAt(i));
+          }
         }
       } else if (fr.test(A) && fr.test(B)) {
         const [na, da] = A.split('/').map(Number), [nb, db] = B.split('/').map(Number);
-        if (da === db) out.push(`Both are in ${da} equal parts: compare the top numbers, ${na} and ${nb}`);
-        else if (na === nb) out.push(`Both have ${pl(na, 'part')}: fewer parts in a whole means bigger parts`);
-        else { const f = v => (Math.round(v * 1000) / 1000).toString(); out.push(`As decimals: ${s.a} is about ${f(va)} and ${s.b} is about ${f(vb)}`); }
-      } else out.push(`${s.a} is ${va < vb ? 'less' : 'more'} than ${s.b}`);
-      return out.map(say => ({ say, run: () => { } })).concat([{ say: `${s.a} ${WORD[r]} ${s.b}: ${s.a} ${r} ${s.b}`, run: S => { S.rev.s = true; } }]);
+        if (da === db) add(`Both are in ${da} equal parts: compare the top numbers, ${na} and ${nb}.`, nums);
+        else if (na === nb) add(`Both have ${pl(na, 'part')}: fewer parts in a whole means bigger parts.`, nums);
+        else { const f = v => (Math.round(v * 1000) / 1000).toString(); add(`${s.a} is about ${f(va)}.`, nums[0]); add(`${s.b} is about ${f(vb)}.`, nums[1]); }
+      } else add(`${s.a} is ${va < vb ? 'less' : 'more'} than ${s.b}.`, nums);
+      return out.concat([{ say: `${s.a} ${WORD[r]} ${s.b}: ${s.a} ${r} ${s.b}`, run: S => { S.rev.s = true; }, hi: '[data-sign] rect' }]);
     },
     note(ctx) { const s = ctx.s, r = right(s); return s.sign && s.sign === r && !ctx.shown('s') ? `<span class="w2-big">${esc(String(s.a))} ${WORD[r]} ${esc(String(s.b))}</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { a: s.a, b: s.b, sign: s.sign, right: right(s), towers: towers(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -109,7 +117,9 @@
         for (let i = 0; i < n; i++) g += `<rect class="cu-c" data-cube="${k}${i}" x="${cx - cw / 2}" y="${G.base - (i + 1) * sz}" width="${cw}" height="${sz}" style="fill:${c}"/>`;
         g += `<line class="cu-base" x1="${cx - bw / 2 + 4}" x2="${cx + bw / 2 - 4}" y1="${G.base + 3}" y2="${G.base + 3}"/></g>`;
       });
-      [['a', G.xa, G.wa], ['b', G.xb, G.wb]].forEach(([k, cx, bw]) => { const t = String(s[k]); g += `<g data-num="${k}">${W2.qbox(cx, ny, bw, 110, k, true, t, G.fs(t)).replace('class="w2-q on ', 'class="w2-q on cp-n ')}</g>`; });
+      [['a', G.xa, G.wa], ['b', G.xb, G.wb]].forEach(([k, cx, bw]) => { const t = String(s[k]); // each digit its own tspan (data-dg="a0"...: the digits without commas), so Show steps can light one place
+        let j = 0; const dg = [...t].map(ch => ch === ',' ? esc(ch) : `<tspan data-dg="${k}${j++}">${esc(ch)}</tspan>`).join('');
+        g += `<g data-num="${k}">${W2.qbox(cx, ny, bw, 110, k, true, t, G.fs(t)).replace('class="w2-q on ', 'class="w2-q on cp-n ').replace(`>${esc(t)}</text>`, `>${dg}</text>`)}</g>`; });
       // the box: the right sign once shown, else the sign picked (green when right), else a "?"
       const sg = on ? r : s.sign, ok = sg && sg === r;
       g += `<g data-sign="1"><rect class="cp-box${sg ? (ok ? ' ok' : ' no') : ''}${sel.sign ? ' hi' : ''}" x="${G.xs - SB / 2}" y="${sy - SB / 2}" width="${SB}" height="${SB}" rx="18"/>` +

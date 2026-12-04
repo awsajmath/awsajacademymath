@@ -99,17 +99,22 @@
       if (s.target != null) out.push(String(s.target)); else if (ctx.shown('n')) out.push(String(s.it.length + s.from));
       if (s.from) out.push(String(s.from)); return out;
     },
-    // Show steps: count one at a time (in small groups past 9), then the last number tells how many
+    // Show steps: touch and count one at a time (in small groups past 9), each lit with its number, then the last number
+    // tells how many (written only: the steps never speak)
     steps(ctx) {
       const s = ctx.s, T = s.target != null, n = T ? s.target : s.it.length, f = T ? 0 : s.from; if (!n) return [];
       const per = Math.ceil(n / 9), out = [];
+      // the objects in counting order: on the mat in order (with a plate: those not on it yet, in order, after those on it)
+      const order = T ? s.it.filter(x => x.side).concat(s.it.filter(x => !x.side)).map(x => x.id) : s.it.map(x => x.id);
       for (let m = per; m - per < n; m += per) {
-        const hi = Math.min(m, n), nums = []; for (let k = m - per + 1; k <= hi; k++) nums.push(k + f);
-        const say = T ? (m === per ? `Put them on the plate and count: ${nums.join(', ')}` : nums.join(', ')) : (m === per ? `Touch each one and count: ${nums.join(', ')}` : nums.join(', '));
-        out.push({ say, run: X => { if (T) { let have = X.it.filter(x => x.side).length; X.it.forEach(x => { if (have < hi && !x.side) { x.side = true; x.n = ++have; } }); } else X.it.forEach((x, j) => { if (j < hi) x.n = j + 1; }); } });
+        const hi = Math.min(m, n), lo = m - per, nums = [], ids = order.slice(lo, hi); for (let k = lo + 1; k <= hi; k++) nums.push(k + f);
+        const tot = `${hi + f} ${label(s, hi + f)}`;
+        const say = (lo ? `${nums.join(', ')}: ` : f ? `Start at ${f}, count on: ${nums.join(', ')}: ` : nums.length > 1 ? `${nums.join(', ')}: ` : '') + tot + (T ? ' on the plate' : '');
+        out.push({ say, hi: ids.map(id => `[data-o="${id}"]`),
+          run: X => { X.hide = false; if (T) { let have = X.it.filter(x => x.side).length; X.it.forEach(x => { if (have < hi && !x.side) { x.side = true; x.n = ++have; } }); } else X.it.forEach((x, j) => { if (j < hi) x.n = j + 1; }); } });
       }
-      out.push({ say: T ? `That is ${n}: ${n} ${label(s, n)} on the plate.` : `The last number is ${n + f}. There are ${n + f} ${label(s, n + f)}.`, run: X => { X.hide = false; X.rev.n = true; } });
-      return out.slice(-10);
+      out.push({ say: T ? `That is ${n}: ${n} ${label(s, n)} on the plate.` : `The last number is ${n + f}. There are ${n + f} ${label(s, n + f)}.`, hi: order.slice(0, n).map(id => `[data-o="${id}"]`), run: X => { X.hide = false; X.rev.n = true; } });
+      return out;
     },
     setN(ctx, v) { const s = ctx.s; while (s.it.length < v) s.it.push({ id: s.nid++, n: 0 }); if (s.it.length > v) this.take(ctx, s.it.slice(v).map(x => x.id)); },
     clear(s) { s.it.forEach(x => { x.n = 0; x.side = false; }); },

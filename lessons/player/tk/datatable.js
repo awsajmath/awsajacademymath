@@ -87,14 +87,27 @@
       if (hit) { cfg.answers = ans; delete cfg.answer; }
       return cfg;
     },
-    // Show steps: find each "?" cell by its row and column; then the difference of the 2 compared cells
+    // Show steps (Tim, 4 Dec): for each "?" cell, its row and column lit, then the cell where they meet with its value;
+    // compared cells one at a time, then the difference; hidden totals one row at a time with the running grand total
     steps(ctx) {
-      const s = ctx.s, out = [];
-      s.rows.forEach((rw, r) => s.cols.forEach((cl, c) => { const id = r + '_' + c; if (isQc(s, id) && !ctx.shown('c' + id) && out.length < 9)
-        out.push({ say: `Find the row ${rw}${s.cols.length > 1 ? `, the column ${cl}` : ''}: ${txtAt(s, r, c)}`, run: S => { S.rev['c' + id] = true; } }); }));
-      const m = cmp(s); if (m) out.push({ say: `${W3.nice(m.H)} − ${W3.nice(m.Lo)} = ${W3.nice(m.d)}`, run: S => { S.rev.diff = true; } });
-      if (!out.length && s.tot !== 'none' && s.hideTot) out.push({ say: 'Add up each row and column', run: S => { S.all = true; } });
-      return out;
+      const s = ctx.s, out = [], cell = (r, c) => `[data-cell="${r}_${c}"] rect`, two = s.cols.length > 1;
+      const qs = []; s.rows.forEach((rw, r) => s.cols.forEach((cl, c) => { const id = r + '_' + c; if (isQc(s, id) && !ctx.shown('c' + id)) qs.push([r, c]); }));
+      const pair = qs.length <= 4;
+      qs.slice(0, 9).forEach(([r, c]) => { const id = r + '_' + c, v = txtAt(s, r, c);
+        if (pair) out.push({ say: `Find the row ${s.rows[r]}${two ? ` and the column ${s.cols[c]}` : ''}.`, run: () => { }, hi: [`[data-hr="${r}"]`].concat(two ? [`[data-hc="${c}"]`] : []) });
+        out.push({ say: pair ? `Where they meet: ${v}.` : `${s.rows[r]}${two ? `, ${s.cols[c]}` : ''}: ${v}.`, run: S => { S.rev['c' + id] = true; }, hi: cell(r, c) }); });
+      const m = cmp(s);
+      if (m) {
+        out.push({ say: `${name(s, ...m.hi)}: ${W3.nice(m.H)}.`, run: () => { }, hi: cell(...m.hi) });
+        out.push({ say: `${name(s, ...m.lo)}: ${W3.nice(m.Lo)}. ${W3.nice(m.H)} − ${W3.nice(m.Lo)} = ${W3.nice(m.d)}.`, run: S => { S.rev.diff = true; }, hi: cell(...m.lo) });
+      }
+      if (!out.length && s.tot !== 'none' && s.hideTot) {
+        let run = 0;
+        if (tr(s) && s.rows.length <= 8) s.rows.forEach((rw, r) => { const t = sumR(s, r), was = run; run += t; const k = 'tr' + r;
+          out.push({ say: `${rw}: ${s.cols.map((_, c) => txtAt(s, r, c)).join(' + ')} = ${W3.nice(t)}.` + (r ? ` Total so far: ${W3.nice(was)} + ${W3.nice(t)} = ${W3.nice(run)}.` : ''), run: S => { S.rev[k] = true; }, hi: [`[data-hr="${r}"]`].concat(s.cols.map((_, c) => cell(r, c))) }); });
+        out.push({ say: tr(s) && s.rows.length <= 8 ? `All together: ${W3.nice(sumAll(s))}.` : 'Add up each row and column.', run: S => { S.all = true; }, hi: '[data-tot]' });
+      }
+      return out.length > 10 ? out.slice(0, 9).concat(out.slice(-1)) : out;
     },
     summary: ctx => { const s = ctx.s, m = cmp(s); return { cols: s.cols.slice(), rows: s.rows.slice(), data: s.d.map(r => r.slice()), totals: s.tot, hidden: s.hid.slice(), shownQ: Object.keys(s.rev).filter(k => s.rev[k]), compare: s.cmp, diff: m ? m.d : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the cells as wide as their longest word allows (the table fills its room; no wide empty margins)
@@ -118,22 +131,22 @@
       let g = s.title ? `<text class="dt-title" x="${W / 2}" y="${TOP + 24}" font-size="${Math.min(36 * tz, 44)}" text-anchor="middle" dominant-baseline="middle">${esc(s.title)}</text>` : '';
       const hx = c => G.x0 + (c + 1) * G.cw, hy = r => G.y0 + (r + 1) * RH;
       g += box(G.x0, G.y0, 'hd') + T(G.x0 + G.cw / 2, G.y0 + RH / 2, s.corner, 'dt-h', 35);
-      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd') + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 35); });
+      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd', ` data-hc="${j}"`) + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 35); });
       if (tr(s)) g += box(hx(s.cols.length), G.y0, 'hd tot') + T(hx(s.cols.length) + G.cw / 2, G.y0 + RH / 2, 'Total', 'dt-h', 35);
       s.rows.forEach((rw, r) => {
         const c0 = s.col['r' + r];
-        g += box(G.x0, hy(r), 'hd', c0 ? ` style="fill:${c0}"` : '') + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 35);
+        g += box(G.x0, hy(r), 'hd', (c0 ? ` style="fill:${c0}"` : '') + ` data-hr="${r}"`) + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 35);
         s.cols.forEach((_, c) => {
           const id = r + '_' + c, q = isQc(s, id), on = q ? ctx.shown('c' + id) : true, val = txtAt(s, r, c);
           const fill = s.col['c' + id] || c0, cls = (q && !on ? 'q' : '') + (s.hl.includes(id) ? ' hl' : '') + ((s.cmp || []).some(p => p[0] === r && p[1] === c) || (s.pick && s.pick[0] === r && s.pick[1] === c) ? ' pk' : '') + (sel.cell === id ? ' hi' : '');
           g += `<g data-cell="${id}"${q && !on ? ` data-q="c${id}"` : ''}>${box(hx(c), hy(r), cls, fill && !(q && !on) ? ` style="fill:${fill}"` : '')}${T(hx(c) + G.cw / 2, hy(r) + RH / 2, q && !on ? '?' : val, q && !on ? 'dt-q' : q ? 'dt-a' : 'dt-v')}</g>`;
         });
-        if (tr(s)) { const k = 'tr' + r, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(s.cols.length), hy(r), 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, hy(r) + RH / 2, on ? W3.nice(sumR(s, r)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
+        if (tr(s)) { const k = 'tr' + r, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(s.cols.length), hy(r), 'tot' + (on ? '' : ' q'), ` data-tot="${k}"`)}${T(hx(s.cols.length) + G.cw / 2, hy(r) + RH / 2, on ? W3.nice(sumR(s, r)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       });
       if (tc(s)) {
         const y = hy(s.rows.length); g += box(G.x0, y, 'hd tot') + T(G.x0 + G.cw / 2, y + RH / 2, 'Total', 'dt-h', 35);
-        s.cols.forEach((_, c) => { const k = 'tc' + c, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(c), y, 'tot' + (on ? '' : ' q'))}${T(hx(c) + G.cw / 2, y + RH / 2, on ? W3.nice(sumC(s, c)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; });
-        if (tr(s)) { const on = !s.hideTot || ctx.shown('all'); g += `<g${on ? '' : ' data-q="all"'}>${box(hx(s.cols.length), y, 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, y + RH / 2, on ? W3.nice(sumAll(s)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
+        s.cols.forEach((_, c) => { const k = 'tc' + c, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(c), y, 'tot' + (on ? '' : ' q'), ` data-tot="${k}"`)}${T(hx(c) + G.cw / 2, y + RH / 2, on ? W3.nice(sumC(s, c)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; });
+        if (tr(s)) { const on = !s.hideTot || ctx.shown('all'); g += `<g${on ? '' : ' data-q="all"'}>${box(hx(s.cols.length), y, 'tot' + (on ? '' : ' q'), ' data-tot="all"')}${T(hx(s.cols.length) + G.cw / 2, y + RH / 2, on ? W3.nice(sumAll(s)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Table${s.title ? ': ' + esc(s.title) : ''}">${g}</svg>`;
       ctx.minFs = Math.min(30, 30 * tz); size(ctx, W, H);

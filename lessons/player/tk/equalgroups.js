@@ -121,14 +121,39 @@
     shows(ctx) { const s = ctx.s, out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
     // a total that is the problem's answer (not one it gives) becomes a "?"
     hideAnswer(cfg, A) { if (cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
-    // Show steps: the sharing (or grouping) a round at a time (up to 8 steps), then the readings
+    // Show steps: one group (or one sharing round) at a time, lit, with the running total; grouped when there are many;
+    // the last step gives the answer
     steps(ctx) {
-      const s = ctx.s, S = JSON.parse(JSON.stringify(s)), out = [];
-      if (s.mode === 'show') { const e = eachOf(s); if (e == null) return []; const l = []; for (let k = 1; k <= Math.min(s.G, 10); k++) l.push(k * e); return [{ say: `Count the groups of ${e}: ${l.join(', ')}`, run: X => { X.rev.t = true; } }]; }
-      let n = 0; while (!done(S) && n < 60) { if (S.mode === 'group') this.makeGroup(S, null); else this.shareRound(S); n++; }
-      const per = Math.max(1, Math.ceil(n / 8));
-      for (let k = per; k < n + per; k += per) { const r = Math.min(n, k);
-        out.push({ say: s.mode === 'group' ? `${r} group${r === 1 ? '' : 's'} of ${s.E}` : `Share: ${r} in each group`, run: X => { let j = 0; while (j < r && !done(X)) { if (X.mode === 'group') this.makeGroup(X, null); else this.shareRound(X); j++; } } }); }
+      const s = ctx.s, out = [], w = s.item ? ' ' + s.item : '', isIn = ks => ctx2 => ctx2.s.items.filter(it => ks.includes(it.g)).map(it => `[data-i="${it.id}"]`).concat(ks.map(k => `[data-g="${k}"]`));
+      const left = s.hasR ? +s.ans.r || 0 : 0;
+      if (s.mode === 'show') {
+        const e = eachOf(s); if (e == null) return [];
+        const per = Math.ceil(s.G / 9); let tot = 0;
+        for (let k = 0; k < s.G; k += per) {
+          const ks = []; for (let j = k; j < Math.min(s.G, k + per); j++) ks.push(j);
+          const add = ks.length * e, prev = tot, last = k + per >= s.G; tot += add;
+          const say = (ks.length === 1 ? `Group ${k + 1}: ${e}` : `Groups ${k + 1} to ${k + ks.length}: ${add}`) + (k ? `. ${prev} + ${add} = ${tot}` : '') + (last && !left ? `. ${s.G} groups of ${e} = ${tot}${w}` : '');
+          out.push({ say, hi: isIn(ks), run: X => { if (last && !left) { X.rev.t = true; X.rev.g = true; X.rev.e = true; } } });
+        }
+        if (left) out.push({ say: `Left over: ${left}. ${tot} + ${left} = ${tot + left}${w}`, hi: ctx2 => ctx2.s.items.filter(it => it.g < 0).map(it => `[data-i="${it.id}"]`).concat(['[data-pile]']), run: X => { X.rev.t = true; X.rev.r = true; } });
+        return out;
+      }
+      // share / group: play it on a copy, keeping which counters move in each round
+      const S = JSON.parse(JSON.stringify(s)), rounds = [];
+      while (!done(S) && rounds.length < 60) { const before = S.items.filter(it => it.g < 0).map(it => it.id), g0 = S.G; if (S.mode === 'group') this.makeGroup(S, null); else this.shareRound(S); rounds.push({ ids: before.filter(id => S.items.find(it => it.id === id).g >= 0), g: g0 }); }
+      const n = rounds.length; if (!n) return [];
+      const per = Math.ceil(n / 9), rem = pileOf(S).length;
+      for (let k = 0; k < n; k += per) {
+        const rs = rounds.slice(k, k + per), a = k, b = k + rs.length, last = b >= n, ids = [].concat(...rs.map(r => r.ids));
+        let say;
+        if (s.mode === 'group') {
+          say = (rs.length === 1 ? `Group ${b}: ${s.E}` : `Groups ${a + 1} to ${b}: ${rs.length * s.E}`) + (a ? `. ${a * s.E} + ${rs.length * s.E} = ${b * s.E}` : '') + (last ? `. ${S.items.length} makes ${b} group${b === 1 ? '' : 's'} of ${s.E}${rem ? `, ${rem} left over` : ''}` : '');
+        } else {
+          say = (a ? `${rs.length} more on each plate: ${a} + ${rs.length} = ${b} in each` : `${rs.length} on each plate: ${b} in each`) + (last ? `. ${S.items.length} shared by ${s.G} is ${b} in each${rem ? `, ${rem} left over` : ''}` : '');
+        }
+        const hiF = s.mode === 'group' ? isIn(rs.map(r => r.g)) : ctx2 => ids.map(id => `[data-i="${id}"]`);
+        out.push({ say, hi: hiF, run: X => { rs.forEach(() => { if (X.mode === 'group') this.makeGroup(X, null); else this.shareRound(X); }); if (last) Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
+      }
       return out;
     },
     setGroups(s, n) { while (s.G < n) { s.G++; } while (s.G > n) { s.G--; s.items.forEach(it => { if (it.g === s.G) it.g = -1; }); delete s.col['g' + s.G]; } },

@@ -90,7 +90,9 @@
   function bars2svg(s, L, o = {}) {
     const sel = o.sel || {}, pre = o.pre || '', col = o.col || {}, lit = o.lit || null, step = o.step == null ? 9 : o.step;
     let g = '';
-    const val = v => step < 2 && !isQ(v) ? '' : step < 3 && isQ(v) ? '' : v;
+    // o.mv (Show steps): the problem's numbers written so far, one part a step (keys of the parts)
+    const mv = pre && o.mv ? o.mv : null, val = (v, k) => step < 2 && !isQ(v) ? '' : step < 3 && isQ(v) ? '' : mv && !isQ(v) && step < 4 && !mv.includes(k) ? '' : v;
+    const mp = k => pre ? ` data-mpart="${k}"` : '';
     L.rows.forEach(r => {
       const b = r.b, bid = pre + 'b' + b.id;
       const lab = b.label || '', lq = lab === '?';
@@ -98,17 +100,17 @@
         (lq ? `<rect class="qbox" x="${LW / 2 - 34}" y="${r.y + r.bh / 2 - 26}" width="68" height="52" rx="10"/>` + PA.label(LW / 2, r.y + r.bh / 2, '?', 34, 'qtxt')
           : lab ? PA.label(LW / 2, r.y + r.bh / 2, lab, Math.round(30 * fz(r)), 'pa-unit', LW - 24) : PA.label(LW / 2, r.y + r.bh / 2, pre ? '' : 'name?', 22, 'pa-empty')) + '</g>';
       r.segs.forEach((q, i) => {
-        const sg = b.segs[i], k = bid + 's' + i, v = val(sg.v), c = col[k], t = vtxt(s, v), hid = isQ(v);
-        g += `<g ${pre ? '' : `data-seg="${b.id}_${i}"`}><rect class="pa-seg${b.segs.length > 1 && i % 2 ? ' alt' : ''}${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
+        const sg = b.segs[i], k = bid + 's' + i, v = val(sg.v, k), c = col[k], t = vtxt(s, v), hid = isQ(v);
+        g += `<g ${pre ? '' : `data-seg="${b.id}_${i}"`}${mp(k)}><rect class="pa-seg${b.segs.length > 1 && i % 2 ? ' alt' : ''}${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
           (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round((hid ? 38 : 32) * fz(r)), hid ? 'qtxt' : 'pa-pt', q[2] - 10) : '') + '</g>';
       });
       if (r.gap) {
-        const q = r.gap, k = bid + 'g', v = val(b.gap.v), t = vtxt(s, v), hid = isQ(v), c = col[k];
-        g += `<g ${pre ? '' : `data-gap="${b.id}"`}><rect class="pa-seg gap${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c ? ` style="fill:${c};fill-opacity:.5"` : ''}/>` + (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round(32 * fz(r)), hid ? 'qtxt' : 'atxt', q[2] - 10) : '') + '</g>';
+        const q = r.gap, k = bid + 'g', v = val(b.gap.v, k), t = vtxt(s, v), hid = isQ(v), c = col[k];
+        g += `<g ${pre ? '' : `data-gap="${b.id}"`}${mp(k)}><rect class="pa-seg gap${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c ? ` style="fill:${c};fill-opacity:.5"` : ''}/>` + (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round(32 * fz(r)), hid ? 'qtxt' : 'atxt', q[2] - 10) : '') + '</g>';
       }
-      if (r.brace && step >= 4 || r.brace && !pre) {
-        const [x, y, w] = r.brace, m = x + w / 2, k = bid + 'r', v = val(b.brace.v), t = vtxt(s, v), hid = isQ(v), c = col[k];
-        g += `<g ${pre ? '' : `data-brace="${b.id}"`}><path class="pa-brace${sel.k === k ? ' hi' : ''}" d="M${x + 2} ${y} v10 Q${x + 2} ${y + 20} ${x + 14} ${y + 20} H${m - 14} Q${m} ${y + 20} ${m} ${y + 34} Q${m} ${y + 20} ${m + 14} ${y + 20} H${x + w - 14} Q${x + w - 2} ${y + 20} ${x + w - 2} ${y + 10} v-10"${c ? ` style="stroke:${c}"` : ''}/>`;
+      if (r.brace && (step >= 4 || !pre || (mv && (isQ(b.brace.v) ? step >= 3 : mv.includes(bid + 'r'))))) {
+        const [x, y, w] = r.brace, m = x + w / 2, k = bid + 'r', v = val(b.brace.v, k), t = vtxt(s, v), hid = isQ(v), c = col[k];
+        g += `<g ${pre ? '' : `data-brace="${b.id}"`}${mp(k)}><path class="pa-brace${sel.k === k ? ' hi' : ''}" d="M${x + 2} ${y} v10 Q${x + 2} ${y + 20} ${x + 14} ${y + 20} H${m - 14} Q${m} ${y + 20} ${m} ${y + 34} Q${m} ${y + 20} ${m + 14} ${y + 20} H${x + w - 14} Q${x + w - 2} ${y + 20} ${x + w - 2} ${y + 10} v-10"${c ? ` style="stroke:${c}"` : ''}/>`;
         const bw = Math.max(90, (t || 'xx').length * 20 + 30);
         g += `<rect class="${hid ? 'qbox' : 'pa-pv'}${sel.k === k ? ' hi' : ''}" x="${m - bw / 2}" y="${y + 42}" width="${bw}" height="56" rx="12"${c && !hid ? ` style="stroke:${c}"` : ''}/>` + (t ? PA.label(m, y + 71, t, hid ? 36 : 32, hid ? 'qtxt' : 'pa-pt', bw - 12) : PA.label(m, y + 71, pre ? '' : 'total?', 22, 'pa-empty')) + '</g>';
       }
@@ -272,7 +274,7 @@
       }
       // behind the gear
       const B = P ? P.b : null, mx = Math.max(0, ...s.bars.map(total));
-      if (s.T) out.push({ t: 'btn', k: 'show', label: "Show the problem's model", ic: 'eye', on: s.show > 0, opt: true, run: () => { keep(); s.show = s.show > 0 ? 0 : 1; } });
+      if (s.T) out.push({ t: 'btn', k: 'show', label: "Show the problem's model", ic: 'eye', on: s.show > 0, opt: true, run: () => { keep(); s.show = s.show > 0 ? 0 : 1; delete s.mv; } });
       out.push({ t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', opt: true, dis: s.bars.length >= MAXB, why: 'Up to 5 bars', run: () => { const b = def.newBar(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
       out.push({ t: 'btn', k: 'same', label: 'Add a bar the same size', ic: 'plus', opt: true, dis: !s.bars.length || s.bars.length >= MAXB, why: s.bars.length ? 'Up to 5 bars' : 'Add a first bar', run: () => { const l = B || s.bars[s.bars.length - 1], b = def.newBar(s); b.segs[0].w = total(l); def.fitGaps(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
       out.push({ t: 'btn', k: 'brace', label: B && B.brace ? 'Take the brace away' : 'Add a brace for the total', ic: B && B.brace ? 'trash' : 'plus', opt: true, dis: !B, why: 'Tap a bar first', run: () => { def.brace(s, B); ctx.sel = B.brace ? { k: 'b' + B.id + 'r' } : { k: 'b' + B.id + 'l' }; } });
@@ -284,13 +286,26 @@
       return out;
     },
     // Show steps: the problem's model, one step at a time (the bars, the numbers, the ?, the equation); the last is the answer
+    // Show steps (Tim, 4 Dec): the problem's model one part a step, lit: the bars, then each number the story gives in its
+    // part (what we know so far), the ? on what we want to find, then the equation with the answer
     steps(ctx) {
       const s = ctx.s, T = s.T; if (!T) return [];
-      const e = equation(s, false), n = T.bars[0].segs.length;
-      const say1 = T.mode === 'compare' ? `Draw ${T.bars.length} bars. The bigger number has the longer bar` : T.mode === 'partwhole' ? `Draw one bar for the whole, in ${n} parts` : T.bars[0].label === '?' ? 'Draw one bar in equal parts' : `Draw one bar in ${n} equal parts`;
-      return [{ say: say1, run: S => { S.show = 1; } }, { say: 'Write the numbers the story gives', run: S => { S.show = 2; } },
-        { say: 'Put the ? on what we want to find', run: S => { S.show = 3; } },
-        { say: e ? 'Work it out: ' + e.map(t => typeof t === 'object' ? '?' : t).join(' ') : 'Work out the ?', run: S => { S.show = 4; } }];
+      const n = T.bars[0].segs.length, sel = k => [`[data-mpart="${k}"] rect`, `[data-mpart="${k}"] path`];
+      const say1 = T.mode === 'compare' ? `Draw ${T.bars.length} bars. The bigger number has the longer bar.` : T.mode === 'partwhole' ? `Draw one bar for the whole, in ${n} parts.` : T.bars[0].label === '?' ? 'Draw one bar in equal parts.' : `Draw one bar in ${n} equal parts.`;
+      const known = [], qs = [];
+      T.bars.forEach(b => { const bid = 'mb' + b.id, nm = b.label && b.label !== '?' ? b.label + ': ' : '';
+        b.segs.forEach((sg, i) => { if (sg.v === '') return; (isQ(sg.v) ? qs : known).push({ k: bid + 's' + i, t: isQ(sg.v) ? (nm ? `${b.label}'s bar` : 'this part') : `${nm}${vtxt(s, sg.v)}` + (b.segs.length > 1 ? ' in this part' : ''), sh: (nm ? b.label + ' ' : '') + vtxt(s, sg.v) }); });
+        if (b.gap && b.gap.v !== '') (isQ(b.gap.v) ? qs : known).push({ k: bid + 'g', t: isQ(b.gap.v) ? 'the difference' : `The difference: ${vtxt(s, b.gap.v)}`, sh: `difference ${vtxt(s, b.gap.v)}` });
+        if (b.brace && b.brace.v !== '') (isQ(b.brace.v) ? qs : known).push({ k: bid + 'r', t: isQ(b.brace.v) ? 'the total' : `The total: ${vtxt(s, b.brace.v)}`, sh: `total ${vtxt(s, b.brace.v)}` }); });
+      const out = [{ say: say1, run: S => { S.show = 1; S.mv = []; }, hi: T.bars.map(b => `[data-mpart^="mb${b.id}s"] rect`) }];
+      const ks = known.slice(0, 6);
+      ks.forEach((x, i) => { const so = ks.slice(0, i + 1);
+        out.push({ say: `${x.t}.` + (i ? ` So far: ${so.map(y => y.sh).join(', ')}.` : ''), run: S => { S.show = 2; S.mv = so.map(y => y.k); }, hi: sel(x.k) }); });
+      const all = known.map(y => y.k), q = qs[0];
+      out.push({ say: q ? `The ? goes on ${q.t}. That is what we want to find.` : 'Put the ? on what we want to find.', run: S => { S.show = 3; S.mv = all; }, hi: q ? sel(q.k) : null });
+      const e = equation(s, true);
+      out.push({ say: e ? 'Work it out: ' + e.map(t => typeof t === 'object' ? t.t : t).join(' ') + '.' : 'Work out the ?.', run: S => { S.show = 4; S.mv = all; }, hi: q ? sel(q.k) : null });
+      return out;
     },
     note(ctx) {
       const s = ctx.s; let h = storyHTML(s);
@@ -339,7 +354,7 @@
         const M = layout(s.T.bars, y + 50);
         g += `<rect class="pa-modelbox" x="6" y="${y}" width="${W - 12}" height="${M.end - y + 10}" rx="16"/><text x="26" y="${y + 34}" font-size="26" font-weight="700" class="t-muted">The problem's model${s.all ? '' : ` (step ${Math.min(step, STEPS)} of ${STEPS})`}</text>`;
         const Tb = modelBars(s);
-        g += bars2svg(s, Object.assign({}, M, { rows: M.rows.map((r, i) => Object.assign({}, r, { b: Tb[i] })) }), { pre: 'm', step });
+        g += bars2svg(s, Object.assign({}, M, { rows: M.rows.map((r, i) => Object.assign({}, r, { b: Tb[i] })) }), { pre: 'm', step, mv: s.all ? null : s.mv });
         if (!s.all && step < STEPS) g += `<g data-next="1"><rect class="pa-next" x="${W - 240}" y="${y + 6}" width="220" height="60" rx="14"/>` + PA.label(W - 130, y + 36, 'Next step ▸', 28, 'pa-nextt') + '</g>';
         y = M.end + 16;
       }
@@ -441,7 +456,7 @@
       TK.closePops();
       const s = ctx.s, d = el.closest && el.closest('[data-seg], [data-gap], [data-brace], [data-blab], [data-tray], [data-next]'); if (!d) return;
       const ds = d.dataset;
-      if (ds.next) return ctx.act(() => { s.show = Math.min(STEPS, s.show + 1); });
+      if (ds.next) return ctx.act(() => { s.show = Math.min(STEPS, s.show + 1); delete s.mv; });
       if (ds.tray) return def.trayTap(ctx, ds.tray);
       const k = ds.seg ? 'b' + ds.seg.replace('_', 's') : ds.gap ? 'b' + ds.gap + 'g' : ds.brace ? 'b' + ds.brace + 'r' : 'b' + ds.blab + 'l';
       ctx.sel = ctx.sel && ctx.sel.k === k ? null : { k }; ctx.draw();

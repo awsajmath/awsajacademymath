@@ -180,21 +180,28 @@
       if (p != null) cfg.ask = String(p >= 0 ? 10 ** p : valStr(p, 1));
       return cfg;
     },
-    // Show steps: pull the cards apart, each card's value, then the expanded form and the number
+    // Show steps (Tim, 4 Dec): one card a step (pulled apart), lit, with its value and the running total; then the
+    // expanded form and the number
     steps(ctx) {
       const s = ctx.s, out = [];
+      const sofar = (di, ps) => numStr(Object.assign({}, s, { di: Object.fromEntries(ps.map(p => [p, di[p]])) }));
+      const cardHi = g => g.map(p => `[data-card="${p}"] .pb-cardb`);
       if (s.target != null) {
         const w = parse(s.target); if (!w || w.big) return [];
-        const ps = Object.keys(w.di).map(Number).filter(p => w.di[p]).sort((a, b) => b - a);
-        (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `${w.di[p]} ${name(p, w.di[p])}: ${valStr(p, w.di[p])}`).join(', '), run: S => { g.forEach(p => { S.di[p] = w.di[p]; S.out[p] = true; }); } }));
-        out.push({ say: `Push them together: ${s.target}`, run: S => { places(S).forEach(p => { S.out[p] = false; }); S.rev.x = true; } });
+        const ps = Object.keys(w.di).map(Number).filter(p => w.di[p]).sort((a, b) => b - a), gs = ps.length > 8 ? [ps] : ps.map(p => [p]);
+        gs.forEach((g, i) => { const done = gs.slice(0, i + 1).flat(), was = gs.slice(0, i).flat();
+          out.push({ say: g.map(p => `${valStr(p, w.di[p])}: ${w.di[p]} ${name(p, w.di[p])}`).join(', ') + '. ' + (i ? `${sofar(w.di, was)} + ${g.map(p => valStr(p, w.di[p])).join(' + ')} = ${sofar(w.di, done)}.` : `So far: ${sofar(w.di, done)}.`),
+            run: S => { g.forEach(p => { S.di[p] = w.di[p]; S.out[p] = true; }); }, hi: cardHi(g) }); });
+        out.push({ say: `Push them together: ${s.target}.`, run: S => { places(S).forEach(p => { S.out[p] = false; }); S.rev.x = true; }, hi: '[data-q="x"] rect' });
         return out;
       }
       const ps = places(s).filter(p => D(s, p));
       if (!ps.length) return [];
-      out.push({ say: 'Pull the cards apart', run: S => { ps.forEach(p => { S.out[p] = true; }); } });
-      (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `The ${D(s, p)} is worth ${valStr(p, D(s, p))}: ${D(s, p)} ${name(p, D(s, p))}`).join('. '), run: S => { if (g.includes(S.ask)) S.rev.a = true; } }));
-      out.push({ say: `${expanded(s)} = ${numStr(s)}`, run: S => { S.rev.x = true; S.rev.n = true; S.rev.a = true; } });
+      const gs = ps.length > 8 ? [ps] : ps.map(p => [p]);
+      gs.forEach((g, i) => { const done = gs.slice(0, i + 1).flat(), was = gs.slice(0, i).flat();
+        out.push({ say: g.map(p => `The ${D(s, p)} is worth ${valStr(p, D(s, p))}: ${D(s, p)} ${name(p, D(s, p))}`).join('. ') + '. ' + (i ? `${sofar(s.di, was)} + ${g.map(p => valStr(p, D(s, p))).join(' + ')} = ${sofar(s.di, done)}.` : `So far: ${sofar(s.di, done)}.`),
+          run: S => { ps.forEach(p => { S.out[p] = true; }); if (g.includes(S.ask)) S.rev.a = true; }, hi: cardHi(g) }); });
+      out.push({ say: `${expanded(s)} = ${numStr(s)}.`, run: S => { S.rev.x = true; S.rev.n = true; S.rev.a = true; }, hi: '[data-q="x"] rect' });
       return out.slice(0, 10);
     },
     note: ctx => { const s = ctx.s; return s.note ? `<span>${esc(s.note)}</span>` : s.target != null ? `<span class="w2-big">Make ${esc(s.target)}</span>` : ''; },

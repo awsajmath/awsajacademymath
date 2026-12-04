@@ -63,16 +63,18 @@
       if (s.pick.length === 2 && ctx.shown('n')) out.push(daysTxt(between(s)));
       return out;
     },
-    // Show steps: from the first date, a week at a time, then the days left; the year: its months, then its days
+    // Show steps: the first date lit, then a week at a time (the date it lands on lit, the days so far), then the days
+    // left (lit), then the days between; the year: its months, then its days
     steps(ctx) {
-      const s = ctx.s;
-      if (s.view === 'year') return [{ say: 'A year has 12 months', run: () => { } }, { say: `Add the days of the 12 months: ${yearDays(s)} days`, run: S => { S.rev.yd = true; } }];
+      const s = ctx.s, d0 = x => `[data-d="${x}"]`;
+      if (s.view === 'year') return [{ say: 'A year has 12 months', hi: '[data-month]', run: () => { } }, { say: `Add the days of the 12 months: ${yearDays(s)} days`, hi: '[data-month]', run: S => { S.rev.yd = true; } }];
       if (s.pick.length !== 2) return [];
-      const [a, z] = span(s), out = [{ say: `Start on ${WD[(s.first + a - 1) % 7]} ${a}`, run: S => { S.upto = a; } }];
+      const [a, z] = span(s), out = [{ say: `Start on ${WD[(s.first + a - 1) % 7]} ${a}`, hi: d0(a), run: S => { S.upto = a; } }];
       let d = a, w = 0;
-      while (d + 7 <= z && out.length < 8) { d += 7; w++; const dd = d; out.push({ say: `${W2.plural(w, 'week')} later: ${dd} (${w * 7} days)`, run: S => { S.upto = dd; } }); }
-      if (d < z) out.push({ say: `${W2.plural(z - d, 'more day')} to ${z}`, run: S => { S.upto = z; } });
-      out.push({ say: `From ${a} to ${z}: ${daysTxt(z - a)}`, run: S => { S.upto = null; S.rev.n = true; } });
+      while (d + 7 <= z && out.length < 8) { d += 7; w++; const dd = d, ww = w; out.push({ say: `${W2.plural(ww, 'week')} later: ${dd}. ${ww > 1 ? `${(ww - 1) * 7} + 7 = ` : ''}${ww * 7} days`, hi: d0(dd), run: S => { S.upto = dd; } }); }
+      if (d < z) { const r = z - d, from = d, left = []; for (let x = from + 1; x <= z; x++) left.push(d0(x));
+        out.push({ say: `${W2.plural(r, 'more day')} to ${z}${from > a ? `. ${from - a} + ${r} = ${z - a} days` : ''}`, hi: left, run: S => { S.upto = z; } }); }
+      out.push({ say: `From ${a} to ${z}: ${daysTxt(z - a)}`, hi: [d0(a), d0(z)], run: S => { S.upto = null; S.rev.n = true; } });
       return out;
     },
     go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.col = {}; s.title = null; },

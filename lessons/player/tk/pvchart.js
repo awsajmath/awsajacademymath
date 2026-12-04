@@ -121,11 +121,14 @@
         { t: 'step', k: 'lo', label: 'Smaller places', val: -lo, html: INFO(lo)[1], min: -hi, max: 3, opt: true, inc: () => this.cut(ctx, hi, lo - 1), dec: () => { if (this.cut(ctx, hi, lo + 1) === false) { ctx.toast(`Take the ${INFO(lo)[2].toLowerCase()} away first`); return false; } } },
       ];
     },
-    // Show steps: each column, biggest first
+    // Show steps: each column, biggest first, lit (its column and digit), with its value and the running total
     steps(ctx) {
-      const s = ctx.s;
-      return s.cols.filter(p => cnt(s, p) || p >= 0).map(p => { const c = cnt(s, p), v = c * Math.pow(10, p);
-        return { say: `${c} ${one(p, c)} = ${fmt(+v.toFixed(3))}`, run: S => { S.rev['d' + p] = true; } }; });
+      const s = ctx.s, ps = s.cols.filter(p => cnt(s, p) || p >= 0), dec = Math.max(0, -Math.min(...s.cols));
+      const f = m => { const I = Math.floor(m / 1000), F = Math.round(m % 1000); return fmt(I) + (dec && F ? '.' + String(F).padStart(3, '0').slice(0, dec).replace(/0+$/, '') : ''); };
+      let tot = 0;
+      return ps.map((p, i) => { const c = cnt(s, p), m = c * Math.pow(10, p + 3), was = tot; tot += m;
+        const say = `${c} ${one(p, c)} = ${f(m)}. ` + (i ? `${f(was)} + ${f(m)} = ${f(tot)}` : `So far: ${f(tot)}`) + (i === ps.length - 1 ? `. The number is ${valueTxt(s)}.` : '');
+        return { say, run: S => { S.rev['d' + p] = true; }, hi: [`.pv-col[data-col="${p}"]`, `[data-dg="${p}"] rect`] }; });
     },
     setNum(s, v) {
       if (!(v >= 0) || v >= 1e7) return false;

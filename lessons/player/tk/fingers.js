@@ -27,7 +27,7 @@
     4: [[26.2, 24], [51.2, 16.4], [75.1, 22.7], [94, 37.9]], 5: [[32, 24.5], [58.6, 16.4], [84.1, 23], [104, 38.9], [14, 67]] };
   // the count numbers (Show steps): the first s.cnt fingers that are up, in counting order
   const cntOf = (s, k) => { if (!s.cnt || !s.up[k]) return 0; const n = s.up.slice(0, k + 1).filter(Boolean).length; return n <= s.cnt ? n : 0; };
-  const badge = (x, y, n) => `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="9" fill="#1f2a37" stroke="#fff" stroke-width="1.5"/><text x="${x}" y="${y + 0.5}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`;
+  const badge = (x, y, n) => `<g data-fn="${n}" pointer-events="none"><circle cx="${x}" cy="${y}" r="9" fill="#1f2a37" stroke="#fff" stroke-width="1.5"/><text x="${x}" y="${y + 0.5}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`;
   function hand(ctx, h) {
     const s = ctx.s, c = cntH(s, h), x0 = HX[h], side = h ? 'R' : 'L';
     let g = `<g class="fg-hand" data-hand="${h}"><rect class="w2-hit" x="${x0}" y="0" width="${HW}" height="${HH}" rx="12"/>` +
@@ -69,14 +69,16 @@
     },
     // how many fingers is the problem's answer (not a number it gives): it is a "?" until shown
     hideAnswer(cfg, A) { const n = int(cfg.n, 3); if (A.hit(n)) cfg.hide = true; return cfg; },
-    // Show steps: a number on each raised finger as it is counted; the left hand first (a full hand is 5), then count on
+    // Show steps: each raised finger lit as it is counted (its number on it), the left hand first; a full left hand is
+    // one step (5), then count on with the right hand; the last step is how many
     steps(ctx) {
-      const s = ctx.s, n = N(s), l = cntH(s, 0), seq = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i).join(', ');
-      const last = { say: n > 5 && l === 5 ? `5 and ${n - 5} make ${n}: ${n} fingers` : `${n} ${n === 1 ? 'finger' : 'fingers'}`, run: S => { S.cnt = n; S.rev.n = true; } };
-      if (!n) return [{ say: 'Both hands are fists: 0 fingers', run: S => { S.rev.n = true; } }];
-      if (l === 0 || l === n) return [{ say: `Count each finger: ${seq(1, n)}`, run: S => { S.cnt = n; } }, last];
-      return [{ say: l === 5 ? 'The left hand is a full hand: 5' : `Count the left hand: ${seq(1, l)}`, run: S => { S.cnt = l; } },
-        { say: `Count on with the right hand: ${seq(l + 1, n)}`, run: S => { S.cnt = n; } }, last];
+      const s = ctx.s, n = N(s), l = cntH(s, 0), pl = k => `${k} ${k === 1 ? 'finger' : 'fingers'}`;
+      if (!n) return [{ say: 'Both hands are fists: 0 fingers', hi: '[data-hand] > .w2-hit', run: S => { S.rev.n = true; } }];
+      const out = []; let k0 = 0;
+      if (l === 5 && n > 5) { out.push({ say: 'The left hand is a full hand: 5', hi: '[data-hand="0"] > .w2-hit', run: S => { S.cnt = 5; } }); k0 = 5; }
+      for (let k = k0 + 1; k <= n; k++) out.push({ say: k === 1 ? '1 finger' : `${k - 1} + 1 = ${pl(k)}`, hi: `[data-fn="${k}"]`, run: S => { S.cnt = k; } });
+      out.push({ say: n > 5 && l === 5 ? `5 and ${n - 5} make ${n}: ${pl(n)}` : `There are ${pl(n)}`, hi: '[data-hand] > .w2-hit', run: S => { S.cnt = n; S.rev.n = true; } });
+      return out;
     },
     summary: ctx => { const s = ctx.s; return { n: N(s), up: s.up.map(x => x ? 1 : 0).join(''), left: cntH(s, 0), right: cntH(s, 1), tone: s.tone, covered: !!ctx.cov, ink: s.ink.length }; },
     draw(ctx) {

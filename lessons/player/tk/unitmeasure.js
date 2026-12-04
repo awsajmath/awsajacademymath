@@ -74,12 +74,17 @@
       if (s.it.length > 1 && ctx.shown('w')) out.push(which(s));
       return out;
     },
-    // Show steps: line up the ends, count the units of each thing, then which is longer (and by how much)
+    // Show steps: line up the ends, then each thing lit with its count of units, then which is longer (and by how much)
     steps(ctx) {
-      const s = ctx.s, out = [];
-      if (s.off.some(x => x)) out.push({ say: 'Line up the ends first', run: S => { S.off = S.off.map(() => 0); } });
-      s.it.slice(0, 4).forEach((o, i) => out.push({ say: `Count the ${s.unit === 'clips' ? 'paperclips' : 'cubes'}: the ${o.name} is ${uw(s, fmtL(o.len))}${s.h ? ' tall' : ' long'}`, run: S => { S.units = true; S.off = S.off.map(() => 0); S.rev['u' + i] = true; } }));
-      if (s.it.length > 1) { const S2 = Object.assign({}, s, { units: true }); out.push({ say: which(S2), run: S => { S.units = true; S.rev.w = true; } }); }
+      const s = ctx.s, out = [], name = o => o.name[0].toUpperCase() + o.name.slice(1);
+      if (s.off.some(x => x)) out.push({ say: 'Line up the ends first', hi: '[data-it]', run: S => { S.off = S.off.map(() => 0); } });
+      s.it.slice(0, 4).forEach((o, i) => out.push({ say: `${name(o)}: ${uw(s, fmtL(o.len))}${s.h ? ' tall' : ' long'}`, hi: [`[data-it="${i}"]`, `[data-q="u${i}"]`],
+        run: S => { S.units = true; S.off = S.off.map(() => 0); S.rev['u' + i] = true; } }));
+      if (s.it.length > 1) {
+        const S2 = Object.assign({}, s, { units: true }), L = s.it.map(o => o.len), mx = Math.max(...L), mn = Math.min(...L), big = L.indexOf(mx);
+        const diff = s.it.length === 2 && mx !== mn ? `. ${fmtL(mx)} − ${fmtL(mn)} = ${fmtL(mx - mn)}` : '';
+        out.push({ say: which(S2) + diff, hi: mx === mn ? '[data-it]' : `[data-it="${big}"]`, run: S => { S.units = true; S.rev.w = true; } });
+      }
       return out;
     },
     summary: ctx => { const s = ctx.s; return { mode: s.h ? 'height' : 'length', unit: s.unit, units: s.units, lens: s.it.map(o => o.len), names: s.it.map(o => o.name), off: s.off.slice(), which: which(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
