@@ -172,6 +172,59 @@ What this does to the lesson list (grade page):
 
 Its post-assessment needs a new cut (see section 5).
 
+## 4b. Jumbled order on the lesson list (added at the coordinator's request)
+
+simplify-home found that Grade 3 W14 (Standard) shows "Round to the nearest 10, 100 or 1,000" before the reviews "Round to the nearest 10" and "Round to the nearest 100", with Multiply by 1 and 0 and Correspondence problems in the same place value weeks. I checked every grade and pacing by running the site's own lesson-list code (`maGradePlan`, between `/*LL_PLAN_START*/` and `/*LL_PLAN_END*/` in `index.html`) on the pacing data, outside the browser. Nothing was changed.
+
+**Why it happens (Grade 3 W12 to W15, Standard).** There are three causes:
+- **The rule treats review copies as unit lessons.** The pacing data has W15 "Round to the nearest 10" and "Round to the nearest 100" as review copies (`rv: 1`). The rule ("units never overlap") still counts them as lessons of Unit: Place Value. It queues them into the unit's run of lessons in data order, so they land in W14, right after "Round to the nearest 10, 100 or 1,000". 22 of the 33 Grade 3 Standard weeks come out in a different order from the data.
+- **Review copies also make a unit "at home" in another block.** A unit is "at home" in a block where it has 3 or more lessons, and the rule counts review copies toward that. Multiplication and Division B has review copies and late lessons spread through the place value weeks (W12 to W19 in the data). These push it to "at home" in the Base Ten block too, so its lessons are gathered into a second run there.
+- **The data itself.** Some review copies sit in the same week as, and after, the harder lesson that needs them. And other strands' review copies sit inside a unit's weeks.
+
+**Counts per grade and pacing: now -> with the rule fix below.** These count core blocks only, not enrichment.
+- "Easier review after a harder lesson" uses `prereq.json`.
+- "Other-strand lessons inside a unit run" means a lesson from a different strand that sits between the first and last lesson of a unit in the same block.
+
+| Grade | Pacing | Reviews pulled into a unit run | Easier review after a harder lesson, same week | Units gathered in 2+ blocks | Other-strand lessons inside a unit run | Weeks reordered by the rule |
+|---|---|---|---|---|---|---|
+| PK | Standard | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 |
+| PK | Priority | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 |
+| PK | Essential | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 | 0 -> 0 |
+| K | Standard | 4 -> 0 | 2 -> 0 | 3 -> 2 | 3 -> 1 | 5 -> 2 |
+| K | Priority | 4 -> 0 | 1 -> 0 | 3 -> 2 | 3 -> 1 | 5 -> 2 |
+| K | Essential | 0 -> 0 | 0 -> 0 | 2 -> 2 | 1 -> 1 | 0 -> 0 |
+| G1 | Standard | 6 -> 0 | 3 -> 1 | 1 -> 1 | 2 -> 6 | 8 -> 5 |
+| G1 | Priority | 5 -> 0 | 3 -> 0 | 1 -> 1 | 2 -> 6 | 10 -> 5 |
+| G1 | Essential | 3 -> 0 | 0 -> 0 | 1 -> 1 | 2 -> 5 | 10 -> 5 |
+| G2 | Standard | 12 -> 0 | 7 -> 6 | 1 -> 1 | 3 -> 6 | 7 -> 0 |
+| G2 | Priority | 6 -> 0 | 1 -> 0 | 1 -> 1 | 2 -> 5 | 9 -> 0 |
+| G2 | Essential | 3 -> 0 | 0 -> 0 | 1 -> 0 | 2 -> 4 | 8 -> 0 |
+| G3 | Standard | 33 -> 0 | 10 -> 4 | 3 -> 1 | 1 -> 15 | 22 -> 9 |
+| G3 | Priority | 29 -> 0 | 5 -> 2 | 3 -> 1 | 2 -> 12 | 19 -> 5 |
+| G3 | Essential | 15 -> 0 | 1 -> 0 | 1 -> 0 | 1 -> 5 | 10 -> 3 |
+| G4 | Standard | 4 -> 0 | 2 -> 2 | 1 -> 1 | 7 -> 5 | 12 -> 12 |
+| G4 | Priority | 2 -> 0 | 0 -> 0 | 0 -> 0 | 5 -> 5 | 8 -> 8 |
+| G4 | Essential | 2 -> 0 | 0 -> 0 | 0 -> 0 | 4 -> 4 | 8 -> 8 |
+| G5 | Standard | 12 -> 0 | 5 -> 1 | 1 -> 1 | 5 -> 2 | 14 -> 4 |
+| G5 | Priority | 9 -> 0 | 3 -> 0 | 1 -> 1 | 3 -> 3 | 15 -> 4 |
+| G5 | Essential | 8 -> 0 | 2 -> 0 | 1 -> 0 | 2 -> 2 | 12 -> 3 |
+| **All** | | **157 -> 0** | **45 -> 16** | **25 -> 16** | **50 -> 88** | **182 -> 75** |
+
+**Recommended fix: the rule first, then the data.**
+1. **Rule (small, in `LL_PLAN`):** a review copy (`st.rv`) is never a unit lesson. It keeps its own slot, is labeled Review, and does not count toward a unit's home block. With this fix:
+   - review copies pulled into unit runs go from 157 to 0;
+   - same-week "harder before easier" goes from 45 to 16;
+   - units gathered in 2 or more blocks go from 25 to 16;
+   - weeks reordered by the rule go from 182 to 75.
+
+   It is checked here on the data, not on the page yet. lessonlist_test must still pass, because a unit's own lessons keep the "never overlap" rule.
+2. **Data, in the same Phase 2 patch.** The fix makes the reviews show where the data puts them, so "other-strand lessons inside a unit run" goes up from 50 to 88. These are review copies: for example, the Multiplication and Division B reviews in the Grade 3 place value weeks, now labeled Review instead of hidden in a unit run. The 16 same-week "harder before easier" left are also in the data. Two options:
+   - (a) **Recommended:** move each core-week review copy to the last slot of its week, after that week's new lessons. Lesson counts per pacing do not change (`pacing_counts.py` stays the same).
+   - (b) Take review copies out of the lesson slots and leave review to the warm-up spaced review (Tim's 4 Dec warm-up decision). This changes the pacing counts, so it needs Tim's OK.
+3. **The operations and algebra move helps but does not solve it.** Properties, Patterns on the multiplication table, Find the rule and Two-step word problems leave the Grade 3 OA block. But Multiply by 1 and 0, Multiply three numbers, Correspondence problems and Efficient multiplication (Multiplication and Division B) still have review copies in the place value weeks. Only the rule fix and the data fix tidy those.
+
+Scripts (read only, in this session's scratchpad, not committed): `jumble2.js` runs the site's rule, now and fixed, on the pacing data.
+
 ## 5. The 8th and final Intervention strand
 
 **Name:** "Operations and Algebra" (slug `operations-algebra`). The existing strand becomes "Multiplication and Division". **I recommend keeping its slug `multiplication-division-operations`.** Then the strand page links, assessment folders, Forms manifest entries and Drive file names already made do not break. Only the name shown on screen changes.
@@ -260,3 +313,4 @@ Note: this session cannot start a local web server; the classifier refuses `pyth
 5. **Domain assessment:** the CCSS assessment for Operations & Algebraic Thinking now comes after multiplication and division. Keep it there and add a short Operations and Algebra check at the end, or move the whole OA domain assessment to the end? *Recommend: keep the OA domain assessment where it is, and use the new unit post-assessment as the end check.*
 6. **Record template Sheet:** the new units (G2.OA.3, G3.OA.3, G4.OA.2, G5 "Operations and Algebra") must go in the Sheet first, because `units.json` copies it. OK for Claude Duet to add them? *Recommend: yes.*
 7. **New strand assessment items (30) and Forms:** write them in Phase 2 with the same item rules, for you to review before the Forms are made? *Recommend: yes, items and PDFs on this branch, Forms afterwards.*
+8. **Lesson list order:** fix the rule so review copies stay in their own slot (recommended), and move each review copy to the end of its week in the data? Or take review copies out of lesson slots and leave review to the warm-ups? (*Recommend: fix the rule and move reviews to the end of the week; this keeps the lesson counts.*)
