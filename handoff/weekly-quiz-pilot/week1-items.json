@@ -1,0 +1,181 @@
+{
+ "unit": "G2.NBT.1",
+ "grade": "G2",
+ "strand": "Counting and Place Value",
+ "pacing": "standard",
+ "week": "W01",
+ "about": "Weekly quiz pilot: blank items and keys only, no student data.",
+ "items": [
+  {
+   "n": 1,
+   "lesson": "Represent numbers to 100",
+   "review": false,
+   "prompt": "Count the tens and ones. Write the number.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "4",
+    "6",
+    "46"
+   ],
+   "mistakes": {
+    "64": "tens and ones swapped"
+   },
+   "read_aloud": "Count the tens and ones. Write the number. There are blank tens and blank ones. The number is blank.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 2,
+   "lesson": "Represent numbers to 100",
+   "review": false,
+   "prompt": "7 tens and 3 ones. Circle the number.",
+   "kind": "choice",
+   "choices": [
+    "37",
+    "73",
+    "703"
+   ],
+   "answer": "73",
+   "mistakes": {
+    "37": "tens and ones swapped",
+    "703": "wrote 70 and 3 side by side"
+   },
+   "read_aloud": "7 tens and 3 ones. Circle the number. A, 37. B, 73. C, 703.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 3,
+   "lesson": "Partition numbers to 100",
+   "review": false,
+   "prompt": "Partition 58.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "50",
+    "8"
+   ],
+   "mistakes": {
+    "5 + 8": "digits, not values"
+   },
+   "read_aloud": "Partition 58. 58 equals blank plus blank.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 4,
+   "lesson": "Partition numbers to 100",
+   "review": false,
+   "prompt": "Find the missing part.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "13"
+   ],
+   "mistakes": {
+    "3": "forgot the 1 ten left over"
+   },
+   "read_aloud": "Find the missing part. 83 equals 70 plus blank.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 5,
+   "lesson": "Hundreds",
+   "review": false,
+   "prompt": "Count in 100s. Write the missing numbers.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "300",
+    "500"
+   ],
+   "mistakes": {
+    "201 or 210": "counted in 1s or 10s"
+   },
+   "read_aloud": "Count in hundreds. Write the missing numbers. 100, 200, blank, 400, blank, 600.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 6,
+   "lesson": "Represent numbers to 1000",
+   "review": false,
+   "prompt": "What number is shown?",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "3",
+    "2",
+    "5",
+    "325"
+   ],
+   "mistakes": {
+    "10": "counted every piece as 1"
+   },
+   "read_aloud": "What number is shown? Count the hundreds, then the tens, then the ones.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 7,
+   "lesson": "Review: Compare numbers (Grade 1)",
+   "review": true,
+   "prompt": "Write <, > or =.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    ">"
+   ],
+   "mistakes": {
+    "<": "compared the ones digits first"
+   },
+   "read_aloud": "Write less than, greater than, or equal to. 64 and 46.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  },
+  {
+   "n": 8,
+   "lesson": "Review: 10 more, 10 less (Grade 1)",
+   "review": true,
+   "prompt": "Complete the sentence.",
+   "kind": "number",
+   "choices": [],
+   "answer": [
+    "44"
+   ],
+   "mistakes": {
+    "35": "1 more, not 10 more",
+    "40": "jumped to the next ten"
+   },
+   "read_aloud": "Complete the sentence. 10 more than 34 is blank.",
+   "answer_modes": [
+    "point",
+    "say",
+    "write"
+   ]
+  }
+ ]
+}
