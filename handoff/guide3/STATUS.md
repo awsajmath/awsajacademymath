@@ -59,10 +59,11 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 
 ## G1
 
-- Lessons done: 51 / 128. Slides written: 1121.
-- Checker (`--grade g1`): 51 lessons, 1121 slides checked: 0 failures
+- Lessons done: 59 / 128. Slides written: 1301.
+- Checker (`--grade g1`): 59 lessons, 1301 slides checked: 0 failures
 - Odd things found so far (lessons not changed; for Tim):
   - Some slides use non-Qatar names (Max, Rosie, Sam, Jack, Kim, Alex). The lines use the slide's own names.
+  - g1-find-three-quarters slide 12 (We Do 4) and its Extra copy: the choices are labeled A to D but the answer says "b) 6" (lowercase). The lines say "b) 6" as the slide does.
 
 ## G2
 
