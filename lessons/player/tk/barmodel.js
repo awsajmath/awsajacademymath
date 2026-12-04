@@ -88,7 +88,7 @@
   }
 
   const def = {
-    key: 'barmodel', aliases: ['bar'], title: 'Bar model', icon: '▭', place: 'band', kit: 'Bar', headH: 0, winId: 'p-barmodel',
+    key: 'barmodel', aliases: ['bar'], title: 'Bar model', icon: '▭', place: 'band', kit: 'Bar', layout: 'under', headH: 0, winId: 'p-barmodel',
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg, ctx) {
       let c = Object.assign({}, cfg);

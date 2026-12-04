@@ -47,6 +47,23 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
+## Layout by model type (Tim, 4 Dec): `layout` in each tool's def, read by `side()` in tk.js
+| Rule | Models | Where the controls go (in the Guide-panel tab) | Tools so far |
+|---|---|---|---|
+| `layout: 'side'` (tall) | upright rods, upright lines, containers | always in a column beside the picture (falls back under it only if they do not fit the column; tried again when the controls change) | base10 |
+| `layout: 'under'` (wide) | number lines, bar models, fraction bars and strips, sticks | always under the picture | numberline, barmodel, fractionbar, fractionstrips, countingstick, barbuilder |
+| none (square fit) | grids, arrays, charts, frames, sets, shapes | beside when that draws the picture bigger, else under (the earlier rule) | all other converted tools |
+By problem type: base-ten with two rows (+ / −) and one row both use the column; the number track keeps its own row
+choice (one long row = wide, several rows = square). New conversions set `layout` from this table (CONVERT.md).
+
+## Base-ten style: 3 mockups for Tim (asked 4 Dec, not decided)
+Rods stay upright and are now wider and chunkier (Tim): each rod and cube has a 3D top and side face as deep as the
+spare width allows (up to 14 units), and the controls sit beside the mat, so a rod is 30 x 175 px (was 20 x 118 with the
+controls under it, 16 x 112 before) on 27 + 15 at 1366 x 768. Built in the player (looks the same as now: wood color).
+The style is the open question: `base10-style-a.png` the slide's own look (bright yellow tens, red ones, dark unit
+lines), `base10-style-b.png` soft 3D (shaded faces, a soft shadow), `base10-style-c.png` place-value colors (ones green,
+tens blue, pale fill and bold outline: clear on paper and in gray). Made by `mockups/base10-style.js` (extra CSS only).
+
 ## Batches (latest first)
 **29 of 67 tools converted** (inventory order). Last full run, after batch 4: tools_touch_test 0 failed (sections 1-6;
 the screenshot step crashed once in the long run and now retries), tools_aplus_test 256 / 0, toolfb_test 247 / 0,

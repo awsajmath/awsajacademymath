@@ -160,18 +160,18 @@
 
   /* ---------------- geometry (drawing units) */
   // tight, so the blocks fill the tool (Tim, 4 Dec): GUT (the + / − beside a second row) only with two rows
-  let GUT = 64; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
+  let GUT = 64, DD = 0; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
-    if (k <= 0) { const lines = Math.ceil(n / 5); return [24 + 5 * 36, 24 + lines * 36 + Math.floor((lines - 1) / 2) * 12]; }
-    if (k === 1) { const per = Math.min(n, 10); return [24 + per * 34 + (per > 5 ? 14 : 0), 24 + Math.ceil(n / 10) * 252 - 12]; }
+    if (k <= 0) { const lines = Math.ceil(n / 5); return [24 + 5 * (36 + DD), 24 + lines * (36 + DD) + Math.floor((lines - 1) / 2) * 12]; }
+    if (k === 1) { const per = Math.min(n, 10); return [24 + per * (34 + DD) + (per > 5 ? 14 : 0), 24 + Math.ceil(n / 10) * (252 + DD) - 12]; }
     const piles = Math.ceil(n / 10), q = Math.min(n, 10) - 1;
     if (k === 2) return [24 + piles * (240 + q * 14) + (piles - 1) * 20, 24 + 240 + q * 14];
     return [24 + piles * (300 + q * 24) + (piles - 1) * 20, 24 + 300 + q * 8];
   }
   function blockAt(k, i, x, y) {                          // a block's box in its cell
-    if (k <= 0) { const l = Math.floor(i / 5); return [x + 12 + (i % 5) * 36, y + 12 + l * 36 + Math.floor(l / 2) * 12, 26, 26]; }
-    if (k === 1) { const j = i % 10; return [x + 12 + j * 34 + (j >= 5 ? 14 : 0), y + 12 + Math.floor(i / 10) * 252, 24, 240]; }
+    if (k <= 0) { const l = Math.floor(i / 5); return [x + 12 + (i % 5) * (36 + DD), y + 12 + l * (36 + DD) + Math.floor(l / 2) * 12, 26 + DD, 26 + DD]; }
+    if (k === 1) { const j = i % 10; return [x + 12 + j * (34 + DD) + (j >= 5 ? 14 : 0), y + 12 + Math.floor(i / 10) * (252 + DD), 24 + DD, 240 + DD]; }
     const p = Math.floor(i / 10), q = i % 10;
     if (k === 2) return [x + 12 + p * (240 + 9 * 14 + 20) + q * 14, y + 12 + q * 14, 240, 240];
     return [x + 12 + p * (300 + 9 * 24 + 20) + q * 24, y + 12 + q * 8, 300, 300];
@@ -181,7 +181,7 @@
      then the cells (or rows) stretch to the room's shape (s._fit.ra, its width / height), the blocks centred in them */
   function geo(s) {
     const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [], bx = {}, F = s._fit || {};
-    GUT = R > 1 ? 64 : 12;
+    GUT = R > 1 ? 64 : 12; DD = F.dd || 0;
     E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 204 : 120, blockWH(si(s, e), n)[0] + 4, 100); });
     for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
     const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 : 0;
@@ -202,7 +202,9 @@
     if (!(rm.w > 40 && rm.h > 40)) return set({});
     const k = f => { set(f); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); };
     const wc = !(s.colm && two(s) && s.op !== 'show') || k({ wc: true }) >= k({ wc: false }) * 0.92;
-    set({ wc, ra: rm.w / rm.h });
+    // rods and cubes as chunky as the spare width allows (Tim, 4 Dec: upright, wider, fill the space): a 3D depth face
+    const k0 = k({ wc }), dd = [14, 10, 6].find(d => k({ wc, dd: d }) >= k0 * 0.97) || 0;
+    set({ wc, dd, ra: rm.w / rm.h });
   }
   const cellAt = (s, G, px, py) => {
     if (px < GUT || px > G.matW || py < HEAD - 40 || py > G.matH) return null;
@@ -215,8 +217,14 @@
   function blockSVG(s, k, b, id, cls) {
     const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '';
     let g = '';
-    if (k <= 0) g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/><rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"${st}/>`;
-    else if (k === 1) { g = `<rect class="b10-hit" x="${x - 5}" y="${y}" width="${w + 10}" height="${h}"/><rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"${st}/>`; for (let j = 1; j < 10; j++) g += `<path class="b10-gl" d="M${x} ${y + j * 24}h${w}"/>`; }
+    if (k <= 1) {                                    // a one or a ten: the front face, and a top and side face DD deep
+      const fw = w - DD, fh = h - DD, fy = y + DD, d = DD;
+      g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>`;
+      if (d) g += `<path class="b10-b top" d="M${x} ${fy}l${d} ${-d}h${fw}l${-d} ${d}z"${st}/><path class="b10-b side" d="M${x + fw} ${fy}l${d} ${-d}v${fh}l${-d} ${d}z"${st}/>` +
+        `<path class="b10-shade t" d="M${x} ${fy}l${d} ${-d}h${fw}l${-d} ${d}z"/><path class="b10-shade s" d="M${x + fw} ${fy}l${d} ${-d}v${fh}l${-d} ${d}z"/>`;
+      g += `<rect class="b10-b front" x="${x}" y="${fy}" width="${fw}" height="${fh}" rx="${d ? 1 : 3}"${st}/>`;
+      if (k === 1) { let p = ''; for (let j = 1; j < 10; j++) p += `M${x} ${fy + j * 24}h${fw}` + (d ? `l${d} ${-d}` : ''); g += `<path class="b10-gl" d="${p}"/>`; }
+    }
     else if (k === 2) { g = `<rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"${st}/>`; let d = ''; for (let j = 1; j < 10; j++) d += `M${x + j * 24} ${y}v${h}M${x} ${y + j * 24}h${w}`; g += `<path class="b10-gl" d="${d}"/>`; }
     else {
       const f = 240, dd = 60, fx = x, fy = y + dd;
@@ -280,7 +288,7 @@
 
   /* ---------------- the tool */
   const def = {
-    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both',
+    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both', layout: 'side',
     winW: (ctx, AW) => Math.min(AW * 0.72, Math.max(760, geo(ctx.s).W * 0.62 + 80)),
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },

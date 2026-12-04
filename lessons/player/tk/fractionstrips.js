@@ -71,7 +71,7 @@
   function addRow(s, d) { const r = { id: s.nid++, d: clamp(d, 1, 100), sh: [] }; s.rows.push(r); return r; }
   const rowOf = (s, d) => s.rows.find(r => r.d === d);
   const def = {
-    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', headH: 0, winId: 'p-fractionstrips',
+    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', layout: 'under', headH: 0, winId: 'p-fractionstrips',
     winW: (ctx, AW) => Math.min(AW * 0.94, 1240),
     init(cfg) {
       const s = { rows: [], nid: 0, tray: [], tid: 0, line: null, lf: null, lab: ['word', 'none'].includes(cfg.labels) ? cfg.labels : 'fraction', cmp: null, W: 1 };

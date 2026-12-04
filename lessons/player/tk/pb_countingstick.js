@@ -53,7 +53,7 @@
   const shownM = (ctx, i) => { const s = ctx.s; return !!(s.all || s.m[i] === 'on' || (s.m[i] === 'q' && s.rev['m' + i])); };
   const num = (a, b) => a / b;
   const def = {
-    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', headH: 0, winId: 'p-countingstick', fluid: 'both', short: 'Stick',
+    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', layout: 'under', headH: 0, winId: 'p-countingstick', fluid: 'both', short: 'Stick',
     winW: (ctx, AW) => Math.min(AW * 0.7, 1150),
     init(cfg) {
       const st = rat(cfg.step != null ? cfg.step : 1) || rat(1), fr = rat(cfg.from != null ? cfg.from : 0) || rat(0);

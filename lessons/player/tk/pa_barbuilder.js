@@ -219,7 +219,7 @@
     return s.T.bars.map(b => { const c = clone(b); c.segs.forEach(sg => { sg.v = fill(sg.v); }); if (c.gap) c.gap.v = fill(c.gap.v); if (c.brace) c.brace.v = fill(c.brace.v); return c; });
   }
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', headH: 0, winId: 'p-barbuilder',
+    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', layout: 'under', headH: 0, winId: 'p-barbuilder',
     noSide: true,       // the story (under the picture) needs the full width: the controls never go in a column beside it
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,

@@ -345,23 +345,28 @@
     // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
     // picture bigger; elsewhere (a window, a band) only with A+
     const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
-    if ((z <= 1 && !tab) || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
+    // def.layout (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
+    // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
+    // none = a grid or array (square fit): beside whenever that draws it bigger
+    const L = ctx.def.layout, tall = L === 'side' && tab;
+    if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     if (on && (ctrlH(ctx) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
-      ctx._sideNo = z; r.classList.remove('wy-side'); return true;
+      ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
     }
-    if (!on && ctx._sideNo === z) return false;
+    if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
     if (!on) ctx._topH = ctrlH(ctx);
     const topH = ctx._topH || 0;
     const top = on ? [aw + sw, ah - topH] : [aw, ah], sid = on ? [aw, ah] : [aw - sw, ah + topH];
     const wOf = q => (q[0] > 0 && q[1] > 0 ? Math.min(q[0], q[1] * ctx.W / ctx.H) : 0);
-    const want = wOf(sid) > wOf(top) * (on ? 1.0 : 1.08);
+    const want = tall || wOf(sid) > wOf(top) * (on ? 1.0 : 1.08);
     if (want === on) return false;
     r.style.setProperty('--wy-sw', sw + 'px'); r.classList.toggle('wy-side', want);
     return true;
   }
+  const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
   const ctrlH = ctx => ['say', 'note', 'bar'].reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
