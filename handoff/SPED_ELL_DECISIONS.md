@@ -60,3 +60,13 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
   - **top:** one row of **4 to 8 quick fluency problems**;
   - **underneath:** **3 or 4 larger problems**, the review and prior-knowledge mix (earlier this year, earlier years, and the current lesson's prerequisites).
 - Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
+
+## Teacher wording (Tim, 4 Dec)
+Every new warm-up, homework page, weekly quiz, preskills pre-assessment and review lesson has **teacher wording**, in the same format as the lessons' teacher guide:
+- launch lines;
+- the routine;
+- a prompt for each problem, plus "if stuck, say or show..." naming the prerequisite to reteach;
+- going over answers;
+- what to do next from the results.
+
+Homework also gets a short, picture-based note for families, with little English.
