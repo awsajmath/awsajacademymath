@@ -16,7 +16,7 @@
    "ask": "What is 63 + 28?",
    "look_for": {
     "right": "1: 20 · 2: 4:25 · 3: 91 · 4: m",
-    "mistake": "Writing 811 for 63 + 28."
+    "mistake": "Writes 811 for 63 + 28: writes 8 tens and 11 ones side by side."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "11 o'clock can be in the morning or at night.",
+   "say": "Think about when 11 o'clock can happen.",
    "ask": "Is Omar right?",
    "look_for": {
     "right": "We cannot tell (11 a.m. or 11 p.m.)",
-    "mistake": "Circling Omar is right."
+    "mistake": "Circles Omar is right: thinks 11 o'clock is always at night."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many days are in 72 hours?",
    "look_for": {
     "right": "1: 24 · 2: 3 · 3: 24 hours at school; 4 full days = 96 hours; 96 − 24 = 72 more hours",
-    "mistake": "Stopping after step 1 in problem 3."
+    "mistake": "3: writes 96: finds the hours in 4 days but does not subtract 24."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "How many hours are in 4 days?",
    "look_for": {
     "right": "1: 24; 7 · 2: 96",
-    "mistake": "Swapping 24 and 7."
+    "mistake": "2: writes 28: adds 24 + 4, not 24 four times."
    }
   },
   {
    "n": 17,
-   "say": "11 o'clock can be in the morning or at night.",
+   "say": "Think about when 11 o'clock can happen.",
    "ask": "Is Omar right?",
    "look_for": {
     "right": "We cannot tell (11 a.m. or 11 p.m.)",
-    "mistake": "Circling Omar is right."
+    "mistake": "Circles Omar is right: thinks 11 o'clock is always at night."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "1 day is 24 hours, so compare 30 and 24.",
+   "say": "Change 1 day into hours first.",
    "ask": "Which sign goes between 30 hours and 1 day?",
    "look_for": {
     "right": "> (1 day is 24 hours)",
@@ -187,7 +187,7 @@
    "ask": "Which facts are true?",
    "look_for": {
     "right": "1 day = 24 hours, 1 week = 7 days, 1 hour = 60 minutes",
-    "mistake": "Circling only one fact."
+    "mistake": "Circles 1 day = 60 hours: mixes it up with 1 hour = 60 minutes."
    }
   },
   {
