@@ -228,7 +228,7 @@ class Card:
             self._answer(it)
         self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
         fill = self.prompt == 'Fill in the box.'
-        self.fact = 1 if self.plain and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
+        self.fact = 1 if self.plain and not fill and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
         w = 0
         for f in self.figs: w = max(w, fig_minw(f))
         for a in self.ans:
@@ -429,7 +429,12 @@ class Card:
         its = []
         for a in self.ans:
             if a[0] == 'aline': its += self.aline_items(a[1], dw, gf)
-        minc = max([w if t is None else max(tw(x, f, p) for x in (t.split() or [''])) for w, h, t, f, p in its] or [0])
+            elif a[0] == 'frac':                       # a fraction fact: the whole number's box, then the stacked boxes
+                fb = a[1]
+                if fb[0]: its.append(self.box(fb[0], dw, gf) + (None, None, None))
+                (tw_, th), (bw_, bh) = self.box(fb[1], dw, gf), self.box(fb[2], dw, gf)
+                its.append((max(tw_, bw_) + 1.5, th + bh + 2 + .6 + CAL['frac_add'], None, None, None))
+        minc =max([w if t is None else max(tw(x, f, p) for x in (t.split() or [''])) for w, h, t, f, p in its] or [0])
         if chw + cgap + minc <= inner + .01:
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
@@ -453,8 +458,8 @@ class Card:
 
 
 # ------------------------------------------------------------------------------------------------ the page
-def _gf_height(cards, young):
-    n = 3 if young else 4
+def _gf_height(cards, young, n=None):
+    n = n or (3 if young else 4)
     col = (BODY_W - (n - 1) * CAL['gap']) / n
     occ, rows = {}, {}
 
@@ -506,6 +511,9 @@ def _grid_height(cards, n):
 
 def _layout(used, rows, room):
     """paper.js lay(): the need with every drawing at its minimum, whether it fits, and t, how far the drawings grow."""
+    if CAL.get('stretch', 0):
+        rows = [[(max(r for r, _ in xs), fs) for _, fs in xs] for xs in rows]
+
     def figH(f, h, cap): return max(f[0], min(h, f[1], cap))
 
     def capOf(x, f, capped): return max(x[0] * (1 if capped else 2), f[0]) / len(x[1])
@@ -575,12 +583,12 @@ def paper_fit(P):
     note = 'The teacher reads every question aloud.' if (p.get('read_aloud_all') or young) else 'You may ask for any question to be read aloud.'
     small = ' · '.join(x for x in (p.get('subtitle') or '', p.get('unit') or '', 'Awsaj Academy') if x) + ' · ' + note
     room = CAL['room'] - CAL['small_line'] * nlines(small, BODY_W, 'lexend-400', 9)
-    blocks, grids = [], []
+    blocks, grids, gfs = [], [], []
     for s in secs:
         cards = [Card(it, g) for it in s.get('items') or []]
         if s.get('title'): blocks.append(CAL['sbar'])
         gf = len(cards) >= 3 and all(c.fact for c in cards)
-        if gf: blocks.append(_gf_height(cards, young))
+        if gf: blocks.append(None); gfs.append((len(blocks) - 1, cards))
         else: blocks.append(None); grids.append((len(blocks) - 1, cards))
     if p.get('kind') == 'homework':
         items = [it for s in secs for it in s.get('items') or []]
@@ -588,19 +596,21 @@ def paper_fit(P):
     nG = len(grids)
     combos = [[3 if (k >> i) & 1 else 2 for i in range(nG)] for k in range(1 << nG)] if 0 < nG <= 4 else [[2] * nG, [3] * nG]
     res = []
-    for cmb in combos:
+    # paper.js best(): the quick facts 4 to a row, then 3 (PK4 and K: 3 only), each with every mix of the review blocks
+    for fc, cmb in [(fc, c) for fc in ((3,) if young else (4, 3)) for c in combos]:
         bl, rows, narrow = list(blocks), [], False
+        for i, cards in gfs: bl[i] = _gf_height(cards, young, fc)
         for (i, cards), n in zip(grids, cmb):
             h0, rs, nw = _grid_rows(cards, n); bl[i] = h0; rows += rs; narrow = narrow or nw
         used = sum(bl) + CAL['gap'] * (len(bl) - 1) + CAL['margin']
         need, fits_, t = _layout(used, rows, room)
         res.append({'need': need, 'room': room, 'over': need - room, 'narrow': narrow, 'ok': fits_ and not narrow, 't': t,
-                    'cols': ''.join(map(str, cmb))})
-    # paper.js best(): the first mix, replaced by a mix that fits (where the first does not) or lets the drawings grow more
+                    'cols': ''.join(map(str, cmb)) + ('f3' if fc == 3 and not young and gfs else '')})
+    # paper.js best(): the first mix, replaced by a mix that fits (where the first does not) or lets the drawings grow
+    # more; while none fits, by a mix that needs at least 1 mm less (so a paper over one page reports its smallest need)
     r = res[0]
     for x in res[1:]:
-        if x['ok'] and (not r['ok'] or x['t'] > r['t'] + .02): r = x
-    # a paper that fits nowhere keeps the first mix (every block 2 to a row) and goes onto 2 pages
+        if (x['ok'] and (not r['ok'] or x['t'] > r['t'] + .02)) or (not x['ok'] and not r['ok'] and x['need'] < r['need'] - 1): r = x
     return dict(r, fits=r['ok'], combos=res)
 
 
