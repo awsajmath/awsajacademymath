@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Complete the part-whole model.", svg=BIG(pwm(6405, [4000, None, 5])), work="", a="2,400"),
         dict(wide=True, prompt="Dani exchanges 1 hundred for 10 tens. Complete.", svg=PIC(chart(2, 2, 11, 5)),
              work=frs("2,315 = 2,000 + {B}", "+ {B} + 5"), a="200 and 110"),
-        dict(wide=True, prompt="Write <, > or =.", work=frs("32 hundreds {B} 3,200", "30 tens + 2 ones {B} 32"), a="= (both are 3,200). > (302 > 32)"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=frs("32 hundreds {B} 3,200", "30 tens + 2 ones {B} 32"), a="= (both are 3,200). > (302 > 32)"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the part-whole model.", svg=BIG(pwm(3472, [3000, 400, None, 12])), work="", a="60"),

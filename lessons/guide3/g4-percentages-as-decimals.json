@@ -114,21 +114,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
+    "right": "1: 40%. 0.9. · 2: 23% = 0.23 · 3: 0.07. 81%. · 4: 0.2 = 20%. 0.01 < 10%. 0.56 > 51%. · 5: 0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
     "mistake": "Mixes up tenths and hundredths."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the columns first.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
-    "mistake": "Mixes up tenths and hundredths."
+    "right": "1: 40%. 0.9. · 2: 23% = 0.23 · 3: 0.07. 81%. · 4: 0.2 = 20%. 0.01 < 10%. 0.56 > 51%. · 5: 0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 15,
+   "say": "In this problem we change both ways.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: 40%. 0.9. · 2: 23% = 0.23 · 3: 0.07. 81%. · 4: 0.2 = 20%. 0.01 < 10%. 0.56 > 51%. · 5: 0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Writing 0.7 for 7%."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Same form first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "0.2 = 20%. 0.01 < 10%. 0.56 > 51%.",
+    "mistake": "Writing 0.01 = 10%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change everything to one form first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Writing 0.62 or 62%."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 40%. 0.9. · 2: 23% = 0.23 · 3: 0.07. 81%. · 4: 0.2 = 20%. 0.01 < 10%. 0.56 > 51%. · 5: 0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are 30% and 7% as decimals?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "6 tenths is 60 hundredths.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Change each decimal to a percent first.",
    "ask": "Which sign goes in each box?",
    "look_for": {
@@ -155,16 +191,7 @@
    }
   },
   {
-   "n": 18,
-   "say": "The 0 holds the tenths place.",
-   "ask": "What are 7% and 0.81 changed?",
-   "look_for": {
-    "right": "0.07. 81%.",
-    "mistake": "Writes 0.7 for 7%."
-   }
-  },
-  {
-   "n": 19,
+   "n": 22,
    "say": "Change every card to a percent.",
    "ask": "What is the order from smallest?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Equal is not greater.",
    "ask": "Which decimals are greater than 50%?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Show it on a hundred square.",
    "ask": "Is Sam right?",
    "look_for": {
