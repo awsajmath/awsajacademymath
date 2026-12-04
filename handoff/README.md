@@ -28,36 +28,41 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 - Assessment colors: strand violet #6B4FBB; unit and rung teal #0F7C7A; CCSS red #B3261E.
 - Run `menus_test` before every deploy: `node lessons/_kit/handoff/team/tests/menus_test.js 8977` with `python3 -m http.server 8977` serving the repo root. It must show 182 passed, 0 failed. Afterwards run `git checkout -- lessons/_kit/handoff/team/qa`.
 
-## Unfinished work already on this branch (check, then deploy)
-1. **Strand assessment Form pictures were wrong.**
-   - Strand assessments number each grade section from 1, but the paper numbers questions 1 to 21 straight through. So 252 of the 294 question cut-outs showed the wrong question; Form A Q21 showed Q3.
-   - Fixed in `lessons/_kit/paper_cutouts.js`, and all strand folders except Measurement were re-cut.
-   - **This must be live before the Google Forms are built.**
-2. **Arrows on the ÷/× 10ⁿ place value chart** (`pv_shift` in `lessons/_kit/defs/_w07_g5.py`): each line now runs into its arrowhead. The Fractions, Decimals and Percentages strand assessment was re-rendered and re-cut; it was checked by eye and looks right.
-3. **Measurement strand assessment: left out on purpose.** The old container had wording changes from 29 Nov that Tim never approved, for example "Circle the container with the greater capacity" becoming "Choose the container that holds more". Ask Tim. Then:
-   - re-render: `python3 lessons/_kit/render_strand_test.py measurement`;
-   - re-cut: `python3 lessons/_kit/paper_cutouts.py 8977 strand-measurement`.
+## Status (updated 4 Dec, this session)
+- **Done:** `handoff-4dec` merged into `main` and pushed (6d5952202). Spot-checked 3 strand cut-outs (GEO-G1-A3, STA-G3-B2, ADD-G5-A1): all correct.
+- **menus_test** is back on GitHub (`lessons/_kit/handoff/team/tests/menus_test.js`), updated to the live site: **110 passed, 0 failed**. (The 182-check version only ever lived in the old container.)
+- **BLOCKER: assessment renderers are not on GitHub** (no branch has them): `lessons/_kit/render_strand_test.py`, `lessons/_kit/paper_cutouts.py`, `lessons/_kit/tests/strand_items.json`. Ask the old session to push all of `lessons/_kit/`. Until then nothing in `lessons/tests/` can be re-rendered (Measurement, PK4 Q1).
+- **Measurement strand assessment:** still waiting on Tim about the 29 Nov wording changes. Don't touch it.
+- **Working branch:** `claude/keen-feynman-ve68yu` holds the plans and `handoff/mockups/`.
 
-   Its live cut-outs still have the numbering bug.
+## Plans (read these next)
+- `handoff/PICTURE_AUDIT_PLAN.md`: audit every picture and answer box, with Tim's 10 answers (digit boxes everywhere, red keys, hands, lettered choices, hops).
+- `handoff/REGENERATE_PLAN.md`: Regenerate problem button, and the worksheet maker.
+- `handoff/mockups/<topic>/`: mockups waiting for Tim's choice. Nothing is built until he picks:
+  - `stacking/`: lettered A/B/C choice layouts to replace stacked choice boxes;
+  - `hops/`: number-line hops instead of straight arrows for × and ÷ by 10ⁿ;
+  - `lesson-list/`: 3 options for the confusing grade page unit and lesson list (strand rows, tiny unit titles, review and support lessons);
+  - `toolbar/`: 3 tool bar options, top right, collapsible, no docking choices;
+  - `answer-boxes/`: digit box sizes on real problems from each grade;
+  - `hands/`: the hand set. **Tim must approve it before it's used anywhere.**
+  - `audit/REPORT.md`: accuracy audit of lesson assessments and No-writing cards. Report only; nothing fixed yet.
 
-Next steps:
-- Spot-check 3 cut-outs from different grades.
-- Run menus_test, deploy, and push to `main`.
-
-## To do next (Tim's list, newest first)
-1. **Tool bar:** it docked on the right instead of the top right. Tim doesn't want docking choices, but likes a collapsible tool bar and teacher-wording bar. **Give him 3 mockup options first.**
-2. **Audit for accuracy:** every lesson assessment and every No-writing support card. Report the problems found before fixing.
-3. **PK4 "Numbers 1, 2 & 3" pre-assessment Q1:** the hand card ("Circle the cards that show 2") doesn't clearly show 2 fingers. Redraw it and re-render that unit assessment.
-4. **Tool audit leftovers:**
+## To do next (in order)
+1. Tim picks from the mockups and approves the hands.
+2. Build the shared parts once in `lessons/_kit`: digit boxes, hands, lettered choices, hops.
+3. Picture audit and fixes: assessments and keys first, then sheets, slides, No-writing cards. One agent per grade.
+4. Grade page lesson list redesign (the option Tim picks).
+5. Tool bar (the option Tim picks).
+6. Tool audit leftovers:
    - small text in the protractor and equal groups tools;
    - the times chart scrolls at A+ ×2;
    - A+ doesn't enlarge the picture in about 22 tools;
    - Start again in the place value tools.
-5. **Assessment checker fixes 2, 3, 6 and 7**, and the "Review and support" lessons not yet mapped to a strand.
-6. **Later, only when Tim says:**
-   - Regenerate / "more like this";
-   - the US-words re-render (on hold: re-rendering drifts content);
-   - the Google Forms, which Tim builds with Cowork from `handoff/COWORK_FORMS_PROMPT.md` after fix 1 is live.
+7. Assessment checker fixes 2, 3, 6 and 7, and the "Review and support" lessons not yet mapped to a strand.
+8. Regenerate and worksheet: pilot one G5 lesson, then roll out grade by grade (`REGENERATE_PLAN.md`).
+9. **Later, only when Tim says:**
+   - the US-words re-render;
+   - the Google Forms, which wait on the cut-out fix being live.
 
 ## Useful places
 - Home page app: `index.html`. The React code is inside `<script id="__app" type="text/plain">`.
