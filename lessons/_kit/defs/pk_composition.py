@@ -75,8 +75,8 @@ L = dict(
         dict(stars=3, prompt="Draw the other part. Make 5.", svg=dish(1, "date", s=54, W=330, H=170), a="4 dates drawn (1 and 4 make 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show the parts of 5.", svg=line_of("counter", 5, s=80, gap=30), work="",
-             a="any 2 parts, for example 3 and 2: “The whole is 5. 3 is a part and 2 is a part.”"),
+        dict(wide=True, prompt="Show 2 parts of 5. Color some red. Color the rest yellow.", svg=_rings(5, s=80, gap=24), work="",
+             a="any 2 parts, for example 3 red and 2 yellow: “The whole is 5. 3 is a part and 2 is a part.”"),
     ],
 )
 L["youdo"][1]["svg"] = _w(L["youdo"][1]["svg"])
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Show the parts of 5.",
-        steps=["Split the 5 counters into 2 groups.", "Say: “The whole is 5. ___ is a part and ___ is a part.”", "Move them. Ask: “Still 5?”"],
+        steps=["Color some counters red.", "Color the rest yellow.", "Say: “The whole is 5. ___ is a part and ___ is a part.”", "With real counters: move them. Ask: “Still 5?”"],
         tools=[{"k": "counters", "n": 5}],
         point="See a whole and 2 parts; the whole stays the same when the parts change.", reveals="Names both parts and keeps the whole at 5.",
         ell="Frame: “The whole is ___.”", tier2="Let the child use 2 hoops.",
@@ -362,10 +362,10 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the parts.', correct_when='Points to 1 is a part and 3 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [1, 3], 'start': 'whole'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 in and 2 out. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'beanbag'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many bean bags are in the bucket.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 in and 2 out. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'beanbag'}),
         dict(mode='point', prompt='Point to the parts.', correct_when='Points to 4 red and 1 yellow. The whole is 5.', tool={'k': 'counters', 'n': 5}),
         dict(mode='point', prompt='Point to 3 parts.', correct_when='Points to 2, 2 and 1. The whole is 5.', tool={'k': 'partmat', 'whole': 5, 'parts': [2, 2, 1], 'start': 'whole'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 is a part and 0 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [4, 0], 'start': 'whole', 'kind': 'date'}),
+        dict(mode='hold_up', card='yesno', prompt='Is 0 a part?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: 4 is a part and 0 is a part. The whole is 4.', tool={'k': 'partmat', 'whole': 4, 'parts': [4, 0], 'start': 'whole', 'kind': 'date'}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),

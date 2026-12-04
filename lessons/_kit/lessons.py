@@ -507,19 +507,18 @@ def _np_pics(e):
     """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
     e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
     names = []
-    given = dict(e.get('pics') or {})                 # pictures the def gives (picture fixes, Dec: "3 balls" shows 3 balls)
     if e.get('card') in ('picture', 'word'): names += [str(x) for x in e.get('choices') or []]
     for t in e.get('steps') or []:
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = dict(given)
+    pics = dict(e.get('pics') or {})                    # pictures the def gives itself are kept (picture fixes, 4 Dec)
     names = [w for w in names if w not in pics]
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
-            svg = _npp.pic(w)
-            if svg and w not in given: pics[w] = svg
+            svg = None if w in pics else _npp.pic(w)
+            if svg: pics[w] = svg
         names = [w for w in names if w not in pics]
     try:
         from defs._pk_a import pkpic
@@ -532,11 +531,22 @@ def _np_pics(e):
             if w in pics: continue
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
+    import math as _m, re as _re
     for w in names:
         if w in pics or not str(w).strip(): continue
+        # picture fixes (4 Dec): "5 frogs" draws 5 frogs (not 1); "small bear" is drawn clearly smaller than "big bear"
+        ws = str(w).lower().split()
+        cnt = int(ws[0]) if _re.fullmatch(r'\d+', ws[0]) and 1 <= int(ws[0]) <= 10 and len(ws) > 1 else 1
+        sz = 0.5 if set(ws) & {'small', 'little', 'tiny'} else 1.0
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
             try:
-                svg = pkpic(k, 50, 50, 84)
+                if cnt == 1:
+                    svg = pkpic(k, 50, 50 + (84 - 84 * sz) / 2 if sz < 1 else 50, 84 * sz)
+                else:
+                    per = 2 if cnt <= 4 else 3 if cnt <= 9 else 4
+                    rows = _m.ceil(cnt / per); c = 100 / max(per, rows)
+                    svg = ''.join(pkpic(k, 50 + (i % per - (min(per, cnt - i // per * per) - 1) / 2) * c,
+                                        50 + (i // per - (rows - 1) / 2) * c, c * 0.86) for i in range(cnt))
             except Exception:
                 continue
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break

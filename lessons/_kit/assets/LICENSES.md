@@ -6,7 +6,9 @@ clearly in black and white.
 
 ## Microsoft Fluent Emoji (Flat style), MIT License
 
-Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
+Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`),
+`catbody.svg` (Fluent `Cat`, used for the kind `catbody`, a whole cat), `child_light.svg`, `child_medium.svg`,
+`child_dark.svg` (Fluent `Child`, Light / Medium / Dark skin tones, kinds `childlight`, `childmedium`, `childdark`).
 Added Dec 2026 (picture fixes): `school.svg` (kind `mapschool`) and `playground_slide.svg` (kind `mapslide`), the icons on the
 Explore mapping school map.
 

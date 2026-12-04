@@ -529,7 +529,8 @@ def socks(n_pairs, odd=True, s=70):
 
 
 def _warms():
-    from defs._pk_a import dice, hand, ahand, balance, container, line_of
+    from defs._pk_a import dice, hand, balance, container, line_of
+    from defs._hands import ahand
     from defs._pk_b3 import skycard
     car3 = side(crossed("car", 2, 0, s=70, per=1), arrow(), frame(crossed("car", 3, 0, s=70, per=2), pad=12), gap=26)
     pat = stack(side(*[shp("circle", 56, c) for c in (RED, BLU, RED, BLU, RED)], gap=12), opts(shp("circle", 60, RED), shp("circle", 60, BLU), gap=40), gap=30)

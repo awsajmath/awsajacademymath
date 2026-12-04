@@ -5,7 +5,8 @@ guidance, key questions, sentence stems, adult-led learning: find a partner with
 in a bucket, sort zero and not zero cards, the give-away game on five frames) and its Guide D teaching guide.
 All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, track, hand, ahand, match, pkpic, INK
+from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, track, hand, match, pkpic, INK
+from defs._hands import ahand
 from defs._pk_b3 import V, opts, shape, dish, fishbowl, fist, blank, dotcard, dplate, hoops_txt, act, skycard
 import svg
 

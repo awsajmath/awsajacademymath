@@ -54,12 +54,24 @@ def _rocket(s=200):
 
 
 def _drive_away(n=4, s=80):
-    """n-1 cars parked in a row, and 1 car driving away (speed lines)."""
-    body = "".join(pkpic("car", 6 + s / 2 + i * (s + 14), 8 + s / 2, s) for i in range(n - 1))
-    x = 6 + s / 2 + (n - 1) * (s + 14) + 50
-    body += "".join(f'<line x1="{x-s*0.95}" y1="{8+s*0.32+k*s*0.16}" x2="{x-s*0.6}" y2="{8+s*0.32+k*s*0.16}" stroke="#9aa3ad" stroke-width="4" stroke-linecap="round"/>' for k in range(3))
-    body += pkpic("car", x, 8 + s / 2, s, "#2f6fd1")
-    return svg._svg(x + s / 2 + 8, s + 16, body)
+    """n parking spaces: n-1 cars stay, the last space shows a dashed ghost, and 1 blue car drives away out of the
+    car park (red arrow out over the top), the same look as the fish and apples that go away (_take1)."""
+    oy = 40                                     # room above the spaces for the arrow
+    bw = s * 1.18
+    body = ""
+    for i in range(n):
+        x = 4 + i * bw
+        body += f'<rect x="{x}" y="{oy}" width="{bw}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        if i < n - 1:
+            body += pkpic("car", x + bw / 2, oy + s / 2, s * 0.86)
+        else:
+            body += f'<rect x="{x+bw*0.12}" y="{oy+s*0.22}" width="{bw*0.76}" height="{s*0.56}" rx="{s*0.14}" fill="none" stroke="#9aa3ad" stroke-width="3" stroke-dasharray="7 5"/>'
+    gx = 4 + (n - 1) * bw + bw / 2
+    out_x = 4 + n * bw + s * 1.1
+    body += (f'<path d="M{gx},{oy+s*0.12} Q{gx+20},4 {(gx+out_x)/2},6 Q{out_x-10},8 {out_x},{oy+s*0.1}" fill="none" stroke="{RED}" stroke-width="4"/>'
+             f'<polygon points="{out_x-9},{oy+s*0.04} {out_x+9},{oy+s*0.04} {out_x},{oy+s*0.2}" fill="{RED}"/>')
+    body += pkpic("car", out_x, oy + s * 0.62, s * 0.86, "#2f6fd1")
+    return svg._svg(out_x + s * 0.55, oy + s + 8, body)
 
 
 L = dict(
@@ -492,3 +504,25 @@ fill_teacher(L, {
     "exit": [("“Show me 5 fingers. Fold 1 down. How many now? Now point to the number before 3.”", _B)],
 })
 for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "how many now?" problems (all that fit beside the exit ticket)
+
+# ---------- picture fixes (4 Dec): the exit ticket asked 2 things with 1 picture and no place for "how many": now 2 items ----------
+from defs._hands import ahand  # noqa: E402
+_ex = L["exit"][0]
+_ex.update(prompt="Which number is before 3? Circle it.", svg=track(1, 5, s=72), a="2. 2 is before 3, so 1 less than 3 is 2.")
+_ex.pop("wide", None)
+add_problem(L, "exit", dict(prompt="Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
+                            svg=_w(stack(ahand(5, 150, tone="brown"), numcards([3, 4, 5], w=64, h=78, fs=50, gap=20), gap=18)), work="",
+                            a="4. “1 less than 5 is 4.”"),
+            dict(intro="In this problem you show 5 fingers and fold 1 down.", point="Fold 1 finger down: 1 less. 1 less than 5 is 4.",
+                 steps=["Show 5 fingers.", "Fold 1 finger down.", "Count the fingers up: 4.", "Circle 4."],
+                 say="“Show me 5 fingers. Fold 1 down. How many now?”", student="“1 less than 5 is 4.”",
+                 reveals="Says “1 less than 5 is 4”. Note who counts all 5 again.", ell="Frame: “1 less than 5 is ___.”",
+                 tier2="Fold the finger down with the child. Count the fingers up together.",
+                 watch="Circling 5 (counts the folded finger). Note it; do not correct during the exit ticket.", stuck=_B,
+                 tools=[FG(5), NT5(5)]),
+            _S(["Show 5 fingers.", "Fold 1 down.", "Count the fingers up: 4."], ["Point to 5 on the track.", "Step back 1 box: 4."],
+               "“1 less than 5 is 4.”", [FG(5), NT5(5)]),
+            best=[b.FG(5), _T5(5, hide=[4]), b.FV(5)], tools=(b.FG(5), _T5(5)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many fingers are up after you fold 1 down.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): “1 less than 5 is 4.”', tool={'k': 'fingers', 'n': 5}),
+            at=0)
