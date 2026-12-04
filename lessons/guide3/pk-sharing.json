@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we share equally.", "ask": "What does share equally mean?", "look_for": {"right": "Each one gets the same.", "mistake": "Gives out handfuls, so one gets more."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the 2 triangles · 3: 5 apples · 4: the purple tower", "mistake": "Says 4 apples: forgets the 1 more."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which tower is shorter?", "look_for": {"right": "1: 6 · 2: the 2 triangles · 3: 5 apples · 4: the purple tower", "mistake": "Circles the taller tower."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Is it fair?", "look_for": {"right": "A: yes (2 and 2) · B: 8", "mistake": "Circles no: does not count each plate."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "A: yes (2 and 2) · B: 8", "mistake": "Counts a shell twice and says 9."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Is it fair?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Circles no: does not count each plate."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Counts a shell twice and says 9."}},
   {"n": 6, "say": "Share 1 at a time until none are left.", "ask": "What does left over mean?", "look_for": {"right": "The ones still there at the end.", "mistake": "Gives the left over to one teddy, so it is not fair."}},
   {"n": 7, "say": "I share 6 shells, one at a time.", "ask": "How many shells does each teddy get?", "look_for": {"right": "3 each: 3 in each, 6 in all.", "mistake": "Gives 2 to one teddy at a time and loses track."}},
   {"n": 8, "say": "I share 10 buttons between 2 teddies.", "ask": "Are there any left?", "look_for": {"right": "5 each: 5 in each, 10 in all.", "mistake": "Stops before the pile is empty."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Share 6 dates between 4 teddies.", "ask": "Can each teddy have another?", "look_for": {"right": "1 each, 2 left over.", "mistake": "Gives 2 teddies an extra date, so it is not fair."}},
   {"n": 11, "say": "Share 7 strawberries between 2 teddies.", "ask": "Is any left over?", "look_for": {"right": "3 each, 1 left over.", "mistake": "Says 4 and 3: gives the last one away."}},
   {"n": 12, "say": "Share 9 cookies: one, one, one each round.", "ask": "How many each?", "look_for": {"right": "3 each: 3 in each, 9 in all.", "mistake": "Counts all 9 and says 9 each."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many cookies on each plate?", "look_for": {"right": "1: 2 cookies on each plate · 2: 2 buttons each", "mistake": "Draws 3 cookies on one plate and 1 on the other."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "How many buttons does each teddy get?", "look_for": {"right": "1: 2 cookies on each plate · 2: 2 buttons each", "mistake": "Draws 4 buttons each: shares between 2, not 4."}},
-  {"n": 15, "say": "Share 8 cookies and draw them.", "ask": "How many on each plate?", "look_for": {"right": "4 on each plate (8 in all).", "mistake": "Draws 5 and 3: does not share one at a time."}},
-  {"n": 16, "say": "Count one plate.", "ask": "How many apples does each teddy get?", "look_for": {"right": "1 apple each.", "mistake": "Circles 3: counts all the apples."}},
-  {"n": 17, "say": "Share one at a time and look.", "ask": "Is there one with no partner?", "look_for": {"right": "2 on each plate; 1 cookie circled (left over).", "mistake": "Draws 3 on one plate and 2 on the other."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2 cookies on each plate", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2 buttons for each teddy", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many buttons does each teddy get?", "look_for": {"right": "1: 2 cookies on each plate · 2: 2 buttons each", "mistake": "Draws 4 buttons each: shares between 2, not 4."}},
+  {"n": 16, "say": "Share 8 cookies and draw them.", "ask": "How many on each plate?", "look_for": {"right": "4 on each plate (8 in all).", "mistake": "Draws 5 and 3: does not share one at a time."}},
+  {"n": 17, "say": "Count one plate.", "ask": "How many apples does each teddy get?", "look_for": {"right": "1 apple each.", "mistake": "Circles 3: counts all the apples."}},
+  {"n": 18, "say": "Share one at a time and look.", "ask": "Is there one with no partner?", "look_for": {"right": "2 on each plate; 1 cookie circled (left over).", "mistake": "Draws 3 on one plate and 2 on the other."}}
  ]}

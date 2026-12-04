@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order and sequence time",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Order_and_sequence_time-exit-1",
+   "n": 1,
+   "prompt": "Order the pictures. Explain: “First ___, then ___, finally ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Order the pictures. Explain: “First ___, then ___, finally ___.”\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Order and sequence time",
+    "url": "lessons/pk-order-and-sequence-time/",
+    "problem": "Exit 1"
+   },
+   "answer": "First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)",
+   "answer_full": "First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464.0 128.0\" width=\"464.0\" height=\"128.0\"><g transform=\"translate(0.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"3\" y=\"3\" width=\"122.0\" height=\"122.0\" rx=\"14\" fill=\"#fefefe\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(9.00 9.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"0\" y=\"0\" width=\"110\" height=\"110\" fill=\"white\"/><rect x=\"14.299999999999997\" y=\"66.0\" width=\"81.4\" height=\"15.400000000000002\" rx=\"5.5\" fill=\"#f3dca6\" stroke=\"#b0743c\" stroke-width=\"4\"/><path d=\"M12.099999999999998,66.0 L97.9,66.0 L93.5,58.300000000000004 L75.35,63.8 L55.0,57.2 L34.65,63.8 L16.499999999999996,58.300000000000004 Z\" fill=\"#ffd54a\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M14.299999999999997,58.300000000000004 L14.299999999999997,48.4 Q14.299999999999997,33.0 55.0,33.0 Q95.7,33.0 95.7,48.4 L95.7,58.300000000000004 Z\" fill=\"#f3dca6\" stroke=\"#b0743c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"34.65\" y1=\"44.0\" x2=\"38.72\" y2=\"41.8\" stroke=\"#d9b98a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"63.14\" y1=\"46.199999999999996\" x2=\"68.024\" y2=\"44.0\" stroke=\"#d9b98a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(168.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"3\" y=\"3\" width=\"122.0\" height=\"122.0\" rx=\"14\" fill=\"#fefefe\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(9.00 9.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"0\" y=\"0\" width=\"110\" height=\"110\" fill=\"white\"/><path d=\"M20.811999999999998,96.03 L20.811999999999998,51.26 Q10.22999999999999,18.699999999999996 38.72,18.699999999999996 Q55.0,8.931999999999995 71.28,18.699999999999996 Q99.77000000000001,18.699999999999996 89.188,51.26 L89.188,96.03 Z\" fill=\"#f3dca6\" stroke=\"#b0743c\" stroke-width=\"5\"/></g></g><g transform=\"translate(336.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"3\" y=\"3\" width=\"122.0\" height=\"122.0\" rx=\"14\" fill=\"#fefefe\" stroke=\"#777\" stroke-width=\"2.4\"/><g transform=\"translate(9.00 9.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"0\" y=\"0\" width=\"110\" height=\"110\" fill=\"white\"/><path d=\"M20.811999999999998,96.03 L20.811999999999998,51.26 Q10.22999999999999,18.699999999999996 38.72,18.699999999999996 Q55.0,8.931999999999995 71.28,18.699999999999996 Q99.77000000000001,18.699999999999996 89.188,51.26 L89.188,96.03 Z\" fill=\"#f3dca6\" stroke=\"#b0743c\" stroke-width=\"5\"/><polygon points=\"33.0,41.8 79.2,41.8 77.0,74.8 35.2,74.8\" fill=\"#ffd54a\" stroke=\"#222\" stroke-width=\"2\"/></g></g></svg>",
+   "teacher": {
+    "introduce": "The sandwich pictures are mixed up.",
+    "ell": "Frame: “First ___, then ___, finally ___.”",
+    "tier2": "Allow moving real cards."
+   }
+  }
+ ]
+}

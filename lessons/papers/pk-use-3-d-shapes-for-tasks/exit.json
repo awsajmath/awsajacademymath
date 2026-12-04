@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use 3-D shapes for tasks",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Use_3_D_shapes_for_tasks-exit-1",
+   "n": 1,
+   "prompt": "Find a shape for a tower. Explain: “I chose it because ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find a shape for a tower. Explain: “I chose it because ___.”\" Point to the picture.",
+   "ccss": "K.G.B.4",
+   "source_lesson": {
+    "title": "Use 3-D shapes for tasks",
+    "url": "lessons/pk-use-3-d-shapes-for-tasks/",
+    "problem": "Exit 1"
+   },
+   "answer": "the cube or the cuboid: “because it has flat faces”",
+   "answer_full": "the cube or the cuboid: “because it has flat faces”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 128\" width=\"608\" height=\"128\"><svg x=\"4.0\" y=\"4.0\" width=\"120.0\" height=\"120.0\" viewBox=\"0 0 158.0 158.0\"><circle cx=\"79.0\" cy=\"79.0\" r=\"65.0\" fill=\"#dd4b45\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M18.5,92.0 A65.0,65.0 0 0 0 92.0,140.8 A71.5,71.5 0 0 1 18.5,92.0 Z\" fill=\"#9a3430\" opacity=\"0.6\"/><ellipse cx=\"56.2\" cy=\"54.3\" rx=\"18.2\" ry=\"13.0\" fill=\"#f1b7b5\" transform=\"rotate(-35 56.2 54.3)\"/><circle cx=\"79.0\" cy=\"79.0\" r=\"65.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></svg><svg x=\"166.3\" y=\"4.0\" width=\"115.4\" height=\"120.0\" viewBox=\"0 0 152.0 158.0\"><polygon points=\"138.1,115.4 138.1,31.9 90.4,60.5 90.4,144.0\" fill=\"#b69312\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"14.0,126.1 90.4,144.0 90.4,60.5 14.0,42.6\" fill=\"#f3c724\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"61.7,14.0 138.1,31.9 90.4,60.5 14.0,42.6\" fill=\"#f7dc74\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></svg><svg x=\"331.3\" y=\"4.0\" width=\"105.4\" height=\"120.0\" viewBox=\"0 0 137.0 156.0\"><path d=\"M14.0,124.5 A54.6,17.5 0 0 1 123.2,124.5\" stroke=\"#7d8790\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\" fill=\"none\"/><path d=\"M68.6,14.0 L14.0,124.5 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"#5cb85c\"/><path d=\"M68.6,14.0 L87.7,140.9 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"#418241\" opacity=\"0.75\"/><path d=\"M68.6,20.0 L34.7,135.0 L45.7,138.5 Z\" fill=\"#95d195\"/><path d=\"M68.6,14.0 L14.0,124.5 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></svg><svg x=\"484.0\" y=\"19.2\" width=\"120.0\" height=\"89.6\" viewBox=\"0 0 158.0 118.0\"><polygon points=\"144.0,83.5 144.0,34.0 114.2,54.9 114.2,104.5\" fill=\"#3b71a6\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"14.0,84.5 114.2,104.5 114.2,54.9 14.0,35.0\" fill=\"#589cdf\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"43.8,14.0 144.0,34.0 114.2,54.9 14.0,35.0\" fill=\"#95c1eb\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we find a shape for a tower.",
+    "ell": "Frame: “I chose it because ___.”",
+    "tier2": "Allow real shapes to test."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Create own maps and plans from story situations",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Create_own_maps_and_plans_from_story_situations-exit-1",
+   "n": 1,
+   "prompt": "Find the end of the map path.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the end of the map path.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Create own maps and plans from story situations",
+    "url": "lessons/pk-create-own-maps-and-plans-from-story-situations/",
+    "problem": "Exit 1"
+   },
+   "answer": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
+   "answer_full": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 250\" width=\"560\" height=\"250\"><rect x=\"3\" y=\"3\" width=\"554\" height=\"244\" rx=\"8\" fill=\"#eaf5dd\" stroke=\"#8a8f96\" stroke-width=\"2.6\"/><path d=\"M40.0,155.0 Q100.0,190.0 160.0,105.0 Q220.0,70.0 280.0,155.0 Q340.0,190.0 400.0,105.0 Q460.0,70.0 520.0,155.0\" fill=\"none\" stroke=\"#d9c49a\" stroke-width=\"26\" stroke-linecap=\"round\"/><rect x=\"10.25\" y=\"78.25\" width=\"85.5\" height=\"51.74999999999999\" fill=\"#ffe08a\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"8.0,79.15 53.0,51.25 98.0,79.15\" fill=\"#5b8def\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"53.0\" cy=\"69.25\" r=\"6.75\" fill=\"#fbfbfb\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"44.9\" y=\"107.5\" width=\"16.2\" height=\"22.5\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"16.550000000000004\" y=\"87.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"16.550000000000004\" y=\"105.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"30.05\" y=\"87.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"30.05\" y=\"105.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"66.05\" y=\"87.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"66.05\" y=\"105.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"79.55\" y=\"87.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"79.55\" y=\"105.25\" width=\"9.9\" height=\"9.0\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M135.8125,199.75 Q141.55,166.0 137.5,145.75\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"6.75\" stroke-linecap=\"round\"/><path d=\"M137.5,145.75 Q120.625,130.5625 105.4375,150.8125\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.4\" stroke-linecap=\"round\"/><path d=\"M137.5,145.75 Q154.375,130.5625 169.5625,150.8125\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.4\" stroke-linecap=\"round\"/><path d=\"M137.5,145.75 Q125.6875,130.5625 115.05625,160.9375\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.4\" stroke-linecap=\"round\"/><path d=\"M137.5,145.75 Q149.3125,130.5625 159.94375,160.9375\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.4\" stroke-linecap=\"round\"/><path d=\"M137.5,145.75 Q140.875,130.5625 143.9125,144.0625\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.4\" stroke-linecap=\"round\"/><path d=\"M180.925,202.0 Q186.28,170.5 182.5,151.6\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"6.3\" stroke-linecap=\"round\"/><path d=\"M182.5,151.6 Q166.75,137.42499999999998 152.57500000000002,156.325\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.039999999999999\" stroke-linecap=\"round\"/><path d=\"M182.5,151.6 Q198.25,137.42499999999998 212.42499999999998,156.325\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.039999999999999\" stroke-linecap=\"round\"/><path d=\"M182.5,151.6 Q171.475,137.42499999999998 161.5525,165.775\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.039999999999999\" stroke-linecap=\"round\"/><path d=\"M182.5,151.6 Q193.525,137.42499999999998 203.4475,165.775\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.039999999999999\" stroke-linecap=\"round\"/><path d=\"M182.5,151.6 Q185.65,137.42499999999998 188.485,150.025\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"5.039999999999999\" stroke-linecap=\"round\"/><ellipse cx=\"280.0\" cy=\"94.0\" rx=\"45.0\" ry=\"24.750000000000004\" fill=\"#7cc4f0\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"264.17125\" cy=\"94.855\" rx=\"8.7975\" ry=\"5.175\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"269.86375000000004\" cy=\"88.1275\" r=\"3.933\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"275.03875\" cy=\"88.852\" rx=\"2.5875\" ry=\"1.242\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"270.89875\" cy=\"87.0925\" r=\"0.828\" fill=\"#222\"/><path d=\"M259.51375,93.82 Q263.65375,97.4425 267.27625,94.027\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"291.17125\" cy=\"94.855\" rx=\"8.7975\" ry=\"5.175\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"296.86375000000004\" cy=\"88.1275\" r=\"3.933\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"302.03875\" cy=\"88.852\" rx=\"2.5875\" ry=\"1.242\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"297.89875\" cy=\"87.0925\" r=\"0.828\" fill=\"#222\"/><path d=\"M286.51375,93.82 Q290.65375,97.4425 294.27625,94.027\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"361.75\" y=\"143.5\" width=\"76.5\" height=\"58.5\" fill=\"#c9e7f5\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"361.75\" y=\"143.5\" width=\"15.3\" height=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"377.05\" y=\"143.5\" width=\"15.3\" height=\"13.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"392.35\" y=\"143.5\" width=\"15.3\" height=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"407.65\" y=\"143.5\" width=\"15.3\" height=\"13.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"422.95\" y=\"143.5\" width=\"15.3\" height=\"13.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"373.0\" y=\"166.0\" width=\"27.0\" height=\"20.25\" fill=\"#f3f8fc\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"406.75\" y=\"166.0\" width=\"18.9\" height=\"36.0\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"507.0\" cy=\"109.75\" rx=\"44.1\" ry=\"27.0\" fill=\"#9fd67f\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"468.75\" y1=\"116.5\" x2=\"477.75\" y2=\"69.25\" stroke=\"#d62828\" stroke-width=\"3.4\"/><line x1=\"504.75\" y1=\"116.5\" x2=\"495.75\" y2=\"69.25\" stroke=\"#d62828\" stroke-width=\"3.4\"/><line x1=\"475.5\" y1=\"69.25\" x2=\"498.0\" y2=\"69.25\" stroke=\"#d62828\" stroke-width=\"3.4\"/><line x1=\"484.5\" y1=\"69.25\" x2=\"484.5\" y2=\"98.5\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"489.9\" y1=\"69.25\" x2=\"489.9\" y2=\"98.5\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"481.8\" y=\"97.6\" width=\"10.799999999999999\" height=\"3.6\" fill=\"#222\"/><line x1=\"518.25\" y1=\"73.75\" x2=\"518.25\" y2=\"116.5\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><line x1=\"513.75\" y1=\"116.5\" x2=\"513.75\" y2=\"78.25\" stroke=\"#2f6fd1\" stroke-width=\"2\"/><path d=\"M518.25,73.75 Q531.75,80.5 546.6,116.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"4.4\"/><line x1=\"52.0\" y1=\"155.0\" x2=\"74.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"70.0,145.0 86.0,155.0 70.0,165.0\" fill=\"#222\"/><circle cx=\"40.0\" cy=\"155.0\" r=\"11\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we follow a map. Where does it lead?",
+    "ell": "Frame: “I followed the map. It led me to the ___.”",
+    "tier2": "Allow pointing first, then the stem with the teacher."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Describe position",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Describe_position-exit-1",
+   "n": 1,
+   "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Describe position",
+    "url": "lessons/pk-describe-position/",
+    "problem": "Exit 1"
+   },
+   "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
+   "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"440\" height=\"260\"><line x1=\"2\" y1=\"254\" x2=\"438\" y2=\"254\" stroke=\"#9aa3ad\" stroke-width=\"3\"/><rect x=\"83.6\" y=\"59.0\" width=\"27.28\" height=\"195.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"83.6\" y=\"146.75\" width=\"272.8\" height=\"19.5\" rx=\"3\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"329.12\" y=\"146.75\" width=\"27.28\" height=\"107.25000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"220.0\" cy=\"224.856\" rx=\"23.4\" ry=\"23.4\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"220.0\" cy=\"227.664\" rx=\"12.168\" ry=\"14.04\" fill=\"#e8c9a0\"/><ellipse cx=\"195.664\" cy=\"219.23999999999998\" rx=\"7.4879999999999995\" ry=\"14.04\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"244.336\" cy=\"219.23999999999998\" rx=\"7.4879999999999995\" ry=\"14.04\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"205.96\" cy=\"246.384\" rx=\"10.296\" ry=\"6.084\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"234.04\" cy=\"246.384\" rx=\"10.296\" ry=\"6.084\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"203.152\" cy=\"171.504\" r=\"8.424\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"236.848\" cy=\"171.504\" r=\"8.424\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"220.0\" cy=\"186.48\" r=\"19.656\" fill=\"#b0743c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"220.0\" cy=\"192.09599999999998\" rx=\"8.424\" ry=\"6.084\" fill=\"#e8c9a0\"/><circle cx=\"220.0\" cy=\"189.756\" r=\"2.808\" fill=\"#222\"/><circle cx=\"212.98\" cy=\"181.79999999999998\" r=\"2.34\" fill=\"#222\"/><circle cx=\"227.02\" cy=\"181.79999999999998\" r=\"2.34\" fill=\"#222\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we say where teddy is.",
+    "ell": "Frame: “Teddy is ___ the ___.”",
+    "tier2": "Allow the child to point and say one word (under) first."
+   }
+  }
+ ]
+}

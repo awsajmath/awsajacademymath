@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Composition of 1, 2 and 3",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Composition_of_1_2_and_3-exit-1",
+   "n": 1,
+   "prompt": "Draw 3 dots in the 2 hoops.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Composition of 1, 2 and 3",
+    "url": "lessons/pk-composition-of-1-2-and-3/",
+    "problem": "Exit 1"
+   },
+   "answer": "any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”",
+   "answer_full": "any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 566.0 148.0\" width=\"566.0\" height=\"148.0\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><ellipse cx=\"129.0\" cy=\"74.0\" rx=\"121.0\" ry=\"66.0\" fill=\"white\" stroke=\"#e8a317\" stroke-width=\"10\"/></g><g transform=\"translate(308.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><ellipse cx=\"129.0\" cy=\"74.0\" rx=\"121.0\" ry=\"66.0\" fill=\"white\" stroke=\"#e8a317\" stroke-width=\"10\"/></g></svg>",
+   "teacher": {
+    "introduce": "Here are 2 hoops. Draw 3 dots in them.",
+    "say": "“Draw 3 dots in the 2 hoops. How many here? How many there? What is 3 made up of?”",
+    "ell": "Frame: “3 is made up of ___ and ___.”",
+    "tier2": "Allow real cubes.",
+    "if_stuck": "Reteach the prerequisite: count to 3: touch each one once and say one number for each. The last number is how many."
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Create sorting rules",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Create_sorting_rules-exit-1",
+   "n": 1,
+   "prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the odd one out. Say: “My rule is: all the ___.”\" Point to the picture.",
+   "ccss": "K.MD.B.3",
+   "source_lesson": {
+    "title": "Create sorting rules",
+    "url": "lessons/pk-create-sorting-rules/",
+    "problem": "Exit 1"
+   },
+   "answer": "the round button. “My rule is: all the buttons are stars.”",
+   "answer_full": "the round button. “My rule is: all the buttons are stars.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 528 108\" width=\"528\" height=\"108\"><polygon points=\"54.0,5.0 67.0,36.2 100.6,38.9 75.0,60.8 82.8,93.6 54.0,76.0 25.2,93.6 33.0,60.8 7.4,38.9 41.0,36.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"44.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"64.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><polygon points=\"194.0,5.0 207.0,36.2 240.6,38.9 215.0,60.8 222.8,93.6 194.0,76.0 165.2,93.6 173.0,60.8 147.4,38.9 181.0,36.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"184.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"204.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"334.0\" cy=\"54.0\" r=\"41.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"334.0\" cy=\"54.0\" r=\"30.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.2\" opacity=\"0.5\"/><circle cx=\"324.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"344.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><polygon points=\"474.0,5.0 487.0,36.2 520.6,38.9 495.0,60.8 502.8,93.6 474.0,76.0 445.2,93.6 453.0,60.8 427.4,38.9 461.0,36.2\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"464.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"484.0\" cy=\"54.0\" r=\"5.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\"/></svg>",
+   "teacher": {
+    "introduce": "Look at the buttons. One does not belong.",
+    "say": "“Which one is the odd one out? What is your rule?”",
+    "ell": "Frame: “My rule is: all the ___.”",
+    "tier2": "Allow the child to sort real buttons first.",
+    "if_stuck": "Reteach the prerequisite: the same and not the same: put out 3 spoons and 1 cup. “Which one is not a spoon?”"
+   }
+  }
+ ]
+}

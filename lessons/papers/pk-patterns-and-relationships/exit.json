@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Patterns and relationships",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Patterns_and_relationships-exit-1",
+   "n": 1,
+   "prompt": "Count the red rods. Match the brown rod.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Patterns and relationships",
+    "url": "lessons/pk-patterns-and-relationships/",
+    "problem": "Exit 1"
+   },
+   "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",
+   "answer_full": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 124.80000000000001\" width=\"456\" height=\"124.80000000000001\"><rect x=\"4\" y=\"4.0\" width=\"448\" height=\"50.4\" rx=\"4\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"7\" y=\"7.0\" width=\"442\" height=\"11.088\" rx=\"3\" fill=\"white\" opacity=\"0.35\"/><rect x=\"4\" y=\"70.4\" width=\"112\" height=\"50.4\" rx=\"4\" fill=\"#e8524a\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"7\" y=\"73.4\" width=\"106\" height=\"11.088\" rx=\"3\" fill=\"white\" opacity=\"0.35\"/><rect x=\"116\" y=\"70.4\" width=\"112\" height=\"50.4\" rx=\"4\" fill=\"#e8524a\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"119\" y=\"73.4\" width=\"106\" height=\"11.088\" rx=\"3\" fill=\"white\" opacity=\"0.35\"/><rect x=\"228\" y=\"70.4\" width=\"112\" height=\"50.4\" rx=\"4\" fill=\"#e8524a\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"231\" y=\"73.4\" width=\"106\" height=\"11.088\" rx=\"3\" fill=\"white\" opacity=\"0.35\"/><rect x=\"340\" y=\"70.4\" width=\"112\" height=\"50.4\" rx=\"4\" fill=\"#e8524a\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"343\" y=\"73.4\" width=\"106\" height=\"11.088\" rx=\"3\" fill=\"white\" opacity=\"0.35\"/><line x1=\"4\" y1=\"0\" x2=\"4\" y2=\"124.80000000000001\" stroke=\"#2f6fd1\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we match red rods to the brown rod.",
+    "ell": "Frame: “4 red rods measure the same as 1 brown rod.”",
+    "tier2": "Allow real rods."
+   }
+  }
+ ]
+}

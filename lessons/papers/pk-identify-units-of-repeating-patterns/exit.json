@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Identify units of repeating patterns",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Identify_units_of_repeating_patterns-exit-1",
+   "n": 1,
+   "prompt": "Show the repeat. Say: “The repeat is ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Identify units of repeating patterns",
+    "url": "lessons/pk-identify-units-of-repeating-patterns/",
+    "problem": "Exit 1"
+   },
+   "answer": "red, blue, blue (“The repeat is red, blue, blue.”)",
+   "answer_full": "red, blue, blue (“The repeat is red, blue, blue.”)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 584.0 194.0\" width=\"584.0\" height=\"194.0\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"23.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"87.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"151.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"215.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"279.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"324\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"343.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"388\" y=\"4\" width=\"64\" height=\"64\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"407.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"452\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"471.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"516\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"535.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/></g><g transform=\"translate(170.00,102.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"236\" height=\"84\" rx=\"14\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><rect x=\"14\" y=\"14\" width=\"64\" height=\"64\" rx=\"4\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"90\" y=\"14\" width=\"64\" height=\"64\" rx=\"4\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"166\" y=\"14\" width=\"64\" height=\"64\" rx=\"4\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/></g></svg>",
+   "teacher": {
+    "introduce": "In this problem we show the repeat: red, blue, blue.",
+    "ell": "Frame: “The repeat is ___.”",
+    "tier2": "Allow real cubes."
+   }
+  }
+ ]
+}

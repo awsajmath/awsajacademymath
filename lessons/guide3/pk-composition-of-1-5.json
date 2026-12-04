@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find the parts of numbers to 5.", "ask": "What do the parts make?", "look_for": {"right": "The parts make the whole.", "mistake": "Says one part is the whole."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 2, 3, 4?", "look_for": {"right": "1: 5 · 2: 4 · 3: the circle · 4: the brick", "mistake": "Says 3: repeats a number."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which shape has no corners?", "look_for": {"right": "1: 5 · 2: 4 · 3: the circle · 4: the brick", "mistake": "Circles a triangle."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "How many red counters?", "look_for": {"right": "A: 3 · B: 4", "mistake": "Says 5: counts the whole five frame."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many beanbags?", "look_for": {"right": "A: 3 · B: 4", "mistake": "Counts a beanbag twice and says 5."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many red counters?", "look_for": {"right": "5: 3 · 6: 4", "mistake": "Says 5: counts the whole five frame."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many beanbags?", "look_for": {"right": "5: 3 · 6: 4", "mistake": "Counts a beanbag twice and says 5."}},
   {"n": 6, "say": "The parts make the whole.", "ask": "What is the whole?", "look_for": {"right": "The whole is all of them.", "mistake": "Counts only the ones inside the hoop."}},
   {"n": 7, "say": "I throw 5 beanbags at the hoop.", "ask": "How many inside, how many outside?", "look_for": {"right": "3 inside, 2 outside. The whole is 5.", "mistake": "Says the whole is 3."}},
   {"n": 8, "say": "I throw the 5 beanbags again.", "ask": "Is the whole still 5?", "look_for": {"right": "4 and 1 are the parts; the whole is 5.", "mistake": "Thinks the whole changed."}},
@@ -13,10 +13,11 @@
   {"n": 11, "say": "Now we throw 3 beanbags.", "ask": "How many inside, how many outside?", "look_for": {"right": "1 and 2 are the parts; the whole is 3.", "mistake": "Says the whole is 2."}},
   {"n": 12, "say": "All 5 beanbags land inside.", "ask": "How many are outside?", "look_for": {"right": "None: 5 is a part and 0 is a part.", "mistake": "Says there is no part outside."}},
   {"n": 13, "say": "5 teddies; some hide under the blanket.", "ask": "How many are hiding?", "look_for": {"right": "2 are hiding. 3 and 2: the whole is 5.", "mistake": "Says 5 are hiding."}},
-  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many beanbags are outside?", "look_for": {"right": "1: 1 · 2: 3", "mistake": "Circles 3: counts the ones inside."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "How many beanbags in all?", "look_for": {"right": "1: 1 · 2: 3", "mistake": "Circles 2: one part only."}},
-  {"n": 16, "say": "5 beanbags, and 1 is inside.", "ask": "How many are outside?", "look_for": {"right": "4. 1 is a part and 4 is a part.", "mistake": "Says 1: gives the part inside."}},
-  {"n": 17, "say": "Look at the hoop.", "ask": "How many beanbags are inside?", "look_for": {"right": "2.", "mistake": "Circles 3: counts the ones outside."}},
-  {"n": 18, "say": "The whole is 4; color 2 parts.", "ask": "What are your 2 parts?", "look_for": {"right": "2 parts of 4, like 1 and 3, or 2 and 2.", "mistake": "Uses 1 color only."}},
-  {"n": 19, "say": "The whole is 5, and 2 are inside.", "ask": "How many will you draw outside?", "look_for": {"right": "3 beanbags drawn outside (2 and 3 make 5).", "mistake": "Draws 5 outside."}}
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "1", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "How many beanbags in all?", "look_for": {"right": "1: 1 · 2: 3", "mistake": "Circles 2: one part only."}},
+  {"n": 17, "say": "5 beanbags, and 1 is inside.", "ask": "How many are outside?", "look_for": {"right": "4. 1 is a part and 4 is a part.", "mistake": "Says 1: gives the part inside."}},
+  {"n": 18, "say": "Look at the hoop.", "ask": "How many beanbags are inside?", "look_for": {"right": "2.", "mistake": "Circles 3: counts the ones outside."}},
+  {"n": 19, "say": "The whole is 4; color 2 parts.", "ask": "What are your 2 parts?", "look_for": {"right": "2 parts of 4, like 1 and 3, or 2 and 2.", "mistake": "Uses 1 color only."}},
+  {"n": 20, "say": "The whole is 5, and 2 are inside.", "ask": "How many will you draw outside?", "look_for": {"right": "3 beanbags drawn outside (2 and 3 make 5).", "mistake": "Draws 5 outside."}}
  ]}

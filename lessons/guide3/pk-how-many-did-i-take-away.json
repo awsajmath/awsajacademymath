@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find how many were taken away.", "ask": "What does taken away mean?", "look_for": {"right": "Taken away means moved out, gone.", "mistake": "Thinks taken away means the ones left."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: the red ribbon (at the bottom) · 3: the cylinder (on the left) · 4: 21", "mistake": "Counts a counter twice and says 10."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 20?", "look_for": {"right": "1: 9 · 2: the red ribbon (at the bottom) · 3: the cylinder (on the left) · 4: 21", "mistake": "Says 30 after 20."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "How many are left?", "look_for": {"right": "A: 4 (in the middle) · B: 10 (in the middle)", "mistake": "Circles 3: counts the ones that went."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many shells?", "look_for": {"right": "A: 4 (in the middle) · B: 10 (in the middle)", "mistake": "Circles 9: misses a shell."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many are left?", "look_for": {"right": "5: 4 · 6: 10", "mistake": "Circles 3: counts the ones that went."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many shells?", "look_for": {"right": "5: 4 · 6: 10", "mistake": "Circles 9: misses a shell."}},
   {"n": 6, "say": "Count the ones that went.", "ask": "How do we find how many went?", "look_for": {"right": "Count the empty ones that were taken away.", "mistake": "Counts the ones still there."}},
   {"n": 7, "say": "First Ali had 10 shells; now there are 5.", "ask": "How many were taken away?", "look_for": {"right": "5. 5 shells were taken away.", "mistake": "Counts the shells left, not the empty spaces."}},
   {"n": 8, "say": "First Sara had 8 fruits; now there are 3.", "ask": "How many were taken away?", "look_for": {"right": "5. 5 were taken away.", "mistake": "Says 3: that is how many are left."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "First 9, now 7.", "ask": "How many were taken away?", "look_for": {"right": "2", "mistake": "Takes off too many and does not stop at 7."}},
   {"n": 11, "say": "First 8 children at the station, now 5.", "ask": "How many got on the train?", "look_for": {"right": "3 got on the train.", "mistake": "Says 5: those are still at the station."}},
   {"n": 12, "say": "First 4 ducks, now 1.", "ask": "How many swam away?", "look_for": {"right": "3 swam away.", "mistake": "Says 1: that duck is still here."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many empty circles?", "look_for": {"right": "1: 2 (on the left) · 2: X on 2 counters: 2 were taken away", "mistake": "Circles 6: counts the ones left."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "How many did you cross out?", "look_for": {"right": "1: 2 (on the left) · 2: X on 2 counters: 2 were taken away", "mistake": "Crosses out 6, not leaving 6."}},
-  {"n": 15, "say": "First 5, now 2.", "ask": "How many were taken away?", "look_for": {"right": "3 were taken away.", "mistake": "Circles 2: that is how many now."}},
-  {"n": 16, "say": "First 5 apples, now 3.", "ask": "How many were taken away?", "look_for": {"right": "2 (in the middle)", "mistake": "Circles 3: that is how many now."}},
-  {"n": 17, "say": "First 10 fish, now 4.", "ask": "How many were taken away?", "look_for": {"right": "6 (in the middle)", "mistake": "Circles 4: that is how many now."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "X on 2 counters: 2 were taken away", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many did you cross out?", "look_for": {"right": "1: 2 (on the left) · 2: X on 2 counters: 2 were taken away", "mistake": "Crosses out 6, not leaving 6."}},
+  {"n": 16, "say": "First 5, now 2.", "ask": "How many were taken away?", "look_for": {"right": "3 were taken away.", "mistake": "Circles 2: that is how many now."}},
+  {"n": 17, "say": "First 5 apples, now 3.", "ask": "How many were taken away?", "look_for": {"right": "2 (in the middle)", "mistake": "Circles 3: that is how many now."}},
+  {"n": 18, "say": "First 10 fish, now 4.", "ask": "How many were taken away?", "look_for": {"right": "6 (in the middle)", "mistake": "Circles 4: that is how many now."}}
  ]}

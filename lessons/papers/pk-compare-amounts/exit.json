@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare amounts",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Compare_amounts-exit-1",
+   "n": 1,
+   "prompt": "Show the set with more. Show the set with fewer.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the set with more. Show the set with fewer.\" Point to the picture.",
+   "ccss": "K.CC.C.6",
+   "source_lesson": {
+    "title": "Compare amounts",
+    "url": "lessons/pk-compare-amounts/",
+    "problem": "Exit 1"
+   },
+   "answer": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+   "answer_full": "the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 552.0 264.0\" width=\"552.0\" height=\"264.0\"><svg x=\"0\" y=\"0\" width=\"552.0\" height=\"120.0\" viewBox=\"0 0 552.0 120.0\"><rect x=\"3\" y=\"3\" width=\"546.0\" height=\"114.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"526.0\" height=\"94.0\" viewBox=\"0 0 526 94\"><ellipse cx=\"38.099\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"59.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"79.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"63.813\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M20.296999999999997,54.912 Q36.121,68.75800000000001 49.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"146.09900000000002\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"167.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"187.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"171.81300000000002\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M128.297,54.912 Q144.121,68.75800000000001 157.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"254.09900000000002\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"275.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"295.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"279.813\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M236.297,54.912 Q252.121,68.75800000000001 265.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"362.099\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"383.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"403.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"387.813\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M344.297,54.912 Q360.121,68.75800000000001 373.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"470.099\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"491.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"511.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"495.813\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M452.297,54.912 Q468.121,68.75800000000001 481.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/></svg></svg><svg x=\"0\" y=\"144.0\" width=\"228.0\" height=\"120.0\" viewBox=\"0 0 228.0 120.0\"><rect x=\"3\" y=\"3\" width=\"222.0\" height=\"114.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"202.0\" height=\"94.0\" viewBox=\"0 0 202 94\"><ellipse cx=\"38.099\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"59.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"79.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"63.813\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M20.296999999999997,54.912 Q36.121,68.75800000000001 49.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"146.09900000000002\" cy=\"58.868\" rx=\"33.626\" ry=\"19.78\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"167.857\" cy=\"33.153999999999996\" r=\"15.032800000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"187.637\" cy=\"35.923199999999994\" rx=\"9.89\" ry=\"4.7472\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"171.81300000000002\" cy=\"29.197999999999997\" r=\"3.1648\" fill=\"#222\"/><path d=\"M128.297,54.912 Q144.121,68.75800000000001 157.967,55.7032\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/></svg></svg></svg>",
+   "teacher": {
+    "introduce": "Look at the 2 sets of ducks.",
+    "say": "“Show me the set with more. Now show me the set with fewer.”",
+    "ell": "Frame: “This set has ___.”",
+    "tier2": "Allow the child to line up counters.",
+    "if_stuck": "Reteach the prerequisite: lots and not many: show a big pile and 2 cubes. Hands wide for “lots”, close for “not many”."
+   }
+  }
+ ]
+}

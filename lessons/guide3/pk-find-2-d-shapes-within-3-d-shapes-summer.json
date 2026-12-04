@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find flat shapes on 3-D shapes.", "ask": "What is a face?", "look_for": {"right": "A flat part of a 3-D shape.", "mistake": "Thinks the face is the whole 3-D shape."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 4 apples · 3: the orange sock · 4: the purple ribbon (at the bottom)", "mistake": "Counts all 7 apples, not the ones left."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many apples are left?", "look_for": {"right": "1: 9 · 2: 4 apples · 3: the orange sock · 4: the purple ribbon (at the bottom)", "mistake": "Circles the longer ribbon for shorter."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which one is the cube?", "look_for": {"right": "A: the cube (in the middle) · B: the square (on the right)", "mistake": "Circles the cylinder for the cube."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many corners does a square have?", "look_for": {"right": "A: the cube (in the middle) · B: the square (on the right)", "mistake": "Circles the triangle: does not count the corners."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one is the cube?", "look_for": {"right": "5: the cube (in the middle) · 6: the square (on the right)", "mistake": "Circles the cylinder for the cube."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many corners does a square have?", "look_for": {"right": "5: the cube (in the middle) · 6: the square (on the right)", "mistake": "Circles the triangle: does not count the corners."}},
   {"n": 6, "say": "The flat faces of a 3-D shape are 2-D shapes.", "ask": "What shape is a face of a cube?", "look_for": {"right": "A square.", "mistake": "Says the face is a cube."}},
   {"n": 7, "say": "Alex has a shape in the feely bag.", "ask": "What shape has square faces?", "look_for": {"right": "A cube. I know because it has square faces.", "mistake": "Calls the flat face a cube."}},
   {"n": 8, "say": "Here is a new clue.", "ask": "What shape has rectangle faces?", "look_for": {"right": "A cuboid. Its faces are rectangles.", "mistake": "Calls the face a square: misses the long sides."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Let's press the cube in paint.", "ask": "What shape is the print?", "look_for": {"right": "A square.", "mistake": "Smudges the print and says it is round."}},
   {"n": 11, "say": "Let's press the cone in paint.", "ask": "What shape is the print?", "look_for": {"right": "A circle.", "mistake": "Says triangle: thinks of the side view."}},
   {"n": 12, "say": "Match each 3-D shape to its print.", "ask": "Which print goes with the tin?", "look_for": {"right": "The tin prints a circle; the box prints a rectangle.", "mistake": "Matches by color, not by shape."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "What shape is the face of the cube?", "look_for": {"right": "1: the square · 2: the pyramid", "mistake": "Circles the triangle for the cube face."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "Which shape has triangle faces?", "look_for": {"right": "1: the square · 2: the pyramid", "mistake": "Circles the cube: does not count the corners."}},
-  {"n": 15, "say": "Feel the flat face of the cone.", "ask": "What shape is the flat face?", "look_for": {"right": "The circle. It is a cone because it has a circle face.", "mistake": "Circles the triangle, the side view of a cone."}},
-  {"n": 16, "say": "Look at the top of the tin.", "ask": "What shape is the face?", "look_for": {"right": "The circle.", "mistake": "Circles the square: the side looks straight."}},
-  {"n": 17, "say": "Draw the shape the box prints.", "ask": "What shape is the flat face?", "look_for": {"right": "A rectangle.", "mistake": "Draws the whole box, not one face."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the square", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the pyramid", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which shape has triangle faces?", "look_for": {"right": "1: the square · 2: the pyramid", "mistake": "Circles the cube: does not count the corners."}},
+  {"n": 16, "say": "Feel the flat face of the cone.", "ask": "What shape is the flat face?", "look_for": {"right": "The circle. It is a cone because it has a circle face.", "mistake": "Circles the triangle, the side view of a cone."}},
+  {"n": 17, "say": "Look at the top of the tin.", "ask": "What shape is the face?", "look_for": {"right": "The circle.", "mistake": "Circles the square: the side looks straight."}},
+  {"n": 18, "say": "Draw the shape the box prints.", "ask": "What shape is the flat face?", "look_for": {"right": "A rectangle.", "mistake": "Draws the whole box, not one face."}}
  ]}

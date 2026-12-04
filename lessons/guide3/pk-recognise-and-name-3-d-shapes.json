@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we name 3-D shapes.", "ask": "What is a 3-D shape?", "look_for": {"right": "A solid shape we can hold.", "mistake": "Gives a flat name, like square for a cube."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 9?", "look_for": {"right": "1: 10 · 2: the empty cup (on the right) · 3: the apple · 4: 3 and 3", "mistake": "Circles the full cup for empty."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after banana?", "look_for": {"right": "1: 10 · 2: the empty cup (on the right) · 3: the apple · 4: 3 and 3", "mistake": "Circles banana again."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which one rolls?", "look_for": {"right": "A: the ball · B: the circle (in the middle)", "mistake": "Circles the box."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the circle?", "look_for": {"right": "A: the ball · B: the circle (in the middle)", "mistake": "Circles the square: it has corners."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which one rolls?", "look_for": {"right": "5: the ball · 6: the circle (in the middle)", "mistake": "Circles the box."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the circle?", "look_for": {"right": "5: the ball · 6: the circle (in the middle)", "mistake": "Circles the square: it has corners."}},
   {"n": 6, "say": "3-D shapes are solid, so we can hold them.", "ask": "What is a curved surface?", "look_for": {"right": "A round part of a shape.", "mistake": "Calls a curved surface a flat face."}},
   {"n": 7, "say": "I hold the shape and feel its faces.", "ask": "What is this shape?", "look_for": {"right": "This shape is a cube. It has flat faces.", "mistake": "Calls it a square, but a square is flat."}},
   {"n": 8, "say": "I hold the shape and feel its faces.", "ask": "What is this shape?", "look_for": {"right": "This shape is a cuboid. It has flat faces.", "mistake": "Calls it a rectangle, but a rectangle is flat."}},
@@ -12,8 +12,10 @@
   {"n": 10, "say": "Hold the shape, then stand it up.", "ask": "What is this shape?", "look_for": {"right": "A cylinder: flat faces and a curved surface.", "mistake": "Says it only rolls; it can stack too."}},
   {"n": 11, "say": "Hold the shape and feel the point.", "ask": "What is this shape?", "look_for": {"right": "A cone: a flat face and a curved surface.", "mistake": "Calls it a triangle, but a triangle is flat."}},
   {"n": 12, "say": "Rub the faces of this shape.", "ask": "What is this shape?", "look_for": {"right": "This shape is a pyramid. It has flat faces.", "mistake": "Mixes up the pyramid and the cone."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which one is the cylinder?", "look_for": {"right": "1: the cylinder (in the middle) · 2: the cube (on the right) · 3: the sphere and the cylinder", "mistake": "Circles the cone for the cylinder."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "Which shapes roll?", "look_for": {"right": "1: the cylinder (in the middle) · 2: the cube (on the right) · 3: the sphere and the cylinder", "mistake": "Circles only the sphere."}},
-  {"n": 15, "say": "Find the sphere and tell me roll or stack.", "ask": "Does the sphere roll or stack?", "look_for": {"right": "The sphere: it rolls (a curved surface).", "mistake": "Points to the cylinder."}},
-  {"n": 16, "say": "Match each thing to its shape.", "ask": "What shape is the can?", "look_for": {"right": "Can to cylinder, ball to sphere, box to cuboid.", "mistake": "Joins the box to the sphere."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the cylinder (in the middle)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the cube (on the right)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the sphere and the cylinder", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Which shapes roll?", "look_for": {"right": "1: the cylinder (in the middle) · 2: the cube (on the right) · 3: the sphere and the cylinder", "mistake": "Circles only the sphere."}},
+  {"n": 17, "say": "Find the sphere and tell me roll or stack.", "ask": "Does the sphere roll or stack?", "look_for": {"right": "The sphere: it rolls (a curved surface).", "mistake": "Points to the cylinder."}},
+  {"n": 18, "say": "Match each thing to its shape.", "ask": "What shape is the can?", "look_for": {"right": "Can to cylinder, ball to sphere, box to cuboid.", "mistake": "Joins the box to the sphere."}}
  ]}

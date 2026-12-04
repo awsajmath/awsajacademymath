@@ -3,15 +3,18 @@
   {"n": 1, "say": "Today we balance a scale with cubes.", "ask": "What does balanced look like?", "look_for": {"right": "Both sides are level.", "mistake": "Thinks balanced means one side is down."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which plate has zero?", "look_for": {"right": "1: 5 · 2: the empty plate (on the left) · 3: the square (on the right) · 4: the apple (in the middle)", "mistake": "Circles the plate with 3 for zero."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after banana?", "look_for": {"right": "1: 5 · 2: the empty plate (on the left) · 3: the square (on the right) · 4: the apple (in the middle)", "mistake": "Circles the rectangle for the square."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which object is heavier?", "look_for": {"right": "A: the teddy (its side is lower) · B: 5", "mistake": "Circles the side that is up."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many cubes?", "look_for": {"right": "A: the teddy (its side is lower) · B: 5", "mistake": "Touches a cube twice and says 6."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which object is heavier?", "look_for": {"right": "5: the teddy (its side is lower) · 6: 5", "mistake": "Circles the side that is up."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many cubes?", "look_for": {"right": "5: the teddy (its side is lower) · 6: 5", "mistake": "Touches a cube twice and says 6."}},
   {"n": 6, "say": "When the line is level, we count the cubes.", "ask": "When is the scale balanced?", "look_for": {"right": "When the line is level.", "mistake": "Counts the cubes while one side is still down."}},
   {"n": 7, "say": "I add cubes until the line is level.", "ask": "How many cubes?", "look_for": {"right": "3 cubes. The mass of the apple is 3 cubes.", "mistake": "Stops while the apple side is still down."}},
   {"n": 8, "say": "Look at the line on each scale.", "ask": "Which scale is balanced?", "look_for": {"right": "The second scale is balanced; the first tips.", "mistake": "Calls the tipped scale balanced."}},
   {"n": 9, "say": "Let's balance the strawberry.", "ask": "How many cubes?", "look_for": {"right": "1 cube. The mass of the strawberry is 1 cube.", "mistake": "Adds more cubes after it is level."}},
   {"n": 10, "say": "Let's balance the ball.", "ask": "How many cubes?", "look_for": {"right": "5 cubes. The mass of the ball is 5 cubes.", "mistake": "Does not count the cubes."}},
   {"n": 11, "say": "Let's balance the big feather and the small shell.", "ask": "Which needs more cubes?", "look_for": {"right": "The small shell needs more cubes; it is heavier.", "mistake": "Says the big feather is heavier because it is big."}},
-  {"n": 12, "say": "Do the problems on page 2.", "ask": "How many cubes balance the pear?", "look_for": {"right": "1: 2 · 2: the bottom scale (level) · 3: 4 · 4: the ball", "mistake": "Circles the tipped scale for balanced."}},
-  {"n": 13, "say": "Let's check our answers.", "ask": "Which object is heavier?", "look_for": {"right": "1: 2 · 2: the bottom scale (level) · 3: 4 · 4: the ball", "mistake": "Circles the apple: it needs fewer cubes."}},
-  {"n": 14, "say": "Count the cubes on the scale.", "ask": "How many cubes?", "look_for": {"right": "3: The mass of the plum is 3 cubes.", "mistake": "Circles 2 or 4: touches a cube twice or misses one."}}
+  {"n": 12, "say": "Now try this one on your own.", "ask": "How many cubes?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the bottom scale (level)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "How many cubes?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the ball (it needs more cubes)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Which object is heavier?", "look_for": {"right": "1: 2 · 2: the bottom scale (level) · 3: 4 · 4: the ball", "mistake": "Circles the apple: it needs fewer cubes."}},
+  {"n": 17, "say": "Count the cubes on the scale.", "ask": "How many cubes?", "look_for": {"right": "3: The mass of the plum is 3 cubes.", "mistake": "Circles 2 or 4: touches a cube twice or misses one."}}
  ]}

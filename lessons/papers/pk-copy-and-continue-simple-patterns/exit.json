@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Copy and continue simple patterns",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Copy_and_continue_simple_patterns-exit-1",
+   "n": 1,
+   "prompt": "Copy the train. Add the next cube.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Copy and continue simple patterns",
+    "url": "lessons/pk-copy-and-continue-simple-patterns/",
+    "problem": "Exit 1"
+   },
+   "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+   "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328.0 168.0\" width=\"328.0\" height=\"168.0\"><g transform=\"translate(32.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"23.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"87.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"151.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"215.2\" y=\"23.2\" width=\"25.6\" height=\"25.6\" rx=\"4\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\" opacity=\"0.5\"/></g><g transform=\"translate(0.00,96.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/></g></svg>",
+   "teacher": {
+    "introduce": "Copy the train. Add the next cube.",
+    "ell": "Frame: “The pattern is blue, yellow. The blue comes next.”",
+    "tier2": "Allow real cubes."
+   }
+  }
+ ]
+}

@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find 3-D shapes around us.", "ask": "What shape is a ball?", "look_for": {"right": "A ball is a sphere.", "mistake": "Says circle: uses a flat shape name."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the blue one · 3: the brick · 4: the star", "mistake": "Says 6: repeats a number."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ribbon is shorter?", "look_for": {"right": "1: 8 · 2: the blue one · 3: the brick · 4: the star", "mistake": "Circles the longer ribbon."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the cylinder?", "look_for": {"right": "A: the cylinder (on the right) · B: the cube (on the right)", "mistake": "Circles the cone for the cylinder."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which shape has square faces?", "look_for": {"right": "A: the cylinder (on the right) · B: the cube (on the right)", "mistake": "Circles the sphere for square faces."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the cylinder?", "look_for": {"right": "5: the cylinder (on the right) · 6: the cube (on the right)", "mistake": "Circles the cone for the cylinder."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which shape has square faces?", "look_for": {"right": "5: the cylinder (on the right) · 6: the cube (on the right)", "mistake": "Circles the sphere for square faces."}},
   {"n": 6, "say": "Things around us are 3-D shapes.", "ask": "What shape is a tin?", "look_for": {"right": "A tin is a cylinder.", "mistake": "Says circle: names only the top face."}},
   {"n": 7, "say": "I look at the tin and the cylinder.", "ask": "What is the same?", "look_for": {"right": "The tin is a cylinder: a curved surface and circle faces.", "mistake": "Says circle for the tin."}},
   {"n": 8, "say": "I look at the box and the cube.", "ask": "What is the same?", "look_for": {"right": "The box is a cube: all square faces.", "mistake": "Calls every box a cube."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Look at the ball.", "ask": "Is the ball a sphere?", "look_for": {"right": "The ball is a sphere: round all over.", "mistake": "Says it is a sphere because it is red."}},
   {"n": 11, "say": "Look at the party hat.", "ask": "Is the party hat a cone?", "look_for": {"right": "The party hat is a cone: a point and a circle face.", "mistake": "Calls it a triangle."}},
   {"n": 12, "say": "Look at the castle tower.", "ask": "Is it a cylinder?", "look_for": {"right": "Almost: the bumps on top stop it being a cylinder.", "mistake": "Says it is a cylinder and misses the bumps."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which things are spheres?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere", "mistake": "Circles the tin as a sphere."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "What shape is the drum?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere", "mistake": "Joins the party hat to the cylinder."}},
-  {"n": 15, "say": "Find a cylinder, then a cube in our room.", "ask": "Which one is the cylinder?", "look_for": {"right": "The tin: a curved surface and circle faces.", "mistake": "Points to a long box for a cube."}},
-  {"n": 16, "say": "Look at the shapes.", "ask": "Which one is the cylinder?", "look_for": {"right": "The drum.", "mistake": "Circles the party hat: it is a cone."}},
-  {"n": 17, "say": "Draw a cuboid from our classroom.", "ask": "What is shaped like a cuboid?", "look_for": {"right": "Any cuboid object, like a book, a box or a brick.", "mistake": "Draws a ball: it is a sphere."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the ball and the orange", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "drum to cylinder, party hat to cone, orange to sphere", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What shape is the drum?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere", "mistake": "Joins the party hat to the cylinder."}},
+  {"n": 16, "say": "Find a cylinder, then a cube in our room.", "ask": "Which one is the cylinder?", "look_for": {"right": "The tin: a curved surface and circle faces.", "mistake": "Points to a long box for a cube."}},
+  {"n": 17, "say": "Look at the shapes.", "ask": "Which one is the cylinder?", "look_for": {"right": "The drum.", "mistake": "Circles the party hat: it is a cone."}},
+  {"n": 18, "say": "Draw a cuboid from our classroom.", "ask": "What is shaped like a cuboid?", "look_for": {"right": "Any cuboid object, like a book, a box or a brick.", "mistake": "Draws a ball: it is a sphere."}}
  ]}

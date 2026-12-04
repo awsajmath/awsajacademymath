@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Play with and build doubles",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Play_with_and_build_doubles-exit-1",
+   "n": 1,
+   "prompt": "Double 4. Draw 4 more counters. Circle how many.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Play with and build doubles",
+    "url": "lessons/pk-play-with-and-build-doubles/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+   "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508.0 336.0\" width=\"508.0\" height=\"336.0\"><svg x=\"0.0\" y=\"0\" width=\"508.0\" height=\"208.0\" viewBox=\"0 0 508 208\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"4\" y=\"104\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"104\" y=\"4\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"104\" y=\"104\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"204\" y=\"4\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"204\" y=\"104\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"304\" y=\"4\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"304\" y=\"104\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"404\" y=\"4\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"404\" y=\"104\" width=\"100\" height=\"100\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"54.0\" cy=\"54.0\" r=\"30.42\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"154.0\" cy=\"54.0\" r=\"30.42\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"254.0\" cy=\"54.0\" r=\"30.42\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"354.0\" cy=\"54.0\" r=\"30.42\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"72.0\" y=\"232.0\" width=\"364.0\" height=\"104.0\" viewBox=\"0 0 364.0 104.0\"><svg x=\"0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg><svg x=\"138.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg><svg x=\"276.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">10</text></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we show double 4.",
+    "ell": "Frame: “Double ___ is ___.”",
+    "tier2": "Allow cubes or a ten frame."
+   }
+  }
+ ]
+}
