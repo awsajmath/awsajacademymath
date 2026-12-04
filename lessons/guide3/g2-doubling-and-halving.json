@@ -7,7 +7,7 @@
    "ask": "What is double 3?",
    "look_for": {
     "right": "6",
-    "mistake": "Adding 2 instead of doubling."
+    "mistake": "Says 5: adds 2, not 3 more."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 9 + 6?",
    "look_for": {
     "right": "1: 15 · 2: 56 · 3: 26 dirhams · 4: half past 7",
-    "mistake": "Writing 14 for 9 + 6."
+    "mistake": "Writes 14 for 9 + 6: counts 9 as the first number when counting on."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is half of 6?",
    "look_for": {
     "right": "3",
-    "mistake": "Taking away 2 to halve."
+    "mistake": "Says 4: takes away 2, not splits 6 into 2 equal parts."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is double 4?",
    "look_for": {
     "right": "4 + 4 = 8, 4 × 2 = 8, double 4 = 8",
-    "mistake": "Adding 2 instead of doubling."
+    "mistake": "Writes 6: adds 2, not 4 more."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is double 6?",
    "look_for": {
     "right": "6 + 6 = 12, 6 × 2 = 12, double 6 = 12",
-    "mistake": "Writing 6 × 2 = 8."
+    "mistake": "Writes 8: adds 2 to 6, not 6 more."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Double 4 is 8, so double 4 tens is 8 tens.",
+   "say": "40 is 4 tens, so let's double 4 tens.",
    "ask": "What is double 40?",
    "look_for": {
     "right": "Double 4 = 8, so double 40 = 80",
@@ -124,7 +124,7 @@
    "ask": "Is Max correct that half of 18 is 16?",
    "look_for": {
     "right": "1: Draw 5 more cubes (10 in all). Double 5 = 10 · 2: No. Max took away 2. Half of 18 = 9 · 3: No. Jo halved 4. Double 4 = 8, so Sam's number is 8",
-    "mistake": "Agreeing with Max because 16 is smaller."
+    "mistake": "Says yes: thinks halving means take away 2."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Double 2 tens is 4 tens.",
+   "say": "Use the tens: 20 is 2 tens.",
    "ask": "What is double 20?",
    "look_for": {
     "right": "40 · 30 · 100",
