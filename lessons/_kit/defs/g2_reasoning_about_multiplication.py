@@ -178,7 +178,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Formal column multiplication (a later step). Accepting “it looks bigger”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read × as “groups of”: 5 × 4 is 5 groups of 4.</li><li>Match an array to a multiplication: 2 rows of 5 is 2 × 5.</li><li>Recall a fact: 4 × 5 = 20.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say what 5 × 4 means as “5 groups of 4”, reasoning will not work. Run the TA pre-teach first: arrange 15 cubes into 5 groups of 3, then 3 groups of 5.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say what 5 × 4 means as “5 groups of 4”, reasoning will not work. Run the instructional assistant pre-teach first: arrange 15 cubes into 5 groups of 3, then 3 groups of 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of</b> = groups of</li><li><b>factor</b> = a number we multiply</li><li><b>commutative</b> = swap the order, same answer</li></ul>
 <h4>Teacher words</h4><ul><li>“What does each calculation mean? Read it as ‘groups of’.”</li><li>“Are the factors the same, just swapped? Then it is equal.”</li><li>“Same number here, so compare the other one.”</li><li>“Can you decide without working it all out?”</li></ul>
 <h4>Routine</h4><p>Read it, say “groups of”, look for the same factor, decide the sign, justify. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -200,7 +200,7 @@ for p, g in zip(L["prereq"], [
         ell="Chorus: “5 groups of 4.” Point to 5 groups of 4 cubes.",
         tier2="Show 5 cups with 4 cubes in each next to the two choices.",
         watch="Choosing 5 + 4. Response: “Times means groups of. 5 groups of 4.”",
-        stuck="Gate: if “groups of” is not secure, run the TA pre-teach: 15 cubes as 5 groups of 3, then 3 groups of 5."),
+        stuck="Gate: if “groups of” is not secure, run the instructional assistant pre-teach: 15 cubes as 5 groups of 3, then 3 groups of 5."),
     _gd(point="Match an array to a multiplication.", say="“How many rows? How many in each row?”",
         ell="Pre-teach “row” with an arm sweep across. Frame: “2 rows of ___.”",
         tier2="Build the array with counters first.",

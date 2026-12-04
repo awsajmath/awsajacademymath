@@ -58,7 +58,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete the sentences.", svg=digits(3, 2), work=frs(TO, NUM), a="3 tens and 2 ones. 32."),
         dict(prompt="Draw base 10 to show 47.", svg=pvc(kind=None, body_h=260, cw=170), a="4 rods in Tens. 7 cubes in Ones."),
-        dict(prompt="Ron writes 70 in the Tens column. Is Ron correct? Explain.", svg=chart(7, 5), work=yes_no() + lines(1),
+        dict(prompt="Hamad writes 70 in the Tens column. Is Hamad correct? Explain.", svg=chart(7, 5), work=yes_no() + lines(1),
              a="No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75."),
     ],
     youdo=[
@@ -72,7 +72,7 @@ L = dict(
         dict(stars=3, wide=True, prompt="Circle True or False for each one.",
              work=tf_rows("In 64, the 6 is 6 tens.", "In 40, the 0 shows no ones.", "3 tens and 5 ones is 53."),
              a="True. True. False (it is 35)."),
-        dict(stars=3, prompt="Ron has 3 ones and 6 tens. Tiny says the number is 63. Is Tiny correct? Explain.",
+        dict(stars=3, prompt="Hamad has 3 ones and 6 tens. Tiny says the number is 63. Is Tiny correct? Explain.",
              svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), work=yes_no() + lines(1), a="Yes. 6 tens and 3 ones is 63. The tens digit comes first."),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide"] = guide(
            "Write the digit for each column (2, not 20).", "0 as a placeholder: 40.", "Same digits in the same columns: same number."],
     ido_watch=["<b>Writes 20 for 2 tens:</b> “The column says tens. Write just the digit: 2.”", "<b>Leaves the Ones column empty for 40:</b> “No ones. Write 0.”"],
     talk="Partner A puts base 10 in the chart. Partner B says “There are ___ tens and ___ ones. The number is ___.” Swap.",
-    wedo_watch=["<b>Agrees with Ron (70 in Tens):</b> “Count the rods: 7. The column already says tens.”", "<b>Draws 47 cubes:</b> “Use rods for tens: 4 rods.”"],
+    wedo_watch=["<b>Agrees with Hamad (70 in Tens):</b> “Count the rods: 7. The column already says tens.”", "<b>Draws 47 cubes:</b> “Use rods for tens: 4 rods.”"],
     stuck="Forced choice: “Does this rod go in Tens or Ones?” Do the Tens column first, cover the Ones column.",
     indep="Check every student's first ★ problem within 2 minutes. Chart mats and base 10 on the tables. Read each question aloud.",
     skip="Protect: put base 10 in the right column and write the digit. Leave the ★★★ problems until the chart is secure.",
@@ -151,9 +151,9 @@ attach(L, {
         N("In this problem we draw 47.", "47 is 4 tens and 7 ones: 4 rods and 7 cubes.",
           ["Say: 4 tens and 7 ones.", "Draw 4 rods in Tens.", "Draw 7 cubes in Ones."], "Frame: “47 is 4 tens and 7 ones.”",
           "Partners place base 10, then draw.", "Drawing 7 rods. Response: “Which digit is the tens?”", tools=[BU(4, 7)]),
-        N("In this problem we check Ron's chart.", "The column already says tens, so 7 tens is the digit 7. Writing 70 would be 70 tens.",
-          ["Count the rods: 7.", "Write 7 in Tens.", "Count the cubes: 5.", "Ron is not correct: 75."], "Frame: “Ron is not correct because ___.”",
-          "Point to the heading “Tens”.", "Agreeing with Ron. Response: “How many digits go in a column?”", tools=[BU(7, 5), PV(75)]),
+        N("In this problem we check Hamad's chart.", "The column already says tens, so 7 tens is the digit 7. Writing 70 would be 70 tens.",
+          ["Count the rods: 7.", "Write 7 in Tens.", "Count the cubes: 5.", "Hamad is not correct: 75."], "Frame: “Hamad is not correct because ___.”",
+          "Point to the heading “Tens”.", "Agreeing with Hamad. Response: “How many digits go in a column?”", tools=[BU(7, 5), PV(75)]),
     ],
     "youdo": [
         N("In this problem we read a chart.", "★ 6 rods and 2 cubes: 62.", "1. Count the rods: 6. 2. Count the cubes: 2. 3. Write 62.",
@@ -353,7 +353,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens and ... ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 tens and ___ ones.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'The number is ___.', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}], correct_when='Says 3, 2 and 32 (or holds up the cards): 3 tens and 2 ones. 32.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 32}),
         dict(mode='build', prompt='Use base ten blocks to show 47.', correct_when='Builds it: 4 rods in Tens. 7 cubes in Ones.', tool={'k': 'base10', 'a': 47, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ron correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 75}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 75}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens and ... ones.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '6 tens and ___ ones.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'The number is ___.', 'choices': [61, 62, 63], 'answer': 62, 'card': 'number'}], correct_when='Says 6, 2 and 62 (or holds up the cards): 6 tens and 2 ones. 62.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 62}),
@@ -370,3 +370,45 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 60 on the place value chart with counters.', correct_when='Builds it: 6 in Tens, 0 in Ones.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 60}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_RD = "Reteach the prerequisite: count rods in tens, then cubes in ones. Put real base 10 on a Tens | Ones mat and count each column."
+
+
+def _read(t, o, sec, at, wedo=False):
+    """read base 10 in a Tens | Ones chart (the I Do 1 type). wedo: partly worked, the tens and ones sentence is written."""
+    n = 10 * t + o
+    if wedo:
+        prob = dict(wide=True, prompt="Complete the sentences.", svg=chart(t, o), work=fr(f"{t} tens and {o} ones") + fr(NUM), a=f"{t} tens and {o} ones. {n}.",
+                    notes=f"Partly worked: the tens and ones are counted ({t} tens and {o} ones). Students write the number {n}.")
+        note = dict(intro="In this problem we finish the last step.", say=f"“{t} tens and {o} ones is done. Tens digit first. What is the number?”",
+                    student=f"“There are {t} tens and {o} ones. The number is {n}.”")
+    else:
+        prob = dict(stars=1, prompt="Complete the sentences.", svg=chart(t, o), work=frs(TO, NUM), a=f"{t} tens and {o} ones. {n}.")
+        note = dict(intro="In this problem we read a chart.", tell="“Count the rods first.”")
+    note.update(point=("★ " if not wedo else "") + f"{t} rods in Tens and {o} cubes in Ones: {n}.",
+                steps=[f"Count the rods in Tens: {t}.", f"Count the cubes in Ones: {o}.", f"Write {n}."],
+                ell=f"Frame: “There are {t} tens and {o} ones.”", tier2="Chart mat and base 10.",
+                watch=f"Writing {o}{t}. Response: “Tens first: how many rods?”", stuck=_RD, tools=[BU(t, o), PV(n)])
+    add_problem(L, sec, prob, note, _pv(t, o), best=[PV(n), BU(t, o)], tools=(BU(t, o), PV(n)),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=sorted({n, n + 1, 10 * o + t}), answer=n,
+                              correct_when=f'Shows {n} (the number cards): {t} tens and {o} ones. {n}.', tool=BU(t, o)), at=at)
+
+
+_read(3, 8, "wedo", 0, wedo=True)   # decision 7: a partly worked We Do 1 (the I Do 1 type)
+_read(7, 1, "youdo", 1)             # decision 7: 3 ★ "complete the sentences" chart problems in a row: 62, 71, 29
+_read(2, 9, "youdo", 2)
+_DG = "Reteach the prerequisite: 1 digit in each column. Put digit cards on a Tens | Ones mat and read the Tens column first."
+_Z = "Reteach the prerequisite: 0 holds a place. Build the number with no rods (or no cubes) and put a 0 card in the empty column."
+fill_teacher(L, {
+    "prereq": [("“Count the rods in tens. Then count on the cubes.”", _RD), ("“How many rods? How many cubes?”", None),
+               ("“Count in tens with me: 50, 60. What comes next?”", "Reteach the prerequisite: count in tens. Point down the last column of a hundred square: 10, 20, 30.")],
+    "ido": [(None, _RD), (None, "Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod, then build 25 with rods and cubes."), (None, _Z)],
+    "wedo": [(None, None), ("“Which digit is in Tens? Which is in Ones?”", _DG), ("“4 tens and 7 ones. Which column for the rods?”", _RD),
+             ("“How many digits go in a column? Is Hamad correct?”", _DG)],
+    "youdo": [(None, _RD), (None, None), (None, None), (None, _DG), (None, _Z), (None, _RD), (None, _DG), (None, _DG), (None, _DG), (None, _DG)],
+    "exit": [("“Read it yourself. Count the rods first.”", _RD), ("“Read it yourself. 1 digit in each column.”", _Z)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "complete the sentences" chart problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

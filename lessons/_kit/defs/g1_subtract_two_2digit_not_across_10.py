@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Any example where the ones cannot be taken away. That needs an exchange (the next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, money, subtract 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract ones: 8 − 7 = 1.</li><li>Subtract ones from a 2-digit number: 48 − 7 = 41.</li><li>Subtract a multiple of 10: 58 − 20 = 38.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot subtract a multiple of 10 (58 − 20), stay here. Run the TA pre-teach first: build 58, remove 2 tens, say “5 tens − 2 tens = 3 tens.”</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot subtract a multiple of 10 (58 − 20), stay here. Run the instructional assistant pre-teach first: build 58, remove 2 tens, say “5 tens − 2 tens = 3 tens.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subtract</b> = take away</li><li><b>tens</b> = groups of ten</li><li><b>ones</b> = single cubes</li></ul>
 <h4>Teacher words</h4><ul><li>“Subtract the ones first. How many ones?”</li><li>“Now subtract the tens. How many tens?”</li><li>“3 tens: what is that worth?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse: choral, partner, on your own.</p>""",
@@ -122,7 +122,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “To subtract 20, I take away ___ tens.”",
         tier2="Build 58 and remove 2 rods.",
         watch="Writing 56 (took 2 ones). Response: “20 is 2 tens. Take rods.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (build 58, remove 2 tens) before the main lesson."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (build 58, remove 2 tens) before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: subtract, tens, ones.", point="Build only the whole. Take away the ones, then the tens.",
                        ell="Pre-teach 3 words only: subtract, tens, ones. Act out “take away”: cross out cubes.",

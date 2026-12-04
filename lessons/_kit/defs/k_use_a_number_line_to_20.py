@@ -166,7 +166,7 @@ attach(L, {
           tools=[NT(10, 20, marks=[18])]),
         N("In this problem we write missing numbers.", "Count on along the line: 10, 11, 12 ... Write each number in its box.", ["Count on.", "Write 12, 15, 18."],
           "Frame: “After ___ comes ___.”", "Number track to copy from.", "Writing 21 for 12. Response: “1 ten 2 ones: 12.”", tools=[NT(10, 20)]),
-        N("In this problem we test Tiny.", "Count from 0: the arrow is on 9, not 7. 9 is 1 less than 10.", ["Count from 0.", "Or 1 back from 10.", "Circle False."],
+        N("In this problem we check Tiny's idea.", "Count from 0: the arrow is on 9, not 7. 9 is 1 less than 10.", ["Count from 0.", "Or 1 back from 10.", "Circle False."],
           "Frame: “Tiny is wrong. It points to ___.”", "Touch each mark.", "Circling True. Response: “Count the marks with me.”",
           tools=[NT(0, 10, marks=[9])]),
     ],
@@ -190,7 +190,7 @@ attach(L, {
         N("In this problem we find which is closer.", "13 is 3 jumps from 10 and 7 jumps from 20, so 13 is closer to 10.", ["Count jumps to 10: 3.", "Count jumps to 20: 7.", "Circle 10."],
           "Frame: “13 is closer to ___.”", "Count the jumps with a finger.", "Circling 20. Response: “Count the jumps both ways.”",
           tell="“Fewer jumps is closer.”", tools=[NT(10, 20, marks=[13])]),
-        N("In this problem we test Tiny.", "15 is the middle mark. The arrow is 2 marks after 15: 16, 17.", ["Find 15.", "Count on 2 marks.", "Circle False."],
+        N("In this problem we check Tiny's idea.", "15 is the middle mark. The arrow is 2 marks after 15: 16, 17.", ["Find 15.", "Count on 2 marks.", "Circle False."],
           "Frame: “Tiny is wrong. It points to ___.”", "Write the numbers on the marks.", "Circling True. Response: “Count on from 15.”",
           tell="“Start at 15.”", tools=[NT(10, 20, marks=[17])]),
     ],
@@ -371,3 +371,49 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='15; ___', correct_when='Says it (or points while the adult says it): 15; 13', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [14, {'at': 13, 'show': '?', 'answer': 13}, {'at': 15, 'show': '?', 'answer': 15}], 'jumps': [[14, 15, '+1'], [14, 13, '−1']]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_LINE = lambda lo, hi, **k: nline(lo, hi, 1, w=680, fs=34, **k)       # the lesson's big number line picture (NL above is now the tool)
+_TAP = lambda n, lo, hi: dict(mode='tap', card='number', prompt='Point to the right number.', choices=[n - 1, n, n + 1], answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool=dict(NL(lo, hi, marks=Q(n)), labels=[lo, hi]))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 0 to 4 are already counted (jumps and numbers); students count on to the arrow
+add_problem(L, "wedo", dict(wide=True, prompt="What number is the arrow pointing to?", svg=_LINE(0, 10, arrows=[(6, "")], jumps=(0, 1, 4), label_list=[0, 1, 2, 3, 4, 10]),
+                            work=fr("The arrow points to {B}."), a="6",
+                            notes="Partly worked: 0 to 4 are counted (4 jumps, numbers written). Students count on: 5, 6."),
+            dict(intro="In this problem we finish the last step.", point="Each mark is 1. The jumps from 0 to 4 are done. Count on 2 more marks: 5, 6.",
+                 steps=["Read the jumps: 1, 2, 3, 4.", "Finger on 4. Count on: 5, 6.", "Students write 6."],
+                 say="“We counted to 4. Finger on 4. Count on to the arrow.”", student="“The arrow points to 6.”",
+                 ell="Frame: “The arrow points to ___.”", tier2="Put a counter on 4 on a floor number line and step to the arrow.",
+                 watch="Writing 5 (counts the 4 mark again). Response: “4 is done. The next mark is 5.”",
+                 stuck="Reteach the prerequisite: count on from a number. Put a counter on 4 on a number track and hop: 5, 6.",
+                 tools=[NT(0, 10, marks=[6])]),
+            S(ARROW(0, 6), ARROWV(0, 6), "“We counted to 4. Count on: 5, 6.”", [NT(0, 10, marks=[6]), TRKT(0, 10)]),
+            best=ARROW(6, 0, 10), tools=(TR(0, 10), NL(0, 10, marks=[6])), nopencil=_TAP(6, 0, 10), at=0)
+# decision 7: 3 ★ problems of one type in a row (the I Do 1 type: what number is the arrow pointing to?): a new 3 and 11, then 13
+move(L, "youdo", 3, 0)
+for _at, _n, _lo in ((0, 3, 0), (1, 11, 10)):
+    add_problem(L, "youdo", dict(stars=1, wide=True, prompt="What number is the arrow pointing to?", svg=_LINE(_lo, _lo + 10, arrows=[(_n, "")], ends_only=True),
+                                 work=fr("The arrow points to {B}."), a=str(_n)),
+                dict(intro="In this problem we read an arrow.", point=f"★ From {_lo}, count the marks: {', '.join(str(v) for v in range(_lo + 1, _n + 1))}.",
+                     steps=[f"Finger on {_lo}.", f"Count {_n - _lo} marks.", f"{_n}."], tell=f"“Start at {_lo}.”", ell="Frame: “The arrow points to ___.”",
+                     tier2="Write the numbers on the marks.", watch=f"Writing {_n + 1} (counts the start mark). Response: “{_lo} is the start. The first jump is {_lo + 1}.”",
+                     stuck="Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a number track and count.", tools=[NT(_lo, _lo + 10, marks=[_n])]),
+                S(ARROW(_lo, _n), ARROWV(_lo, _n), f"“Each mark is 1. From {_lo}: {_n}.”", [NT(_lo, _lo + 10, marks=[_n]), RK(_n)]),
+                best=ARROW(_n, _lo, _lo + 10), tools=(RK(_n) if _lo else TR(0, 10), NL(_lo, _lo + 10, marks=[_n])), nopencil=_TAP(_n, _lo, _lo + 10), at=_at)
+set_stars(L["youdo"][2], 1)     # the arrow on 13 is the third ★
+for _i in (3, 4, 5): set_stars(L["youdo"][_i], 2)     # missing numbers, 1 more than 16 and 8 crayons follow as ★★
+_MK = "Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a number track and count."
+_MO = "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and hop 1 box forward, then 1 box back."
+_ON = "Reteach the prerequisite: say the numbers to 20 in order. Walk a floor number track and say each number."
+_CT = "Reteach the prerequisite: count objects to 10 with 1 touch each. Move each crayon as you count it."
+fill_teacher(L, {
+    "prereq": [("“Say the numbers. Which are missing?”", _ON), ("“What is the next number after 15?”", _MO), ("“What is the number before 15?”", _MO)],
+    "ido": [(None, _MK), ("“Find 12. 1 jump forward. Where do you land?”", _MO), ("“Say the number before the boxes. Count on.”", _ON)],
+    "wedo": [(None, None), ("“Find 12. 1 jump back. Where do you land?”", _MO), ("“It is near 20. Count back.”", _MK),
+             ("“Say every number. Touch every mark.”", _ON), ("“Count the marks from 0 with me.”", _MK)],
+    "youdo": [(None, None), (None, None), (None, _MK), (None, _ON), (None, _MO), (None, _CT), (None, _CT), (None, _MO), (None, _MK), (None, _MK)],
+    "exit": [("“Read it yourself. Touch each crayon once.”", _CT), ("“Read it yourself. 1 jump forward, 1 jump back.”", _MO)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What number is the arrow pointing to?" problems

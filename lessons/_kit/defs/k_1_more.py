@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="The + sign and addition equations (later); numbers over 10.",
     strands=["counting (fluency)", "shape (last term)", "compare (last week)", "number order (last month)"],
     checks=["After 4 comes 5.", "Count 6 counters.", "The number after 3 is 4."],
-    gate="if children cannot say the number after (3 → 4), count on the 0 to 10 track together first (TA pre-teach).",
+    gate="if children cannot say the number after (3 → 4), count on the 0 to 10 track together first (instructional assistant pre-teach).",
     vocab=[("1 more", "add 1: the next number"), ("next", "the number just after"), ("count on", "keep counting from a number")],
     words=["“Start at 4. Count on 1: 5.”", "“1 more than 4 is 5.”", "“5 is 1 more than 4.”", "“How do you know?”"],
     routine="Build it, add 1, say the number, then hop 1 box right on the track and say the stem.",
@@ -378,3 +378,57 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'numbertrack', 'from': 0, 'to': 7, 'hide': [4], 'marker': 3}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _tower(n, stars=None, done=False):
+    """the I Do 1 type: a tower of n and the tower with 1 more cube; 1 more than n. done: the first step is written."""
+    work = (fr(f"Start at {n}. Count on 1.") if done else "") + fr(MORE.format(n=n, B="{B}"))
+    p = dict(prompt=f"There are {n} cubes. Add 1 more cube. How many now?", svg=TOW(n, n + 1), work=work, a=str(n + 1))
+    if stars: p["stars"] = stars
+    sup = dict(concrete=[f"Build a tower of {n} cubes.", "Add 1 cube on top.", f"Count on: “{n} ... {n + 1}.”"],
+               visual=[f"Draw {n} squares in a tower.", "Draw 1 more square on top.", f"Write {n + 1}."],
+               say=f"“The tower was {n}. 1 more cube makes it {n + 1}, the next number.”", tools=[TF_T(n), NT(0, 10, marker=n)])
+    best = [{"k": "cube", "towers": [n, n + 1]}, {"k": "numbertrack", "from": max(0, n - 3), "to": min(10, n + 4), "hide": [n + 1], "marker": n}, {"k": "tenframe", "count": n}]
+    tools = ({"k": "cube", "n": n}, {"k": "tenframe", "count": n})
+    np = dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[n, n + 1, n + 2], answer=n + 1,
+              correct_when=f'Shows {n + 1} (fingers or the {n + 1} card): 1 more than {n} is {n + 1}.', tool={'k': 'cube', 'n': n})
+    return p, sup, best, tools, np
+
+
+_ON = "Reteach the prerequisite: count on from a number. Hold up the number on fingers, then say the next number."
+_AF = "Reteach the prerequisite: the number after. Chant along a 0 to 10 track, pointing to each box."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 6 cubes, “Start at 6. Count on 1.” is written; students write 7
+p, sup, best, tools, np = _tower(6, done=True)
+p["notes"] = "Partly worked: the first line (start at 6, count on 1) is done. Students count on and write 7."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="The tower of 6 gets 1 more cube, so it is 7: the next number.",
+                 steps=["Read the first line together: start at 6. Count on 1.", "Touch the new cube: “6 ... 7.”", "Students write 7 in the box."],
+                 say="“6 cubes. 1 more cube. 6 ... ?”", student="“1 more than 6 is 7.”",
+                 ell="Frame: “1 more than 6 is ___.”", tier2="Build 6 real cubes and add 1.", watch="Counting all from 1. Response: “We know it is 6. Count on.”",
+                 stuck=_ON, tools=[TF_T(6), NT(0, 10, marker=6)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (add 1 cube to a tower): new 3, 7 and 5; the old ★ problems follow
+for n, at in ((3, 0), (7, 1), (5, 2)):
+    p, sup, best, tools, np = _tower(n, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro="In this problem we add 1 more cube.", point=f"★ {n} cubes and 1 more is {n + 1}.", steps=[f"Count the tower: {n}.", "1 more cube.", f"Write {n + 1}."],
+                     tell="“Start at the number. Count on 1.”", ell=f"Frame: “1 more than {n} is {n + 1}.”", tier2="Real cubes.",
+                     watch=f"Writing {n}. Response: “Count the new cube too.”", stuck=_ON, tools=[TF_T(n), NT(0, 10, marker=n)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [("“Say it with me: 2, 3, 4. What comes next?”", _AF), ("“Touch each counter once. How many?”", "Reteach the prerequisite: count a set. Touch each counter once and say one number."),
+               ("“Count 1, 2, 3. What comes next?”", None)],
+    "ido": [(None, _ON), ("“First 2 frogs. Then 1 more. How many now?”", "Reteach the prerequisite: count a small set. Act it out with 2 children, then 1 more joins."),
+            ("“Finger on 8. Hop 1 box. What number?”", _AF)],
+    "wedo": [(None, None), ("“Count 7. Draw 1 more. How many now?”", _ON), ("“Find 6. Hop 1 box right.”", _AF),
+             ("“Is 4 more or less than 5?”", "Reteach the prerequisite: more and less. Build towers of 4, 5 and 6: which is taller?"),
+             ("“1 more than what is 5?”", "Reteach the prerequisite: the number before. Point to 5 on the track. Step back 1 box.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _ON), (None, _AF), (None, _ON), (None, _ON), (None, _AF),
+              (None, "Reteach the prerequisite: 0 means none. Show an empty ten frame, then add 1 counter."),
+              (None, "Reteach the prerequisite: the number before. Point to 9 on the track. Step back 1 box."), (None, _AF)],
+    "exit": [("“Read it yourself. Draw 1 more counter.”", _ON), ("“Read it yourself. 1 more than what is 4?”", "Reteach the prerequisite: the number before. Step back 1 box from 4.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ tower problems

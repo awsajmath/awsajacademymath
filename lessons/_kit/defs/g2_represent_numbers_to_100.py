@@ -8,6 +8,9 @@ Also practised: circle all that apply, multiple choice, True / False with Explai
 from defs._k_w09 import trk
 from defs._yb77 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, beads, tens_rods, ld,
                         drawbox, lettered, hrods)
+from defs._yb18 import W
+from lessons import yes_no
+import svg as _svg_mod
 
 TO = "{B} tens and {B} ones"
 NUM = "The number is {B}."
@@ -50,21 +53,24 @@ L = dict(
              notes="A: 3 tens 2 ones. B: 2 tens 3 ones is 23. C: 3 lines and 2 dots is 32. Count tens and ones, not the shape of the picture."),
         dict(wide=True, prompt="Exchange 1 ten for 10 ones. Complete.", svg=tens_rods(4, 1, s=20), work=frs("41 = 4 tens and {B} one", "41 = 3 tens and {B} ones"),
              a="1; 11", notes="Break 1 rod into 10 cubes. 3 tens are left. 1 one + 10 ones = 11 ones. Still 41."),
-        dict(wide=True, prompt="Draw 43 with lines and dots.", svg=drawbox(900, 220, "a line = 1 ten · a dot = 1 one"), work=fr(TO),
+        dict(wide=True, prompt="Draw 43 with lines and dots.", svg=W(_svg_mod.side_by_side(tens_rods(4, 3, s=22), drawbox(640, 240, "a line = 1 ten · a dot = 1 one"), gap=30)), work=fr(TO),
              a="4 lines and 3 dots. 4 tens and 3 ones.", notes="4 lines for the tens, 3 dots for the ones. Do not draw the cubes in each ten."),
-        dict(wide=True, prompt="Tiny says: “This shows 34.” Circle True or False. Explain.", svg=ld(4, 3, h=120), work=TF + fr(NUM),
-             a="False. 4 tens and 3 ones is 43.", notes="Count the lines first: 4 tens is 40. 3 dots: 43. Tiny swapped the digits."),
+        dict(wide=True, prompt="Tiny says: “This shows 34.” Is Tiny right? Circle Yes or No.", svg=ld(4, 3, h=120), work=yes_no() + fr(NUM),
+             a="No. 4 tens and 3 ones is 43.", notes="Count the lines first: 4 tens is 40. 3 dots: 43. Tiny swapped the digits."),
+        # partly worked (decision 7): the tens and ones line is written; students finish the last step. Moved to We Do 1 at the end of the file.
+        dict(prompt="Count the tens and ones.", svg=tens_rods(3, 5, s=20), work=frs("3 tens and 5 ones", NUM), a="35",
+             notes="Partly worked: the first line is done. Students write the number."),
     ],
     youdo=[
         dict(stars=1, prompt="Count the tens and ones.", svg=tens_rods(5, 6, s=20), work=fr(NUM), a="56"),
-        dict(stars=1, wide=True, prompt="Count the beads.", svg=beads(37, r=17, per=20), work=frs(TO, NUM), a="3 tens and 7 ones. 37."),
+        dict(stars=1, prompt="Count the beads.", svg=beads(37, r=12, per=20), work=frs(TO, NUM), a="3 tens and 7 ones. 37."),
         dict(stars=1, prompt="Write the number.", svg=ld(6, 4, h=120), work=fr(NUM), a="64"),
         dict(stars=2, prompt="Draw 50 with lines and dots.", svg=drawbox(600, 300), work=fr(TO), a="5 lines, 0 dots. 5 tens and 0 ones."),
         dict(stars=2, wide=True, prompt="Exchange 1 ten for 10 ones. Complete.", svg=tens_rods(4, 7, s=20), work=frs("47 = 4 tens and {B} ones", "47 = 3 tens and {B} ones"), a="7; 17"),
         dict(stars=2, prompt="Which number is 8 tens and 5 ones? Circle it.", work=mc(["58", "85", "805"]), a="b) 85"),
         dict(stars=3, wide=True, prompt="10 tens make 100. Count the tens. How many groups of 100?", svg=tens_rods(10, 0, s=19),
              work=frs("There are {B} tens.", "{B} tens = {B} group of 100"), a="10 tens; 10 tens = 1 group of 100 (100)."),
-        dict(stars=3, prompt="Use the cards 7, 0 and 2. Make the smallest 2-digit number. Explain.", work=choices([7, 0, 2]) + fr(NUM),
+        dict(stars=3, prompt="Use the cards 7, 0 and 2. Make the smallest 2-digit number.", work=choices([7, 0, 2]) + fr(NUM),
              a="20. 0 tens is not a 2-digit number, so 2 goes in the tens."),
     ],
     exit=[
@@ -88,11 +94,11 @@ L["guide"] = guide(
     vocab=[("tens", "groups of 10"), ("ones", "single objects"), ("exchange", "swap 10 ones for 1 ten")],
     words=["“How many ones make 1 ten?”", "“How many tens? How many ones?”", "“Is it quicker to count in ones or in tens?”", "“How else can you show this number?”"],
     routine="See it, touch it (tens first, then ones), say it with the stem, write it.",
-    route=["Recap: 10 ones = 1 ten; count in 10s.", "Bead string: 23 (2 tens, 3 ones).", "Base 10: 42.", "Which pictures show 32? Count tens and ones in any layout.",
+    route=["Recap: 10 ones = 1 ten; count in 10s.", "Bead string: 23 (2 tens, 3 ones).", "Base 10: 42.", "We Do 1, partly worked: 3 tens and 5 ones is written; students write 35.", "Which pictures show 32? Count tens and ones in any layout.",
            "Exchange: 41 = 3 tens and 11 ones.", "Record with lines and dots."],
     ido_watch=["<b>Counts a rod as 1:</b> “How many cubes long is a rod? Count with me: it is 10.”", "<b>Says “four two”:</b> “Say it: 4 tens and 2 ones. Forty-two.”"],
     talk="Partner A builds a number with rods and cubes. Partner B says the stem: “___ tens and ___ ones. The number is ___.” Swap.",
-    wedo_watch=["<b>Picks B for 32:</b> “Count the tens in B. 2 tens is 20.”", "<b>Agrees with Tiny:</b> “Which digit tells the tens? Count the lines.”"],
+    wedo_watch=["<b>Picks B for 32:</b> “Count the tens in B. 2 tens is 20.”", "<b>Says Yes to Tiny:</b> “Which digit tells the tens? Count the lines.”"],
     stuck="Use a smaller number (23) with real rods and cubes. Cover the ones, count the tens, then show the ones.",
     indep="Check every child's first ★ problem within 2 minutes. Rods and cubes on every table. Read each question aloud.",
     skip="Protect: read and write numbers as tens and ones; lines and dots. Leave digit cards (★★★) until the core is secure.",
@@ -140,10 +146,17 @@ attach(L, {
           ["41 = 4 tens and 1 one.", "Break 1 rod into 10 cubes.", "3 tens are left.", "1 + 10 = 11 ones."],
           "Frame: “41 is 3 tens and 11 ones.”", "Swap a real rod for 10 cubes.", "Writing 3 tens and 1 one. Response: “Where did the 10 cubes go?”", tools=[R(4, 1)]),
         N("In this problem we draw 43 with lines and dots.", "A line stands for 1 ten, so we do not draw its 10 cubes. 4 lines, 3 dots.",
-          ["Draw 4 lines.", "Draw 3 dots.", "Say: “4 tens and 3 ones.”"], "Frame: “The line is a ten; the dot is a one.”", "Build 43 first, then draw it.",
-          "Drawing 43 dots or 3 lines and 4 dots. Response: “How many tens in 43?”", tools=[PVC("43")]),
-        N("In this problem we check Tiny.", "4 lines are 4 tens, 40. 3 dots: 43. Tiny swapped the tens and ones.", ["Count the lines: 4 tens.", "Count the dots: 3 ones.", "Circle False.", "Write 43."],
-          "Frame: “Tiny is wrong because there are 4 tens.”", "Build both 34 and 43 with rods.", "Circling True. Response: “The tens digit comes first.”", tools=[PVC("43")]),
+          ["Draw 4 lines.", "Draw 3 dots.", "Say: “4 tens and 3 ones.”"], "Frame: “The line is a ten; the dot is a one.”", "Build 43 first, then draw it. No cubes? Use the picture of 43 on the slide.",
+          "Drawing 43 dots or 3 lines and 4 dots. Response: “How many tens in 43?”",
+          say="“Look at the rods. 4 tens: draw 4 lines. 3 ones: draw 3 dots.”", stuck="Reteach the prerequisite: 1 rod is 1 ten. Lay a pencil line on each rod in the picture, then a dot on each cube.", tools=[PVC("43")]),
+        N("In this problem we check Tiny.", "4 lines are 4 tens, 40. 3 dots: 43. Tiny swapped the tens and ones.", ["Count the lines: 4 tens.", "Count the dots: 3 ones.", "Circle No.", "Write 43."],
+          "Frame: “Tiny is wrong because there are 4 tens.”", "Build both 34 and 43 with rods.", "Circling Yes. Response: “The tens digit comes first.”",
+          say="“Is Tiny right? Count the lines. How many tens?”", stuck="Reteach the prerequisite: the first digit is the tens. Build 34 and 43 with rods side by side.", tools=[PVC("43")]),
+        N("In this problem we finish the last step.", "The first line is done: 3 tens and 5 ones. Students finish the last step and write the number, 35.",
+          ["Read the first line together: 3 tens and 5 ones.", "Touch the rods: 10, 20, 30. Count on the cubes: 31 to 35.", "Students write 35 in the box."],
+          "Frame: “3 tens and 5 ones. The number is ___.”", "Real rods and cubes: build 35 first.", "Writing 53. Response: “Which digit is the tens? How many rods?”",
+          say="“The first line is done. 3 tens and 5 ones. What is the number?”",
+          stuck="Reteach the prerequisite: count in 10s (10, 20, 30), then count on in ones. Use the rods on the slide.", tools=[PVC("35")]),
     ],
     "youdo": [
         N("In this problem we read base 10.", "5 rods are 50; 6 cubes: 56.", ["Count the rods in 10s.", "Count on the cubes.", "Write 56."], "Frame: “5 tens and 6 ones is 56.”",
@@ -160,7 +173,7 @@ attach(L, {
           tell="“The number stays 47.”", tools=[R(4, 7)]),
         N("In this problem we choose 8 tens and 5 ones.", "★★ 8 tens is 80; 5 more is 85.", ["8 tens: 80.", "5 ones: 85.", "Circle b)."], "Frame: “8 tens and 5 ones is 85.”",
           "Place value chart: 8 in tens, 5 in ones.", "Circling 58. Response: “Which digit shows the tens?”", tell="“The tens digit comes first.”", tools=[PVC("85")]),
-        N("In this problem we count 10 tens. This is a test question.", "★★★ 10 tens make 100, so the 10 rods make 1 group of 100.",
+        N("In this problem we count 10 tens. This is an assessment question.", "★★★ 10 tens make 100, so the 10 rods make 1 group of 100.",
           ["Count the rods in 10s: 10 to 100.", "Write 10 tens.", "Write 10 tens = 1 group of 100.", "Say: “10 tens make 100.”"],
           "Frame: “10 tens make 100.”", "Lay 10 rods on a hundred flat.", "Writing 10 for the total. Response: “Count in 10s: what do you reach?”",
           tell="“Count the rods in 10s.”", reveals="Sees 10 tens as 100. Skip if overloaded.", tools=[HS]),
@@ -249,7 +262,8 @@ _add_support(L, {
                 "“The picture can look different. Count the tens and ones.”", [R(3, 2), PVC("32")]),
              _S(["Build 41: 4 rods, 1 cube.", "Swap 1 rod for 10 cubes.", "Now 3 rods and 11 cubes: still 41."], ["Draw 4 lines and 1 dot.", "Cross out 1 line. Draw 10 more dots: 3 lines, 11 dots."],
                 "“The number stays the same. We only swap a ten for 10 ones.”", [R(4, 1), R(3, 11)]),
-             _to(43, say="“A line is a ten. A dot is a one.”"), _to(43, say="“4 lines are 4 tens: 43, not 34.”")],
+             _to(43, say="“A line is a ten. A dot is a one.”"), _to(43, say="“4 lines are 4 tens: 43, not 34.”"),
+             _to(35, say="“3 tens and 5 ones. The number is 35.”")],
     "youdo": [_to(56), _to(37, "Slide the beads: each color group is 10."), _to(64), _to(50, say="“5 tens and 0 ones. No dots.”"),
               _S(["Build 47: 4 rods, 7 cubes.", "Swap 1 rod for 10 cubes.", "Now 3 rods and 17 cubes: still 47."], ["Draw 4 lines and 7 dots.", "Cross out 1 line. Draw 10 more dots."],
                  "“10 ones were 1 ten. 7 + 10 = 17 ones.”", [R(4, 7), R(3, 17)]),
@@ -286,6 +300,7 @@ set_best(L, {
         [{"k": "bundles", "tens": 4, "ones": 1}, {"k": "base10", "a": 41, "op": "show"}, {"k": "pvchart", "digits": 41}],
         [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "43"}],
         [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "43"}],
+        [{"k": "bundles", "tens": 3, "ones": 5}, {"k": "base10", "a": 35, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "35"}],
     ],
     "youdo": [
         [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "base10", "a": 56, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "56"}],
@@ -324,6 +339,7 @@ set_support_tools(L, {
         ([{"k": "base10", "a": 41, "op": "show"}, {"k": "pvchart", "digits": 41}], {"k": "bundles", "tens": 4, "ones": 1}),
         ([{"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "digits": 43}], {"k": "bundles", "tens": 4, "ones": 3}),
         ([{"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "digits": 43}], {"k": "bundles", "tens": 4, "ones": 3}),
+        ([{"k": "base10", "a": 35, "op": "show"}, {"k": "pvchart", "digits": 35}], {"k": "bundles", "tens": 3, "ones": 5}),
     ],
     "youdo": [
         ([{"k": "base10", "a": 56, "op": "show"}, {"k": "pvchart", "digits": 56}], {"k": "bundles", "tens": 5, "ones": 6}),
@@ -365,7 +381,8 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to all the pictures that show 32.', correct_when='Points to A and C', tool={'k': 'bundles', 'tens': 3, 'ones': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 and ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 1; 11', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ lines and ___ dots.', correct_when='Says 4 lines and 3 dots (or holds up the number cards): 4 lines and 3 dots. 4 tens and 3 ones.', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 4 tens and 3 ones is 43.', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 tens and 3 ones is 43.', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
+        dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[34, 35, 53], answer=35, correct_when='Shows 35 (the number cards): 35', tool={'k': 'bundles', 'tens': 3, 'ones': 5}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[55, 56, 57], answer=56, correct_when='Shows 56 (the number cards): 56', tool={'k': 'bundles', 'tens': 5, 'ones': 6}),
@@ -382,3 +399,33 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[66, 67, 68], answer=67, correct_when='Shows 67 (the number cards): 67', tool={'k': 'bundles', 'tens': 6, 'ones': 7}),
     ],
 })
+
+# teacher wording (Tim, 4 Dec): what to say and an "If stuck" line naming the prerequisite to reteach, on every problem
+from defs._cpvfix import fill_teacher  # noqa: E402
+fill_teacher(L, {
+    "prereq": [("“Count in 10s with me: 40, 50, 60. What comes next?”", "Reteach the prerequisite: count in 10s to 100. Point to each row of a hundred square: 10, 20, 30."),
+               ("“Count the cubes. 10 ones make how many tens?”", None),
+               ("“The rod is 10. Count on the cubes: 11, 12, 13, 14.”", "Reteach the prerequisite: count on from 10. Hold a rod, say “10”, then count on each cube.")],
+    "ido": [(None, "Reteach the prerequisite: 10 ones make 1 ten. Count one color of beads: 10. Then count the colors in 10s."),
+            ("“Touch each rod: 10, 20, 30, 40. Now the cubes: 41, 42.”", "Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod: the same length.")],
+    "wedo": [("“Count the tens and ones in A. Now in B. Now in C.”", "Reteach the prerequisite: read tens and ones in one picture. Build 32 with rods and hold it next to each picture."),
+             ("“Break 1 ten into 10 ones. How many tens now? How many ones now?”", "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count them."),
+             (None, None), (None, None), (None, None)],
+    "youdo": [(None, "Reteach the prerequisite: count rods in 10s. Touch each rod: 10, 20, 30, 40, 50."),
+              (None, "Reteach the prerequisite: each color group is 10. Slide one group and count it: 10."),
+              (None, "Reteach the prerequisite: a line is a ten. Lay a rod on each line, then a cube on each dot."),
+              (None, "Reteach the prerequisite: 0 ones means no ones. Build 50 with 5 rods, no cubes."),
+              (None, "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes."),
+              (None, "Reteach the prerequisite: the first digit is the tens. Write 8 and 5 on a T | O chart."),
+              (None, "Reteach the prerequisite: count in 10s to 100. Lay 10 rods on a hundred flat."),
+              (None, "Reteach the prerequisite: the tens digit. Put digit cards on a T | O chart and read each number.")],
+    "exit": [("“Read it yourself. Draw the tens as lines and the ones as dots.”", "Reteach the prerequisite: a line is a ten, a dot is a one. Build 52 first, then draw it."),
+             ("“Read it yourself. Write the number.”", "Reteach the prerequisite: the tens digit comes first. Build 6 tens and 7 ones and say the number.")],
+})
+
+# decision 7 (4 Dec): the partly worked problem (written last in every list above) is We Do 1
+from defs._cpvfix import move  # noqa: E402
+move(L, "wedo", len(L["wedo"]) - 1, 0)
+# decision 7: the main sheet's You Do is the 3 ★ problems of one type (read tens and ones); ★★ and ★★★ go to Extra Practice
+for _p in L["youdo"][3:]: _p["extra"] = True
+for _p in L["wedo"][2:]: _p["extra"] = True          # taught on the slides; on the Extra Practice sheet, so the ★ block fits

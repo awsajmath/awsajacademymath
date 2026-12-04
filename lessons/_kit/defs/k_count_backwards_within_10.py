@@ -392,3 +392,60 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 8}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _stairs(top, n, given, stars=None):
+    """the I Do 1 type: n cube towers going down from top (1 less each time); the first `given` numbers are written."""
+    seq = list(range(top, top - n, -1))
+    work = fr(", ".join([str(v) for v in seq[:given]] + ["{B}"] * (n - given)))
+    p = dict(wide=True, prompt="Count back. Write the numbers." if stars is None else "Count the cubes. Write the numbers.", svg=TOW(*seq), work=work,
+             a=", ".join(str(v) for v in seq[given:]))
+    if stars: p["stars"] = stars
+    rest = seq[given:]
+    sup = S([f"Build towers of {', '.join(str(v) for v in seq)} cubes in a row.", "Point to each tower. Say the number.", f"Write {' and '.join(str(v) for v in rest)}."],
+            [f"Draw the track {top} to {seq[-1]}.", "Point and say each number.", f"Write {' and '.join(str(v) for v in rest)} in the gaps."],
+            "“Each tower is 1 cube less. Each number is 1 less.”", [NT(top, seq[-1], marker=top), FING(top)])
+    best = [{"k": "numbertrack", "from": top, "to": seq[-1], "hide": rest, "marker": top}, {"k": "cube", "towers": sorted(seq)}]
+    tools = ({"k": "cube", "towers": seq}, {"k": "numbertrack", "from": top, "to": seq[-1]})
+    np = dict(mode='say', prompt='Say the numbers.', frame=", ".join([str(rest[0])] + ["___"] * (len(rest) - 1)) if len(rest) > 1 else "___",
+              correct_when=f'Says it (or points while the adult says it): {", ".join(str(v) for v in rest)}', tool={'k': 'numbertrack', 'from': top, 'to': seq[-1], 'hide': rest, 'marker': top})
+    return p, sup, best, tools, np
+
+
+_CB = "Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back."
+_CF = "Reteach the prerequisite: count forward to 10. Chant 1 to 10 along a track, pointing."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): towers 8, 7, 6, 5, 4; 8, 7, 6, 5 are written, students write 4
+p, sup, best, tools, np = _stairs(8, 5, 4)
+p["notes"] = "Partly worked: 8, 7, 6, 5 are written. Students count back 1 more and write 4."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="Each tower is 1 cube less: 8, 7, 6, 5. The next number back is 4.",
+                 steps=["Point to each tower and say the numbers: 8, 7, 6, 5.", "The last tower is 1 cube less than 5.", "Students write 4."],
+                 say="“8, 7, 6, 5. What comes next?”", student="“8, 7, 6, 5, 4.”", ell="Frame: “The number that comes before 5 is ___.”",
+                 tier2="Build the towers with real cubes and take 1 cube off each time.", watch="Writing 6. Response: “Back is smaller. 1 less than 5.”",
+                 stuck=_CB, tools=[NT(8, 4, marker=8), FING(8)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (cube towers going down, write the numbers): 4, 3, 2, 1 and new 7 to 4 and 6 to 2
+move(L, "youdo", 2, 0)
+for (top, n, given), at in (((7, 4, 2), 1), ((6, 5, 3), 2)):
+    p, sup, best, tools, np = _stairs(top, n, given, stars=1)
+    seq = list(range(top, top - n, -1))
+    add_problem(L, "youdo", p,
+                dict(intro="In this problem we count the cubes.", point=f"★ Each tower is 1 less: {', '.join(str(v) for v in seq)}.",
+                     steps=["Point to each tower.", "Say the numbers back.", f"Write {' and '.join(str(v) for v in seq[given:])}."],
+                     tell="“1 cube less each time.”", ell=f"Frame: “{', '.join(str(v) for v in seq)}.”", tier2="Build the towers with real cubes.",
+                     watch="Writing bigger numbers. Response: “Back is smaller.”", stuck=_CB, tools=[NT(top, seq[-1], marker=top)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [("“6, 7, 8. What comes next?”", _CF), ("“Touch each cube once. How many?”", "Reteach the prerequisite: touch and count. Move each cube as you count."),
+               ("“1, 2, 3, then?”", _CF)],
+    "ido": [(None, _CB), ("“Find 7. Step back 1 box.”", _CB), ("“3, 2, 1, and then?”", "Reteach the prerequisite: 0 means none. Take the last cube off: none left.")],
+    "wedo": [(None, None), ("“Say it with me: 10, 9, 8 ...”", _CB), ("“Count the counters in each frame.”", "Reteach the prerequisite: touch and count. Touch each counter once."),
+             ("“Say it back with Tiny. Is a number missing?”", _CB)],
+    "youdo": [(None, _CB), (None, None), (None, None), (None, _CB), (None, _CB), (None, _CB), (None, _CB), (None, _CB),
+              (None, "Reteach the prerequisite: 0 means none. Take the last cube off: none left."), (None, _CB)],
+    "exit": [("“Read it yourself. Count back to 0.”", _CB), ("“Read it yourself. What comes before 8?”", _CB)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ cube tower problems

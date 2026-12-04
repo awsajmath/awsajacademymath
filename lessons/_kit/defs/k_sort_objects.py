@@ -151,11 +151,11 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting and writing how many: that is the next step. Only 1 light count, at the end.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, shape, compare, number order.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a color: the blue ball.</li><li>Find 2 that are the same.</li><li>Find the one that is different.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say what is the same about 2 things, sorting will not make sense. Run the TA pre-teach first: sort small animals by one rule (gray and not gray).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say what is the same about 2 things, sorting will not make sense. Run the instructional assistant pre-teach first: sort small animals by one rule (gray and not gray).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put the same things together</li><li><b>group</b> = things that are the same</li><li><b>rule</b> = how we sort: color, shape, size or kind</li></ul>
 <h4>Teacher words</h4><ul><li>“How can we sort these things?”</li><li>“What is the same about this group?”</li><li>“How have these been sorted?”</li><li>“How else could we sort them?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, sort it, say the rule. Real objects first, then the picture. Choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Sort cubes by color into 2 hoops; name the rule.</li><li>Fruit sorted by kind; move it to sort by color: “How else?”</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Sort cubes by color into 2 hoops; name the rule.</li><li>Fruit sorted by kind; move it to sort by color: “How else?”</li><li>We Do 1, partly worked: what is the same in each hoop is written; students circle the rule.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks there is only 1 way:</b> re-sort the same fruit: “Sort again, a different way.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Find the sorting rule: A sorts a handful of buttons or cubes by a secret rule. B says “You sorted by ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Mixes 2 rules:</b> “Pick 1 rule. Sort by color only.” Point to the hoop.</li><li><b>Cannot name the rule:</b> forced choice: “By color or by shape?” then chorus the stem.</li></ul>""",
@@ -475,3 +475,52 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to another way to sort.', correct_when='Points to size (big apples and small apples)', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 1, 'color': 'red'}, {'kind': 'apple', 'n': 1, 'color': 'green'}, {'kind': 'apple', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'apple', 'n': 1, 'color': 'green', 'size': 'small'}]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_SH6 = ["red circle", "blue circle", "yellow circle", "blue triangle", "yellow triangle", "red triangle"]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): what is the same in each hoop is written; students circle the rule
+add_problem(L, "wedo", dict(prompt="Circle the rule.", svg=W(stack(hoops([[("circle", RED), ("circle", BLU), ("circle", YEL)], [("tri", BLU), ("tri", YEL), ("tri", RED)]], w=200, h=140, s=44),
+                                                                   rules(["color", "shape"]), gap=22)),
+                            work='<p class="frame">This hoop: all circles. This hoop: all triangles.</p>', a="shape (circles and triangles)",
+                            notes="Partly worked: what is the same in each hoop is written. Students circle the rule: shape."),
+            dict(intro="In this problem we finish the last step.", point="Each hoop has 1 shape: circles, triangles. The colors are mixed. The rule is shape.",
+                 steps=["Read the line: all circles, all triangles.", "Are the colors the same? No: red, blue, yellow.", "Students circle shape."],
+                 say="“What is the same in this hoop? The line tells us. Circle the rule.”", student="“I sorted by shape.”",
+                 ell="Name the shapes first: circle, triangle.", tier2="Sort real circle and triangle tiles into 2 hoops.", watch="Circling color. Response: “Red, blue, yellow: is the color the same?”",
+                 stuck="Reteach the prerequisite: same and different. Hold up 2 circles of different colors: “Same shape? Same color?”", tools=[S2("circle", "circle", "circle", "triangle", "triangle", "triangle")]),
+            S(["Put red, blue and yellow circles and triangles in 2 hoops: circles, triangles.", "Check the colors: mixed. Check the shapes: the same."], ["Draw the hoops.", "Write the shape under each hoop."],
+              "“Each hoop has 1 shape. The rule is shape.”", [S2("circle", "circle", "circle", "triangle", "triangle", "triangle")]),
+            best=[S2("circle", "circle", "circle", "triangle", "triangle", "triangle"), SO(_SH6, ["circles", "triangles"])],
+            tools=({"k": "patternblocks", "pieces": ["triangle"]}, S2("circle", "triangle")),
+            nopencil=dict(mode='point', prompt='Point to the rule.', correct_when='Points to shape (circles and triangles)', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'circle', 'triangle', 'triangle', 'triangle']}),
+            at=0)
+# decision 7: 3 ★ problems of one type in a row (circle the rule: the I Do 1 type): size (balls), kind (dogs and cats, now ★) and a new color (cars).
+move(L, "youdo", 2, 0)          # size: big balls and small balls
+move(L, "youdo", 4, 1)          # kind: dogs and cats
+set_stars(L["youdo"][1], 1)
+add_problem(L, "youdo", dict(stars=1, prompt="Circle the rule.", svg=W(stack(hoops([[("car", RED)] * 3, [("car", BLU)] * 3], w=200, h=140, s=46), rules(["color", "kind"]), gap=22)),
+                             a="color (red cars and blue cars)"),
+            dict(intro="In this problem we find the rule for the cars.", steps=["Say the names: all cars.", "Red here, blue here.", "Circle color."],
+                 point="★ Color is a rule: red and blue.", tell="“What is the same in this hoop?”", ell="Frame: “They are sorted by color.”",
+                 tier2="Forced choice: “Color or kind?”", watch="Circling kind. Response: “They are all cars. What is different?”",
+                 stuck="Reteach the prerequisite: name colors. Point to each car and say its color.", tools=[OB(("car", 3, "red"), ("car", 3, "blue"))]),
+            S(["Put 3 red and 3 blue toy cars (or cubes) in 2 hoops.", "All are cars. Red here, blue here."], ["Draw the hoops.", "Color each car. Write the color under each hoop."],
+              "“The rule is color: red and blue.”", [OB(("car", 3, "red"), ("car", 3, "blue"))]),
+            best=[OB(("car", 3, "red"), ("car", 3, "blue")), SO(["red car", "red car", "red car", "blue car", "blue car", "blue car"], ["red", "blue"])],
+            tools=(OB(("cube", 3, "red"), ("cube", 3, "blue")), SO(["red", "red", "red", "blue", "blue", "blue"], ["red", "blue"])),
+            nopencil=dict(mode='point', prompt='Point to the rule.', correct_when='Points to color (red cars and blue cars)', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 3, 'color': 'red'}, {'kind': 'car', 'n': 3, 'color': 'blue'}]}),
+            at=2)
+_S = "Reteach the prerequisite: same and different. Hold up 2 things: “Same color? Same shape? Same kind?”"
+_C = "Reteach the prerequisite: name colors. Point to each one and say its color."
+_N = "Reteach the prerequisite: name shapes. Trace a circle, a triangle and a square with a finger and say each name."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _S), (None, _C)],
+    "ido": [(None, _C), (None, "Reteach the prerequisite: sort 1 way. Sort real fruit by kind, then move it: red here, green here.")],
+    "wedo": [(None, None), (None, _S), (None, _N), (None, _N), (None, "Reteach the prerequisite: count to 4. Count the holes in a real button.")],
+    "youdo": [(None, "Reteach the prerequisite: big and small. Hold up a big ball and a small ball."), (None, _S), (None, None), (None, _S), (None, _C), (None, _N),
+              (None, "Reteach the prerequisite: sort 1 way. Sort real shapes by shape, then move them by color."), (None, _C),
+              (None, "Reteach the prerequisite: count to 5. Touch each leaf and say 1 number.")],
+    "exit": [("“Read it yourself. What is the same in each hoop?”", _S), ("“Read it yourself. How else can we sort?”", "Reteach the prerequisite: big and small. Hold up a big apple and a small apple.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the rule" problems

@@ -86,7 +86,7 @@ L["guide"] = guide(
     avoid="Writing decimals (0.006) in this lesson. Comparing numerators with different denominators. Counting every thin part.",
     rotate="multiply facts (fluency), rounding (last term), compare unit fractions (earlier grade), multiples (last term)",
     checks=["10 hundredths = 1 tenth.", "3/10 is greater than 3/100.", "1/10 = 10/100."],
-    gate="if 10 hundredths = 1 tenth is not secure, thousandths will not make sense: re-establish the hundred square first (TA pre-teach).",
+    gate="if 10 hundredths = 1 tenth is not secure, thousandths will not make sense: re-establish the hundred square first (instructional assistant pre-teach).",
     vocab=[("thousandths", "1 of 1,000 equal parts"), ("partition", "split into tenths, hundredths and thousandths"), ("equivalent", "worth the same")],
     words=["“The whole is split into 1,000 equal parts. What is one part worth?”", "“How many thousandths make one hundredth?” (10)",
            "“Do you need to count all 149 parts? What could you count instead?”", "“Partition it: how many tenths, hundredths and thousandths?”"],
@@ -107,7 +107,7 @@ L["guide"] = guide(
 for p, g in zip(L["prereq"], [
     dict(intro="In this problem we exchange hundredths.", point="10 hundredths make 1 tenth.", ell="Frame: “10 hundredths = 1 ___.”",
          tier2="Hundred square: 1 column = 10 squares.", watch="Circling 10 tenths. Response: “10 squares fill 1 column: 1 tenth.”",
-         stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[DG_T(10)]),
+         stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[DG_T(10)]),
     dict(intro="In this problem we compare tenths and hundredths.", point="3 tenths = 30 hundredths, so 3/10 is greater than 3/100.", ell="Frame: “___ is greater than ___.”",
          tier2="Shade 3 columns and 3 squares on a hundred square.", watch="Saying 3/100 (bigger denominator). Response: “Shade both. Which covers more?”", tools=[DG_T(30, 3)]),
     dict(intro="In this problem we write an equivalent fraction.", point="1 tenth is 10 hundredths: 1/10 = 10/100.", ell="Frame: “1/10 = ___ hundredths.”",

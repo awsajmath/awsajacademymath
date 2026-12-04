@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Show double 3. Double 3 is 6.", svg=hands(3, 3, s=170, gap=60),
              a="“I have found double 3. Double 3 is 6.”",
-             notes="Children show 3 on each hand and sing the line. ASK: 'How many on this hand? This hand? Altogether?' "
+             notes="Children show 3 on each hand and sing the line. ASK: 'How many on this hand? This hand? In all?' "
                    "Then double 2 is 4 and double 1 is 2 the same way."),
         dict(prompt="Find a double.", svg=ladybird(2, 2, s=230),
              a="2 spots and 2 spots. “Double 2 is 4.”",
@@ -99,7 +99,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> both parts must be the same. 3 and 4 is not a double.</div>
 <h4>Key model</h4><p>Fingers: the same on each hand; double and not double picture cards; number shapes.</p>
 <h4>Avoid</h4><p>The + and = signs. Making a new double (that is the next step): today we find them.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the longer ribbon), box 2 is harder (6 and 4 altogether). Read each one aloud; children point first, then circle.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the longer ribbon), box 2 is harder (6 and 4 in all). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>How many fingers on one hand (4).</li><li>Double 2 is 4 (doubles to 8).</li></ul>
 <div class="dnm"><b>Gate:</b> if “double = the same amount twice” is not secure, stay on finger doubles: say and show double 1, 2 and 3 before sorting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount twice (hold up both hands)</li><li><b>the same</b> = matching, equal</li><li><b>not a double</b> = the sides are different</li></ul>
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we sing double 5 is 10.",
         steps=["Show 5 on this hand.", "Show 5 on that hand.", "The same on each hand: a double.", "Say: “Double 5 is 10.”"],
         tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}],
-        point="A double is the same amount twice: 5 and 5. Both hands are full, so 10.", say="“Show me the same on each hand: that is a double. How many altogether?”",
+        point="A double is the same amount twice: 5 and 5. Both hands are full, so 10.", say="“Show me the same on each hand: that is a double. How many in all?”",
         student="“I have found double 5. Double 5 is 10.”",
         ell="Sing the rhyme line with actions; repeat it 3 times.", tier2="Children copy your hands, then count all 10 fingers.",
         watch="Showing 5 and 4. Response: “Count each hand. The same? Make them the same.”"),
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we sing double 3 is 6.",
         steps=["Show 3 on each hand.", "Count each hand: 3 and 3.", "Count all: 6.", "Say: “Double 3 is 6.”"],
         tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-        point="Double 3 is 6: 3 on each hand. Then double 2 is 4, double 1 is 2.", say="“How many on this hand? This hand? Altogether?”",
+        point="Double 3 is 6: 3 on each hand. Then double 2 is 4, double 1 is 2.", say="“How many on this hand? This hand? In all?”",
         student="“I have found double 3. Double 3 is 6.”",
         ell="Choral, then partner: sing the line.", tier2="Count each hand with a partner's finger.",
         watch="Saying 4 (3 and 1 more). Response: “Double 3 is 3 and 3, not 3 and 1. Show it on your hands.”"),
@@ -383,3 +383,52 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 and 4: “Double 4 is 8.” 2 and 2 is a double (on the right); 1 and 2 ...', tool={'k': 'fingers', 'n': 8}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+from defs._pk_b4 import qbox  # noqa: E402
+_SAME = "Reteach the prerequisite: the same on each side: put counters in 2 lines and match them one to one. None left over: the same."
+_CNT = "Reteach the prerequisite: count all to 10: touch each one once and say one number. The last number is how many."
+_TAP = lambda n, ch, kind: dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=ch, answer=2 * n,
+                                correct_when=f'Points to or taps {2 * n}: double {n} is {2 * n}', tool={'k': 'matchline', 'a': n, 'b': n, 'kind_a': kind, 'kind_b': kind})
+# a partly worked We Do 1 (the I Do 1 type, double on two hands): the first hand shows 2; children show 2 on the other hand and count all
+add_problem(L, "wedo", dict(prompt="Show double 2. Double 2 is ___.", svg=side(hand(2, 170), qbox(130), gap=60),
+                            a="2 and 2: 4. “I have found double 2. Double 2 is 4.”",
+                            notes="Partly worked: the first hand already shows 2. Children show 2 on the other hand, count both hands: 4, and say “Double 2 is 4.”"),
+            dict(intro="In this problem we finish the last step.", point="One hand shows 2. The same on the other hand: 2. 2 and 2 is 4.",
+                 steps=["Point to the hand: 2 fingers.", "Children show 2 on the other hand.", "Count both hands: 4.", "Say: “Double 2 is 4.”"],
+                 say="“This hand shows 2. Show the same on the other hand. Count all.”", student="“I have found double 2. Double 2 is 4.”",
+                 ell="Two hands up the same: “double”.", tier2="Hold the child's hand and fold down the fingers together.",
+                 watch="Showing 3 on the other hand. Response: “The same as this hand: 2. Match finger to finger.”", stuck=_SAME, tools=[{"k": "fingers", "n": 4}]),
+            dict(concrete=["Show 2 fingers on one hand.", "Show 2 on the other hand. Touch finger to finger: the same.", "Count all: 4."],
+                 visual=["Draw 2 dots and 2 dots.", "Count all: 4."], say="“2 and 2: double 2 is 4.”", tools=[{"k": "fingers", "n": 4}, {"k": "partwhole", "whole": 4, "parts": [2, 2]}]),
+            best=[b.FG(4), b.ML(2, 2, "finger", "finger"), b.PW(4, [2, 2])], tools=(b.FG(4), b.PW(4, [2, 2])),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show double 2 on your fingers.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (2 on each hand, or the 4 card): double 2 is 4', tool={'k': 'fingers', 'n': 4}), at=0)
+
+
+def _find(n, ch, kind, pic):
+    return (dict(stars=1, prompt=f"Find double {n}. Circle the number.", svg=stack(pic, numcards(ch, w=60, h=72, fs=46), gap=20), a=str(2 * n)),
+            dict(intro=f"In this problem we find double {n}.", steps=[f"Count each side: {n} and {n}.", f"Count all: {2 * n}.", f"Circle {2 * n}."],
+                 point=f"★ Double {n} is {2 * n}: {n} and the same {n} again.", tell="“Count all.”", ell=f"Frame: “Double {n} is {2 * n}.”",
+                 tier2=f"Put a counter on each {kind}.", watch=f"Circling {ch[0]}. Response: “Count all again, one touch each.”",
+                 stuck=_CNT, tools=[{"k": "partwhole", "whole": 2 * n, "parts": [n, n]}]),
+            dict(concrete=[f"Show {n} counters and {n} counters.", f"Count all: {2 * n}."], visual=[f"Draw {n} dots and {n} dots.", f"Count all: {2 * n}. Circle {2 * n}."],
+                 say=f"“Double {n} is {2 * n}.”", tools=[b.TF(n, n), b.PW(2 * n, [n, n])]))
+
+
+# 3 ★ of one type in a row (find double ___, circle the number): double 3 (apples), and new double 4 (two hands) and double 5 (strawberries)
+move(L, "youdo", 1, 0)          # "Find double 3" comes first; "Circle the double" (ladybugs) follows the 3 ★
+add_problem(L, "youdo", *_find(4, [7, 8, 9], "finger", hands(4, 4, s=120, gap=20)), best=[b.FG(8), *_D(4)[:2]], tools=(b.FG(8), b.PW(8, [4, 4])),
+            nopencil=_TAP(4, [7, 8, 9], 'finger'), at=1)
+add_problem(L, "youdo", *_find(5, [8, 9, 10], "strawberry", stack(F(rows_of([5], "strawberry", s=48, gap=8)), F(rows_of([5], "strawberry", s=48, gap=8)), gap=12)),
+            best=_D(5), tools=_DS(5, "strawberry"), nopencil=_TAP(5, [8, 9, 10], 'strawberry'), at=2)
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count to 5: touch each finger once and say one number."), (None, None)],
+    "ido": [(None, _CNT), (None, _CNT)],
+    "wedo": [(None, None), (None, _CNT), (None, _SAME), (None, _SAME), (None, _SAME)],
+    "youdo": [(None, _CNT), (None, None), (None, None), (None, _SAME), (None, _SAME), (None, _SAME)],
+    "exit": [("“Show double 4 on your fingers. Then point to the double card.”", _SAME)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Find double ___" problems

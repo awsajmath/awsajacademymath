@@ -84,7 +84,7 @@ L["guide"] = guide(
     avoid="Subtracting the numerators and the denominators. Skipping the same denominator. Teaching two methods at once if one is not secure.",
     strands=["multiply facts (fluency)", "multiples (last month)", "time (earlier grade)", "rounding (last term)"],
     checks=["1 = 5/5.", "4 = 12/3.", "Same denominator first: 2/3 − 1/6 = 3/6."],
-    gate="if students cannot change 1 whole into fifths or twelfths, they cannot break the whole. Run the TA pre-teach (2 1/3 − 2/9 on bars) first.",
+    gate="if students cannot change 1 whole into fifths or twelfths, they cannot break the whole. Run the instructional assistant pre-teach (2 1/3 − 2/9 on bars) first.",
     vocab=[("partition", "split a number into parts"), ("denominator", "the equal parts in 1 whole"), ("mixed number", "a whole number and a fraction")],
     words=["“Are the denominators the same?”", "“Is there enough to subtract?”", "“Break 1 whole. How many parts is 1 whole?”",
            "“What is left?”"],

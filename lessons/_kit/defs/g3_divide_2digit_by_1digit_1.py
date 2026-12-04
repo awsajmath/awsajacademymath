@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Short division notation (“bus stop”). It is a later step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add and subtract (fluency), place value (last week), fractions (last month), money (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 84 = 80 + 4.</li><li>Divide a multiple of 10: 80 ÷ 4 = 20.</li><li>1 ten = 10 ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if 1 ten = 10 ones is not secure, the leftover-ten problems (52 ÷ 4, 96 ÷ 4) will stall. Run the TA pre-teach: swap 1 ten counter for 10 ones with real counters.</div>""",
+<div class="dnm"><b>Gate:</b> if 1 ten = 10 ones is not secure, the leftover-ten problems (52 ÷ 4, 96 ÷ 4) will stall. Run the instructional assistant pre-teach: swap 1 ten counter for 10 ones with real counters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share equally into groups</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>partition</b> = split a number into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“One row for each group. Share the tens equally.”</li><li>“Now share the ones. How many in one row?”</li><li>“A ten is left over. Exchange it for 10 ones.”</li></ul>
 <h4>Routine</h4><p>Read it, share it (tens, then ones), exchange if needed, read one row, check with ×.</p>""",
@@ -145,7 +145,7 @@ for p, g in zip(L["prereq"], [
         point="1 ten = 10 ones. This is the exchange we need today.", say="“How many ones make 1 ten?”",
         ell="Gesture: swap one hand for ten fingers. Chorus: “1 ten = 10 ones.”", tier2="Swap a real ten counter for 10 one counters.",
         watch="Writing 1. Response: “Count the ones in a ten frame: 10.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach first."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we share 84 into 4 equal groups.",

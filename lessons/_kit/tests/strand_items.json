@@ -9094,7 +9094,7 @@
    "lesson_id": "G4_Kilograms_and_kilometres",
    "lesson_url": "../../g4-kilograms-and-kilometres/",
    "lesson_visual": "g4-kilograms-and-kilometres, I Do 3; defs/g4_kilograms_and_kilometres.py, bar_parts(\"2 kg 300 g\", [\"1,000 g\", \"1,000 g\", \"300 g\"]): bar with a part for each kilogram and one for the grams, whole on top. Item: bar_parts(\"3 kg 450 g\", [\"1,000 g\", \"1,000 g\", \"1,000 g\", \"450 g\"])",
-   "changed_in_rework": "New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimetres and millilitres You Do 6)",
+   "changed_in_rework": "New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimeters and milliliters You Do 6)",
    "render": {
     "svg": "bar_parts('3 kg 450 g', ['1,000 g', '1,000 g', '1,000 g', '450 g'])",
     "work": "frame(B('3,450'), ' g')"

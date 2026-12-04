@@ -145,7 +145,7 @@ L = dict(
 )
 
 # ---------- Guide D (Y3 Spr B2 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 3 · Measure in centimetres and millimetres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 3 · Measure in centimeters and millimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1OZVviIOocMvOlwtkNCRtmFquojgf1kHS/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Measure from 0, read the whole centimeters, then count the extra millimeters, and say it: “The ___ is ___ cm and ___ mm long.”</p>

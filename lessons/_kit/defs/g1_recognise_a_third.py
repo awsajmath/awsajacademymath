@@ -58,9 +58,9 @@ L = dict(
              notes="Count the parts together: 4. “A third is 1 of 3 equal parts. This is 1 of 4: a quarter.”"),
         dict(prompt="Is the shape split into halves, thirds or quarters? Circle.", svg=poly_parts(3, (), r=120),
              work=f'<p class="frame">{pick("halves", "thirds", "quarters")}</p>', a="thirds (3 equal parts)",
-             notes="Test format. Count the equal parts: 3, so the parts are thirds. 2 parts: halves. 4 parts: quarters."),
+             notes="Assessment format. Count the equal parts: 3, so the parts are thirds. 2 parts: halves. 4 parts: quarters."),
         dict(prompt="How much is shaded? Circle.", svg=bar_parts(3, 1, w=330, h=100), work=mc("one half", "one third", "one quarter"),
-             a="B. one third", notes="Test format: read all 3 choices aloud. Count the equal parts (3) and the shaded parts (1): one third."),
+             a="B. one third", notes="Assessment format: read all 3 choices aloud. Count the equal parts (3) and the shaded parts (1): one third."),
     ],
     youdo=[
         dict(stars=1, prompt="Color 1 third of the circle.", svg=pie(3, 0, r=80, write=True), a="Color any 1 of the 3 parts."),
@@ -89,7 +89,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find a third of a shape. A third is 1 of 3 equal parts."
 finish_warm(L, WARM4, "Make 9 and 6 with cubes; build 47 with tens and ones; count bundles of 10 straws; count back in tens on a number line.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 7 · Recognise a third"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 7 · Recognize a third"
 L["guide_url"] = "https://drive.google.com/file/d/1Xe06Ps57IXnWkj1Eli-McVf8mAUFPRSj/view"
 L["guide"] = guide(
     one="A third is 1 of 3 equal parts of a whole, written 1 over 3: “The whole is split into 3 equal parts. Each part is 1 third.”",
@@ -98,7 +98,7 @@ L["guide"] = guide(
     avoid="Finding a third of an amount (next lesson). Two thirds (later). Saying “3 parts” without “equal”.",
     strands=["addition (fluency)", "place value (last term)", "count in 10s (last month)", "subtract tens (last week)"],
     checks=["3 parts of different sizes: not equal.", "1 of 2 equal parts shaded: 1 half.", "A bar in 3 equal parts."],
-    gate="if students do not insist the parts are equal, stay here: run the TA pre-teach (share 12 cubes into 3 groups; “Is it equal? How do you know?”).",
+    gate="if students do not insist the parts are equal, stay here: run the instructional assistant pre-teach (share 12 cubes into 3 groups; “Is it equal? How do you know?”).",
     vocab=[("third", "1 of 3 equal parts"), ("equal parts", "the same size"), ("whole", "the shape before it is split")],
     words=["“How many parts is it split into?”", "“Are the parts equal? How do you know?”",
            "“3 equal parts: what is 1 part called?”", "“Does this show 1 third? Why or why not?”"],
@@ -130,7 +130,7 @@ attach(L, {
         N("In this problem we check if the parts are equal.", "The parts are different sizes, so the parts are not equal.",
           ["Look at each part.", "Same size? No.", "Circle no."], "Frame: “The parts are not equal.”",
           "Cut the parts out of paper and lay them on top of each other.", "Circling yes (there are 3 parts). Response: “Same size?”",
-          stuck="Gate: if equal parts is not secure, run the TA pre-teach first.", tools=[SH("rectangle")]),
+          stuck="Gate: if equal parts is not secure, run the instructional assistant pre-teach first.", tools=[SH("rectangle")]),
         N("In this problem we check if 1 half is shaded.", "2 equal parts and 1 is shaded: 1 half.",
           ["Count the equal parts: 2.", "1 is shaded.", "Circle yes."], "Frame: “It is 1 half.”", "Fold a paper circle in 2.",
           "Circling no. Response: “2 equal parts, 1 shaded: that is half.”", tools=[FB(2)]),

@@ -81,7 +81,7 @@ L["guide"] = guide(
     avoid="Exchange (next lesson); the short method before the parts make sense; “add a zero” (say “tens”).",
     strands=["multiply (fluency)", "divide by 10 (last week)", "Roman numerals (last term)", "subtract (last month)"],
     checks=["3 × 30 = 90 from 3 × 3 = 9.", "24 = 20 + 4.", "2 × 4 = 8."],
-    gate="if a student cannot say 3 × 30 = 90 from 3 × 3 = 9, stay with tens counters (TA pre-teach) before 2-digit numbers.",
+    gate="if a student cannot say 3 × 30 = 90 from 3 × 3 = 9, stay with tens counters (instructional assistant pre-teach) before 2-digit numbers.",
     vocab=[("multiply", "make equal groups"), ("partition", "split into tens and ones"), ("partial product", "the answer for one part")],
     words=["“How many tens? How many ones?”", "“Multiply the ones. Multiply the tens.”", "“Add the 2 parts.”"],
     routine="Build it, multiply the ones, multiply the tens, add, check with the chart.",
@@ -107,7 +107,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: multiply, partition,
 attach(L, {
     "prereq": [
         N("In this problem we multiply tens.", "3 × 3 tens = 9 tens = 90.", ["3 × 3 = 9.", "9 tens = 90."], "Frame: “3 × 3 tens = ___ tens.”",
-          "3 rows of 3 tens rods.", "Writing 9. Response: “9 tens.”", stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[PV_T(90, ["T", "O"])]),
+          "3 rows of 3 tens rods.", "Writing 9. Response: “9 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[PV_T(90, ["T", "O"])]),
         N("In this problem we partition 24.", "24 = 2 tens and 4 ones = 20 + 4.", ["Tens: 20.", "Ones: 4."], "Frame: “24 is ___ and ___.”",
           "Build 24 with base 10 blocks.", "Writing 2 and 4. Response: “2 tens is 20.”", tools=[PW_T(24, [20, 4])]),
         N("In this problem we recall a fact.", "2 × 4 = 8.", ["Count in 4s: 4, 8."], "Frame: “2 × 4 = ___.”", "Use the multiplication chart.",

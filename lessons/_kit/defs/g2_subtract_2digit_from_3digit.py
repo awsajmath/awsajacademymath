@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Borrow”: say “exchange”. Exchanging 1 hundred straight for 10 ones: go through the tens (1 hundred for 10 tens, then 1 ten for 10 ones). Writing the 2-digit number from the left. Taking the smaller digit from the bigger one.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, data, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>12 tens − 4 tens = 8 tens.</li><li>Count back in tens: 150, 140, 130, 120.</li><li>Column subtraction with an exchange: 372 − 145 = 227.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot exchange a ten, reteach the across a 10 lesson with counters first. TA pre-teach: 351 − 26 with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot exchange a ten, reteach the across a 10 lesson with counters first. instructional assistant pre-teach: 351 − 26 with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line up</b> = ones under ones, tens under tens</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>no tens</b> = a 0 in the tens column</li></ul>
 <h4>Teacher words</h4><ul><li>“Where does the 2-digit number go? How do you know?”</li><li>“Are there enough ones? Enough tens?”</li><li>“There are no tens. What can you exchange?”</li></ul>
 <h4>Routine</h4><p>Line up, make the top number, check the ones, check the tens, exchange where needed, subtract, write the hundreds digit, read the answer back.</p>""",

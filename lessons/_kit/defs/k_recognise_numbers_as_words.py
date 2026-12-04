@@ -70,7 +70,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will read number words. We match each word to its numeral."
 
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 5 · Recognise numbers as words"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 5 · Recognize numbers as words"
 L["guide_url"] = "https://drive.google.com/file/d/1j8MrRVF3j0ZRddkH2VaJs3ycRfNAIkl6/view"
 L["guide"] = guide(
     one="Each numeral 0 to 10 has a number word; dots, numeral and word are 3 names for the same number: “The word for ___ is ___.”",
@@ -79,12 +79,12 @@ L["guide"] = guide(
     avoid="Asking children to write the words; look-alike words without a check (four and five, six and seven).",
     strands=["counting (fluency)", "shape (earlier grade)", "number order (last week)", "compare (earlier grade)"],
     checks=["Count 6 counters and write 6.", "Find the numeral 9.", "Count 4 apples and write 4."],
-    gate="if children cannot read the numerals 0 to 10, read digit cards first (TA pre-teach).",
+    gate="if children cannot read the numerals 0 to 10, read digit cards first (instructional assistant pre-teach).",
     vocab=[("numeral", "a number symbol: 5"), ("word", "the number in letters: five"), ("zero", "none: 0")],
     words=["“Same number, 2 ways.”", "“The numeral for five is 5.”", "“Which word starts with s?”", "“How do you know?”"],
     routine="Count the dots, read the numeral, read the word, say the stem.",
     route=["Build the grid 0 to 5: dots, numeral, word.", "Then 6 to 10.", "Match 3 words to numerals.", "Count, then circle the word.",
-           "Write the numeral for a word; draw that many counters.", "Tiny: a long word is not a big number."],
+           "Write the numeral for a word; draw that many counters.", "Tiny: a long word is not a big number.", "We Do 1, partly worked: 2 lines are drawn; students draw the last line, 9 to nine."],
     ido_watch=["<b>Mixes four and five:</b> “Both start with f. Look at the next letter: o or i?”", "<b>Mixes six and seven:</b> “Count the letters: six is short.”"],
     talk="Partner A shows a word card. Partner B finds the numeral and says “The word for ___ is ___.”",
     wedo_watch=["<b>zero: writes nothing:</b> “zero is a number. Write 0.”", "<b>Draws 10 for nine:</b> “Count them: one box stays empty.”"],
@@ -336,3 +336,55 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the word for 5.', choices=['four', 'five', 'six'], answer='five', correct_when='Points to or taps five: five', tool={'k': 'fingers', 'n': 5}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def match_part(left, right, done, w=96, h=72, gap=30, sep=96):
+    """match() with some lines already drawn (a partly worked match): done = [(left index, right index), ...]."""
+    s_ = match(left, right, w=w, h=h, gap=gap, sep=sep)
+    ln = "".join(f'<line x1="{6 + w + 14}" y1="{6 + i * (h + gap) + h / 2}" x2="{6 + w + sep - 14}" y2="{6 + j * (h + gap) + h / 2}" stroke="#1F5FA8" stroke-width="4" stroke-linecap="round"/>'
+                 for i, j in done)
+    k = s_.rfind("</svg>")
+    return s_[:k] + ln + s_[k:]
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 7 and 4 are joined to their words; students draw the last line, 9 to nine
+add_problem(L, "wedo", dict(prompt="Match the numerals to the words.", svg=match_part(["7", "4", "9"], ["four", "nine", "seven"], [(0, 2), (1, 0)]),
+                            a="7: seven · 4: four · 9: nine", notes="Partly worked: 7 and 4 are joined to their words. Students draw the last line: 9 to nine."),
+            dict(intro="In this problem we finish the last step.", point="7 is joined to seven and 4 to four. 1 numeral and 1 word are left: 9 and nine.",
+                 steps=["Read the 2 lines: 7, seven. 4, four.", "Read the word that is left: nine.", "Students draw a line from 9 to nine."],
+                 say="“2 lines are done. Which numeral is left? Which word is left? Join them.”", student="“The word for 9 is nine.”",
+                 ell="Say the first sound: “n-n-nine”. Students echo.", tier2="Use the grid to check each word.", watch="Joining 9 to seven. Response: “seven has a line. Which word is left?”",
+                 stuck="Reteach the prerequisite: read the numerals 0 to 10. Point to digit cards in order and say each one.", tools=[NT(0, 10)]),
+            S(WC([("four", 4), ("nine", 9), ("seven", 7)]), ["Draw dots for 4, 7 and 9.", "Join each to its word."], "“seven is 7, four is 4, nine is 9.”", [NC()]),
+            best=MATCH(7, 4, 9), tools=([TF(9), NC()], MATCH(7, 4, 9)[2]),
+            nopencil=dict(mode='tap', card='word', prompt='Point to the word for 9.', choices=['four', 'nine', 'seven'], answer='nine', correct_when='Points to or taps nine: 9: nine',
+                          tool={'k': 'tenframe', 'count': 9, 'frames': 1}), at=0)
+# decision 7: 3 ★ problems of one type in a row (write the numeral for each word): one and ten, and new four and six, two and nine.
+for _at, (_w1, _n1, _w2, _n2) in enumerate((("four", 4, "six", 6), ("two", 2, "nine", 9)), 1):
+    add_problem(L, "youdo", dict(stars=1, prompt="Write the numeral for each word.", work=frs(f"{_w1} {{B}}", f"{_w2} {{B}}"), a=f"{_n1} · {_n2}"),
+                dict(intro="In this problem we write numerals.", point=f"★ {_w1} is {_n1}; {_w2} is {_n2}.", steps=["Read each word.", "Write the numeral."],
+                     tell="“Read the word. Find it on the grid.”", ell=f"Frame: “The numeral for {_w2} is {_n2}.”", tier2="Use the grid.",
+                     watch=f"Mixing up {_w1} and {_w2}. Response: “Find each word on the grid.”",
+                     stuck=f"Reteach the prerequisite: count and write the numeral. Put {_n1} counters on a ten frame and write {_n1}.", tools=[NT(0, 10)]),
+                S([f"Find {_w1} and {_w2} on the grid.", f"Put {_n1} counters and {_n2} counters out."], [f"Draw {_n1} dots by {_w1} and {_n2} dots by {_w2}.", f"Write {_n1} and {_n2}."],
+                  f"“{_w1} is {_n1}. {_w2} is {_n2}.”", [TF_T(_n2), NC()]),
+                best=[NW(_n1), TF(_n2), NW(_n2)], tools=([TF(_n1), TF(_n2)], [NW(_n1), NW(_n2)]),
+                nopencil=dict(mode='say', prompt='Say the answer.', frame=f'{_n1} · ___', correct_when=f'Says it (or points while the adult says it): {_n1} · {_n2}',
+                              tool={'k': 'tenframe', 'count': _n2, 'frames': 1}), at=_at)
+_R = "Reteach the prerequisite: read the numerals 0 to 10. Point to digit cards in order and say each one."
+_C = "Reteach the prerequisite: count with 1 touch for each object. Touch each counter and say 1 number."
+_G = "Reteach the prerequisite: the grid. Find the word in the grid and read the numeral above it."
+fill_teacher(L, {
+    "prereq": [("“Count the counters. Write the number.”", _C), ("“Which one is 9?”", None), ("“Touch each apple. How many?”", _C)],
+    "ido": [(None, _G), ("“Count first. Then find the word.”", _G)],
+    "wedo": [(None, None), ("“Read each word. Find the numeral.”", _G), ("“Read the word. Find it on the grid.”", _G),
+             ("“Read nine. Draw 1 counter in each box. Stop at 9.”", _C), ("“Read the card. Is it four?”", _G)],
+    "youdo": [(None, _G), (None, None), (None, None), (None, _C), (None, _C), (None, _G), (None, _C), (None, _G),
+              (None, "Reteach the prerequisite: compare 2 numbers. Build 7 and 10 cubes and stand the towers side by side."),
+              (None, "Reteach the prerequisite: count to 3. Put 1, 2 and 3 counters in a row.")],
+    "exit": [("“Read it yourself. Write the numeral.”", _G), ("“Read it yourself. Circle the word.”", _G)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the numeral for each word" problems

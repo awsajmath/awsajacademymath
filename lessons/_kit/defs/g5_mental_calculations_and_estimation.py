@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A column method for everything. Forcing one strategy on every question.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>39 rounds to 40.</li><li>Double 18 = 36.</li><li>40 + 13 = 53.</li></ul>
-<div class="dnm"><b>Gate:</b> students must round to the nearest 10 and add a multiple of 10 mentally. If not, run the TA Pre-teach with a number line first.</div>""",
+<div class="dnm"><b>Gate:</b> students must round to the nearest 10 and add a multiple of 10 mentally. If not, run the instructional assistant Pre-teach with a number line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mental</b> = in your head</li><li><b>estimate</b> = a close answer (≈)</li><li><b>round</b> = change to a near, easy number</li></ul>
 <h4>Routine</h4><p>Look at the numbers → pick a strategy from the card → work it out → estimate to check → say the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>39 + 13: partition, then round and adjust.</li><li>34 − 29: same difference (35 − 30).</li><li>36 × 5: double and halve (18 × 10).</li></ol>
@@ -128,7 +128,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Round to the nearest 10.", say="“Is 39 closer to 30 or 40?”",
         ell="Frame: “39 rounds to 40.”", tier2="Number line 30 to 40: point to 39.",
         watch="Writing 30. “Which ten is closer?”",
-        stuck="Gate: if rounding is weak, run the TA Pre-teach first."),
+        stuck="Gate: if rounding is weak, run the instructional assistant Pre-teach first."),
     _gd(point="Double mentally.", say="“Double 18: double 10, double 8.”",
         ell="Teach “double” = two lots of.", tier2="Partition 18 into 10 and 8.",
         watch="Writing 28. “Double 8 is 16, not 8.”"),

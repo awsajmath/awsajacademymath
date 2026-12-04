@@ -71,7 +71,7 @@ L = dict(
              a="150 (153 is closer to 150)",
              notes="Cold call: 'What are the two multiples of 10?' (150 and 160). 'Check the ones: 3. Before halfway.' Students write, then show."),
         dict(prompt="Circle the numbers that round to 240.", work=choices([234, 235, 239, 244, 245, 248]), a="235, 239, 244",
-             notes="ASK: 'Which numbers are between 235 and 244?' Test each with a partner: '234 is closer to 230. 235 goes to 240.' 245 goes to 250."),
+             notes="ASK: 'Which numbers are between 235 and 244?' Check each with a partner: '234 is closer to 230. 235 goes to 240.' 245 goes to 250."),
     ],
     youdo=[
         dict(stars=1, prompt="Round 27 to the nearest 10.", svg=rline(20, 30, 10, value=27, labels=[20, 25, 30], **HALF), work=RS(27), a="30"),
@@ -80,7 +80,7 @@ L = dict(
         dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(41) + RS(79) + RS(99), a="40 · 80 · 100"),
         dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(712) + RS(125) + RS(697), a="710 · 130 · 700"),
         dict(stars=2, prompt="Circle the numbers that round to 380.", work=choices([389, 379, 371, 381, 375, 385]), a="379, 381, 375"),
-        dict(stars=3, prompt="Annie says 562 rounded to the nearest 10 is 570. Is Annie correct?", work=yes_no() + RS(562),
+        dict(stars=3, prompt="Mona says 562 rounded to the nearest 10 is 570. Is Mona right?", work=yes_no() + RS(562),
              a="No. The ones digit is 2, so 562 is closer to 560."),
         dict(stars=3, prompt="49 is the greatest whole number that rounds to 50. True or false?",
              work='<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + f'<p class="frame">The greatest is {BOX}</p>',
@@ -148,7 +148,7 @@ for p, g in zip(L["wedo"], [
         watch="Saying 304 cannot be rounded, or 310. Response: “300 ends in 0. 304 is closer to 300.”"),
     _gd(point="153: the ones digit 3 is before halfway, so 150.", say="“Two multiples of 10? Check the ones.”", ell="Cold call the stem.", tier2="Base 10: 1 flat, 5 rods, 3 cubes; are 3 cubes nearer 0 or 10?",
         watch="Writing 160. Response: “Is 3 more or less than 5?”"),
-    _gd(point="All the numbers from 235 to 244 round to 240.", say="“Test each one: which ten is it closer to?”", ell="Frame: “___ rounds to ___.”", tier2="Draw a 230 to 250 line and mark 240.",
+    _gd(point="All the numbers from 235 to 244 round to 240.", say="“Check each one: which ten is it closer to?”", ell="Frame: “___ rounds to ___.”", tier2="Draw a 230 to 250 line and mark 240.",
         watch="Circling 245. Response: “245 is halfway: a 5 goes to the next ten, 250.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -162,11 +162,11 @@ for p, g in zip(L["youdo"], [
         tell="“99 is between 90 and 100.”", ell="Say each number aloud before rounding.", tier2="Draw a quick line for 99.", watch="99 → 90 or 910. Response: “The next ten after 90 is 100.”"),
     _gd(point="★★ 3-digit numbers: 712, 125, 697.", steps="1. Find the two tens (710 and 720). 2. Check the ones. 3. Write the closer ten.", tell="“Only the tens and ones change.”",
         ell="Frame: “___ is between ___ and ___.”", tier2="Cover the hundreds digit.", watch="697 → 600 or 690. Response: “697 is between 690 and 700. 7 is 5 or more.”"),
-    _gd(point="★★ Which numbers round to 380? 375 to 384.", steps="1. Test each number. 2. Find its two tens. 3. Circle it if it is closer to 380.", tell="“375 goes to 380. 385 goes to 390.”",
+    _gd(point="★★ Which numbers round to 380? 375 to 384.", steps="1. Check each number. 2. Find its two tens. 3. Circle it if it is closer to 380.", tell="“375 goes to 380. 385 goes to 390.”",
         ell="Say: “___ rounds to ___.”", tier2="Draw a 370 to 390 line.", watch="Circling 385. Response: “385 is halfway between 380 and 390: next ten.”"),
-    _gd(point="★★★ Annie used the tens digit: 562 → 560.", steps="1. 562 is between 560 and 570. 2. Ones digit 2: before halfway. 3. 560.", tell="“Check the ones, not the tens.”",
-        student="“Annie is wrong. The ones digit is 2, so 562 rounds to 560.”", ell="Frame: “Annie is ___ because ___.”", tier2="Draw 560 to 570 with 562 marked.",
-        watch="Agreeing with Annie. Response: “Which ten is 562 closer to?”"),
+    _gd(point="★★★ Mona used the tens digit: 562 → 560.", steps="1. 562 is between 560 and 570. 2. Ones digit 2: before halfway. 3. 560.", tell="“Check the ones, not the tens.”",
+        student="“Mona is wrong. The ones digit is 2, so 562 rounds to 560.”", ell="Frame: “Mona is ___ because ___.”", tier2="Draw 560 to 570 with 562 marked.",
+        watch="Agreeing with Mona. Response: “Which ten is 562 closer to?”"),
     _gd(point="★★★ The greatest whole number that rounds to 50 is 54.", steps="1. List 50, 51 … 55. 2. Round each. 3. Find the last one that gives 50.", tell="“Numbers after 50 can round to 50 too.”",
         ell="Frame: “The greatest is ___ because ___.”", tier2="Use the T/F line 40 to 60.", watch="Saying true (only thinking below 50). Response: “Does 52 round to 50?”",
         reveals="Understands the range on both sides of a multiple. Skip if overloaded."),
@@ -175,7 +175,7 @@ for p, g in zip(L["exit"], [
     _gd(point="34 → 30, 145 → 150, 898 → 900.", ell="Read each number aloud. Say the arrow as “rounds to”.", tier2="Allow a number line.", watch="145 → 140. Response: “A 5 goes to the next ten.”",
         reveals="The ones digit check and the 5 rule."),
     _gd(point="761 and 763 round to 760.", ell="Frame: “___ rounds to ___.”", tier2="Allow a 750 to 770 line.", watch="Circling 765. Response: “5 or more goes to 770.”",
-        reveals="Students who circle all four need the TA pre-teach tomorrow."),
+        reveals="Students who circle all four need the instructional assistant pre-teach tomorrow."),
 ]): p["guide"] = g
 
 # ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
@@ -234,7 +234,7 @@ upgrade_all(L, "youdo", [
     ("In this problem we round 41, 79 and 99.", None, _nl(99, 90, 100) + [{"k": "hundred", "shade": [41, 79, 99]}]),
     ("In this problem we round 712, 125 and 697.", None, _nl(697, 690, 700) + [{"k": "pvchart", "digits": 712}]),
     ("In this problem we find the numbers that round to 380.", None, [{"k": "numberline", "from": 370, "to": 390, "step": 1, "labels": [370, 375, 380, 385, 390], "marks": [371, 375, 379, 381, 385, 389]}]),
-    ("In this problem we check Annie. Annie says 562 rounds to 570.", None, _nl(562, 560, 570)),
+    ("In this problem we check Mona. Mona says 562 rounds to 570.", None, _nl(562, 560, 570)),
     ("In this problem we find the greatest number that rounds to 50.", None, [{"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": [40, 45, 50, 55, 60]}]),
 ])
 upgrade_all(L, "exit", [
@@ -265,14 +265,14 @@ _SUP = {
     "ido": [RN(73), RN(75, "Ask: is 75 closer to 70 or 80? Neither: the rule takes it to 80."), RN(144, "Cover the hundreds digit: think 44.")],
     "wedo": [RN(78), RN(304, "300 ends in 0: it is a multiple of 10."), RN(153),
              SP(["Make a floor line 230 to 250.", "Stand on each number on the cards.", "Is 240 the closest ten? Keep the card."], ["Draw a line 230 to 250.", "Mark 235 and 245 in red.", "Numbers from 235 to 244 round to 240."],
-                "“A number rounds to 240 if 240 is the closest ten.”", "Test the numbers next to 240 first: 239 and 244.", [{"k": "numberline", "from": 230, "to": 250, "step": 1, "labels": [230, 235, 240, 245, 250], "marks": [234, 235, 239, 244, 245, 248]}])],
+                "“A number rounds to 240 if 240 is the closest ten.”", "Check the numbers next to 240 first: 239 and 244.", [{"k": "numberline", "from": 230, "to": 250, "step": 1, "labels": [230, 235, 240, 245, 250], "marks": [234, 235, 239, 244, 245, 248]}])],
     "youdo": [RN(27), RN(23), RN(45, "Point to the red halfway mark: a 5 goes to the next ten."),
               SP(["Build each number with rods and cubes.", "Look at the loose cubes: 0 to 4 stay, 5 to 9 make the next ten."], ["Draw a short line for each: 40 to 50, 70 to 80, 90 to 100.", "Mark the number. Ring the closer ten."],
                  "“99 is between 90 and 100. It is closer to 100.”", "Do 41 first, then 79, then 99.", _nl(99, 90, 100)),
               SP(["Cover the hundreds digit of each number.", "Round the last 2 digits: 12 to 10, 25 to 30, 97 to 100.", "Put the hundreds back: 710, 130, 700."], ["Draw a short line for each: 710 to 720, 120 to 130, 690 to 700.", "Mark the number. Ring the closer ten."],
                  "“Only the tens and ones change. 697 is between 690 and 700.”", "Do 712 first.", _nl(697, 690, 700)),
               SP(["Make a floor line 370 to 390.", "Stand on each number.", "Keep the cards where 380 is the closest ten."], ["Draw a line 370 to 390.", "Mark 375 and 385 in red.", "375 to 384 round to 380."],
-                 "“375 goes to 380. 385 goes to 390.”", "Test 379 and 381 first.", [{"k": "numberline", "from": 370, "to": 390, "step": 1, "labels": [370, 375, 380, 385, 390], "marks": [371, 375, 379, 381, 385, 389]}]),
+                 "“375 goes to 380. 385 goes to 390.”", "Check 379 and 381 first.", [{"k": "numberline", "from": 370, "to": 390, "step": 1, "labels": [370, 375, 380, 385, 390], "marks": [371, 375, 379, 381, 385, 389]}]),
               RN(562, "Ask: which digit tells us? The ones, not the tens."),
               SP(["Make a floor line 40 to 60.", "Stand on 50. Walk forward: 51, 52, 53, 54 still round to 50.", "55 goes to 60."], ["Draw a line 40 to 60.", "Shade every number that rounds to 50: 45 to 54."],
                  "“Numbers after 50 can round to 50 too.”", "Round 52 first. Does it round to 50?", [{"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": [40, 45, 50, 55, 60], "marks": [49, 54, 55]}])],
@@ -387,3 +387,34 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 750, "to": 770, "step": 1, "labels": [750, 755, 760, 765, 770], "marks": [761, 763, 765, 767]}, {"k": "numberline", "from": 750, "to": 770, "step": 1, "labels": [750, 755, 760, 765, 770], "marks": [761, 763, 765, 767]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the two tens and halfway are found; students write the rounded number
+add_problem(L, "wedo", dict(wide=True, prompt="Round 86 to the nearest 10.", svg=rline(80, 90, 10, value=86),
+                            work=f'<p class="frame">86 is between 80 and 90. It is after halfway. 86 rounds to {BOX}</p>', a="90",
+                            notes="Partly worked: the two tens and halfway are found. Students write the closer ten."),
+            dict(intro="In this problem we finish the last step.", point="86 is after the red halfway mark, 85, so it is closer to 90.",
+                 steps=["Read the line together: 86 is between 80 and 90.", "It is after halfway.", "Students write 90."],
+                 say="“86 is between 80 and 90. It is after halfway. Which ten is closer?”", student="“86 rounded to the nearest 10 is 90.”",
+                 ell="Frame: “86 rounds to ___.”", tier2="Count the jumps: 6 back to 80, 4 on to 90.",
+                 watch="Writing 80 (reads the tens digit). Response: “After halfway: the next ten.”",
+                 stuck="Reteach the prerequisite: the ten before and after. Find 86 on a hundred square and look along the row: 80 and 90.", tools=_nl(86, 80, 90)),
+            RN(86), best=[{"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": [80, 85, 90], "marks": [86]}, {"k": "zoomline", "n": 86, "from": 80, "to": 90, "showHalf": True, "round": "10"},
+                          {"k": "pvchart", "cols": ["T", "O"], "digits": 86}],
+            tools=({"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": [80, 85, 90], "marks": [86]}, {"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": [80, 85, 90], "marks": [86]}), at=0)
+_B = "Reteach the prerequisite: the ten before and after. Find the number on a hundred square and look along the row."
+_H = "Reteach the prerequisite: halfway. On a 0 to 10 line, 5 is in the middle. A 5 goes to the next ten."
+_O = "Reteach the prerequisite: the ones digit. Write the number in a T | O chart and ring the ones."
+_3 = "Reteach the prerequisite: cover the hundreds digit and round the last 2 digits, then put the hundreds back."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: tens and ones. Build 73 with 7 rods and 3 cubes. The cubes are the ones."), (None, None),
+               (None, "Reteach the prerequisite: count in 10s on a hundred square. Every number in the last column ends in 0.")],
+    "ido": [(None, _B), (None, _H), (None, _3)],
+    "wedo": [(None, None), (None, _O), (None, "Reteach the prerequisite: 300 is a multiple of 10. Count in 10s from 290: 290, 300, 310."), (None, _O), (None, _H)],
+    "youdo": [(None, _B), (None, _B), (None, _H), (None, _O), (None, _3), (None, _H), (None, _O),
+              (None, "Reteach the prerequisite: round each number from 45 to 55. Mark them on a 40 to 60 line.")],
+    "exit": [("“Read it yourself. Check the ones digit.”", _O), ("“Read it yourself. Round each number.”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Round to the nearest 10" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

@@ -84,7 +84,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will use 5 miles ≈ 8 km to convert between miles and kilometers."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a meter stick for box 2, a place value chart for box 3 and a ruler in inches for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 4 · Miles and kilometres"
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 4 · Miles and kilometers"
 L["guide_url"] = "https://drive.google.com/file/d/1fmDdJ277G-MgA9SlUXVMPb6zfTA9Rskh/view"
 L["guide"] = guide(
     one="5 miles is approximately equal to 8 km, and we convert by multiplying or dividing both numbers by the same scale factor: “5 miles ≈ 8 km, so ___ miles ≈ ___ km.”",

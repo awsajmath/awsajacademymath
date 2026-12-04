@@ -197,7 +197,7 @@ attach(L, {
         N("In this problem the sums are in columns.", "Column form is the same fact written up and down.",
           ["6 + 2 = 8.", "7 − 4 = 3.", "14 − 8 = 6: 8 + 6 = 14.", "Write each answer under the line."], "Read each one aloud.",
           "Use 2 ten frames for 14 − 8.", "Writing 62 for 6 + 2. Response: “Add the numbers.”",
-          tell="“Look at the sign: + or −.”", reveals="Uses facts in the test's column format. Skip if overloaded.",
+          tell="“Look at the sign: + or −.”", reveals="Uses facts in the assessment's column format. Skip if overloaded.",
           tools=[COL("+", 6, 2), COL("-", 7, 4), COL("-", 14, 8)]),
         N("In this problem Ali eats some dates.", "10 is the whole; 3 are left; the part Ali ate is 7.",
           ["10 dates in all.", "3 are left: 3 counters on the frame.", "Count the empty squares: 7.", "Write 7."],

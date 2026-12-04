@@ -50,11 +50,11 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, prompt="Write 134,923 in expanded form.", svg=pvchart([134923]), work=big("134,923 =") + frs(f"{B7} + {B6} + {B5} +", f"{B5} + {wb(3)} + {wb(2)}"),
-             a="100,000 + 30,000 + 4,000 + 900 + 20 + 3", notes="This is a test question. One part for each digit, the value of that digit."),
+             a="100,000 + 30,000 + 4,000 + 900 + 20 + 3", notes="This is an assessment question. One part for each digit, the value of that digit."),
         dict(wide=True, prompt="Write 134,923 in words.", work=frs(wb(14), "thousand,", wb(14)),
-             a="one hundred thirty-four thousand, nine hundred twenty-three", notes="This is a test question. Read the thousands group, say “thousand”, then the last 3 digits."),
+             a="one hundred thirty-four thousand, nine hundred twenty-three", notes="This is an assessment question. Read the thousands group, say “thousand”, then the last 3 digits."),
         dict(wide=True, prompt="Write the number in standard form.", work=big(f"80,000 + 2,000 + 100 + 60 + 3 = {B6}"), a="82,163",
-             notes="This is a test question. Put each value in its column: 8 TTh, 2 Th, 1 H, 6 T, 3 O."),
+             notes="This is an assessment question. Put each value in its column: 8 TTh, 2 Th, 1 H, 6 T, 3 O."),
         dict(wide=True, prompt="Aisha writes: 45,627 = 40 + 50,000 + 600 + 2 + 7,000. Circle True or False. Explain.", svg=pvchart([45627], cols=COLS5), work=TF + lines(1),
              a="False. 40,000 + 5,000 + 600 + 20 + 7", notes="Each digit's value depends on its column. The 4 is 40,000, not 40."),
     ],
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "“Is this still equal to the whole?”"],
     routine="Read the value, write each part, say the stem, add back to the whole.",
     route=["Standard partition of 21,067 (0 hundreds: no part).", "Part-whole model for 204,539.", "Exchange: 4,326 = 3,000 + 1,300 + 20 + 6.",
-           "Expanded form, word form, standard form (test formats).", "Fix Aisha: values, not digits.", "Missing parts in flexible partitions."],
+           "Expanded form, word form, standard form (assessment formats).", "Fix Aisha: values, not digits.", "Missing parts in flexible partitions."],
     ido_watch=["<b>Writes 2 + 1 + 6 + 7:</b> “What is the 2 worth? Which column is it in?”", "<b>Writes a 0 part (0 + ...):</b> “0 hundreds: we can leave that part out.”"],
     talk="Partner A points to a digit. Partner B says its value: “The 3 is worth 30,000.” Then swap and build the expanded form together.",
     wedo_watch=["<b>Agrees with Aisha:</b> “The 4 is in the ten thousands. What is it worth?”", "<b>Writes 8,213 for 80,000 + 2,000 + ...:</b> “Put each value in its own column.”"],
@@ -133,13 +133,13 @@ attach(L, {
           "Frame: “It is still equal because the total is the same.”", "Swap 1 thousand counter for 10 hundreds.", "Writing 300. Response: “Where did the 1,000 go?”", tools=[PV(4326, C4)]),
     ],
     "wedo": [
-        N("In this problem we write expanded form. This is a test question.", "Expanded form adds the value of every digit: 100,000 + 30,000 + 4,000 + 900 + 20 + 3.",
+        N("In this problem we write expanded form. This is an assessment question.", "Expanded form adds the value of every digit: 100,000 + 30,000 + 4,000 + 900 + 20 + 3.",
           ["Read each column.", "Write each value.", "Join with +."], "Teach “expanded form” = the values added. Frame: “The 1 is worth 100,000.”", "Chart: one box per column.",
           "Writing 1 + 3 + 4 + .... Response: “What is each digit worth?”", tools=[PV(134923)]),
-        N("In this problem we write word form. This is a test question.", "Read the first 3 digits and say “thousand”, then the last 3: one hundred thirty-four thousand, nine hundred twenty-three.",
+        N("In this problem we write word form. This is an assessment question.", "Read the first 3 digits and say “thousand”, then the last 3: one hundred thirty-four thousand, nine hundred twenty-three.",
           ["Cover the last 3 digits: 134.", "Say “one hundred thirty-four thousand”.", "Read 923.", "Write both parts."], "Word bank: hundred, thousand, thirty, twenty. Choral read.",
           "Give a word bank card with number words.", "Writing “one three four”. Response: “Read it as a number.”", tools=[PV(134923)]),
-        N("In this problem we write standard form. This is a test question.", "Put each value in its column: 8 TTh, 2 Th, 1 H, 6 T, 3 O: 82,163.",
+        N("In this problem we write standard form. This is an assessment question.", "Put each value in its column: 8 TTh, 2 Th, 1 H, 6 T, 3 O: 82,163.",
           ["80,000: 8 in TTh.", "2,000: 2 in Th.", "100, 60, 3.", "Read 82,163."], "Teach “standard form” = the number written with digits.", "Empty chart to fill.",
           "Writing 8,216,3 or 802,163. Response: “One digit per column.”", tools=[PV(82163, COLS5)]),
         N("In this problem we check Aisha.", "Aisha used the digits in the wrong columns: the 4 is 40,000 and the 2 is 20.", ["Find each digit's column.", "4: 40,000. 5: 5,000.", "Circle False."],
@@ -358,3 +358,60 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_P5 = lambda n: {"k": "pvchart", "cols": list(COLS5), "digits": str(n)}
+_P6 = lambda n: {"k": "pvchart", "cols": list(COLS6), "digits": str(n)}
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the ten thousands, thousands and hundreds parts are written; students write the last 2 parts
+add_problem(L, "wedo", dict(wide=True, prompt="Partition 37,254.", svg=pvchart([37254], cols=COLS5),
+                            work=big("37,254 =") + fr(f"30,000 + 7,000 + 200 + {wb(2)} + {wb(1)}"), a="30,000 + 7,000 + 200 + 50 + 4",
+                            notes="Partly worked: the ten thousands, thousands and hundreds parts are written. Students write the tens and ones parts."),
+            dict(intro="In this problem we finish the last step.", point="Each part is a digit's value. The first 3 parts are done: 30,000 + 7,000 + 200. The tens part is 50 and the ones part is 4.",
+                 steps=["Read the parts that are done: 30,000, 7,000, 200.", "Point to the 5 in the tens: 50.", "Point to the 4 in the ones: 4.", "Students write 50 and 4."],
+                 say="“3 parts are done. What is the 5 worth? What is the 4 worth?”", student="“37,254 is equal to 30,000 + 7,000 + 200 + 50 + 4.”",
+                 ell="Frame: “The 5 is worth ___.”", tier2="Build 37,254 with place value counters. Move the tens and the ones into their own parts.",
+                 watch="Writing 5 for the tens part. Response: “Which column is the 5 in? What is it worth?”",
+                 stuck="Reteach the prerequisite: a digit's value. Put 254 in a H T O chart and say the value of each digit: 200, 50, 4.", tools=[_P5(37254)]),
+            dict(concrete=["Build 37,254 with place value counters.", "The first 3 parts are done. Move the tens counters into a part: 50. Move the ones: 4."],
+                 visual=["Write the value under each digit in the chart: 30,000, 7,000, 200, 50, 4."], say="“Each part is a digit's value.”",
+                 tools=[_P5(37254), {"k": "partwhole", "whole": 37254, "parts": [30000, 7000, 200, 50, 4]}]),
+            best=[_P5(37254), {"k": "arrowcards", "n": 37254, "split": True}, {"k": "partwhole", "whole": 37254, "parts": [30000, 7000, 200, 50, 4]}],
+            tools=(_P5(37254), {"k": "partwhole", "whole": 37254, "parts": [30000, 7000, 200, 50, 4]}), at=0)
+# decision 7: 3 ★ problems of one type in a row (partition the standard way): 2 new problems, then "Complete. 52,318 = ..."
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Partition 74,182.", work=big("74,182 =") + frs(f"{B6} + {B5} +", f"{wb(3)} + {wb(2)} + {wb(1)}"),
+                             a="70,000 + 4,000 + 100 + 80 + 2"),
+            dict(intro="In this problem we partition 74,182.", point="★ One part for each digit, the value of that digit: 70,000 + 4,000 + 100 + 80 + 2.",
+                 steps=["TTh: 70,000.", "Th: 4,000.", "H: 100. T: 80. O: 2."], tell="“Read each column's value.”", ell="Frame: “The 7 is worth 70,000.”",
+                 tier2="Build 74,182 with counters on a chart.", watch="Writing 7 + 4 + 1 + 8 + 2. Response: “What is the 7 worth? Which column?”",
+                 stuck="Reteach the prerequisite: a digit's value. Point to each digit of 74,182 in a chart and say its value.", tools=[_P5(74182)]),
+            dict(concrete=["Build 74,182 with counters.", "Move each column into its own part."], visual=["Write the value under each digit."],
+                 say="“Each part is a digit's value.”", tools=[_P5(74182), {"k": "partwhole", "whole": 74182, "parts": [70000, 4000, 100, 80, 2]}]),
+            best=[_P5(74182), {"k": "arrowcards", "n": 74182, "split": True}, {"k": "partwhole", "whole": 74182, "parts": [70000, 4000, 100, 80, 2]}],
+            tools=(_P5(74182), {"k": "partwhole", "whole": 74182, "parts": [70000, 4000, 100, 80, 2]}), at=0)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Partition 351,640.", work=big("351,640 =") + frs(f"{B7} + {B6} + {B5} +", f"{wb(3)} + {wb(2)}"),
+                             a="300,000 + 50,000 + 1,000 + 600 + 40"),
+            dict(intro="In this problem we partition 351,640.", point="★ One part for each digit that is not 0: 300,000 + 50,000 + 1,000 + 600 + 40. 0 ones: no part.",
+                 steps=["HTh: 300,000.", "TTh: 50,000.", "Th: 1,000.", "H: 600. T: 40. O: 0, no part."], tell="“Read each column's value. Skip the 0.”",
+                 ell="Frame: “The 3 is worth 300,000.”", tier2="Build 351,640 with counters on a chart.", watch="Writing 30,000 for the 3. Response: “Count the columns from the right.”",
+                 stuck="Reteach the prerequisite: a digit's value. Point to each digit of 351,640 in a chart and say its value.", tools=[_P6(351640)]),
+            dict(concrete=["Build 351,640 with counters.", "Move each column into its own part. The ones are empty: no part."], visual=["Write the value under each digit."],
+                 say="“0 ones: no part.”", tools=[_P6(351640), {"k": "partwhole", "whole": 351640, "parts": [300000, 50000, 1000, 600, 40]}]),
+            best=[_P6(351640), {"k": "arrowcards", "n": 351640, "split": True}, {"k": "partwhole", "whole": 351640, "parts": [300000, 50000, 1000, 600, 40]}],
+            tools=(_P6(351640), {"k": "partwhole", "whole": 351640, "parts": [300000, 50000, 1000, 600, 40]}), at=1)
+_V = "Reteach the prerequisite: a digit's value. Put the number in a place value chart and say the value of each digit."
+_X = "Reteach the prerequisite: exchange. Swap 1 thousand counter for 10 hundred counters and count them."
+_Z = "Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column."
+fill_teacher(L, {
+    "prereq": [("“Which column is the 3 in? What is it worth?”", None), ("“Put each part in its own column.”", _V), ("“How many hundreds make 1 thousand?”", _X)],
+    "ido": [(None, _V), ("“One part for each digit that is not 0.”", _V), ("“Exchange 1 thousand for 10 hundreds. Is it still 4,326?”", _X)],
+    "wedo": [(None, None), ("“Write the value of each digit. Join them with +.”", _V),
+             ("“Read the thousands group. Say thousand. Then read the last 3 digits.”", "Reteach the prerequisite: write 3-digit numbers in words: 384 is three hundred eighty-four."),
+             ("“Put each value in its own column.”", _Z), ("“Add Aisha's parts. Is it 45,627?”", _V)],
+    "youdo": [(None, None), (None, None), (None, _V), (None, _Z), (None, _V),
+              (None, "Reteach the prerequisite: add the parts you know, then find what is left with counters."), (None, _X), (None, _Z), (None, _V),
+              (None, "Reteach the prerequisite: write 3-digit numbers in words: 45 is forty-five."),],
+    "exit": [("“Read it yourself. Write each digit's value.”", _V), ("“Read it yourself. Fill the empty columns with 0.”", _Z)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ partition problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

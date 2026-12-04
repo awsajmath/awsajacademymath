@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Accepting a shape by its name only. Always count the sides and check they are straight. Tilted shapes are fine.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: subtract facts (fluency), time (last month), length (last week), order numbers (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: a turned square is still a square.</li><li>Count sides: a hexagon has 6.</li><li>Count vertices: a triangle has 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting sides and vertices is not secure, stay there. Run the WR TA pre-teach: hold up a hexagon, “6 vertices and 6 sides”.</div>""",
+<div class="dnm"><b>Gate:</b> if counting sides and vertices is not secure, stay there. Run the WR instructional assistant pre-teach: hold up a hexagon, “6 vertices and 6 sides”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = one straight edge</li><li><b>vertex</b> = where two sides meet</li><li><b>straight</b> = no bends</li></ul>
 <h4>Teacher words</h4><ul><li>“How many straight sides does a ___ have?”</li><li>“Count each side as you draw it.”</li><li>“Use the grid lines to keep it straight.”</li><li>“How do you know this is a ___? Prove it.”</li></ul>
 <h4>Routine</h4><p>Name it, count the sides, draw and count, check straight.</p>""",
@@ -121,7 +121,7 @@ for p, g in zip(L["prereq"], [
         tier2="Mark a start dot; touch and count each side.", watch="Counting a side twice. Response: “Stop at your start dot.”"),
     _gd(intro="In this problem we count the vertices of a triangle.", point="Count the vertices of a triangle: 3.", say="“How many vertices?”", ell="Gesture: pinch at each vertex and say “vertex”.",
         tier2="Put a sticker on each vertex.", watch="Counting sides as vertices. Response: “A vertex is a point, where two sides meet.”",
-        stuck="Gate: if sides and vertices are not secure, run the TA pre-teach (hexagon: 6 sides, 6 vertices)."),
+        stuck="Gate: if sides and vertices are not secure, run the instructional assistant pre-teach (hexagon: 6 sides, 6 vertices)."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: side, vertex, straight.", point="A shape is defined by its number of straight sides (and vertices), not its size or tilt.",
                        ell="Pre-teach 3 words only: side, vertex, straight. Say each word, students repeat, trace a side on a tile.",

@@ -155,7 +155,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Saying only “corner”. Use vertex (one) and vertices (more than one). Do not name a shape and guess the number: count.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, count on, place value, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count sides: a rectangle has 4.</li><li>Name a shape: hexagon.</li><li>Know what a side is: the red line is a side.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting sides is not secure, stay there first. Vertex counting uses the same mark-as-you-count habit: run the WR TA pre-teach on non-standard shapes.</div>""",
+<div class="dnm"><b>Gate:</b> if counting sides is not secure, stay there first. Vertex counting uses the same mark-as-you-count habit: run the WR instructional assistant pre-teach on non-standard shapes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex</b> = where two sides meet</li><li><b>vertices</b> = more than one vertex</li><li><b>side</b> = a straight edge</li></ul>
 <h4>Teacher words</h4><ul><li>“A vertex is where two sides meet.”</li><li>“Mark each vertex so you do not miss one or count it twice.”</li><li>“How do you know you have counted all the vertices?”</li><li>“How many sides? How many vertices? What do you notice?”</li></ul>
 <h4>Routine</h4><p>See it, touch each vertex, mark it, say the total. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -193,7 +193,7 @@ for p, g in zip(L["prereq"], [
         tools=[_SV("square", show=("sides",))],
         point="A side is a straight edge of the shape.", say="“Show me one straight side.”", ell="Gesture: run a finger along the red line and say “side”.",
         tier2="Trace the red side on a real square tile.", watch="Pointing to a corner as a side. Response: “A side is a line. A corner is a point.”",
-        stuck="Gate: if side is not secure, run the TA pre-teach (mark and count sides) before the main lesson."),
+        stuck="Gate: if side is not secure, run the instructional assistant pre-teach (mark and count sides) before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: vertex, vertices, side.",
                        steps=["Trace 2 sides of a square to the point where they meet.", "Say: “This is a vertex.”", "Touch and count all 4 vertices.", "Say the stem together."],

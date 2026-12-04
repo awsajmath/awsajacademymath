@@ -93,7 +93,7 @@ L["guide"] = guide(
     avoid="Jumping to the short method before the expanded method makes sense. Dropping the 0 on the tens product.",
     rotate="multiply facts (fluency), rounding (last term), improper fractions (last month), money (last month)",
     checks=["3 × 20 = 60 from 3 × 2 = 6.", "34 = 3 tens and 4 ones.", "4 × 6 = 24."],
-    gate="if a student cannot say 3 × 20 = 60 from 3 × 2 = 6, stay here: 2 × 4, then 2 × 40, with counters (TA pre-teach).",
+    gate="if a student cannot say 3 × 20 = 60 from 3 × 2 = 6, stay here: 2 × 4, then 2 × 40, with counters (instructional assistant pre-teach).",
     vocab=[("partition", "split into tens and ones"), ("partial product", "the answer for one part"), ("exchange", "swap 10 for 1 of the next column")],
     words=["“Partition it: how many tens, how many ones?”", "“Start in the ones column. What is ones × ___?”",
            "“Now the tens. Do we need to exchange?”", "“Add the parts. What is the total?”"],
@@ -113,7 +113,7 @@ L["guide"] = guide(
 
 for p, g in zip(L["prereq"], [
     dict(intro="In this problem we multiply by a multiple of 10.", point="3 × 2 = 6, so 3 × 2 tens = 6 tens = 60.", ell="Frame: “3 × 2 tens = ___ tens.”",
-         tier2="3 rows of 2 ten counters.", watch="Circling 6. Response: “6 what? 6 tens.”", stuck="Gate: if this is not secure, run the TA pre-teach.",
+         tier2="3 rows of 2 ten counters.", watch="Circling 6. Response: “6 what? 6 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.",
          tools=[PV_T(60, H), MC_T(3)]),
     dict(intro="In this problem we partition 34.", point="34 = 3 tens and 4 ones = 30 + 4.", ell="Frame: “34 is ___ tens and ___ ones.”",
          tier2="Build 34 with counters.", watch="Writing 4 tens. Response: “Which digit is in the tens place?”", tools=[PV_T(34, H)]),

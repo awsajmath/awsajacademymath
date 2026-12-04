@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting hidden faces from a picture with no solid or net to check. Edges and vertices of 3D shapes come in later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: add facts, tens and ones, add in a story, compare numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3D shape: cube.</li><li>Name a 2D shape: hexagon.</li><li>Count sides: a pentagon has 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if naming 3D or 2D shapes is not secure, run the whole TA pre-teach first: “Hold up a cube. What 3D shape is this?” then name the 2D faces on each solid.</div>""",
+<div class="dnm"><b>Gate:</b> if naming 3D or 2D shapes is not secure, run the whole instructional assistant pre-teach first: “Hold up a cube. What 3D shape is this?” then name the 2D faces on each solid.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>face</b> = a flat surface on a 3D shape</li><li><b>flat</b> = not curved</li><li><b>curved surface</b> = a round surface, not a face</li></ul>
 <h4>Teacher words</h4><ul><li>“What is a face? Show me one.”</li><li>“Touch each face once. How many?”</li><li>“Which 2D shape makes this face?”</li><li>“Is that flat or curved? A face must be flat.”</li></ul>
 <h4>Routine</h4><p>Hold it, touch each face (mark or turn), count, say “___ faces”.</p>""",
@@ -137,7 +137,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the cube.", point="Name a cube: all its faces are squares.", say="“Which is a cube? How do you know?”", ell="Forced choice: point to A and B as you say “cube”.",
         tier2="Hold a real cube and a real rectangular prism side by side.", watch="Choosing the rectangular prism. Response: “Are all the faces the same square?”",
-        stuck="Gate: if naming 3D shapes is not secure, run the TA pre-teach before the lesson."),
+        stuck="Gate: if naming 3D shapes is not secure, run the instructional assistant pre-teach before the lesson."),
     _gd(intro="In this problem we find the hexagon.", point="Name a 2D shape: hexagon.", say="“Which is a hexagon?”", ell="Word and picture card for hexagon.",
         tier2="Count the sides: 6 means hexagon.", watch="Guessing. Response: “Count the sides first.”"),
     _gd(intro="In this problem we count the sides of a pentagon.", point="Count reliably: a pentagon has 5 sides.", say="“Touch and count each side.”", ell="Count aloud together.",

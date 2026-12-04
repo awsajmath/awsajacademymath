@@ -78,7 +78,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will convert millimeters and milliliters. 1 L = 1,000 mL."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for box 2, a place value chart for box 3 and base-10 blocks for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 2 · Millimetres and millilitres"
+L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 2 · Millimeters and milliliters"
 L["guide_url"] = "https://drive.google.com/file/d/1PT3LznKsXPRGj7obKottX74eQk2rxZUB/view"
 L["guide"] = guide(
     one="1,000 small parts make 1 whole unit, so 1 m = 1,000 mm and 1 L = 1,000 mL: “To convert ___ to ___, I multiply / divide by 1,000.”",

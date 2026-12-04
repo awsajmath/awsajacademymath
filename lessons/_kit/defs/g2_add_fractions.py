@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Different denominators. Totals more than 1. Asking students to simplify.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: place value (last month), add 2-digit numbers (last week), money in dirhams (last term), time (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>2 apples + 4 apples = 6 apples.</li><li>Name a shaded fraction: 4 fifths.</li><li>Shade 3 sevenths.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say what the denominator means (the kind of part), they will add it. Fold a paper strip into equal parts and name them first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say what the denominator means (the kind of part), they will add it. Fold a paper strip into equal parts and name them first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts: add these</li><li><b>denominator</b> = the kind of part: it stays the same</li><li><b>total</b> = the answer when we add</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts is the whole split into?”</li><li>“How many parts are you adding?”</li><li>“Why do we add the numerators but not the denominators?”</li></ul>
 <h4>Routine</h4><p>Read it, shade it, count the parts, say the stem, write it. Read fractions as words (“2 fifths”), not “2 over 5”.</p>""",
@@ -150,7 +150,7 @@ finish(L, {
         dict(intro="In this problem we name the shaded fraction.", point="Denominator: all 5 equal parts. Numerator: 4 shaded parts. 4 fifths.",
              say="“How many parts? How many shaded?”", ell="Frame: “___ out of 5 equal parts are shaded.”", tier2="Touch and count each part.",
              watch="Writing 5 over 4. Response: “The bottom number is ALL the parts.”", tools=[FB(5, 4)],
-             stuck="Gate: if naming fractions is not secure, run the TA pre-teach first."),
+             stuck="Gate: if naming fractions is not secure, run the instructional assistant pre-teach first."),
         dict(intro="In this problem we shade 3 sevenths.", point="The numerator 3 tells how many parts to shade; the denominator 7 is the parts in the bar.",
              say="“How many parts do we shade?”", ell="Frame: “I shade ___ parts.”", tier2="Count the 7 parts first, then shade 3.",
              watch="Shading 7. Response: “The top number tells how many to shade.”", tools=[FB(7, 3)]),

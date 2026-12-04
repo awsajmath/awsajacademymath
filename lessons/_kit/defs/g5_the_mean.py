@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="Median, mode and range (not this step). Accepting the total as the mean. Dividing by a value in the set.",
     strands=["division facts (fluency)", "angles (last week)", "add (last month)", "fractions (last term)"],
     checks=["7 + 3 + 5 = 15.", "15 ÷ 3 = 5.", "6 × 4 = 24."],
-    gate="if addition or division is shaky, the mean fails on arithmetic, not the idea: secure both first (TA pre-teach).",
+    gate="if addition or division is shaky, the mean fails on arithmetic, not the idea: secure both first (instructional assistant pre-teach).",
     vocab=[("mean", "the total shared equally between the items"), ("total", "all the values added"), ("number of items", "how many values there are")],
     words=["“What is the total? How many numbers are there?”", "“Mean = total ÷ number of items. Say it with me.”",
            "“If we shared it equally, how much would each get?”", "“The mean is known. How do we find the total?”"],
@@ -116,7 +116,7 @@ TC = "“Add all, then divide by how many numbers.”"
 attach(L, {
     "prereq": [
         N("In this problem we add 3 numbers.", "7 + 3 + 5: make 10 first (7 + 3), then 15.", ["7 + 3 = 10.", "10 + 5 = 15."], "Frame: “The total is 15.”", "Cube towers.",
-          "Adding 2 numbers only. Response: “Tick each number.”", tools=[CUBES([7, 3, 5])], stuck="Gate: if adding or dividing is shaky, practise both first."),
+          "Adding 2 numbers only. Response: “Tick each number.”", tools=[CUBES([7, 3, 5])], stuck="Gate: if adding or dividing is shaky, practice both first."),
         N("In this problem we divide.", "15 shared into 3 equal parts is 5.", ["3 × 5 = 15.", "So 15 ÷ 3 = 5."], "Frame: “15 shared into 3 is 5.”", "15 cubes into 3 towers.",
           "Writing 45. Response: “Share, not multiply.”", tools=[SHR(15, 3)]),
         N("In this problem we multiply.", "6 × 4 = 24.", ["6 × 4 = 24."], "Frame: “6 fours are 24.”", "Multiplication chart.", "Writing 10. Response: “Groups of, not add.”",
@@ -152,7 +152,7 @@ attach(L, {
           "Frame: “The mean is 200 mL.”", "Pair 150 and 250 to make 400.", "Writing 800. Response: “Share it between 4 glasses.”", tell="“Keep the unit: mL.”", tools=[SHR(800, 4)]),
         N("In this problem we find a mean of money.", "★★ QR 3 + QR 5 + QR 4 = QR 12; QR 12 ÷ 3 = QR 4.", ["1. Add: QR 12.", "2. 3 weeks.", "3. QR 12 ÷ 3 = QR 4."],
           "Frame: “The mean is QR 4 each week.”", "Plain QR notes to share.", "Writing QR 12. Response: “Each week, shared equally.”", tell="“Write QR.”", tools=[SHR(12, 3)]),
-        N("In this problem we choose the mean.", "★★ 1 + 3 + 5 + 7 = 16; 16 ÷ 4 = 4 (a test format: circle 1 answer).", ["1. Add: 16.", "2. 16 ÷ 4 = 4.", "3. Circle b."],
+        N("In this problem we choose the mean.", "★★ 1 + 3 + 5 + 7 = 16; 16 ÷ 4 = 4 (an assessment format: circle 1 answer).", ["1. Add: 16.", "2. 16 ÷ 4 = 4.", "3. Circle b."],
           "Read the choices aloud.", "Cube towers.", "Circling 16 (the total). Response: “Now divide.”", tell="“The total is not the mean.”", tools=[SHR(16, 4)]),
         N("In this problem we find a missing number.", "★★★ Mean 8 for 3 numbers: total 24; 6 + 10 = 16; 24 − 16 = 8.",
           ["1. Total: 8 × 3 = 24.", "2. Known: 6 + 10 = 16.", "3. 24 − 16 = 8."], "Frame: “The total is 24. The missing number is 8.”",

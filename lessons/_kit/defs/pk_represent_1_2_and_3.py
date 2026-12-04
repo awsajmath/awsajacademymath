@@ -1,6 +1,6 @@
 """PK4 · Represent 1, 2 and 3 (Block 3 Step 3).
 Sources: WRM Reception Autumn Block 3 (It's me 1, 2, 3!) Step 3: the teaching slides (Baby Bear is 3 today: 3 bears,
-then cups, bowls and spoons counted 1, 2, 3, "There are 3 ___ altogether."; candles on the cake; "Set up your own party
+then cups, bowls and spoons counted 1, 2, 3, "There are 3 ___ in all."; candles on the cake; "Set up your own party
 for Baby Bear"), the step page (notes and guidance, key questions, sentence stems, adult-led activities: claps shown on a
 five frame, drum beats matched with beanbags, a feely bag) and its Guide D teaching guide. All pictures are redrawn."""
 from defs._pk_b2 import (_gd, V, side, stack, one, choose, row, cards, dplate, numcards, ff, line_of, balance, guide,
@@ -27,33 +27,33 @@ L = dict(
         dict(q=f'Touch and count the bananas.{V(line_of("banana", 2, s=90, gap=40))}', a="2", slide="Touch and count the bananas."),
     ],
     intro=dict(
-        vocab=[("show", "make the number with things"), ("altogether", "all of them"), ("each", "one for every one")],
+        vocab=[("show", "make the number with things"), ("in all", "all of them"), ("each", "one for every one")],
         svg=side(row(["mug"] * 3, s=70), row(["bowl"] * 3, s=70), gap=50),
         rule="We can show 3 with cups, bowls, claps or counters.",
-        stem="There are ___ altogether.",
+        stem="There are ___ in all.",
     ),
     ido=[
         dict(prompt="Baby Bear is 3 today. Count the bears.", svg=side(one("bear", 150), one("bear", 120), one("bear", 90), gap=40),
-             a="3. “There are 3 bears altogether.”",
+             a="3. “There are 3 bears in all.”",
              notes="Tell the story: 'Baby Bear is 3 today. Mama Bear, Papa Bear and Baby Bear have a party.' Touch and count the bears: 1, 2, 3. "
-                   "Sweep over all: 'There are 3 bears altogether.' The last number is how many."),
+                   "Sweep over all: 'There are 3 bears in all.' The last number is how many."),
         dict(prompt="Count the cups. 1 cup for each bear.", svg=row(["mug"] * 3, s=110, gap=40),
-             a="3. “There are 3 cups altogether.”",
+             a="3. “There are 3 cups in all.”",
              notes="SAY: 'We need to set the table. Each bear needs 1 cup.' Put out 3 real cups, touching each: 1, 2, 3. "
-                   "All say: 'There are 3 cups altogether.'"),
+                   "All say: 'There are 3 cups in all.'"),
     ],
     wedo=[
         dict(prompt="Count the bowls.", svg=row(["bowl"] * 3, s=110, gap=40),
-             a="3. “There are 3 bowls altogether.”",
+             a="3. “There are 3 bowls in all.”",
              notes="A child puts out 1 bowl for each bear, counting aloud. The class checks: touch and count. All say the stem. "
                    "ASK: 'Does it matter which bowl we start with?' (No, it is still 3.)"),
         dict(prompt="Count the spoons.", svg=row(["spoon"] * 3, s=110, gap=40),
-             a="3. “There are 3 spoons altogether.”",
+             a="3. “There are 3 spoons in all.”",
              notes="A child counts out 3 spoons. SAY: '3 cups, 3 bowls, 3 spoons. They are all 3.' Children show 3 fingers."),
-        dict(prompt="Baby Bear is 3. Find how many candles.", svg=A.cake(0, s=260),
+        dict(prompt="Baby Bear is 3. How many candles?", svg=A.cake(0, s=260),
              a="3 candles (Baby Bear is 3)",
              notes="ASK: 'Baby Bear is 3. How many candles do we need?' A child puts 3 candles (or 3 sticks) on a play dough cake, counting aloud. "
-                   "All say: 'There are 3 candles altogether.'"),
+                   "All say: 'There are 3 candles in all.'"),
         dict(prompt="Listen. Show the claps on your five frame.", svg=side(cards(["clap", "clap"], s=80), ff(0, s=70), gap=60),
              a="2 counters on the five frame",
              notes="Clap 2 times. Children put 1 counter on their five frame for each clap. Count together: 'There are 2 claps. 2 counters.' "
@@ -71,7 +71,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Put 3 counters on the five frame.", svg=ff(0, s=100), work="",
-             a="3 counters; touch-counts: “There are 3 altogether.”"),
+             a="3 counters; touch-counts: “There are 3 in all.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -79,15 +79,15 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 3 · Represent 1, 2 and 3"
 L["guide_url"] = "https://drive.google.com/file/d/1fNEBT1YfwxUlaryzcm_FVJjUOwAmVQ9P/view"
 L["guide"] = guide(
-    one_line="Children show 1, 2 or 3 in many ways (objects, sounds, actions, counters) and check by counting: “There are ___ altogether.”",
+    one_line="Children show 1, 2 or 3 in many ways (objects, sounds, actions, counters) and check by counting: “There are ___ in all.”",
     dnm="touch each object once and say the last number as the total.",
     model="Baby Bear's party: 1 cup, 1 bowl and 1 spoon for each bear; a five frame for claps.",
     avoid="Numbers past 3. Moving on before touch-counting is secure.",
     rotate="mass, patterns",
     check=["See 3 on a dot plate and show 3 fingers.", "Touch and count 2 bananas."],
     gate="if a child cannot say one, two, three while touching one object at a time, count 2 then 3 objects with them first.",
-    words=["<b>show</b> = make the number with things", "<b>altogether</b> = all of them", "<b>each</b> = one for every one"],
-    tw=["“How many altogether?”", "“How many do we need?”", "“Does it matter which one we start from?”"],
+    words=["<b>show</b> = make the number with things", "<b>in all</b> = all of them", "<b>each</b> = one for every one"],
+    tw=["“How many in all?”", "“How many do we need?”", "“Does it matter which one we start from?”"],
     routine="Count out, touch each one, say the last number, say the stem.",
     ido_route=["3 bears at the party: count them.", "Set out 1 cup for each bear."],
     ido_watch=["<b>Counts again when asked how many:</b> “You said 3 last. So there are 3.”"],
@@ -95,10 +95,10 @@ L["guide"] = guide(
     wedo_watch=["<b>Thinks a new object is a new number:</b> “3 cups, 3 spoons. Both 3.”"],
     youdo="Read each prompt aloud. Counters, cups and spoons on the tables. Check every child's first ★ problem.",
     skip="Protect: count and circle the number. Leave the drawing (★★★) until counting out 3 is secure.",
-    exit_items=["Child puts 3 counters on a five frame and touch-counts: “There are 3 altogether.”", "Show 2 spoons: “Which number card matches?” (2)"],
+    exit_items=["Child puts 3 counters on a five frame and touch-counts: “There are 3 in all.”", "Show 2 spoons: “Which number card matches?” (2)"],
     showcall="Show 3 cups and 3 claps. “Are they the same number? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
-    stems="“There is 1 ___.” “There are ___ altogether.” “We clapped ___ times.”",
+    stems="“There is 1 ___.” “There are ___ in all.” “We clapped ___ times.”",
     support="Move each object to one side as you count it.",
     resources="WRM Reception Autumn Block 3 Step 3 slides and adult-led ideas (Baby Bear's party, claps on a five frame, drum and beanbags, a feely bag). "
               "Get ready: 3 teddy bears, cups, bowls and spoons, play dough and candles or sticks, five frames and counters, a drum, beanbags.",
@@ -106,8 +106,8 @@ L["guide"] = guide(
 L["warm_guide"] = WARM_GUIDE
 L["learn_guide"] = _gd(intro="In this lesson we will show 1, 2 and 3 in different ways.",
                        point="We can show 3 with cups, bowls, claps or counters.",
-                       ell="Pre-teach 3 words: show (hold it up), altogether (sweep over all), each (point to each bear).",
-                       student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       ell="Pre-teach 3 words: show (hold it up), in all (sweep over all), each (point to each bear).",
+                       student="“There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Real cups and bears. Move each one as you count.")
 N = lambda n: [{"k": "counters", "n": n, "color": "red"}, {"k": "tenframe", "count": n}]
 attach(L, {
@@ -121,23 +121,23 @@ attach(L, {
             stuck="Gate: if touch-counting is not secure, count 2 then 3 real objects before the lesson."),
     ],
     "ido": [
-        _gd(intro="Baby Bear is 3 today. How many bears are at the party?", steps=["Touch each bear: 1, 2, 3.", "Sweep over all.", "Say: “There are 3 bears altogether.”"],
-            tools=N(3), point="The last number we say is how many.", say="“How many bears altogether?”", student="“There are 3 bears altogether.”",
-            ell="Sweep your hand: “altogether.”", tier2="Use 3 real teddies.", watch="Saying “1, 2, 3” but not the total. Response: “So how many altogether?”"),
-        _gd(intro="Each bear needs 1 cup. How many cups?", steps=["Put 1 cup for each bear.", "Touch and count: 1, 2, 3.", "Say: “There are 3 cups altogether.”"],
-            tools=N(3), point="1 cup for each bear. When every bear has a cup, there are 3 bears and 3 cups: the same.", say="“How many cups do we need? How do you know?”", student="“There are 3 cups altogether.”",
+        _gd(intro="Baby Bear is 3 today. How many bears are at the party?", steps=["Touch each bear: 1, 2, 3.", "Sweep over all.", "Say: “There are 3 bears in all.”"],
+            tools=N(3), point="The last number we say is how many.", say="“How many bears in all?”", student="“There are 3 bears in all.”",
+            ell="Sweep your hand: “in all.”", tier2="Use 3 real teddies.", watch="Saying “1, 2, 3” but not the total. Response: “So how many in all?”"),
+        _gd(intro="Each bear needs 1 cup. How many cups?", steps=["Put 1 cup for each bear.", "Touch and count: 1, 2, 3.", "Say: “There are 3 cups in all.”"],
+            tools=N(3), point="1 cup for each bear. When every bear has a cup, there are 3 bears and 3 cups: the same.", say="“How many cups do we need? How do you know?”", student="“There are 3 cups in all.”",
             ell="Point: “1 for Mama Bear, 1 for Papa Bear, 1 for Baby Bear.”", tier2="Put a real cup in front of each teddy.",
             watch="Putting 2 cups. Response: “Does each bear have a cup?”"),
     ],
     "wedo": [
         _gd(intro="Each bear needs 1 bowl. How many bowls?", steps=["Count out 1 bowl for each bear.", "Touch and count.", "Say the stem."],
-            tools=N(3), point="Count out 3 to match. Start with any bowl: it is still 3, because we count each one once.", say="“Does it matter which bowl we start with?”", student="“There are 3 bowls altogether.”",
+            tools=N(3), point="Count out 3 to match. Start with any bowl: it is still 3, because we count each one once.", say="“Does it matter which bowl we start with?”", student="“There are 3 bowls in all.”",
             ell="Frame: “There are ___ bowls.”", tier2="Move each bowl as you count it.", watch="Counting a bowl twice. Response: “Move it when you count it.”"),
         _gd(intro="Each bear needs 1 spoon. How many spoons?", steps=["Count out 3 spoons.", "Touch and count.", "Say: “3 cups, 3 bowls, 3 spoons.”"],
-            tools=N(3), point="Different things can show the same number: 3 bowls, 3 spoons, both 3.", say="“Are they all 3?”", student="“There are 3 spoons altogether.”",
+            tools=N(3), point="Different things can show the same number: 3 bowls, 3 spoons, both 3.", say="“Are they all 3?”", student="“There are 3 spoons in all.”",
             ell="Show 3 fingers for each set.", tier2="Line the spoons up under the bowls.",
             watch="Thinking spoons are a different number. Response: “Count them: 1, 2, 3. Still 3.”"),
-        _gd(intro="Baby Bear is 3. How many candles?", steps=["Say: Baby Bear is 3.", "Put candles on the cake: 1, 2, 3.", "Say: “There are 3 candles altogether.”"],
+        _gd(intro="Baby Bear is 3. How many candles?", steps=["Say: Baby Bear is 3.", "Put candles on the cake: 1, 2, 3.", "Say: “There are 3 candles in all.”"],
             tools=N(3), point="Baby Bear is 3, so we need 3 candles: one candle for each year.", say="“How many candles do we need?”", student="“There are 3 candles.”",
             ell="Hold up 3 fingers: “Baby Bear is 3.”", tier2="Push 3 sticks into play dough.",
             watch="Putting 4 candles. Response: “Count them. Is Baby Bear 4?”"),
@@ -162,9 +162,9 @@ attach(L, {
             tell="“Stop at 2.”", watch="Drawing 3. Response: “Count them. Is it 2?”", reveals="Makes a set of 2. Skip if overloaded."),
     ],
     "exit": [
-        _gd(intro="Put 3 counters on the five frame.", steps=["Put 3 counters, 1 in each box.", "Touch and count: 1, 2, 3.", "Say: “There are 3 altogether.”"],
+        _gd(intro="Put 3 counters on the five frame.", steps=["Put 3 counters, 1 in each box.", "Touch and count: 1, 2, 3.", "Say: “There are 3 in all.”"],
             tools=[{"k": "tenframe", "count": 3}], point="Represent 3 and count it.", reveals="Puts 3 and says the total. Note who recounts to answer how many.",
-            ell="Frame: “There are 3 altogether.”", tier2="Allow real counters.",
+            ell="Frame: “There are 3 in all.”", tier2="Allow real counters.",
             watch="Putting 4. Note it; do not correct during the exit ticket."),
     ],
 })
@@ -202,7 +202,7 @@ _add26(L, {
            "“One touch, one number. The last number is how many: 2.”", [{"k": "counters", "n": 2, "color": "red"}, FG(2)]),
     ],
     "ido": [
-        _S(["Put 3 teddies on the table.", "Touch each one: 1, 2, 3.", "Sweep your hand over all: 3 altogether."], ["Point to each bear in the picture.", "Draw a ring round all 3."],
+        _S(["Put 3 teddies on the table.", "Touch each one: 1, 2, 3.", "Sweep your hand over all: 3 in all."], ["Point to each bear in the picture.", "Draw a ring round all 3."],
            "“The last number we say is how many: 3 bears.”", [OB("teddy", 3, "brown"), TF5(3)]),
         _S(["Put 1 cup in front of each teddy.", "Touch and count the cups: 1, 2, 3."], ["Draw a line from each bear to a cup.", "Count the cups: 3."],
            "“1 cup for each bear. 3 bears, 3 cups.”", [OB("cup", 3, "blue"), TF5(3)]),
@@ -227,7 +227,7 @@ _add26(L, {
     ],
     "exit": [
         _S(["Put 1 counter in each box of a five frame.", "Count: 1, 2, 3. Stop."], ["Point to each counter.", "Count: 3. 2 boxes are empty."],
-           "“3 counters, 3 altogether.”", [TF5(3), FG(3)]),
+           "“3 counters, 3 in all.”", [TF5(3), FG(3)]),
     ],
 })
 
@@ -298,12 +298,12 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to and count the bananas.', correct_when='Points to 2', tool={'k': 'countmat', 'n': 2, 'kind': 'banana', 'layout': 'line'}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many bears on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 bears altogether.”', tool={'k': 'countmat', 'n': 3, 'kind': 'bear', 'layout': 'line'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many cups on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 cups altogether.”', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'bear', 'kind_b': 'cup'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many bears on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 bears in all.”', tool={'k': 'countmat', 'n': 3, 'kind': 'bear', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cups on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 cups in all.”', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'bear', 'kind_b': 'cup'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many bowls on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 bowls altogether.”', tool={'k': 'countmat', 'n': 3, 'kind': 'bowl', 'layout': 'line'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many spoons on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 spoons altogether.”', tool={'k': 'countmat', 'n': 3, 'kind': 'spoon', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many bowls on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 bowls in all.”', tool={'k': 'countmat', 'n': 3, 'kind': 'bowl', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many spoons on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 spoons in all.”', tool={'k': 'countmat', 'n': 3, 'kind': 'spoon', 'layout': 'line'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many candles on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 candles (Baby Bear is 3)', tool={'k': 'countmat', 'n': 3, 'kind': 'candle', 'layout': 'line'}),
         dict(mode='build', prompt='Listen, then show the claps on your five frame.', correct_when='Builds it: 2 counters on the five frame', tool={'k': 'tenframe', 'count': 2, 'five': True}),
     ],
@@ -314,6 +314,72 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 2 counters.', correct_when='Builds it: 2 spoons drawn', tool={'k': 'objects', 'kind': 'spoon', 'n': 2}),
     ],
     "exit": [
-        dict(mode='build', prompt='Put 3 counters on the five frame.', correct_when='Builds it: 3 counters; touch-counts: “There are 3 altogether.”', tool={'k': 'tenframe', 'count': 3, 'five': True}),
+        dict(mode='build', prompt='Put 3 counters on the five frame.', correct_when='Builds it: 3 counters; touch-counts: “There are 3 in all.”', tool={'k': 'tenframe', 'count': 3, 'five': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+import svg as _svgm  # noqa: E402
+
+
+def _counted(kind, n, k, s=110, gap=40):
+    """n pictures in a line; the first k are already counted (1, 2 ... under them); the children count the rest."""
+    pts = [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)]
+    body = A._pics(kind, pts, s)
+    body += "".join(f'<text x="{x}" y="{s + 50}" {A._F} font-size="36" font-weight="700" fill="{A.BLU}" text-anchor="middle">{i + 1}</text>'
+                    for i, (x, _) in enumerate(pts[:k]))
+    return _svgm._svg(12 + n * (s + gap) - gap, s + 62, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 2 plates are counted; children count the last one and say how many
+add_problem(L, "wedo", dict(prompt="Count the plates.", svg=_counted("plate", 3, 2), a="3. “There are 3 plates in all.”",
+                            notes="Partly worked: plates 1 and 2 are counted (the numbers are under them). Children touch the last plate, say “3” and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="1, 2 are done. The next number is 3. The last number we say is how many: 3 plates.",
+                 steps=["Point to the 1 and the 2 under the plates.", "A child touches the last plate: 3.", "All say: “There are 3 plates in all.”"],
+                 say="“1, 2 are counted. Touch the last plate. What number?”", student="“3. There are 3 plates in all.”",
+                 ell="Frame: “There are ___ plates.”", tier2="Put 3 real plates out; the child touches the last one.",
+                 watch="Starting again at 1 on the last plate. Response: “1, 2 are done. What comes next?”",
+                 stuck="Reteach the prerequisite: say 1, 2, 3 in order. Count 3 claps together, then 3 cubes.", tools=N(3)),
+            dict(concrete=["Put 3 plates in a row.", "Touch 1, 2 with the child.", "The child touches the last one: 3."], visual=["Point to 1 and 2 under the plates.", "Point to the last plate: 3."],
+                 say="“1, 2 ... 3. The last number is how many.”", tools=[OB("plate", 3), TF5(3)]),
+            best=[CM(3, "plate", "line"), F5(3), FG(3)], tools=(CM(3, "plate", "line"), F5(3)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): 3 plates', tool={'k': 'countmat', 'n': 3, 'kind': 'plate', 'layout': 'line'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (count and circle the number): 2 apples, then a new 3 cups and a new 1 banana
+def _count_circle(kind, name, n, nums, at):
+    nm, one_ = name + "s", name + ("s" if n > 1 else "")
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Count the {nm}. Circle the number.",
+                                 svg=stack(row([kind] * n, s=80, gap=26), numcards(nums, w=64, h=74, fs=52, gap=18), gap=24), a=str(n)),
+                dict(intro=f"In this problem we count the {nm}.", point="★ Touch each one once. The last number tells how many; find that numeral.",
+                     steps=["Touch and count.", f"Say the last number: {n}.", f"Circle {n}."], tell="“The last number is how many.”",
+                     ell=f"Frame: “There {'are' if n > 1 else 'is'} {n} {one_}.”", tier2=f"Put a counter on each {name}.",
+                     watch=f"Circling a different number. Response: “Touch each {name} once. How many?”",
+                     stuck="Reteach the prerequisite: touch and count. Move each object to one side as you count it.", tools=N(n)),
+                dict(concrete=[f"Put a counter on each {name}.", "Count the counters.", f"Find the {n} card."], visual=[f"Point to each {name}.", f"Circle {n}."],
+                     say=f"“{n}. The last number is {n}.”", tools=[OB(name, n), {"k": "numcards", "from": 1, "to": 3}]),
+                best=[CM(n, name, "line"), bt.NC(1, 3), F5(n)], tools=(CM(n, name, "line"), bt.NC(1, 3)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {nm}.', choices=[1, 2, 3], answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool={'k': 'countmat', 'n': n, 'kind': name, 'layout': 'line'}),
+                at=at)
+
+
+_count_circle("mug", "cup", 3, [1, 2, 3], 1)
+_count_circle("banana", "banana", 1, [1, 2, 3], 2)
+_ST = "Reteach the prerequisite: touch and count to 3. Move each object to one side as you count it: 1, 2, 3."
+_SUB = "Reteach the prerequisite: see 1, 2 and 3 on dot plates and show the same on fingers."
+fill_teacher(L, {
+    "prereq": [(None, _SUB), (None, None)],
+    "ido": [(None, _ST), (None, "Reteach the prerequisite: 1 for each. Give each teddy 1 cube, then count the cubes.")],
+    "wedo": [(None, None), (None, _ST), (None, _ST), (None, "Reteach the prerequisite: count to 3 in order. Hold up 1, 2, 3 fingers as you say them."),
+             (None, "Reteach the prerequisite: 1 counter for 1 clap. Clap once, put 1 counter. Then 2 claps.")],
+    "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: 1 is one thing on its own. Hold up 1 finger, then 1 cube."),
+              (None, "Reteach the prerequisite: stop at the number. Count 3 cubes out of a pile of 5, then stop."),
+              (None, "Reteach the prerequisite: count out 2. Put 2 real spoons in the box, then draw them.")],
+    "exit": [("“Show me 3. Count them for me.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count ... Circle the number" problems

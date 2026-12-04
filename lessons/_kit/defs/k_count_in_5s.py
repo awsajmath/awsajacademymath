@@ -15,8 +15,8 @@ TRK = lambda vals: trk(vals, cell=70, h=62, fs=30)
 HS = lambda a, b: {"k": "hundred", "window": [a, b], "multiples": 5}
 FING = lambda n: {"k": "fingers", "n": n}
 NL5 = lambda a, b: {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[x, x + 5, "+5"] for x in range(a, b, 5)]}
-STEM = "There are ___ groups of 5. There are ___ altogether."
-GRP = lambda: fr("{B} altogether")
+STEM = "There are ___ groups of 5. There are ___ in all."
+GRP = lambda: fr("{B} in all")
 
 W4, WARM = w4([
     dict(q=f'Count in 2s.{vis(TRK([2, 4, 6, None]))}', a="8", slide="Count in 2s: 2, 4, 6, ___", strand="Count in 2s", when="last week"),
@@ -42,7 +42,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("count in 5s", "say 5, 10, 15, 20: one 5 at a time"), ("groups of 5", "sets with 5 in each"),
-               ("altogether", "all of them, the whole amount")],
+               ("in all", "all of them, the whole amount")],
         svg=hands(4, s=0.8, nums=["5", "10", "15", "20"], fs=30),
         rule="Do not count 1 by 1. Count each group of 5: 5, 10, 15, 20.",
         stem=STEM,
@@ -80,7 +80,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 3 · Count in 5s"
 L["guide_url"] = "https://drive.google.com/file/d/1J1aHu6R09CA6bCIHTYCTdiQmK-4YAI0B/view"
 L["guide"] = guide(
-    one="A group of 5 is counted as one “5”: 5, 10, 15, 20, and every number we say ends in 5 or 0: “There are ___ groups of 5. There are ___ altogether.”",
+    one="A group of 5 is counted as one “5”: 5, 10, 15, 20, and every number we say ends in 5 or 0: “There are ___ groups of 5. There are ___ in all.”",
     dnm="count the groups of 5, not 1 by 1. Each new group adds 5 more.",
     model="Hands (5 fingers), ten frame rows of 5, then a hundred square with the 5s shaded.",
     avoid="The × symbol and the word “times” (later).",
@@ -88,11 +88,11 @@ L["guide"] = guide(
     checks=["1 hand is 5 fingers.", "Count in 10s: 10, 20, 30.", "A full ten frame is 10."],
     gate="if a child cannot count in 2s or 10s, do the WRM starter first (2, 4, 6 ... and 10, 20, 30 ...) before 5s.",
     vocab=[("count in 5s", "say 5, 10, 15, 20: one 5 at a time"), ("groups of 5", "sets with 5 in each"),
-           ("altogether", "all of them, the whole amount")],
+           ("in all", "all of them, the whole amount")],
     words=["“How many in each group? Yes, 5.”", "“Don't count them all. Count in 5s: 5, 10, 15.”",
            "“One more group of 5. How many now?”", "“What do all these numbers end in?”"],
     routine="See the group, touch it, say the 5s number, write it.",
-    route=["Hold up 1 hand: 5. 2 hands: 10.", "Point to each group and count in 5s.", "Say the stem: groups of 5, altogether.",
+    route=["Hold up 1 hand: 5. 2 hands: 10.", "Point to each group and count in 5s.", "Say the stem: groups of 5, in all.",
            "Shade the 5s on a hundred square: they end in 5 or 0.", "Fill missing numbers forwards, then backwards."],
     ido_watch=["<b>Counts 1 by 1:</b> “Count the whole hand: 5.”", "<b>Says 16 after 15:</b> “One more GROUP of 5.”"],
     talk="Partner A taps each group; partner B says the 5s number. Swap.",
@@ -110,8 +110,8 @@ L["warm_guide"] = warm_guide(["count in 2s", "shapes", "compare numbers", "count
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will count in 5s.",
     point="Each hand is one group of 5, so we count the hands, not the fingers: 5, 10, 15, 20. Each group adds 5 more.",
-    ell="Pre-teach count in 5s, groups of 5, altogether. Hold up a hand: “a group of 5”. Chorus 5, 10, 15, 20.",
-    student="“There are 4 groups of 5. There are 20 altogether.” Choral, partner, alone.",
+    ell="Pre-teach count in 5s, groups of 5, in all. Hold up a hand: “a group of 5”. Chorus 5, 10, 15, 20.",
+    student="“There are 4 groups of 5. There are 20 in all.” Choral, partner, alone.",
     tier2="Real hands first (students hold up hands in a line), then the picture, then the numbers.",
     watch="Students who count every finger. Response: “Count the whole hand: 5.”")
 
@@ -129,7 +129,7 @@ fin(L, {
         N("In this problem we count hands in 5s.", "Each hand is a group of 5, so each hand adds 5: 5, 10, 15.",
           ["Point to hand 1: 5.", "Hand 2: 10.", "Hand 3: 15."], "Students hold up hands in a line and count in 5s.", "Real hands first.",
           "Saying 6 for the second hand. Response: “A whole hand is 5 more.”", say="“Don't count them all. Count in 5s.”",
-          student="“There are 3 groups of 5. There are 15 altogether.”", tools=[EQG(3, 5, "fingers"), FING(10)]),
+          student="“There are 3 groups of 5. There are 15 in all.”", tools=[EQG(3, 5, "fingers"), FING(10)]),
     ],
     "wedo": [
         N("In this problem we count ten frame rows.", "Each row is 5: 5, 10, 15.", ["Top row of frame 1: 5.", "Bottom row: 10.", "Next row: 15."],
@@ -147,9 +147,9 @@ fin(L, {
         N("In this problem we fill a track.", "5, 10, 15, 20, 25.", ["Say the 5s.", "Write 20.", "Write 25."], "Chorus the 5s.", "Hundred square.",
           "Writing 16. Response: “5 more.”", tell="“5s end in 5 or 0.”", tools=[HS(1, 30)]),
         N("In this problem we count apples.", "3 rings of 5: 15.", ["Touch each ring.", "Say 5, 10, 15.", "Write 15."], "Frame: “3 groups of 5.”",
-          "Cover each ring.", "Writing 3. Response: “How many altogether?”", tell="“Count the rings in 5s.”", tools=[EQG(3, 5, "apples")]),
+          "Cover each ring.", "Writing 3. Response: “How many in all?”", tell="“Count the rings in 5s.”", tools=[EQG(3, 5, "apples")]),
         N("In this problem we count ten frame rows.", "★★ 5 rows of 5: 25.", ["Count each row in 5s.", "Say 5, 10, 15, 20, 25.", "Write 25."],
-          "Frame: “25 altogether.”", "Cover each row.", "Writing 5. Response: “How many altogether?”", tell="“Each row is 5.”", tools=[{"k": "tenframe", "count": 25}]),
+          "Frame: “25 in all.”", "Cover each row.", "Writing 5. Response: “How many in all?”", tell="“Each row is 5.”", tools=[{"k": "tenframe", "count": 25}]),
         N("In this problem we count back.", "★★ 50, 45, 40, 35, 30.", ["Say 50, 45.", "5 less: 40.", "5 less: 35."], "Frame: “5 less each time.”",
           "Number line in 5s.", "Writing 55. Response: “Back means less.”", tell="“Check: the last box is 30.”", tools=[NL5(30, 50)]),
         N("In this problem we circle 1 answer.", "★★ 30 ends in 0, so we say it in the 5s.", ["Say the 5s to 35.", "Find 30.", "Circle b)."], "Read the choices aloud.",
@@ -158,7 +158,7 @@ fin(L, {
           "Frame: “The 5s end in 5 or 0.”", "Count on fingers to each 5th square.", "Coloring 6. Response: “Count 5 more.”", tell="“Look at the last digit.”",
           reveals="Sees the 5 and 0 pattern. Skip if overloaded.", tools=[HS(1, 30)]),
         N("In this problem we count 5 hands.", "★★★ 5, 10, 15, 20, 25.", ["Point to each hand.", "Count in 5s.", "Write 25."], "Frame: “5 groups of 5.”",
-          "5 students hold up a hand.", "Writing 5. Response: “How many fingers altogether?”", tell="“Count each hand in 5s.”", reveals="Counts groups to 25. Skip if overloaded.", tools=[EQG(5, 5, "fingers")]),
+          "5 students hold up a hand.", "Writing 5. Response: “How many fingers in all?”", tell="“Count each hand in 5s.”", reveals="Counts groups to 25. Skip if overloaded.", tools=[EQG(5, 5, "fingers")]),
     ],
     "exit": [
         N("In this problem we fill a track.", "10, 15, 20, 25, 30.", ["Count in 5s.", "Fill the boxes."], "Read the problem aloud.", "No prompting.",
@@ -179,7 +179,7 @@ def _grp(n, what="counters", tool=None):
     seq = ", ".join(str(5 * i) for i in range(1, n + 1))
     return dict(concrete=[f"Make {n} cube sticks of 5 (or {n} hands).", "Touch each stick and say the 5s.", f"Say: {seq}."],
                 visual=[f"Draw {n} rings of 5 dots.", f"Write the 5s under the rings: {seq}."],
-                say=f"“Each group is 5. We count the groups in 5s: {seq}. There are {5 * n} altogether.”",
+                say=f"“Each group is 5. We count the groups in 5s: {seq}. There are {5 * n} in all.”",
                 tools=[tool or EQG(n, 5, what), HS(1, 30)])
 
 

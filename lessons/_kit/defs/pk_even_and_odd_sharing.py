@@ -122,7 +122,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes, counters and 2 plates)</h4><ul><li>Share 8 counters: “4 and 4. It is even.”</li><li>If time: share 7 counters: “3 and 3, 1 left over. It is odd.”</li></ul>
 <h4>Show call</h4><p>Hold up a numeral card. “Share it between 2. Odd or even? How do you know?” A child shares aloud and sorts the card into a hoop.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ altogether.” “There are 2 equal groups.” “There is 1 left over.” “I have an even / odd number.”</p>
+<h4>Sentence stems</h4><p>“There are ___ in all.” “There are 2 equal groups.” “There is 1 left over.” “I have an even / odd number.”</p>
 <h4>Resources</h4><p>WRM Reception Summer Block 4 Step 5 slides and the paired sharing activity with odd and even hoops, redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
