@@ -1,0 +1,22 @@
+{"slug": "g1-calculate-with-money",
+ "slides": [
+  {"n": 1, "say": "Today we add prices and find how much more.", "ask": "What is QR 5 + QR 2?", "look_for": {"right": "QR 7. We add the two prices.", "mistake": "Writes 52, putting the prices side by side."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What comes after 8 in 2s?", "look_for": {"right": "1: 13 · 2: 10 · 3: 43 · 4: 60", "mistake": "Box 3: writes 34 for 4 tens 3 ones."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 8 + 5?", "look_for": {"right": "1: 13 · 2: 10 · 3: 43 · 4: 60", "mistake": "Box 2: writes 9 after 8, counting in 1s."}},
+  {"n": 4, "say": "Show me what you already know about money.", "ask": "How much is 10 dh, 5 dh and 1 dh?", "look_for": {"right": "A: 16 dirhams · B: QR 7 · C: 25 dh", "mistake": "A: writes 3, counting coins, not their value."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "Which coin is worth more?", "look_for": {"right": "A: 16 dirhams · B: QR 7 · C: 25 dh", "mistake": "C: picks 10 dh because the coin looks bigger."}},
+  {"n": 6, "say": "Add the prices to find the total.", "ask": "What is the total of QR 5 and QR 2?", "look_for": {"right": "QR 7.", "mistake": "Takes away and writes QR 3."}},
+  {"n": 7, "say": "Add the two prices.", "ask": "How much does the ball cost?", "look_for": {"right": "QR 7", "mistake": "Writes QR 3, taking away."}},
+  {"n": 8, "say": "Find the difference to see how much more.", "ask": "What is 30 − 22?", "look_for": {"right": "Sara 30 dh, Omar 22 dh. Sara has 8 dh more.", "mistake": "Writes 52, adding instead of finding the difference."}},
+  {"n": 9, "say": "Add the two prices.", "ask": "What is QR 10 + QR 5?", "look_for": {"right": "QR 15", "mistake": "Writes QR 105, putting the numbers side by side."}},
+  {"n": 10, "say": "Add the tens, then the ones.", "ask": "What is 20 + 15?", "look_for": {"right": "35 dh", "mistake": "Writes 25, adding only the tens."}},
+  {"n": 11, "say": "Huda spends 20 dh, so take it away.", "ask": "What is 50 − 20?", "look_for": {"right": "30 dh", "mistake": "Writes 70, adding instead of taking away."}},
+  {"n": 12, "say": "Pick 2 things that cost QR 9 or less.", "ask": "What is QR 7 + QR 2?", "look_for": {"right": "Any 2 that make QR 9 or less, like cap and pencil (QR 7).", "mistake": "Picks 2 things that cost more than QR 9."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "Who has more money?", "look_for": {"right": "1: QR 7 · 2: 40 dirhams · 3: Ali QR 15, Lina QR 13. Ali has QR 2 more. · 4: 20 + 15 = 35 dh. 50 − 35 = 15 dh left.", "mistake": "Takes only the juice away from 50 dh."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is 20 dh + 15 dh?", "look_for": {"right": "1: QR 7 · 2: 40 dirhams · 3: Ali QR 15, Lina QR 13. Ali has QR 2 more. · 4: 20 + 15 = 35 dh. 50 − 35 = 15 dh left.", "mistake": "Writes 30 dh left, taking away only the juice."}},
+  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is 30 dh − 22 dh?", "look_for": {"right": "1: QR 9 · 2: 8 dh", "mistake": "Writes 52 dh, adding instead of subtracting."}},
+  {"n": 16, "say": "Start with the ones.", "ask": "What is 25 + 13?", "look_for": {"right": "38 dh", "mistake": "Writes 3 + 5 crossed and gets 83 dh."}},
+  {"n": 17, "say": "Add the 2 prices first, then look.", "ask": "What is QR 6 + QR 3?", "look_for": {"right": "QR 9", "mistake": "Circles QR 63, putting the digits side by side."}},
+  {"n": 18, "say": "Work it out, then decide.", "ask": "What is 25 + 25?", "look_for": {"right": "True. 25 + 25 = 50.", "mistake": "Says False because 25 + 25 looks like 40."}},
+  {"n": 19, "say": "Start with the small prices.", "ask": "What do 3 small things cost in all?", "look_for": {"right": "Any 3 that make QR 10 or less, like pencil, book and ball (QR 8).", "mistake": "Picks 3 things that cost more than QR 10."}}
+ ]}

@@ -1,0 +1,203 @@
+{
+ "slug": "g2-multiples-of-5-and-10",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find multiples of 5 and 10 and explain how we know.",
+   "ask": "What do multiples of 5 end in?",
+   "look_for": {
+    "right": "5 or 0.",
+    "mistake": "Thinking every multiple of 5 is a multiple of 10."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is half of 8?",
+   "look_for": {
+    "right": "1: 9 · 2: 6 vertices · 3: cm · 4: 4",
+    "mistake": "Writing 16: doubling."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 17 − 8?",
+   "look_for": {
+    "right": "1: 9 · 2: 6 vertices · 3: cm · 4: 4",
+    "mistake": "Writing 11 or 25."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes next: 20, 25?",
+   "look_for": {
+    "right": "A: 30 · B: 80 · C: 5",
+    "mistake": "Writing 26: adding 1."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is the ones digit in 45?",
+   "look_for": {
+    "right": "A: 30 · B: 80 · C: 5",
+    "mistake": "Choosing 4: the tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiples of 5 end in 5 or 0; multiples of 10 end in 0.",
+   "ask": "Is 40 a multiple of 5?",
+   "look_for": {
+    "right": "Yes, it ends in 0.",
+    "mistake": "Thinking every multiple of 5 is a multiple of 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each coin is 5 dh, so count in 5s.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "30 dirhams. 6 × 5 = 30",
+    "mistake": "Counting each coin as 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "One track jumps in 5s, the other in 10s.",
+   "ask": "What comes after 60 on the 5s track?",
+   "look_for": {
+    "right": "5s: 45, 50, 55, 60, 65 · 10s: 60, 70, 80, 90, 100",
+    "mistake": "Losing the step after 40 on the 5s track."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A multiple of 10 has a 0 in the ones place.",
+   "ask": "Which numbers are multiples of 10?",
+   "look_for": {
+    "right": "70 and 90. 35 is a multiple of 5, not 10. 42 is neither.",
+    "mistake": "Choosing 35 as a multiple of 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shade every 5th square, then circle every 10th.",
+   "ask": "What does a multiple of 10 have in the ones place?",
+   "look_for": {
+    "right": "Shade 5, 10, 15 … 50. Circle 10, 20, 30, 40, 50. 0",
+    "mistake": "Shading from the wrong start."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the jump first, then keep going.",
+   "ask": "What comes after 335?",
+   "look_for": {
+    "right": "90, 80 · 330, 335, 340",
+    "mistake": "Writing 340 after 330: jumping in 10s."
+   }
+  },
+  {
+   "n": 12,
+   "say": "25 is a multiple of 5 but not of 10.",
+   "ask": "Are all multiples of 5 multiples of 10?",
+   "look_for": {
+    "right": "True · False (25 ends in 5, so it is not a multiple of 10)",
+    "mistake": "Saying both are true."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count the 10 dh coins first, then the 5 dh coins.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "60 dirhams (40 + 20)",
+    "mistake": "Counting all the coins in 10s."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What comes after 20 when counting in 5s?",
+   "look_for": {
+    "right": "1: 20, 25, 35, 40 · 2: 30, 50, 60, 80 · 3: 15, 40, 65, 90 · 40 and 90 · 4: 35, 45 · 60, 100 · 82, 17",
+    "mistake": "Missing 25 after 20."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Where does 60 go in the sort?",
+   "look_for": {
+    "right": "1: 20, 25, 35, 40 · 2: 30, 50, 60, 80 · 3: 15, 40, 65, 90 · 40 and 90 · 4: 35, 45 · 60, 100 · 82, 17",
+    "mistake": "Putting 60 in 5s, not 10s."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Is 90 a multiple of 5?",
+   "look_for": {
+    "right": "Yes and yes. The ones digit is 0.",
+    "mistake": "Saying no to multiple of 5."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count the 10 dh coins first, then the 5 dh coins.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "60 dirhams (40 + 20)",
+    "mistake": "Counting all the coins in 10s."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the ones digit.",
+   "ask": "What does a multiple of 10 have in the ones place?",
+   "look_for": {
+    "right": "0 · 5 or 0",
+    "mistake": "Writing 10 in the first box."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Counting in 5s, 465 comes before 470.",
+   "ask": "What should 469 be?",
+   "look_for": {
+    "right": "469 should be 470",
+    "mistake": "Writing 468 or 469 as the fix."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check what each coin is worth before you count.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "40 dirhams",
+    "mistake": "Counting the 5 dh coins as 10 dh."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Pick one number ending in 5 and one ending in 0.",
+   "ask": "What two numbers add to 65?",
+   "look_for": {
+    "right": "Any two of: 5 + 60, 15 + 50, 25 + 40, 35 + 30, 45 + 20, 55 + 10",
+    "mistake": "Using two multiples of 10."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Multiples of 5 end in 5 or 0.",
+   "ask": "Which numbers are multiples of 5?",
+   "look_for": {
+    "right": "45 and 70",
+    "mistake": "Circling 52."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g2-use-arrays",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read an array in rows and in columns.",
+   "ask": "Which way does a column go?",
+   "look_for": {
+    "right": "A column goes down.",
+    "mistake": "Mixes up rows and columns."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 14 − 6?",
+   "look_for": {
+    "right": "1: 8 · 2: 253 · 3: 28 dirhams · 4: 11 o’clock",
+    "mistake": "Writes 235 for box 2: mixes up the tens and ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many dirhams are there in box 3?",
+   "look_for": {
+    "right": "1: 8 · 2: 253 · 3: 28 dirhams · 4: 11 o’clock",
+    "mistake": "Writes 6 for box 3: counts the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 4 groups of 2?",
+   "look_for": {
+    "right": "A: 8 · B: 15 · C: row",
+    "mistake": "Writes 6 for A: adds 4 + 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Is it a row or a column?",
+   "look_for": {
+    "right": "A: 8 · B: 15 · C: row (it goes across)",
+    "mistake": "Calls it a column: mixes up across and down."
+   }
+  },
+  {
+   "n": 6,
+   "say": "One array gives two multiplications: rows and columns.",
+   "ask": "What two facts match 3 rows of 5?",
+   "look_for": {
+    "right": "3 × 5 = 15 and 5 × 3 = 15.",
+    "mistake": "Thinks the two facts give different totals."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each row has 5 counters.",
+   "ask": "What is 3 × 5?",
+   "look_for": {
+    "right": "3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15",
+    "mistake": "Writes 3 + 3 + 3: reads the columns."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Now read down: each column has 3 counters.",
+   "ask": "What is 5 × 3?",
+   "look_for": {
+    "right": "5 columns of 3. 5 × 3 = 15",
+    "mistake": "Thinks 5 × 3 is a different total."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Read the rows, then read the columns.",
+   "ask": "What two multiplications match the array?",
+   "look_for": {
+    "right": "3 × 4 = 12. 4 × 3 = 12",
+    "mistake": "Writes 3 × 4 twice."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Every row must have the same number.",
+   "ask": "Can you make 4 equal rows with 14?",
+   "look_for": {
+    "right": "No (4 rows of 3 is 12, 2 left over)",
+    "mistake": "Says yes: makes rows of 4, 4, 3, 3."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The first number is the rows.",
+   "ask": "How do we draw 2 × 6?",
+   "look_for": {
+    "right": "2 rows of 6. 2 × 6 = 12",
+    "mistake": "Draws 6 rows of 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count each row to check for 5 rows of 5.",
+   "ask": "What mistake has Tiny made?",
+   "look_for": {
+    "right": "The rows are not equal. 5 × 5 = 25",
+    "mistake": "Agrees that 5 × 5 = 24."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many rows are in problem 1?",
+   "look_for": {
+    "right": "1: 4 × 6 = 24 · 2: 4 × 3 = 12 · 3: 5 × 3 = 15 · 4: Not an array. 4 × 5 = 20",
+    "mistake": "Writes 6 rows of 4 for problem 1: reads the columns."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is Tiny's mistake in problem 4?",
+   "look_for": {
+    "right": "1: 4 × 6 = 24 · 2: 4 × 3 = 12 · 3: 5 × 3 = 15 · 4: Not an array. 4 × 5 = 20",
+    "mistake": "Agrees that 4 × 5 = 14."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What two facts match 4 rows of 10?",
+   "look_for": {
+    "right": "4 × 10 = 40 and 10 × 4 = 40",
+    "mistake": "Writes 4 × 10 twice."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Count each row to check for 5 rows of 5.",
+   "ask": "What mistake has Tiny made?",
+   "look_for": {
+    "right": "The rows are not equal. 5 × 5 = 25",
+    "mistake": "Agrees that 5 × 5 = 24."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Read the rows, then read the columns.",
+   "ask": "What two facts match the array?",
+   "look_for": {
+    "right": "2 × 4 = 8 and 4 × 2 = 8",
+    "mistake": "Writes 2 × 4 = 6: adds the numbers."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Draw 3 rows with 10 in each row.",
+   "ask": "What two facts match the array?",
+   "look_for": {
+    "right": "3 × 10 = 30 and 10 × 3 = 30",
+    "mistake": "Writes 10 × 3 = 13: adds."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the rows and the number in each row.",
+   "ask": "Which cards match the array?",
+   "look_for": {
+    "right": "5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. Total 20",
+    "mistake": "Circles 4 × 4: counts the rows twice."
+   }
+  },
+  {
+   "n": 20,
+   "say": "First find how many counters Mo has in all.",
+   "ask": "What 2 arrays can Mo make?",
+   "look_for": {
+    "right": "18 counters. 2 × 9, 3 × 6",
+    "mistake": "Uses only 8 counters."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Share 12 counters into 5 rows and check each row.",
+   "ask": "Can you make 5 equal rows with 12 counters?",
+   "look_for": {
+    "right": "No: the rows would not be equal",
+    "mistake": "Says yes: makes rows of 3, 3, 2, 2, 2."
+   }
+  }
+ ]
+}

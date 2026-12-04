@@ -1,0 +1,194 @@
+{
+ "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to divide to find how many times as many, and tell it apart from how many more.",
+    "mistake": "Subtracts for times as many: says Ben has 24 times as many as Ali."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What time is 15 minutes before 9:00?",
+   "look_for": {
+    "right": "1: 8 · 2: 360 · 3: 346 · 4: 8:45",
+    "mistake": "Writes 9:15: adds instead of going back."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What time is 15 minutes before 9:00?",
+   "look_for": {
+    "right": "1: 8 · 2: 360 · 3: 346 · 4: 8:45",
+    "mistake": "Writes 9:15: adds instead of going back."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many times as many as 5 is 15?",
+   "look_for": {
+    "right": "A: 4 · B: 6 · C: 3",
+    "mistake": "Writes 10: subtracts."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many times as many as 5 is 15?",
+   "look_for": {
+    "right": "A: 4 · B: 6 · C: 3",
+    "mistake": "Writes 10: subtracts."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find how many times as many?",
+   "look_for": {
+    "right": "Divide: big ÷ small.",
+    "mistake": "Subtracts: big − small."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find how many 6s fit in 18.",
+   "ask": "How many times as long is the blue ribbon?",
+   "look_for": {
+    "right": "18 = n × 6. n = 18 ÷ 6 = 3. 3 times as long.",
+    "mistake": "Writes 12: subtracts."
+   }
+  },
+  {
+   "n": 8,
+   "say": "More means subtract, and times means divide.",
+   "ask": "How many more, and how many times as many?",
+   "look_for": {
+    "right": "12 − 4 = 8 more. 12 ÷ 4 = 3 times as many.",
+    "mistake": "Gives 8 for both questions."
+   }
+  },
+  {
+   "n": 9,
+   "say": "8 equal cells make QR 72.",
+   "ask": "How much does the ball cost?",
+   "look_for": {
+    "right": "72 = 8 × b. b = 72 ÷ 8 = 9. The ball costs QR 9.",
+    "mistake": "Writes QR 576: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Times as tall means divide.",
+   "ask": "How many times as tall is the tree?",
+   "look_for": {
+    "right": "n = 35 ÷ 5 = 7. 7 times as tall.",
+    "mistake": "Writes 30: subtracts."
+   }
+  },
+  {
+   "n": 11,
+   "say": "More means subtract, and times means divide.",
+   "ask": "How many more, and how many times as many?",
+   "look_for": {
+    "right": "24 − 6 = 18 more laps. 24 ÷ 6 = 4 times as many.",
+    "mistake": "Mixes up the two answers."
+   }
+  },
+  {
+   "n": 12,
+   "say": "We know the times, so multiply.",
+   "ask": "What does the dog weigh?",
+   "look_for": {
+    "right": "d = 4 × 12 = 48 pounds.",
+    "mistake": "Writes 3: divides 12 ÷ 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The book costs less than the game.",
+   "ask": "How much is the book?",
+   "look_for": {
+    "right": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
+    "mistake": "Writes QR 200: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 20 is 5 times as many as 4 · 2: 3 times as many · 3: b) 7 times · 4: False. Ben has 4 times as many (32 ÷ 8 = 4).",
+    "mistake": "Subtracts when the question asks times as many."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 20 is 5 times as many as 4 · 2: 3 times as many · 3: b) 7 times · 4: False. Ben has 4 times as many (32 ÷ 8 = 4).",
+    "mistake": "Subtracts when the question asks times as many."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many times as long is the rope?",
+   "look_for": {
+    "right": "1: n = 45 ÷ 9 = 5. 5 times as long. · 2: s = 28 ÷ 4 = 7. Sam has QR 7.",
+    "mistake": "Writes 36: subtracts 45 − 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The book costs less than the game.",
+   "ask": "How much is the book?",
+   "look_for": {
+    "right": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
+    "mistake": "Writes QR 200: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 18,
+   "say": "This one says more, so subtract.",
+   "ask": "How many more cards does Ty have?",
+   "look_for": {
+    "right": "15 − 5 = 10 more cards.",
+    "mistake": "Writes 3: divides instead of subtracting."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The helmet costs less, so divide.",
+   "ask": "How much is the helmet?",
+   "look_for": {
+    "right": "h = 90 ÷ 9 = 10. The helmet costs QR 10.",
+    "mistake": "Writes QR 810: multiplies."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Put the big number before the equal sign.",
+   "ask": "What is n?",
+   "look_for": {
+    "right": "42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many.",
+    "mistake": "Writes 36: subtracts."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use − for more and ÷ for times.",
+   "ask": "How many more, and how many times as heavy?",
+   "look_for": {
+    "right": "48 − 6 = 42 pounds more. 48 ÷ 6 = 8 times as heavy.",
+    "mistake": "Mixes up the two answers."
+   }
+  }
+ ]
+}

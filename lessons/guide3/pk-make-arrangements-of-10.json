@@ -1,0 +1,22 @@
+{"slug": "pk-make-arrangements-of-10",
+ "slides": [
+  {"n": 1, "say": "Today we make 10 in different ways.", "ask": "Is 10 in a circle still 10?", "look_for": {"right": "Yes, 10 is still 10 when we move it.", "mistake": "Thinks a bigger-looking set has more."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which tower is taller?", "look_for": {"right": "1: 6 · 2: the triangle (on the right) · 3: the blue tower · 4: 8", "mistake": "Circles the shorter tower."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is 1 more than 7?", "look_for": {"right": "1: 6 · 2: the triangle (on the right) · 3: the blue tower · 4: 8", "mistake": "Says 7: forgets the 1 more."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many stars?", "look_for": {"right": "A: 10 · B: the full frame", "mistake": "Touches a star twice and says 11."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which ten frame shows 10?", "look_for": {"right": "A: 10 · B: the full frame", "mistake": "Circles the frame with 9: misses the empty box."}},
+  {"n": 6, "say": "10 is still 10, however we lay it out.", "ask": "How many in all?", "look_for": {"right": "I can see 5 here and 5 here. 10 in all.", "mistake": "Thinks moving them changes how many."}},
+  {"n": 7, "say": "I count each tray, then all of them.", "ask": "How many in all?", "look_for": {"right": "5 here and 5 here. There are 10 in all.", "mistake": "Says 5: counts one tray only."}},
+  {"n": 8, "say": "I move the same 10 pom-poms.", "ask": "Is it still 10?", "look_for": {"right": "Yes: still 10, we only moved them.", "mistake": "Thinks the circle has more."}},
+  {"n": 9, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "10. 8 here and 2 here. 10 in all.", "mistake": "Says 2: counts one tray only."}},
+  {"n": 10, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "7 here and 3 here. 10 in all.", "mistake": "Counts only the big tray and says 7."}},
+  {"n": 11, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "6 here and 4 here. 10 in all.", "mistake": "Counts one twice and says 11."}},
+  {"n": 12, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "9 here and 1 here. 10 in all.", "mistake": "Thinks 10 must be 5 and 5."}},
+  {"n": 13, "say": "Count the dots in each picture.", "ask": "Do both show 10?", "look_for": {"right": "Both are 10; they only look different.", "mistake": "Thinks the bigger-looking set has more."}},
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "How many in all?", "look_for": {"right": "1: 10 · 2: 10 · 3: 10", "mistake": "Circles 5: counts one tray only."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many in 7 and 3?", "look_for": {"right": "1: 10 · 2: 10 · 3: 10", "mistake": "Circles 8 or 9: skips a pom-pom."}},
+  {"n": 16, "say": "Count 6 and 4, then move them.", "ask": "How many in all?", "look_for": {"right": "6 here and 4 here. 10 in all. Still 10 when moved.", "mistake": "Counts again after moving and gets a new number."}},
+  {"n": 17, "say": "Put a finger on one and count around.", "ask": "How many in the circle?", "look_for": {"right": "10 (still 10)", "mistake": "Circles 9 or 8: loses the start of the circle."}},
+  {"n": 18, "say": "Count each group of buttons.", "ask": "Which groups show 10?", "look_for": {"right": "2 groups: the 2 rows of 5 and the circle.", "mistake": "Circles only the rows of 5."}},
+  {"n": 19, "say": "Draw 10 dots your way.", "ask": "How do you know there are 10?", "look_for": {"right": "Any way to lay out 10 dots.", "mistake": "Draws 9 or 11 dots."}}
+ ]}
