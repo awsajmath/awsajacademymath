@@ -1,23 +1,647 @@
-"""One page, every paper (Tim, 4 Dec): the height budget of a warm-up or homework page in mm, so the generator can keep
-every picture at its item['min_h_mm'] and swap the lowest-priority card when a page would not fit.
+"""One page, every paper (Tim, 4 Dec): does a warm-up or homework paper fit ONE printed page in the paper player?
 
-The page is 297 mm; the render uses the same numbers for its row heights (render.home_page, warm_page), so a page that
-fits here is laid out with each card row exactly as tall as its neediest card (spare room shared out).
+The paper player (lessons/paper/paper.js, printPage and fitPrint) lays the paper out on a 210 x 279 mm page; this module
+models that layout from the paper's JSON (render.paper_json, what the player reads), so the scheduler can swap a card
+before a paper spills onto a second page. What it follows from paper.js:
+  * the page: 9/9/8 mm padding, the name line, the title line (its small line wraps), the footer; the body between them
+    holds the section bars, the card grids and (homework, student paper) the upside-down answer strip, 2 mm apart;
+  * a card is a quick fact (data-fact 1) when it has no drawing or choices and a short answer line, or 2 when its prompt
+    is "Fill in the box." and its answer line is longer; a grid of 3 or more quick facts is the facts grid (.gf), 4 to a
+    row (3 in PK4 and K), a data-fact 2 card spanning 2 columns, packed densely;
+  * every other grid is laid out 2 or 3 to a row (every mix is tried, as best() does), a card taking the full row when
+    its drawings' minimum width does not fit a column, a card left alone at the end of a row taking the rest of it;
+  * a card: number and prompt (Andika 700 15 pt, line-height 1.2, wrapped at the card's width with the font's own
+    advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock 45 mm, its labels at 3.5 mm),
+    picture choices at 2.5 cm wide, words to circle at 27 pt, lettered choices, the joined digit box at the grade's
+    size, a fraction's stacked boxes (frac_boxes);
+  * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
+    labels readable.
+Checked against the 576 Grade 3 papers measured in a browser at 8e0bcb13b (handoff/warmups-all/pagecount-g3-all.txt):
+one page or two agrees on 554 (96.2%), need minus room is off by 6.4 mm on average (the model 1.3 mm low). 13 papers the
+browser put 3 mm or more over are modeled as fitting (most choose 3 to a row for This year), so the scheduler leans over
+and keeps LEAN mm to spare. A single margin cannot fix those: 12 mm leaves 2 of them but drops agreement to 90.5%, 18 mm
+leaves none at 86.8%. Each CAL knob below was swept against that file; moving any off 0 (1 for the factors) cost agreement.
+
+paper_fit(paper) -> {'need', 'room', 'over' (need - room, mm; over 0 = a second page), 'narrow', 'cols', 'fits'};
+over_mm(paper) and tightness(paper) for the scheduler. fit_fonts.json is written by fit_fonts.py from the player's fonts.
+
+The pilot HTML pages (render.warm_page, home_page) still size their rows with the older fixed-width model at the end of
+this file (warm_rows, home_rows, share); the one-page decision uses paper_fit.
 """
+import html as _html
+import json
 import math
+import os
 import re
+from html.parser import HTMLParser
 
-PAGE = 297 - 10 - 12 - 2          # the page less its padding, and 2 mm to spare
-HEAD = 30.5                         # name and date, title, subtitle, rule
-SEC = 10                         # a section label (homework)
-BAND = 13.5                         # the Quick facts band (warm-up)
-FAM = 9.5                        # the family strip (homework)
-BOXMM = {'PK': 20, 'K': 20, 'G1': 15, 'G2': 15, 'G3': 12, 'G4': 12, 'G5': 12}
-DEFAULT_PIC = 22                  # a picture with no min_h_mm
+PT = 25.4 / 72                                  # mm per point
+PX = 25.4 / 96                                  # mm per CSS px
+_FONTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fit_fonts.json'), encoding='utf-8'))
+_W = {k: dict(zip(v['chars'], v['w'])) for k, v in _FONTS.items()}
+_LH = {k: v['lh'] for k, v in _FONTS.items()}
+
+DIGIT_MM = {'PK': 20, 'K': 20, 'G1': 15, 'G2': 15, 'G3': 12, 'G4': 12, 'G5': 12}
+
+# calibration (mm): the layout's constants, and knobs (all at 0, or 1 for the factors) swept against the measured papers
+CAL = dict(
+    room=262 - 10 - 6.33 - 13.31,               # page less padding, name line, footer, title line (before its small line)
+    small_line=9 * 1.25 * PT,                   # each line of the title's small line (Lexend 9 pt)
+    sbar=11 * 1.25 * PT + 2,                    # a section bar
+    gap=2,                                      # between the body's blocks, and between grid rows and columns
+    text=1.0,                                   # text widths x this (kerning, rounding)
+    margin=0.0,                                 # added to every paper's need
+    pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
+)
+
+BODY_W = 192                                    # the page's content width (210 less 2 x 9 mm)
+
+
+# ------------------------------------------------------------------------------------------------ text
+def tw(s, font='andika-700', pt=15):
+    """Width (mm) of s on one line."""
+    w = _W[font]
+    return sum(w.get(c, .6) for c in s) * pt * PT * CAL['text']
+
+
+def lh(font, pt):
+    return _LH[font] * pt * PT
+
+
+def nlines(s, width, font='andika-700', pt=15):
+    """Lines s takes when wrapped at width mm (breaks at spaces; a word longer than a line takes a line of its own)."""
+    s = ' '.join((s or '').split())
+    if not s: return 1
+    sp = tw(' ', font, pt)
+    n, cur = 1, 0.0
+    for word in s.split(' '):
+        ww = tw(word, font, pt)
+        if cur and cur + sp + ww > width + .01: n += 1; cur = ww
+        else: cur = (cur + sp if cur else 0) + ww
+    return n
+
+
+# ------------------------------------------------------------------------------------------------ a small DOM
+class _Node:
+    __slots__ = ('tag', 'attrs', 'kids', 'text')
+
+    def __init__(self, tag, attrs=None, text=None):
+        self.tag, self.attrs, self.kids, self.text = tag, dict(attrs or {}), [], text
+
+    def cls(self): return (self.attrs.get('class') or '').split()
+
+    def textc(self):
+        return self.text if self.tag is None else ''.join(k.textc() for k in self.kids)
+
+    def find(self, pred):
+        out = []
+        for k in self.kids:
+            if k.tag is None: continue
+            if pred(k): out.append(k)
+            out += k.find(pred)
+        return out
+
+
+_VOID = {'br', 'img', 'hr', 'input', 'meta', 'link', 'wbr'}
+
+
+class _Tree(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = _Node('root'); self.st = [self.root]
+
+    def handle_starttag(self, tag, attrs):
+        n = _Node(tag, attrs); self.st[-1].kids.append(n)
+        if tag not in _VOID: self.st.append(n)
+
+    def handle_startendtag(self, tag, attrs):
+        self.st[-1].kids.append(_Node(tag, attrs))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.st) - 1, 0, -1):
+            if self.st[i].tag == tag: del self.st[i:]; return
+
+    def handle_data(self, d):
+        self.st[-1].kids.append(_Node(None, text=d))
+
+
+def dom(h):
+    t = _Tree(); t.feed(h or ''); t.close(); return t.root
+
+
+def plain(x):
+    return re.sub(r'<[^>]+>', '', str(x if x is not None else '')).replace('&nbsp;', ' ').replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&').strip()
+
+
+def is_svg(x): return bool(re.match(r'^\s*<svg[\s>]', str(x or ''), re.I))
+
+
+def is_clock(h): return '<circle' in h and all(f'>{n}<' in h for n in ('12', '3', '6', '9'))
+
+
+# ------------------------------------------------------------------------------------------------ drawings
+def _svg_info(sv):
+    """(aspect, label height in drawing units / font size) of an <svg> string, as paper.js fitSvg and fitPrint read it."""
+    m = re.match(r'<svg\b[^>]*>', sv)
+    head = m.group(0) if m else ''
+    vb = re.search(r'viewBox="([^"]*)"', head)
+    vb = [float(x) for x in re.split(r'[\s,]+', vb.group(1).strip()) if x] if vb else []
+    if len(vb) == 4 and vb[2] > 0: w, h = vb[2], vb[3]
+    else:
+        g = lambda k: (lambda z: float(z.group(1)) if z else 0)(re.search(rf'\b{k}="([\d.]+)', head))
+        w, h = g('width'), g('height'); vb = [0, 0, w, h]
+        if not (w > 0 and h > 0): return None
+    fs = 0
+    for t in re.findall(r'<text\b[^>]*>', sv):
+        a = re.search(r'\bfont-size="([\d.]+)', t)
+        s_ = re.search(r'style="[^"]*font-size:\s*([\d.]+)', t)
+        v = float(a.group(1)) if a else float(s_.group(1)) if s_ else 0
+        fs = max(fs, v)
+    return {'ar': w / (h or 1), 'lab': vb[3] / fs if fs else 0}
+
+
+CLOCK = {'ar': 1.0, 'lab': 200 / 24, 'clock': True}       # the shared clock (lessons/paper/clock.js): 200 x 200, numbers 24
+
+
+def fig_of(sv, replace_clock=True):
+    if replace_clock and is_clock(sv) and 'class="aclock"' not in sv: return dict(CLOCK)
+    f = _svg_info(sv)
+    if not f: return None
+    f['clock'] = is_clock(sv); return f
+
+
+def fig_min(f, cw):
+    """(minimum height, full height, too narrow) of a drawing in a card cw mm wide (its clientWidth): paper.js want()."""
+    ar = f['ar'] or 1
+    w = min((cw - 8) / ar, 75)
+    mn = 45 if f['clock'] else 15
+    m = min(mn, w)
+    lab = f['lab'] * 3.5
+    narrow = lab > (cw - 8) / ar + PX or (cw - 8) / ar < 10
+    return max(45 if f['clock'] else m, lab), max(w, 45 if f['clock'] else 0, lab), narrow
+
+
+def fig_minw(f):
+    hmin = max(45 if f['clock'] else 15, f['lab'] * 3.5)
+    return min(hmin * f['ar'], 186)
+
+
+# ------------------------------------------------------------------------------------------------ flex rows
+def flow(items, width, gx, gy):
+    """Height of flex-wrapped items [(w, h, text, font, pt)] in width mm: each item goes on the line if it fits, else on a
+    new line; a text item wider than a line wraps inside it."""
+    lines, cur_w, cur_h = [], 0.0, 0.0
+    for w, h, txt, font, pt in items:
+        if cur_w and cur_w + gx + w > width + .01:
+            lines.append(cur_h); cur_w, cur_h = 0.0, 0.0
+        if w > width + .01 and txt is not None:
+            h = nlines(txt, width, font, pt) * lh(font, pt); w = width
+        cur_w = (cur_w + gx if cur_w else 0) + w; cur_h = max(cur_h, h)
+    lines.append(cur_h)
+    return sum(lines) + gy * (len(lines) - 1)
+
+
+def _text_item(s, font='andika-400', pt=17):
+    s = ' '.join(s.split())
+    return (tw(s, font, pt), lh(font, pt), s, font, pt) if s else None
+
+
+# ------------------------------------------------------------------------------------------------ one card
+class Card:
+    """A question card as paper.js card() draws it, ready to be measured at any width."""
+
+    def __init__(self, it, grade):
+        self.g = grade
+        self.dw = DIGIT_MM.get(grade, 12)
+        self.prompt = plain(it.get('prompt'))
+        self.figs = []            # [fig]
+        self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
+        self.line = 0             # the answer line's length as fitPrint counts it (text + 4 per digit space)
+        work = it.get('work') if isinstance(it.get('work'), str) else None
+        svg = it.get('svg') or ''
+        if work is not None:
+            self._work(svg, work)
+        else:
+            if svg:
+                f = fig_of(svg)
+                if f: self.figs.append(f)
+            self._answer(it)
+        self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
+        fill = self.prompt == 'Fill in the box.'
+        self.fact = 1 if self.plain and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
+        w = 0
+        for f in self.figs: w = max(w, fig_minw(f))
+        for a in self.ans:
+            if a[0] == 'pcx':
+                p = a[1]; n = p['n']
+                w = max(w, 40 if p['kind'] == 'stack' else 2 * 20 + 3 if p['kind'] == 'p2' else n * 25 + (n - 1) * 3)
+            elif a[0] == 'clk':
+                n = a[1]; w = max(w, n * 45 + (n - 1) + 3 - 6)
+        self.minw = math.ceil(w + 6) if w else 0
+
+    # the answer of an item with no paper HTML (card(), not o.parts)
+    def _answer(self, it):
+        kind, ch = it.get('kind') or '', it.get('choices') if isinstance(it.get('choices'), list) else []
+        fb = it.get('frac_boxes') if isinstance(it.get('frac_boxes'), list) else None
+        if kind == 'fraction' and fb:
+            self.ans.append(('frac', fb)); self.line = 4 * (fb[0] + fb[1] + fb[2])
+        elif kind == 'circle':
+            self._circle(ch)
+        elif ch:
+            self.ans.append(('ol', ch))
+        else:
+            n = it.get('boxes') or 0
+            al = it.get('answer_line') or ''
+            if al:
+                parts = re.split(r'_{3,}', al, maxsplit=1)
+                items = []
+                if parts[0].strip(): items.append(('t', parts[0]))
+                if len(parts) > 1:
+                    items.append(('box', n))
+                    if parts[1].strip(): items.append(('t', parts[1]))
+                self.ans.append(('aline', items))
+                self.line = len(''.join(parts)) + 4 * max(n, 1)
+            else:
+                self.ans.append(('aline', [('box', n)])); self.line = 4 * max(n, 1)
+
+    def _circle(self, ch):
+        svgs = [c for c in ch if is_svg(c)]
+        if svgs:
+            body = ''.join(ch)
+            if is_clock(body):
+                self.ans.append(('clk', len(svgs))); return
+            ars = [(_svg_info(s) or {'ar': 1})['ar'] for s in svgs]
+            ar = max(ars); n = len(svgs)
+            kind = 'stack' if ar > 4 else 'p2' if n >= 4 and ar <= 1.6 else 'side'
+            self.ans.append(('pcx', {'n': n, 'ar': ar, 'kind': kind}))
+        else:
+            self.ans.append(('circle', ch))
+
+    def _work(self, svg, work):
+        root = dom((f'<div class="vis">{svg}</div>' if svg else '') + work)
+        for el in root.kids:
+            if el.tag is None: continue
+            if 'vis' in el.cls() or el.tag == 'svg':
+                svs = [el] if el.tag == 'svg' else self._top_svgs(el)
+                for sv in svs:
+                    f = fig_of(self._ser(sv), replace_clock=False)
+                    if f: self.figs.append(f)
+                continue
+            if 'choices' in el.cls():
+                self.ans.append(('chs', [x.textc().strip() for x in el.find(lambda k: 'ch' in k.cls())])); continue
+            if 'wline' in el.cls():
+                self.ans.append(('wl',)); continue
+            items, txt, cells = [], [], 0
+            for k in el.kids:
+                if k.tag is None: txt.append(k.text); continue
+                c = k.cls()
+                if 'box' in c:
+                    n = int(k.attrs.get('data-n') or 0); items.append(('box', n)); cells += max(n, 1); continue
+                if txt: items.append(('t', ''.join(txt))); txt = []
+                if 'pick' in c: items.append(('pick', k.textc()))
+                elif k.tag == 'svg':
+                    f = _svg_info(self._ser(k)) or {'ar': 1}; items.append(('isvg', f['ar']))
+                elif k.tag == 'p': items.append(('p', k.textc()))
+                else:
+                    sub = [b for b in k.find(lambda z: 'box' in z.cls())]
+                    if sub:                                   # boxes inside a span (sfrac): the print CSS does not stack them, so they sit side by side
+                        ns = [int(b.attrs.get('data-n') or 0) for b in sub]; cells += sum(max(n, 1) for n in ns)
+                        items.append(('vboxes', ns))
+                    else: items.append(('t', k.textc()))
+            if txt: items.append(('t', ''.join(txt)))
+            items = [x for x in items if not (x[0] == 't' and not x[1].strip())]
+            self.ans.append(('aline', items))
+            text = el.textc()
+            self.line = max(self.line, len(text) + 4 * cells)
+
+    @staticmethod
+    def _top_svgs(el):
+        out = []
+        for k in el.kids:
+            if k.tag is None: continue
+            if k.tag == 'svg': out.append(k)
+            else: out += Card._top_svgs(k)
+        return out
+
+    @staticmethod
+    def _ser(n):
+        if n.tag is None: return _html.escape(n.text, quote=False)
+        a = ''.join(f' {k}="{_html.escape(str(v or ""))}"' for k, v in n.attrs.items())
+        return f'<{n.tag}{a}>' + ''.join(Card._ser(k) for k in n.kids) + f'</{n.tag}>'
+
+    # ---------------------------------------------------------------- measuring
+    def box(self, n, dw, gf):
+        n = max(n or 1, 1)
+        return n * dw + (n - 1) * 2 * PX + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
+
+    def aline_items(self, items, dw, gf):
+        out = []
+        for k, v in items:
+            if k == 'box':
+                if v: w, h = self.box(v, dw, gf)
+                else: w, h = 3 * dw + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
+                out.append((w, h, None, None, None))
+            elif k == 't':
+                t = _text_item(v)
+                if t: out.append(t)
+            elif k == 'pick':
+                out.append((tw(v, 'andika-700', 17) + 5.2 + 3 * PX + 1.6, 17 * 1.5 * PT + 3 * PX, None, None, None))
+            elif k == 'isvg':
+                out.append((12 * v, 12, None, None, None))
+            elif k == 'vboxes':
+                bs = [self.box(n, dw, gf) for n in v]
+                out.append((sum(b[0] for b in bs) + 2 * PX * (len(bs) - 1), max(b[1] for b in bs) + .5, None, None, None))
+            elif k == 'p':
+                t = _text_item(v)
+                out.append((10 ** 6, (t[1] if t else 0) + 2 * 17 * PT, None, None, None))
+        return out
+
+    def ans_h(self, a, inner, dw, gf=False, cw=None):
+        """(height, [(minimum, full) of its picture choices]) of one answer block."""
+        k = a[0]
+        if k == 'aline':
+            its = self.aline_items(a[1], dw, gf)
+            its = [(min(w, inner) if txt is None else w, h, txt, f, p) for w, h, txt, f, p in its]
+            return (flow(its, inner, 2, .5 if gf else 1) if its else 0), []
+        if k == 'frac':
+            fb = a[1]; bw, bh = self.box(fb[1], dw, gf)
+            h = 2 * bh + 2 + .6 * 1
+            if fb[0]: h = max(h, self.box(fb[0], dw, gf)[1])
+            return h + CAL['frac_add'], []
+        if k == 'ol':
+            lhh = lh('andika-400', 17)
+            tot = 0
+            for c in a[1]:
+                if is_svg(c):
+                    f = _svg_info(c) or {'ar': 1}; tot += max(7, min(30, min(30, inner - 10) / f['ar']))
+                elif 'data-fr' in str(c): tot += max(7, 2 * 17 * 1.05 * PT + .5)
+                else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', 17) * lhh)
+            return tot + .8 * (len(a[1]) + 1) + CAL['ol_add'] * len(a[1]), []
+        if k in ('circle', 'chs'):
+            pt = 17 * 1.6; its = []
+            for c in a[1]:
+                if 'data-fr' in str(c):
+                    m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
+                    w = (tw(m.group(1) or '', 'andika-400', pt) + max(tw(m.group(2), 'andika-400', pt), tw(m.group(3), 'andika-400', pt)) + .6 * pt * PT) if m else 20
+                    its.append((w + 4, 2 * pt * 1.05 * PT + .5, None, None, None))
+                else:
+                    s = plain(c); w = tw(s, 'andika-400', pt) + 4
+                    if w > inner: its.append((w, lh('andika-400', pt), s, 'andika-400', pt))
+                    else: its.append((w, lh('andika-400', pt) * CAL['circ_lh'], None, None, None))
+            return flow(its, inner, 2, 2), []
+        if k == 'clk':
+            per = max(1, int((inner + 1) // 46))
+            r = math.ceil(a[1] / per)
+            return r * 45 + (r - 1) * 1, []
+        if k == 'pcx':
+            p = a[1]; n, ar = p['n'], p['ar']; c8 = (cw if cw is not None else inner + 6) - 8
+            if p['kind'] == 'stack':
+                return (n - 1) * 2 + CAL['pcx_rest'], [(n * min(c8, 40) / ar + (n - 1) * 2, n * min(c8, 150) / ar + (n - 1) * 2)]
+            if p['kind'] == 'p2':
+                r = math.ceil(n / 2); per = (c8 - 3) / 2
+                return (r - 1) * 2 + CAL['pcx_rest'], [(r * 20 / ar + (r - 1) * 2, r * min(per, 45) / ar + (r - 1) * 2)]
+            per = (c8 - (n - 1) * 3) / n
+            return CAL['pcx_rest'], [(25 / ar, max(min(per, 45) / ar, 25 / ar))]
+        if k == 'wl':
+            return 10 + .4, []
+        return 0, []
+
+    def height(self, W, gf=False, young=False):
+        """(height without drawings, [(minimum, full) of each drawing], too narrow) of the card W mm wide (outer width)."""
+        if gf: return self._fact_h(W, young), [], False
+        cw = W - 1                                     # clientWidth (inside the border)
+        inner = W - 7 if not any(a[0] == 'clk' for a in self.ans) else W - 4
+        dw = self.dw
+        if self.fact == 1:
+            return self._fact1(inner, dw, False, 3, 1.2) + 5 + CAL['fact1_add'], [], False
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', 15) if self.prompt else 1
+        ch = max(8, L * 15 * 1.2 * PT + .5)
+        rest, figs, narrow = 5 + ch + CAL['card_add'], [], False
+        for f in self.figs:
+            m, w, nw = fig_min(f, cw); rest += 1.2; figs.append((m + CAL['fig_add'], w + CAL['fig_add'])); narrow = narrow or nw
+        for a in self.ans:
+            h, fs = self.ans_h(a, inner, dw, cw=cw)
+            rest += 1.2 + h; figs += fs
+        return rest, figs, narrow
+
+    def _fact1(self, inner, dw, gf, cgap, rgap):
+        chw = 8 + 2.5 + tw(self.prompt)
+        its = []
+        for a in self.ans:
+            if a[0] == 'aline': its += self.aline_items(a[1], dw, gf)
+        minc = max([w if t is None else max(tw(x, f, p) for x in (t.split() or [''])) for w, h, t, f, p in its] or [0])
+        if chw + cgap + minc <= inner + .01:
+            rem = inner - chw - cgap
+            ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
+            return max(8, ah)
+        L = nlines(self.prompt, inner - 10.5)
+        ch = max(8, L * 15 * 1.2 * PT + .5)
+        ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
+        return ch + rgap + ah
+
+    def _fact_h(self, W, young):
+        inner = W - 5
+        dw = 20 if young else 12
+        if self.fact == 1:
+            return self._fact1(inner, dw, True, 2, .8) + 3.4 + CAL['gf_add']
+        L = nlines(self.prompt, inner - 10.5) if self.prompt else 1
+        ch = max(8, L * 15 * 1.2 * PT + .5)
+        ah = 0
+        for a in self.ans:
+            ah += self.ans_h(a, inner, dw, gf=True)[0]
+        return ch + .8 + ah + 3.4 + CAL['gf_add']
+
+
+# ------------------------------------------------------------------------------------------------ the page
+def _gf_height(cards, young):
+    n = 3 if young else 4
+    col = (BODY_W - (n - 1) * CAL['gap']) / n
+    occ, rows = {}, {}
+
+    def free(r, c, s): return c + s <= n and all((r, c + j) not in occ for j in range(s))
+    for cd in cards:
+        s = min(2 if cd.fact == 2 else 1, n)
+        r = 0
+        while True:
+            c = next((c for c in range(n) if free(r, c, s)), None)
+            if c is not None: break
+            r += 1
+        for j in range(s): occ[(r, c + j)] = 1
+        w = s * col + (s - 1) * CAL['gap']
+        rows[r] = max(rows.get(r, 0), cd.height(w, gf=True, young=young)[0])
+    hs = [rows[r] for r in sorted(rows)]
+    return sum(hs) + CAL['gap'] * (len(hs) - 1)
+
+
+def _grid_rows(cards, n):
+    """A review grid n to a row: (its height with the drawings at 0, its rows [[(rest, [(min, full)])]], too narrow)."""
+    col = (BODY_W - (n - 1) * CAL['gap']) / n
+    full = [cd.minw > col for cd in cards]
+    rows, cur, run, narrow = [], [], 0, False
+    for i, cd in enumerate(cards):
+        if full[i]:
+            if cur: rows.append(cur); cur = []
+            rows.append([(cd, BODY_W)]); run = 0; continue
+        run += 1
+        end = i == len(cards) - 1 or full[i + 1]
+        span = n - (run % n) + 1 if end and run % n else 1
+        cur.append((cd, span * col + (span - 1) * CAL['gap']))
+        if run % n == 0 or end: rows.append(cur); cur = []
+    if cur: rows.append(cur)
+    out, h0 = [], 0
+    for r in rows:
+        xs = []
+        for cd, w in r:
+            rest, figs, nw = cd.height(w)
+            narrow = narrow or nw; xs.append((rest, figs))
+        out.append(xs); h0 += max(x[0] for x in xs)
+    return h0 + CAL['gap'] * (len(rows) - 1), out, narrow
+
+
+def _grid_height(cards, n):
+    """(height with drawings at their minimum, any drawing too narrow) of a review grid n to a row."""
+    h0, rows, narrow = _grid_rows(cards, n)
+    return h0 + sum(max(r + sum(f[0] for f in fs) for r, fs in xs) - max(r for r, _ in xs) for xs in rows), narrow
+
+
+def _layout(used, rows, room):
+    """paper.js lay(): the need with every drawing at its minimum, whether it fits, and t, how far the drawings grow."""
+    def figH(f, h, cap): return max(f[0], min(h, f[1], cap))
+
+    def capOf(x, f, capped): return max(x[0] * (1 if capped else 2), f[0]) / len(x[1])
+
+    def total(h, capped):
+        a = 0
+        for xs in rows:
+            h0 = max(x[0] for x in xs)
+            h1 = max(x[0] + sum(figH(f, h, capOf(x, f, capped)) for f in x[1]) for x in xs)
+            a += h1 - h0
+        return used + a
+
+    need = total(0, True)
+    fits = need <= room + PX
+
+    def search(capped):
+        lo, hi = 0.0, 400.0
+        for _ in range(28):
+            mid = (lo + hi) / 2
+            if total(mid, capped) <= room: lo = mid
+            else: hi = mid
+        return lo
+    h, capped = search(True), True
+    if fits and total(400, True) <= room - 4: h, capped = search(False), False
+    grown, n = 0.0, 0
+    for xs in rows:
+        for x in xs:
+            for f in x[1]:
+                v = figH(f, h, capOf(x, f, capped)); grown += (v - f[0]) / (f[1] - f[0]) if f[1] > f[0] else 1; n += 1
+    return need, fits, grown / n if n else 1
+
+
+def _strip_height(items):
+    """The homework answer strip (student paper): 'Answers 1: 34 · 2: 83 ...' in Lexend 9 pt, wrapped, line-height 1.45."""
+    if not items: return 0
+    toks = [tw('Answers', 'lexend-700', 9) + 1.5]
+    for i, (n, a) in enumerate(items):
+        if i: toks.append(tw('·', 'lexend-400', 9))
+        toks.append(tw(f'{n}: {a}', 'lexend-400', 9))
+    sp = tw(' ', 'lexend-400', 9)
+    lines, cur = 1, 0.0
+    for t in toks:
+        if cur and cur + sp + t > BODY_W + .01: lines += 1; cur = t
+        else: cur = (cur + sp if cur else 0) + t
+    return .4 + 1.2 + lines * 9 * 1.45 * PT + CAL['strip_add']
+
+
+def _ans_text(it):
+    ch = it.get('choices') if isinstance(it.get('choices'), list) else []
+    a = it.get('answer')
+    i = a if isinstance(a, int) and not isinstance(a, bool) else -1
+    if 0 <= i < len(ch):
+        if it.get('kind') == 'circle':
+            return plain(it.get('paper_answer') or str(i + 1)) if is_svg(ch[i]) else plain(ch[i])
+        return 'ABCDEFGH'[i]
+    a = it.get('paper_answer') if it.get('paper_answer') not in (None, '') else a
+    return '' if a is None else plain(a)
+
+
+def paper_fit(P):
+    """The paper player's one-page fit for a paper JSON (awsaj-paper/1): need and room in mm, over = need - room."""
+    p = P.get('paper') or {}
+    g = str(p.get('grade') or '').upper()
+    young = g in ('PK', 'K')
+    secs = P.get('sections') or []
+    # the title's small line: subtitle · Awsaj Academy · the read-aloud note (Lexend 9 pt, the page's width)
+    note = 'The teacher reads every question aloud.' if (p.get('read_aloud_all') or young) else 'You may ask for any question to be read aloud.'
+    small = ' · '.join(x for x in (p.get('subtitle') or '', p.get('unit') or '', 'Awsaj Academy') if x) + ' · ' + note
+    room = CAL['room'] - CAL['small_line'] * nlines(small, BODY_W, 'lexend-400', 9)
+    blocks, grids = [], []
+    for s in secs:
+        cards = [Card(it, g) for it in s.get('items') or []]
+        if s.get('title'): blocks.append(CAL['sbar'])
+        gf = len(cards) >= 3 and all(c.fact for c in cards)
+        if gf: blocks.append(_gf_height(cards, young))
+        else: blocks.append(None); grids.append((len(blocks) - 1, cards))
+    if p.get('kind') == 'homework':
+        items = [it for s in secs for it in s.get('items') or []]
+        blocks.append(_strip_height([(it.get('n'), _ans_text(it)) for it in items]))
+    nG = len(grids)
+    combos = [[3 if (k >> i) & 1 else 2 for i in range(nG)] for k in range(1 << nG)] if 0 < nG <= 4 else [[2] * nG, [3] * nG]
+    res = []
+    for cmb in combos:
+        bl, rows, narrow = list(blocks), [], False
+        for (i, cards), n in zip(grids, cmb):
+            h0, rs, nw = _grid_rows(cards, n); bl[i] = h0; rows += rs; narrow = narrow or nw
+        used = sum(bl) + CAL['gap'] * (len(bl) - 1) + CAL['margin']
+        need, fits_, t = _layout(used, rows, room)
+        res.append({'need': need, 'room': room, 'over': need - room, 'narrow': narrow, 'ok': fits_ and not narrow, 't': t,
+                    'cols': ''.join(map(str, cmb))})
+    # paper.js best(): the first mix, replaced by a mix that fits (where the first does not) or lets the drawings grow more
+    r = res[0]
+    for x in res[1:]:
+        if x['ok'] and (not r['ok'] or x['t'] > r['t'] + .02): r = x
+    # a paper that fits nowhere keeps the first mix (every block 2 to a row) and goes onto 2 pages
+    return dict(r, fits=r['ok'], combos=res)
+
+
+def over_mm(P):
+    """What the paper is over one page (mm; 0 = it fits)."""
+    r = paper_fit(P)
+    return 0.0 if r['fits'] else round(max(r['over'], 0.1), 1)
+
+
+# The model is under the browser by more than 3 mm on about 2% of the measured papers (pagecount-g3-all.txt), so the
+# scheduler leans over: it keeps swapping while a paper has less than LEAN mm to spare.
+LEAN = 8
+
+
+def tightness(P):
+    """mm over the room in the paper's tightest layout without a too-narrow drawing (negative: room to spare). It is
+    at most 0 when the paper fits (to the browser's 1 px); the scheduler's swaps lower it."""
+    r = paper_fit(P)
+    xs = [x['over'] for x in r['combos'] if not x['narrow']]
+    return min(xs) if xs else r['over']
+
+
+def card_mm(it, grade, W=95):
+    """A player item's height (mm) in a card W mm wide (outer), its drawings at their minimum size."""
+    rest, figs, _ = Card(it, grade).height(W)
+    return rest + sum(f[0] for f in figs)
+
+
+# ------------------------------------------------------------------------------------------------ pilot HTML rows
+# The pilot HTML pages (render.warm_page, home_page) still size their card rows with this older fixed-width model.
+PAGE = 297 - 10 - 12 - 2
+HEAD = 30.5
+SEC = 10
+BAND = 13.5
+FAM = 9.5
+BOXMM = DIGIT_MM
+DEFAULT_PIC = 22
 
 
 def chars_per_line(card_mm, px=21):
-    return max(8, int(card_mm / (px * .2646 * .5)))       # Andika averages about half an em per character
+    return max(8, int(card_mm / (px * .2646 * .5)))
 
 
 def lines(text, card_mm, px=21):
@@ -30,7 +654,6 @@ def lines(text, card_mm, px=21):
 
 
 def card_need(it, card_mm, grade, home=False):
-    """The height (mm) a card needs: number and padding, prompt lines, its picture at min_h_mm, its answer."""
     a = it['answer']; t = a['type']
     need = 6.5 + lines(it.get('prompt', ''), card_mm, 19 if home else 21) * (6.5 if home else 7.2)
     pic = it.get('min_h_mm') or (DEFAULT_PIC if it.get('picture') else 0)
@@ -60,7 +683,7 @@ def fact_need(f, card_mm, grade, support, box=None):
 
 
 def home_box(grade):
-    return 20 if grade in ('PK', 'K') else 12              # homework facts: the 1.2 cm minimum from G1
+    return 20 if grade in ('PK', 'K') else 12
 
 
 def facts_height(facts, grade, support, cols, box=None):
@@ -74,7 +697,6 @@ def home_cols(grade, nf):
 
 
 def home_rows(H):
-    """(available mm for the two card rows, [this-year need, before need]) for a homework paper."""
     g, sup = H['grade'], H['level'] == 'Support'
     fh = facts_height(H['facts'], g, sup, home_cols(g, len(H['facts'])), home_box(g))
     avail = PAGE - HEAD - 3 * SEC - FAM - fh
@@ -85,8 +707,7 @@ def home_rows(H):
 
 def warm_rows(W):
     g, sup = W['grade'], W['level'] == 'Support'
-    n = len(W['facts'])
-    fh = facts_height(W['facts'], g, sup, n)
+    fh = facts_height(W['facts'], g, sup, len(W['facts']))
     avail = PAGE - HEAD - BAND - fh - 3 - 2.5 - 2
     cards = W['cards']
     need = [max(card_need(c, 88, g) for c in cards[i:i + 2]) for i in range(0, len(cards), 2)]
@@ -94,7 +715,7 @@ def warm_rows(W):
 
 
 def share(avail, need):
-    """Row heights: each row gets its need, and the spare room is shared out equally."""
+    """Row heights for the pilot HTML: each row gets its need, and the spare room is shared out equally."""
     spare = avail - sum(need)
     return [n + spare / len(need) for n in need]
 
