@@ -285,4 +285,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 1. G5 factor pairs: keep the fixed rows with "Some rows may be empty." (no "write 0").
 2. PK "First 4 ducks. Now 1." change problems: regenerate them with counters (`addsub_change`).
 3. Two-part problems ("Find 10 less and 10 more than 32"): **C, one card with one number line**, the start number in the middle, a -10 hop and a +10 hop, the answer boxes where each hop lands (mockup `handoff/mockups/coord-grid/two-part-problems.png`). Use the same idea for other two-part problems where one picture shows both parts.
-4. Long number sentences on small cards: **wrap** onto a second line, only between boxes, never splitting a number.
+4. Long number sentences on small cards: an addition or subtraction with big numbers (like 4,527 + 1,386) is **written as column addition or subtraction** (in grades that have learned the column method); other long lines **wrap** onto a second line, only between boxes, never splitting a number.
