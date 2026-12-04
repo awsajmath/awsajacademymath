@@ -21,8 +21,8 @@ from . import scheduler as S
 from . import steps as STEPS
 
 ROOT = os.path.abspath(os.path.join(D.KIT, '..', '..'))
-OUT = os.path.join(ROOT, 'handoff', 'warmup-audit', 'pilot')
-FONTS = '../../../../../lessons/_kit/fonts'
+OUT = os.environ.get('WARMUP_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '_cache', 'out')   # not committed
+FONTS = 'file://' + os.path.join(ROOT, 'lessons', '_kit', 'fonts')
 BLUE, ORANGE, PURPLE, GREEN, RED = '#1F4E8C', '#D9731A', '#6B4FBB', '#2E7D32', '#C62828'
 BOXMM = {'PK': 20, 'K': 20, 'G1': 15, 'G2': 15, 'G3': 12, 'G4': 12, 'G5': 12}
 PART = {'recent': 'This year: recent lesson', 'earlier': 'Earlier this year', 'before': 'Earlier years, another domain',
@@ -91,6 +91,8 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .look{border:1.6px dashed BLUE;border-radius:3mm;padding:1.5mm 4mm;display:flex;align-items:center;gap:5mm;font-size:20px}
 .look .lb{font-family:Lexend;font-weight:700;color:BLUE;font-size:15px}
 .fam{margin-top:auto;border-top:1.5px dashed #999;padding-top:1.5mm;display:flex;gap:5mm;align-items:center;font-size:13px;color:#444}
+.fi{display:inline-flex;align-items:center;gap:1mm;font-size:12.5px}
+.fi b{font-weight:700}
 .fold{flex:1;transform:rotate(180deg);font-size:11px;color:#666;text-align:right;white-space:nowrap;overflow:hidden}
 .foot{position:absolute;left:11mm;right:11mm;bottom:3.5mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
 .tw{font-size:13px;line-height:1.4}
@@ -102,7 +104,37 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .tw th{background:#eef2f8;font-family:Lexend;font-size:11px}
 .opts{display:flex;flex-wrap:wrap;gap:1.5mm;margin:1mm 0 2mm}
 .opts span{border:1.3px solid BLUE;color:BLUE;border-radius:8px;padding:.4mm 2.4mm;font-size:11px}
+.work{display:flex;flex-direction:column;flex:1;min-height:0;font-size:22px}
+.work .vis svg{max-width:100%;height:auto;max-height:24mm;width:auto}
+.fillg .work .vis{flex:1 1 0;min-height:0}
+.fillg .work .vis svg{height:100%;width:auto;max-width:100%;max-height:100%}
+.work p{margin:1mm 0;text-align:center}
+.work p.big{font-size:24px}
+.work .box{display:inline-flex;min-width:13mm;height:11mm;border:2.5px solid #222;border-radius:3px;vertical-align:middle;margin:0 1mm;align-items:center;justify-content:center;color:RED;font-weight:700;padding:0 1.5mm}
+.work .choices{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:3mm}
+.work .ch,.work .pick{display:inline-block;padding:.5mm 3mm;border:3px solid transparent;border-radius:40%}
+.work .ch.ok,.work .pick.ok{border-color:RED}
+.work .wline{border-bottom:1.6px solid #222;height:9mm;margin:1mm 4mm}
+.work .sfrac,.frb{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05}
+.work .fn{border-bottom:2px solid #111;padding:0 1mm}
+.anote{color:RED;font-size:15px;text-align:center;margin-top:1mm}
+.frb .jb:first-child{margin-bottom:1.2mm}
+.frb hr{width:100%;border:0;border-top:2.5px solid #111;margin:0 0 1.2mm}
+.unit{font-size:24px;margin:0 1.5mm;align-self:center}
+.comp{display:flex;justify-content:center;align-items:center;margin:1mm 0}
+.comp svg{max-width:100%;height:auto}
+.fillg .comp{flex:1 1 0;min-height:0}
+.fillg .comp svg{height:100%;width:auto;max-width:100%;max-height:100%}
 """.replace('BLUE', BLUE).replace('RED', RED).replace('FONTS', FONTS)
+
+_EYE = ('<svg viewBox="0 0 40 24" width="30" height="18"><path d="M2 12 Q20 -4 38 12 Q20 28 2 12Z" fill="#fff" stroke="#222" stroke-width="2.2"/>'
+        '<circle cx="20" cy="12" r="6" fill="#1F4E8C"/><circle cx="21.5" cy="10.5" r="1.8" fill="#fff"/></svg>')
+_PEN = ('<svg viewBox="0 0 40 24" width="30" height="18"><g transform="rotate(-20 20 12)"><rect x="4" y="8" width="24" height="8" fill="#f2c300" stroke="#222" stroke-width="1.8"/>'
+        '<polygon points="28,8 36,12 28,16" fill="#f4d9a6" stroke="#222" stroke-width="1.8"/><rect x="1" y="8" width="4" height="8" fill="#e88" stroke="#222" stroke-width="1.8"/></g></svg>')
+_TWO = ('<svg viewBox="0 0 40 24" width="30" height="18"><circle cx="12" cy="6" r="4.5" fill="#D9731A"/><path d="M4 23 Q12 9 20 23Z" fill="#D9731A"/>'
+        '<circle cx="28" cy="9" r="3.6" fill="#2E7D32"/><path d="M21.5 23 Q28 12 34.5 23Z" fill="#2E7D32"/></svg>')
+FAMILY = (f'<span class="fi">{_EYE}<b>Look</b></span><span class="fi">{_PEN}<b>Write</b></span><span class="fi">{_TWO}<b>Together</b></span>'
+          '<span class="fi" style="font-size:11px;color:#666">answers&nbsp;↓&nbsp;fold&nbsp;under</span>')
 
 OPTS = ['Additional supports', 'ELL access', 'Tier 2-3 access', 'Concrete / visual access', 'No writing access', 'Show steps', 'Show answer']
 
@@ -115,7 +147,7 @@ def boxes(value, size, key):
     """One joined box per number (DESIGN_RULES 1, Option 2)."""
     cells, comma = [], False
     for ch in value:
-        if ch in ',.':
+        if ch in ',.:':
             comma = ch; continue
         div = '' if not cells else 'border-left:2px dashed #888;'
         cm = f'<span class="cm" style="font-size:{size * 3.1:.0f}px">{comma}</span>' if comma else ''
@@ -124,7 +156,7 @@ def boxes(value, size, key):
     return f'<span class="jb">{"".join(cells)}</span>'
 
 
-def ndig(v): return len(re.sub(r'[,.]', '', v))
+def ndig(v): return len(re.sub(r'[,.:]', '', v))
 
 
 def fit_svg(s, maxw_px, maxh_px, minw_px=0):
@@ -209,7 +241,92 @@ def facts_row(facts, grade, key, cols=None, pich=46):
     return out
 
 
-def card_html(n, it, size, key, w_mm, h_px=150):
+def _wh(svg_s):
+    m = re.search(r'viewBox="([-0-9.]+) ([-0-9.]+) ([0-9.]+) ([0-9.]+)"', svg_s)
+    if m: return float(m.group(3)), float(m.group(4))
+    m = re.search(r'width="([0-9.]+)" height="([0-9.]+)"', svg_s)
+    return (float(m.group(1)), float(m.group(2))) if m else (100.0, 100.0)
+
+
+def composite(opts, right, key, box_aspect, stack=None):
+    """Picture choices to circle, drawn as ONE picture at ONE scale (same-size things stay the same size, so they can be
+    compared), in the grid (1 row, 1 column, or rows of 2 or 3) that covers most of the card. Stacked things (two
+    pencils to compare) are one column starting at one left line. The key rings the right one in red."""
+    whs = [_wh(o) for o in opts]
+    k = len(opts)
+    cw, ch = max(w for w, h in whs), max(h for w, h in whs)
+    gap = .16 * min(cw, ch) + 8; pad = 14
+    def lay(cols):
+        rows = -(-k // cols)
+        return cols, rows, cols * cw + (cols - 1) * gap + 2 * pad, rows * ch + (rows - 1) * gap + 2 * pad
+    def cover(L):
+        W, H = L[2], L[3]; sc = min(box_aspect / W, 1 / H); return W * H * sc * sc / box_aspect
+    cols, rows, W, H = lay(1) if stack else max((lay(c) for c in range(1, k + 1)), key=cover)
+    body = ''
+    for i, (o, (w, h)) in enumerate(zip(opts, whs)):
+        r_, c_ = divmod(i, cols)
+        n_in_row = min(cols, k - r_ * cols)
+        x0 = pad + (cols - n_in_row) * (cw + gap) / 2                      # a short last row is centered
+        ox = pad + c_ * (cw + gap) if stack else x0 + c_ * (cw + gap) + (cw - w) / 2
+        if stack: ox = pad
+        oy = pad + r_ * (ch + gap) + (ch - h) / 2
+        inner = re.sub(r'^<svg\b[^>]*>', '', o.strip()); inner = re.sub(r'</svg>\s*$', '', inner)
+        vb = re.search(r'viewBox="([^"]+)"', o)
+        body += f'<svg x="{ox:.1f}" y="{oy:.1f}" width="{w:.1f}" height="{h:.1f}" viewBox="{vb.group(1) if vb else f"0 0 {w} {h}"}">{inner}</svg>'
+        if key and i == right:
+            body += f'<rect x="{ox - gap / 2 + 2:.1f}" y="{oy - gap / 2 + 2:.1f}" width="{w + gap - 4:.1f}" height="{h + gap - 4:.1f}" rx="16" fill="none" stroke="{RED}" stroke-width="5"/>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:.1f} {H:.1f}" width="{W:.0f}" height="{H:.0f}">{body}</svg>'
+
+
+def fraction_boxes(v, size, key):
+    whole, frac = (v.split(' ') + [''])[:2] if ' ' in v else ('', v)
+    n, d = frac.split('/')
+    fb = f'<span class="frb">{boxes(n, size, key)}<hr>{boxes(d, size, key)}</span>'
+    return (boxes(whole, size, key) + '&nbsp;' if whole else '') + fb
+
+
+def ans_line(a, size, key, w_mm):
+    t = a['type']
+    if t == 'fraction':
+        return f'<div class="ans">{fraction_boxes(a["value"], min(size, 11), key)}</div>'
+    nd = ndig(a['value'])
+    extra = (len(a.get('unit') or '') + len(a.get('prefix') or '')) * 4.5
+    bx = min(size, (w_mm - 14 - extra) / max(nd, 1))
+    pre = f'<span class="unit">{esc(a["prefix"])}</span>' if a.get('prefix') else ''
+    post = f'<span class="unit">{esc(a["unit"])}</span>' if a.get('unit') else ''
+    return f'<div class="ans">{pre}{boxes(a["value"], bx, key)}{post}</div>'
+
+
+def work_html(a, key):
+    w = a['work']
+    if key:
+        ba = iter(a.get('box_answers') or [])
+        w = re.sub(r'<span class="box" data-n="(\d+)"></span>', lambda m: _wbox(int(m.group(1)), next(ba, ''), True), w)
+        k = [0]
+        def ring(m, cls):
+            i = k[0]; k[0] += 1
+            ok = (cls == 'ch' and plain_t(m.group(1)) == plain_t(a['value'])) or (cls == 'pick' and i in (a.get('pick_answers') or []))
+            return f'<span class="{cls}{" ok" if ok else ""}">{m.group(1)}</span>'
+        w = re.sub(r'<span class="ch">(.*?)</span>', lambda m: ring(m, 'ch'), w, flags=re.S)
+        k[0] = 0
+        w = re.sub(r'<span class="pick">(.*?)</span>', lambda m: ring(m, 'pick'), w, flags=re.S)
+        if not a.get('box_answers') and a['kind'] != 'circle' and not a.get('pick_answers'):
+            w += f'<div class="anote">Answer: {esc(a["full"])}</div>'
+    else:
+        w = re.sub(r'<span class="box" data-n="(\d+)"></span>', lambda m: _wbox(int(m.group(1)), '', False), w)
+    return f'<div class="work">{w}</div>'
+
+
+def _wbox(n, v, key):
+    """A Check's answer box: the joined digit box (n digit spaces), or a plain box for a word or sign (n = 0)."""
+    if n and (not v or ndig(v) == n): return boxes(v if v else 'x' * n, 12, key and bool(v))
+    return f'<span class="box">{esc(v) if key else ""}</span>'
+
+
+def plain_t(h): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h or ''))).strip().lower()
+
+
+def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
     a = it['answer']; t = a['type']
     maxw = w_mm * 3.6
     q = f'<div class="q">{esc(it["prompt"])}</div>' if t != 'sign' else ''
@@ -219,24 +336,26 @@ def card_html(n, it, size, key, w_mm, h_px=150):
         elif it['skill'] == 'shape': ph, pw = h_px * .75, maxw * .6
         else: ph, pw = h_px * .8, maxw * .92
         pic = f'<div class="vis">{fit_svg(it["picture"], pw, ph)}</div>'
-    if t == 'digits':
-        nd = ndig(a['value'])
-        bx = min(size, (w_mm - 14) / nd)
-        body = q + pic + f'<div class="ans">{boxes(a["value"], bx, key)}</div>'
+    if t in ('digits', 'fraction'):
+        body = q + pic + ans_line(a, size, key, w_mm)
     elif t == 'choice':
         opts = ''.join(f'<div class="opt"><span class="lt{" ok" if key and i == a["right"] else ""}">{"ABC"[i]}</span>{esc(o)}</div>'
                        for i, o in enumerate(a['options']))
         body = q + pic + f'<div class="ch">{opts}</div>'
     elif t == 'circle':
-        k = len(a['options'])
-        each = (maxw - 26 * k) / k
-        cells = ''
-        for i, o in enumerate(a['options']):
-            o2 = fit_svg(o, each if not a.get('stack') else maxw * .7, h_px * (0.7 if not a.get('stack') else .28)) if o.startswith('<svg') else o
-            cells += f'<div class="{"ok" if key and i == a["right"] else ""}">{o2}</div>'
-        body = q + f'<div class="circ{" stack" if a.get("stack") else ""}">{cells}</div>'
+        if all(str(o).lstrip().startswith('<svg') for o in a['options']):
+            comp = composite(a['options'], a['right'], key, box_aspect, stack=True if a.get('stack') else None)
+            body = q + f'<div class="comp">{fit_svg(comp, maxw, h_px)}</div>'
+        else:
+            cells = ''
+            for i, o in enumerate(a['options']):
+                o2 = fit_svg(o, (maxw - 26 * len(a['options'])) / len(a['options']), h_px * .7) if str(o).startswith('<svg') else o
+                cells += f'<div class="{"ok" if key and i == a["right"] else ""}">{o2}</div>'
+            body = q + f'<div class="circ">{cells}</div>'
     elif t == 'sign':
         body = '<div class="q">Write &lt;, &gt; or =.</div>' + f'<div class="sign">{a["left"]:,} <span>{esc(a["value"]) if key else ""}</span> {a["right_n"]:,}</div>'
+    elif t == 'work':
+        body = q + work_html(a, key)
     else:
         body = q
     return f'<div class="card"><span class="n">{n}</span>{body}</div>'
@@ -263,7 +382,7 @@ def warm_page(W, key):
     nf = len(W['facts'])
     score = f'<span class="score">✓ <b>{nf if key else ""}</b> / {nf}</span>'
     body = f'<div class="band" style="background:{ORANGE}">Quick facts{score}</div>' + facts_row(W['facts'], g, key)
-    cards = ''.join(card_html(nf + i + 1, c, size, key, 88, 215) for i, c in enumerate(W['cards']))
+    cards = ''.join(card_html(nf + i + 1, c, size, key, 88, 215, 1.45) for i, c in enumerate(W['cards']))
     body += f'<div class="grid fillg" style="margin-top:1mm">{cards}</div>'
     return page('Warm-up', W['title'], W['level'], body, key, f'{W["level"]}{" · key" if key else ""}')
 
@@ -278,24 +397,23 @@ def home_page(H, key):
     n0 = nf
     ty = H['this_year']; bf = H['before']
     body += f'<div class="sec"><span class="t" style="background:{GREEN}">2</span>This year</div>'
-    body += f'<div class="grid g3">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp) for i, c in enumerate(ty)) + '</div>'
+    body += f'<div class="grid g3 fillg">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp, 58 * 3.6 / hp) for i, c in enumerate(ty)) + '</div>'
     body += f'<div class="sec"><span class="t" style="background:{PURPLE}">3</span>Before</div>'
     cls = 'g3' if len(bf) == 3 else ''
     w = 58 if len(bf) == 3 else 88
-    body += f'<div class="grid {cls}">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp) for i, c in enumerate(bf)) + '</div>'
+    body += f'<div class="grid {cls} fillg">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp, w * 3.6 / hp) for i, c in enumerate(bf)) + '</div>'
     answers = [f['answer'] for f in H['facts']] + [ans_text(c) for c in ty + bf]
     fold = '  '.join(f'{i + 1}: {a}' for i, a in enumerate(answers))
-    body += (f'<div class="fam"><span>👀 ✏️ 👫</span><span style="border:1.5px solid #999;width:10mm;height:10mm;display:inline-flex;'
-             f'align-items:center;justify-content:center;font-size:9px">QR</span><span class="fold">{esc(fold)}</span></div>')
+    body += (f'<div class="fam">{FAMILY}<span class="fold">{esc(fold)}</span></div>')
     return page('Homework', H['title'], H['level'], body, key, None)
 
 
 def ans_text(c):
     a = c['answer']
-    if a['type'] == 'digits': return a['value']
+    if a['type'] == 'digits': return (a.get('prefix') or '') + a['value'] + (' ' + a['unit'] if a.get('unit') else '')
     if a['type'] == 'choice': return 'ABC'[a['right']]
     if a['type'] == 'circle': return ['1st', '2nd', '3rd', '4th'][a['right']]
-    if a['type'] == 'sign': return a['value']
+    if a['type'] in ('sign', 'fraction', 'work'): return a['value']
     return ''
 
 
@@ -397,11 +515,28 @@ def _item(n, c, slug, kind):
     a = c['answer']; t = a['type']
     it = {'id': f'{slug}-{kind}-{n}', 'n': n, 'prompt': c['prompt'], 'read_aloud': f'Say: "{c["read_aloud"]}"',
           'source_lesson': {'title': c['source_title'], 'url': f'lessons/{c["source_step"]}/' if c.get('source_step') else None, 'problem': PART[c['part']]},
-          'teacher': {'say': c['teacher']['say'], 'if_stuck': c['teacher']['stuck'] + f' Reteach: {c["reteach"]}.'},
+          'teacher': {'say': c['teacher']['say'], 'if_stuck': (c['teacher'].get('stuck') or 'Read it together. Show it with objects or a drawing.') + f' Reteach: {c["reteach"]}.',
+                      'ell': c['teacher'].get('ell') or 'Point to the picture and say the question slowly. Accept pointing or one word.',
+                      'tier2': c['teacher'].get('tier2') or 'Use the Support paper. Build it with objects first, then answer.'},
           'part': c['part']}
     if c.get('picture'): it['svg'] = c['picture']
     if t == 'digits':
-        it.update(kind='number', boxes=ndig(a['value']), answer=a['value'], paper_answer=a['value'])
+        v = a['value']
+        k = 'time' if ':' in v else 'money' if a.get('prefix') in ('$', 'QR') or a.get('unit') in ('¢', 'QR') else 'measure' if a.get('unit') else 'number'
+        it.update(kind=k, boxes=ndig(v), answer=v, paper_answer=v)
+        if a.get('unit') or a.get('prefix'):
+            it['answer_line'] = ((a.get('prefix') or '') + ' ___ ' + (a.get('unit') or '')).strip()
+            it['answer_full'] = ans_text(c)
+    elif t == 'fraction':
+        it.update(kind='fraction', answer=a['value'], paper_answer=a['value'])
+    elif t == 'work':
+        it.update(kind={'circle': 'circle', 'number': 'number'}.get(a['kind'], 'text'), work=a['work'], answer=a['value'],
+                  paper_answer=a['value'], answer_full=a['full'])
+        if a.get('choices'): it['choices'] = a['choices']
+        if a.get('box_answers'): it['box_answers'] = a['box_answers']
+        if a.get('pick_answers'): it['pick_answers'] = a['pick_answers']
+        if a['kind'] == 'number' and len(a.get('box_answers') or []) == 1: it['boxes'] = ndig(a['value'])
+        it['nowrite'] = {'mode': 'point' if a.get('choices') or a.get('pick_answers') else 'say'}
     elif t == 'choice':
         it.update(kind='choice', choices=a['options'], answer=a['options'][a['right']], paper_answer='ABC'[a['right']],
                   mistakes={o: c['mistakes'] for i, o in enumerate(a['options']) if i != a['right']})
@@ -411,8 +546,14 @@ def _item(n, c, slug, kind):
     elif t == 'sign':
         it.update(kind='text', answer_line=f'{a["left"]:,} ___ {a["right_n"]:,}', answer=a['value'], paper_answer=a['value'])
     it['mistakes'] = it.get('mistakes') or c['mistakes']
-    st = STEPS.steps_item(c)
+    if c.get('steps'): st = c['steps']
+    elif t == 'work':
+        st = [STEPS.S(f'Box {i + 1}.', x) for i, x in enumerate(a.get('box_answers') or [])] + [STEPS.S('The answer.', a['full'])]
+    else:
+        try: st = STEPS.steps_item(c)
+        except Exception: st = [STEPS.S('The answer.', ans_text(c))]
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
+    if c.get('fallback'): it['fallback'] = True
     return it
 
 
@@ -540,12 +681,27 @@ document.addEventListener('click', function (e) {
 </script></body></html>"""
 
 
+def main(argv):
+    """python3 -m warmup.render [--out DIR] [--grade G2] [--bank cpv] [--json-only] [slug ...]
+    Default: every lesson. Writes <out>/papers/<slug>/ (HTML for checks and screenshots, JSON for landing)."""
+    from . import catalog as C
+    out, grade, bank, slugs = OUT, None, None, []
+    it = iter(argv)
+    for a in it:
+        if a == '--out': out = os.path.abspath(next(it))
+        elif a == '--grade': grade = next(it)
+        elif a == '--bank': bank = next(it)
+        else: slugs.append(a)
+    slugs = slugs or C.slugs(grade, bank)
+    bad = []
+    for s_ in slugs:
+        try: build(s_, out)
+        except Exception as e:
+            bad.append(f'{s_}: {type(e).__name__}: {e}')
+    print('built', len(slugs) - len(bad), 'lessons into', os.path.join(out, 'papers'), f'; {len(bad)} failed')
+    for b in bad: print('  FAILED', b)
+    return 1 if bad else 0
+
+
 if __name__ == '__main__':
-    slugs = sys.argv[1:] or [s for s, _, _ in D.cpv_lessons()]
-    for s in slugs: build(s)
-    if not sys.argv[1:]:
-        # samples: G4 and G5 papers printed in a division week (÷ sign, fraction bar and long division bracket mixed)
-        build('g4-round-within-100000', week=25, folder='samples')
-        build('g5-powers-of-10', week=10, folder='samples')
-    index()
-    print('built', len(slugs), 'lessons into', OUT)
+    sys.exit(main(sys.argv[1:]))

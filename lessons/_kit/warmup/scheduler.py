@@ -1,21 +1,25 @@
-"""The spacing scheduler (replaces the switched-off, broken lessons/_kit/spaced.py; Tim's 4 Dec decisions).
+"""The spacing scheduler for every lesson (warmups-all; Tim's 4 Dec decisions). Replaces lessons/_kit/spaced.py.
 
-One Warm-up and one Homework per LESSON, the same whatever the pacing. To keep "recent" and "earlier this year" true
-for every pacing, only steps taught before this lesson in ALL pacings that have it are used (data.taught_before).
+One Warm-up and one Homework per LESSON (935 lessons, catalog.py), the same whatever the pacing. "Before this lesson" is
+true in every pacing that has the lesson (catalog.before -> data.taught_before); a lesson off the calendar (enrichment)
+uses its White Rose block's Standard week.
 
 Warm-up (per level, Core and Support):
-  Quick facts row: 6 (Core) or 4 (Support) facts from the fluency sequence for the school week (fluency.quick_facts).
-  Card 1  recent:            the nearest earlier step of this unit (taught in every pacing).
-  Card 2  earlier this year:  a step at least 4 weeks earlier in every pacing, another strand if there is one;
-                              early in the year, the previous grade instead.
-  Card 3  earlier years:     another domain, from an earlier grade; domains rotate along the unit.
-  Card 4  today's prerequisite (the old Check, decision 4): prereq.json `requires`, cross-grade first; its
-                              decision point names the reteach lesson.
-Homework: Facts (Core 8, Support 6) + This year (today, recent, prerequisite) + Before (Core 3, Support 2 domains).
+  Quick facts row: 6 (Core) or 4 (Support) from the fluency sequence for the school week (fluency.quick_facts).
+  Card 1  earlier this year:  the nearest earlier lesson of the same strand (this unit), else the nearest lesson.
+  Card 2  earlier this year:  a lesson at least 4 weeks earlier, ANOTHER strand when there is one; early in the year, a
+                              review card on last year's content instead.
+  Card 3  earlier years and other domains: a review card from another bank on an earlier grade's content (rotating).
+  Card 4  today's prerequisite: the lesson's own Check (decision 4; checkcard.py), else a question on the prereq.json step.
+Homework: Facts (Core 8, Support 6; PK and K 6 and 4) + This year 3 (today, recent, the Check) + Before (Core 3, Support 2)
+from 3 or 2 different domains, none the warm-up's.
 Everything is seeded by the lesson slug, so the same lesson always gives the same paper.
 """
 import random
 
+from . import bank as B
+from . import catalog as C
+from . import checkcard as K
 from . import data as D
 from . import fluency as F
 from . import items as I
@@ -28,128 +32,144 @@ def gprev(g, k=1):
     return G[i] if i >= 0 else None
 
 
-def step_item(step, level, rng, part):
-    """A question for a step: its CPV skill if it is a CPV step, else the generator of its strand's domain."""
-    P = D.prereq()
-    s = P.get(step)
-    if not s: return None
-    g, t = s['grade'], s['title']
-    if s['strand'] == 'Counting and Place Value':
-        it = I.cpv(I.skill_of(t), g, level, I.bound_of(t, g), rng, t)
-    else:
-        dom = I.STRAND_DOMAIN.get(s['strand']) or 'addsub'
-        if dom not in I.domains_for(g): dom = I.domains_for(g)[0]
-        it = I.other(dom, g, level, rng)
-    it.update(part=part, source_step=step, source_title=t, source_grade=g, reteach=t)
+def _tag(it, part, step=None, title=None, grade=None, reteach=None):
+    it.update(part=part, source_step=step, source_title=title, source_grade=grade, reteach=reteach or title)
     return it
 
 
+def step_item(step, level, rng, part):
+    """A question on a lesson's content (its bank and skill)."""
+    if step not in C.rows(): return None
+    r = C.row(step)
+    it = B.lesson_item(step, level, rng)
+    return _tag(it, part, step, r['title'], r['grade'])
+
+
 def recent_step(slug):
-    before = D.taught_before(slug)
-    prev = [s for s in D.previous_in_unit(slug) if s in before]
-    if prev: return prev[0]
-    if before: return before[0]
-    ch = D.prereq().get(slug, {}).get('chain') or []
-    return ch[0]['step'] if ch else None
+    bf = C.before(slug)
+    if not bf: return None
+    bank = C.row(slug)['bank']
+    same = [s for s in bf if C.row(s)['bank'] == bank]
+    # the unit's previous lesson when it is on the calendar
+    prev = [s for s in D.previous_in_unit(slug) if s in bf]
+    return (prev or same or bf)[0]
 
 
 def prereq_step(slug):
     s = D.prereq().get(slug, {})
-    req = s.get('requires') or []
+    req = [r for r in (s.get('requires') or []) if r in C.rows()]
     kinds = s.get('requires_kind') or {}
     cross = [r for r in req if kinds.get(r) == 'cross-grade']
-    return (cross or req or [None])[0]
+    if cross or req: return (cross or req)[0]
+    bf = [x for x in C.before(slug) if C.row(x)['bank'] == C.row(slug)['bank']]
+    return bf[0] if bf else None
 
 
 def earlier_this_year(slug, avoid):
-    cands = [s for s in D.taught_before(slug, min_weeks=4) if s not in avoid]
-    P = D.prereq()
-    other = [s for s in cands if P.get(s, {}).get('strand') != 'Counting and Place Value']
-    return (other or cands or [None])[0]
+    cands = [s for s in C.before(slug, min_weeks=4) if s not in avoid]
+    bank = C.row(slug)['bank']
+    other = [s for s in cands if C.row(s)['bank'] != bank]
+    pool = other or cands
+    if not pool: return None
+    return pool[_idx(slug) % min(3, len(pool))]       # one of the 3 nearest, so neighbouring lessons differ
 
 
-def lesson_index(slug):
-    for i, (s, _, _) in enumerate(D.cpv_lessons()):
-        if s == slug: return i
-    return 0
+def _idx(slug):
+    return sum(map(ord, slug))
 
 
-def before_items(slug, g, level, k, rng, avoid_domains=()):
-    """k long-term questions from DIFFERENT domains, from earlier grades (or earlier this year for PK)."""
-    idx = lesson_index(slug)
-    out, used = [], set(avoid_domains)
-    for back in (1, 2, 1, 2, 0):
+def review_items(slug, g, level, k, rng, avoid=()):
+    """k long-term review questions from DIFFERENT banks and domains, on an earlier grade's content (PK: its own)."""
+    out, used = [], set(avoid)
+    bank = C.row(slug)['bank']
+    i0 = _idx(slug)
+    for back in (1, 2, 1, 3, 0, 0):
         gg = gprev(g, back) if back else g
         if not gg: continue
-        doms = [d for d in I.domains_for(gg) if d not in used]
+        doms = [(b, d) for b, d in B.review_domains(gg, exclude_banks={bank}) if b not in used and d not in used]
+        if not doms: doms = [(b, d) for b, d in B.review_domains(gg) if b not in used and d not in used]
         if not doms: continue
-        d = doms[(idx + len(out)) % len(doms)]
-        used.add(d)
-        it = I.other(d, gg, level, rng)
-        it.update(part='before', source_step=None, source_title=f'{I.DOMAIN_NAME[d]} ({gg})', source_grade=gg,
-                  reteach=f'{gg} {I.DOMAIN_NAME[d].lower()} lessons')
-        out.append(it)
+        b, d = doms[(i0 + 3 * len(out)) % len(doms)]
+        used.update({b, d})
+        it = B.review_item(b, d, gg, level, rng)
+        name = B.domain_name(b, d)
+        out.append(_tag(it, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons'))
         if len(out) == k: break
     return out
 
 
+def check_card(slug, level, which, rng):
+    it = K.first_usable(slug, which)
+    if it:
+        it['level'] = level
+        return _tag(it, 'prereq', slug, f'{C.row(slug)["title"]}: Check', C.row(slug)['grade'],
+                    reteach=C.row(prereq_step(slug))['title'] if prereq_step(slug) else C.row(slug)['title'])
+    ps = prereq_step(slug)
+    return step_item(ps, level, rng, 'prereq') if ps else None
+
+
 def warmup(slug, level, week=None, day=2, fluency_level=None):
-    P = D.prereq(); s = P[slug]; g = s['grade']
-    week = week or D.week_of(slug) or 1
+    r = C.row(slug); g = r['grade']
+    week = week or r['week'] or 1
     rng = lambda part: random.Random(f'{slug}|warm|{level}|{part}')
     sup = level == 'Support'
     facts = F.quick_facts(g, week, day, sup, level=fluency_level, seed=slug)
     cards = []
     rs = recent_step(slug)
-    if rs:
-        cards.append(step_item(rs, level, rng('recent'), 'recent'))
+    if rs: cards.append(step_item(rs, level, rng('recent'), 'recent'))
     es = earlier_this_year(slug, {rs})
     if es:
-        it = step_item(es, level, rng('earlier'), 'earlier')
-        cards.append(it)
-    else:                                   # early in the year: the end of last year
+        cards.append(step_item(es, level, rng('earlier'), 'earlier'))
+    used = {c['bank'] for c in cards if c}
+    if not es:                                   # early in the year: last year's content
         pg = gprev(g) or g
-        d = [x for x in I.domains_for(pg)]
-        dd = d[lesson_index(slug) % len(d)]
-        it = I.other(dd, pg, level, rng('earlier'))
-        it.update(part='earlier', source_step=None, source_title=f'{I.DOMAIN_NAME[dd]} ({pg}, end of last year)', source_grade=pg,
-                  reteach=f'{pg} {I.DOMAIN_NAME[dd].lower()} lessons')
-        cards.append(it)
-    used = {c['skill'] for c in cards}
-    cards += before_items(slug, g, level, 1, rng('before'), avoid_domains=used)
-    ps = prereq_step(slug)
-    if ps:
-        it = step_item(ps, level, rng('prereq'), 'prereq')
-        cards.append(it)
-    cards = [c for c in cards if c][:4]
-    return dict(slug=slug, title=s['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
+        it = review_items(slug, pg, level, 1, rng('earlier'), avoid=used)
+        for x in it: x['part'] = 'earlier'; x['source_title'] = x['source_title'].replace(')', ', end of last year)')
+        cards += it
+    used |= {c.get('bank') for c in cards if c} | {c.get('domain') for c in cards if c and c.get('domain')}
+    cards = [c for c in cards if c]
+    cards += review_items(slug, g, level, max(1, 3 - len(cards)), rng('before'), avoid=used)
+    if len(cards) < 3:
+        cards += review_items(slug, g, level, 3 - len(cards), rng('before2'), avoid={c.get('domain') for c in cards})
+    pc = check_card(slug, level, 0, rng('prereq'))
+    cards = cards[:3]
+    if pc: cards.append(pc)
+    return dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
 
 
 def homework(slug, level, week=None):
-    P = D.prereq(); s = P[slug]; g = s['grade']
-    week = week or D.week_of(slug) or 1
+    r = C.row(slug); g = r['grade']
+    week = week or r['week'] or 1
     rng = lambda part: random.Random(f'{slug}|home|{level}|{part}')
     sup = level == 'Support'
-    # PK and K: 2 cm boxes and pictures do not fit 8 + 3 + 3 on one page, so 6 (Core) or 4 (Support) facts in one row.
     small = g in ('PK', 'K')
     facts = F.quick_facts(g, week, 4, sup, n=(4 if sup else 6) if small else (6 if sup else 8), seed=slug + 'hw')
-    today = step_item(slug, level, rng('today'), 'today')
+    this_year = [step_item(slug, level, rng('today'), 'today')]
     rs = recent_step(slug)
-    this_year = [today]
     if rs: this_year.append(step_item(rs, level, rng('recent'), 'recent'))
-    ps = prereq_step(slug)
-    if ps: this_year.append(step_item(ps, level, rng('prereq'), 'prereq'))
+    pc = check_card(slug, level, 1, rng('prereq'))
+    if pc: this_year.append(pc)
+    if len([x for x in this_year if x]) < 3:
+        es = earlier_this_year(slug, {rs})
+        if es: this_year.append(step_item(es, level, rng('earlier'), 'earlier'))
+    if len([x for x in this_year if x]) < 3:                 # the first lessons of the year: another Check question
+        pc2 = check_card(slug, level, 2, rng('prereq2'))
+        if pc2 and (not pc or pc2['prompt'] != pc['prompt'] or pc2['answer'] != pc['answer']): this_year.append(pc2)
     this_year = [x for x in this_year if x][:3]
     warm = warmup(slug, level, week)
-    avoid = {c['skill'] for c in warm['cards'] if c['part'] == 'before'}
-    before = before_items(slug, g, level, 2 if sup else 3, rng('before'), avoid_domains=avoid)
-    return dict(slug=slug, title=s['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
+    avoid = {c.get('bank') for c in warm['cards'] if c['part'] == 'before'} | {c.get('domain') for c in warm['cards'] if c.get('domain')}
+    before = review_items(slug, g, level, 2 if sup else 3, rng('before'), avoid=avoid)
+    if len(before) < (2 if sup else 3):
+        before += review_items(slug, g, level, (2 if sup else 3) - len(before), rng('before2'), avoid={c.get('domain') for c in before})
+    return dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
 
 
 if __name__ == '__main__':
-    import json
-    w = warmup('g2-compare-numbers-to-1000', 'Core')
-    print([(f['expr'], f['answer']) for f in w['facts']])
-    for c in w['cards']: print(c['part'], c['source_title'], c['prompt'], c['answer'])
-    h = homework('g2-compare-numbers-to-1000', 'Support')
-    for c in h['this_year'] + h['before']: print('HW', c['part'], c['source_title'], c['prompt'], c['answer'].get('value', c['answer'].get('right')))
+    import sys
+    s = sys.argv[1] if len(sys.argv) > 1 else 'g2-compare-numbers-to-1000'
+    for lv in ('Core', 'Support'):
+        w = warmup(s, lv)
+        print(lv, [(f['expr'], f['answer']) for f in w['facts']])
+        for c in w['cards']: print('  W', c['part'], c.get('bank'), c['source_title'], '|', c['prompt'], c['answer'].get('value', c['answer'].get('right')))
+        h = homework(s, lv)
+        for c in h['this_year'] + h['before']: print('  H', c['part'], c.get('bank'), c['source_title'], '|', c['prompt'], c['answer'].get('value', c['answer'].get('right')))

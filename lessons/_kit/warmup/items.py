@@ -185,9 +185,9 @@ def _digits(v):
     return {'type': 'digits', 'value': f'{v:,}' if isinstance(v, int) and v >= 1000 else str(v)}
 
 
-def item(skill, grade, level, prompt, answer, picture='', focus=True, read=None, mistakes='', say='', stuck=''):
+def item(skill, grade, level, prompt, answer, picture='', focus=True, read=None, mistakes='', say='', stuck='', calc=None):
     return dict(skill=skill, grade=grade, level=level, prompt=prompt, read_aloud=read or prompt, picture=picture, focus=focus,
-                answer=answer, mistakes=mistakes, teacher=dict(say=say, stuck=stuck))
+                answer=answer, mistakes=mistakes, teacher=dict(say=say, stuck=stuck), calc=calc or {})
 
 
 def cpv(skill, grade, level, bound, rng, title=''):
@@ -199,29 +199,29 @@ def cpv(skill, grade, level, bound, rng, title=''):
             n = rng.randint(2, min(B, 6 if sup else 10))
             pic = dot_card(n) if n <= 6 else frames_row(n, 24)
             return item(skill, grade, level, 'How many?', _digits(n), pic, mistakes=f'{n - 1} or {n + 1}: missed or counted one twice.',
-                        say='Touch and count each one.', stuck='Count with the student, one touch per counter.')
+                        say='Touch and count each one.', stuck='Count with the student, one touch per counter.', calc=dict(n=n))
         if B <= 20:
             n = rng.randint(11, B)
             return item(skill, grade, level, 'How many?', _digits(n), frames_row(n, 22), mistakes=f'{n - 10}: forgot the full ten frame.',
-                        say='A full ten frame is 10. Count on from 10.', stuck='Cover the full frame: "10". Then count on.')
+                        say='A full ten frame is 10. Count on from 10.', stuck='Cover the full frame: "10". Then count on.', calc=dict(n=n))
         if B <= 1000:
             n = rng.randint(21, min(B - 1, 99)) if B <= 100 else rng.randint(101, B - 1)
             if n % 10 == 0: n += 3
             h, t, o = n // 100, n // 10 % 10, n % 10
             return item(skill, grade, level, 'How many?', _digits(n), b10(n, 8 if n < 100 else 6),
                         mistakes=f'{h + t + o}: counted the pieces, not their value.' if h else f'{t + o}: counted the pieces.',
-                        say='Count the hundreds, then the tens, then the ones.', stuck='Say "100, 200, …" for the flats, then count on in tens and ones.')
+                        say='Count the hundreds, then the tens, then the ones.', stuck='Say "100, 200, …" for the flats, then count on in tens and ones.', calc=dict(h=h, t=t, o=o))
         n = rng.randint(B // 10 + 1, B - 1)
         digs = str(n)
         cols = ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O'][-len(digs):]
         return item(skill, grade, level, 'Write the number.', _digits(n), pv_table(cols, digs),
                     mistakes='A missing zero or a comma in the wrong place.', say='Read the chart from the left. Put a comma after the thousands.',
-                    stuck='Point to each column and say its name. Write one digit per space.')
+                    stuck='Point to each column and say its name. Write one digit per space.', calc=dict(digits=digs))
     if skill == 'compose':
         tot = rng.randint(3, min(10, B if B >= 3 else 5)) if not sup else rng.randint(3, 6)
         a = rng.randint(1, tot - 1)
         return item(skill, grade, level, f'{a} + {tot - a} =', _digits(tot), ten_frame_two(a, tot - a, 30),
-                    mistakes=f'{tot - 1} or {tot + 1}: counting slip.', say='Count all the counters.', stuck='Count the red, then count on the yellow.')
+                    mistakes=f'{tot - 1} or {tot + 1}: counting slip.', say='Count all the counters.', stuck='Count the red, then count on the yellow.', calc=dict(a=a, b=tot - a))
     if skill == 'moreless':
         if B <= 20:
             n = rng.randint(2, min(B, 9 if sup else B) - 1); d = 1
@@ -236,7 +236,7 @@ def cpv(skill, grade, level, bound, rng, title=''):
         return item(skill, grade, level, f'Find {d:,} {word} than {n:,}.', _digits(v), pic, focus=bool(pic),
                     mistakes=(f'{n + (d * 10 if more else -d * 10):,}: changed the next digit.' if d == 1 else f'{n + (d * 10 if more else -d * 10):,} or {n + (1 if more else -1):,}: changed the wrong digit.'),
                     say=f'Which digit changes? The {"ones" if d == 1 else "tens" if d == 10 else "hundreds" if d == 100 else "thousands"} digit.',
-                    stuck='Build it with base 10 (or a place value chart) and add or take one piece.')
+                    stuck='Build it with base 10 (or a place value chart) and add or take one piece.', calc=dict(n=n, d=d, more=more))
     if skill in ('compare', 'order'):
         if 'integers' in title.lower():
             a, b = rng.randint(-9, -1), rng.randint(-5, 8)
@@ -254,19 +254,19 @@ def cpv(skill, grade, level, bound, rng, title=''):
             opts = [a, b, c]; rng.shuffle(opts)
             right = opts.index(min(opts))
             return item(skill, grade, level, 'Circle the smallest number.', {'type': 'circle', 'options': [big(f'{x:,}') for x in opts], 'right': right},
-                        mistakes='Picked by the last digit, not the first.', say='Compare the first digits.', stuck='Put the numbers on a number line.')
+                        mistakes='Picked by the last digit, not the first.', say='Compare the first digits.', stuck='Put the numbers on a number line.', calc=dict(nums=opts, want='min'))
         right = 0 if a > b else 1
         if B <= 20 and grade in ('PK', 'K') or sup and B <= 100 and max(a, b) <= 20:
             opts = [frames_row(a, 20), frames_row(b, 20)]
             return item(skill, grade, level, 'Circle the group with more.', {'type': 'circle', 'options': opts, 'right': right},
-                        mistakes='Picked the longer-looking group.', say='Count each group. Which has more?', stuck='Match the counters one to one.')
+                        mistakes='Picked the longer-looking group.', say='Count each group. Which has more?', stuck='Match the counters one to one.', calc=dict(nums=[a, b], want='max'))
         if sup and max(a, b) < 1000:
             opts = [f'<div style="display:flex;flex-direction:column;align-items:center">{b10(x, 4)}{big(f"{x:,}")}</div>' for x in (a, b)]
         else:
             opts = [big(f'{x:,}') for x in (a, b)]
         return item(skill, grade, level, 'Circle the greater number.', {'type': 'circle', 'options': opts, 'right': right},
                     mistakes=f'{min(a, b):,}: compared the last digits first.', say='Look at the first digit. Same? Look at the next.',
-                    stuck='Build both numbers. Compare the biggest pieces first.')
+                    stuck='Build both numbers. Compare the biggest pieces first.', calc=dict(nums=[a, b], want='max'))
     if skill == 'seq':
         st = rng.choice([1, 2, 5, 10] if B <= 100 else [10, 50, 100])
         if '50s' in title: st = 50
@@ -279,7 +279,7 @@ def cpv(skill, grade, level, bound, rng, title=''):
         cells = [f'{x:,}' for x in seq[:3]] + ['']
         return item(skill, grade, level, 'What comes next?', _digits(seq[3]), scale(svg.track(cells, 70, 50), 1.2),
                     mistakes=f'{seq[2] + (1 if not back else -1):,}: counted on in 1s, not {st}s.', say=f'Count in {st}s.',
-                    stuck=f'Count in {st}s on a number line or a hundred square.')
+                    stuck=f'Count in {st}s on a number line or a hundred square.', calc=dict(shown=seq[:3]))
     if skill == 'numline':
         if B <= 20:
             lo, hi, ticks = (0, 10, 10) if sup or B <= 10 else (10, 20, 10)
@@ -294,19 +294,19 @@ def cpv(skill, grade, level, bound, rng, title=''):
         if at == (lo + hi) // 2: at += step
         return item(skill, grade, level, 'What number is the arrow on?', _digits(at), num_line_arrow(lo, hi, step, at, ticks),
                     mistakes=f'{at - step:,} or {at + step:,}: miscounted the jumps.', say=f'Each jump is {step:,}. Count the jumps.',
-                    stuck=f'Count along the line in {step:,}s, touching each mark.')
+                    stuck=f'Count along the line in {step:,}s, touching each mark.', calc=dict(lo=lo, hi=hi, ticks=ticks, index=(at - lo) // step))
     if skill == 'partition':
         if B <= 100:
             n = rng.randint(21, 99); n += (n % 10 == 0); t, o = n // 10 * 10, n % 10
             return item(skill, grade, level, f'{n} = {t} + ?', _digits(o), b10(n, 7), read=f'{n} equals {t} plus what?',
-                        mistakes=f'{n - t + 1} or {t // 10}: confused tens and ones.', say='Tens and ones. How many ones?', stuck='Build it with base 10.')
+                        mistakes=f'{n - t + 1} or {t // 10}: confused tens and ones.', say='Tens and ones. How many ones?', stuck='Build it with base 10.', calc=dict(n=n, shown=[t]))
         n = rng.randint(101, min(B, 9999) - 1)
         parts = [int(d) * 10 ** i for i, d in enumerate(reversed(str(n))) if d != '0'][::-1]
         miss = parts[1] if len(parts) > 1 else parts[0]
         shown = ' + '.join('?' if p == miss else f'{p:,}' for p in parts)
         return item(skill, grade, level, f'{n:,} = {shown}', _digits(miss), b10(n, 5) if n < 1000 else '', focus=n < 1000,
                     read=f'{n:,} equals {shown.replace("?", "what")}', mistakes=f'{str(miss)[0]}: wrote the digit, not its value.',
-                    say='What is that digit worth?', stuck='Use a place value chart.')
+                    say='What is that digit worth?', stuck='Use a place value chart.', calc=dict(n=n, shown=[p for p in parts if p != miss]))
     if skill == 'round':
         to = rng.choice([10, 100] if grade == 'G3' or sup else [100, 1000, 10000])
         lo = rng.randint(1, 9 if to >= 1000 else 30) * to
@@ -315,18 +315,18 @@ def cpv(skill, grade, level, bound, rng, title=''):
         r_ = lo if v - lo < to / 2 else lo + to
         return item(skill, grade, level, f'Round {v:,} to the nearest {to:,}.', _digits(r_), svg.round_line(lo, lo + to, v, w=380),
                     mistakes=f'{lo if r_ != lo else lo + to:,}: rounded the wrong way.', say=f'Is {v:,} nearer {lo:,} or {lo + to:,}?',
-                    stuck='Find the halfway mark first.')
+                    stuck='Find the halfway mark first.', calc=dict(v=v, to=to))
     if skill == 'times10':
         a = rng.randint(2, 9 if sup else 99); m = rng.choice([10] if sup else [10, 100, 1000])
         return item(skill, grade, level, f'{a} × {m:,} =', _digits(a * m), '', focus=False,
                     mistakes=f'{a * m // 10:,}: one zero short.', say=f'× {m:,}: each digit moves {len(str(m)) - 1} place{"s" if m > 10 else ""} left.',
-                    stuck='Write it in a place value chart and move the digits.')
+                    stuck='Write it in a place value chart and move the digits.', calc=dict(a=a, m=m))
     if skill == 'oddone':
         kinds = rng.sample(['circ', 'tri', 'sq', 'hex'], 2)
         opts_k = [kinds[0]] * 3 + [kinds[1]]; rng.shuffle(opts_k)
         right = opts_k.index(kinds[1])
         return item(skill, grade, level, 'Circle the one that is different.', {'type': 'circle', 'options': [shape(k, 62) for k in opts_k], 'right': right},
-                    mistakes='Looked at the color only.', say='Which shape does not match?', stuck='Point to each shape and say its name.')
+                    mistakes='Looked at the color only.', say='Which shape does not match?', stuck='Point to each shape and say its name.', calc=dict(kinds=opts_k))
     raise ValueError(skill)
 
 
