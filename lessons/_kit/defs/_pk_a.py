@@ -220,6 +220,24 @@ def numcards(nums, gap=40, write=True, **k):
     return side(*[numcard(n, **k) for n in nums], gap=gap, write=write)
 
 
+def samediff(gap=40, w=190, h=130):
+    """a "same" card and a "different" card to circle one (picture fixes, 4 Dec): the word with the No writing card's
+    picture under it (same: 2 circles; different: a circle and a triangle), so a child who cannot read can still choose."""
+    out = []
+    for word, diff in (("same", False), ("different", True)):
+        b = f'<rect x="4" y="4" width="{w}" height="{h}" rx="14" fill="#fffffe" stroke="{INK}" stroke-width="2.6"/>'
+        b += f'<text x="{4+w/2}" y="46" {_F} font-size="34" font-weight="700" text-anchor="middle">{word}</text>'
+        cy, r = h - 30, 22
+        b += f'<circle cx="{4+w/2-34}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>'
+        if diff:
+            x = 4 + w / 2 + 34
+            b += f'<polygon points="{x},{cy-r} {x+r*1.1},{cy+r} {x-r*1.1},{cy+r}" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+        else:
+            b += f'<circle cx="{4+w/2+34}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>'
+        out.append(svg._svg(w + 8, h + 8, b))
+    return side(*out, gap=gap)
+
+
 def caption(inner, text, fs=26, gap=12):
     """a picture with a word under it."""
     w, h = _size(inner)
@@ -632,7 +650,9 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
         bw, bh = W * 0.45, H * 0.36
         bx, by = (W - bw * 1.12) / 2, gy - bh
         if where == "in":
-            body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by - s * 0.12) + _box_front(bx, by, bw, bh)
+            # picture fixes (4 Dec): sit lower, so the box's front rim hides more than half of it and it reads as IN the
+            # box, not on top of it (was half above the rim)
+            body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by + s * 0.0) + _box_front(bx, by, bw, bh)
         elif where == "on":
             body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, sit(by - bh * 0.09))
         elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in

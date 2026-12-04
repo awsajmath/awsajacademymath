@@ -5,7 +5,8 @@ events in a school week), the step page (key questions, sentence stems, adult-le
 Beanstalk, sequence pictures of making a sandwich, a class timetable, first / next / then / after / finally) and its
 Guide D teaching guide. Our week strip starts on Sunday, as the school week does in Qatar. All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_b5 import (V, finish, sandtimer, cards, week, shapes, heights, drawspace, side, stack, frame, scene, RED, BLU, GRN, YEL, PNK, PUR, ORG, _w)
+from defs._pk_b4 import arrow
+from defs._pk_b5 import (qbox, V, finish, sandtimer, cards, week, shapes, heights, drawspace, side, stack, frame, scene, RED, BLU, GRN, YEL, PNK, PUR, ORG, _w)
 
 TRACK = lambda n, marker=None, hide=(): {"k": "numbertrack", "from": 1, "to": n, **({"marker": marker} if marker else {}), **({"hide": list(hide)} if hide else {})}
 
@@ -69,7 +70,9 @@ L = dict(
         dict(stars=1, prompt="Circle what comes first.", svg=_w(cards(["sandwich", "bread"], s=140, gap=60)),
              a="the bread (right)"),
         dict(stars=1, prompt="Circle what happens next.",
-             svg=_w(stack(cards(["seed", "sprout"], s=96, gap=18), cards(["seed", "plant"], s=96, gap=60), gap=26)),
+             # picture fixes (4 Dec): what already happened is a row with arrows and a ? box; the 2 choices sit apart below
+             svg=_w(stack(side(cards(["seed"], s=86), arrow(56, 40), cards(["sprout"], s=86), arrow(56, 40), qbox(86), gap=8),
+                          cards(["seed", "plant"], s=96, gap=60), gap=40)),
              a="the flower (bottom right)"),
         dict(stars=2, prompt="Order the towers from short to tall. Write 1, 2, 3.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
              a="3, 1, 2 (the tower of 1 is first, then 3, then 5)"),

@@ -140,8 +140,9 @@ L = dict(
              a="the cake slice (one side is curved)", extra=True),
     ],
     exit=[
-        dict(wide=True, prompt="Point to a triangle. Point to a circle. Say: I can see a ___.", svg=_bunting(), work="",
-             a="points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”"),
+        # picture fixes (4 Dec): circle on paper, so the Exit ticket can be marked; saying it stays in the teacher note
+        dict(wide=True, prompt="Circle a triangle. Circle a circle.", svg=_bunting(), work="",
+             a="a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
@@ -166,7 +167,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Names the door or the house:</b> “It has 4 corners. Is it a triangle? No.” Do not name it.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the picture. Check every child's first ★ problem within 2 minutes. Real shapes on the tables to hold.</p>
 <h4>Skip if overloaded</h4><p>Protect: find a circle, find a triangle. Leave the match (★★) and the almost triangle (★★★) until children find both shapes in pictures.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On the picture: points to a triangle flag and to the round sign, and says “I can see a triangle / circle.”</li><li>If time: hold up a real triangle block. “Is it a triangle? How do you know?” (3 straight sides, 3 corners)</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On the picture: circles a triangle flag and the round sign, and says “I can see a triangle / circle.”</li><li>If time: hold up a real triangle block. “Is it a triangle? How do you know?” (3 straight sides, 3 corners)</li></ul>
 <h4>Show call</h4><p>Show a picture of a roundabout sign and a slice of watermelon. “Which is a circle? Which is almost a triangle?” A child traces to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see a ___.” “It is round.” “It has 3 straight sides and 3 corners.”</p><h4>Support</h4><p>Real circles and triangles to hold and trace.</p>
@@ -224,7 +225,7 @@ for p, g in zip(L["youdo"], [
         watch="Circling the upside-down triangle. Response: “Turn the page. It is still a triangle.”", reveals="Knows a triangle in any direction. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro='Look at the picture. Find a triangle and a circle.', steps=['Point to a triangle flag.', 'Point to the round sign.', 'Say: “I can see a triangle. I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['triangle', 'circle']}], point="Find a circle and a triangle in a picture and name them.", reveals="Points to a triangle flag and the round sign and names each. Note who points to the post or mixes up the names.",
+    _gd(intro='Look at the picture. Find a triangle and a circle.', steps=['Circle a triangle flag.', 'Circle the round sign.', 'Say: “I can see a triangle. I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['triangle', 'circle']}], point="Find a circle and a triangle in a picture and name them.", reveals="Points to a triangle flag and the round sign and names each. Note who points to the post or mixes up the names.",
         ell="Frame: “I can see a ___.”", tier2="Allow the child to trace the shape before naming it.",
         watch="Pointing to the post as a triangle. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -372,7 +373,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='point', prompt='Point to the things that are circles.', correct_when='Points to the wheel and the button', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle'], 'show': ['vertices']}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to the hat and the sail traced along the dots', tool={'k': 'shapes2d', 'shapes': ['triangle'], 'show': ['sides', 'vertices']}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['orange', 'circle'], ['tent', 'triangle']], correct_when='Moves or points each one to its match: orange to circle; tent to triangle', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle']}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['an orange', 'circle'], ['tent', 'triangle']], correct_when='Moves or points each one to its match: the orange (fruit) to circle; tent to triangle', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle']}),
         dict(mode='point', prompt='Point to the one that is not a triangle.', correct_when='Points to the cake slice (one side is curved)', tool={'k': 'shapes2d', 'shapes': ['triangle', {'name': 'triangle', 'rotate': 180}], 'show': ['sides']}),
     ],
     "exit": [

@@ -354,12 +354,23 @@ def obj(kind, s=140):
     if kind == "brick":
         return solid("cuboid", s * 0.9, "red", hidden=False)
     if kind == "ball":
+        # a beach ball (picture fixes, 4 Dec): curved stripes from pole to pole, a shadow and a shine, so it looks round
+        # (a solid sphere), not a flat circle cut into 4 like a pie
         r = s * 0.38
-        b = (f'<circle cx="{4+r}" cy="{4+r}" r="{r}" fill="white" {K2}/>'
-             f'<path d="M{4+r},{4} A{r},{r} 0 0 1 {4+2*r},{4+r} L{4+r},{4+r} Z" fill="#d62828"/>'
-             f'<path d="M{4},{4+r} A{r},{r} 0 0 0 {4+r},{4+2*r} L{4+r},{4+r} Z" fill="#2f8fd8"/>'
-             f'<path d="M{4+2*r},{4+r} A{r},{r} 0 0 1 {4+r},{4+2*r} L{4+r},{4+r} Z" fill="#f2d02a"/>'
-             f'<circle cx="{4+r}" cy="{4+r}" r="{r}" fill="none" {K2}/>')
+        cx, cy = 4 + r, 4 + r
+        top, bot = f'{cx:.1f},{cy-r:.1f}', f'{cx:.1f},{cy+r:.1f}'
+        ks = [-1, -0.62, -0.2, 0.2, 0.62, 1]
+        cols = ["#d62828", "white", "#2f8fd8", "white", "#f2d02a"]
+        b = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white"/>'
+        for (ka, kb), c in zip(zip(ks, ks[1:]), cols):
+            if c == "white":
+                continue
+            sb, sa = (1 if kb > 0 else 0), (0 if ka > 0 else 1)
+            b += (f'<path d="M{top} A{abs(kb)*r:.1f},{r:.1f} 0 0 {sb} {bot} A{abs(ka)*r:.1f},{r:.1f} 0 0 {sa} {top} Z" fill="{c}"/>')
+        b += (f'<path d="M{cx+r*0.92:.1f},{cy-r*0.38:.1f} A{r:.1f},{r:.1f} 0 0 1 {cx-r*0.38:.1f},{cy+r*0.92:.1f} '
+              f'A{r*1.25:.1f},{r*1.25:.1f} 0 0 0 {cx+r*0.92:.1f},{cy-r*0.38:.1f} Z" fill="#000" opacity="0.16"/>'
+              f'<ellipse cx="{cx-r*0.66:.1f}" cy="{cy-r*0.3:.1f}" rx="{r*0.16:.1f}" ry="{r*0.09:.1f}" fill="white" opacity="0.85" transform="rotate(-60 {cx-r*0.66:.1f} {cy-r*0.3:.1f})"/>'
+              f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" {K2}/>')
         return svg._svg(2 * r + 8, 2 * r + 8, b)
     if kind == "orange":
         return solid("sphere", s * 0.7, "orange")

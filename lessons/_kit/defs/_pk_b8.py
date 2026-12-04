@@ -532,7 +532,10 @@ def _warms():
     from defs._pk_a import dice, hand, balance, container, line_of
     from defs._hands import ahand
     from defs._pk_b3 import skycard
-    car3 = side(crossed("car", 2, 0, s=70, per=1), arrow(), frame(crossed("car", 3, 0, s=70, per=2), pad=12), gap=26)
+    # picture fixes (4 Dec): in the order of the words: the 3 parked cars in the parking box first, then the 2 cars
+    # that come, with the arrow pointing into the box
+    larrow = svg._svg(70, 40, f'<g transform="translate(70 0) scale(-1 1)">{arrow()}</g>')
+    car3 = side(frame(crossed("car", 3, 0, s=70, per=2), pad=12), larrow, crossed("car", 2, 0, s=70, per=1), gap=26)
     pat = stack(side(*[shp("circle", 56, c) for c in (RED, BLU, RED, BLU, RED)], gap=12), opts(shp("circle", 60, RED), shp("circle", 60, BLU), gap=40), gap=30)
     two = lambda a, b, g=50: side(a, b, gap=g)
     w = {

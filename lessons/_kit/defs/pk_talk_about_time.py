@@ -60,8 +60,8 @@ L = dict(
              a="the middle timer (all the sand at the top)",
              notes="ASK: 'Where is the sand when we start?' (at the top) 'Where is it when it is finished?' (at the bottom) "
                    "A child points to each. Turn a real timer and watch the sand move from the top to the bottom."),
-        dict(prompt="Find the toast that was in for a short time.", svg=cards(["bread", "toast", "toast_burnt"], s=150, gap=30),
-             a="the light toast (middle): it was in the toaster for a short time",
+        dict(prompt="Find the toast that was in for a short time.", svg=cards(["bread_white", "toast", "toast_burnt"], s=150, gap=30),
+             a="the light toast (middle): it was in the toaster for a short time (the white bread on the left was not toasted)",
              notes="SAY: 'This bread was not in the toaster. This toast was in for a short time. This toast was in for a long time.' "
                    "ASK: 'Which was in for a short time? How do you know?' (It is a little brown.)"),
     ],
@@ -71,15 +71,16 @@ L = dict(
         dict(stars=1, prompt="Count Huda's marbles. Circle the number.",
              svg=_w(stack(line_of("marble", 6, s=50, gap=16, col=BLU), numcards([5, 6, 7], w=64, h=76, fs=50, gap=26, write=False), gap=24)),
              a="6"),
-        dict(stars=2, prompt="Circle the toast that was in the longest.", svg=_w(cards(["toast", "toast_burnt", "bread"], s=130, gap=26)),
+        dict(stars=2, prompt="Circle the toast that was in the longest.", svg=_w(cards(["toast", "toast_burnt", "bread_white"], s=130, gap=26)),
              a="the dark toast (middle)"),
         dict(stars=3, prompt="Draw what you will do tomorrow.", svg=drawspace(420, 220, "Tomorrow"),
              a="a drawing of something the child will do tomorrow; the child says “Tomorrow I will ___.”"),
     ],
     exit=[
-        dict(wide=True, prompt="Count your claps. Explain what you did yesterday.",
-             svg=side(sandtimer(170, sand=0), week({}, s=80, hl=3), gap=50), work="",
-             a="any counted number: “In 30 seconds I can do ___ claps.” A past and a future event: “Yesterday I ___. Tomorrow I will ___.”"),
+        # picture fixes (4 Dec): one paper task to circle (it was 2 oral tasks); the claps and the talk stay in the teacher note
+        dict(wide=True, prompt="Today is Wednesday. Circle yesterday.",
+             svg=week({}, s=96, hl=3), work="",
+             a="Tuesday (the day before the yellow day). Then: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -106,7 +107,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Keeps going after the sand runs out:</b> “Watch the sand. Stop when it is all at the bottom.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. A sand timer on each table. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: a finished timer and counting. Leave the toast (★★) and drawing tomorrow (★★★) for children ready to talk about time.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child claps until the sand runs out: “In 30 seconds I can do ___ claps.”</li><li>“What did you do yesterday? What will you do tomorrow?”</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On paper: today (Wednesday) is yellow. The child circles yesterday: Tuesday.</li><li>Then: the child claps until the sand runs out: “In 30 seconds I can do ___ claps.” “What did you do yesterday?”</li></ul>
 <h4>Show call</h4><p>Run the sand timer once more. “Do your action until the sand runs out, then tell me how many.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“In one minute I can ___.” “It takes me ___.” “Yesterday we ___.” “Tomorrow we will ___.”</p>
@@ -196,8 +197,8 @@ for p, g in zip(L["youdo"], [
         reveals="Uses tomorrow for a future event. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Clap until the sand runs out, then talk about yesterday and tomorrow.",
-        steps=["Turn the timer.", "Clap and count.", "Stop when the sand runs out.", "Say what you did yesterday and will do tomorrow."],
+    _gd(intro="Today is Wednesday. Find yesterday on the week strip.",
+        steps=["Find today: the yellow day, Wednesday.", "Go 1 day back: Tuesday.", "Circle Tuesday.", "Then clap until the sand runs out and say what you did yesterday."],
         tools=[TIMER],
         point="Count actions in a fixed time; use yesterday and tomorrow.", reveals="Counts against the timer and uses past and future words. Note who mixes up yesterday and tomorrow.",
         ell="Frames: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”", tier2="Point back and forward on the week strip.",
@@ -353,6 +354,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the number track to show what you will do tomorrow.', correct_when='Builds it: a drawing of something the child will do tomorrow; the child says “Tomorrow I will ___.”', tool={'k': 'numbertrack', 'from': 1, 'to': 7, 'marker': 4}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me what you did yesterday.', frame='In ___ seconds I can do ___ claps.', correct_when='Says it (or points while the adult says it): any counted number: “In 30 seconds I can do ___ claps.” A past and a future event ...', tool={'k': 'timer'}),
+        dict(mode='say', prompt='Tell me which day was yesterday.', frame='Yesterday was ___.', correct_when='Says it (or points while the adult says it): Tuesday (today is Wednesday)', tool={'k': 'timer'}),
     ],
 })
