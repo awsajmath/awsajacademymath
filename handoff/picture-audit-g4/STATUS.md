@@ -5,27 +5,27 @@ Branch `picture-audit-g4`. Report: `handoff/picture-audit/G4.md`. Report only: n
 ## Done
 
 - Assessments and keys: all done (earlier pass).
-- Lessons: 124 of 150 checked. Pass 2 (this agent) checked 46 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
+- Lessons: 128 of 150 checked. Pass 2 (this agent) checked 50 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
 
 ## Left
 
-- 26 lessons: g4-multiplicative-comparison-times-as-many, g4-multiply-a-3-digit-number-by-a-2-digit-number, g4-multiply-a-4-digit-number-by-a-2-digit-number, g4-multiply-a-mixed-number-by-an-integer, g4-perimeter-of-rectilinear-shapes, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value, g4-points-lines-line-segments-and-rays, g4-powers-of-10, g4-prime-numbers, g4-problem-solving-with-coordinates, g4-read-and-interpret-line-graphs, g4-read-and-interpret-tables, g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
+- 22 lessons: g4-perimeter-of-rectilinear-shapes, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value, g4-points-lines-line-segments-and-rays, g4-powers-of-10, g4-prime-numbers, g4-problem-solving-with-coordinates, g4-read-and-interpret-line-graphs, g4-read-and-interpret-tables, g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## Counts
 
-- Whole grade: 354 rows: wrong 11, misleading 106, cosmetic 237.
-- Pass 2 rows: 73 of these rows: wrong 3, misleading 19, cosmetic 51.
+- Whole grade: 361 rows: wrong 11, misleading 110, cosmetic 240.
+- Pass 2 rows: 80 of these rows: wrong 3, misleading 23, cosmetic 54.
 
 | Fault type | Rows |
 |---|---|
-| answer box too small, missing or not matching the answer | 103 |
+| answer box too small, missing or not matching the answer | 107 |
 | cut off or overlapping | 77 |
 | picture looks unfinished or too small | 57 |
-| other | 55 |
-| picture not matching the words | 48 |
+| other | 56 |
+| picture not matching the words | 50 |
 | details that do not match (labels, arrowheads, scale) | 9 |
 | wrong or unclear count | 5 |
-| **Total** | 354 |
+| **Total** | 361 |
 
 ## Screenshots and examples
 
