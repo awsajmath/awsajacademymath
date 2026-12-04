@@ -378,7 +378,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '9 + 1 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 + 5 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': '5 + 9 + 1 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 10, 15 and 15 (or holds up the cards): 10, 15, 15', tool={'k': 'tenframe', 'count': 15, 'frames': 2}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 + 5 + 9 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': '9 + 1 + 5 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 15 and 15 (or holds up the cards): 15, 15', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 5}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '1 + 5 + 9 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': '9 + 1 + 5 = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 15 and 15 (or holds up the cards): 15, 15', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 5}),
         dict(mode='hold_up', card='number', prompt='Show how many crayons with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 after the steps: 6 + 5 + 4 = 15 crayons (6 + 4 = 10, 10 + 5 = 15)', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 5}),
     ],
     "wedo": [

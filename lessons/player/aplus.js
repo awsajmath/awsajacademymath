@@ -210,7 +210,11 @@
     /* ================================================================ geometry: what is free for the problem */
     const defW = () => (innerWidth <= 1500 ? Math.min(520, Math.max(360, innerWidth * 0.34)) : Math.min(640, Math.max(440, innerWidth * 0.3)));
     const maxW = () => Math.max(340, Math.min(innerWidth * 0.6, innerWidth - 560));
-    const openW = () => Math.round(Math.min(maxW(), Math.max(340, S.width || defW())));
+    // A+ on a kit tool grows its room with its writing (tool audit A8): its tab (the deck), band or split is z times bigger,
+    // so the picture grows and still fits (tk.js fit keeps every picture inside its room)
+    const zOf = w => (w && w.el && w.el._tk ? Math.max(1, w.el._tk.z || 1) : 1);
+    const zTab = () => (isTool(S.active) && W[kOf(S.active)] && W[kOf(S.active)].where === 'tab' ? zOf(W[kOf(S.active)]) : 1);
+    const openW = () => Math.round(Math.min(maxW(), Math.max(340, (S.width || defW()) * zTab())));
     // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
     // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
     let autoFold = false, autoKeep = null;
@@ -230,8 +234,9 @@
       const m = mainR(), mh = m.h - penOff, dw = deckW(), cw = camW(), sw = m.w - dw - cw, f = sizeOf(W[k] ? W[k].k : k, e);
       // a band is at least as tall as its kit tool needs to show its drawing readable, without scrolling (tool_read)
       const el = W[k] && W[k].el, pad = el && stHost.contains(el) && el.offsetHeight ? Math.max(0, stHost.offsetHeight - el.offsetHeight) : 18, want = el && el._tkWant ? (el._tkWant() || 0) + pad : 0;
-      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.62, Math.max(200, mh * f, want))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
-      const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f)));
+      const zk = zOf(W[k]);
+      if (bandE(e)) { const hh = Math.round(Math.min(mh * Math.min(0.8, 0.62 * zk), Math.max(200, mh * f * zk, want * Math.min(zk, 0.8 / 0.62)))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
+      const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f * zk)));
       return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? cw : cw + sw - ww };
     }
     const curBox = () => { const k = stageW(); return k ? stageBox(k, edgeOf(W[k].k)) : null; };
@@ -294,7 +299,7 @@
       const k = stageW(); if (!k) autoKeep = null;
       let af = false;
       if (k && !S.collapsed && autoKeep !== k && !bandE(edgeOf(W[k].k))) {
-        const sw = innerWidth - bodyW() - camW(), ww = Math.min(sw - 360, Math.max(320, sw * sizeOf(W[k].k, 'right')));
+        const sw = innerWidth - bodyW() - camW(), ww = Math.min(sw - 360, Math.max(320, sw * sizeOf(W[k].k, 'right') * zOf(W[k])));
         af = sw - ww < 560;
       }
       if (af !== autoFold) { autoFold = af; render(); }
@@ -1066,7 +1071,7 @@
         let v;
         if (b.e === 'bottom') v = (b.h - (e.clientY - d.sy)) / mh; else if (b.e === 'top') v = (b.h + (e.clientY - d.sy)) / mh;
         else if (b.e === 'right') v = (b.w - (e.clientX - d.sx)) / sw; else v = (b.w + (e.clientX - d.sx)) / sw;
-        v = Math.max(0.15, Math.min(0.75, v));
+        v = Math.max(0.15, Math.min(0.75, v / zOf(w)));
         LS.set('size:' + w.k + ':' + (bandE(b.e) ? 'band' : 'split'), +v.toFixed(3));
         cancelAnimationFrame(raf); raf = requestAnimationFrame(() => layout(false));
       });
@@ -1127,7 +1132,7 @@
       edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
       edge.addEventListener('pointermove', e => { if (!d) return;
         if (twoSide()) S.width2 = Math.round(Math.max(720, Math.min(innerWidth - 560, d.w0 - (e.clientX - d.sx))));
-        else S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx)))); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
+        else S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx))) / zTab()); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
       const up = () => { if (!d) return; d = null; deck.classList.remove('resizing'); if (S.width < 330) { S.collapsed = true; S.width = null; } render(); layout(false); save(); setTimeout(fitHosted, 30); };
       edge.addEventListener('pointerup', up); edge.addEventListener('pointercancel', up);
     })();
@@ -1461,6 +1466,8 @@
       else if (e.key.startsWith('Arrow')) released = false;
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
+    // A+ / A− on a kit tool: its tab, band or split grows or shrinks with it (tool audit A8)
+    document.addEventListener('wy-zoom', () => { render(); schedule(false); setTimeout(fitHosted, 60); });
     // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
     let wantQ = 0;
     document.addEventListener('wy-want', e => {

@@ -188,7 +188,7 @@ If something goes wrong: in the Worker page, **Logs** (or **Observability**) sho
 }
 ```
 Quick tags: problem — Too hard, Too easy, Wrong answer, Confusing wording, Picture problem, Layout problem, Love it;
-tool — Tool problem, Wrong numbers, Hard to use, Too small / too big, Need a feature, Love it;
+tool: Doesn't do what I wanted, Looks wrong (picture or drawing), A button doesn't work, Too clunky / too many steps, Too small or too big, Wrong numbers, Need a feature, Love it (older notes: Tool problem, Hard to use, Too small / too big);
 slide — Mistake/error, Confusing wording, Picture problem, Layout problem, Too much on it, Love it;
 general — Bug, Idea, Hard to find, Slow, Love it, Other.
 
