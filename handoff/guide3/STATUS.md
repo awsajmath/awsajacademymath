@@ -90,19 +90,16 @@ Lesson errors found (lessons not changed; for Tim):
 - g2-use-arrays slide 21: the answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2 is 10, 5 rows of 3 is 15".
 
 ## G4
-145 / 150 lessons done, 2930 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
+150 / 150 lessons done, 3031 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math; lessons not changed):
 - g4-decimals-up-to-2-decimal-places slide 12 (We Do 3): "Which number has 5 in the tenths? a) 53 b) 5.3 c) 0.53 d) 0.35". The key says b) 5.3, but in 5.3 the 5 is in the ones; the right choice is c) 0.53. The def (lessons/_kit/defs/g4_decimals_up_to_2_decimal_places.py line 56) and its teacher notes need the fix. Guide line: right "c) 0.53".
 - Not a key error, but a wording note: g4-measure-angles-up-to-180 slide 13 notes say "(test question)"; the house rule says "assessment".
+- Wording note (not a key error): g4-subtract-two-mixed-numbers slide 21 guide "Watch for" says "(test: ...)"; the house rule says "assessment" or "check".
+- Lessons 106-150: no other wrong keys found. Non-Qatar names on some slides (Teddy, Annie, Rosie, Jack, Kim, Ron, Sam, Max, Alex, Dexter, Whitney, Huan, Dora); the lines keep the slide's own names.
 
-Still to do (5 lessons):
-- g4-understand-and-use-degrees
-- g4-understand-negative-numbers
-- g4-understand-percentages
-- g4-use-fractions-as-operators
-- g4-use-known-facts-to-add-and-subtract-decimals-within-1
+All 150 G4 lessons done.
 
 ## G5
 Lessons done: 135 / 135. Slides written: 2679. Checker (`--grade g5`): 0 failures.
