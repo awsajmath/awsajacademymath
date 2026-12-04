@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Now we count back in 100s.",
-   "ask": "What comes before 700?",
+   "ask": "What number goes between 900 and 700?",
    "look_for": {
     "right": "800, 600",
-    "mistake": "Writing 1,000 after 900."
+    "mistake": "Writes 1,000 after 900: counts on, not back."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many tens are left?",
    "look_for": {
     "right": "1 hundred (1 group of 100) · 5 tens left",
-    "mistake": "Writing 2 hundreds."
+    "mistake": "Writes 15 tens left: forgets 10 tens made the hundred."
    }
   },
   {

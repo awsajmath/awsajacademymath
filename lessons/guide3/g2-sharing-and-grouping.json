@@ -25,7 +25,7 @@
    "ask": "How many groups are there, and how many in each?",
    "look_for": {
     "right": "1: 30 · 2: 20 · 3: 4 groups, 3 in each · 4: 63",
-    "mistake": "Writing 12 for groups."
+    "mistake": "Writes 12 groups: counts every dot, not the groups."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many groups of 5 are in 10?",
    "look_for": {
     "right": "2 groups.",
-    "mistake": "Making groups that are not equal."
+    "mistake": "Says 5: gives the group size, not the number of groups."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many groups are there?",
    "look_for": {
     "right": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3.",
-    "mistake": "Writing 5 groups."
+    "mistake": "Writes 5 groups: mixes up the group size and the number of groups."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 14 ÷ 2?",
    "look_for": {
     "right": "7",
-    "mistake": "Writing 14."
+    "mistake": "Writes 14: counts the counters, not the rings."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "We know the size of each team, so it is grouping.",
+   "say": "Decide if we know the team size or the number of teams.",
    "ask": "How many teams are there?",
    "look_for": {
     "right": "4 teams. Grouping.",
-    "mistake": "Writing 5 teams."
+    "mistake": "Writes 5 teams: mixes up the team size and the number of teams."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many stickers does each person get?",
    "look_for": {
     "right": "1: 5 · 2: 5 groups · 3: 9 · 4: 7 groups · 5: 16 ÷ 2 = 8",
-    "mistake": "Writing 16."
+    "mistake": "Writes 16 ÷ 1 = 16: forgets Dana gets a share too."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 20 ÷ 4?",
    "look_for": {
     "right": "1: 5 · 2: 5",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20 in problem 1: counts the counters, not the groups."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "12 ÷ 4 is 3.",
+   "say": "Share 12 into 4 equal groups and count each group.",
    "ask": "Is it true?",
    "look_for": {
     "right": "True. 12 ÷ 4 = 3.",
-    "mistake": "Circling false."
+    "mistake": "Circles False: mixes up 4 groups with groups of 4."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Each way must have equal groups.",
    "ask": "What are 3 ways to group 12?",
    "look_for": {
-    "right": "Any 3: 12 ÷ 2 = 6",
+    "right": "Any 3: 12 ÷ 2 = 6, 12 ÷ 3 = 4, 12 ÷ 4 = 3",
     "mistake": "Making unequal groups like 5 and 7."
    }
   }
