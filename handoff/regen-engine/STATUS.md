@@ -28,32 +28,39 @@ Brief: `handoff/subsessions/alt-account-2.md`, Jobs 1 and 2. Tim's answers: `han
 ## Screenshots
 - `handoff/regen-engine/pictures-sheet.png`: every object big and labeled, plus the thinnest and smallest at slide size.
 
-- **Job 1 follow-up (4 Dec, second session):** `coverage.json` and `REPORT.md` re-run (per-grade before and after table in REPORT.md).
-- **The 51 out-of-range matches are fixed:** range off 0, wrong type 0, 983 matched. See "The 51 out of range, fixed" in MATCH_AUDIT.md.
-- **Job 2 plug-in hooks:** lettered choices in `finish()` (`core.choices`), family files in `lessons/regen/types/` (registered types, `_solve.js` checkers, `_rules.json` coverage rules, `demo` entries). Families in progress: true or false, Tiny's mistakes, matching, sorting, estimating, story banks.
-- **menus_test:** not run in this session; starting a local web server was refused by the session's permission check.
+- **Job 1 follow-up (4 Dec, second session):** `coverage.json` and `REPORT.md` re-run (per-grade before and after tables in REPORT.md).
+- **The 51 out-of-range matches are fixed:** new tiers for compare (PK and K to 5, K teens), sequence (PK to 5, PK and G1 teens), round (a number under the place rounds to 0) and times10 (big round numbers for G4 and G5), and two-part × and ÷ problems read from their first ask. See "The 51 out of range, fixed" in MATCH_AUDIT.md.
 
-## Left (stopped for usage, 4 Dec)
-- **Not yet done: `coverage.json` and `REPORT.md`.** They still show the first report's numbers. Regenerate them with `PYTHONDONTWRITEBYTECODE=1 python3 lessons/regen/coverage.py --json handoff/regen-engine/coverage.json` and add per-grade before and after numbers to REPORT.md.
-- **Job 2 (not started in code).** The plan below follows rules DESIGN_RULES already decides, so no mockups are needed:
-  - **Problem choices.** Add `choices` to a problem: `{style: 'list' | 'circle', items, answer}`.
-    - Lettered A, B, C list at the bottom (DESIGN_RULES 2, option 5) for true or false and for estimating ("What number could the arrow show?").
-    - Circle in place for sorting ("Circle all the numbers greater than 50") and for matching done as "circle the one that matches".
-    - In `finish()`, skip digit boxes and the leak check for choice problems. Check instead that exactly one item is right.
-  - **Tiny's mistakes:** "Tiny says ... Fix it." The answer goes in the normal digit boxes.
-  - **regen_test.js:** add a solver and a difficulty score for each new type.
-  - **Story banks:** `lessons/regen/banks/story_moreless.json`, `story_compare.json`, `story_tensones.json` and `story_round.json`.
-    - 12 to 15 hand-written items each, with Qatar names and settings and US spelling.
-    - Each item: `{grade, text, values, answer}`. It is built with the base type's `build(values)` (same steps and picture), with the bank's text in place of the story.
-    - regen_test.js checks each item's answer against the build and against its solver.
-  - **coverage.py:** add rules for the new types (true or false, Tiny, match, sort, "could it be", "Which arrow"). Re-check with `lessons/regen/audit.py --section after`.
-  - **demo.html:** render the choices. Take 1366 x 768 screenshots into `handoff/regen-engine/`.
-  - **Before finishing:** run menus_test, merge origin/main, write the final report.
+- **Job 2, new problem types (done):** six families in `lessons/regen/types/`, each with its own solver, coverage rules and demo entries. See REPORT.md, "Round 2: Job 2".
+  - True or false, Tiny's mistakes, matching, sorting, estimating, and word problems from checked banks (`lessons/regen/banks/`, 15 hand-written items each, Qatar names and settings).
+  - Engine hooks: lettered choices (`core.choices`, DESIGN_RULES 2 option 5), `Regen.register` families loaded by the checker, the demo, `tier_for.js` and `audit_gen.js`; choice problems sign with their items, so practice pages never repeat.
+- **Tim's answers (4 Dec), built:**
+  - **Rounding draws a number line** like the lessons (`roundLine` in regen.js). The answer may appear only as one of the two end labels (`leak: 'ends'`).
+  - **Circle the answer** (`form: 'circle'`) for count, compare and value of a digit: big, centered, one line, no letters; tap to circle on screen, pencil on paper.
+  - **New counting objects:** see the next section.
+- **Coverage now: 1,141 of 2,833 CPV lesson problems (40%).** Match audit: wrong type 0, range off 0, picture differs 244, asks to choose 131, two asks 172, object not drawn 48.
+
+## Tests
+- `node lessons/regen/regen_test.js 60`: 96,225 problems, 1,747,608 checks, **0 failed**.
+- `PYTHONDONTWRITEBYTECODE=1 python3 lessons/regen/coverage.py` and `audit.py`: run clean.
+- **Not run: `menus_test.js`.** It needs a local web server, and starting one was refused by this session's permission check. The coordinator will run it when reviewing the branch. The demo screenshots were taken from `file://` pages.
+
+## Screenshots (1366 x 768, retina)
+- `handoff/regen-engine/types-<type>-key.png` for every new type (est_*, match_*, sort_*, story_*, tiny_*, tf_*).
+- `types-round-key.png` (the rounding number line), `types-count-2-key.png`, `types-compare-2.png`, `types-digitvalue-2-key.png` (circle the answer).
+- Earlier: `pictures-sheet.png` and the first round's screenshots.
+
+## Left
+- **New counting objects and the drawing audit:** in progress (see below). The new objects are not used in problems until the coordinator and Tim have checked the sheet.
+- **Ideas, not done:**
+  - "Which arrow shows N?" and sorting ("Circle all the numbers greater than 50") could use the circle form. Sorting has several right answers, so it needs a "circle all" form.
+  - Word problem banks hold 7 or 8 stories per grade, so a long practice page can repeat a level.
+  - "Estimate the number at the arrow" is write-in in the lessons and regenerates as a lettered choice (the same skill; an estimate cannot be marked exactly).
+  - `tierFor` sizes a lesson problem by its numbers only, so a lesson problem with a 0 inside or a near-miss trap can land one tier plainer.
 
 ## Decided
-- **Names and settings in word problems and story lines: Qatar names and Qatar settings, with US spelling** (Tim, 4 Dec). This settles the brief's "US names and contexts" against DESIGN_RULES 5.
+- **Names and settings in word problems and story lines: Qatar names and Qatar settings, with US spelling** (Tim, 4 Dec).
+- **Rounding number line, circle the answer, and drawing the missing objects: yes to all three** (Tim, via the coordinator, 4 Dec).
 
 ## Questions for Tim
-- **Should the round generator draw a number line?** The rounding lessons always use one, and the generator has none (244 picture differences, mostly rounding). Recommendation: yes.
-- **Should there be a "choose" form, where students circle the answer?** 120 lesson problems ask students to circle or point, and the generator always asks them to write. Recommendation: yes, as circle in place, which DESIGN_RULES 2 already decides. Start with the PK and K count checks.
-- **Which objects to add to the picture set?** Pom-poms, beads, straws, cups, bowls and spoons are used in 51 counting problems but are not drawn yet. Recommendation: add pom-poms and beads first.
+- None new. The picture sheet for the new objects will come through the coordinator for checking.

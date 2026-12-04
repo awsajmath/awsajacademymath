@@ -105,7 +105,7 @@ To open the demo, serve the repository root and go to `/lessons/regen/demo.html`
 ## Round 2 (branch `regen-engine-2`): coverage after the match audit (Job 1)
 The first numbers above came from looser rules and an older lesson set (2,476 problems). The lessons now have **2,833 CPV problems**. After the match audit (`MATCH_AUDIT.md`) the rules are tighter: 318 wrong or doubtful matches moved to "not yet", and every matched problem carries its own tier.
 
-**992 of 2,833 (35%) match a generator, with 0 of the wrong type** (`coverage.json`, 4 Dec).
+**After the match audit: 992 of 2,833 (35%) matched a generator, with 0 of the wrong type.** The table below shows that step; the Job 2 table after it is the current count.
 
 | Grade | Before (first report, loose rules) | After the audit (Job 1) |
 |---|---|---|
@@ -118,3 +118,39 @@ The first numbers above came from looser rules and an older lesson set (2,476 pr
 | G5 | 71 of 136 (52%) | 72 of 151 (48%) |
 
 The share fell because the old count included 311 wrong matches, and the lessons gained 357 problems. Job 2 (below) adds the new problem types.
+
+## Round 2: Job 2, new problem types (4 Dec)
+**1,141 of 2,833 CPV lesson problems (40%) match a generator.** The match audit shows **0 of the wrong type and 0 out of range** (`audit.py`; `MATCH_AUDIT.md`). `coverage.json` holds the per-type and per-grade counts.
+
+| Grade | After the audit (Job 1) | Now (Job 2) | From the new types |
+|---|---|---|---|
+| PK4 | 132 of 724 (18%) | 133 of 724 (18%) | 1 |
+| KG | 307 of 807 (38%) | 356 of 807 (44%) | 61 |
+| G1 | 164 of 372 (44%) | 197 of 372 (53%) | 35 |
+| G2 | 101 of 320 (32%) | 124 of 320 (39%) | 23 |
+| G3 | 82 of 131 (63%) | 85 of 131 (65%) | 3 |
+| G4 | 134 of 328 (41%) | 162 of 328 (49%) | 28 |
+| G5 | 72 of 151 (48%) | 84 of 151 (56%) | 12 |
+
+**New problem types** (each family is its own file in `lessons/regen/types/`, with an independent solver in `<family>_solve.js` and coverage rules in `<family>_rules.json`):
+
+| Family | Types | Answer | Lesson problems |
+|---|---|---|---|
+| Estimating | est_arrow, est_which, est_closer, est_half | lettered A, B, C; halfway is write-in | 45 |
+| Tiny's mistakes | tiny_moreless, tiny_tensones, tiny_partition, tiny_round, tiny_numberline, tiny_compare, tiny_count | Tiny's wrong answer is shown; the right one goes in the digit boxes | 36 |
+| Matching | match_words, match_numeral, match_parts, match_expanded, match_ways, match_blocks | lettered A, B, C (D) | 30 |
+| True or false | tf_compare, tf_moreless, tf_place, tf_partition, tf_round | A True, B False; the statement is the big centered focus | 21 |
+| Sorting | sort_compare, sort_round, sort_place | write the numbers in one group, smallest first | 20 |
+| Word problems | story_moreless, story_compare, story_tensones, story_round | the base type's boxes; the text comes from a checked bank | 11 |
+
+- **Word problem banks:** `lessons/regen/banks/story_*.json`, 15 hand-written items each, with Qatar names and settings and US spelling. The checker proves every item: the answer equals the base build and an independent solver, the text holds every number and not the answer, the numbers fit the grade, and the wording passes. `build_banks.js` writes `banks.js` for the browser, and the checker confirms it is in sync.
+- **Wrong choices are real mistakes**, and the key names each one.
+
+**Tim's answers, built (4 Dec):**
+- **Rounding draws a number line**, like the lessons: the two multiples at the ends, a red halfway mark, and the number in a box with an arrow. The answer may appear only as one of the two end labels; the checker reads the drawing on its own.
+- **Circle the answer:** count, compare and value-of-a-digit problems that say "Circle" get `form: 'circle'`. The choices are big, centered and on one line, with no letters (DESIGN_RULES 2). A tap draws a pencil circle on screen; on paper there is room to circle. The "asks to choose" difference fell from 200 to 131.
+- **New counting objects:** see `DRAWING_AUDIT.md` and `pictures-new-sheet.png`. They are not used in problems until the coordinator and Tim check the sheet.
+
+**Checker:** `node lessons/regen/regen_test.js 60` makes 96,225 problems and runs 1,747,608 checks with **0 failed**. Choice problems are also checked for 2 to 4 different choices and exactly one right answer, found by the solver.
+
+**Screenshots:** `types-<type>-key.png` for every new type, plus `types-round-key.png` (number line), `types-count-2-key.png`, `types-compare-2.png` and `types-digitvalue-2-key.png` (circle form).
