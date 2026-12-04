@@ -48,6 +48,10 @@ html[data-tk-theme="dark"] .wy {
 .wyt .fb-part { fill: var(--w1-cell); stroke: var(--w1-edge); stroke-width: 2.5; cursor: pointer; }
 .wyt .fb-part.on { fill: var(--w1-shade); }
 .wyt .fb-part.hi { stroke: var(--accent); stroke-width: 5; }
+/* a bar's fraction at its left: a soft box; the picked bar's is outlined in the accent (tap it to pick that bar) */
+.wyt .fb-l { cursor: pointer; }
+.wyt .fb-lab { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
+.wyt .fb-lab.on { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 4; }
 .wyt .fb-edge { fill: none; stroke: var(--w1-edge); stroke-width: 4; pointer-events: none; }
 .wyt .fb-one { fill: var(--muted); font-weight: 700; }
 .wyt .fb-bar { fill: transparent; }
@@ -104,7 +108,7 @@ html[data-tk-theme="dark"] .wy {
 .wy-note .cm-dmsb span { margin-right: 12px; } .wy-note .cm-dmsb span.on { color: var(--ink); font-weight: 700; text-decoration: underline; }
 .wy-note .cm-err { color: var(--bad); font-weight: 700; }
 .wyt .cm-pad { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 18px 8px; }
-.wyt .cm-pad button { min-width: 56px; min-height: 56px; border-radius: 12px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(26px * var(--z)) var(--num); }
+.wyt .cm-pad button { min-width: 60px; min-height: 60px; border-radius: 12px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(26px * var(--z)) var(--num); }
 .wyt .cm-pad button.wide { font: 700 calc(17px * var(--z)) var(--ui); padding: 0 14px; }
 .wyt .cm-xt { fill: var(--bad); }
 .wyt .wy-tb.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }

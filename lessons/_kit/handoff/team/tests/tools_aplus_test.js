@@ -205,17 +205,18 @@ async function startAgain(b) {
       await p.mouse.move(x0, y0); await p.mouse.down(); for (let i = 1; i <= 8; i++) await p.mouse.move(x0 + (x1 - x0) * i / 8, y0 + (y1 - y0) * i / 8); await p.mouse.up(); await p.waitForTimeout(200);
     }
     await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); const d = c.v.box.querySelector('[data-dig]'); if (d && c.def.tap) c.def.tap(c, d, d.getBoundingClientRect());
-      const eye = c.v.vals.querySelector('[data-t="eye"]:not([hidden])'); if (eye) eye.click(); window.AwsajTK.closePops(); }, k);
+      const eye = c.v.bar.querySelector('[data-t="eye"]:not([hidden])'); if (eye) eye.click(); window.AwsajTK.closePops(); }, k);
     await p.waitForTimeout(200);
     const m = await snap();
     ok(Object.keys(a).some(x => a[x] !== m[x]), `${k}: the moves changed the tool (so Start again has something to undo)`);
-    // Start again: a real press of the header button (an open bubble is closed by the press)
-    await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); c.v.vals.querySelector('[data-t="reset"]').click(); }, k);
+    // Start again: a real press of the bottom bar's button (an open bubble is closed by the press)
+    await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); c.v.bar.querySelector('[data-t="reset"]').click(); }, k);
     await p.waitForTimeout(450);
     const z = await snap();
     const diff = Object.keys(a).filter(x => a[x] !== z[x]);
     ok(!diff.length, `${k}: Start again brings back the start (${diff.map(x => x + ': ' + String(a[x]).slice(0, 80) + ' != ' + String(z[x]).slice(0, 80)).join('; ')})`);
-    const undo = await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); c.v.vals.querySelector('[data-t="undo"]').click(); return JSON.stringify(c.s); }, k);
+    // Undo sits behind the gear (Tim, 4 Dec): open the gear's panel, press Undo there
+    const undo = await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); c.v.bar.querySelector('[data-t="gear"]').click(); c.v.gear.querySelector('[data-t="undo"]').click(); return JSON.stringify(c.s); }, k);
     ok(undo !== a.model, `${k}: Undo after Start again brings the work back`);
     ok(!p.errs.length, `${k}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
     await shot(p, `startagain_${k}`);
