@@ -1,0 +1,8 @@
+G3 "Build a line plot from inch measurements" (W28)
+G4 "Place value: 10 times and one tenth of a digit's value" (W05)
+G4 "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)" (W06)
+G4 "Add tenths and hundredths (rename tenths as hundredths)" (W18)
+G4 "Points, lines, line segments and rays" (W21)
+G4 "Line plots with fractions" (W28)
+G4 "Angles are additive: find an unknown angle in a decomposed angle" (W28)
+G4 "Customary capacity: cups, pints, quarts and gallons" (W30)

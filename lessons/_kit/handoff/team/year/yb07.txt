@@ -1,0 +1,10 @@
+G1 | W12 | none | - | Odd and even numbers | wrm B5 S12 | ccss  | kind support_block
+G2 | W12 | none | - | Find 1, 10 or 100 more or less | wrm B1 S9 | ccss  | kind support_block
+G2 | W12 | none | - | Flexible partitioning of numbers to 1,000 | wrm B1 S7 | ccss  | kind support_block
+G2 | W12 | none | - | Partition numbers to 1,000 | wrm B1 S6 | ccss  | kind support_block
+G2 | W12 | old | G2_Odd_and_even_numbers | Odd and even numbers | wrm None | ccss 2.OA.C.3 | kind ccss_build
+G2 | W12 | old | G2_Reasoning_about_multiplication | Reasoning about multiplication | wrm B4 S3 | ccss 2.OA.C.4,3.OA.B.5 | kind standard
+G2 | W12 | old | G2_The_4_times_table | The 4 times-table | wrm B3 S11 | ccss 2.OA.C.4,3.OA.C.7 | kind standard
+G2 | W12 | none | - | Number line to 1,000 | wrm B1 S10 | ccss  | kind support_block
+G2 | W12 | none | - | Roman numerals to 12 | wrm B10 S1 | ccss  | kind support_block
+G3 | W12 | none | - | Correspondence problems | wrm B5 S14 | ccss  | kind support_block

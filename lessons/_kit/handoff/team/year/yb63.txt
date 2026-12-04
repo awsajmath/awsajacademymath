@@ -1,0 +1,10 @@
+G4 | W31 | none | - | Calculate with timetables | wrm B14 S6 | ccss 4.MD.A.2 | kind standard
+G4 | W31 | none | - | Compare and order negative numbers | wrm B13 S4 | ccss  | kind support_block
+G4 | W31 | none | - | Count through zero in 1s | wrm B13 S2 | ccss  | kind support_block
+G5 | W31 | none | - | Introduction to the ratio symbol | wrm B6 S3 | ccss 6.RP.A.1 | kind standard
+G5 | W31 | none | - | Ratio and fractions | wrm B6 S4 | ccss 6.RP.A.1 | kind standard
+G5 | W31 | none | - | Square and cube numbers | wrm B2 S6 | ccss 6.EE.A.1 | kind standard
+G5 | W31 | none | - | Use ratio language | wrm B6 S2 | ccss 6.RP.A.1 | kind standard
+K | W32 | none | - | Count in 5s | wrm B9 S3 | ccss 2.NBT.A.2 | kind standard
+K | W32 | none | - | Recognise equal groups | wrm B9 S4 | ccss K.OA.A.1,3.OA.A.1 | kind standard
+K | W32 | none | - | Sort 3-D shapes | wrm B3 S2 | ccss  | kind support_block

@@ -1,0 +1,162 @@
+"""G1 · Count on to 120 (custom CCSS lesson #13, 1.NBT.A.1).
+White Rose has no step for counting past 100, so this lesson is written from the standard: count to 120 starting at
+any number less than 120; read and write numerals; represent a number of objects with a numeral.
+Sources: CCSS 1.NBT.A.1 and its Essential Elements (M.EE.1.NBT.1.a/b) for the access notes, and the MW4K sheet
+"Counting Forward up to 120" (problems reworded and redrawn). Pictures: big number tracks across 100,
+120-chart windows and bundles of 10 straws."""
+import svg
+from lessons import SBOX, choices, yes_no, _gd
+from defs._g1_w10 import eq, eqs
+from defs._k_w09 import trk, hwin, bundles
+
+T = dict(cell=64, h=56, fs=26)
+TENS = "{S} tens and {S} ones. The number is {B}."
+
+L = dict(
+    id="G1_Count_on_to_120", warm_h=30, check_h=46,
+    tools=["hundred", "rod", "cube", "numberline", "counters"],
+    grade="Grade 1",
+    title="Count on to 120",
+    ican="I can count on to 120 from any number, and read and write the numbers.",
+    ccss="1.NBT.A.1",
+    wrm="Custom CCSS lesson · #13",
+    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm=[
+        dict(low=dict(q=f'What comes next?<p class="big">45, 46, 47, {SBOX}</p>', a="48", slide="45, 46, 47, ___"),
+             high=dict(q=f'What comes next?<p class="big">78, 79, {SBOX}</p>', a="80", slide="78, 79, ___")),
+        dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
+             high=dict(q=f'<p class="big">36 + 4 = {SBOX}</p>', a="40", slide="36 + 4 = ___")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
+             high=dict(q=f'A cube has {SBOX} faces.', a="6", slide="A cube has ___ faces.")),
+    ],
+    prereq=[
+        dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
+        dict(q=f'What comes <b>after</b> 59?<p class="big">{SBOX}</p>', a="60", slide="What comes after 59?"),
+        dict(q=f'<p class="big">10 tens = {SBOX}</p>', a="100", slide="10 tens = ___"),
+    ],
+    intro=dict(
+        vocab=[("count on", "start at a number and keep going"), ("one hundred ___", "101 is one hundred one"), ("120 chart", "numbers 1 to 120 in rows of 10")],
+        svg=hwin(91, rows=3, cols=10, cell=52, fs=21, shade=(100, 110, 120)),
+        rule="After 100 the count goes on: 101, 102 ... 110 ... 120. The ones go 1 to 9 again, like 1 to 20.",
+        stem="I start at ___. I count on: ___, ___, ___.",
+    ),
+    ido=[
+        dict(prompt="Count on from 97.", svg=trk([97, 98, 99, None, None, None], **T), work=eq("After 99 comes {B}."), a="100, 101, 102",
+             notes="DO: Finger on each box. SAY: '97, 98, 99, one hundred, one hundred one, one hundred two.' Point to the chart: 101 starts a new row, like 1."),
+        dict(prompt="Count on from 107.", svg=trk([107, 108, 109, None, None, None], **T), work=eq("After 109 comes {B}."), a="110, 111, 112",
+             notes="THINK ALOUD: '109, then a new ten: one hundred ten.' Show it on the 120 chart: 110 ends the row. Then 111, 112."),
+        dict(prompt="How many straws? Write the number.", svg=bundles(11, loose=4, s=0.75, per=11), work=eq(TENS), a="11 tens and 4 ones. 114.",
+             notes="DO: Count the bundles in tens: '10, 20 ... 100, 110.' Then count on the loose: '111, 112, 113, 114.' SAY: 'We write one hundred fourteen as 114.'"),
+    ],
+    wedo=[
+        dict(prompt="Fill in the 120 chart.", svg=hwin(103, rows=2, cols=5, blanks=(104, 107, 113, 116), cell=58, fs=24), a="104, 107 · 113, 116",
+             notes="Choral: read along each row. Partners: A points, B writes. ASK: 'What is under 104? 10 more: 114.'"),
+        dict(prompt="Count on. Fill the missing numbers.", svg=trk([99, 100, None, None, 103, None], **T), a="101, 102, 104",
+             notes="ASK: 'What comes after 100?' Say it slowly: 'one hundred one.' Then keep going."),
+        dict(prompt="Which number is “one hundred seven”? Circle it.", work=choices([170, 107, 1007]), a="107",
+             notes="SAY: 'One hundred: write 1 and 0 ... seven ones: 107.' ASK: 'What is 170?' (one hundred seventy, too big)."),
+        dict(prompt="Where will you land? Start at 89. Count on 7.", svg=trk([89, None, None, None, None, None, None, None], cell=50, h=50, fs=22),
+             work=eq("I land on {B}."), a="96",
+             notes="Partners: count on, one finger up for each number: 90, 91 ... 96. ASK: 'Do we count 89?' (no, we start there)."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count on. Fill the track.", svg=trk([102, 103, None, None, None, 107], **T), a="104, 105, 106"),
+        dict(stars=1, prompt="Count on to 120.", svg=trk([115, 116, None, None, None, None], **T), a="117, 118, 119, 120"),
+        dict(stars=1, prompt="Write the number.", work=eqs("one hundred twelve: {B}", "one hundred twenty: {B}", "one hundred five: {B}"), a="112 · 120 · 105"),
+        dict(stars=2, prompt="Count back.", svg=trk([120, 119, None, None, None], **T), a="118, 117, 116"),
+        dict(stars=2, prompt="How many straws? Write the number.", svg=bundles(10, loose=6, s=0.8, per=5), work=eq(TENS), a="10 tens and 6 ones. 106."),
+        dict(stars=2, prompt="Fill in the 120 chart.", svg=hwin(96, rows=3, cols=5, blanks=(98, 100, 107, 109, 118, 120), cell=58, fs=24),
+             a="98, 100 · 107, 109 · 118, 120"),
+        dict(stars=3, prompt="Tiny counts: “108, 109, 200.” What mistake has Tiny made?", svg=trk([108, 109, None], **T), work=eq("After 109 comes {B}."),
+             a="After 109 comes 110, not 200."),
+        dict(stars=3, prompt="Start at 100. Count on 10. Where do you land?", work=choices([120, 109, 110, 111]), a="110"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Count on from 98.", svg=trk([98, 99, None, None, None], cell=72, h=60, fs=30), work=eq("98, 99, {B}, {B}, {B}"), a="100, 101, 102"),
+        dict(wide=True, prompt="How many straws? Write the number.", svg=bundles(11, loose=3, s=0.8, per=6), work=eq("The number is {B}."), a="113"),
+    ],
+)
+
+# ---------- Custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.NBT.A.1"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>The count does not stop at 100: we count on to 120 from any number, and read and write the numbers: “I start at ___. I count on: ___, ___, ___.”</p>
+<div class="dnm"><b>Do not miss:</b> after 99 comes 100, after 109 comes 110 (not 200). One hundred seven is written 107, not 1007 or 170.</div>
+<h4>Key model</h4><p>Number tracks, the 120 chart (rows of 10), and bundles of 10 straws for “how many”.</p>
+<h4>Avoid</h4><p>Starting from 1 every time. Hundreds place value (later).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 100.</li><li>Cross a ten: after 59 is 60.</li><li>10 tens = 100.</li></ul>
+<div class="dnm"><b>Gate:</b> if the count to 100 is not secure, stay there: count 50 to 100 on the hundred square first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = start at a number and keep going</li><li><b>one hundred ___</b> = 101 is one hundred one</li><li><b>120 chart</b> = numbers 1 to 120 in rows of 10</li></ul>
+<h4>Teacher words</h4><ul><li>“Start at ___. Count on.”</li><li>“What comes after 109? Say it slowly.”</li><li>“How do we write one hundred seven?”</li></ul>
+<h4>Routine</h4><p>Finger on the box, say it, write it. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count on across 100 on a track.</li><li>Show the 120 chart: 101 starts a new row.</li><li>Cross 110 slowly.</li><li>Count bundles in tens, then count on the ones; write the numeral.</li></ol>
+<h4>Watch for</h4><ul><li><b>After 109 says 200:</b> “109, then a new ten: one hundred ten.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A chooses a start under 120, B counts on 5. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 120 chart and bundles on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Tiny and “count on 10” until secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>98, 99, 100, 101, 102. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: represents objects with a numeral.</li></ul>
+<h4>Show call</h4><p>“Tiny said 108, 109, 200. What should Tiny say?” (110)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I start at ___. I count on: ___, ___, ___.” “___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes and a hundred square.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on to 100.", say="“97, 98, 99 ...”", ell="Stretch “one hun-dred”.", tier2="Point on a hundred square.",
+        watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practise 50 to 100 first."),
+    _gd(point="Cross a ten.", say="“What comes after 59?”", ell="Frame: “After 59 comes 60.”", tier2="Count on a track: 57, 58, 59, 60.",
+        watch="Saying 50. Response: “59, then a new ten: sixty.”"),
+    _gd(point="10 tens = 100.", say="“Count the tens: 10, 20 ... 100.”", ell="Choral count in tens.", tier2="Count 10 real bundles.",
+        watch="Writing 10. Response: “10 tens. Count in tens.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="The 1 to 9 pattern repeats after 100 and after 110.", ell="Pre-teach 3 words: count on, one hundred ___, 120 chart. Read 101 to 105 chorally.",
+                       student="“I start at ___. I count on: ___, ___, ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access: count on in 1s with a finger on a track; start at 1 to 30 if needed, then 95 to 105.")
+for p, g in zip(L["ido"], [
+    _gd(point="Count on across 100.", say="“99, one hundred, one hundred one.”", student="“After 99 comes 100.”", ell="Read each number aloud; students echo.",
+        tier2="Move a counter along a printed track.", watch="Writing 910 or 200. Response: “After 99 comes one hundred: 100.”"),
+    _gd(point="Cross 110.", say="“109, then a new ten: one hundred ten.”", student="“After 109 comes 110.”", ell="Stretch “one hundred TEN”.",
+        tier2="Show the 120 chart: 110 ends the row.", watch="Saying 200. Response: “1 more than 109 is 110.”"),
+    _gd(point="Bundles: count tens, then ones; write the numeral.", say="“10, 20 ... 110. Then 111, 112, 113, 114.”", student="“11 tens and 4 ones. The number is 114.”",
+        steps="1. Count bundles in tens to 110. 2. Count on the loose straws. 3. Write 114.", ell="Point: “bundle, ten” and “straw, one”.",
+        tier2="EE access: count 4 loose straws and match to the numeral 4 first.", watch="Writing 1104. Response: “One hundred fourteen has 3 digits: 114.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Fill a 120 chart window.", say="“What is under 104? 10 more.”", student="“The missing numbers are 104 and 107.”", ell="Read along each row together.",
+        tier2="Give a full 120 chart to copy from.", watch="Writing 1013 for 113. Response: “One hundred thirteen: 113.”"),
+    _gd(point="After 100 comes 101.", say="“What comes after 100?”", student="“After 100 comes 101.”", ell="Choral: “one hundred one, one hundred two.”",
+        tier2="Point to each box while counting.", watch="Writing 1001. Response: “Write 10, then change the last digit: 101.”"),
+    _gd(point="Read and write numerals past 100.", say="“One hundred: 1, 0. Seven ones: 107.”", student="“One hundred seven is 107.”", ell="Say each choice aloud.",
+        tier2="Forced choice between 107 and 170 only.", watch="Circling 1007. Response: “107 has 3 digits.”"),
+    _gd(point="Count on a number of times.", say="“Start at 89. Do not count 89.”", student="“I land on 96.”", steps="1. Finger on 89. 2. Count 7 jumps: 90 ... 96.",
+        ell="Teach “land on”.", tier2="Raise one finger for each count.", watch="Writing 95 (counting 89). Response: “The first jump is to 90.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Count on past 100.", ell="Read each number aloud first.", tier2="Move a counter on a printed track.", steps="1. Read 102, 103. 2. Count on: 104, 105, 106. 3. Check: 107 is next.",
+        tell="“Your last number must fit before 107.”", watch="Writing 1004. Response: “One hundred four: 104.”"),
+    _gd(point="Count on to 120.", ell="Choral: “one hundred seventeen ...”", tier2="Use the 120 chart.", steps="1. Start at 116. 2. Count on: 117, 118, 119. 3. Then 120.",
+        tell="“The last box is 120.”", watch="Writing 1110 for 120. Response: “After 119 comes one hundred twenty.”"),
+    _gd(point="Write numerals from words.", ell="Read the words together; point to “hundred”.", tier2="Give a 120 chart to find each number.",
+        steps="1. “One hundred” is 1 _ _. 2. Write the rest in the tens and ones. 3. Check on the chart.", tell="“Every number here has 3 digits.”",
+        watch="one hundred five: 1005 or 150. Response: “No tens: 105.”"),
+    _gd(point="★★ Count back from 120.", ell="Point left: “back.”", tier2="Move a counter back on the chart.", steps="1. Start at 120. 2. 1 less: 119. 3. Keep going: 118, 117, 116.",
+        tell="“Back means smaller.”", watch="Writing 121. Response: “Count back, not on.”"),
+    _gd(point="★★ Objects to a numeral.", ell="Frame: “10 tens and 6 ones. The number is 106.”", tier2="EE access: count the 6 loose straws first.",
+        steps="1. Count bundles: 10 tens is 100. 2. Count loose: 101 ... 106. 3. Write 106.", tell="“10 bundles is 100.”", watch="Writing 16. Response: “10 bundles is 100, not 10.”"),
+    _gd(point="★★ 120 chart: down is 10 more.", ell="Teach “row” and “column”.", tier2="Give a full 120 chart.", steps="1. Read along a row: 1 more. 2. Down a column: 10 more. 3. Fill the gaps.",
+        tell="“Look above or beside each gap.”", watch="Writing 1010 for 100. Response: “After 99 comes 100.”"),
+    _gd(point="★★★ Spot Tiny's mistake.", ell="Frame: “Tiny is wrong. After 109 comes 110.”", tier2="Point on the chart: 109, 110.", steps="1. Count 108, 109. 2. 1 more is 110. 3. 200 is much bigger.",
+        tell="“Is 200 just 1 more?”", watch="Agreeing. Response: “Find 109 on the chart. What is next?”", reveals="Knows 110 follows 109. Skip if overloaded."),
+    _gd(point="★★★ Count on 10 from 100.", ell="Read the choices aloud.", tier2="Raise 10 fingers while counting.", steps="1. Start at 100. 2. Count 10: 101 ... 110. 3. Circle 110.",
+        tell="“Do not count 100. Start counting at 101.”", watch="Circling 109 or 111. Response: “Count again, one finger each.”", reveals="Counts on a set number. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Count on across 100.", reveals="100, 101, 102. Students who write 910 or 1001 need tomorrow's practice.", ell="Read aloud.",
+        tier2="Read aloud; allow the track only.", watch="Writing 910. Note it; do not correct during the exit ticket."),
+    _gd(point="Represent objects with a numeral.", reveals="113. Counts tens past 100 and writes the numeral.", ell="Read aloud; point to bundles and straws.",
+        tier2="EE access: count the 3 loose straws and match the numeral.", watch="Writing 1103 or 23. Note it for tomorrow."),
+]): p["guide"] = g

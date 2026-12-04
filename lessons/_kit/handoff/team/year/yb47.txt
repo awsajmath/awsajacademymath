@@ -1,0 +1,10 @@
+G2 | W21 | none | - | Use am and pm | wrm B10 S5 | ccss 2.MD.C.7 | kind standard
+G2 | W21 | none | - | Years, months and days | wrm B10 S6 | ccss 2.MD.C.7 | kind standard
+G2 | W21 | none | - | Draw polygons | wrm B11 S8 | ccss  | kind support_block
+G2 | W21 | none | - | Use scales | wrm B7 S1 | ccss  | kind support_block
+G2 | W21 | none | - | Equivalent masses (kilograms and grams) | wrm B7 S4 | ccss  | kind support_block
+G2 | W21 | none | - | Measure mass in kilograms and grams | wrm B7 S3 | ccss  | kind support_block
+G2 | W21 | none | - | Equivalent capacities and volumes (litres and millilitres) | wrm B7 S9 | ccss  | kind support_block
+G2 | W21 | none | - | Measure capacity and volume in litres and millilitres | wrm B7 S8 | ccss  | kind support_block
+G3 | W21 | none | - | Calculate the perimeter of rectilinear shapes | wrm B6 S7 | ccss 3.MD.D.8 | kind standard
+G3 | W21 | none | - | Find missing lengths in rectilinear shapes | wrm B6 S6 | ccss 3.MD.D.8 | kind standard

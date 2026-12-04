@@ -498,7 +498,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 7 + 8 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 8, 'count2': 7}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [77, 78, 79], 'answer': 78, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [78, 79, 80], 'answer': 79, 'card': 'number'}], correct_when='Says 78 and 79 (or holds up the cards): 78, 79', tool={'k': 'numbertrack', 'from': 74, 'to': 80, 'hide': [78, 79], 'marker': 76}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [77, 78, 79], 'answer': 78, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [78, 79, 80], 'answer': 79, 'card': 'number'}], correct_when='Says 78 and 79 (or holds up the cards): 78, 79', tool={'k': 'numbertrack', 'from': 74, 'to': 80, 'hide': [78, 79], 'marker': 76}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[39, 40, 41], answer=40, correct_when='Shows 40 (the number cards): 40', tool={'k': 'bundles', 'tens': 4, 'ones': 7}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 70 − 30 with your number cards.', choices=[39, 40, 41], answer=40, correct_when='Shows 40 (the number cards): 40', tool={'k': 'bundles', 'tens': 7, 'ones': 0}),
     ],

@@ -329,7 +329,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'countmat', 'n': 6, 'kind': 'child', 'layout': 'line'}),
-        dict(mode='point', prompt='Point to the 2 socks that match.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the 2 red socks (first and last)', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 1, 'color': 'blue'}]}),
+        dict(mode='point', prompt='Point to the 2 socks that match.', choices=['left', 'middle', 'right'], answer='left', answers=['left', 'right'], at=['left', 'right'], correct_when='Points to the 2 red socks (first and last)', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 1, 'color': 'blue'}]}),
     ],
     "ido": [
         dict(mode='build', prompt='Make pairs.', correct_when='Builds it: 3 pairs. “6 is even. Everyone has a partner.”', tool={'k': 'counters', 'n': 6, 'color': 'red', 'rows': 2}),

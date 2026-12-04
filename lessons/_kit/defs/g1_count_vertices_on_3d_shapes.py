@@ -34,7 +34,7 @@ def _prism(n, h=2.2):
 
 
 VIEW2 = dict(VIEW, pentprism=(-14, 24), hexprism=(-16, 24))
-NAMES = dict(cube="cube", cuboid="cuboid", tall="cuboid", pyramid="square-based pyramid", tetra="triangle-based pyramid",
+NAMES = dict(cube="cube", cuboid="rectangular prism", tall="rectangular prism", pyramid="square-based pyramid", tetra="triangular pyramid",
              prism="triangular prism", pentprism="pentagonal prism", hexprism="hexagonal prism", cylinder="cylinder",
              cone="cone", sphere="sphere")
 VERTS = dict(cube=8, cuboid=8, tall=8, pyramid=5, tetra=4, prism=6, pentprism=10, hexprism=12, cylinder=0, cone=1, sphere=0)
@@ -130,7 +130,7 @@ def vsolids(kinds, size=110, colors=None, letters=True, box=False, dots=False, g
     parts = [vsolid(k, size, colors[i % len(colors)], dots=dots) for i, k in enumerate(kinds)]
     dims = [_dims(p) for p in parts]
     Hm = max(h for _, h in dims)
-    cw = max(max(w for w, _ in dims), 150 if names else 0, cw_min)
+    cw = max(max(w for w, _ in dims), 150 if names else 0, round(11.5 * max(len(NAMES[k]) for k in kinds)) if names else 0, cw_min)
     lab = 34 if letters else 0
     bx = 70 if box else 0
     x, body = gap / 2, ""

@@ -1,0 +1,10 @@
+G3 | W21 | none | - | Perimeter of a rectangle | wrm B6 S4 | ccss 3.MD.D.8 | kind standard
+G3 | W21 | none | - | Perimeter of rectilinear shapes | wrm B6 S5 | ccss 3.MD.D.8 | kind standard
+G3 | W21 | none | - | Perimeter of regular polygons | wrm B6 S8 | ccss 3.MD.D.8 | kind standard
+G3 | W21 | none | - | Identify angles | wrm B12 S2 | ccss 3.G.A.1,4.MD.C.5 | kind standard
+G3 | W21 | none | - | Understand angles as turns | wrm B12 S1 | ccss 4.MD.C.5 | kind standard
+G3 | W21 | none | - | Equivalent lengths (kilometres and metres) | wrm B6 S2 | ccss  | kind support_block
+G4 | W21 | none | - | Understand and use degrees | wrm B10 S1 | ccss 4.MD.C.6 | kind standard
+G4 | W21 | none | - | Kilograms and kilometres | wrm B14 S1 | ccss  | kind support_block
+G4 | W21 | none | - | Millimetres and millilitres | wrm B14 S2 | ccss  | kind support_block
+G4 | W21 | none | - | Convert units of length | wrm B14 S3 | ccss  | kind support_block

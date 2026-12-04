@@ -1,0 +1,10 @@
+G5 | W32 | none | - | Proportion problems | wrm B6 S9 | ccss 6.RP.A.3 | kind standard
+G5 | W32 | none | - | Ratio problems | wrm B6 S8 | ccss 6.RP.A.3 | kind standard
+G5 | W32 | none | - | Scale drawing | wrm B6 S5 | ccss 6.RP.A.3 | kind standard
+G5 | W32 | none | - | Similar shapes | wrm B6 S7 | ccss 6.RP.A.3 | kind standard
+K | W33 | none | - | Count backwards within 10 | wrm B1 S8 | ccss  | kind support_block
+K | W33 | none | - | Less than, greater than, equal to | wrm B1 S12 | ccss  | kind support_block
+G1 | W33 | none | - | Flexibly partition numbers to 100 | wrm B1 S7 | ccss  | kind support_block
+G1 | W33 | none | - | Divide by 5 | wrm B5 S16 | ccss 3.OA.A.2,3.OA.C.7 | kind standard
+G1 | W33 | none | - | Temperature | wrm B7 S9 | ccss  | kind support_block
+G2 | W33 | none | - | Order numbers to 1,000 | wrm B1 S13 | ccss  | kind support_block

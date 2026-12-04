@@ -1,0 +1,5 @@
+# Practice page as the 5th part (mockup, 4 Dec)
+For the decision "Opening a Practice page in the player" in `handoff/SPED_ELL_DECISIONS.md`. 1366 x 768, the real paper player (branch `assessment-player`, A+ layout) with an overlay.
+- `practice-part.png`: after "PDF + show on board". The part switch shows a 5th part, **5 Practice v7**, selected (green). The page is on the board one problem per slide (Question 1 of 6: Find 10 more than 43, 4 tens and 3 ones, 2-space joined box). A note says the PDF opened in a new browser tab and the page is saved on this computer.
+- `practice-recent.png`: the Practice part's menu: this page (Open PDF, Print + key, Close Practice), **Recent practice pages** for this lesson (v7 on the board, v6, v5, v3 with Open), and **Open by code**.
+- `src/`: `practice_paper.py` writes the 6-problem paper with the Regenerate mockups' `gen.py`; `overlay.js` draws the strip, note and menu (run with `shot_player.js` from `handoff/regenerate-mockups/src/` on branch `regenerate-mockups`).

@@ -269,6 +269,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Simplify 9/12.",
        "form_prompt": "Simplify 9/12.",
        "form": "as on paper",
@@ -305,6 +307,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write the point two ways.",
        "form_prompt": "Write the point two ways.",
        "form": "as on paper",
@@ -341,6 +345,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form_prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form": "as on paper",
@@ -381,6 +387,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
        "form_prompt": "Find 1/2 − 3/16 − 1/4.",
        "form": "as on paper",
@@ -417,6 +425,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -457,6 +467,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -497,6 +509,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -537,6 +551,8 @@
        "ccss": [
         "5.NF.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.2",
        "prompt": "How much more water than milk does Noor drink?",
        "form_prompt": "How much more water than milk does Noor drink? ___ cup",
        "form": "as on paper",
@@ -582,6 +598,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form_prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form": "as on paper",
@@ -622,6 +640,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write 6/10 in its simplest form.",
        "form_prompt": "Write 6/10 in its simplest form.",
        "form": "as on paper",
@@ -658,6 +678,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest.",
        "form": "as on paper",
@@ -694,6 +716,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form": "as on paper",
@@ -730,6 +754,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -770,6 +796,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -810,6 +838,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -850,6 +880,8 @@
        "ccss": [
         "5.NF.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer.",
        "form": "as on paper",
@@ -1126,6 +1158,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Simplify 9/12.",
        "form_prompt": "Simplify 9/12.",
        "form": "as on paper",
@@ -1162,6 +1196,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write the point two ways.",
        "form_prompt": "Write the point two ways.",
        "form": "as on paper",
@@ -1198,6 +1234,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form_prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form": "as on paper",
@@ -1238,6 +1276,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =.",
        "form": "as on paper",
@@ -1275,6 +1315,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
        "form_prompt": "Find 1/2 − 3/16 − 1/4.",
        "form": "as on paper",
@@ -1311,6 +1353,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -1351,6 +1395,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -1391,6 +1437,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -1440,6 +1488,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form_prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form": "as on paper",
@@ -1480,6 +1530,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write 6/10 in its simplest form.",
        "form_prompt": "Write 6/10 in its simplest form.",
        "form": "as on paper",
@@ -1516,6 +1568,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest.",
        "form": "as on paper",
@@ -1552,6 +1606,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "Order 3/8, 3/11 and 3/5 from smallest to greatest.",
        "form_prompt": "Order 3/8, 3/11 and 3/5 from smallest to greatest.",
        "form": "as on paper",
@@ -1588,6 +1644,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form": "as on paper",
@@ -1624,6 +1682,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -1664,6 +1724,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -1704,6 +1766,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -1951,6 +2015,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Simplify 9/12.",
        "form_prompt": "Simplify 9/12.",
        "form": "as on paper",
@@ -1987,6 +2053,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write the point two ways.",
        "form_prompt": "Write the point two ways.",
        "form": "as on paper",
@@ -2023,6 +2091,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form_prompt": "True or false? With the same denominator, the greater numerator is the greater fraction.",
        "form": "as on paper",
@@ -2063,6 +2133,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
        "form_prompt": "Find 1/2 − 3/16 − 1/4.",
        "form": "as on paper",
@@ -2099,6 +2171,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -2139,6 +2213,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -2179,6 +2255,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -2228,6 +2306,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form_prompt": "Can 7/10 be simplified? Circle Yes or No.",
        "form": "as on paper",
@@ -2268,6 +2348,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "Write 6/10 in its simplest form.",
        "form_prompt": "Write 6/10 in its simplest form.",
        "form": "as on paper",
@@ -2304,6 +2386,8 @@
        "ccss": [
         "4.NF.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.2",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest.",
        "form": "as on paper",
@@ -2340,6 +2424,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
        "form": "as on paper",
@@ -2376,6 +2462,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
        "form": "as on paper",
@@ -2416,6 +2504,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "form": "as on paper",
@@ -2456,6 +2546,8 @@
        "ccss": [
         "5.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.NF.A.1",
        "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
        "form": "as on paper",

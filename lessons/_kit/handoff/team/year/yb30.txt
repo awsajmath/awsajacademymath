@@ -1,0 +1,10 @@
+G2 | W10 | old | G2_Multiplication_equal_groups | Multiplication - equal groups | wrm B3 S1 | ccss 2.OA.C.4,3.OA.A.1 | kind standard
+G2 | W10 | none | - | Understand the denominators of unit fractions | wrm B6 S1 | ccss  | kind support_block
+G2 | W10 | none | - | Add fractions | wrm B8 S1 | ccss  | kind support_block
+G3 | W10 | none | - | Multiples of 3 | wrm B4 S1 | ccss  | kind support_block
+G3 | W10 | old | G3_Add_fractions_and_mixed_numbers | Add fractions and mixed numbers | wrm B7 S12 | ccss 3.NF.A.1,4.NF.B.3 | kind standard
+G3 | W10 | none | - | Convert improper fractions to mixed numbers | wrm B7 S8 | ccss 3.NF.A.1,4.NF.B.3.B | kind standard
+G3 | W10 | old | G3_Subtract_two_fractions | Subtract two fractions | wrm B7 S13 | ccss 3.NF.A.1,4.NF.B.3 | kind standard
+G3 | W10 | none | - | Divide by 100 | wrm B5 S6 | ccss  | kind support_block
+G3 | W10 | none | - | Tenths on a place value chart | wrm B8 S3 | ccss  | kind support_block
+G4 | W10 | none | - | Mental strategies | wrm B2 S1 | ccss  | kind support_block

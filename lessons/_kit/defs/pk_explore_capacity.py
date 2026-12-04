@@ -344,6 +344,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the jug that holds more.', correct_when='Points to the big jug (it holds 6 stones; the small jug holds 2)', tool={'k': 'cube', 'towers': [2, 6]}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the one that holds more.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.', tool={'k': 'counters', 'n': 4, 'color': 'red'}),
+        dict(mode='point', prompt='Point to the one that holds more.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.', tool={'k': 'counters', 'n': 4, 'color': 'red'}),
     ],
 })
