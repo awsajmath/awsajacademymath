@@ -95,7 +95,7 @@
       if (t.closest('.wy-gp') && ctx.v.gear.contains(t)) return; if (t.closest('[data-t="gear"]') && ctx.root.contains(t)) return;
       if (pop && pop.contains(t)) return; gear(ctx, false); });
   }, true);
-  function place(el, r, pref = 'below') {
+  function place(el, r, pref = 'below', avoid) {
     const pw = el.offsetWidth, ph = el.offsetHeight, m = 8;
     let x = r.left + r.width / 2 - pw / 2, y = pref === 'above' ? r.top - ph - 12 : r.bottom + 12;
     if (pref !== 'above' && y + ph > innerHeight - m) y = r.top - ph - 12;
@@ -103,7 +103,10 @@
     if (pref === 'right') { x = r.right + 12; y = r.top + r.height / 2 - ph / 2; if (x + pw > innerWidth - m) x = r.left - pw - 12; }
     // never over the A+ header (Settings) or bottom bar: inside the area tools live in (flip below / above first)
     const A = window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { t: m, b: innerHeight - m };
-    const T0 = Math.max(m, A.t), B0 = Math.min(innerHeight - m, A.b);
+    const T0 = Math.max(m, A.t);
+    // a tool's bubble never covers that tool's bottom bar (Start again, Show answer): it stays above the bar when it fits
+    let B0 = Math.min(innerHeight - m, A.b);
+    if (avoid && avoid.height && avoid.top - 8 - T0 >= ph && r.top < avoid.top) B0 = Math.min(B0, avoid.top - 8);
     if (pref !== 'right' && y < T0 && r.bottom + 12 + ph <= B0) y = r.bottom + 12;
     if (pref !== 'right' && y + ph > B0 && r.top - ph - 12 >= T0) y = r.top - ph - 12;
     el.style.left = clamp(x, m, Math.max(m, innerWidth - pw - m)) + 'px'; el.style.top = clamp(y, T0, Math.max(T0, B0 - ph)) + 'px';
@@ -717,7 +720,7 @@
   function askValue(ctx, anchor, ed) {
     if (!ed) return;
     const done = n => { ctx.save(); if (ed.ok(n) === false) { ctx.hist.pop(); ctx.toast(ed.bad || 'That number does not fit'); } ctx.draw(); };
-    const zz = () => { if (pop) pop.style.setProperty('--z', ctx.z || 1); };
+    const zz = () => { if (pop) { pop.style.setProperty('--z', ctx.z || 1); place(pop, anchor.getBoundingClientRect ? anchor.getBoundingClientRect() : anchor, 'below', ctx.v.bar.getBoundingClientRect()); } };
     if (ed.choice) { choice({ anchor, title: ed.title, value: ed.value, options: ed.choice, onPick: done }); return zz(); }
     if (ed.digits) { digits({ anchor, value: ed.value, title: ed.title, max: ed.max != null ? ed.max : 9, onPick: done }); return zz(); }
     keypad({ anchor, title: ed.title, value: ed.value, dot: ed.dot, neg: ed.neg, onOk: x => { const n = ed.text ? x : parseNum(x); if (!ed.text && !Number.isFinite(n)) return ctx.toast(ed.bad || 'That number does not fit'); done(n); } }); zz();
@@ -742,7 +745,7 @@
         el.innerHTML = `<div class="wy-bt">${esc(sp.title)}</div>` + sp.acts.map(a => `<button type="button" class="wy-act${a.pri ? ' pri' : ''}" role="menuitem" data-a="${a.id}"${a.dis ? ' aria-disabled="true"' : ''}>` +
           `${icon(a.ic)}<span><b>${esc(a.label)}</b>${a.hint ? `<small>${esc(a.hint)}</small>` : ''}</span>${a.colour ? icon('fwd') : ''}</button>`).join('');
       }
-      place(el, at, 'above');
+      place(el, at, 'above', ctx.v.bar.getBoundingClientRect());
     };
     el.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;

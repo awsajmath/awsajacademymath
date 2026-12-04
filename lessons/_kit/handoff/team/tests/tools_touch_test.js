@@ -1,0 +1,261 @@
+// The touch-first tool frame (handoff/TOOLS_PLAN.md, DESIGN.md "Tools"), for the tools converted so far:
+//   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/tools_touch_test.js PORT
+//   options: ONLY=key,key   SHOTS=dir (screenshots of each tool at 1366 x 768, normal and A+ x2, deviceScaleFactor 1)
+// For each converted tool (fraction bar, then the top 5 by use: number line, place value chart, bar model, ten frame,
+// base-ten blocks), in the A+ lesson player:
+//  1. No select elements and no pop-up menus: every button of the tool (the bar, its own controls, the gear's panel) and
+//     a tap on its picture's parts leave no keypad, digit picker, choice list or context bubble open.
+//  2. Every target is at least 60 px at 1920 x 1080 (at least 44 px at 1366 x 768).
+//  3. The controls are under the picture and the bottom bar is at the bottom: Load this problem, Show answer, Show steps,
+//     Start again and Feedback always in the bar; Undo, pen and A− / A+ behind the gear, not in the bar.
+//  4. Load this problem, for the sample problems of handoff/tools-audit/sample_210.csv that use the tool (their ★ config
+//     put in LESSON.best for the problem on screen): every number the problem gives (in its text and its config) is in the
+//     loaded model, and the answer is not, until Show answer. The ½ = 5/10 fraction bar problem loads both bars.
+//  5. Start again after moves brings back the problem as loaded.
+//  6. Show steps: one step a tap, with words; after the answer the steps play by themselves (Pause / Play) and Start
+//     again stops them; with reduced motion nothing plays by itself.
+//  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
+'use strict';
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW);
+const path = require('path'), fs = require('fs');
+const argv = process.argv.slice(2);
+const PORT = +(argv.find(a => /^\d+$/.test(a)) || 8991);
+const BASE = `http://127.0.0.1:${PORT}/`;
+const LESSON = 'lessons/g3-6-times-table-and-division-facts/index.html';
+const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10'];
+const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
+const KEYS = TOOLS.filter(k => !ONLY || ONLY.includes(k));
+const SHOTS = process.env.SHOTS || null;
+if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
+const ROOT = path.resolve(__dirname, '../../../../..');
+let passes = 0, fails = 0; const failList = [];
+const ok = (c, m) => { if (c) passes++; else { fails++; failList.push(m); console.log('  FAIL', m); } };
+
+async function open(b, o = {}) {
+  const ctx = await b.newContext({ viewport: { width: o.W || 1366, height: o.H || 768 }, deviceScaleFactor: 1, reducedMotion: o.rm ? 'reduce' : 'no-preference' });
+  await ctx.addInitScript(() => {
+    try { if (!sessionStorage.getItem('ttInit')) { localStorage.clear(); sessionStorage.setItem('ttInit', '1'); }
+      localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
+  });
+  const p = await ctx.newPage();
+  p.errs = [];
+  p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
+  p.on('pageerror', e => p.errs.push(String(e)));
+  await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+  await p.goto(BASE + LESSON);
+  await p.waitForFunction(() => window.AwsajTK && window.AwsajPlayer && window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 30000 });
+  await p.waitForTimeout(400);
+  return { ctx, p };
+}
+async function tool(p, k) {
+  await p.evaluate(k => window.AwsajAplus.openTool(k), k);
+  await p.waitForFunction(k => window.AwsajTK.live().some(x => x.def === window.AwsajTK.defs[k] && x.root.isConnected), k, { timeout: 8000 });
+  await p.waitForTimeout(600);
+}
+// in the page: the live tool
+const C = `(k => window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]))`;
+const POPS = '.wy-kp, .wy-bub, .wy-pop.choice, .wy-pop.digits';
+
+// ---------------------------------------------------------------- 1-3: no pop-ups, big targets, the bar at the bottom
+async function frame(b) {
+  console.log('1-3. No pop-ups, big targets, controls under the picture, the bottom bar');
+  for (const [W, H, min] of [[1920, 1080, 60], [1366, 768, 44]]) {
+    for (const k of KEYS) {
+      const { ctx, p } = await open(b, { W, H });
+      await tool(p, k);
+      const r = await p.evaluate(async ([k, C, POPS, min]) => {
+        const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), T = window.AwsajTK, out = { pops: [], small: [], sel: 0 };
+        const vis = el => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
+        const name = b => (b.getAttribute('aria-label') || b.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+        const sizes = where => [...c.root.querySelectorAll(where)].filter(vis).forEach(b => { const r = b.getBoundingClientRect(); if (Math.min(r.width, r.height) < min - 0.5) out.small.push(`${name(b)} ${Math.round(r.width)}x${Math.round(r.height)}`); });
+        out.sel = c.root.querySelectorAll('select').length;
+        sizes('.wy-bar button, .wy-top button, .wy-head button');
+        // where things are
+        const pic = c.v.pic.getBoundingClientRect(), bar = c.v.bar.getBoundingClientRect(), top = c.v.vals.parentNode.getBoundingClientRect(), root = c.root.getBoundingClientRect();
+        out.barBelow = bar.top >= pic.bottom - 1 && bar.bottom >= root.bottom - 2;
+        out.ctlBelow = !c.v.vals.textContent.trim() || top.top >= pic.bottom - 1;
+        const bt = [...c.v.bar.querySelectorAll('button[data-t]')].map(x => x.dataset.t);
+        out.bar = bt; out.fbVis = vis(c.v.bar.querySelector('[data-t="fb"]'));
+        // the gear's panel: big targets, Undo / pen / A− / A+ there
+        c.v.bar.querySelector('[data-t="gear"]').click(); await sleep(150);
+        out.gear = [...c.v.gear.querySelectorAll('button[data-t]')].map(x => x.dataset.t);
+        sizes('.wy-gear button');
+        out.gearSel = c.v.gear.querySelectorAll('select').length;
+        // press every button in the gear (not the pen, help or close), one at a time: no pop-up
+        const press = async (sel, skip) => {
+          const n = c.root.querySelectorAll(sel).length;
+          for (let i = 0; i < Math.min(n, 30); i++) {
+            const bs = [...c.root.querySelectorAll(sel)].filter(x => vis(x) && !x.disabled && !skip(x)); const bb = bs[i]; if (!bb) break;
+            const nm = name(bb); bb.click(); await sleep(70);
+            if (document.querySelector(POPS)) out.pops.push(nm);
+            T.closePops();
+            if (sel.includes('gear') && c.v.gear.hidden) { c.v.bar.querySelector('[data-t="gear"]').click(); await sleep(60); }
+          }
+        };
+        await press('.wy-gear button', x => ['ink', 'help', 'gear', 'zi', 'zo'].includes(x.dataset.t));
+        if (!c.v.gear.hidden) { c.v.bar.querySelector('[data-t="gear"]').click(); await sleep(80); }
+        await press('.wy-top button, .wy-head button', () => false);
+        await press('.wy-bar button', x => ['fb', 'gear', 'reset'].includes(x.dataset.t));
+        // taps on the picture's parts
+        const ps = [...c.v.box.querySelectorAll(c.def.parts || '[data-x]')];
+        for (let i = 0; i < Math.min(10, ps.length); i++) {
+          const el = [...c.v.box.querySelectorAll(c.def.parts || '[data-x]')][(i * 5) % Math.max(1, ps.length)]; if (!el || !c.def.tap) break;
+          try { c.def.tap(c, el, el.getBoundingClientRect()); } catch (e) { out.pops.push('tap error ' + e); }
+          await sleep(60); if (document.querySelector(POPS)) out.pops.push('tap on ' + (el.getAttribute('aria-label') || 'a part'));
+          T.closePops();
+        }
+        return out;
+      }, [k, C, POPS, min]);
+      const tag = `${k} ${W}`;
+      ok(!r.sel && !r.gearSel, `${tag}: no select elements`);
+      ok(!r.pops.length, `${tag}: no pop-up menus or keypads (${r.pops.slice(0, 6).join('; ')})`);
+      ok(!r.small.length, `${tag}: every target at least ${min} px (${r.small.slice(0, 6).join('; ')})`);
+      ok(r.barBelow, `${tag}: the bottom bar is under the picture, at the bottom of the tool`);
+      ok(r.ctlBelow, `${tag}: the tool's own controls are under the picture`);
+      ok(['load', 'eye', 'steps', 'reset', 'fb', 'gear'].every(x => r.bar.includes(x)), `${tag}: the bar has Load this problem, Show answer, Show steps, Start again, Feedback, the gear (${r.bar.join(' ')})`);
+      ok(r.fbVis, `${tag}: Feedback is visible in the bar`);
+      ok(!['undo', 'ink', 'zi', 'zo'].some(x => r.bar.includes(x)) && ['undo', 'ink', 'zi', 'zo'].every(x => r.gear.includes(x)), `${tag}: Undo, pen, A− / A+ are behind the gear (${r.gear.join(' ')})`);
+      ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+      await ctx.close();
+    }
+  }
+}
+
+// ---------------------------------------------------------------- 4-5: Load this problem, Start again
+function samples() {
+  const csv = fs.readFileSync(path.join(ROOT, 'handoff/tools-audit/sample_210.csv'), 'utf8');
+  const rows = []; let f = [], cur = '', q = false, row = [];
+  for (let i = 0; i < csv.length; i++) {
+    const ch = csv[i];
+    if (q) { if (ch === '"' && csv[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; continue; }
+    if (ch === '"') q = true; else if (ch === ',') { row.push(cur); cur = ''; } else if (ch === '\n') { row.push(cur); rows.push(row); row = []; cur = ''; } else if (ch !== '\r') cur += ch;
+  }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  const head = rows.shift(); f = head;
+  return rows.map(r => Object.fromEntries(f.map((h, i) => [h, r[i]]))).map(r => { try { r.cfg = JSON.parse(r.star1_config); } catch (e) { r.cfg = null; } return r; })
+    .filter(r => r.cfg && KEYS.includes(r.cfg.k));
+}
+// number tokens: "6,175" -> "6175", "1/2", "0.5"
+const toks = t => (String(t == null ? '' : t).match(/\d+\/\d+|\d[\d,]*(?:\.\d+)?|\.\d+/g) || []).map(x => x.replace(/,/g, '')).map(x => /\//.test(x) ? x : String(+x));
+const ANSK = ['answer', 'answers', 'label', 'k', 'why', 'covers', 'steps'];
+function cfgToks(c, out = []) {
+  if (c == null) return out;
+  if (Array.isArray(c)) { c.forEach(x => cfgToks(x, out)); return out; }
+  if (typeof c === 'object') { Object.keys(c).forEach(x => { if (!ANSK.includes(x)) cfgToks(c[x], out); }); return out; }
+  out.push(...toks(c)); return out;
+}
+const ansToks = c => { const a = []; if (c.answer != null) a.push(...toks(c.answer)); if (Array.isArray(c.answers)) c.answers.forEach(x => a.push(...toks(x))); return a; };
+
+async function load(b) {
+  console.log('4-5. Load this problem (sample problems), Start again');
+  const S = samples(); const { ctx, p } = await open(b);
+  // the setting stays off: opening a tool never loads the problem
+  const setOff = await p.evaluate(() => { try { return localStorage.getItem('awsajPlayer:loadProblem'); } catch (e) { return 'err'; } });
+  ok(setOff == null || setOff === '0' || setOff === 'false', `"Open tools with this problem's numbers" stays off (${setOff})`);
+  const extra = [{ lesson: 'two models', problem_key: 'x', question: '1/2 = ?/10. Shade the tenths bar to show 1 half.', cfg: { k: 'fractionbar', models: [{ den: 2, shaded: 1, name: '1/2' }, { den: 10, shaded: '?', answer: 5 }], align: 'stack' }, two: true }];
+  for (const r of extra.concat(S)) {
+    const k = r.cfg.k; await tool(p, k);
+    const giv = [...new Set(cfgToks(r.cfg).filter(t => toks(r.question).includes(t)))], ans = ansToks(r.cfg).filter(t => !giv.includes(t));
+    const out = await p.evaluate(async ([k, C, cfg, giv, ans]) => {
+      const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms));
+      const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
+      window.LESSON = window.LESSON || {}; window.LESSON.best = window.LESSON.best || {};
+      window.LESSON.best[pk] = { gives: giv, answer: ans, tools: [cfg] };
+      const opened = c.def.shows ? c.def.shows(c).join(' | ') : '';
+      c._canLoad = null; c.v.bar.querySelector('[data-t="load"]').click(); await sleep(150);
+      const sh = () => (c.def.shows ? c.def.shows(c) : []).map(String);
+      const loaded = sh(), loadedState = JSON.stringify(Object.assign({}, c.s, { ink: undefined }));
+      // moves: a + stepper, a tap on a part, then Start again
+      const plus = c.root.querySelector('.wy-top [data-cd="1"]:not([disabled]), .wy-head [data-d="1"]'); if (plus) { plus.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, button: 0 })); window.dispatchEvent(new PointerEvent('pointerup')); plus.click(); }
+      const part = c.v.box.querySelector(c.def.parts || '[data-x]'); if (part && c.def.tap) { try { c.def.tap(c, part, part.getBoundingClientRect()); } catch (e) { } window.AwsajTK.closePops(); }
+      await sleep(80);
+      const moved = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) !== loadedState;
+      c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(120);
+      const back = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) === loadedState;
+      const eye = c.v.bar.querySelector('[data-t="eye"]'); let shownAns = null;
+      if (eye && !eye.hidden) { eye.click(); await sleep(120); shownAns = sh(); c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(60); }
+      return { opened, loaded, moved, back, shownAns, bars: c.s.m ? c.s.m.map(m => m.d) : null, hasShows: !!c.def.shows };
+    }, [k, C, r.cfg, giv, ans]);
+    const tag = `${k} ${r.lesson} ${r.problem_key}`;
+    // a fraction on show shows its numerator and denominator too (1/2 shows 1 and 2)
+    const has = (list, t) => list.some(x => toks(x).includes(t) || x === t || toks(x).some(y => /\//.test(y) && y.split('/').includes(t)));
+    ok(out.hasShows, `${tag}: the tool says what its model shows (def.shows)`);
+    const miss = giv.filter(t => !has(out.loaded, t));
+    ok(!miss.length, `${tag}: Load puts every given number on the tool (missing ${miss.join(', ')}; shows ${out.loaded.join(' | ').slice(0, 120)})`);
+    const leak = ans.filter(t => has(out.loaded, t));
+    ok(!leak.length, `${tag}: the answer is hidden after Load (${leak.join(', ')} shows)`);
+    if (ans.length && out.shownAns) { const no = ans.filter(t => !has(out.shownAns, t)); ok(!no.length, `${tag}: Show answer shows the answer (${no.join(', ')} missing; ${out.shownAns.join(' | ').slice(0, 120)})`); }
+    if (out.moved) ok(out.back, `${tag}: Start again after moves brings back the problem as loaded`);
+    if (r.two) ok(out.bars && out.bars.join(',') === '2,10', `two models: the ½ bar above the tenths bar (${out.bars})`);
+  }
+  ok(!p.errs.length, `load: no console errors (${p.errs.join(' | ').slice(0, 300)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 6: Show steps
+async function steps(b) {
+  console.log('6. Show steps (one a tap, then a loop with Pause / Play; reduced motion: no loop)');
+  const probs = { fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
+    pvchart: { k: 'pvchart', digits: 245 }, barmodel: { k: 'barmodel', mode: 'partwhole', whole: 10, parts: [6, '?'], answer: 4 }, tenframe: { k: 'tenframe', count: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
+  for (const rm of [false, true]) {
+    for (const k of KEYS) {
+      const { ctx, p } = await open(b, { rm }); await tool(p, k);
+      const r = await p.evaluate(async ([k, C, cfg]) => {
+        const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+        const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
+        window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null;
+        c.v.bar.querySelector('[data-t="load"]').click(); await sleep(120);
+        const st = () => c.v.bar.querySelector('[data-t="steps"]');
+        out.stepsVis = st() && !st().hidden;
+        if (!out.stepsVis) return out;
+        st().click(); await sleep(80);
+        out.words = c.v.say.hidden ? '' : c.v.say.textContent.trim();
+        out.n = c.stp ? c.stp.list.length : 0;
+        for (let i = 1; i < out.n; i++) { st().click(); await sleep(50); }
+        out.all = !!c.s.all;
+        const play = c.v.bar.querySelector('[data-t="play"]'); out.play = !!play && !play.hidden && getComputedStyle(play).display !== 'none';
+        out.playing = !!(c.stp && c.stp.play);
+        const i0 = c.stp ? c.stp.i : -1; await sleep(4400); out.moved = c.stp ? c.stp.i !== i0 : false;
+        c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(60);
+        out.stopped = !c.stp; return out;
+      }, [k, C, probs[k]]);
+      const tag = `${k}${rm ? ' (reduced motion)' : ''}`;
+      ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
+      if (!r.stepsVis) { await ctx.close(); continue; }
+      ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
+      ok(r.all, `${tag}: the last step is the answer (${r.n} steps)`);
+      if (!rm) { ok(r.play && r.playing && r.moved, `${tag}: after the answer the steps play by themselves with Pause / Play (button ${r.play}, playing ${r.playing}, moved ${r.moved})`); }
+      else ok(!r.play && !r.playing && !r.moved, `${tag}: nothing plays by itself (button ${r.play}, playing ${r.playing}, moved ${r.moved})`);
+      ok(r.stopped, `${tag}: Start again stops the steps`);
+      ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+      await ctx.close();
+    }
+  }
+}
+
+// ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
+async function shots(b) {
+  if (!SHOTS) return;
+  const probs = { fractionbar: { k: 'fractionbar', models: [{ den: 2, shaded: 1, name: '1/2' }, { den: 10, shaded: '?', answer: 5 }], align: 'stack', caption: '1/2 = ?/10' },
+    numberline: { k: 'numberline', from: 78, to: 84, jumps: [[78, 80, '+2'], [80, 84, '?']], answer: '+4' }, pvchart: { k: 'pvchart', cols: ['Th', 'H', 'T', 'O'], digits: 6175 },
+    barmodel: { k: 'barmodel', mode: 'partwhole', whole: 72, parts: [35, '?'], unit: 'marbles', answer: 37 }, tenframe: { k: 'tenframe', count: 8, count2: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
+  for (const k of KEYS) for (const z of [0, 2]) {
+    const { ctx, p } = await open(b); await tool(p, k);
+    await p.evaluate(async ([k, C, cfg]) => { const c = eval(C)(k); const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
+      window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; c.v.bar.querySelector('[data-t="load"]').click(); }, [k, C, probs[k]]);
+    await p.waitForTimeout(300);
+    for (let i = 0; i < z; i++) { await p.evaluate(([k, C]) => { const c = eval(C)(k); c.setZoom(c.z + 0.15); }, [k, C]); await p.waitForTimeout(400); }
+    await p.screenshot({ path: path.join(SHOTS, `${k}_${z ? 'aplus' : 'normal'}.png`) });
+    if (!z) { await p.evaluate(([k, C]) => eval(C)(k).v.bar.querySelector('[data-t="gear"]').click(), [k, C]); await p.waitForTimeout(250); await p.screenshot({ path: path.join(SHOTS, `${k}_gear.png`) }); }
+    await ctx.close();
+  }
+}
+
+(async () => {
+  const t0 = Date.now();
+  const b = await chromium.launch();
+  try { await frame(b); await load(b); await steps(b); await shots(b); } finally { await b.close(); }
+  console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
+  if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
+})();

@@ -486,3 +486,13 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 html.aplus .wyt .wy-b.wy-load:not(.done), html.aplus .wyt .wy-b.wy-play[aria-pressed="true"], html.aplus .wyt .wy-b.wy-gearb[aria-pressed="true"],
 html.aplus .wyt .wy-tb.wy-cb.pri, html.aplus .wyt .wy-c .wy-seg button[aria-pressed="true"] { color: var(--accent-ink); }
 html.aplus .wyt .wy-b.wy-load:not(.done) { color: var(--go-ink); }
+
+/* touch-first (TOOLS_PLAN, 4 Dec): every target in a tool is at least 60 px on the board (52 px on a laptop, never under 44) */
+html .wyt .wy-f button, html .wyt .wy-seg button, html .wyt .wy-tb, html .wyt .wy-set button, html .wyt .wy-bar .wy-eye,
+html.aplus .wyt.narrow .wy-f button, html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button, html.aplus .wyt.narrow .wy-eye { min-height: 60px; min-width: 60px; }
+html .wyt .wy-step, html.aplus .wyt .wy-step { width: 60px; height: 60px; }
+@media (max-width: 1299px) {
+  html .wyt .wy-f button, html .wyt .wy-seg button, html .wyt .wy-tb, html .wyt .wy-set button, html .wyt .wy-bar .wy-eye,
+  html.aplus .wyt.narrow .wy-f button, html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button, html.aplus .wyt.narrow .wy-eye { min-height: 52px; min-width: 52px; }
+  html .wyt .wy-step, html.aplus .wyt .wy-step { width: 52px; height: 52px; }
+}
