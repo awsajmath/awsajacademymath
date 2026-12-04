@@ -337,15 +337,18 @@
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
   }
-  /* A+ on a picture held by its room's height (a tab or split as tall as the screen): the bigger header would take the
+  /* A+ (or a Guide-panel tab) on a picture held by its room's height (a tab or split as tall as the screen): the bigger header would take the
      height the picture needs, while the wider room leaves space at the side. The header then stands in a column beside the
      picture whenever that draws the picture at least 8% bigger (tool audit A8). Never at normal size, never for a tool
      laid out for its room (def.fluid). Returns true when it switched (the ResizeObserver fits again). */
   function side(ctx, aw, ah) {
-    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1;
-    if (z <= 1 || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
-    const sw = Math.round(220 * z);      // the column beside the picture (its bar: two rows of big buttons)
+    // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
+    // picture bigger; elsewhere (a window, a band) only with A+
+    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
+    if ((z <= 1 && !tab) || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
+    const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
+    if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     if (on && (ctrlH(ctx) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z; r.classList.remove('wy-side'); return true;
     }

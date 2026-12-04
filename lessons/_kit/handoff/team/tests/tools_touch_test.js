@@ -6,7 +6,8 @@
 //  1. No select elements and no pop-up menus: every button of the tool (the bar, its own controls, the gear's panel) and
 //     a tap on its picture's parts leave no keypad, digit picker, choice list or context bubble open.
 //  2. Every target is at least 60 px at 1920 x 1080 (at least 44 px at 1366 x 768).
-//  3. The controls are under the picture and the bottom bar is at the bottom: Load this problem, Show answer, Show steps,
+//  3. The controls are under the picture and the bottom bar is at the bottom (or both in the column beside the picture,
+//     Tim's layout C for a Guide-panel tab): Load this problem, Show answer, Show steps,
 //     Start again and Feedback always in the bar; Undo, pen and A− / A+ behind the gear, not in the bar.
 //  4. Load this problem, for the sample problems of handoff/tools-audit/sample_210.csv that use the tool (their ★ config
 //     put in LESSON.best for the problem on screen): every number the problem gives (in its text and its config) is in the
@@ -93,8 +94,10 @@ async function frame(b) {
         sizes('.wy-bar button, .wy-top button, .wy-head button');
         // where things are
         const pic = c.v.pic.getBoundingClientRect(), bar = c.v.bar.getBoundingClientRect(), top = c.v.vals.parentNode.getBoundingClientRect(), root = c.root.getBoundingClientRect();
-        out.barBelow = bar.top >= pic.bottom - 1 && bar.bottom >= root.bottom - 2;
-        out.ctlBelow = !c.v.vals.textContent.trim() || top.top >= pic.bottom - 1;
+        // the controls under the picture and the bar at the bottom; or (Tim, 4 Dec, layout C) both in the column beside it
+        out.side = c.root.classList.contains('wy-side');
+        out.barBelow = out.side ? bar.right <= pic.left + 1 : bar.top >= pic.bottom - 1 && bar.bottom >= root.bottom - 2;
+        out.ctlBelow = !c.v.vals.textContent.trim() || (out.side ? top.right <= pic.left + 1 : top.top >= pic.bottom - 1);
         const bt = [...c.v.bar.querySelectorAll('button[data-t]')].map(x => x.dataset.t);
         out.bar = bt; out.fbVis = vis(c.v.bar.querySelector('[data-t="fb"]'));
         // the gear's panel: big targets, Undo / pen / A− / A+ there
@@ -131,8 +134,8 @@ async function frame(b) {
       ok(!r.sel && !r.gearSel, `${tag}: no select elements`);
       ok(!r.pops.length, `${tag}: no pop-up menus or keypads (${r.pops.slice(0, 6).join('; ')})`);
       ok(!r.small.length, `${tag}: every target at least ${min} px (${r.small.slice(0, 6).join('; ')})`);
-      ok(r.barBelow, `${tag}: the bottom bar is under the picture, at the bottom of the tool`);
-      ok(r.ctlBelow, `${tag}: the tool's own controls are under the picture`);
+      ok(r.barBelow, `${tag}: the bottom bar is under the picture, at the bottom of the tool (or in the column beside it: ${r.side})`);
+      ok(r.ctlBelow, `${tag}: the tool's own controls are under the picture (or in the column beside it)`);
       ok(['load', 'eye', 'steps', 'reset', 'fb', 'gear'].every(x => r.bar.includes(x)), `${tag}: the bar has Load this problem, Show answer, Show steps, Start again, Feedback, the gear (${r.bar.join(' ')})`);
       ok(r.fbVis, `${tag}: Feedback is visible in the bar`);
       ok(!['undo', 'ink', 'zi', 'zo'].some(x => r.bar.includes(x)) && ['undo', 'ink', 'zi', 'zo'].every(x => r.gear.includes(x)), `${tag}: Undo, pen, A− / A+ are behind the gear (${r.gear.join(' ')})`);

@@ -506,3 +506,7 @@ html .wyt .wy-step, html.aplus .wyt .wy-step { width: 60px; height: 60px; }
 /* a tool docked as a Guide-panel tab (A+): the tab itself is its title, ⤢ and ✕ (one set of buttons); the tool's own
    title row goes, so the picture gets that height (coordinator review, 4 Dec) */
 html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
+/* the column beside the picture: tight padding, so the controls and the bar fit a tab's height */
+.wyt.wy-side > .wy-top { padding-top: 4px; padding-bottom: 4px; }
+.wyt.wy-side > .wy-bar { padding: 6px 8px; gap: 8px; }
+.wyt.wy-side .wy-bl { gap: 8px; }

@@ -217,8 +217,9 @@
     // so the picture grows and still fits (tk.js fit keeps every picture inside its room)
     const zOf = w => (w && w.el && w.el._tk ? Math.max(1, w.el._tk.z || 1) : 1);
     const zTab = () => (isTool(S.active) && W[kOf(S.active)] && W[kOf(S.active)].where === 'tab' ? zOf(W[kOf(S.active)]) : 1);
-    // the panel widens only while a tool that needs more room is the tab on show (560 px at 1366 wide); the slide shrinks to match
-    const needW = () => { const w = isTool(S.active) && W[kOf(S.active)]; return w && w.where === 'tab' && wideOf(w.k) ? Math.round(innerWidth * 0.41) : 0; };
+    // the panel widens to half the screen only while a tool that needs more room is the tab on show (Tim, 4 Dec: base-ten
+    // layout C, its buttons in a column beside the picture); the slide shrinks to match
+    const needW = () => { const w = isTool(S.active) && W[kOf(S.active)]; return w && w.where === 'tab' && wideOf(w.k) ? Math.round(innerWidth * 0.5) : 0; };
     const openW = () => Math.round(Math.min(maxW(), Math.max(340, Math.max(S.width || defW(), needW()) * zTab())));
     // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
     // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
