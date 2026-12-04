@@ -52,8 +52,12 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 ## Merged to main (this session)
 - **Tool feedback** (`tool-feedback`, merged c597fb352): every tool has a labeled Feedback pill. The form opened from a tool has tool-specific tags. The no-player path now really sends. Tests: `toolfb_test.js` 247/0, menus_test 0 failed.
 
-## Ready to merge once Tim OKs the audit fixes
-- `card-fixes` (0b10d76d2): the 3 wrong G1 No-writing card answers (audit F1, F2), fixed in the defs and the lesson pages.
+## Audit fixes (Tim approved all, 4 Dec)
+- **Done:** `card-fixes` was merged into main (400feaff6). It fixes the 3 wrong G1 No-writing card answers (audit F1, F2).
+- **In progress:**
+  - `audit-assessments`: sections A to E inside `lessons/tests/`;
+  - `audit-cards`: F3 and F4, the PK position answers and "number cards".
+- **Next, after those two merge:** site-wide wording outside `lessons/tests/`. Change "test" to "assessment", fix the UK words and grammar, and leave file names and ids alone.
 
 ## Waiting on Tim (mockups done, recommendations)
 - **Choices: DECIDED by Tim (4 Dec).**
