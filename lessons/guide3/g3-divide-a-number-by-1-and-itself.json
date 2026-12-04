@@ -1,0 +1,22 @@
+{"slug": "g3-divide-a-number-by-1-and-itself",
+ "slides": [
+  {"n": 1, "say": "Today we divide a number by 1 and by itself.", "ask": "What is 6 ÷ 1?", "look_for": {"right": "6: all 6 go in 1 group.", "mistake": "Says 1: thinks dividing always makes it smaller."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 63 + 25?", "look_for": {"right": "1: 88 · 2: 5/8 · 3: 4:30 · 4: QR 1 and 35 dh", "mistake": "Writes 5:30 for the clock: reads the hour hand as 5."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 5 eighths greater than 3 eighths?", "look_for": {"right": "1: 88 · 2: 5/8 · 3: 4:30 · 4: QR 1 and 35 dh", "mistake": "Writes 813 for 63 + 25: writes 8 and 13 side by side."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 8 × 1?", "look_for": {"right": "A: 8 · B: 3 · C: 3", "mistake": "Writes 9 for 8 × 1: adds 1."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How does 3 × 4 = 12 help with 12 ÷ 4?", "look_for": {"right": "A: 8 · B: 3 · C: 3", "mistake": "Writes 2 for B: gives the size of a group, not the number of groups."}},
+  {"n": 6, "say": "Divide by 1 and the number stays; divide by itself and you get 1.", "ask": "What is 4 ÷ 4?", "look_for": {"right": "1: there is 1 group of 4 in 4.", "mistake": "Says 4 ÷ 4 = 4 or 0."}},
+  {"n": 7, "say": "I share 6 cookies into 1 group.", "ask": "How many cookies are in the 1 group?", "look_for": {"right": "6", "mistake": "Says 6 ÷ 1 = 1: gives the number of groups."}},
+  {"n": 8, "say": "I share 3 apples between 3 children.", "ask": "How many apples does each child get?", "look_for": {"right": "3 ÷ 3 = 1: each child gets 1 apple.", "mistake": "Writes 3 ÷ 3 = 3 or 0."}},
+  {"n": 9, "say": "One fact gives us 4 facts with 7, 1 and 7.", "ask": "How many groups of 7 are in 7?", "look_for": {"right": "1 × 7 = 7 · 7 ÷ 1 = 7 · 7 ÷ 7 = 1", "mistake": "Writes 7 ÷ 7 = 7."}},
+  {"n": 10, "say": "Share 8 counters into 1 group.", "ask": "How many counters are in the group?", "look_for": {"right": "8 ÷ 1 = 8; there are 8 ones in 8.", "mistake": "Writes 1: gives the number of groups."}},
+  {"n": 11, "say": "Find each division that gives 1.", "ask": "What is 9 ÷ 1?", "look_for": {"right": "5 ÷ 5 and 12 ÷ 12", "mistake": "Circles 9 ÷ 1: thinks dividing by 1 gives 1."}},
+  {"n": 12, "say": "Work from the left, one step at a time.", "ask": "What is 9 ÷ 1 first?", "look_for": {"right": "True: 9 ÷ 1 = 9, then 9 ÷ 3 = 3.", "mistake": "Does 1 ÷ 3 first and says false."}},
+  {"n": 13, "say": "Work out each side, then compare.", "ask": "What is 4 ÷ 1 and 4 ÷ 4?", "look_for": {"right": "> (4 is greater than 1)", "mistake": "Writes =: sees the same numbers on both sides."}},
+  {"n": 14, "say": "Now divide on page 4.", "ask": "How many plates do 5 cookies fill with 1 on each?", "look_for": {"right": "1: 5 plates · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5", "mistake": "Writes 1 for 13 ÷ 1: thinks dividing by 1 gives 1."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is 8 ÷ 8 equal to 9 ÷ 9?", "look_for": {"right": "1: 5 plates · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5", "mistake": "Circles 11 or 0 for 11 ÷ 11."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is 1 ÷ 5 the same as 5 ÷ 1?", "look_for": {"right": "1: 20, 1 · 2: No: 5 ÷ 1 = 5, but 1 ÷ 5 is not 5.", "mistake": "Circles Yes: thinks order does not matter in division."}},
+  {"n": 17, "say": "Use the rules for 1 and for the number itself.", "ask": "What number divided by itself is 1?", "look_for": {"right": "18 and 15", "mistake": "Writes 1 in both boxes."}},
+  {"n": 18, "say": "Huda gives 1 card to each child.", "ask": "How many children get a card?", "look_for": {"right": "16 children (16 ÷ 1 = 16)", "mistake": "Writes 1 child: gives the size of the group."}},
+  {"n": 19, "say": "Noor writes 1 ÷ 14 = 14 for her 14 cards.", "ask": "Which number comes first in a division?", "look_for": {"right": "Wrong order: the whole comes first, 14 ÷ 1 = 14.", "mistake": "Says Noor is right: thinks order does not matter."}}
+ ]}

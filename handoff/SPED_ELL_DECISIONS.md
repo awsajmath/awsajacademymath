@@ -250,3 +250,14 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## When a class falls behind (Tim, 4 Dec)
 - Catch-up per teacher only (no shared school calendar). Today follows the last lesson the teacher taught (a Taught mark), per pathway. If behind the calendar, a gentle "N lessons behind" opens suggestions: lessons safe to combine or skip (those Priority/Essential pacing leave out), a one-tap switch to Priority pacing, or jump to the calendar lesson. This week and assessments follow the teacher's position; the calendar's assessment shows as due.
+
+## Intervention tracker for grade-level teachers (Tim, 4 Dec; mockups first)
+- A grade-level class runs an intervention strand only while the grade-level units it follows are taught. Grade-level teachers with an intervention group see a tracker: day N of M, the level assessment day, the end date and the day they rejoin grade level. Intervention-only teachers do not get it (My class: "I teach: Grade level / Grade level with an intervention group / Intervention only").
+- Start level is set per strand (Grade 1, 2, 3 ... Intervention, usually from the pre-assessment), with a per-strand "Include prerequisite lessons" switch. The dates are worked out from start level + prerequisites + pacing.
+- Groups move through several levels within one grade-level unit (levels differ in size: e.g. 2 lessons, then 8, inside a 7-lesson unit). The plan flows level to level, with each level's assessment placed; the rest carries into the strand's next unit, or the group rejoins grade level at the class grade. The teacher can "Move up now" or hold.
+- If the plan runs past the unit, it says so and offers: skip prerequisites, start a level higher, carry into the next unit, or switch to Priority pacing, each with new dates.
+
+## Slide language help switches (Tim, 4 Dec)
+- Two switches: "I can" and "Say it", each on or off, in More and pinnable. "Say it" starts on when My class has an ELL group, off otherwise, then follows the teacher's choice (remembered on the device). No stems on grid slides.
+
+- Approved (Tim, 4 Dec, after the report): a new last block "Operations and Algebra" before Enrichment (21 lessons: PK 2, G2 2, G3 4, G4 4, G5 9; earlier versions never had them at the end, Tim chose the end anyway). Lesson in/out list as recommended; G1 equal-sign lessons stay in Addition and Subtraction (no K or G1 level); G5 "Add or multiply?" joins, Projects stays last in the new strand; the OA domain assessment stays after Multiplication and Division; strand 3 renamed "Multiplication and Division" (slug kept); new units go in the record template Sheet first; 30 new strand placement items reviewed by Tim before Forms.

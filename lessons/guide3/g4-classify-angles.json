@@ -1,0 +1,167 @@
+{
+ "slug": "g4-classify-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to name angles as acute, right, obtuse or reflex.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to name angles as acute, right, obtuse or reflex.",
+    "mistake": "Thinks longer arms make a bigger angle."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 756 − 389?",
+   "look_for": {
+    "right": "1: 100 · 2: 700 · 3: 0.3 · 4: 367",
+    "mistake": "Writes 433: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 756 − 389?",
+   "look_for": {
+    "right": "1: 100 · 2: 700 · 3: 0.3 · 4: 367",
+    "mistake": "Writes 433: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is the angle less than or greater than a right angle?",
+   "look_for": {
+    "right": "A: 90° · B: 180° · C: less than",
+    "mistake": "Says greater than: looks at the length of the arms."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is the angle less than or greater than a right angle?",
+   "look_for": {
+    "right": "A: 90° · B: 180° · C: less than",
+    "mistake": "Says greater than: looks at the length of the arms."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is an obtuse angle?",
+   "look_for": {
+    "right": "An angle greater than 90° and less than 180°.",
+    "mistake": "Mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Compare the angle with a right angle.",
+   "ask": "Is the angle acute, right, obtuse or reflex?",
+   "look_for": {
+    "right": "acute",
+    "mistake": "Says obtuse: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The angle is bigger than a right angle but less than a straight line.",
+   "ask": "Is the angle acute, right, obtuse or reflex?",
+   "look_for": {
+    "right": "obtuse",
+    "mistake": "Says acute: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at the marked angle: it is more than a straight line.",
+   "ask": "Is the marked angle acute, right, obtuse or reflex?",
+   "look_for": {
+    "right": "reflex",
+    "mistake": "Names the small angle inside, not the marked angle."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The length of the lines does not change the angle.",
+   "ask": "Are angles x and y acute or obtuse?",
+   "look_for": {
+    "right": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
+    "mistake": "Agrees with Tiny: thinks shorter lines make a smaller angle."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Compare each angle with 90° and 180°.",
+   "ask": "What is the name of each angle?",
+   "look_for": {
+    "right": "A obtuse, B right, C acute, D reflex",
+    "mistake": "Mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Compare each size with 90° and 180°.",
+   "ask": "Which angles are acute, obtuse and reflex?",
+   "look_for": {
+    "right": "acute: 12° and 89°. obtuse: 91°. reflex: 199°.",
+    "mistake": "Puts 89° with obtuse, or 91° with acute."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
+    "mistake": "Mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
+    "mistake": "Mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which shapes have an obtuse angle?",
+   "look_for": {
+    "right": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+    "mistake": "Misses the obtuse angle in a triangle, or picks a rectangle."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look inside the shape at each corner.",
+   "ask": "What is the name of each angle?",
+   "look_for": {
+    "right": "A right, B obtuse, C acute, D right",
+    "mistake": "Names the angle outside the shape."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check each size against 90° and 180°.",
+   "ask": "Which angle is obtuse?",
+   "look_for": {
+    "right": "105°",
+    "mistake": "Picks 190°: does not know it is reflex."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Start at 90° and think about bigger or smaller.",
+   "ask": "Is Rosie's angle acute or obtuse?",
+   "look_for": {
+    "right": "Obtuse. 90° + 3° = 93°, which is greater than 90°.",
+    "mistake": "Says acute: takes 3 from 90."
+   }
+  }
+ ]
+}

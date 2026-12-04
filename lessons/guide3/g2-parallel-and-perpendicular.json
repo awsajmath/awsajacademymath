@@ -1,0 +1,194 @@
+{
+ "slug": "g2-parallel-and-perpendicular",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find and draw parallel and perpendicular lines.",
+   "ask": "What are parallel lines?",
+   "look_for": {
+    "right": "Lines always the same distance apart that never meet.",
+    "mistake": "Thinking lines that do not touch yet are parallel."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 36 + 25?",
+   "look_for": {
+    "right": "1: 61 · 2: 5 sides · 3: B · 4: 60",
+    "mistake": "Writing 511 or 51."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many seconds are in 1 minute?",
+   "look_for": {
+    "right": "1: 61 · 2: 5 sides · 3: B · 4: 60",
+    "mistake": "Writing 100."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many right angles does a rectangle have?",
+   "look_for": {
+    "right": "A: B · B: 4 · C: horizontal",
+    "mistake": "Writing 2: only the bottom."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Is the line horizontal or vertical?",
+   "look_for": {
+    "right": "A: B · B: 4 · C: horizontal",
+    "mistake": "Circling vertical."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Parallel lines never meet; perpendicular lines meet at a right angle.",
+   "ask": "What are perpendicular lines?",
+   "look_for": {
+    "right": "Lines that meet at a right angle.",
+    "mistake": "Thinking lines that do not touch yet are parallel."
+   }
+  },
+  {
+   "n": 7,
+   "say": "These lines slope, but they stay the same distance apart.",
+   "ask": "Are these lines parallel?",
+   "look_for": {
+    "right": "parallel",
+    "mistake": "Saying not parallel because they slope."
+   }
+  },
+  {
+   "n": 8,
+   "say": "These lines get closer, so they would meet.",
+   "ask": "Are these lines parallel?",
+   "look_for": {
+    "right": "not parallel",
+    "mistake": "Saying parallel because they do not touch."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Tilted lines can still meet at a right angle.",
+   "ask": "Are these lines perpendicular?",
+   "look_for": {
+    "right": "perpendicular",
+    "mistake": "Saying no because the lines are tilted."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Length does not matter, only the distance apart.",
+   "ask": "Which pairs are parallel?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Leaving out A because the lines are different lengths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Copy the slope: same squares across and same squares up.",
+   "ask": "How did you draw your parallel line?",
+   "look_for": {
+    "right": "Any line that goes 2 squares across and 3 squares up",
+    "mistake": "Drawing a line that leans the other way."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Make the lines longer and they meet at a right angle.",
+   "ask": "Do you agree with Tiny?",
+   "look_for": {
+    "right": "No. Make the lines longer: they meet at a right angle, so they are perpendicular.",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which lines are parallel in problem 1?",
+   "look_for": {
+    "right": "1: B · 2: Parallel: 2 lines the same distance apart. Perpendicular: 2 lines that meet at a right angle. · 3: False. They are always the same distance apart, so they are parallel. Length does not matter.",
+    "mistake": "Circling A because the lines cross."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Amir right about different lengths?",
+   "look_for": {
+    "right": "1: B · 2: Parallel: 2 lines the same distance apart. Perpendicular: 2 lines that meet at a right angle. · 3: False. They are always the same distance apart, so they are parallel. Length does not matter.",
+    "mistake": "Circling true."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which pair is perpendicular?",
+   "look_for": {
+    "right": "A: parallel. B: perpendicular.",
+    "mistake": "Swapping the 2 words."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Perpendicular lines meet at a right angle.",
+   "ask": "Which lines are perpendicular?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circling A: they cross, but not at a right angle."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A line parallel to a flat line is also flat.",
+   "ask": "How did you draw your parallel line?",
+   "look_for": {
+    "right": "Any horizontal line on the grid, for example from (1, 3) to (6, 3).",
+    "mistake": "Drawing a slanted line."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A right angle makes perpendicular sides.",
+   "ask": "Which shapes have a right angle?",
+   "look_for": {
+    "right": "Circle A, C and E",
+    "mistake": "Circling the parallelogram."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The new line must meet the first line at a right angle.",
+   "ask": "How did you draw your perpendicular line?",
+   "look_for": {
+    "right": "Any horizontal line that meets or crosses the vertical line",
+    "mistake": "Drawing a line that does not reach."
+   }
+  },
+  {
+   "n": 20,
+   "say": "A rectangle has 2 pairs of parallel sides.",
+   "ask": "Which shape has 2 pairs of parallel sides?",
+   "look_for": {
+    "right": "B (the rectangle)",
+    "mistake": "Choosing C: it has only 1 pair."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Parallel lines never meet; perpendicular lines meet at a right angle.",
+   "ask": "What makes 2 lines perpendicular?",
+   "look_for": {
+    "right": "Parallel: same distance apart, never meet. Perpendicular: meet at a right angle.",
+    "mistake": "Drawing lines that meet at a slant."
+   }
+  }
+ ]
+}

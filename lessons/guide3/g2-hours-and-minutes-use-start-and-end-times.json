@@ -1,0 +1,185 @@
+{
+ "slug": "g2-hours-and-minutes-use-start-and-end-times",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find how long something takes from the start and end times.",
+   "ask": "What is the time from 2:10 to 2:40?",
+   "look_for": {
+    "right": "30 minutes",
+    "mistake": "Giving the end time as the answer."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "Is lunch at 12:30 a.m. or p.m.?",
+   "look_for": {
+    "right": "1: 40 · 2: p.m. · 3: 45 · 4: 24",
+    "mistake": "Circling a.m. for lunch."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 92 − 47?",
+   "look_for": {
+    "right": "1: 40 · 2: p.m. · 3: 45 · 4: 24",
+    "mistake": "Writing 55: taking 2 from 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "A: 60 · B: 30 · C: 25",
+    "mistake": "Writing 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 60 − 35?",
+   "look_for": {
+    "right": "A: 60 · B: 30 · C: 25",
+    "mistake": "Writing 35 for 60 − 35."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count on to the next o'clock, then on to the end time.",
+   "ask": "What is the time from 3:45 to 4:00?",
+   "look_for": {
+    "right": "15 minutes",
+    "mistake": "Giving the end time as the answer."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count on in 5s from 2:10 to 2:40.",
+   "ask": "How long is it from 2:10 to 2:40?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writing 2:40."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I count 25 minutes to 4:00, then 12 more.",
+   "ask": "How long is it from 3:35 to 4:12?",
+   "look_for": {
+    "right": "25 + 12 = 37; 37 minutes",
+    "mistake": "Writing 77: working out 412 − 335."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I count on 1 hour to 2:20, then 25 minutes.",
+   "ask": "How long is it from 1:20 to 2:45?",
+   "look_for": {
+    "right": "1 hour and 25 minutes",
+    "mistake": "Writing 85 minutes only."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on from the start time to the end time.",
+   "ask": "How many minutes is it?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Writing 75: subtracting the numbers."
+   }
+  },
+  {
+   "n": 11,
+   "say": "I count on in 5s from 2:10 to 2:40.",
+   "ask": "How long is it from 2:10 to 2:40?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writing 2:40."
+   }
+  },
+  {
+   "n": 12,
+   "say": "An hour has 60 minutes, not 100.",
+   "ask": "How long is it from 9:45 to 10:15?",
+   "look_for": {
+    "right": "False: 15 + 15 = 30 minutes (an hour has 60 minutes, not 100)",
+    "mistake": "Agreeing with 70."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find each time, then compare the minutes.",
+   "ask": "Which is longer, 9:00 to 9:40 or 2:10 to 2:45?",
+   "look_for": {
+    "right": "> (40 minutes > 35 minutes)",
+    "mistake": "Comparing 9 and 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the duration in problem 1?",
+   "look_for": {
+    "right": "1: 30 · 2: 45 · 3: 35 (20 + 15) · 4: A: 1 hour and 35 minutes. B: 1 hour and 45 minutes. Film B is longer.",
+    "mistake": "Writing 6:30: the end time."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which film is longer?",
+   "look_for": {
+    "right": "1: 30 · 2: 45 · 3: 35 (20 + 15) · 4: A: 1 hour and 35 minutes. B: 1 hour and 45 minutes. Film B is longer.",
+    "mistake": "Choosing Film A because it ends later."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How long is it from 7:35 to 8:21?",
+   "look_for": {
+    "right": "1: 46 (25 + 21) · 2: A (40 minutes; B is 35 minutes)",
+    "mistake": "Writing 86: subtracting the numbers."
+   }
+  },
+  {
+   "n": 17,
+   "say": "From one o'clock to the next is 1 hour.",
+   "ask": "How long is it from 7:00 to 8:00?",
+   "look_for": {
+    "right": "c) 1 hour",
+    "mistake": "Circling 100 minutes."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count on to the o'clock, then on to the end time.",
+   "ask": "How many minutes is it?",
+   "look_for": {
+    "right": "45 (15 + 30)",
+    "mistake": "Writing 85."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count on 10 minutes to 3:00, then 1 hour 35 minutes.",
+   "ask": "How long is Omar at the park?",
+   "look_for": {
+    "right": "1 hour and 45 minutes",
+    "mistake": "Writing 2 hours."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count on 10 minutes to 5:00, then 10 more.",
+   "ask": "How long is it from 4:50 to 5:10?",
+   "look_for": {
+    "right": "No: 10 + 10 = 20 minutes",
+    "mistake": "Circling Yes for 60 minutes."
+   }
+  }
+ ]
+}

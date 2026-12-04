@@ -1,0 +1,20 @@
+{"slug": "pk-represent-maps-with-models",
+ "slides": [
+  {"n": 1, "say": "Today we build a model of a map.", "ask": "What is a map?", "look_for": {"right": "A picture that shows where things are.", "mistake": "Thinks a model only needs the same things, not places."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which cup is full?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the empty cup."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after ball?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the ball again."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Where is the cat next to the box?", "look_for": {"right": "A: the bottom picture · B: the blue pond (bottom right)", "mistake": "Circles the cat in the box."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Where is the pond on the map?", "look_for": {"right": "A: the bottom picture · B: the blue pond (bottom right)", "mistake": "Circles the tree."}},
+  {"n": 6, "say": "A model puts each thing in the same place.", "ask": "Where is the cow?", "look_for": {"right": "The cow is next to the tree.", "mistake": "Puts things anywhere on the model."}},
+  {"n": 7, "say": "I look at the farm map.", "ask": "What can you see on the map?", "look_for": {"right": "A tree, a cow, a fence, ducks in a pond and sheep.", "mistake": "Names things but does not point to where."}},
+  {"n": 8, "say": "I use the map to place the cow.", "ask": "Where does the cow go?", "look_for": {"right": "At the top, next to the tree.", "mistake": "Puts the cow anywhere."}},
+  {"n": 9, "say": "Let's find the ducks on the map.", "ask": "Where are the ducks?", "look_for": {"right": "In the pond. The ducks are in the pond.", "mistake": "Says there, with no place word."}},
+  {"n": 10, "say": "Let's put the sheep on the model.", "ask": "What are the sheep next to?", "look_for": {"right": "At the bottom, next to the pond.", "mistake": "Puts the sheep next to the cow."}},
+  {"n": 11, "say": "Compare the model and the map.", "ask": "Does the model match the map?", "look_for": {"right": "No. The cow and the sheep are in the wrong places.", "mistake": "Says yes because the same animals are there."}},
+  {"n": 12, "say": "Build a park model from the map.", "ask": "Where do the swings go?", "look_for": {"right": "The swings, the tree and the pond in the same places.", "mistake": "Builds a park without looking at the map."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Where is the tree on the model?", "look_for": {"right": "1: the tree on the map and on the model · 2: the bottom model", "mistake": "Circles only one tree."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which model matches the map?", "look_for": {"right": "1: the tree on the map and on the model · 2: the bottom model", "mistake": "Picks the first model: same animals, not same places."}},
+  {"n": 15, "say": "Find the house on the map, then the model.", "ask": "Where is the house?", "look_for": {"right": "Points to the house on both: next to the tree.", "mistake": "Points to the tree on the model."}},
+  {"n": 16, "say": "Look at the map, then draw on the model.", "ask": "Where do the ducks go?", "look_for": {"right": "Ducks drawn in the pond on the model.", "mistake": "Draws the ducks next to the house."}},
+  {"n": 17, "say": "Look at the map, then draw on the model.", "ask": "Where does the tree go?", "look_for": {"right": "A tree drawn next to the house, at the top.", "mistake": "Draws the tree by the pond."}}
+ ]}
