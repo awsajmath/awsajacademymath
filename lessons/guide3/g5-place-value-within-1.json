@@ -16,7 +16,7 @@
    "ask": "What is 4,236 ÷ 6?",
    "look_for": {
     "right": "1: 56 · 2: 706 · 3: 4,000,000 · 4: 0.7",
-    "mistake": "Writing 76 and missing the 0."
+    "mistake": "Writes 76 for 2: 6 does not go into 2 tens, but leaves out the 0."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3,748,215 to the nearest million?",
    "look_for": {
     "right": "1: 56 · 2: 706 · 3: 4,000,000 · 4: 0.7",
-    "mistake": "Writing 3,000,000."
+    "mistake": "Writes 3,000,000 for 3: rounds down, though the hundred thousands digit is 7."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "There are no tenths.",
+   "say": "Count the counters in each column.",
    "ask": "What is the number?",
    "look_for": {
     "right": "0.063. There are no tenths, so we write 0 in the tenths.",
@@ -88,12 +88,12 @@
    "ask": "How do you partition 0.381?",
    "look_for": {
     "right": "0.3 + 0.08 + 0.001",
-    "mistake": "Writing 0.3 + 0.8 + 0.1."
+    "mistake": "Writes 0.3 + 0.8 + 0.1: gives every digit a tenths value."
    }
   },
   {
    "n": 11,
-   "say": "There are 0 hundredths.",
+   "say": "Say each digit of 0.208 and its column.",
    "ask": "Which digit goes in the hundredths?",
    "look_for": {
     "right": "0, 2, 0, 8",
@@ -106,7 +106,7 @@
    "ask": "What is the first number?",
    "look_for": {
     "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.358 (0 ones, then 3, 5, 8 from the smallest).",
-    "mistake": "Putting the digits in the wrong columns."
+    "mistake": "Writes 257 for 1: forgets the 0 ones and the decimal point."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "10; 7. 0.1 is 10 hundredths, so 0.1 is greater.",
-    "mistake": "Agreeing that 0.07 is greater."
+    "mistake": "Agrees with Tiny: compares 7 and 1, not 7 hundredths and 1 tenth."
    }
   }
  ]
