@@ -280,6 +280,8 @@ async function features(browser, slug, W, H, theme) {
     // --- slide focus: the warm-up's boxes; the guide, support and ★ follow the box
     const nb = await p.evaluate(() => AwsajPlayer.probs().length);
     ok(nb >= 2, `${label}: the warm-up slide has boxes (${nb})`);
+    // the Guide shows SAY / ASK / LOOK FOR and folds each box's note under More help (guide3.js): open it to see them
+    await p.evaluate(() => { if (window.AwsajGuide3) window.AwsajGuide3.more(true); });
     for (let i = 0; i < Math.min(4, nb); i++) {
       await p.click(`#apCam [data-cell="${i}"]`, { timeout: 6000 }); await settle(p);
       const g = await p.evaluate(() => ({ pick: AwsajPlayer.pick(), pk: (document.querySelector('#guideBody .gq.gpick .gqh') || {}).textContent || '', shown: [...document.querySelectorAll('#guideBody .gthis .gq')].filter(x => x.offsetParent).length,
@@ -292,6 +294,9 @@ async function features(browser, slug, W, H, theme) {
     ok((await st(p)).released, `${label}: ⤢ Slide lets go of the box`);
     const cell = await p.evaluate(() => { const r = AwsajPlayer.probs()[1].getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
     await p.mouse.click(cell[0], cell[1]); await settle(p);
+    // the tap also opens the box in the big view (Tim, 5 Dec): it is open; close it, the box stays focused underneath
+    ok(await p.evaluate(() => AwsajPlayer.popOpen()), `${label}: tap a box opens it in the big view`);
+    await p.evaluate(() => AwsajPlayer.closePop()); await settle(p);
     let s = await st(p);
     ok(s.pick === 1 && !s.released, `${label}: tap a box focuses it (${s.pick})`);
     const fr = await p.evaluate(() => AwsajAplus.problemRect().w);

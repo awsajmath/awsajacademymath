@@ -669,16 +669,21 @@
     if (e.target.closest('#sbar, #sbMore, #bar, #apbar, #aphdr, #coachRow, #navbar, #apdeck, #guide, .ap-pop, #fbm, #coachPop, #coachPlan, .navpop, #apSet, #apLessonMenu')) return;
     closePop();
   }, true);
+  // a click that ends a drag (moving the page) is not a tap: it opens nothing big
+  let downAt = null;
+  window.addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY]; }, true);
+  const dragged = e => !!downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 8;
   // a tap on a picture: the picture big (before the problem's own tap, which would show the whole problem big)
   stage.addEventListener('click', e => {
-    if (tool !== 'point' || mode !== 'slides' || pop >= 0 || /\bmg-(color|answer)\b/.test(document.body.className)) return;
+    if (tool !== 'point' || mode !== 'slides' || pop >= 0 || dragged(e) || /\bmg-(color|answer)\b/.test(document.body.className)) return;
     let pic = e.target.closest('img, svg'); while (pic && pic.parentElement && pic.parentElement.closest('svg')) pic = pic.parentElement.closest('svg');
     if (!pic || !slides[cur].contains(pic) || !isPic(pic)) return;
     const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
     if (openPicture(pic)) e.stopPropagation();
   }, true);
-  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
+  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', e => {
     if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
+    if (dragged(e)) return;
     setPick(k); openPop(k);          // Tim, 5 Dec: a tap on any problem shows it big (You Do, warm-up, check, exit, answers)
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
