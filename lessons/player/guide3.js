@@ -1,14 +1,23 @@
-/* Guide: SAY, ASK, LOOK FOR (Tim, 4 Dec, handoff/SPED_ELL_DECISIONS.md "Simplify" item 2; mockups handoff/simplify/02-guide*.png).
-   Per slide (or the picked problem on a slide with several), the guide shows three short lines first:
-     SAY       one sentence the teacher says (the note's teacher words, else the Point, first sentence)
-     ASK       one question (a "?" sentence from Say / Watch for Say, else the slide's question; else made from the
-               slide: "What is 6,058 + 30?", "<the task> How do you know?", "What do we do first?")
-     LOOK FOR  ✓ what students say / the answer (.aval, .answer, the answers slide, No writing access "Correct when"),
-               ✗ the Watch for mistake
-   then one folded "More help" (closed when the lesson opens; it stays as the teacher leaves it from slide to slide) that holds everything the guide shows today: best tools,
-   Whole guide, Point, Do steps, Watch for, For the class, Tools, Additional supports, the part-of-lesson notes.
-   Nothing is moved or copied (every button stays wired): when folded, the rest is only hidden (.g3x).
-   The sliders button on the card opens a menu where a teacher pins sections to always show under the three lines
+/* Guide: SAY, ASK, LOOK FOR (Tim, 4 Dec, handoff/SPED_ELL_DECISIONS.md "Simplify" item 2, "Supports in the Guide" (option C) and
+   "No writing access switch"; pictures handoff/simplify/02-guide*.png, handoff/simplify/supports/C.png).
+   The guide panel, top to bottom:
+     1. the best TOOL buttons (.gbest-top, one tap opens the tool; player.js bestTop builds them)
+     2. SAY       one sentence the teacher says (the note's teacher words, else the Point, first sentence)
+        ASK       one question (a "?" sentence from Say / Watch for Say, else the slide's question; else made from the
+                  slide: "What is 6,058 + 30?", "<the task> How do you know?", "What do we do first?")
+        LOOK FOR  ✓ the answer (.aval, .answer, the answers slide) and / or what students say, else No writing access
+                  "Correct when"; ✗ the Watch for mistake
+        A hand-made file lessons/guide3/<slug>.json ({slug, slides: [{n, say, ask, look_for: {right, mistake}}]}, n = the
+        1-based slide number) wins over the made lines for its slides (read only; a missing file is fine).
+     3. Supports (supports(), its own component so it can be swapped): the "No writing access" one-tap switch (always on
+        view PK4 to Grade 2, else when the problem has a No writing access way), "Your groups: ELL · Tier 2-3 (change)"
+        and one line per chosen group. Groups: localStorage awsaj_class.groups ("ell", "tier23"; missing or empty = both);
+        (change) writes the same field. Switch off: it leaves the Guide (localStorage awsajPlayer:npSwitch = "off") with a
+        short note; Settings (A+ #apSet, classic #dockMenu) has "No writing access in the Guide" to bring it back.
+     4. "More help" (closed when the lesson opens, then as the teacher leaves it): everything else the guide shows today.
+        Nothing is moved or copied (every button stays wired): when folded, the rest is only hidden (.g3x).
+   No support pills and no "Additional supports" tab (hidden in A+; the supports section shows in More help instead).
+   The sliders button on the card opens a menu where a teacher pins sections to always show under the supports
    (remembered on this device: localStorage awsajPlayer:guidePins, a JSON list of keys).
    player.js calls AwsajGuide3.sched() at the end of renderGuide and in applyGuidePick; the work runs one microtask later,
    after nav.js has shaped the notes into the teacher script (.tws). */
@@ -19,16 +28,13 @@
   const KEY = 'awsajPlayer:guidePins';
   // [key, menu name, small line]
   const PINS = [
-    ['best', 'Best tools', 'The tool buttons for this problem'],
     ['point', 'Point', 'The key idea'],
     ['say', 'Teacher words', 'Say and Students say lines'],
     ['steps', 'Steps', 'How to do it (Do)'],
     ['watch', 'Watch for', 'The common mistake and what to say'],
     ['stu', 'For the class', 'The line to read to the class'],
     ['tools', 'Tools', 'The Tools row'],
-    ['ell', 'ELL access', 'Sentence frames'],
-    ['tier2', 'Tier 2-3 access', ''],
-    ['sups', 'Additional supports', 'The strip of support buttons'],
+    ['sups', 'Concrete/visual, If stuck', 'The other supports for this problem'],
     ['part', 'This part of the lesson', 'Notes for the whole part']];
   const SLIDERS = '<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>';
   const pins = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v.filter(k => PINS.some(p => p[0] === k)) : []; } catch (e) { return []; } };
@@ -46,6 +52,18 @@
   const sentences = s => String(s || '').replace(/[“”"]/g, ' ').replace(/\s+/g, ' ').trim()
     .split(/(?<=[.!?])\s+(?=[A-Z0-9(¿])/).map(x => x.trim()).filter(x => x.length > 1);
   const isQ = s => /\?\s*$/.test(s);
+  const LS = { get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } },
+    set: (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } } };
+
+  /* ---------- hand-made lines: lessons/guide3/<slug>.json (written by hand elsewhere; only read here) ---------- */
+  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || (window.LESSON || {}).id || '';
+  let HAND = {};
+  // automated test browsers skip it (a missing file is a 404 in their console) unless a test asks: window.AWSAJ_GUIDE3_FETCH
+  if (SLUG && window.fetch && (!navigator.webdriver || window.AWSAJ_GUIDE3_FETCH)) fetch('../guide3/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : null).then(j => {
+      if (!j || !Array.isArray(j.slides)) return;
+      j.slides.forEach(e => { if (e && +e.n > 0) HAND[+e.n] = e; }); sched();
+    }).catch(() => { });
 
   /* ---------- the picked problem's note, read from the guide (nav.js teacher script, or plain .gblk blocks) ---------- */
   function hostOf(gb) {
@@ -144,19 +162,25 @@
     else if (full) { L.ok = '“' + full + '”'; L.okFrom = 'students'; }
     else { const cw = correctWhen(h.host); if (cw) { L.ok = cw; L.okFrom = 'np'; } else if (stu.length) { L.ok = '“' + stu[0] + '”'; L.okFrom = 'frame'; } }
     L.no = sentences((D.watch.find(w => w.mis) || {}).mis || '')[0] || '';
+    const H = slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // a hand-made entry for this slide
+    if (H) { const lf = H.look_for || {};
+      if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
+      if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
-    if (L.ok2 && L.ok2.replace(/[“”]/g, '').includes(L.ok)) { L.ok = L.ok2; L.ok2 = ''; }
+    const bare = x => x.replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (L.ok2 && bare(L.ok2).includes(bare(L.ok))) { L.ok = L.ok2; L.ok2 = ''; }      // one ✓ when one line holds the other
+    if (L.ok2 && bare(L.ok).includes(bare(L.ok2))) L.ok2 = '';
     L.say = unq(L.say); L.ask = unq(L.ask);
     return L;
   }
 
   /* ---------- fold: everything but the card (and the pinned sections) is hidden ---------- */
-  let moreOpen = false, menuOpen = false;     // More help: closed on each page load, then as the teacher leaves it
+  let moreOpen = false, menuOpen = false, lastWhere = '';     // More help: closed on each page load, then as the teacher leaves it
   function pinnedEls(gb, h, on) {
     const host = h ? h.host : gb, set = [];
     const add = l => l.forEach(x => set.push(x));
     const inHost = sel => host ? own(host, sel) : [];
-    if (on.includes('best')) add(document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top'));
+    add(document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top'));      // the best tool buttons: always at the top
     if (on.includes('point')) add(inHost('.tws-pt, .gblk.k-pt'));
     if (on.includes('say')) add(inHost('.tws-line, .gblk.k-say').filter(x => x.matches('.gblk') || x.querySelector('.tws-say, .tws-st')));
     if (on.includes('steps')) add(inHost('.tws-line, .tws-more, .tws-moreb, .gblk.k-do').filter(x => !x.matches('.tws-line') || (x.querySelector('.tws-do') && !x.closest('.tws-more'))));
@@ -172,30 +196,98 @@
     if (moreOpen || !h) return;
     const keep = pinnedEls(gb, h, on);
     const walk = el => [...el.children].forEach(c => {
-      if (c.matches('.g3, .g3more') || keep.includes(c)) return;
+      if (c.matches('.g3, .g3sup, .g3more') || keep.includes(c)) return;
       if (keep.some(k => c.contains(k))) return walk(c);
       c.classList.add('g3x');
     });
     walk(gb);
     document.querySelectorAll('#guide > .gbest-top').forEach(x => { if (!keep.includes(x)) x.classList.add('g3x'); });
   }
-  // ELL / Tier 2-3 access text (in the folded supports section, or the A+ Additional supports tab): a copy under the lines
-  function pinText(h, on) {
-    const out = [];
-    [['ell', 'ELL access'], ['tier2', 'Tier 2-3 access']].forEach(([k, name]) => {
-      if (!on.includes(k) || !h) return;
-      let items = [...h.host.querySelectorAll(`.gsi-${k} .gsit`)].map(e => e.innerHTML);
-      if (!items.length) items = own(h.host, '.gblk.k-acc .gbl').filter(g => (k === 'ell') === !/tier|sped/i.test(txt(g.querySelector('.gsub')))).map(g => g.innerHTML);
-      items = items.map(x => x.replace(/^<b>Tier 2-3 access:<\/b>\s*/, ''));
-      if (items.length) out.push(`<div class="g3pin g3pin-${k}"><span class="g3k">${name}</span>${items.map(x => `<div class="g3pt">${x}</div>`).join('')}</div>`);
-    });
-    return out.join('');
+  /* ---------- Supports (option C): No writing access switch, Your groups, one line per group ----------
+     Its own component: supports(h) -> an element (or null), wired; swap it for another design without touching the rest. */
+  const GROUPS = [['ell', 'ELL', 'ELL access'], ['tier23', 'Tier 2-3', 'Tier 2-3 access']];
+  function groups() {
+    let c = null; try { c = JSON.parse(LS.get('awsaj_class', 'null')); } catch (e) { }
+    const g = c && Array.isArray(c.groups) ? c.groups.filter(x => GROUPS.some(G => G[0] === x)) : [];
+    return g.length ? g : GROUPS.map(G => G[0]);
+  }
+  function setGroups(list) {
+    let c = null; try { c = JSON.parse(LS.get('awsaj_class', 'null')); } catch (e) { }
+    if (!c || typeof c !== 'object' || Array.isArray(c)) c = {};
+    c.groups = list; LS.set('awsaj_class', JSON.stringify(c));             // only .groups changes; every other field stays
+    try { window.dispatchEvent(new Event('awsaj-class')); } catch (e) { }
+  }
+  window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
+  window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
+  const npOn = () => LS.get('awsajPlayer:npSwitch', 'on') !== 'off';
+  const EARLY = /^(PK|PK4|K|G1|G2)$/i.test(String((window.LESSON || {}).grade || ''));
+  let groupPick = false, npNote = 0;
+  function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
+    const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
+    let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
+    if (!items.length && h) items = own(h.host, '.gblk.k-acc .gbl').filter(g => (k === 'ell') === !/tier|sped/i.test(txt(g.querySelector('.gsub')))).map(g => { const c = g.cloneNode(true); c.querySelectorAll('.gsub').forEach(x => x.remove()); return c.innerHTML; });
+    return items.map(x => x.replace(/^\s*<b>Tier 2-3 access:<\/b>\s*/, '').trim()).filter(Boolean);
+  }
+  function supports(h) {
+    const host = h && h.host, hasNp = !!(host && host.querySelector('.gnopencil, .np-strip, .gsi-np'));
+    const gs = groups(), npShow = npOn() && (EARLY || hasNp);
+    const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length);
+    if (!npShow && !lines.length && !npNote) return null;
+    const el = document.createElement('div'); el.className = 'g3sup';
+    let html = '<div class="g3sh">Supports</div>';
+    if (npShow) html += `<div class="g3np"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>On: students point or use answer cards</small></span>` +
+      '<button type="button" class="g3sw" role="switch" aria-checked="true" aria-label="No writing access: on. Tap to turn it off" title="On. Tap to turn it off (Settings brings it back)"><span class="g3sw-k" aria-hidden="true"></span></button></div>';
+    else if (npNote) html += '<p class="g3npnote" role="status">No writing access is off. Turn it back on in Settings.</p>';
+    const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
+    html += `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
+    if (groupPick) html += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
+      '<p class="g3gh">None ticked shows both. Saved on this device.</p><button type="button" class="g3mdone">Done</button>' +
+      '<a class="g3setup" href="../../index.html#setup">Class setup</a></div>';
+    lines.forEach(([g, items]) => { const G = GROUPS.find(x => x[0] === g);
+      html += `<div class="g3gl g3gl-${g}"><span class="g3gk">${G[1]}</span><span class="g3gt">${items[0]}</span></div>`; });
+    el.innerHTML = html;
+    const sw = el.querySelector('.g3sw');
+    if (sw) sw.onclick = () => { LS.set('awsajPlayer:npSwitch', 'off'); syncSettings(); npNote = setTimeout(() => { npNote = 0; render(); }, 5000); render(); };
+    el.querySelector('.g3chg').onclick = e => { e.stopPropagation(); groupPick = !groupPick; render(); };
+    el.querySelectorAll('[data-grp]').forEach(i => i.onchange = () => {
+      setGroups([...el.querySelectorAll('[data-grp]:checked')].map(x => x.dataset.grp)); render(); });
+    const d = el.querySelector('.g3gpick .g3mdone'); if (d) d.onclick = () => { groupPick = false; render(); };
+    return el;
+  }
+  // Settings: "No writing access in the Guide" (A+ #apSet sheet, classic ⚙ #dockMenu): brings the switch back
+  function setNp(on) { LS.set('awsajPlayer:npSwitch', on ? null : 'off'); clearTimeout(npNote); npNote = 0; syncSettings(); render(); }
+  function syncSettings() {
+    const on = npOn();
+    document.querySelectorAll('[data-g3np]').forEach(b => { if (b.type === 'checkbox') b.checked = on; else { b.setAttribute('aria-checked', on); b.classList.toggle('on', on); } });
+  }
+  function injectSettings() {
+    const ap = document.querySelector('#apSet .cols > div');
+    if (ap && !document.querySelector('#apSet [data-g3np]')) {
+      const sec = document.createElement('div'); sec.className = 'sec g3set';
+      sec.innerHTML = '<h4>Guide</h4><div class="ap-sw-row"><span><b>No writing access in the Guide</b><small>The one-tap switch under LOOK FOR. Off: it is hidden.</small></span>' +
+        '<button type="button" class="ap-tg" role="switch" data-g3np aria-checked="false" aria-label="No writing access in the Guide"></button></div>';
+      sec.querySelector('[data-g3np]').onclick = e => { e.stopPropagation(); setNp(!npOn()); };
+      ap.appendChild(sec);
+    }
+    const dm = document.getElementById('dockMenu');
+    if (dm && !dm.querySelector('[data-g3np]')) {
+      dm.insertAdjacentHTML('beforeend', '<div class="dmg">Guide:</div><label class="dmz"><input type="checkbox" data-g3np> ✋ No writing access in the Guide (the one-tap switch)</label>');
+      dm.querySelector('[data-g3np]').onchange = e => setNp(e.target.checked);
+    }
+    syncSettings();
+  }
+  new MutationObserver(() => { if ((document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-g3np]')) || (document.getElementById('dockMenu') && !document.querySelector('#dockMenu [data-g3np]'))) injectSettings(); })
+    .observe(document.body, { childList: true, subtree: true });
+  // A+: no "Additional supports" tab (Tim, 4 Dec, option C): if it was the open tab, the deck shows the Guide
+  function noSupTab() {
+    const t = document.querySelector('.ap-tab[data-id="support"].on'), A = window.AwsajAplus;
+    if (t && A && A.activate) A.activate('guide');
   }
   function moreLine(gb, h) {
     const bits = [];
     if (document.querySelector('#guide .gbest-top')) bits.push('Best tools');
     if (h && own(h.host, '.tws-step, .gblk.k-do').length) bits.push('Steps');
-    if (h && own(h.host, '.gsupstrip, .gblk.k-acc').length) bits.push('Supports');
+    if (h && h.host.querySelector('.gsplit, .gsupport, .gblk.k-acc')) bits.push('Concrete/visual');
     if (gb.querySelector('.gpart')) bits.push('This part');
     bits.push('Whole guide');
     return bits.join(' · ');
@@ -213,31 +305,37 @@
   }
   function render() {
     const gb = $('guideBody'), guide = $('guide'); if (!gb || !guide) return;
-    gb.querySelectorAll(':scope > .g3, :scope > .g3more').forEach(x => x.remove());
+    try { noSupTab(); } catch (e) { }
+    gb.querySelectorAll(':scope > .g3, :scope > .g3sup, :scope > .g3more').forEach(x => x.remove());
     document.querySelectorAll('#guide .g3x').forEach(x => x.classList.remove('g3x'));
-    gb.classList.remove('g3on', 'g3fold');
+    gb.classList.remove('g3on', 'g3fold'); guide.classList.remove('g3act');
     const h = target(gb), L = h && lines(h);
     // the whole guide, the title slide, a note with nothing to show in the three lines: the guide as before
     if (!L || !(L.say || L.ask || L.ok || L.no) || !guide.classList.contains('open')) return;
-    gb.classList.add('g3on');
+    gb.classList.add('g3on'); guide.classList.add('g3act');
+    const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '');
+    if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
     const on = pins();
     const card = document.createElement('div'); card.className = 'g3';
     const label = h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
-    let html = `<div class="g3h"><span class="g3lab">${esc(label || (slideMode() ? 'This slide' : 'This problem'))}</span>` +
-      `<button type="button" class="g3opt" aria-expanded="${menuOpen}" aria-label="Guide options: choose what always shows" title="Choose what always shows">${SLIDERS}<span>Options</span></button></div>`;
+    // the options button sits in the first box's corner; on a slide with several problems the picked one is named there
+    const lab = label ? `<span class="g3lab">${esc(label)}</span>` : '';
+    let html = `<button type="button" class="g3opt" aria-expanded="${menuOpen}" aria-label="Guide options: choose what always shows" title="Options: choose what always shows">${SLIDERS}</button>`;
     if (menuOpen) html += menuHtml(on);
-    if (L.say) html += `<div class="g3l g3-say"><span class="g3k">Say</span><p>“${esc(L.say)}”</p></div>`;
-    if (L.ask) html += `<div class="g3l g3-ask"><span class="g3k">Ask</span><p>“${esc(L.ask)}”</p></div>`;
-    if (L.ok || L.no) html += `<div class="g3l g3-look"><span class="g3k">Look for</span>` +
+    let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
+    if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${esc(L.say)}”</p></div>`;
+    if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${esc(L.ask)}”</p></div>`;
+    if (L.ok || L.no) html += `<div class="g3l g3-look">${tag('Look for')}` +
       (L.ok ? `<p class="g3ok"><span class="g3i" aria-label="right">✓</span>${esc(L.ok)}</p>` : '') +
       (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${esc(L.ok2)}</p>` : '') +
       (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${esc(L.no)}</p>` : '') + '</div>';
-    html += pinText(h, on);
     card.innerHTML = html; card.dataset.askFrom = L.askFrom; card.dataset.okFrom = L.okFrom;
     const more = document.createElement('button'); more.type = 'button'; more.className = 'g3more'; more.setAttribute('aria-expanded', moreOpen);
     more.innerHTML = `<span class="g3mt">${moreOpen ? 'Less help' : 'More help'}<span class="g3car" aria-hidden="true">${moreOpen ? '▾' : '▸'}</span></span><small>${esc(moreLine(gb, h))}</small>`;
-    gb.insertBefore(card, gb.firstChild);
-    if (moreOpen) card.after(more); else gb.appendChild(more);
+    const top = gb.querySelector(':scope > .gbest-top');                    // the best tool buttons stay at the very top
+    gb.insertBefore(card, top ? top.nextSibling : gb.firstChild);
+    const sup = supports(h); let last = card; if (sup) { card.after(sup); last = sup; }
+    if (moreOpen) last.after(more); else gb.appendChild(more);
     fold(gb, h, on); gb.classList.toggle('g3fold', !moreOpen);
     card.querySelector('.g3opt').onclick = e => { e.stopPropagation(); menuOpen = !menuOpen; render(); };
     card.querySelectorAll('.g3menu input').forEach(i => i.onchange = () => {
@@ -249,15 +347,18 @@
   let queued = false;
   function sched() { if (queued) return; queued = true; Promise.resolve().then(() => { queued = false; try { render(); } catch (e) { console.warn('guide3', e); } }); }
   // the guide moved (side, top, bottom) or the window changed: the best tools strip may have moved above the card
-  window.addEventListener('resize', () => { const gb = $('guideBody'); if (gb && gb.classList.contains('g3on') && gb.firstElementChild && !gb.firstElementChild.matches('.g3')) sched(); });
+  window.addEventListener('resize', () => { const gb = $('guideBody'), c = gb && gb.querySelector(':scope > .g3'), t = gb && gb.querySelector(':scope > .gbest-top');
+    if (gb && gb.classList.contains('g3on') && (!c || (t ? c.previousElementSibling !== t : c !== gb.firstElementChild))) sched(); });
   // nav.js shapes a note into the teacher script after the guide is drawn (and No writing access strips come later):
   // new parts of the note are folded too
   const LATE = '.tws, .gsupstrip, .gsplit, .gthis, .gq, .gpart, .gbest-top, .gtools, .glesson';
   if ($('guide')) new MutationObserver(recs => {
     if (recs.some(r => [...r.addedNodes].some(n => n.nodeType === 1 && n.matches(LATE) && !n.closest('.g3')))) sched();
   }).observe($('guide'), { childList: true, subtree: true });
-  document.addEventListener('click', e => { if (menuOpen && !e.target.closest('.g3menu, .g3opt')) { menuOpen = false; sched(); } });
-  window.AwsajGuide3 = { sched, render, lines: () => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h) : null; }, pins, setPins, KEY,
+  document.addEventListener('click', e => {
+    if (menuOpen && !e.target.closest('.g3menu, .g3opt')) { menuOpen = false; sched(); }
+    if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
+  window.AwsajGuide3 = { sched, render, lines: () => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h) : null; }, pins, setPins, KEY, groups, setGroups, npOn, setNp, hand: () => HAND,
     more: v => { moreOpen = v === undefined ? !moreOpen : !!v; render(); } };
   sched();
 })();

@@ -1,7 +1,6 @@
 /* Guide: SAY, ASK, LOOK FOR first, the rest under "More help" (guide3.js; handoff/simplify/02-guide.png) */
 #guide .g3x{display:none!important}
 #guide .g3{margin:0 0 8px;font-family:Andika,sans-serif}
-#guide .g3h{display:flex;align-items:center;gap:8px;margin:0 0 6px}
 #guide .g3lab{flex:1 1 auto;font:700 13px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1F5FA8;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #guide .g3opt{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 10px;border:1.5px solid #9fb5d3;border-radius:9px;background:#fff;color:#1F5FA8;font:600 13px Lexend,sans-serif;cursor:pointer}
 #guide .g3opt .lu{width:18px;height:18px}
@@ -33,14 +32,12 @@
 #guide .g3mi b{display:block;font:600 16px Andika,sans-serif;color:#14243a}
 #guide .g3mi small{display:block;font-size:12.5px;color:#5a6a80}
 #guide .g3mdone{margin-top:6px;min-height:40px;padding:4px 18px;border:0;border-radius:9px;background:#1F5FA8;color:#fff;font:700 15px Lexend,sans-serif;cursor:pointer}
-/* the guide at the top or bottom (a band): folded, the three lines sit side by side and the band scrolls down to any
-   pinned section; with More help open, the band of columns comes back (each line keeps to one column) */
-body.gpos-top #guide .gb.g3fold,body.gpos-bottom #guide .gb.g3fold{columns:auto;column-width:auto;overflow-x:hidden;overflow-y:auto}
-body.gpos-top #guide .gb.g3fold .g3,body.gpos-bottom #guide .gb.g3fold .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:0 10px;align-items:start}
-body.gpos-top #guide .gb.g3fold .g3 :is(.g3menu,.g3pin),body.gpos-bottom #guide .gb.g3fold .g3 :is(.g3menu,.g3pin){grid-column:1/4}
-body.gpos-top #guide .gb.g3fold .g3h,body.gpos-bottom #guide .gb.g3fold .g3h{grid-column:4;grid-row:1/span 3;flex-direction:column;align-items:stretch;max-width:120px;margin:0}
-body.gpos-top #guide .gb.g3fold .g3lab,body.gpos-bottom #guide .gb.g3fold .g3lab{white-space:normal;flex:none}
-body.gpos-top #guide .gb :is(.g3l,.g3pin,.g3menu,.g3more,.g3h),body.gpos-bottom #guide .gb :is(.g3l,.g3pin,.g3menu,.g3more,.g3h){break-inside:avoid-column}
+/* the guide at the top or bottom (a band): the three lines and the supports sit side by side across the band; the band
+   scrolls down to any pinned section, or to the rest when More help is open (one column, full width) */
+body.gpos-top #guide .gb.g3on,body.gpos-bottom #guide .gb.g3on{columns:auto;column-width:auto;overflow-x:hidden;overflow-y:auto}
+body.gpos-top #guide .gb.g3on .g3,body.gpos-bottom #guide .gb.g3on .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;align-items:start}
+body.gpos-top #guide .gb.g3on .g3 .g3menu,body.gpos-bottom #guide .gb.g3on .g3 .g3menu{grid-column:1/-1}
+body.gpos-top #guide .gb :is(.g3l,.g3menu,.g3more),body.gpos-bottom #guide .gb :is(.g3l,.g3menu,.g3more){break-inside:avoid-column}
 body.gpos-top #guide .gb .g3-say p,body.gpos-bottom #guide .gb .g3-say p,body.gpos-top #guide .gb .g3-ask p,body.gpos-bottom #guide .gb .g3-ask p{font-size:19px}
 /* A+ (the guide tab of the deck): a little bigger, and its dark theme */
 html.aplus #guide .g3-say p,html.aplus #guide .g3-ask p{font-size:23px}
@@ -51,3 +48,52 @@ html.aplus[data-theme=dark] #guide .g3-ask p{color:#B9E4BC}
 html.aplus[data-theme=dark] #guide .g3more{background:#1b2433;color:#9CC3F5}html.aplus[data-theme=dark] #guide .g3more small{color:#AFC0D6}
 html.aplus[data-theme=dark] #guide .g3lab,html.aplus[data-theme=dark] #guide .g3opt{color:#9CC3F5}
 html.aplus[data-theme=dark] #guide .g3pin{background:#241d33;color:#E6DDF3}
+/* Supports (option C, handoff/simplify/supports/C.png): No writing access switch, Your groups, one line per group */
+#guide .gsupstrip,#guide .gbnp{display:none!important}                    /* no support pills (the switch and the lines replace them) */
+html.aplus .ap-tab[data-id="support"],html.aplus .ap-mm[data-cmd="go:support"]{display:none!important}   /* no Additional supports tab */
+html.aplus #guide details.gsplit:not(.g3x){display:block!important}       /* its supports show in More help instead */
+#guide .g3sup{margin:0 0 8px;padding-top:6px;border-top:2px solid #d7dfea;font-family:Andika,sans-serif}
+#guide .g3sh{font:700 12px Lexend,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#4a5a70;margin:0 0 6px}
+#guide .g3np{display:flex;align-items:center;gap:10px;border:2px solid #E0A800;border-radius:12px;background:#fff8e1;padding:6px 10px;margin:0 0 8px}
+#guide .g3np-i{font-size:26px;flex:none}
+#guide .g3np-t{flex:1 1 auto;min-width:0}#guide .g3np-t b{display:block;font:700 17px Lexend,sans-serif;color:#14243a}
+#guide .g3np-t small{display:block;font-size:13.5px;color:#5a4a10;line-height:1.3}
+#guide .g3np-b{flex:none;min-height:40px;padding:4px 10px;border:1.5px solid #1F5FA8;border-radius:9px;background:#fff;color:#1F5FA8;font:600 13px Lexend,sans-serif;cursor:pointer}
+#guide .g3sw{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;font:700 12px Lexend,sans-serif;color:#1e7d32;text-transform:uppercase}
+#guide .g3sw-k{position:relative;display:inline-block;width:54px;height:30px;border-radius:15px;background:#2E7D32}
+#guide .g3sw-k::after{content:'';position:absolute;top:3px;right:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+#guide .g3npnote{margin:0 0 8px;padding:6px 10px;border-radius:10px;background:#eef3fb;color:#1d2a3a;font-size:15px;animation:g3fade 5s ease-in forwards}
+@keyframes g3fade{0%,70%{opacity:1}100%{opacity:0}}
+#guide .g3grp{font-size:15px;color:#1d2a3a;margin:0 0 6px}#guide .g3grp b{font-weight:700}
+#guide .g3chg{border:0;background:none;padding:6px 2px;min-height:36px;color:#1F5FA8;text-decoration:underline;font:600 15px Andika,sans-serif;cursor:pointer}
+#guide .g3gpick{border:2px solid #1F5FA8;border-radius:12px;background:#fff;padding:6px 10px;margin:0 0 8px}
+#guide .g3gh{font-size:13px;color:#5a6a80;margin:2px 0 4px}
+#guide .g3gl{display:flex;gap:8px;align-items:baseline;border:1.5px solid #d7dfea;border-left:5px solid;border-radius:10px;background:#fff;padding:6px 10px;margin:0 0 6px;font-size:16.5px;line-height:1.35}
+#guide .g3gl-ell{border-left-color:#17706A}#guide .g3gl-tier23{border-left-color:#8A3A12}
+#guide .g3gk{flex:none;font:700 12px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;border-radius:5px;padding:2px 7px}
+#guide .g3gl-ell .g3gk{background:#17706A}#guide .g3gl-tier23 .g3gk{background:#8A3A12}
+#guide .g3gt{min-width:0}
+html.aplus #guide .g3gl{font-size:17.5px}
+html.aplus[data-theme=dark] #guide .g3np{background:#2c2410;border-color:#c99a1a}html.aplus[data-theme=dark] #guide .g3np-t b{color:#F2E6C4}html.aplus[data-theme=dark] #guide .g3np-t small{color:#d9c98f}
+html.aplus[data-theme=dark] #guide :is(.g3gl,.g3gpick,.g3np-b){background:#1b2433;color:#E6EDF7}html.aplus[data-theme=dark] #guide .g3grp{color:#E6EDF7}
+html.aplus[data-theme=dark] #guide .g3chg{color:#9CC3F5}html.aplus[data-theme=dark] #guide .g3npnote{background:#1b2433;color:#E6EDF7}
+/* the band (guide at the top or bottom), folded: the supports sit under the three lines, side by side */
+body.gpos-top #guide .gb.g3on .g3sup,body.gpos-bottom #guide .gb.g3on .g3sup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;align-items:start}
+body.gpos-top #guide .gb.g3on .g3sup :is(.g3sh,.g3gpick,.g3npnote),body.gpos-bottom #guide .gb.g3on .g3sup :is(.g3sh,.g3gpick,.g3npnote){grid-column:1/-1}
+/* the best tool buttons at the very top: one compact row (the set-up label is in the button's title) */
+#guide.g3act .gbest-top{padding:5px 8px;margin-bottom:8px}
+#guide.g3act .gbest-top .gbh2{display:none}
+#guide.g3act .gbest-top .gbrow{gap:6px}
+#guide.g3act .gbest-top .gbb{min-height:46px;padding:3px 12px 3px 5px;font-size:15.5px}
+#guide.g3act .gbest-top .gbsub,#guide.g3act .gbest-top .gbs{display:none}
+#guide .g3opt{min-height:34px;padding:2px 9px}
+#guide .g3-say p,#guide .g3-ask p{font-size:19.5px}
+html.aplus #guide .g3-say p,html.aplus #guide .g3-ask p{font-size:22px}
+/* the options button: a small icon in the corner of the first box */
+#guide .g3{position:relative}
+#guide .g3>.g3opt{position:absolute;top:5px;right:6px;z-index:1;min-height:34px;min-width:40px;justify-content:center;padding:2px 6px}
+#guide .g3menu{margin-top:44px}
+#guide .g3l .g3lab{display:inline;margin-left:8px;font:700 12.5px Lexend,sans-serif;letter-spacing:.04em;text-transform:none;color:#1F5FA8}
+#guide .g3np{padding:5px 8px 5px 10px}
+body.gpos-top #guide .gb.g3on .g3>.g3l:last-of-type,body.gpos-bottom #guide .gb.g3on .g3>.g3l:last-of-type{padding-right:52px}
+#guide .g3setup{display:inline-block;margin-left:12px;padding:8px 4px;color:#1F5FA8;font:600 15px Andika,sans-serif}html.aplus[data-theme=dark] #guide .g3setup{color:#9CC3F5}
