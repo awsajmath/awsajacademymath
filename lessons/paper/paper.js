@@ -175,7 +175,9 @@
     return o;
   }
   // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
-  const plain = x => String(x == null ? '' : x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  const plain = x => { const t = plain0(x), fr = /data-fr="([^"]+)"/.exec(String(x == null ? '' : x));      // a choice that is ONE stacked
+    return fr && t.replace(/\s/g, '') === fr[1].replace(/[\s/]/g, '') ? fr[1] : t; };                            // fraction reads 1/2, not 12
+  const plain0 = x => String(x == null ? '' : x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
   // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
   const frFace = x => { const m = /data-fr="(?:(\d+) )?(\d+)\/(\d+)"/.exec(x); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
