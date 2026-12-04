@@ -1,5 +1,5 @@
 """Kindergarten · 1 more and 1 less (within 20).
-Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 7 teaching slides, worksheet, TA pre-teach, answers,
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 7 teaching slides, worksheet, instructional assistant pre-teach, answers,
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of simple objects in fives
 (the new one in a yellow ring, the one that goes crossed out), ten frames (yellow counter added, counter crossed out),
 a 1 less | Number | 1 more table with base 10, and big number tracks 10 to 20 (1 more = 1 step right, 1 less = 1 step left)."""
@@ -35,12 +35,12 @@ L = dict(
         stem="1 more than ___ is ___. 1 less than ___ is ___.",
     ),
     ido=[
-        dict(prompt="Sam has 13 balls. Sam gets 1 more. How many now?", svg=objs("ball", 13, add=1), work=fr("1 more than 13 is {B}."),
+        dict(prompt="Omar has 13 balls. He gets 1 more ball. How many balls now?", svg=objs("ball", 13, add=1), work=fr("1 more than 13 is {B}."),
              a="1 more than 13 is 14.",
-             notes="DO: Count the balls in fives: 5, 10, 11, 12, 13. Point to the yellow ring: 'Sam gets 1 more.' SAY: '13 and 1 more is the next number: 14. 1 more than 13 is 14.'"),
-        dict(prompt="Max has 11 apples. Max eats 1. How many now?", svg=objs("apple", 11, take=1), work=fr("1 less than 11 is {B}."),
+             notes="DO: Count the balls in fives: 5, 10, 11, 12, 13. Point to the yellow ring: 'Omar gets 1 more.' SAY: '13 and 1 more is the next number: 14. 1 more than 13 is 14.'"),
+        dict(prompt="Hamad has 11 apples. He eats 1 apple. How many apples are left?", svg=objs("apple", 11, take=1), work=fr("1 less than 11 is {B}."),
              a="1 less than 11 is 10.",
-             notes="DO: Count 11 apples. Cross out 1: 'Max eats 1.' Count back: 11, 10. SAY: '1 less is the number before. 1 less than 11 is 10.'"),
+             notes="DO: Count 11 apples. Cross out 1: 'Hamad eats 1.' Count back: 11, 10. SAY: '1 less is the number before. 1 less than 11 is 10.'"),
     ],
     wedo=[
         dict(prompt="What is 1 less than 19?", svg=tfn(19, cell=40, per=2, take=1), work=fr(LESS.replace("{S}", "19")),
@@ -50,21 +50,21 @@ L = dict(
              notes="ASK: 'Finger on 12. 1 more is 1 step which way?' (right, the next number). Step 1: 13. Partners: '1 more than 12 is 13.'"),
         dict(prompt="Use the track. What is 1 less than 20?", svg=T(ring=(20,), lo=15, hi=20), work=fr("1 less than 20 is {B}."), a="1 less than 20 is 19.",
              notes="ASK: 'Finger on 20. 1 less is 1 step which way?' (left, the number before). 19. SAY: 'Both digits change here: 20, 19.'"),
-        dict(prompt="Mo says: “1 more than my number is 14.” What is Mo's number?", svg=T(ring=(14,)), work=fr("Mo's number is {B}."),
+        dict(prompt="Noor says: “1 more than my number is 14.” What is Noor's number?", svg=T(ring=(14,)), work=fr("Noor's number is {B}."),
              a="13. 1 more than 13 is 14.",
-             notes="ASK: '14 is 1 more than Mo's number. So Mo's number is 1 step back from 14.' Finger on 14, step left: 13. Check: '1 more than 13 is 14.'"),
+             notes="ASK: '14 is 1 more than Noor's number. So Noor's number is 1 step back from 14.' Finger on 14, step left: 13. Check: '1 more than 13 is 14.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="13 children sit down. 1 more child sits down. How many now?", svg=objs("child", 13, add=1),
+        dict(stars=1, prompt="13 children sit down. 1 more child sits down. How many children now?", svg=objs("child", 13, add=1),
              work=fr("1 more than 13 is {B}."), a="1 more than 13 is 14."),
-        dict(stars=1, prompt="There are 15 cars. 1 car goes. How many now?", svg=objs("car", 15, take=1),
+        dict(stars=1, prompt="There are 15 cars. 1 car goes. How many cars are left?", svg=objs("car", 15, take=1),
              work=fr("1 less than 15 is {B}."), a="1 less than 15 is 14."),
         dict(stars=1, prompt="Color 1 more than 14 on the track.", svg=T(ring=(14,), lo=12, hi=17), work=fr("1 more than 14 is {B}."), a="Color 15. 1 more than 14 is 15."),
         dict(stars=2, prompt="Add 1 more. How many now?", svg=tfn(17, cell=40, per=2), work=fr("1 more than 17 is {B}."), a="1 more than 17 is 18."),
         dict(stars=2, prompt="Use the track. Find 1 less than 20.", svg=T(lo=15, hi=20), work=fr("1 less than 20 is {B}."), a="1 less than 20 is 19."),
         dict(stars=2, prompt="Write 1 less and 1 more than 15.", svg=ml3(15, s=13), a="14 and 16"),
-        dict(stars=3, prompt="Alex says: “1 less than my number is 15.” What is Alex's number?", svg=T(ring=(15,)),
-             work=fr("Alex's number is {B}."), a="16. 1 less than 16 is 15."),
+        dict(stars=3, prompt="Yousef says: “1 less than my number is 15.” What is Yousef's number?", svg=T(ring=(15,)),
+             work=fr("Yousef's number is {B}."), a="16. 1 less than 16 is 15."),
         dict(stars=3, prompt="Complete the sentence.", svg=T(cell=54, h=54, fs=25),
              work=fr("1 less than {B} is 1 more than {B}."), a="Any 2 numbers 2 apart: 12 and 10 (both make 11), or 15 and 13 (both make 14)."),
     ],
@@ -85,17 +85,17 @@ L["guide"] = {
 <h4>Avoid</h4><p>2 more, 2 less or bigger jumps; the empty number line (later steps). Counting the start number as the first step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, shape, compare, parts and wholes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>After: 19 comes after 18.</li><li>Before: 9 comes before 10.</li><li>1 more within 10: 1 more than 6 is 7.</li></ul>
-<div class="dnm"><b>Gate:</b> if 1 more and 1 less within 10 is not secure, stay there. Run the WRM TA pre-teach: a ten frame, add or take 1 counter within 10, then count on and back on a track.</div>""",
+<div class="dnm"><b>Gate:</b> if 1 more and 1 less within 10 is not secure, stay there. Run the WRM instructional assistant pre-teach: a ten frame, add or take 1 counter within 10, then count on and back on a track.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = add 1: the next number (after)</li><li><b>1 less</b> = take 1: the number before</li><li><b>before · after</b>: point left for before, right for after</li></ul>
 <h4>Teacher words</h4><ul><li>“1 more means add one: the next number.”</li><li>“1 less means take one: the number before.”</li><li>“Point to the number. Step one.”</li><li>“Now say it the other way round.”</li></ul>
 <h4>Routine</h4><p>Point to it, step one, say the stem, write the number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>In a story: 13 balls and 1 more (14); 11 apples, eat 1 (10).</li><li>Then the ten frame in We Do: take 1 counter (1 less than 19 is 18), and say it both ways.</li></ol>
 <h4>Watch for</h4><ul><li><b>Mixes more and less:</b> “More: add one, step right. Less: take one, step left.”</li><li><b>Counts all from 1:</b> “Start at 13. Say 13, then 14.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Finger on the number. 1 more: step right. 1 less: step left. Partner says the stem both ways.</p>
-<h4>Watch for</h4><ul><li><b>Counts the start number (“16” as the first step):</b> “Point to 16. Move ONE box: 17.”</li><li><b>1 less than 20 is 21:</b> “Less is smaller. Step left: 19.”</li><li><b>Mo's number: steps the wrong way:</b> “14 is 1 MORE than Mo's number, so Mo's number is 1 less: 13.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counts the start number (“16” as the first step):</b> “Point to 16. Move ONE box: 17.”</li><li><b>1 less than 20 is 21:</b> “Less is smaller. Step left: 19.”</li><li><b>Noor's number: steps the wrong way:</b> “14 is 1 MORE than Noor's number, so Noor's number is 1 less: 13.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “More or less: which way do we step?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Read every question aloud. Keep counters, ten frames and a 10 to 20 track on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: 1 more and 1 less with objects and the track, and both stems. Leave Alex's number and the “1 less than ___ is 1 more than ___” problem until forward 1 more and 1 less is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: 1 more and 1 less with objects and the track, and both stems. Leave Yousef's number and the “1 less than ___ is 1 more than ___” problem until forward 1 more and 1 less is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 17 is 18, 1 less than 20 is 19. Shows: 1 more and 1 less across 20.</li><li>13 is 1 more than 12, 12 is 1 less than 13. Shows: uses both stems.</li></ul>
 <h4>Show call</h4><p>“1 more than my number is 14. What is my number?” (13.) Then “1 less than my number is 15.” (16.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -133,7 +133,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="1 more within 10: add one, it is the next number.", say="“6 and 1 more?”",
         ell="Gesture “more”: add one finger. Frame: “1 more than 6 is 7.”", tier2="6 real counters on a ten frame. Add 1. Count on from 6: 7.",
         watch="Circling 5 (1 less). Say: “More means add one. Is 5 more than 6?”",
-        stuck="Gate: if this fails, run the TA pre-teach (ten frame, 1 more and 1 less within 10) first."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (ten frame, 1 more and 1 less within 10) first."),
 ]): p["guide"] = g
 
 for p, g in zip(L["ido"], [
@@ -141,10 +141,10 @@ for p, g in zip(L["ido"], [
         steps=["Count the balls in fives: 5, 10, 11, 12, 13.", "Point to the new ball.", "Say the next number: 14."],
         ell="Point to the yellow ring: “new, 1 more.” Students echo the stem.", tier2="Students take 13 cubes and add 1 cube.",
         watch="Counting all from 1. Say: “We know there are 13. Say 13, then the next number.”"),
-    _gd(point="1 less in a story: take one, the number before.", say="“Max eats 1. 11, then 10.”", student="“1 less than 11 is 10.”",
+    _gd(point="1 less in a story: take one, the number before.", say="“Hamad eats 1. 11, then 10.”", student="“1 less than 11 is 10.”",
         steps=["Count 11 apples.", "Cross out 1.", "Count back 1: 10."],
         ell="Gesture “take away”: lift one finger off. Frame: “1 less than 11 is 10.”", tier2="Students take 1 cube off a tower of 11 and count.",
-        watch="Saying 12 (adding). Say: “Max eats 1. Are there more or fewer apples now?”"),
+        watch="Saying 12 (adding). Say: “Hamad eats 1. Are there more or fewer apples now?”"),
 ]): p["guide"] = g
 
 for p, g in zip(L["wedo"], [
@@ -157,9 +157,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="On the track, 1 less is 1 step left. Both digits change: 20, 19.", say="“Finger on 20. Step 1 to the left.”", student="“1 less than 20 is 19.”",
         ell="Point left and say “before”. Frame: “Before 20 comes 19.”", tier2="Count back on the track: 20, 19.",
         watch="Writing 21 or 10. Say: “Less is smaller. One step left: 19.”", reveals="1 less across a ten: both digits change."),
-    _gd(point="Work backwards: 14 is 1 more than Mo's number, so Mo's number is 1 less: 13.", say="“14 is 1 more. So go 1 step back.”",
-        student="“Mo's number is 13. 1 more than 13 is 14.”",
-        ell="Read Mo's words twice. Point to 14, then step left. Frame: “Mo's number is ___.”", tier2="Forced choice: “Is Mo's number 13 or 15?” Then check with a counter.",
+    _gd(point="Work backwards: 14 is 1 more than Noor's number, so Noor's number is 1 less: 13.", say="“14 is 1 more. So go 1 step back.”",
+        student="“Noor's number is 13. 1 more than 13 is 14.”",
+        ell="Read Noor's words twice. Point to 14, then step left. Frame: “Noor's number is ___.”", tier2="Forced choice: “Is Noor's number 13 or 15?” Then check with a counter.",
         watch="Answering 15 (stepping the wrong way). Say: “Check it: is 1 more than 15 equal to 14?”"),
 ]): p["guide"] = g
 
@@ -182,8 +182,8 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ The table: 1 less and 1 more than 15 (1 ten and 5 ones).", steps=["Count the base 10: 1 ten and 5 ones: 15.", "1 less: 14.", "1 more: 16."],
         tell="“Change a ONE, not the ten.”", ell="Point to the headings: “1 less”, “1 more”. Read them with students.",
         tier2="Build 15 with a rod and 5 cubes; take a cube, then add a cube.", watch="Writing 5 and 25 (changing the ten). Say: “1 is a small cube, not the rod.”"),
-    _gd(point="★★★ Work backwards: 1 less than Alex's number is 15, so the number is 16.", steps=["15 is 1 less than the number.", "So the number is 1 more than 15.", "Step right: 16.", "Check: 1 less than 16 is 15."],
-        tell="“Check your answer: say the stem with your number.”", ell="Read Alex's words twice. Frame: “Alex's number is ___.”",
+    _gd(point="★★★ Work backwards: 1 less than Yousef's number is 15, so the number is 16.", steps=["15 is 1 less than the number.", "So the number is 1 more than 15.", "Step right: 16.", "Check: 1 less than 16 is 15."],
+        tell="“Check your answer: say the stem with your number.”", ell="Read Yousef's words twice. Frame: “Yousef's number is ___.”",
         tier2="Forced choice: 14 or 16? Check each with the track.", watch="Answering 14. Say: “Check: is 1 less than 14 equal to 15?”",
         reveals="Reasons backwards. Skip if overloaded."),
     _gd(point="★★★ Numbers 2 apart make it true: 1 less than 12 is 11, and 1 more than 10 is 11.", steps=["Pick a number, like 12.", "Find 1 less: 11.", "Find the number 1 more is 11: 10.", "Write 12 and 10."],
@@ -205,10 +205,10 @@ intros(L,
     prereq=["In this problem we find the number after 18.", "In this problem we find the number before 10.", "In this problem we find 1 more than 6."],
     ido=["In this problem we find 1 more than 13.", "In this problem we find 1 less than 11."],
     wedo=["In this problem we find 1 less than 19.", "In this problem we find 1 more than 12 on the track.",
-          "In this problem we find 1 less than 20 on the track.", "In this problem we find Mo's number."],
+          "In this problem we find 1 less than 20 on the track.", "In this problem we find Noor's number."],
     youdo=["In this problem we find how many children.", "In this problem we find how many cars.", "In this problem we color 1 more than 14.",
            "In this problem we add 1 more counter.", "In this problem we find 1 less than 20.", "In this problem we find 1 less and 1 more than 15.",
-           "In this problem we find Alex's number.", "In this problem we complete the sentence."],
+           "In this problem we find Yousef's number.", "In this problem we complete the sentence."],
     exit=["In this problem we find 1 more and 1 less.", "In this problem we say it both ways."])
 
 # ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
@@ -240,16 +240,16 @@ _SUP = {
     ],
     "ido": [_mo(13), _mo(11, less=True)],
     "wedo": [_mo(19, less=True), _mo(12), _mo(20, less=True),
-             dict(concrete=["Put a counter on 14 on a floor track.", "1 more than Mo's number is 14, so step 1 back.", "Read the box: 13. Check: 13 and 1 more is 14."],
+             dict(concrete=["Put a counter on 14 on a floor track.", "1 more than Noor's number is 14, so step 1 back.", "Read the box: 13. Check: 13 and 1 more is 14."],
                   visual=["Draw a track 10 to 15. Ring 14.", "Draw 1 hop left to 13.", "Write 13."],
-                  say="“14 is 1 more. So Mo's number is 1 less: 13.”", tools=[NT(10, 15, marker=14), TF(13)])],
+                  say="“14 is 1 more. So Noor's number is 1 less: 13.”", tools=[NT(10, 15, marker=14), TF(13)])],
     "youdo": [_mo(13), _mo(15, less=True), _mo(14), _mo(17), _mo(20, less=True),
               dict(concrete=["Build 15: 1 rod (10) and 5 cubes.", "Take 1 cube: 14. Put it back.", "Add 1 cube: 16."],
                    visual=["Draw a track 13 to 17. Ring 15.", "Hop left: 14. Hop right: 16.", "Write 14 and 16."],
                    say="“Only the ones change. 1 less is 14. 1 more is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 5}, NT(13, 17, marker=15)]),
-              dict(concrete=["Put a counter on 15 on a floor track.", "15 is 1 less than Alex's number, so step 1 forward.", "Read the box: 16. Check: 1 less than 16 is 15."],
+              dict(concrete=["Put a counter on 15 on a floor track.", "15 is 1 less than Yousef's number, so step 1 forward.", "Read the box: 16. Check: 1 less than 16 is 15."],
                    visual=["Draw a track 13 to 17. Ring 15.", "Draw 1 hop right to 16.", "Write 16."],
-                   say="“15 is 1 less. So Alex's number is 1 more: 16.”", tools=[NT(13, 17, marker=15), TF(16)]),
+                   say="“15 is 1 less. So Yousef's number is 1 more: 16.”", tools=[NT(13, 17, marker=15), TF(16)]),
               dict(concrete=["Put counters on 10, 11 and 12 on a track.", "Hop from 12 one step left: 11.", "Hop from 10 one step right: 11. Both land on 11."],
                    visual=["Draw a track 10 to 12.", "Draw a hop left from 12 and a hop right from 10.", "Both hops meet at 11."],
                    say="“1 less than 12 is 11. 1 more than 10 is 11. They are the same.”", tools=[NT(10, 20, marker=11)])],
@@ -415,3 +415,62 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='12 · ___', correct_when='Says it (or points while the adult says it): 12 · 13', tool={'k': 'numbertrack', 'from': 11, 'to': 14, 'marker': 12}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+_KIND = {"ball": ("ball", "balls"), "car": ("car", "cars"), "apple": ("apple", "apples")}
+
+
+def _story(name, he, kind, n, stars=None, done=False):
+    """the I Do 1 type: a 1 more story with objects in fives (the new one in a yellow ring). done: the first step is written."""
+    one, many = _KIND[kind]
+    work = (fr(f"{n} {many} and 1 more.") if done else "") + fr(f"1 more than {n} is {{B}}.")
+    p = dict(prompt=f"{name} has {n} {many}. {he} gets 1 more {one}. How many {many} now?", svg=objs(kind, n, add=1), work=work, a=f"1 more than {n} is {n + 1}.")
+    if stars: p["stars"] = stars
+    best = [{"k": "tenframe", "count": n, "frames": 2}, {"k": "numbertrack", "from": n - 3, "to": min(20, n + 4), "hide": [n + 1], "marker": n},
+            {"k": "storymat", "scene": "plate", "item": kind, "start": n, "change": 1, "action": "join"}]
+    tools = ({"k": "cube", "towers": [10, n - 10]}, {"k": "numbertrack", "from": n - 3, "to": min(20, n + 4), "hide": [n + 1], "marker": n})
+    np = dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[n, n + 1, n + 2], answer=n + 1,
+              correct_when=f'Shows the {n + 1} card: 1 more than {n} is {n + 1}.', tool={'k': 'tenframe', 'count': n, 'frames': 2})
+    return p, _mo(n), best, tools, np
+
+
+_ON = "Reteach the prerequisite: 1 more within 10. Put 6 counters on a ten frame, add 1, count on: 6, 7."
+_BK = "Reteach the prerequisite: 1 less within 10. Put 8 counters on a ten frame, take 1, count back: 8, 7."
+_F5 = "Reteach the prerequisite: count in fives. Touch each row of 5: 5, 10, 15."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): Aisha's 16 balls; the first line is written, students write 17
+p, sup, best, tools, np = _story("Aisha", "She", "ball", 16, done=True)
+p["notes"] = "Partly worked: the first line (16 balls and 1 more) is written. Students count on and write 17."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="16 balls and 1 more is the next number: 17.",
+                 steps=["Read the first line together: 16 balls and 1 more.", "Count in fives: 5, 10, 15, 16. Touch the new ball: 17.", "Students write 17 in the box."],
+                 say="“Aisha has 16 balls. She gets 1 more. 16 ... ?”", student="“1 more than 16 is 17.”",
+                 ell="Point to the yellow ring: “new, 1 more.” Frame: “1 more than 16 is ___.”", tier2="Take 16 cubes and add 1 cube.",
+                 watch="Writing 16 (not adding). Response: “Aisha gets 1 more. Count the new ball too.”", stuck=_F5, tools=[{"k": "tenframe", "count": 16, "frames": 2}, NT(13, 20, marker=16)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (a 1 more story with objects): 13 children, and new Rami's cars and Salma's apples
+for args, at in ((("Rami", "He", "car", 11), 1), (("Salma", "She", "apple", 17), 2)):
+    p, sup, best, tools, np = _story(*args, stars=1)
+    n = args[3]
+    add_problem(L, "youdo", p,
+                dict(intro=f"In this problem we find how many {_KIND[args[2]][1]}.", point=f"★ 1 more: {n} and 1 more is {n + 1}.",
+                     steps=[f"Count in fives: 5, 10, then on to {n}.", "1 more comes.", f"Say the next number: {n + 1}."],
+                     tell="“Count in fives first. Then say the next number.”", ell=f"Frame: “1 more than {n} is {n + 1}.”", tier2=f"Give {n} cubes and 1 more cube.",
+                     watch=f"Writing {n} (not adding). Say: “1 more came. Is it more now?”", stuck=_F5, tools=[{"k": "tenframe", "count": n, "frames": 2}, NT(n - 3, min(20, n + 3), marker=n)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: the number after. Count along a 10 to 20 track, pointing to each box."),
+               (None, "Reteach the prerequisite: the number before. Count back along a 0 to 10 track, pointing."), (None, None)],
+    "ido": [(None, _F5), (None, _BK)],
+    "wedo": [(None, None), (None, _BK), (None, "Reteach the prerequisite: more is right. Put a counter on a track and slide it 1 box right."),
+             (None, "Reteach the prerequisite: less is left. Put a counter on a track and slide it 1 box left."),
+             (None, "Reteach the prerequisite: 1 more and 1 less within 10. Use counters: 6 and 1 more is 7, so 6 is 1 less than 7.")],
+    "youdo": [(None, _F5), (None, None), (None, None), (None, _BK), (None, "Reteach the prerequisite: more is right. Slide a counter 1 box right on a track."),
+              (None, _ON), (None, "Reteach the prerequisite: count back across 20: 20, 19 on a track."),
+              (None, "Reteach the prerequisite: a rod is 10, a cube is 1. Build 15 and move 1 cube."),
+              (None, "Reteach the prerequisite: 1 more and 1 less within 10, with a counter on a track."),
+              (None, "Reteach the prerequisite: 1 more and 1 less within 10, with a counter on a track.")],
+    "exit": [("“Read it yourself. Use the track.”", _ON), ("“Read it yourself. Say it both ways.”", "Reteach the prerequisite: numbers next to each other. Make 12 and 13 with cubes.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “1 more” stories
