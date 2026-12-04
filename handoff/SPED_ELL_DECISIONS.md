@@ -317,4 +317,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Next: 3 mockups of a lesson "Stations" view for Tim to pick.
 
 ## Domain page look (Tim, 4 Dec, end)
-- Tim prefers the OLD domain pacing page look (header card with strand pill, Standard/Priority/Essential tabs, "This domain at a glance" week strip, week timeline, unit cards with Checklist, lesson rows with Sheet/Slides/Print/Group, red Last day post-assessment row). Restore it as it was and just add a HW (homework) button to each lesson row. Owner: simplify-home.
+- Tim prefers the OLD domain pacing page look (header card with strand pill, Standard/Priority/Essential tabs, "This domain at a glance" week strip, week timeline, unit cards with Checklist, lesson rows with Sheet/Slides/Print/Group, red Last day post-assessment row). Restore it as it was and just add a HW (homework) button to each lesson row. The warm-up stays part of the lesson (Slides opens on it, Print includes it); no Warm-Up button. Owner: simplify-home.
