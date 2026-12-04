@@ -28,6 +28,10 @@ Teachers and students use the tools by hand on a large Promethean board. Every t
   - two models in one tool (for example the fraction bar showing ½ and tenths);
   - the 29 planned tools that aren't built.
 - **The redesign runs at high effort.**
+- **Show steps (Tim, 4 Dec):** a button that shows how the answer is reached, one step at a time, on the tool's picture. Each step has big plain words under it.
+  - After the answer is shown, the steps play again automatically in a loop (about 1.5 s a step), with a big Pause / Play button. Start again stops it.
+  - With reduced motion turned on, nothing loops; the steps are still tappable.
+  - Steps come from the per-problem data, with the lesson guide's steps as a fallback.
 
 ## Bug that triggered this
 On a ½ vs 5/10 fraction bar problem, loading the problem drew only the 5/10 bar, not the ½. Rule from now on: **Load this problem must encode the whole problem.** A test checks that every number and model in the problem appears in the loaded tool.
