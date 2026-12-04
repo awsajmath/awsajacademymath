@@ -6,7 +6,7 @@
   const I = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';
   const M = window.M = { I };
   document.body.insertAdjacentHTML('afterbegin', `
-<div id="hdr"><button class="hb">${I('chevron-left')} Back</button><span class="ttl">Add 10s across a 100</span>
+<div id="hdr"><button class="hb">${I('chevron-left')} Back</button><span class="ttl" style="line-height:1.1">Add 10s across a 100</span>
 <button class="hb">${I('plus')} Extra</button><button class="hb">${I('printer')} Print</button><button class="hb">${I('maximize')} Full screen</button>
 <button class="hb">&#9995; No writing access</button><button class="hb">${I('menu')} Lesson ${I('chevron-down')}</button><button class="hb">${I('settings')} Settings</button></div>
 <div id="rail"><button class="rb on">${I('maximize')}<small>Slide</small></button><button class="rb">A</button><button class="rb">B</button><button class="rb">C</button></div>
@@ -31,7 +31,7 @@
   M.stuck = '<div class="wr acc"><b class="l">If stuck</b>If bonds to 100 are not automatic, run the instructional assistant pre-teach first.</div>';
 
   /* the slide: biggest 16:9 box in the free stage (maximal free rectangles around every visible .obst, 12 px gap) */
-  const R = 2708 / 1524, GAP = 12;
+  const R = 2712 / 1524, GAP = 12;
   M.fit = () => {
     const vw = innerWidth, vh = innerHeight, cs = getComputedStyle(document.documentElement);
     const hdr = parseFloat(cs.getPropertyValue('--hdr')), bar = parseFloat(cs.getPropertyValue('--bar')), rail = parseFloat(cs.getPropertyValue('--rail'));
@@ -59,6 +59,7 @@
   };
   M.toggle = k => { document.body.classList.toggle(k + '-closed'); M.sync && M.sync(); requestAnimationFrame(M.fit); setTimeout(M.fit, 260); };
   M.start = () => {
+    const ml = document.getElementById('mlabel'); if (ml) document.querySelector('#hdr .ttl').appendChild(ml);
     if (/state=closed/.test(location.search)) document.body.classList.add('tools-closed', 'words-closed');
     document.querySelectorAll('[data-toggle]').forEach(b => b.onclick = () => M.toggle(b.dataset.toggle));
     M.sync && M.sync();

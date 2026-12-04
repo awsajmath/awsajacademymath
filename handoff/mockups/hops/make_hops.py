@@ -21,6 +21,12 @@ def _t(x, y, t, fs=22, w="700", fill="#222", anchor="middle"):
     return f'<text x="{x:.1f}" y="{y:.1f}" font-family="{F}" font-size="{fs}" font-weight="{w}" fill="{fill}" text-anchor="{anchor}">{t}</text>'
 
 
+def _th(x, y, t, fs, fill=ORANGE, w="700", anchor="middle"):
+    """text with a white halo so it stays readable where it crosses the decimal line or a column guide."""
+    return (f'<text x="{x:.1f}" y="{y:.1f}" font-family="{F}" font-size="{fs}" font-weight="{w}" fill="{fill}" '
+            f'text-anchor="{anchor}" stroke="white" stroke-width="6" stroke-linejoin="round" paint-order="stroke">{t}</text>')
+
+
 def _svg(w, h, body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{body}</svg>'
 
@@ -163,7 +169,8 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
     rh1 = 84 if mode == "single" else rh
     y2 = y1 + rh1
     Wd = lw + cw * len(cols) + 8
-    H = (y2 + rh if two_rows else y2) + (40 if mode in ("one", "single", "point") else 8)
+    H = (y2 + rh if two_rows else y2) + 8
+    note = ""
     x = lambda e: lw + (hi - e) * cw
     cxe = lambda e: x(e) + cw / 2
     body = ""
@@ -197,29 +204,29 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
         for i in range(n):
             a, b = cxe(e0 + i * step), cxe(e0 + (i + 1) * step)
             body += hop(a, b, yb, r)
-            body += _t((a + b) / 2, yb - r - 8, unit, 17, fill=ORANGE)
+            body += _th((a + b) / 2, yb - r - 8, unit, 17)
         mid = (cxe(e0) + cxe(e0 + k)) / 2
-        body += _t(mid, lab_y, f"{op}: {n} places {word}", 24, fill=ORANGE)
+        body += _th(x(hi) + 2, lab_y, f"{op}: {n} places {word}", 24, anchor="start")
         for e, d in ds:
             body += _t(cxe(e), y1 + rh / 2 + fs * 0.36, d, fs, fill=("#222" if e in real else GREY))
         # ring the digit that hops
-        body += f'<circle cx="{cxe(e0):.1f}" cy="{y1 + rh / 2:.1f}" r="{rh / 2 - 6}" fill="none" stroke="{ORANGE}" stroke-width="2.5"/>'
+        body += f'<circle cx="{cxe(e0):.1f}" cy="{y1 + rh / 2:.1f}" r="{rh / 2 - 9}" fill="none" stroke="{ORANGE}" stroke-width="2.5"/>'
         for e, (d, ph) in ans.items():
             body += _t(cxe(e), y2 + rh / 2 + fs * 0.36, d, fs, fill=ORANGE if ph else BLUE_T)
-        body += _t(lw + 4, H - 12, f"The {d0} hops {n} places {word}. Every digit moves {n} places {word}.", 19, w="400", anchor="start")
+        note = f"The {d0} hops {n} places {word}. Every digit moves {n} places {word}."
     elif mode == "single":
         e0 = max(movers)
         for i in range(n):
             body += hop(cxe(e0 + i * step), cxe(e0 + (i + 1) * step), yb, r)
         mid = (cxe(e0) + cxe(e0 + k)) / 2
-        body += _t(mid, lab_y, op, 26, fill=ORANGE)
+        body += _th(x(hi) + 2, lab_y, op, 26, anchor="start")
         # old place: small and faded at the top of the cell; new place: big and bold below it
         for e, d in ds:
             body += _t(cxe(e), y1 + 22, d, 20, w="700", fill="#b8c1ca")
         for e, (d, ph) in ans.items():
             body += _t(cxe(e), y1 + rh1 - 16, d, fs, fill=ORANGE if ph else BLUE_T)
         body += f'<line x1="{x(hi) + 6}" y1="{y1 + 30}" x2="{x(lo) + cw - 6}" y2="{y1 + 30}" stroke="#e3e8ed" stroke-width="1.5"/>'
-        body += _t(lw + 4, H - 12, f"Every digit hops {n} places {word}. Gray: where it was. Blue: where it lands.", 19, w="400", anchor="start")
+        note = f"Every digit hops {n} places {word}. Gray: where it was. Blue: where it lands."
     elif mode == "stack":
         for e, d in ds:
             if e not in real:
@@ -228,7 +235,8 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
                 body += hop(cxe(e + i * step), cxe(e + (i + 1) * step), yb, ry_of[e])
         span_l = min(cxe(e) for e in movers + [m + k for m in movers])
         span_r = max(cxe(e) for e in movers + [m + k for m in movers])
-        body += _t((span_l + span_r) / 2, lab_y, f"{op}: every digit hops {n} places {word}", 22, fill=ORANGE)
+        body += _th(x(hi) + 2, lab_y, op, 24, anchor="start")
+        note = f"Every digit hops {n} places {word}."
         for e, d in ds:
             body += _t(cxe(e), y1 + rh / 2 + fs * 0.36, d, fs, fill="#222" if e in real else GREY)
         for e, (d, ph) in ans.items():
@@ -240,10 +248,10 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
             body += hop(bx(i * step), bx((i + 1) * step), yb, r)
         for i in range(n):
             a, b = bx(i * step), bx((i + 1) * step)
-            body += _t((a + b) / 2, yb - r - 8, unit, 17, fill=ORANGE)
+            body += _th((a + b) / 2, yb - r - 8, unit, 17)
         mid = (bx(0) + bx(n if k > 0 else -n)) / 2
         pword = "right" if k > 0 else "left"
-        body += _t(mid, lab_y, f"{op}: the point hops {n} places {pword}", 22, fill=ORANGE)
+        body += _th(x(hi) + 2, lab_y, op, 24, anchor="start")
         for e, d in ds:
             body += _t(cxe(e), y1 + rh / 2 + fs * 0.36, d, fs, fill="#222" if e in real else GREY)
         # placeholder zeros the move needs (orange): after the digits for ×, a leading 0 before the point for ÷
@@ -254,8 +262,8 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
             body += _t(cxe(e), y1 + rh / 2 + fs * 0.36, "0", fs, fill=ORANGE)
         body += f'<circle cx="{bx(0)}" cy="{y1 + rh * 0.74}" r="7" fill="none" stroke="{GREY}" stroke-width="2.5"/>'
         body += f'<circle cx="{newp}" cy="{y1 + rh * 0.74}" r="7" fill="#222"/>'
-        body += _t(lw + 4, H - 12, "Gray ring: where the point was. Black dot: where it lands.", 19, w="400", anchor="start")
-    return _svg(Wd, H, body)
+        note = f"The point hops {n} places {pword}. Gray ring: where it was. Black dot: where it lands."
+    return _svg(Wd, H, body), note
 
 
 def font_css():
@@ -268,11 +276,13 @@ def font_css():
 
 
 def page(name, title, note, svgs):
-    items = "".join(f'<div class="q"><p class="p"><b>{i + 1}.</b> {t}</p>{s}</div>' for i, (t, s) in enumerate(zip(TITLES, svgs)))
+    svgs = [v if isinstance(v, tuple) else (v, "") for v in svgs]
+    items = "".join(f'<div class="q"><p class="p"><b>{i + 1}.</b> {t}</p>{s}' + (f'<p class="c">{c}</p>' if c else '') + '</div>'
+                    for i, (t, (s, c)) in enumerate(zip(TITLES, svgs)))
     html = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title><style>{font_css()}'
             'body{margin:0;background:#fff;font-family:Andika,sans-serif;color:#222}'
             '#wrap{display:inline-block;padding:20px 24px}h1{font-size:22px;margin:0 0 4px}.n{font-size:15px;margin:0 0 14px;color:#444;max-width:760px}'
-            '.q{margin:0 0 22px}.p{font-size:19px;margin:0 0 6px}svg{display:block}</style></head>'
+            '.q{margin:0 0 22px}.p{font-size:19px;margin:0 0 6px}.c{font-size:17px;margin:4px 0 0 112px;color:#333}svg{display:block}</style></head>'
             f'<body><div id="wrap"><h1>{title}</h1><p class="n">{note}</p>{items}</div></body></html>')
     open(os.path.join(HERE, name), "w").write(html)
 
