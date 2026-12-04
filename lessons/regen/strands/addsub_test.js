@@ -32,11 +32,11 @@ module.exports = {
       const tx = (name) => texts(H.part(p.picture, name))[0];
       H.ok(tx('whole') === String(w), 'addsub_bond: the whole circle shows the whole');
       H.ok(tx('part1') === (m[1] === '[]' ? '?' : m[1]) && tx('part2') === (m[2] === '[]' ? '?' : m[2]), 'addsub_bond: the parts match the number sentence');
-      const bucket = w <= 5 ? 0 : w <= 9 ? 1 : w === 10 ? 2 : w <= 20 ? 3 : 4;
+      const bucket = w <= 5 ? 0 : w <= 9 ? 1 : w === 10 ? 2 : w <= 20 ? 3 : w <= 100 ? 4 : 5;
       return { answer: [String(w - known)], score: [bucket, w === 100 && known % 10 ? 1 : 0] };
     },
     addsub_numberline(p, H) {
-      const m = /^(\d+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = +m[1], op = m[2], b = +m[3];
+      const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3];
       const svg = p.picture;
       const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
       const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
@@ -57,7 +57,7 @@ module.exports = {
       H.ok(okHops, 'addsub_numberline: hops of 1 from the start, arrow tips on the hop ends');
       H.ok(at === calc(a, op, b) && at >= l0.v && at <= l1.v, 'addsub_numberline: the landing is on the line');
       const lo = Math.min(a, at), hi = Math.max(a, at), cross = Math.floor(lo / 10) !== Math.floor(hi / 10) && hi % 10 !== 0;
-      return { answer: [String(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : 3, cross ? 1 : 0] };
+      return { answer: [H.fmt(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : hi <= 999 ? 3 : 4, cross ? 1 : 0] };
     },
     addsub_tens(p, H) {
       const m = new RegExp('^Find ' + NUM + ' (\\+|−) ' + NUM + '\\.$').exec(p.prompt), a = n(m[1]), op = m[2], b = n(m[3]);
@@ -127,9 +127,13 @@ module.exports = {
   },
   params: {
     addsub_objects: [{ op: '+' }, { op: '−' }],
-    addsub_numberline: [{ op: '+' }, { op: '−' }],
+    addsub_numberline: [{ op: '+' }, { op: '−' }, { op: '+', tier: 5, grades: ['G2'] }, { op: '−', tier: 5, grades: ['G2'] }],
+    addsub_bond: [{}, { tier: 5, grades: ['G2'] }],
+    addsub_missing: [{}, { tier: 9, grades: ['G4'] }],
+    addsub_three: [{}, { tier: 4, grades: ['G2'] }],
+    addsub_compare: [{}, { tier: 0, grades: ['G1'] }],
     addsub_tens: [{ op: '+', unit: 1 }, { op: '−', unit: 1 }, { op: '+', unit: 10 }, { op: '−', unit: 10 }, { op: '+', unit: 100, grades: ['G2'] }, { op: '−', unit: 100, grades: ['G2'] }],
-    addsub_column: [{ op: '+' }, { op: '−' }]
+    addsub_column: [{ op: '+' }, { op: '−' }, { op: '−', tier: 10, grades: ['G4'] }, { op: '+', tier: 3, grades: ['G3'] }]
   },
   pages: [
     [[{ type: 'addsub_objects', params: { grade: 'K', op: '+' } }, { type: 'addsub_bond', params: { grade: 'K' } }], { count: 8, level: 'mixed' }],
