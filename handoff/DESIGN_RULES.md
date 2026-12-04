@@ -24,12 +24,14 @@
 - **Questions are numbered; choices are lettered.** Check problems continue the Warm-up numbers (for example 5, 6, 7).
 - **Warm-up picture problems:** option 4 (`mockups/stacking/option-5.png` combines both).
 - **Wrong choices are common mistakes**, and the key names the mistake (for example "37 = tens and ones swapped").
+- **When the choices ARE the question, circle them in place** (Tim, 4 Dec). For "Circle the greater number", "Which is longer?", "Circle the odd one out" and similar, the things being compared are the focus. Show them **big, in the center of the card, side by side on the same line, at the same size**, with even space between them. The student circles the right one; there are **no letters and no list at the bottom**. Use the A, B, C list only when the choices are possible answers to work out (for example, a time, a total or a measure).
 
 ## 3. Spacing and layout
 - **One question per problem.** Split problems that ask two things.
 - **No big empty gaps:** size each card to its content plus work room.
 - **Clear white space** around each problem, with a large, clear font.
 - **Nothing cut off or overlapping:** text, pictures, answer boxes, tick lines and the green Answer box.
+- **The focus of the question is centered and big** (Tim, 4 Dec). Whatever the student must look at to answer (a clock, a ruler, a scale, a shape, a number line, base-ten blocks, the numbers to compare) is **centered on the card** and is **the largest thing on it**. Make it fill most of the card's width and the space between the question and the answers. Never draw it small with empty space around it. A clock is at least about half the card width.
 
 ## 4. Pictures
 - **Every picture helps solve the problem** (shows the groups, the numbers, the measure). **No decoration.** This applies to tools too.
@@ -68,7 +70,8 @@
 Run these on every page you changed, where they apply:
 1. Render the page and **look at it** (screenshot each problem).
 2. **Answer boxes:** one per digit (no wide box for a number answer), the right size for the grade, the same count as the slide, red digits on keys.
-3. **Choices:** lettered A, B, C as a list at the bottom (option 5), with work room above.
+3. **Choices:** lettered A, B, C as a list at the bottom (option 5), with work room above. When the choices are the things being compared, they are big, centered and on one line, to circle (no letters).
+3b. **Focus picture:** the clock, ruler, numbers or other picture the question is about is centered and is the largest thing on the card.
 4. **No dead space, nothing clipped or overlapping;** arrow ends meet their heads.
 5. **Picture counts** match the numbers; every described picture is present; no decoration.
 6. **Wording scan:** no "test", "TA", em dashes or UK spellings in teacher- or student-facing text.
