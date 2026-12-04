@@ -101,18 +101,14 @@ Notes:
 - Left (2): g2-what-is-perimeter, g2-years-months-and-days.
 
 ## G4
-129 / 150 lessons done, 2622 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
+133 / 150 lessons done, 2701 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math; lessons not changed):
 - g4-decimals-up-to-2-decimal-places slide 12 (We Do 3): "Which number has 5 in the tenths? a) 53 b) 5.3 c) 0.53 d) 0.35". The key says b) 5.3, but in 5.3 the 5 is in the ones; the right choice is c) 0.53. The def (lessons/_kit/defs/g4_decimals_up_to_2_decimal_places.py line 56) and its teacher notes need the fix. Guide line: right "c) 0.53".
 - Not a key error, but a wording note: g4-measure-angles-up-to-180 slide 13 notes say "(test question)"; the house rule says "assessment".
 
-Still to do (21 lessons):
-- g4-solve-problems-with-multiplication
-- g4-solve-problems-with-multiplication-and-division
-- g4-square-numbers
-- g4-subtract-decimals-with-different-numbers-of-decimal-places
+Still to do (17 lessons):
 - g4-subtract-decimals-with-the-same-number-of-decimal-places
 - g4-subtract-fractions
 - g4-subtract-from-a-mixed-number
