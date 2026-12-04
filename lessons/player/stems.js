@@ -6,21 +6,30 @@
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
    (player.js fillSlide) is told to leave their room (CSS variables on the section), so the problem still fills, large
    and centered, the rest of the slide. Grid slides (warm-up, check and exit boxes) keep their whole space: no stems.
-   More > Stems hides or shows them (remembered on this device, localStorage awsajPlayer:stems). Automated test
-   browsers keep them off unless the URL asks for ?stems=1. */
+   Two switches in More (each can be pinned to the toolbar): "I can" line (on by default) and "Say it" strip (on by default
+   when My class has the ELL group, else off); once a teacher sets one, it is remembered on this device (localStorage
+   awsajPlayer:stemsIcan / stemsSay). Automated test browsers keep both off unless the URL asks for ?stems=1. */
 (function () {
   'use strict';
   if (window.AwsajStems) return;
   const root = document.documentElement, LSK = 'awsajPlayer:stems';
-  let on = (() => {
-    try {
-      const q = (location.search.match(/[?&]stems=(\w+)/) || [])[1];
-      if (q) localStorage.setItem(LSK, q === '0' || q === 'off' ? 'off' : 'on');
-      const v = localStorage.getItem(LSK);
-      return v ? v === 'on' : !navigator.webdriver;
-    } catch (e) { return !navigator.webdriver; }
-  })();
-  const S = window.AwsajStems = { on: () => on };
+  // two switches (Tim, 4 Dec): "I can" and "Say it". ?stems=1 / ?stems=0 sets both (tests).
+  // I can: on by default. Say it: on by default when My class has the ELL group (awsaj_class.groups has "ell"), else off,
+  // until the teacher sets it; then the teacher's choice is remembered. Automated browsers: both off unless ?stems=1.
+  const LSI = 'awsajPlayer:stemsIcan', LSS = 'awsajPlayer:stemsSay';
+  const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
+  const hasEll = () => { try { const c = JSON.parse(localStorage.getItem('awsaj_class') || 'null'); return !!(c && Array.isArray(c.groups) && c.groups.includes('ell')); } catch (e) { return false; } };
+  const Q = (location.search.match(/[?&]stems=(\w+)/) || [])[1];
+  const WD = navigator.webdriver && Q !== 'auto';     // ?stems=auto: the teacher defaults, choices cleared (tests)
+  (() => { const q = Q;
+    if (q === 'auto') { try { localStorage.removeItem(LSI); localStorage.removeItem(LSS); localStorage.removeItem(LSK); } catch (e) { } return; }
+    if (q) { const v = q === '0' || q === 'off' ? 'off' : 'on'; lsSet(LSI, v); lsSet(LSS, v); }
+    const old = lsGet(LSK); if (old && !lsGet(LSI)) lsSet(LSI, old); })();          // the one switch before: keeps its I can choice
+  let icanOn = (() => { const v = lsGet(LSI); return v ? v === 'on' : !WD; })();
+  let sayOn = (() => { const v = lsGet(LSS); return v ? v === 'on' : !WD && hasEll(); })();
+  let on = icanOn || sayOn;
+  const S = window.AwsajStems = { on: () => on, ican: () => icanOn, say: () => sayOn };
   const L = window.LESSON || {};
   const CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -76,8 +85,8 @@
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
-      sec.style.setProperty('--st-top', (bb + GEO.gap + GEO.ican + 8) + 'px');
-      sec.style.setProperty('--st-bot', (GEO.sayB + GEO.sayH + 12) + 'px');
+      sec.style.setProperty('--st-top', (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px');     // off: the fill's own top / bottom
+      sec.style.setProperty('--st-bot', (sayOn ? GEO.sayB + GEO.sayH + 12 : 14) + 'px');
     });
   }
   function draw() {
@@ -88,17 +97,18 @@
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1);
     layer.hidden = false;
-    layer.innerHTML = (ic ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      `<div class="st-say" style="bottom:${GEO.sayB}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Say it</b><span class="st-gen">${blanks(GEN)}</span>` +
-      (st ? `<span class="st-own">${blanks(st)}</span>` : '') + '</div>';
+    layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
+      (sayOn ? `<div class="st-say" style="bottom:${GEO.sayB}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Say it</b><span class="st-gen">${blanks(GEN)}</span>` +
+      (st ? `<span class="st-own">${blanks(st)}</span>` : '') + '</div>' : '');
   }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
-  function set(v) {
-    on = !!v; try { localStorage.setItem(LSK, on ? 'on' : 'off'); } catch (e) { }
+  function set(which, v) {
+    if (which === 'ican') { icanOn = !!v; lsSet(LSI, icanOn ? 'on' : 'off'); } else { sayOn = !!v; lsSet(LSS, sayOn ? 'on' : 'off'); }
+    on = icanOn || sayOn;
     root.classList.toggle('stems', on); refill();
-    if (P && P.nav) P.nav.toast(on ? 'Stems on: "I can" and "Say it" are on the slides.' : 'Stems off.');
+    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Say it" is on the slides.' : '"Say it" is off.'));
   }
-  Object.assign(S, { set, toggle: () => set(!on), draw });
+  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw });
 
   let tries = 0;
   (function wait() {
@@ -115,8 +125,9 @@
     document.addEventListener('click', () => setTimeout(draw, 30), true);
     document.addEventListener('keyup', () => setTimeout(draw, 30));
     // More > Stems (simplebar.js)
-    const add = () => window.AwsajBar && window.AwsajBar.add({ id: 'stems', g: 'Lesson', label: 'Stems', ic: 'message-square', title: '"I can" and "Say it" on the slides: show or hide',
-      run: () => S.toggle(), active: () => on, avail: () => true });
+    const add = () => { if (!window.AwsajBar) return;
+      window.AwsajBar.add({ id: 'ican', g: 'Lesson', label: '"I can" line', ic: 'notepad-text', title: '"I can" under the slide title: show or hide', run: () => S.toggleIcan(), active: () => icanOn, avail: () => true });
+      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Say it" strip', ic: 'message-square', title: '"Say it" sentence stems at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
     if (window.AwsajBar) add(); else setTimeout(add, 1500);
   })();
 })();

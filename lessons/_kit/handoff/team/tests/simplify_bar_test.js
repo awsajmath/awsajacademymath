@@ -85,7 +85,7 @@ async function lesson(b, slug, layout) {
   ok(menu.groups.join() === 'Writing,Lesson,Other', `${tag}: groups Writing, Lesson, Other (${menu.groups})`);
   ok(menu.inView, `${tag}: the More menu fits the screen`);
   ok(menu.items.length >= 14, `${tag}: at least 14 More items ready (${menu.items.length})`);
-  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems']);   // these open dialogs or change the view: checked by click only
+  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit']);   // these open dialogs or change the view: checked by click only
   for (const id of menu.items) {
     if (SKIP.has(id)) continue;
     await p.evaluate(() => window.__hit.clear());

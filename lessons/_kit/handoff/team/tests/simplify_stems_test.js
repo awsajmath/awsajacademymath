@@ -1,10 +1,11 @@
 // Stems on the slide (Tim, 4 Dec, Simplify item 9; lessons/player/stems.js): "I can" under the title (the lesson's own
 // line), a "Say it" strip at the bottom (the general stem + this problem's ELL frame), the problem still large and
-// centered in the rest of the slide, nothing overlapping, More > Stems hides / shows it (remembered), grid slides untouched.
+// centered in the rest of the slide, nothing overlapping, two switches in More ("I can", "Say it"; Say it defaults on with the ELL group), remembered, pinnable; grid slides untouched.
 //   node lessons/_kit/handoff/team/tests/simplify_stems_test.js PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
-const PORT = +(process.argv[2] || 8977);
+const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : '';
+const PORT = +(argv[0] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 // [slug, slide (1-based), its ELL frame or '' ]
@@ -73,14 +74,41 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       await go(0, n); const wo = await p.evaluate(eval(GEO));
       ok(!wo.layer, `${tag}: ?stems=0 hides them`);
       if (w.ink && wo.ink) ok(w.ink.w * w.ink.h >= 0.6 * wo.ink.w * wo.ink.h, `${tag}: the problem keeps most of its size (${Math.round(100 * w.ink.w * w.ink.h / (wo.ink.w * wo.ink.h))}%)`);
-      // More > Stems turns them on, remembered over a reload, and off again
-      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=stems]'); await p.waitForTimeout(500);
-      ok(await p.evaluate(() => !document.querySelector('#stemLayer').hidden), `${tag}: More > Stems shows them`);
+      // two switches in More: "I can" line and "Say it" strip, each on its own, remembered over a reload
+      const st = () => p.evaluate(() => ({ ican: !!document.querySelector('#stemLayer:not([hidden]) .st-ican'), say: !!document.querySelector('#stemLayer:not([hidden]) .st-say') }));
+      await p.click('#sbMoreBtn');
+      ok(await p.$('#sbMore [data-sb=ican]') && await p.$('#sbMore [data-sb=sayit]') && !(await p.$('#sbMore [data-sb=stems]')), `${tag}: More has "I can" and "Say it" switches`);
+      await p.click('#sbMore [data-sb=ican]'); await p.waitForTimeout(500);
+      let s1 = await st(); ok(s1.ican && !s1.say, `${tag}: I can on, Say it off ${JSON.stringify(s1)}`);
+      const g1 = await p.evaluate(eval(GEO));
+      ok(g1.area && g1.area.y + g1.area.h >= 870, `${tag}: Say it off -> the problem takes the bottom back (${g1.area && Math.round(g1.area.y + g1.area.h)})`);
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple#slide=${n}`); await p.waitForTimeout(2600);
-      ok(await p.evaluate(() => !document.querySelector('#stemLayer').hidden), `${tag}: remembered after a reload`);
-      await p.click('#sbMoreBtn'); ok(await p.$eval('#sbMore [data-sb=stems]', e => e.classList.contains('on')), `${tag}: the Stems item shows it is on`);
-      await p.click('#sbMore [data-sb=stems]'); await p.waitForTimeout(500);
-      ok(await p.evaluate(() => document.querySelector('#stemLayer').hidden), `${tag}: More > Stems hides them`);
+      s1 = await st(); ok(s1.ican && !s1.say, `${tag}: remembered after a reload`);
+      await p.click('#sbMoreBtn');
+      ok(await p.$eval('#sbMore [data-sb=ican]', e => e.classList.contains('on')) && !(await p.$eval('#sbMore [data-sb=sayit]', e => e.classList.contains('on'))), `${tag}: the items show their state`);
+      if (SHOTS && lay === 'aplus') await p.screenshot({ path: `${SHOTS}/09-stems-${slug.slice(0, 2)}-more-two-switches.png` });
+      await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(500);
+      s1 = await st(); ok(s1.ican && s1.say, `${tag}: Say it on too ${JSON.stringify(s1)}`);
+      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=ican]'); await p.waitForTimeout(500);
+      s1 = await st(); ok(!s1.ican && s1.say, `${tag}: I can off, Say it on ${JSON.stringify(s1)}`);
+      const g2 = await p.evaluate(eval(GEO));
+      ok(g2.area && g2.bar && g2.area.y <= g2.bar.y + g2.bar.h + 20, `${tag}: I can off -> the problem takes the top back`);
+      // pin both onto the toolbar
+      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-pin=ican]'); await p.click('#sbMore [data-pin=sayit]'); await p.keyboard.press('Escape');
+      ok(await p.$('#sbar [data-sb=ican].pinned') && await p.$('#sbar [data-sb=sayit].pinned'), `${tag}: both can be pinned to the toolbar`);
+      await p.click('#sbar [data-sb=ican]'); await p.waitForTimeout(400);
+      ok((await st()).ican, `${tag}: the pinned I can button works`);
+      await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape');
+      // Say it starts ON with the ELL group in My class, OFF without, until the teacher sets it
+      for (const [groups, want] of [[['ell', 'tier23'], true], [['tier23'], false], [[], false]]) {
+        await p.evaluate(g => localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'G3', groups: g })), groups);
+        await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=auto&g=${groups.join('-') || 'none'}#slide=${n}`); await p.waitForTimeout(2600);   // a new URL each time: a full load
+        const s3 = await st(); ok(s3.ican && s3.say === want, `${tag}: groups ${groups.join(',') || 'none'} -> I can on, Say it ${want ? 'on' : 'off'} ${JSON.stringify(s3)}`);
+      }
+      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(400);       // the teacher sets it: no ELL, but on
+      await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&again=1#slide=${n}`); await p.waitForTimeout(2600);
+      ok((await st()).say, `${tag}: the teacher's choice wins after that`);
+      await p.evaluate(() => localStorage.removeItem('awsaj_class'));
       // the pen still draws through the layer
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=1#slide=${n}`); await p.waitForTimeout(2600);
       ok(await p.$eval('#stemLayer', e => getComputedStyle(e).pointerEvents === 'none'), `${tag}: taps go through the stems`);

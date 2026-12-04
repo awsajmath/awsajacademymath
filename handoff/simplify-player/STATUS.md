@@ -27,7 +27,11 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    (only a frame with a blank, so it never gives the answer). One layer over the slide (taps go through to the pens).
    The slide's fill area leaves their room through CSS variables (fillSlide is untouched), so the problem still fills
    the rest, large and centered (test: at least 60% of its size without stems, centered, never touching the stems).
-   Grid slides (warm-up, check, exit boxes) get no stems. More > Stems hides or shows them (localStorage awsajPlayer:stems).
+   Grid slides (warm-up, check, exit boxes) get no stems.
+   Two switches (Tim): More > "I can" line (on by default) and More > "Say it" strip (on by default when My class has the
+   ELL group, awsaj_class.groups includes "ell", else off); once the teacher sets one it is remembered
+   (localStorage awsajPlayer:stemsIcan / stemsSay); both can be pinned to the toolbar. Turning one off gives its room back
+   to the problem. Screenshots `09-stems-<pk4|g3>-more-two-switches.png`, `09-stems-<pk4|g3>-ican-on-sayit-off.png`.
    Test `simplify_stems_test.js`. Screenshots `09-stems-<pk4|g3>-<aplus|classic>-<before|after>.png`.
 4. **Part bar (item 6, Tim's option B)**: `lessons/player/partbar.js` + `partbar.css`, in the top bar so the slide keeps
    its full size. LESSON track Warm-up, I Do, We Do, You Do, Exit (Check folded into Warm-up, Learn into I Do; no dots
