@@ -1,0 +1,93 @@
+/* A Regenerate engine problem in the lesson player (regenview.js): the card and the practice page. PORTED from the CSS
+   of lessons/regen/demo.html (problem cards, joined digit boxes, lettered choices, circle in place, A4 practice page)
+   and lessons/regen/demo_strands.html (stacked fractions, fact families: under .rgs-in / .rgs), class names with rg-. */
+@font-face{font-family:Andika;src:url(fonts/andika-400.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Andika;src:url(fonts/andika-700.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Lexend;src:url(fonts/lexend-400.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Lexend;src:url(fonts/lexend-700.woff) format('woff');font-weight:700;font-display:swap}
+.rgv,.rg-page{--navy:#1F4E8C;--purple:#6A3FA0;--orange:#C45500;--red:#C62828;--ink:#111;font-family:Andika,sans-serif;color:var(--ink);box-sizing:border-box;text-align:left;line-height:normal}
+.rgv *,.rg-page *{box-sizing:border-box}
+/* the card (demo.html .card / .bar / .body) */
+.rgv{width:800px;height:420px;background:#fff;border:3px solid var(--navy);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.rgv .rg-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 12px;color:#fff;background:var(--navy);font:700 17px Lexend,Andika,sans-serif;flex:none}
+.rgv .rg-bar small{font-family:Andika;font-weight:400;font-size:14px;opacity:.92}
+.rgv .rg-bar.easier{background:#2E7D32}.rgv .rg-bar.harder{background:#B23B12}
+.rgv .rg-code{background:#fff;color:var(--navy);border-radius:8px;padding:0 8px;font-size:13px}
+.rgv .rg-body{flex:1;display:flex;flex-direction:column;padding:10px 16px;min-height:0}
+.rgv .rg-err{margin:auto;font-size:20px;color:#555;text-align:center}
+.rg-story{font-size:17px;color:#333;margin-bottom:2px}
+.rg-prompt{font-size:21px;line-height:1.25;font-weight:700}
+.rg-frame{font-size:calc(26px * var(--fs, 1));text-align:center;margin:8px 0;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:nowrap}
+.rg-frame.rg-words{font-size:21px;white-space:normal;font-weight:700;color:#333}
+.rg-pic{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 0}
+.rg-pic>svg{width:100%;height:100%}
+.rg-ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
+.rg-pic.rg-focus{flex-direction:column;font-weight:700}
+.rg-keynote{font-size:12px;color:var(--red);text-align:center;margin-top:3px}
+/* joined digit box (DESIGN_RULES 1): thick outer border, dashed dividers */
+.rg-jb{display:inline-flex;border:2.5px solid #222;border-radius:4px;background:#fff;flex:none}
+.rg-jb .rg-dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--red);font-family:Andika}
+.rg-jb .rg-dc+.rg-dc{border-left:2px dashed #888}
+.rg-jb .rg-cm{position:absolute;left:-.32em;bottom:-.42em;color:#111;font-weight:700}
+.rg-jb .rg-pc{position:absolute;left:-.22em;bottom:-.22em;width:.4em;height:.4em;border-radius:50%;border:1.6px solid #555;background:#fff}
+.rg-jb .rg-pc.on{background:var(--red);border-color:var(--red)}
+.rg-jb.rg-sym .rg-dc{color:var(--red)}
+.rg-plus{font-size:1em;align-self:center}
+/* lettered choices (option 5) */
+.rg-choices{display:flex;flex-direction:column;gap:.35em;align-items:flex-start;width:100%}
+.rg-choices .rg-ch{display:flex;align-items:center;gap:.55em;line-height:1.2}
+.rg-choices .rg-lt{display:inline-flex;align-items:center;justify-content:center;width:1.6em;height:1.6em;border-radius:50%;background:#2f6fbd;color:#fff;font-weight:700;font-size:.85em;flex:none}
+.rg-choices .rg-ch.right .rg-lt{background:#c0392b}
+.rg-choices .rg-ch.right>span:last-child{color:#c0392b;font-weight:700}
+.rg-ans.rg-list{justify-content:flex-start;white-space:normal}
+/* circle in place (DESIGN_RULES 2) */
+.rg-circ{display:flex;justify-content:center;align-items:center;gap:var(--cg,.9em);width:100%;margin:6px 0;font-weight:700;font-family:Andika;line-height:1}
+.rg-circ .rg-ci{position:relative;flex:none;display:flex;align-items:center;justify-content:center;padding:.3em 0;white-space:nowrap;border-radius:50%;user-select:none;-webkit-tap-highlight-color:transparent}
+.rg-circ.tap .rg-ci{cursor:pointer}
+.rg-circ .rg-ci svg.rg-loop{position:absolute;left:-.28em;top:-.08em;width:calc(100% + .56em);height:calc(100% + .16em);overflow:visible;pointer-events:none;display:none}
+.rg-circ .rg-ci.on svg.rg-loop,.rg-circ .rg-ci.key svg.rg-loop{display:block}
+.rg-circ .rg-ci.on svg.rg-loop path{stroke:var(--navy)}
+.rg-circ .rg-ci.key svg.rg-loop path{stroke:var(--red)}
+.rg-circ .rg-ci.key{color:var(--red)}
+.rg-ans.rg-circrow{justify-content:center;margin-top:auto}
+/* strands (demo_strands.html): its own box comma, text that keeps its spaces, stacked fractions, fact families */
+.rgs-in{display:contents}
+.rgs-in .rg-tx{white-space:pre}.rgs-in .rg-frame.rg-words .rg-tx{white-space:normal}
+.rgs-in .rg-ans{flex-wrap:nowrap;row-gap:6px;padding-bottom:.5em}
+.rgs-in .rg-frame .rg-jb{margin-bottom:.35em}
+.rgs-in .rg-pic svg{width:100%;height:100%}
+.rgs-in .rg-pic.rg-focus{flex:1 0 auto}
+.rgs-in .rg-ans:has(.rg-cm){padding-bottom:.95em}
+.rgs-in .rg-frame:has(.rg-cm){padding-bottom:.55em}
+.rgs-in .rg-jb .rg-cm{left:-.17em;bottom:-.42em;font-size:1.7em;line-height:1}
+.rg-flines{display:flex;flex-direction:column;margin:4px 0}
+.rg-flines .rg-fl{min-width:0}
+.rg-flines .rg-frame{margin:5px 0}
+.rg-fr{display:inline-flex;flex-direction:column;align-items:center;gap:.12em;vertical-align:middle}
+.rg-slot{display:flex;justify-content:center;align-items:center;height:100%}
+.rg-fr .rg-fnum{font-weight:400;line-height:1;padding:.05em 0}
+.rg-fr .rg-bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
+.rg-mixed{display:inline-flex;align-items:center;gap:.25em}
+.rg-frame .rg-ftext{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-size:.8em;vertical-align:middle}
+.rg-frame .rg-fcm{display:inline-block;transform:translateY(.42em)}
+.rg-frame .rg-ftext i{font-style:normal;border-top:2.5px solid #222;padding-top:2px;align-self:stretch;text-align:center}
+/* practice page (A4; demo.html .page) */
+.rg-pages{display:flex;gap:18px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.rg-pagewrap{width:calc(210mm * var(--s, 1));height:calc(297mm * var(--s, 1));flex:none;box-shadow:0 2px 10px rgba(0,0,0,.18);background:#fff}
+.rg-page{width:210mm;height:297mm;background:#fff;padding:10mm 11mm 12mm;position:relative;display:flex;flex-direction:column;transform:scale(var(--s, 1));transform-origin:0 0}
+.rg-page .rg-top{display:flex;font-size:15px;align-items:flex-end}
+.rg-page .rg-top span.rg-l{flex:1;border-bottom:1.5px solid #222;margin:0 6mm 0 2mm;height:16px}.rg-page .rg-top span.rg-d{width:38mm;border-bottom:1.5px solid #222;margin-left:2mm;height:16px}
+.rg-page h2{font-family:Lexend;font-size:21px;text-align:center;margin:4mm 0 1mm}
+.rg-page .rg-sub{text-align:center;font-size:12.5px;color:#555;margin-bottom:2mm}
+.rg-page .rg-lvl{position:absolute;right:11mm;top:22mm;font-family:Lexend;font-size:12px;border:1.5px solid var(--navy);color:var(--navy);border-radius:10px;padding:1px 9px}
+.rg-page .rg-keytag{position:absolute;left:11mm;top:22mm;font-family:Lexend;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:1px 9px}
+.rg-page .rg-rule{border-top:2px solid #222;margin:0 0 3mm}
+.rg-page .rg-grid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3mm;min-height:0}
+.rg-page .rg-pc2{border:1.6px solid var(--navy);padding:2.5mm 3.5mm;position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.rg-page .rg-n{display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;flex:none;margin-bottom:1mm}
+.rg-page .rg-stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}
+.rg-page .rg-prompt{font-size:17px}.rg-page .rg-story{font-size:14px}.rg-page .rg-frame{font-size:20px;margin:1mm 0}.rg-page .rg-frame.rg-words{font-size:16px}
+.rg-page .rg-ans{font-size:19px}
+.rg-page .rg-keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
+.rg-page .rg-circ .rg-ci{padding:.15em 0}.rg-page .rg-ans.rg-circrow{padding-top:0}
+.rg-page .rg-foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
