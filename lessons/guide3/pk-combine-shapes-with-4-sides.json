@@ -12,9 +12,9 @@
   {"n": 10, "say": "Let's fold the rectangle.", "ask": "What shape do you see?", "look_for": {"right": "A square.", "mistake": "Folds the wrong way and gets a thin rectangle."}},
   {"n": 11, "say": "Fold the square 2 times.", "ask": "How many small shapes?", "look_for": {"right": "4 small squares inside.", "mistake": "Counts the fold lines, not the shapes."}},
   {"n": 12, "say": "Fill the big square with shapes.", "ask": "Are there any gaps?", "look_for": {"right": "Like 1 rectangle and 2 squares, with no gaps.", "mistake": "Leaves gaps between the shapes."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "What shape do 2 rectangles make?", "look_for": {"right": "1: the square · 2: the rectangle", "mistake": "Circles the triangle."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "What shape do 2 rectangles make?", "look_for": {"right": "1: the square · 2: the rectangle", "mistake": "Circles the triangle: does not count the 4 sides."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "What shape do 2 squares make?", "look_for": {"right": "1: the square · 2: the rectangle", "mistake": "Circles a square: thinks it stays a square."}},
   {"n": 15, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (on the left).", "mistake": "Circles the square: thinks it does not change."}},
-  {"n": 16, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (in the middle).", "mistake": "Circles the circle."}},
+  {"n": 16, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (in the middle).", "mistake": "Circles the circle: does not see the straight sides."}},
   {"n": 17, "say": "Draw lines to make 4 small squares.", "ask": "How many lines do you need?", "look_for": {"right": "2 lines (1 down, 1 across).", "mistake": "Draws lines that stop in the middle."}}
  ]}

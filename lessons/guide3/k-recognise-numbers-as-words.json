@@ -18,7 +18,7 @@
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is the numeral for each word?", "look_for": {"right": "1: 8 · 3 · 2: five", "mistake": "Mixes eight and three."}},
   {"n": 17, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. The word is five.", "mistake": "Circles True: mixes up four and five (both start with f)."}},
   {"n": 18, "say": "Let's write the numeral for each word.", "ask": "What is the numeral for each word?", "look_for": {"right": "2 · 9", "mistake": "Writes 6 for nine: turns the 9 upside down."}},
-  {"n": 19, "say": "Let's draw two.", "ask": "Can you draw two counters?", "look_for": {"right": "2 counters", "mistake": "Draws 3."}},
+  {"n": 19, "say": "Let's draw two.", "ask": "Can you draw two counters?", "look_for": {"right": "2 counters", "mistake": "Draws 3: does not stop at two."}},
   {"n": 20, "say": "Let's circle four cubes.", "ask": "Can you circle four cubes?", "look_for": {"right": "Any 4 cubes circled.", "mistake": "Circles all 7."}},
   {"n": 21, "say": "Let's match numerals to words.", "ask": "Which ones match?", "look_for": {"right": "4: four · 9: nine · 0: zero", "mistake": "Matches zero to 10."}},
   {"n": 22, "say": "Let's count the cubes and circle the word.", "ask": "Is it six, eight or three?", "look_for": {"right": "eight", "mistake": "Circles six: misses 2 cubes."}},
