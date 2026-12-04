@@ -184,6 +184,27 @@ def frame(inner, pad=14, rx=14, stroke="#777", fill="white", label=None, write=F
     return _w(out) if write else out
 
 
+def lettered(*cards, gap=30, vertical=False):
+    """picture choices (Tim, 4 Dec; handoff/mockups/stacking/option-4): each boxed picture with a lettered bubble
+    (A, B, C) beside it, so a child can circle or fill in the letter. vertical: one choice a line (left-aligned)."""
+    out = []
+    for k, c in enumerate(cards):
+        w, h = _size(c)
+        r = max(16, min(24, h * .16))
+        bub = svg._svg(2 * r + 6, 2 * r + 6,
+                       f'<circle data-letter="{"ABCDEFGH"[k]}" cx="{r + 3:.1f}" cy="{r + 3:.1f}" r="{r:.1f}" fill="white" stroke="#333" stroke-width="2.4"/>'
+                       f'<text x="{r + 3:.1f}" y="{r + 3 + r * .38:.1f}" font-family="Lexend, Andika, sans-serif" font-size="{r * 1.05:.1f}" '
+                       f'font-weight="700" fill="#8a94a0" text-anchor="middle">{"ABCDEFGH"[k]}</text>')
+        out.append(side(bub, c, gap=10 if vertical else 8))
+    if vertical:
+        W_ = max(_size(o)[0] for o in out)
+        body, y = "", 0
+        for o in out:
+            body += _place(o, 0, y); y += _size(o)[1] + gap
+        return svg._svg(W_, y - gap, body)
+    return side(*out, gap=gap)
+
+
 def side(*svgs, gap=36, write=False, valign="middle"):
     """svgs side by side, centered on one middle line."""
     sz = [_size(s) for s in svgs]

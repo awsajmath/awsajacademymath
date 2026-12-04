@@ -3,7 +3,7 @@
 calculation); w4(L, boxes) puts 4 boxes on a lesson and rewrites its warm-up notes to match."""
 import re
 from lessons import _gd
-from defs._pk_a import (one, choose, side, stack, numcards, line_of, grid_of, hand, balance, container, pattern, pos,
+from defs._pk_a import (lettered, one, choose, side, stack, numcards, line_of, grid_of, hand, balance, container, pattern, pos,
                         fiveframe, pkpic, INK)
 from defs._pk_b1 import bigsmall, target as _target
 from defs._pk_b4 import W, F, die, sky, plate_of, qbox, shape
@@ -19,7 +19,7 @@ PAPER = "#fdfdfd"      # near-white: the sheet takes pure white outlined boxes f
 def _opts(kinds, s=80, cols=None, gap=22):
     """pictures side by side, each on its own near-white card (to circle one)."""
     cols = cols or [None] * len(kinds)
-    return side(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
+    return lettered(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
 
 
 def _qbox(s=68):
@@ -82,7 +82,7 @@ def same(target, kinds, when="last month"):
 def more(kind, a, b, word="more", when="last month"):
     big = "left" if (a > b) == (word == "more") else "right"
     return _box(f'Circle the set with <b>{word}</b>.',
-                side(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
+                lettered(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
                 f"the set on the {big} ({max(a, b) if word == 'more' else min(a, b)} {_pl(kind)})", f"Circle the set with {word}.",
                 "Compare amounts", when, "compare amounts", "line the two sets up one to one: the set with some left over has more")
 

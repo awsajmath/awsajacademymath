@@ -5,7 +5,7 @@ Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-
 import math
 import svg
 from defs._w07_k import _place, _size, _w
-from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, line_of, fiveframe, hand, cake, feely,
+from defs._pk_a import (lettered, pkpic, one, frame, side, stack, caption, numcard, line_of, fiveframe, hand, cake, feely,
                         drawbox, dice, INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F)
 
 V = lambda s: f'<div class="vis">{s}</div>'
@@ -16,7 +16,7 @@ SW = f'stroke="{INK}" stroke-width="3" stroke-linejoin="round"'
 
 def opts(*svgs, gap=26, pad=10, write=False):
     """pictures side by side, each in its own box (to circle one)."""
-    out = side(*[frame(s, pad=pad, fill=PAPER) for s in svgs], gap=gap)
+    out = lettered(*[frame(s, pad=pad, fill=PAPER) for s in svgs], gap=gap)
     return _w(out) if write else out
 
 

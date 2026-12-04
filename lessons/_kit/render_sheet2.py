@@ -388,6 +388,22 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
 .chip .arw i { color: #555; font-size: .85em; }
+/* Tim, 4 Dec (handoff/mockups/stacking/option-5): lettered choices. Numbers and words print bare beside a blue letter
+   circle; a list that ends its card sits at the card's bottom, leaving the middle empty for working out. Picture choices
+   keep their box with a lettered bubble beside it (option 4). */
+.cell.chbot { display: flex !important; flex-direction: column; }
+.cell.chbot > .gapfill { flex: 1 1 auto; min-height: 8mm; }
+.lch { font-size: calc(20pt * var(--fs) * var(--k)); line-height: 1.1; flex: none; }
+.lch.bot { margin-top: auto; display: grid; grid-auto-flow: column; justify-content: start; column-gap: 7mm; row-gap: 2.2mm; padding: 1mm 0 1.5mm 1mm; }
+.lch.mid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 7mm; row-gap: 2mm; margin: 2mm 0; }
+.lch .lc { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; }
+.lch .L { flex: none; font: 700 0.575em/1 Lexend, sans-serif; width: 2.1em; height: 2.1em; border-radius: 50%; border: 1.6px solid #1f4e8c;
+  color: #1f4e8c; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.lch .v { line-height: 1.1; }
+.lch.pic { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 6mm; row-gap: 2mm; }
+.lch.pic .L { border: 2.4px solid #333; color: #8a94a0; width: 2.4em; height: 2.4em; }
+.lch.pic .v { display: inline-flex; align-items: center; justify-content: center; border: 2.4px solid #777; border-radius: 3mm; padding: 1.5mm; }
+.lch.pic .v svg, .lch.pic .v img { max-height: calc(var(--wpic) * 1.2 * var(--k)); width: auto; max-width: 100%; }
 """
 
 
@@ -759,6 +775,73 @@ def flexcells(html):
     return ''.join(out)
 
 
+def _top_spans(s):
+    """the top-level <span ...>...</span> elements of s (nested spans kept whole): [(open tag, inner)]."""
+    out, i = [], 0
+    for m in re.finditer(r'<span\b[^>]*>', s):
+        if m.start() < i: continue
+        depth, j = 0, m.start()
+        for t in re.finditer(r'<span\b[^>]*>|</span>', s[m.start():]):
+            depth += -1 if t.group() == '</span>' else 1
+            if depth == 0: j = m.start() + t.end(); break
+        out.append((m.group(0), s[m.end():j - len('</span>')])); i = j
+    return out
+
+
+AB = 'ABCDEFGHIJKL'
+
+
+def _lettered(p_inner, bottom):
+    """a choice list (p.choices) as lettered choices (Tim, 4 Dec; handoff/mockups/stacking/option-5): numbers and words
+    bare beside a blue letter circle (A, B, C, D); a picture choice keeps its box and gets a lettered bubble beside it
+    (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them."""
+    items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
+    if not items: return None
+    pic = any('<svg' in x or '<img' in x for x in items)
+    n = len(items)
+    longest = max(len(_text(x)) for x in items)
+    if pic: cols = n                                                    # pictures side by side
+    elif not bottom: cols = n                                           # in the middle of a problem: one row
+    else: cols = 1 if n <= 4 else 2 if n <= 8 and longest <= 7 or n <= 4 else 3 if longest <= 3 else 2
+    rows = -(-n // cols)
+    cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
+    cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
+    sty = f' style="grid-template-rows:repeat({rows}, auto)"' if bottom and not pic else ''
+    return f'<div class="{cls}"{sty}>{cells}</div>'
+
+
+def lettered_choices(html):
+    """every choice list in the problem cells of a block, lettered (see _lettered). A list at the end of its card moves
+    to the bottom of the card (the card's gap fill goes above it, as work room)."""
+    out, pos = [], 0
+    for m in re.finditer(r'<div\b[^>]*class="[^"]*\bcell\b[^"]*"[^>]*>', html):
+        if m.start() < pos: continue
+        depth, end = 0, None
+        for t in re.finditer(r'<div\b[^>]*>|</div>', html[m.start():]):
+            depth += -1 if t.group() == '</div>' else 1
+            if depth == 0: end = m.start() + t.start(); break
+        if end is None: continue
+        inner = html[m.end():end]
+        if 'class="choices' not in inner:
+            out.append(html[pos:end]); pos = end; continue
+        open_ = m.group(0)
+        def one(c):
+            rest = inner[c.end():]
+            bottom = not re.sub(r'<div class="gapfill"></div>|</div>|\s', '', rest)
+            new = _lettered(c.group(1), bottom)
+            if new is None: return c.group(0)
+            return ('<div class="gapfill"></div>' + new) if bottom else new
+        inner2 = re.sub(r'<p class="choices[^"]*">((?:(?!</p>).)*)</p>', one, inner, flags=re.S)
+        if 'lch' in inner2 and 'bot' in re.findall(r'<div class="lch[^"]*"', inner2)[-1]:
+            # the gap fill after the choices goes (it is now above them); the card becomes a column with the choices at its foot
+            last = inner2.rfind('<div class="lch')
+            inner2 = inner2[:last] + inner2[last:].replace('<div class="gapfill"></div>', '')
+            open_ = open_.replace('class="', 'class="chbot ', 1)
+        out.append(html[pos:m.start()] + open_ + inner2); pos = end
+    out.append(html[pos:])
+    return ''.join(out)
+
+
 def _head(html):
     """Keep the number badge, stars and question on one line (cells are flex columns)."""
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
@@ -908,6 +991,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         inner = RH.stack_fracs(flatten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
+        inner = lettered_choices(inner)                                       # Tim, 4 Dec: lettered choices (A, B, C)
         inner = _cap_minh(inner)
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
