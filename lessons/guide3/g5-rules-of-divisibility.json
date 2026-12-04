@@ -25,7 +25,7 @@
    "ask": "What is 4.68 to the nearest tenth?",
    "look_for": {
     "right": "1: 9 · 2: 21 · 3: 4.7 · 4: 22",
-    "mistake": "Writing 4.6 for box 3."
+    "mistake": "Writes 4.6 for 3: cuts off the 8 instead of rounding up."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is the sum of the digits of 801?",
    "look_for": {
     "right": "5: Yes: 4 × 24 = 96 · 6: 2 · 7: 9",
-    "mistake": "Writing 5 for the ones digit of 5,462."
+    "mistake": "Writes 5 for 6: reads the first digit, not the last."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What times 4 makes 96?",
    "look_for": {
     "right": "5: Yes: 4 × 24 = 96 · 6: 2 · 7: 9",
-    "mistake": "Saying no to A: 96 is not in the 4 times table to 12."
+    "mistake": "Says no for 5: 96 is not in the 4 times table to 12."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Find an even number that is not divisible by 4.",
+   "say": "Divide a few even numbers by 4 to check.",
    "ask": "Is 6 divisible by 4?",
    "look_for": {
     "right": "False. 6 is even, but 6 ÷ 4 = 1 r 2.",
@@ -133,7 +133,7 @@
    "ask": "Is 15 divisible by 10?",
    "look_for": {
     "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 4: No. 15 is divisible by 5 but not by 10.",
-    "mistake": "Saying Yes to Dora."
+    "mistake": "Says yes for 4: thinks of 10, 20 and 30, and forgets 15."
    }
   },
   {
@@ -142,12 +142,12 @@
    "ask": "Is 14 divisible by 4?",
    "look_for": {
     "right": "1: Yes to all. Digit sum 9 (÷3, ÷9); even and ÷3, so ÷6. · 2: False. 14 ends in 4 but 14 ÷ 4 = 3 r 2.",
-    "mistake": "Saying no to ÷6 for 702."
+    "mistake": "Says 702 is not divisible by 6: forgets that even and ÷ 3 means ÷ 6."
    }
   },
   {
    "n": 17,
-   "say": "Find an even number that is not divisible by 4.",
+   "say": "Divide a few even numbers by 4 to check.",
    "ask": "Is 6 divisible by 4?",
    "look_for": {
     "right": "False. 6 is even, but 6 ÷ 4 = 1 r 2.",
