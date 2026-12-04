@@ -7,7 +7,7 @@
    "ask": "What is 3/4 of 12?",
    "look_for": {
     "right": "9",
-    "mistake": "Stopping at one part."
+    "mistake": "Says 3: finds one quarter and stops."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 45 + 32?",
    "look_for": {
     "right": "1: 20 · 2: 7:30 · 3: 77 · 4: 90 dirhams",
-    "mistake": "Adding the tens to the ones."
+    "mistake": "Writes 14 for 45 + 32: adds all the digits."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 2/3 of 15?",
    "look_for": {
     "right": "15 ÷ 3 = 5. 2 × 5 = 10. 2/3 of 15 = 10.",
-    "mistake": "Dividing 15 by 2."
+    "mistake": "Divides 15 by 2, the numerator, not by 3."
    }
   },
   {
@@ -84,29 +84,29 @@
   },
   {
    "n": 10,
-   "say": "9 ÷ 3 is 3, and 2 parts of 3 is 6.",
+   "say": "Draw 9 counters in 3 equal groups, then take 2 groups.",
    "ask": "What is 2/3 of 9?",
    "look_for": {
     "right": "9 ÷ 3 = 3. 2 × 3 = 6. 2/3 of 9 = 6.",
-    "mistake": "Drawing only 2 parts."
+    "mistake": "Writes 3: finds one third and stops."
    }
   },
   {
    "n": 11,
-   "say": "15 ÷ 5 is 3, and 3 parts of 3 is 9.",
+   "say": "Share 15 into 5 equal parts, then take 3 parts.",
    "ask": "What is 3/5 of 15?",
    "look_for": {
     "right": "15 ÷ 5 = 3. 3 × 3 = 9. 3/5 of 15 = 9.",
-    "mistake": "Dividing 15 by 3."
+    "mistake": "Writes 5: divides by 3, the numerator, not by 5."
    }
   },
   {
    "n": 12,
-   "say": "Divide by 4, the denominator, then multiply by 3.",
+   "say": "Look at which number Tiny divides by.",
    "ask": "Do you agree with Tiny?",
    "look_for": {
     "right": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (the numerator): 9.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Agrees: mixes up the numerator and the denominator."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 5/8 of 16?",
    "look_for": {
     "right": "16 ÷ 8 = 2. 5 × 2 = 10. 5/8 of 16 = 10.",
-    "mistake": "Dividing 16 by 5."
+    "mistake": "Divides 16 by 5, the numerator, not by 8."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 2/3 of 12?",
    "look_for": {
     "right": "1: 8 · 2: 15 (20 ÷ 4 = 5, 3 × 5 = 15) · 3: 2/3 of 9, 3/4 of 8 and 3/5 of 10 (2/5 of 20 is 8)",
-    "mistake": "Making unequal parts."
+    "mistake": "1: writes 4: finds one third and stops."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which ones equal 6?",
    "look_for": {
     "right": "1: 8 · 2: 15 (20 ÷ 4 = 5, 3 × 5 = 15) · 3: 2/3 of 9, 3/4 of 8 and 3/5 of 10 (2/5 of 20 is 8)",
-    "mistake": "Circling only the first one."
+    "mistake": "3: misses 3/5 of 10: stops after the first two."
    }
   },
   {
@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "Divide by 4, the denominator, then multiply by 3.",
+   "say": "Look at which number Tiny divides by.",
    "ask": "Do you agree with Tiny?",
    "look_for": {
     "right": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (the numerator): 9.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Agrees: mixes up the numerator and the denominator."
    }
   },
   {
    "n": 18,
-   "say": "16 ÷ 8 is 2, and 5 parts of 2 is 10.",
+   "say": "Share 16 into 8 equal parts, then take 5 parts.",
    "ask": "What is 5/8 of 16?",
    "look_for": {
     "right": "16 ÷ 8 = 2. 5 × 2 = 10. 5/8 of 16 = 10.",
-    "mistake": "Dividing 16 by 5."
+    "mistake": "Divides 16 by 5, the numerator, not by 8."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "10 ÷ 5 is 2, and 3 parts of 2 is 6.",
+   "say": "Share 10 into 5 equal parts, then take 3 parts.",
    "ask": "What is 3/5 of 10?",
    "look_for": {
     "right": "b) 6 (10 ÷ 5 = 2, 3 × 2 = 6)",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "24 ÷ 8 is 3, and 3 parts of 3 is 9.",
+   "say": "Share 24 into 8 equal parts, then take 3 parts.",
    "ask": "How many dates does Sara eat?",
    "look_for": {
     "right": "24 ÷ 8 = 3. 3 × 3 = 9. Sara eats 9 dates.",
@@ -205,7 +205,7 @@
    "ask": "Is 3/4 of 12 = 4 true?",
    "look_for": {
     "right": "True (12 ÷ 3 = 4, 2 × 4 = 8). False (12 ÷ 4 = 3, 3 × 3 = 9).",
-    "mistake": "Circling True: dividing by 3."
+    "mistake": "Circles True for 3/4 of 12 = 4: divides by 3, the numerator."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "What is 2/5 of 25?",
    "look_for": {
     "right": "10 (25 ÷ 5 = 5, 2 × 5 = 10)",
-    "mistake": "Writing 12: dividing by the numerator."
+    "mistake": "Writes 5: finds one fifth and stops."
    }
   }
  ]
