@@ -288,10 +288,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 48,066 is much too big. (Actual 8,066.)",
@@ -614,10 +614,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 38,066 is much too big. (Actual 8,066.)",
@@ -1063,10 +1063,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 48,066 is much too big. (Actual 8,066.)",
@@ -1348,10 +1348,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 38,066 is much too big. (Actual 8,066.)",
@@ -1738,10 +1738,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 48,066 is much too big. (Actual 8,066.)",
@@ -1941,10 +1941,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,066",
+       "answer": "8,000",
        "accept": [
-        "8,066",
-        "8066"
+        "8,000",
+        "8000"
        ],
        "paper_answer": "7,000 + 1,000 = 8,000",
        "answer_full": "7,000 + 1,000 = 8,000. No: 38,066 is much too big. (Actual 8,066.)",

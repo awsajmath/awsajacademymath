@@ -182,7 +182,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -332,11 +332,11 @@
        "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3. “2 is a part and 3 is a part",
+       "answer": "3",
        "accept": [
-        "3. “2 is a part and 3 is a part"
+        "3"
        ],
        "paper_answer": "3. “2 is a part and 3 is a part",
        "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
@@ -368,11 +368,11 @@
        "prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
@@ -786,7 +786,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -936,11 +936,11 @@
        "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3. “2 is a part and 3 is a part",
+       "answer": "3",
        "accept": [
-        "3. “2 is a part and 3 is a part"
+        "3"
        ],
        "paper_answer": "3. “2 is a part and 3 is a part",
        "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
@@ -972,11 +972,11 @@
        "prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
@@ -1390,7 +1390,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1540,11 +1540,11 @@
        "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3. “2 is a part and 3 is a part",
+       "answer": "3",
        "accept": [
-        "3. “2 is a part and 3 is a part"
+        "3"
        ],
        "paper_answer": "3. “2 is a part and 3 is a part",
        "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
@@ -1576,11 +1576,11 @@
        "prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",

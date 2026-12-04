@@ -333,7 +333,8 @@
        "choices": [],
        "answer": "18, 24, 36",
        "accept": [
-        "18, 24, 36"
+        "18, 24, 36",
+        "18; 24; 36"
        ],
        "paper_answer": "18, 24, 36",
        "answer_full": "18, 24, 36",
@@ -559,7 +560,8 @@
        "choices": [],
        "answer": "16, 20",
        "accept": [
-        "16, 20"
+        "16, 20",
+        "16; 20"
        ],
        "paper_answer": "16, 20",
        "answer_full": "16, 20",
@@ -867,7 +869,8 @@
        "choices": [],
        "answer": "6, 8",
        "accept": [
-        "6, 8"
+        "6, 8",
+        "6; 8"
        ],
        "paper_answer": "6, 8",
        "answer_full": "6, 8",
@@ -1188,7 +1191,8 @@
        "choices": [],
        "answer": "18, 24, 36",
        "accept": [
-        "18, 24, 36"
+        "18, 24, 36",
+        "18; 24; 36"
        ],
        "paper_answer": "18, 24, 36",
        "answer_full": "18, 24, 36",
@@ -1414,7 +1418,8 @@
        "choices": [],
        "answer": "16, 20",
        "accept": [
-        "16, 20"
+        "16, 20",
+        "16; 20"
        ],
        "paper_answer": "16, 20",
        "answer_full": "16, 20",
@@ -1723,7 +1728,8 @@
        "choices": [],
        "answer": "6, 8",
        "accept": [
-        "6, 8"
+        "6, 8",
+        "6; 8"
        ],
        "paper_answer": "6, 8",
        "answer_full": "6, 8",
@@ -2016,7 +2022,8 @@
        "choices": [],
        "answer": "18, 24, 36",
        "accept": [
-        "18, 24, 36"
+        "18, 24, 36",
+        "18; 24; 36"
        ],
        "paper_answer": "18, 24, 36",
        "answer_full": "18, 24, 36",
@@ -2244,7 +2251,8 @@
        "choices": [],
        "answer": "16, 20",
        "accept": [
-        "16, 20"
+        "16, 20",
+        "16; 20"
        ],
        "paper_answer": "16, 20",
        "answer_full": "16, 20",
@@ -2554,7 +2562,8 @@
        "choices": [],
        "answer": "6, 8",
        "accept": [
-        "6, 8"
+        "6, 8",
+        "6; 8"
        ],
        "paper_answer": "6, 8",
        "answer_full": "6, 8",

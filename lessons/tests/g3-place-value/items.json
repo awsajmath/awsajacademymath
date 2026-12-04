@@ -556,13 +556,14 @@
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form_prompt": "Complete the number line. What are the missing numbers? Type them in order, with a ; between them.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "200; 300",
        "accept": [
-        "200"
+        "200; 300",
+        "200, 300"
        ],
        "paper_answer": "200",
        "answer_full": "200 · 300",
@@ -1251,13 +1252,14 @@
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form_prompt": "Complete the number line. What are the missing numbers? Type them in order, with a ; between them.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "200; 300",
        "accept": [
-        "200"
+        "200; 300",
+        "200, 300"
        ],
        "paper_answer": "200",
        "answer_full": "200 · 300",

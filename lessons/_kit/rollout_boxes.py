@@ -7,7 +7,7 @@ answer in the joined digit box, on sheets, slides, assessments and keys). No ful
      published pages are converted in place (answer_boxes.digits: boxes that already know their number).
   2. slides: each slide section is built again (render_html.build, with the published sheet's plan) and replaces the
      published section only when its words are the same; the lesson's teacher wording, notes and tool data are kept.
-     The player page gets the fit script (problems fill the slide) and the Check labels 5, 6, 7.
+     The player page gets the Check labels 5, 6, 7 (the player's own slide fill makes problems fill the slide).
   3. index.html: the sheet positions (sheetMap) follow the new sheet.
 
     python3 lessons/_kit/rollout_boxes.py [-j N] PREFIX|slug ...     e.g.  -j 4 g4-
@@ -127,8 +127,6 @@ def one(sl):
         if kept: rep['slides_kept'] = kept
     rep['slides_changed'] = changed
     # player page: the fit script; Check labels numbered on from the warm-up; sheet positions
-    if R.FIT_JS not in page:
-        page = page.replace('<script src="../player/nav.js"></script>', f'<script src="../player/nav.js"></script>\n<script>{R.FIT_JS}</script>', 1)
     nw = len(R.warm4(L))
     page = re.sub(r'(gqh\\?">|"label": ")Check ([A-F])(?=<|")', lambda m: f'{m.group(1)}Check {nw + 1 + ord(m.group(2)) - 65}', page)
     if same and r is not None and r.get('map'):

@@ -193,13 +193,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways.",
+       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "6/5; 1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "6/5; 1 1/5",
+        "6/5, 1 1/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -277,9 +278,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12 square units",
+       "answer": "6/12",
        "accept": [
-        "6/12 square units"
+        "6/12",
+        "1/2"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -515,13 +517,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12/7 = 1 5/7",
+       "answer": "12/7; 1 5/7",
        "accept": [
-        "12/7 = 1 5/7"
+        "12/7; 1 5/7",
+        "12/7, 1 5/7"
        ],
        "paper_answer": "12/7 = 1 5/7",
        "answer_full": "12/7 = 1 5/7",
@@ -994,13 +997,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways.",
+       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "6/5; 1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "6/5; 1 1/5",
+        "6/5, 1 1/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -1078,9 +1082,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12 square units",
+       "answer": "6/12",
        "accept": [
-        "6/12 square units"
+        "6/12",
+        "1/2"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -1316,13 +1321,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12/7 = 1 5/7",
+       "answer": "12/7; 1 5/7",
        "accept": [
-        "12/7 = 1 5/7"
+        "12/7; 1 5/7",
+        "12/7, 1 5/7"
        ],
        "paper_answer": "12/7 = 1 5/7",
        "answer_full": "12/7 = 1 5/7",
@@ -1789,13 +1795,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways.",
+       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "6/5; 1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "6/5; 1 1/5",
+        "6/5, 1 1/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -1909,9 +1916,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12 square units",
+       "answer": "6/12",
        "accept": [
-        "6/12 square units"
+        "6/12",
+        "1/2"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -2103,13 +2111,14 @@
         "5.NF.B.4"
        ],
        "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12/7 = 1 5/7",
+       "answer": "12/7; 1 5/7",
        "accept": [
-        "12/7 = 1 5/7"
+        "12/7; 1 5/7",
+        "12/7, 1 5/7"
        ],
        "paper_answer": "12/7 = 1 5/7",
        "answer_full": "12/7 = 1 5/7",

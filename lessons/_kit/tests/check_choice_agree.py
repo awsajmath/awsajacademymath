@@ -1,0 +1,107 @@
+"""Every choice item in every lessons/tests/*/items.json: the Google Form, the key paper and the student paper agree.
+  Form   single choice: exactly one of its choices matches `accept` (case, spaces and a final period ignored);
+         multi (a checkbox question): every `accept` value is a choice, at least 2, no duplicate choices.
+  paper  the item's card on the student paper prints the same choices (when the card prints choices).
+  key    the key paper rings (class kc) exactly the right choices, and nothing else, on that card.
+Prints every failure and the counts; exit code 1 when anything fails.
+Usage: python3 lessons/_kit/tests/check_choice_agree.py [folder ...]"""
+import glob, html as H, json, os, re, sys
+
+T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tests')
+
+
+def plain(s):
+    s = re.sub(r'<svg\b.*?</svg>', ' ', str(s or ''), flags=re.S)
+    s = re.sub(r'<span class="fn">(.*?)</span>\s*<span class="fd">(.*?)</span>', r'\1/\2', s)
+    s = re.sub(r'</?[A-Za-z][^>]*>', ' ', s)
+    return re.sub(r'\s+', ' ', H.unescape(s)).strip()
+
+
+def norm(s):
+    s = plain(s).lower().replace('−', '-').replace('’', "'")
+    s = re.sub(r'^[a-h]\)\s*', '', s)
+    s = re.sub(r'\s*/\s*', '/', s)
+    return re.sub(r'[\s.]+$', '', s).strip()
+
+
+def walk(x):
+    if isinstance(x, dict):
+        if 'id' in x and 'kind' in x: yield x
+        else:
+            for v in x.values(): yield from walk(v)
+    elif isinstance(x, list):
+        for v in x: yield from walk(v)
+
+
+def spans(h, cls_re):
+    """(classes, inner html) of every <span class="ch ..."> (nested spans kept whole)."""
+    out = []
+    for m in re.finditer(r'<span class="(ch(?: [a-z0-9]+)*)">', h):
+        i, depth = m.end(), 1
+        for t in re.finditer(r'<span\b[^>]*>|</span>', h[i:]):
+            depth += 1 if t.group(0) != '</span>' else -1
+            if depth == 0: out.append((m.group(1).split(), h[i:i + t.start()])); break
+    return out
+
+
+def cells(h):
+    """printed question number -> the HTML of its card."""
+    out = {}
+    starts = [m.start() for m in re.finditer(r'<div [^>]*class="cell\b', h)]
+    starts.append(len(h))
+    for a, b in zip(starts, starts[1:]):
+        c = h[a:b]
+        m = re.search(r'<span class="num">\s*(\d+)\s*</span>', c)
+        if m: out.setdefault(m.group(1), c)
+    return out
+
+
+def main(only):
+    n = single = multi = 0; fails = []
+    for p in sorted(glob.glob(os.path.join(T, '*', 'items.json'))):
+        fo = os.path.basename(os.path.dirname(p))
+        if only and fo not in only: continue
+        d = json.load(open(p, encoding='utf-8'))
+        for vk, v in (d.get('versions') or {}).items():
+            for fk, f in v['forms'].items():
+                stem = os.path.join(os.path.dirname(p), f'{vk}-{fk}')
+                pages = {}
+                for kind, suf in (('paper', '.html'), ('key', '-key.html')):
+                    pages[kind] = cells(open(stem + suf, encoding='utf-8').read()) if os.path.exists(stem + suf) else None
+                for it in f['items']:
+                    if it.get('kind') != 'choice' or it.get('form') == 'paper': continue
+                    n += 1
+                    iid = it['id']; ch = it.get('choices') or []; acc = it.get('accept') or []
+                    cn = [norm(c) for c in ch]; an = {norm(a) for a in acc}
+                    right = sorted({c for c in cn if c in an})
+                    if len(set(cn)) != len(cn): fails.append(f'{fo} {iid}: duplicate choices {ch}')
+                    if it.get('multi'):
+                        multi += 1
+                        if len(acc) < 2 or not all(norm(a) in cn for a in acc):
+                            fails.append(f'{fo} {iid}: multi item, accept {acc} not all among choices {ch}')
+                    else:
+                        single += 1
+                        if len(right) != 1:
+                            fails.append(f'{fo} {iid}: {len(right)} right options on the Form (choices {ch}, accept {acc})')
+                    num = str(it.get('n'))
+                    for kind in ('paper', 'key'):
+                        cs = pages[kind]
+                        if cs is None: fails.append(f'{fo} {iid}: no {kind} page {stem}'); continue
+                        c = cs.get(num)
+                        if c is None: fails.append(f'{fo} {iid}: question {num} not found on the {kind} page'); continue
+                        sp = spans(c, None)
+                        if not sp: continue          # choices only in a picture (letters under drawings) or as words in the prompt
+                        printed = [norm(x) for _, x in sp]
+                        if kind == 'paper' and sorted(printed) != sorted(cn):
+                            fails.append(f'{fo} {iid}: paper prints {printed}, items.json has {cn}')
+                        if kind == 'key':
+                            ringed = sorted({norm(x) for cl, x in sp if 'kc' in cl})
+                            if ringed != right:
+                                fails.append(f'{fo} {iid}: key rings {ringed}, Form right option(s) {right}')
+    print(f'choice items {n} (single {single}, multi {multi}); failures {len(fails)}')
+    for x in fails: print('  FAIL', x)
+    return 1 if fails else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(set(sys.argv[1:])))

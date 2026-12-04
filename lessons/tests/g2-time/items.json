@@ -751,7 +751,7 @@
      "name": "Pre-test",
      "paper": "g2-time/priority-pre.pdf",
      "key": "g2-time/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -760,6 +760,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -799,6 +801,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -838,6 +842,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -877,6 +883,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -916,6 +924,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -955,6 +965,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Noor goes to bed. Circle the time.",
        "form_prompt": "Noor goes to bed. Circle the time.",
        "form": "as on paper",
@@ -963,17 +975,17 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
-       "paper_answer": "8:15 p.m",
-       "answer_full": "8:15 p.m.",
+       "paper_answer": "8:15 p.m.",
+       "answer_full": "8:15 p.m. (8:15 a.m. = mixes up morning and night)",
        "points": 1,
        "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "answer_line": "A 8:15 p.m. B 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-6.png",
@@ -986,7 +998,10 @@
         "helper": "sky"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "8:15 a.m.": "mixes up morning and night"
+       }
       }
      ]
     },
@@ -1203,9 +1218,11 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",
@@ -1288,7 +1305,7 @@
      "name": "Pre-test",
      "paper": "g2-time/essential-pre.pdf",
      "key": "g2-time/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1297,6 +1314,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1336,6 +1355,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1375,6 +1396,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1414,6 +1437,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1453,6 +1478,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -1492,6 +1519,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Noor goes to bed. Circle the time.",
        "form_prompt": "Noor goes to bed. Circle the time.",
        "form": "as on paper",
@@ -1500,17 +1529,17 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
-       "paper_answer": "8:15 p.m",
-       "answer_full": "8:15 p.m.",
+       "paper_answer": "8:15 p.m.",
+       "answer_full": "8:15 p.m. (8:15 a.m. = mixes up morning and night)",
        "points": 1,
        "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "answer_line": "A 8:15 p.m. B 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-6.png",
@@ -1523,7 +1552,10 @@
         "helper": "sky"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "8:15 a.m.": "mixes up morning and night"
+       }
       }
      ]
     },
@@ -1740,9 +1772,11 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",

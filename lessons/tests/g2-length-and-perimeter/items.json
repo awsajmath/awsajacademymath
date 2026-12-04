@@ -415,9 +415,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "<",
        "accept": [
-        "200"
+        "<"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -493,10 +493,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; · about 5",
+       "answer": "2; 5",
        "accept": [
-        "2; · about 5",
-        "2, · about 5"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -530,8 +530,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -809,10 +810,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; · about 8",
+       "answer": "3; 8",
        "accept": [
-        "3; · about 8",
-        "3, · about 8"
+        "3; 8",
+        "3, 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -846,8 +847,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 9",
+       "answer": "9",
        "accept": [
+        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -1287,9 +1289,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "<",
        "accept": [
-        "200"
+        "<"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -1365,10 +1367,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; · about 5",
+       "answer": "2; 5",
        "accept": [
-        "2; · about 5",
-        "2, · about 5"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -1402,8 +1404,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -1679,10 +1682,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; · about 8",
+       "answer": "3; 8",
        "accept": [
-        "3; · about 8",
-        "3, · about 8"
+        "3; 8",
+        "3, 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -1716,8 +1719,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 9",
+       "answer": "9",
        "accept": [
+        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -2157,9 +2161,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "<",
        "accept": [
-        "200"
+        "<"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -2235,10 +2239,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; · about 5",
+       "answer": "2; 5",
        "accept": [
-        "2; · about 5",
-        "2, · about 5"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -2272,8 +2276,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -2549,10 +2554,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; · about 8",
+       "answer": "3; 8",
        "accept": [
-        "3; · about 8",
-        "3, · about 8"
+        "3; 8",
+        "3, 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -2586,8 +2591,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 9",
+       "answer": "9",
        "accept": [
+        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",

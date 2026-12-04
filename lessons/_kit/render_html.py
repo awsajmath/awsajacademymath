@@ -60,15 +60,6 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:-.16em;"
             "bottom:-.08em;font-weight:700;color:#111}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
             "justify-content:center;color:#c62828;font-weight:700}")
-# Slides: problems fill the space (DESIGN_RULES, Tim, 4 Dec): a problem's picture and answer lines sit in .pfit, which
-# the player page scales (FIT_JS, render_site) to fill the slide below the prompt, never past its edges.
-FIT_CSS = (".pfitw{text-align:center;width:100%}.pfit{display:inline-block;transform-origin:top center;text-align:center;"
-           "vertical-align:top}.pfit>.frame,.pfit>.pvis{margin-left:auto;margin-right:auto}")
-FIT_JS = ("(function(){function fit(){document.querySelectorAll('#stage .pfit').forEach(function(e){if(!e.offsetParent)return;"
-          "var s=e.closest('section');if(!s)return;e.style.transform='none';var r=e.getBoundingClientRect(),q=s.getBoundingClientRect();"
-          "if(!r.height||!r.width||!q.height)return;var k=Math.min((q.bottom-r.top-q.height*0.04)/r.height,(q.width*0.92)/r.width,1.9);"
-          "e.style.transform='scale('+Math.max(0.3,k).toFixed(3)+')';});}"
-          "setInterval(fit,300);addEventListener('resize',fit);addEventListener('load',fit);})();")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
@@ -91,8 +82,8 @@ def jbox(an, key=False):
 
 
 def fitwrap(body):
-    """a problem slide's body (picture and answer lines) in the box the player scales to fill the slide (FIT_JS)."""
-    return f'<div class="pfitw"><div class="pfit">{body}</div></div>' if body else ""
+    """a problem slide's body. The player's slide fill (player.js, on by default) makes it fill the slide, so no wrapper."""
+    return body
 
 
 def annotated(p):
@@ -366,7 +357,6 @@ def slide(sec, inner, notes="", answer=""):
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1))), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
-    if 'class="pfit"' in inner: inner = f"<style>{FIT_CSS}</style>" + inner
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner

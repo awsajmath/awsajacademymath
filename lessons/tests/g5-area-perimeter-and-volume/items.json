@@ -672,9 +672,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "28 cm",
+       "answer": "39; 28",
        "accept": [
-        "28 cm"
+        "39; 28",
+        "39, 28"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -868,9 +869,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1½",
+        "1.5",
+        "3/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1440,9 +1444,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "28 cm",
+       "answer": "39; 28",
        "accept": [
-        "28 cm"
+        "39; 28",
+        "39, 28"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -1636,9 +1641,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1½",
+        "1.5",
+        "3/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -2136,9 +2144,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "28 cm",
+       "answer": "39; 28",
        "accept": [
-        "28 cm"
+        "39; 28",
+        "39, 28"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -2293,9 +2302,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1½",
+        "1.5",
+        "3/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",

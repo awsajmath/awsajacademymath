@@ -210,13 +210,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 4th square"
+        "1"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -322,8 +322,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the apple",
+       "answer": "apple",
        "accept": [
+        "apple",
         "the apple"
        ],
        "paper_answer": "the apple",
@@ -399,13 +400,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -435,13 +436,13 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a dot in the 3rd square"
+        "1"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -507,13 +508,13 @@
         "K.G.A.1"
        ],
        "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
+       "form_prompt": "Color the 5th star. Is it the last one? Circle. Is the 5th star the last one? Type yes or no.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "last",
+       "answer": "yes",
        "accept": [
-        "last"
+        "yes"
        ],
        "paper_answer": "the 5th star; Yes, it is last",
        "answer_full": "the 5th star; Yes, it is last",
@@ -723,13 +724,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 4th square"
+        "1"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -759,13 +760,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -831,13 +832,13 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a dot in the 3rd square"
+        "1"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -943,8 +944,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the apple",
+       "answer": "apple",
        "accept": [
+        "apple",
         "the apple"
        ],
        "paper_answer": "the apple",
@@ -975,13 +977,13 @@
         "K.G.A.1"
        ],
        "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
+       "form_prompt": "Color the 5th star. Is it the last one? Circle. Is the 5th star the last one? Type yes or no.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "last",
+       "answer": "yes",
        "accept": [
-        "last"
+        "yes"
        ],
        "paper_answer": "the 5th star; Yes, it is last",
        "answer_full": "the 5th star; Yes, it is last",
@@ -1020,13 +1022,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form_prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the circle 4 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a circle in the 5th square",
+       "answer": "1",
        "accept": [
-        "a circle in the 5th square"
+        "1"
        ],
        "paper_answer": "a circle in the 5th square",
        "answer_full": "a circle in the 5th square",
@@ -1056,13 +1058,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form_prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 3 squares to the left. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 3rd square"
+        "1"
        ],
        "paper_answer": "a triangle in the 3rd square",
        "answer_full": "a triangle in the 3rd square",
@@ -1236,13 +1238,13 @@
         "K.G.A.1"
        ],
        "prompt": "Start at the front. Circle the 2nd apple.",
-       "form_prompt": "Start at the front. Circle the 2nd apple.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Start at the front. Circle the 2nd apple. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2nd apple from the front",
+       "answer": "1",
        "accept": [
-        "the 2nd apple from the front"
+        "1"
        ],
        "paper_answer": "the 2nd apple from the front",
        "answer_full": "the 2nd apple from the front",
@@ -1431,13 +1433,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 4th square"
+        "1"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -1467,13 +1469,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -1539,13 +1541,13 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a dot in the 3rd square"
+        "1"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",
@@ -1656,13 +1658,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form_prompt": "Move the circle 4 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the circle 4 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a circle in the 5th square",
+       "answer": "1",
        "accept": [
-        "a circle in the 5th square"
+        "1"
        ],
        "paper_answer": "a circle in the 5th square",
        "answer_full": "a circle in the 5th square",
@@ -1692,13 +1694,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form_prompt": "Move the triangle 3 squares to the left. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 3 squares to the left. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 3rd square"
+        "1"
        ],
        "paper_answer": "a triangle in the 3rd square",
        "answer_full": "a triangle in the 3rd square",
