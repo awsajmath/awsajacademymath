@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "In a translation the shape stays the same size.",
+   "say": "Compare A and B, and check how far each vertex moves.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
@@ -124,7 +124,7 @@
    "ask": "Where is the new point in problem 1?",
    "look_for": {
     "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
-    "mistake": "Moves up when it says down."
+    "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Where is the new point in problem 1?",
    "look_for": {
     "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
-    "mistake": "Moves up when it says down."
+    "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Where is the new shape?",
    "look_for": {
     "right": "each vertex 5 right and 3 down",
-    "mistake": "Changes the size of the shape."
+    "mistake": "Moves the shape 3 right and 5 down: swaps the 2 numbers."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "In a translation the shape stays the same size.",
+   "say": "Compare A and B, and check how far each vertex moves.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
