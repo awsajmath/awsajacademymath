@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 20, 25?",
    "look_for": {
-    "right": "A: 30 · B: 80 · C: 5",
+    "right": "5: 30 · 6: 80 · 7: 5",
     "mistake": "Writing 26: adding 1."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the ones digit in 45?",
    "look_for": {
-    "right": "A: 30 · B: 80 · C: 5",
+    "right": "5: 30 · 6: 80 · 7: 5",
     "mistake": "Choosing 4: the tens."
    }
   },

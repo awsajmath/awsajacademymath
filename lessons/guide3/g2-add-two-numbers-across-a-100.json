@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 7 tens + 6 tens?",
    "look_for": {
-    "right": "A: 13 tens · B: 1 hundred 3 tens · C: 284",
-    "mistake": "Writes 76 for A: puts the 7 and 6 side by side, not adding."
+    "right": "5: 13 tens · 6: 1 hundred 3 tens · 7: 284",
+    "mistake": "Writes 76 for problem 5: puts the 7 and 6 side by side, not adding."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 156 + 128?",
    "look_for": {
-    "right": "A: 13 tens · B: 1 hundred 3 tens · C: 284",
+    "right": "5: 13 tens · 6: 1 hundred 3 tens · 7: 284",
     "mistake": "Writing 274: not adding the new ten."
    }
   },

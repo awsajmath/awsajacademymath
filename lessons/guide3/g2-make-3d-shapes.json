@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is the name of the shape?",
    "look_for": {
-    "right": "A: cube · B: 6 · C: rectangular prism",
-    "mistake": "C: says cube: does not see that not all faces are squares."
+    "right": "5: cube · 6: 6 · 7: rectangular prism",
+    "mistake": "7: says cube: does not see that not all faces are squares."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many faces does a cube have?",
    "look_for": {
-    "right": "A: cube · B: 6 · C: rectangular prism",
+    "right": "5: cube · 6: 6 · 7: rectangular prism",
     "mistake": "Writing 3: only the faces you see."
    }
   },

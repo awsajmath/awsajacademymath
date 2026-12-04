@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "Do we add or subtract to find how many altogether?",
    "look_for": {
-    "right": "A: add · B: subtract · C: 8",
-    "mistake": "Circles subtract for A: does not know altogether means the whole."
+    "right": "5: add · 6: subtract · 7: 8",
+    "mistake": "Circles subtract for problem 5: does not know altogether means the whole."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number goes in the box: 52 + ___ = 60?",
    "look_for": {
-    "right": "A: add · B: subtract · C: 8",
-    "mistake": "Writes 112 for C: adds 52 + 60 instead of finding the missing part."
+    "right": "5: add · 6: subtract · 7: 8",
+    "mistake": "Writes 112 for problem 7: adds 52 + 60 instead of finding the missing part."
    }
   },
   {

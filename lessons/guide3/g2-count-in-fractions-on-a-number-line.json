@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many quarters make 1 whole?",
    "look_for": {
-    "right": "A: 4 · B: 3/4 · C: 8",
-    "mistake": "Writes 2 for A: mixes up quarters and halves."
+    "right": "5: 4 · 6: 3/4 · 7: 8",
+    "mistake": "Writes 2 for problem 5: mixes up quarters and halves."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "A: 4 · B: 3/4 · C: 8",
-    "mistake": "B: writes 3/1: puts the shaded parts over the unshaded part."
+    "right": "5: 4 · 6: 3/4 · 7: 8",
+    "mistake": "6: writes 3/1: puts the shaded parts over the unshaded part."
    }
   },
   {

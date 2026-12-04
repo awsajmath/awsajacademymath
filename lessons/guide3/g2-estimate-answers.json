@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Is 599 closer to 500 or 600?",
    "look_for": {
-    "right": "A: 800 · B: 600 · C: 500",
+    "right": "5: 800 · 6: 600 · 7: 500",
     "mistake": "Choosing 500 because the first digit is 5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 700 − 200?",
    "look_for": {
-    "right": "A: 800 · B: 600 · C: 500",
+    "right": "5: 800 · 6: 600 · 7: 500",
     "mistake": "Writing 900: adding."
    }
   },

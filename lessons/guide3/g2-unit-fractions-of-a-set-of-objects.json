@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 12 ÷ 4?",
    "look_for": {
-    "right": "A: 3 · B: 4 on each plate · C: 4",
+    "right": "5: 3 · 6: 4 on each plate · 7: 4",
     "mistake": "Writes 8 for 12 ÷ 4: takes away."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many equal parts is 1 quarter?",
    "look_for": {
-    "right": "A: 3 · B: 4 on each plate · C: 4",
-    "mistake": "Writes 1 for C: reads the top number."
+    "right": "5: 3 · 6: 4 on each plate · 7: 4",
+    "mistake": "Writes 1 for problem 7: reads the top number."
    }
   },
   {

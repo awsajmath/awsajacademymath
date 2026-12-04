@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many mm are in 1 cm?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 71",
+    "right": "5: 10 mm · 6: 100 cm · 7: 71",
     "mistake": "Writing 100 mm for 1 cm."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 53 + 18?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 71",
+    "right": "5: 10 mm · 6: 100 cm · 7: 71",
     "mistake": "Writing 61: forgetting the exchange."
    }
   },

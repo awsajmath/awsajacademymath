@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What does 5 × 4 mean?",
    "look_for": {
-    "right": "A: 5 groups of 4 · B: 2 × 5 · C: 20",
-    "mistake": "Chooses 5 + 4 for A: thinks × means add."
+    "right": "5: 5 groups of 4 · 6: 2 × 5 · 7: 20",
+    "mistake": "Chooses 5 + 4 for problem 5: thinks × means add."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 4 × 5?",
    "look_for": {
-    "right": "A: 5 groups of 4 · B: 2 × 5 · C: 20",
-    "mistake": "Writes 9 for C: adds 4 + 5 instead of multiplying."
+    "right": "5: 5 groups of 4 · 6: 2 × 5 · 7: 20",
+    "mistake": "Writes 9 for problem 7: adds 4 + 5 instead of multiplying."
    }
   },
   {

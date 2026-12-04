@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 24, 26, 28?",
    "look_for": {
-    "right": "A: 6 · B: 30 · C: 4",
+    "right": "5: 6 · 6: 30 · 7: 4",
     "mistake": "Writing 29: adding 1."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many groups of 2 are there?",
    "look_for": {
-    "right": "A: 6 · B: 30 · C: 4",
+    "right": "5: 6 · 6: 30 · 7: 4",
     "mistake": "Answering 8: the total."
    }
   },

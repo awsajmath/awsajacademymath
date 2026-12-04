@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many tens make 100?",
    "look_for": {
-    "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writes 100 for B: copies the number, not counting the tens."
+    "right": "5: 36 · 6: 10 tens · 7: 342",
+    "mistake": "Writes 100 for problem 6: copies the number, not counting the tens."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is 3 hundreds, 4 tens and 2 ones?",
    "look_for": {
-    "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writes 243 for C: writes the ones first, reading the parts backward."
+    "right": "5: 36 · 6: 10 tens · 7: 342",
+    "mistake": "Writes 243 for problem 7: writes the ones first, reading the parts backward."
    }
   },
   {

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 16 ÷ 2?",
    "look_for": {
-    "right": "A: 8 · B: 12 · C: No (4 and 3)",
+    "right": "5: 8 · 6: 12 · 7: No (4 and 3)",
     "mistake": "Writing 14: taking away 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Are 4 counters and 3 counters equal parts?",
    "look_for": {
-    "right": "A: 8 · B: 12 · C: No (4 and 3)",
+    "right": "5: 8 · 6: 12 · 7: No (4 and 3)",
     "mistake": "Saying yes because there are 2 parts."
    }
   },

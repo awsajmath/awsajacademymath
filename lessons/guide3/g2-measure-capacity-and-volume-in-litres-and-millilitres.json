@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many milliliters are in 1 liter?",
    "look_for": {
-    "right": "A: 1,000 · B: 200 · C: 1,000",
+    "right": "5: 1,000 · 6: 200 · 7: 1,000",
     "mistake": "Writing 100 mL in 1 liter."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 1,000 ÷ 5?",
    "look_for": {
-    "right": "A: 1,000 · B: 200 · C: 1,000",
+    "right": "5: 1,000 · 6: 200 · 7: 1,000",
     "mistake": "Writing 20 for 1,000 ÷ 5."
    }
   },

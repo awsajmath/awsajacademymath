@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 12 when we count in 4s?",
    "look_for": {
-    "right": "A: 16 · B: 12 · C: 12",
-    "mistake": "Writes 8 for B: adds 6 + 2, not 6 groups of 2."
+    "right": "5: 16 · 6: 12 · 7: 12",
+    "mistake": "Writes 8 for problem 6: adds 6 + 2, not 6 groups of 2."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many counters are in 3 rows of 4?",
    "look_for": {
-    "right": "A: 16 · B: 12 · C: 12",
-    "mistake": "Writes 7 for C: adds 3 + 4, not 3 rows of 4."
+    "right": "5: 16 · 6: 12 · 7: 12",
+    "mistake": "Writes 7 for problem 7: adds 3 + 4, not 3 rows of 4."
    }
   },
   {

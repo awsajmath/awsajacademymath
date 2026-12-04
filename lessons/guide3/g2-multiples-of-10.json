@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many is 7 tens?",
    "look_for": {
-    "right": "A: 70 · B: 30, 50 · C: 10",
-    "mistake": "Writes 7 for A: counts the tens but not their value."
+    "right": "5: 70 · 6: 30, 50 · 7: 10",
+    "mistake": "Writes 7 for problem 5: counts the tens but not their value."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many ones are in 1 ten?",
    "look_for": {
-    "right": "A: 70 · B: 30, 50 · C: 10",
-    "mistake": "Writes 1 for C: thinks 1 ten is 1 one."
+    "right": "5: 70 · 6: 30, 50 · 7: 10",
+    "mistake": "Writes 1 for problem 7: thinks 1 ten is 1 one."
    }
   },
   {

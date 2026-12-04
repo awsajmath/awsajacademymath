@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Are groups of 3, 3 and 2 equal?",
    "look_for": {
-    "right": "A: 8, 10 · B: not equal · C: 15",
+    "right": "5: 8, 10 · 6: not equal · 7: 15",
     "mistake": "Saying equal because there are 3 groups."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 5 × 3?",
    "look_for": {
-    "right": "A: 8, 10 · B: not equal · C: 15",
+    "right": "5: 8, 10 · 6: not equal · 7: 15",
     "mistake": "Writing 8: adding."
    }
   },

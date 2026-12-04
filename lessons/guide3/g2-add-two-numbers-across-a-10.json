@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 7 + 6?",
    "look_for": {
-    "right": "A: 13 · B: 4 · C: 37",
+    "right": "5: 13 · 6: 4 · 7: 37",
     "mistake": "Writing 12: counting 7 as the first number."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 23 + 14?",
    "look_for": {
-    "right": "A: 13 · B: 4 · C: 37",
+    "right": "5: 13 · 6: 4 · 7: 37",
     "mistake": "Writes 64: adds 2 + 4 and 3 + 1, mixing tens and ones."
    }
   },

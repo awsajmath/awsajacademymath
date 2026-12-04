@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 4 when we count in 2s?",
    "look_for": {
-    "right": "A: 6, 8 · B: 9 · C: 5",
+    "right": "5: 6, 8 · 6: 9 · 7: 5",
     "mistake": "Writing 5, 6: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many tally marks are there?",
    "look_for": {
-    "right": "A: 6, 8 · B: 9 · C: 5",
+    "right": "5: 6, 8 · 6: 9 · 7: 5",
     "mistake": "Writing 5: counting only the group."
    }
   },

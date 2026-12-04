@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How long is the line?",
    "look_for": {
-    "right": "A: 5 cm · B: 10 · C: 46",
+    "right": "5: 5 cm · 6: 10 · 7: 46",
     "mistake": "Writing 6 for the 5 cm line."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many mm are in 1 cm?",
    "look_for": {
-    "right": "A: 5 cm · B: 10 · C: 46",
+    "right": "5: 5 cm · 6: 10 · 7: 46",
     "mistake": "Writing 100 mm in 1 cm."
    }
   },

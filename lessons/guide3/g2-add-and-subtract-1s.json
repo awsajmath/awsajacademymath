@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 34 + 2?",
    "look_for": {
-    "right": "A: 36 · B: 43 · C: 526",
-    "mistake": "Writes 54 for A: adds 2 tens, not 2 ones."
+    "right": "5: 36 · 6: 43 · 7: 526",
+    "mistake": "Writes 54 for problem 5: adds 2 tens, not 2 ones."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 46 − 3?",
    "look_for": {
-    "right": "A: 36 · B: 43 · C: 526",
-    "mistake": "Writes 16 for B: takes away 3 tens, not 3 ones."
+    "right": "5: 36 · 6: 43 · 7: 526",
+    "mistake": "Writes 16 for problem 6: takes away 3 tens, not 3 ones."
    }
   },
   {

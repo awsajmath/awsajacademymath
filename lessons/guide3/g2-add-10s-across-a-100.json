@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 − 70?",
    "look_for": {
-    "right": "A: 30 · B: 300, 310 · C: 30",
+    "right": "5: 30 · 6: 300, 310 · 7: 30",
     "mistake": "Writing 2,100 or 200 after 290."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What two numbers come after 290?",
    "look_for": {
-    "right": "A: 30 · B: 300, 310 · C: 30",
-    "mistake": "C: writes 70: adds 50 and 20 instead of finding the other part."
+    "right": "5: 30 · 6: 300, 310 · 7: 30",
+    "mistake": "7: writes 70: adds 50 and 20 instead of finding the other part."
    }
   },
   {

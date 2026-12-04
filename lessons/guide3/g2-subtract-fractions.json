@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 3/7 + 2/7?",
    "look_for": {
-    "right": "A: 5/7 · B: 6 · C: 4/6",
+    "right": "5: 5/7 · 6: 6 · 7: 4/6",
     "mistake": "Writing 5/14: adding the denominators."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What fraction is shaded if 4 of 6 parts are?",
    "look_for": {
-    "right": "A: 5/7 · B: 6 · C: 4/6",
-    "mistake": "Writes 6/4 for C: puts the whole on top."
+    "right": "5: 5/7 · 6: 6 · 7: 4/6",
+    "mistake": "Writes 6/4 for problem 7: puts the whole on top."
    }
   },
   {

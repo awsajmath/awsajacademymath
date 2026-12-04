@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is half of 8?",
    "look_for": {
-    "right": "A: 30 · B: 4 · C: 4",
+    "right": "5: 30 · 6: 4 · 7: 4",
     "mistake": "Writes 16 for half of 8: doubles."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many quarters make 1 whole circle?",
    "look_for": {
-    "right": "A: 30 · B: 4 · C: 4",
-    "mistake": "Writes 26 for A: counts on in 1s."
+    "right": "5: 30 · 6: 4 · 7: 4",
+    "mistake": "Writes 26 for problem 5: counts on in 1s."
    }
   },
   {

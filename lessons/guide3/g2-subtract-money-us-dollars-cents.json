@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 − 40?",
    "look_for": {
-    "right": "A: 60 · B: 100 dh · C: QR 4",
-    "mistake": "Writes 140 for A: adds 40, not takes it away."
+    "right": "5: 60 · 6: 100 dh · 7: QR 4",
+    "mistake": "Writes 140 for problem 5: adds 40, not takes it away."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many dirhams make 1 riyal?",
    "look_for": {
-    "right": "A: 60 · B: 100 dh · C: QR 4",
-    "mistake": "Writes 10 for B: thinks 10 dirhams make 1 riyal."
+    "right": "5: 60 · 6: 100 dh · 7: QR 4",
+    "mistake": "Writes 10 for problem 6: thinks 10 dirhams make 1 riyal."
    }
   },
   {

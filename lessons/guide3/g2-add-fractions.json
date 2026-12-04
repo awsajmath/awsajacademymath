@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What fraction of the bar is shaded?",
    "look_for": {
-    "right": "A: 6 apples · B: 4 fifths · C: Any 3 of the 7 parts shaded",
+    "right": "5: 6 apples · 6: 4 fifths · 7: Any 3 of the 7 parts shaded",
     "mistake": "Writing 5 over 4: the total parts on top."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many parts do you shade for 3 sevenths?",
    "look_for": {
-    "right": "A: 6 apples · B: 4 fifths · C: Any 3 of the 7 parts shaded",
+    "right": "5: 6 apples · 6: 4 fifths · 7: Any 3 of the 7 parts shaded",
     "mistake": "Shading 7 parts for 3 sevenths."
    }
   },

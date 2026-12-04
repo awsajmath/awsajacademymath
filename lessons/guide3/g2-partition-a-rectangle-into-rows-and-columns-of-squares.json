@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 4 + 4 + 4?",
    "look_for": {
-    "right": "A: 6 · B: 12 · C: No",
+    "right": "5: 6 · 6: 12 · 7: No",
     "mistake": "Writing 8: only two 4s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Are the parts the same size?",
    "look_for": {
-    "right": "A: 6 · B: 12 · C: No",
+    "right": "5: 6 · 6: 12 · 7: No",
     "mistake": "Circling Yes because there are 3 parts."
    }
   },

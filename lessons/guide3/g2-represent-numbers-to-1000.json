@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many is 4 hundreds?",
    "look_for": {
-    "right": "A: 60 · B: 400 · C: 100",
-    "mistake": "Writes 4 for B: counts the flats, not their value."
+    "right": "5: 60 · 6: 400 · 7: 100",
+    "mistake": "Writes 4 for problem 6: counts the flats, not their value."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many is 10 tens?",
    "look_for": {
-    "right": "A: 60 · B: 400 · C: 100",
-    "mistake": "Writes 10 for C: copies the number of tens, not their value."
+    "right": "5: 60 · 6: 400 · 7: 100",
+    "mistake": "Writes 10 for problem 7: copies the number of tens, not their value."
    }
   },
   {

@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many grams are in 1 kilogram?",
    "look_for": {
-    "right": "A: 1,000 · B: 100 · C: 300",
-    "mistake": "Writes 100 for A: forgets kilo means 1,000."
+    "right": "5: 1,000 · 6: 100 · 7: 300",
+    "mistake": "Writes 100 for problem 5: forgets kilo means 1,000."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 1,000 ÷ 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 100 · C: 300",
-    "mistake": "Writes 10 for B: divides 100 by 10, not 1,000."
+    "right": "5: 1,000 · 6: 100 · 7: 300",
+    "mistake": "Writes 10 for problem 6: divides 100 by 10, not 1,000."
    }
   },
   {

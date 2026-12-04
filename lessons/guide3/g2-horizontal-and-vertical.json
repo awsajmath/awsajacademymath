@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "Is this a right angle?",
    "look_for": {
-    "right": "A: yes · B: B · C: no",
-    "mistake": "A: says no: thinks a right angle must point to the right."
+    "right": "5: yes · 6: B · 7: no",
+    "mistake": "5: says no: thinks a right angle must point to the right."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Which angle is acute?",
    "look_for": {
-    "right": "A: yes · B: B · C: no",
+    "right": "5: yes · 6: B · 7: no",
     "mistake": "Circling A because it has long arms."
    }
   },

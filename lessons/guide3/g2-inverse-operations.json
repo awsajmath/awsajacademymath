@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is the whole if the parts are 50 and 3?",
    "look_for": {
-    "right": "A: 53 · B: 5 · C: 45",
-    "mistake": "Writes 8 for A: adds 5 + 3 and reads 50 as 5."
+    "right": "5: 53 · 6: 5 · 7: 45",
+    "mistake": "Writes 8 for problem 5: adds 5 + 3 and reads 50 as 5."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "If 5 + 8 = 13, what is 13 − 8?",
    "look_for": {
-    "right": "A: 53 · B: 5 · C: 45",
-    "mistake": "Writes 21 for B: adds 13 + 8, not subtracts."
+    "right": "5: 53 · 6: 5 · 7: 45",
+    "mistake": "Writes 21 for problem 6: adds 13 + 8, not subtracts."
    }
   },
   {

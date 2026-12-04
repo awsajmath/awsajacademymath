@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 100, 150, 200?",
    "look_for": {
-    "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writes 210 for B: counts on in 10s, not 50s."
+    "right": "5: 60 · 6: 250, 300 · 7: 10",
+    "mistake": "Writes 210 for problem 6: counts on in 10s, not 50s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 50 ÷ 5?",
    "look_for": {
-    "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writes 5 for C: thinks 50 ÷ 5 gives 5 again."
+    "right": "5: 60 · 6: 250, 300 · 7: 10",
+    "mistake": "Writes 5 for problem 7: thinks 50 ÷ 5 gives 5 again."
    }
   },
   {

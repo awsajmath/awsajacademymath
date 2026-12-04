@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What number goes in the box: 27 + ___ = 30?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 46",
-    "mistake": "Writes 57 for A: adds 27 and 30."
+    "right": "5: 3 · 6: 5 · 7: 46",
+    "mistake": "Writes 57 for problem 5: adds 27 and 30."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 40 + 6?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 46",
-    "mistake": "Writes 406 for C: puts 40 and 6 side by side."
+    "right": "5: 3 · 6: 5 · 7: 46",
+    "mistake": "Writes 406 for problem 7: puts 40 and 6 side by side."
    }
   },
   {

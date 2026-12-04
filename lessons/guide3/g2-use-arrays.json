@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 4 groups of 2?",
    "look_for": {
-    "right": "A: 8 · B: 15 · C: row",
-    "mistake": "Writes 6 for A: adds 4 + 2."
+    "right": "5: 8 · 6: 15 · 7: row",
+    "mistake": "Writes 6 for problem 5: adds 4 + 2."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Is it a row or a column?",
    "look_for": {
-    "right": "A: 8 · B: 15 · C: row (it goes across)",
+    "right": "5: 8 · 6: 15 · 7: row (it goes across)",
     "mistake": "Calls it a column: mixes up across and down."
    }
   },

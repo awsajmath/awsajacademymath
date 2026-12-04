@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 3 × 8?",
    "look_for": {
-    "right": "A: 24 · B: 3 · C: 16",
+    "right": "5: 24 · 6: 3 · 7: 16",
     "mistake": "Writing 11 for 3 × 8: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 8 + 8?",
    "look_for": {
-    "right": "A: 24 · B: 3 · C: 16",
-    "mistake": "Writes 15 for C: counts on from 8 and says 8 again."
+    "right": "5: 24 · 6: 3 · 7: 16",
+    "mistake": "Writes 15 for problem 7: counts on from 8 and says 8 again."
    }
   },
   {
