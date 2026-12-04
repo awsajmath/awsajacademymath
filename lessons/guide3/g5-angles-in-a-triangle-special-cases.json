@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 140 ÷ 2?",
    "look_for": {
-    "right": "A: 180 · B: 140 · C: 70",
+    "right": "5: 180 · 6: 140 · 7: 70",
     "mistake": "Writing 60 or 80."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What do the angles in a triangle add to?",
    "look_for": {
-    "right": "A: 180 · B: 140 · C: 70",
+    "right": "5: 180 · 6: 140 · 7: 70",
     "mistake": "Saying 360."
    }
   },

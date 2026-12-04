@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number is XV?",
    "look_for": {
-    "right": "A: a) 15 · B: 300 + 40 + 6 · C: a) 9",
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
     "mistake": "Circles 51 in box A: reads the letters the wrong way."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What number is XV?",
    "look_for": {
-    "right": "A: a) 15 · B: 300 + 40 + 6 · C: a) 9",
+    "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
     "mistake": "Circles 51 in box A: reads the letters the wrong way."
    }
   },

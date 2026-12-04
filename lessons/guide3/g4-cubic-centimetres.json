@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many cubes are there?",
    "look_for": {
-    "right": "A: 4 cubes · B: 12 · C: 6 cm²",
+    "right": "5: 4 cubes · 6: 12 · 7: 6 cm²",
     "mistake": "Counts only the cubes it can see."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many cubes are there?",
    "look_for": {
-    "right": "A: 4 cubes · B: 12 · C: 6 cm²",
+    "right": "5: 4 cubes · 6: 12 · 7: 6 cm²",
     "mistake": "Counts only the cubes it can see."
    }
   },

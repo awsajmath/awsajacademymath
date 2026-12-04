@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
-    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
+    "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
     "mistake": "Writes 1,100 in box A: counts on in 100s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
-    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
+    "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
     "mistake": "Writes 1,100 in box A: counts on in 100s."
    }
   },

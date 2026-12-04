@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many faces does a cube have?",
    "look_for": {
-    "right": "A: 6 · B: triangular prism · C: square",
+    "right": "5: 6 · 6: triangular prism · 7: square",
     "mistake": "Saying 4 or 8."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What shape are the faces of a cube?",
    "look_for": {
-    "right": "A: 6 · B: triangular prism · C: square",
+    "right": "5: 6 · 6: triangular prism · 7: square",
     "mistake": "Saying cube, the name of the 3D shape."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the factors of 11?",
    "look_for": {
-    "right": "A: 2, 4, 8 · B: Yes: 7 × 3 = 21 · C: 1, 11",
+    "right": "5: 2, 4, 8 · 6: Yes: 7 × 3 = 21 · 7: 1, 11",
     "mistake": "Writing 1 only, or 1, 11, 22."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 7 a factor of 21?",
    "look_for": {
-    "right": "A: 2, 4, 8 · B: Yes: 7 × 3 = 21 · C: 1, 11",
+    "right": "5: 2, 4, 8 · 6: Yes: 7 × 3 = 21 · 7: 1, 11",
     "mistake": "Saying no because 7 is odd."
    }
   },

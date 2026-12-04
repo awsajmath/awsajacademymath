@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths are in 1 one?",
    "look_for": {
-    "right": "A: 3 · B: 10 · C: 0.75",
+    "right": "5: 3 · 6: 10 · 7: 0.75",
     "mistake": "Says 100: mixes up tenths and hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
-    "right": "A: 3 · B: 10 · C: 0.75",
+    "right": "5: 3 · 6: 10 · 7: 0.75",
     "mistake": "Writes 3.4: puts a point between the 3 and the 4."
    }
   },

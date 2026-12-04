@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 4 × 3 × 2?",
    "look_for": {
-    "right": "A: 12 cubes · B: 24 cm³ · C: 60",
-    "mistake": "Writing 9 cm³ for B: adds."
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 9 cm³ for problem 6: adds."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 5 × 2 × 6?",
    "look_for": {
-    "right": "A: 12 cubes · B: 24 cm³ · C: 60",
-    "mistake": "Writing 13 for C: adds."
+    "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
+    "mistake": "Writing 13 for problem 7: adds."
    }
   },
   {

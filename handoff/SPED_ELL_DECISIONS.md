@@ -292,3 +292,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Each press moves one more level: press Easier twice for 2 levels back, three times for 3, and so on (Harder the same way, forward). Same goes back to the lesson's own level.
 - The fluency progression must have **at least 15 levels** per grade, and each level is a **mix** of facts and skills (interleaved, as decided), not one fact family.
 - Only the fluency row changes; the rest of the page stays. The choice is remembered for that class.
+- The same buttons work in the player too (the warm-up or homework shown on the board), not only before printing.

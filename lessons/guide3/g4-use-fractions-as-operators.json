@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
-    "right": "A: 4 · B: 2 · C: 6/5",
+    "right": "5: 4 · 6: 2 · 7: 6/5",
     "mistake": "Writes 9 in box A: takes away instead of sharing."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
-    "right": "A: 4 · B: 2 · C: 6/5",
+    "right": "5: 4 · 6: 2 · 7: 6/5",
     "mistake": "Writes 9 in box A: takes away instead of sharing."
    }
   },

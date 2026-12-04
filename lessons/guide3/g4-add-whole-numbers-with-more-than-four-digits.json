@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 4,714 + 4,561?",
    "look_for": {
-    "right": "A: 616 · B: 1 ten and 2 ones · C: 9,275",
+    "right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275",
     "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 4,714 + 4,561?",
    "look_for": {
-    "right": "A: 616 · B: 1 ten and 2 ones · C: 9,275",
+    "right": "5: 616 · 6: 1 ten and 2 ones · 7: 9,275",
     "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
    }
   },

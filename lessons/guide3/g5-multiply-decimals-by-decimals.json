@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0.3 × 4?",
    "look_for": {
-    "right": "A: 12 · B: 0.12 · C: 1.2",
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
     "mistake": "Writing 0.12."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 12 · B: 0.12 · C: 1.2",
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
     "mistake": "Writing 1.2 or 0.012."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many hundreds are in 10 tens?",
    "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
+    "right": "5: 729 · 6: 1 · 7: 800",
     "mistake": "Writes 10: mixes up tens and hundreds."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many hundreds are in 10 tens?",
    "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
+    "right": "5: 729 · 6: 1 · 7: 800",
     "mistake": "Writes 10: mixes up tens and hundreds."
    }
   },

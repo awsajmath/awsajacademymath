@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
-    "right": "A: 3 fifths (3/5) · B: 1 1/5 · C: 7/7",
+    "right": "5: 3 fifths (3/5) · 6: 1 1/5 · 7: 7/7",
     "mistake": "Writes 1 6/5: keeps all 6 fifths after the whole."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
-    "right": "A: 3 fifths (3/5) · B: 1 1/5 · C: 7/7",
+    "right": "5: 3 fifths (3/5) · 6: 1 1/5 · 7: 7/7",
     "mistake": "Writes 1 6/5: keeps all 6 fifths after the whole."
    }
   },

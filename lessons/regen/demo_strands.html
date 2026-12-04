@@ -107,6 +107,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 }
 /* fraction answer (provisional; see handoff/regen-strands/STATUS.md): numerator and denominator joined boxes stacked with a bar */
 .fr{display:inline-flex;flex-direction:column;align-items:center;gap:.12em;vertical-align:middle}
+.slot{display:flex;justify-content:center;align-items:center;height:100%}
 .fr .fnum{font-weight:400;line-height:1;padding:.05em 0}
 .fr .bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
 .mixed{display:inline-flex;align-items:center;gap:.25em}
@@ -232,11 +233,16 @@ function problemHTML(p, opts) {
   // the key draws meta.keyPicture (a finished picture, answer parts in red) when the type gives one
   if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
   const cm = opts.scale || 1, big = !p.picture;
+  // answer boxes that sit in the picture (meta.slots): <foreignObject data-slot="i"> gets answer box i, sized to the slot
+  const slotted = !!(p.meta && p.meta.slots);
+  if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, (m0, i, a, w, h, b) =>
+    '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="slot">' +
+    boxHTML(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>') });
   const fr = frameHTML(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
-    (inFrame(p) ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    (inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }

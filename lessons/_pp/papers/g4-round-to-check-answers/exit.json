@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to check answers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Round_to_check_answers-exit-1",
+   "n": 1,
+   "prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable?",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___\nYes No",
+   "read_aloud": "Say: \"Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable?\"",
+   "ccss": "4.NBT.A.3, 4.NBT.B.4",
+   "source_lesson": {
+    "title": "Round to check answers",
+    "url": "lessons/g4-round-to-check-answers/",
+    "problem": "Exit 1"
+   },
+   "answer": "7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000.",
+   "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate and check 9,659.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G4_Round_to_check_answers-exit-2",
+   "n": 2,
+   "prompt": "Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___\nYes No",
+   "read_aloud": "Say: \"Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No.\"",
+   "ccss": "4.NBT.A.3, 4.NBT.B.4",
+   "source_lesson": {
+    "title": "Round to check answers",
+    "url": "lessons/g4-round-to-check-answers/",
+    "problem": "Exit 2"
+   },
+   "answer": "5,000 + 4,000 = 9,000. No. (Actual 9,187.)",
+   "answer_full": "5,000 + 4,000 = 9,000. No. (Actual 9,187.)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Mo's answer.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}
