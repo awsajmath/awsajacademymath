@@ -1,0 +1,167 @@
+{
+ "slug": "g4-draw-lines-and-angles-accurately",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to draw lines and angles with a ruler and a protractor.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to draw lines and angles with a ruler and a protractor.",
+    "mistake": "Reads the wrong scale on the protractor: draws 150° for 30°."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which angle is obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: B (120°) · 3: 20 · 4: 743",
+    "mistake": "Picks the acute angle: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which angle is obtuse?",
+   "look_for": {
+    "right": "1: 56 · 2: B (120°) · 3: 20 · 4: 743",
+    "mistake": "Picks the acute angle: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What angle does the protractor show?",
+   "look_for": {
+    "right": "A: bigger · B: 50° · C: 6 cm",
+    "mistake": "Reads 130°: uses the wrong scale."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What angle does the protractor show?",
+   "look_for": {
+    "right": "A: bigger · B: 50° · C: 6 cm",
+    "mistake": "Reads 130°: uses the wrong scale."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Where does the center of the protractor go?",
+   "look_for": {
+    "right": "On the end of the line, at the vertex.",
+    "mistake": "Puts the edge of the protractor on the vertex."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Use the scale that starts at 0 on the line.",
+   "ask": "Is a 50° angle acute or obtuse?",
+   "look_for": {
+    "right": "acute. Mark at 50 on the inner scale, take the protractor off, join the dot to the vertex.",
+    "mistake": "Marks 130: reads the other scale."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The vertex is on the right, so use the scale that starts at 0 there.",
+   "ask": "How do we draw 100° from the right?",
+   "look_for": {
+    "right": "An obtuse angle of 100° (check with a protractor)",
+    "mistake": "Draws 80°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Draw the line, then the angle, then the second line.",
+   "ask": "What do we draw first?",
+   "look_for": {
+    "right": "A 5 cm line, a 70° angle at its left end, a 3 cm arm",
+    "mistake": "Makes the new line 5 cm long too."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Start at 0 on the line and count up to 40.",
+   "ask": "Is your 40° angle acute?",
+   "look_for": {
+    "right": "An acute angle of 40°",
+    "mistake": "Draws 140°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 11,
+   "say": "30° is acute, but Tiny's angle is obtuse.",
+   "ask": "What went wrong?",
+   "look_for": {
+    "right": "a) Tiny read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
+    "mistake": "Picks c): thinks the angle is a right angle."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The vertex is on the right, so use the 0 on that side.",
+   "ask": "Is your 120° angle obtuse?",
+   "look_for": {
+    "right": "An obtuse angle of 120°",
+    "mistake": "Draws 60°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Compare each angle with 90°.",
+   "ask": "Is 130° less than 90°?",
+   "look_for": {
+    "right": "True · False (130° is bigger than 90°) · True",
+    "mistake": "Says True: mixes up bigger and smaller."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Is a 110° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: an acute angle of 75° · 2: obtuse (110° is bigger than 90°)",
+    "mistake": "Says acute: reads the wrong scale."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A small angle means a low dot near 20.",
+   "ask": "Is Omar right?",
+   "look_for": {
+    "right": "No. 20° is acute, so the dot must be low, near 20",
+    "mistake": "Says yes: reads 20 on the wrong scale."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Turn the paper to draw each angle.",
+   "ask": "Is a turned 55° angle still 55°?",
+   "look_for": {
+    "right": "3 acute angles of 55° in different positions (turn the paper to draw each)",
+    "mistake": "Thinks a turned angle is a different size."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g4-add-decimals-with-different-numbers-of-decimal-places",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to add decimals with different numbers of decimal places.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to add decimals with different numbers of decimal places.",
+    "mistake": "Lines up the last digits, not the decimal points."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 12.5 rounded to the nearest whole number?",
+   "look_for": {
+    "right": "1: 56 · 2: 0.7 · 3: 13 · 4: 36 cm",
+    "mistake": "Writes 12: does not round 0.5 up."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 12.5 rounded to the nearest whole number?",
+   "look_for": {
+    "right": "1: 56 · 2: 0.7 · 3: 13 · 4: 36 cm",
+    "mistake": "Writes 12: does not round 0.5 up."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is 2.5 the same as 2.50?",
+   "look_for": {
+    "right": "A: Yes · B: 4.87 · C: 1 one",
+    "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is 2.5 the same as 2.50?",
+   "look_for": {
+    "right": "A: Yes · B: 4.87 · C: 1 one",
+    "mistake": "Says no: thinks 2.50 is bigger because it has more digits."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we line up when we add decimals?",
+   "look_for": {
+    "right": "The decimal points.",
+    "mistake": "Lines up the last digits on the right."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Line up the points and write 0 in the empty place.",
+   "ask": "What is 1.4 + 2.53?",
+   "look_for": {
+    "right": "3.93",
+    "mistake": "Writes 2.67: lines up the 4 under the 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Write a 0, so 1.6 becomes 1.60.",
+   "ask": "What is 1.6 + 5.32?",
+   "look_for": {
+    "right": "6.92",
+    "mistake": "Writes 5.48: puts the 6 in the hundredths."
+   }
+  },
+  {
+   "n": 9,
+   "say": "9 tenths and 1 tenth make 10 tenths, so we exchange them for 1 one.",
+   "ask": "What is 8.95 + 4.1?",
+   "look_for": {
+    "right": "13.05",
+    "mistake": "Writes 12.05: does not exchange the 10 tenths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Line up the points: 1.6 is 1.60.",
+   "ask": "What is 3.02 + 1.6?",
+   "look_for": {
+    "right": "4.62",
+    "mistake": "Writes 3.18: lines up the 6 under the 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Put the points under each other.",
+   "ask": "What is 13.8 + 1.95?",
+   "look_for": {
+    "right": "False. Tiny lined up the last digits. Points under points: 13.80 + 1.95 = 15.75.",
+    "mistake": "Agrees with Tiny: lines up the last digits."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Write a 0: 3.7 is 3.70.",
+   "ask": "What is 14.82 + 3.7?",
+   "look_for": {
+    "right": "18.52",
+    "mistake": "Writes 15.19: puts the 7 in the hundredths."
+   }
+  },
+  {
+   "n": 13,
+   "say": "2.5 is 2.50, so line up the points.",
+   "ask": "What is 2.5 + 3.16?",
+   "look_for": {
+    "right": "a) 5.66",
+    "mistake": "Picks b) 3.41: lines up the 5 under the 6."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5.85 · 2: 2.321 · 3: 11.46 + 4.19 = 15.65",
+    "mistake": "Lines up the last digits on the right, not the decimal points."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5.85 · 2: 2.321 · 3: 11.46 + 4.19 = 15.65",
+    "mistake": "Lines up the last digits on the right, not the decimal points."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 2.36 + 1.9?",
+   "look_for": {
+    "right": "1: 4.26 · 2: 12.49",
+    "mistake": "Writes 2.55: lines up the 9 under the 6."
+   }
+  },
+  {
+   "n": 17,
+   "say": "4.7 is 4.70.",
+   "ask": "What is 4.7 + 2.15?",
+   "look_for": {
+    "right": "6.85",
+    "mistake": "Writes 2.62: lines up the 7 under the 5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "13.8 is 13.80.",
+   "ask": "What is 6.15 + 13.8?",
+   "look_for": {
+    "right": "19.95",
+    "mistake": "Writes 7.53: lines up the 8 under the 5."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Put all 3 decimal points in one column.",
+   "ask": "What is 3.2 + 1.84 + 0.931?",
+   "look_for": {
+    "right": "5.971",
+    "mistake": "Writes 1.147: lines up the last digits."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Line up the points and write the unit, km.",
+   "ask": "What is the total distance?",
+   "look_for": {
+    "right": "176.14 km",
+    "mistake": "Writes 110.89: lines up the 5 under the 4."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work one place at a time, then check by adding.",
+   "ask": "What are the 2 missing digits?",
+   "look_for": {
+    "right": "24.3 + 15.37 = 39.67 (2 and 5)",
+    "mistake": "Mixes up the tens and the ones: puts 5 in the first box."
+   }
+  }
+ ]
+}

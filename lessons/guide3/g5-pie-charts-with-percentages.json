@@ -1,0 +1,194 @@
+{
+ "slug": "g5-pie-charts-with-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read pie charts with percentages.",
+   "ask": "What percent is the whole pie chart?",
+   "look_for": {
+    "right": "100%",
+    "mistake": "Thinking the whole is 360% or 10%."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the perimeter of a square with sides of 6 cm?",
+   "look_for": {
+    "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
+    "mistake": "Writing 36 cm, the area."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What type of angle is 120°?",
+   "look_for": {
+    "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
+    "mistake": "Saying acute."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What percent is the whole circle?",
+   "look_for": {
+    "right": "A: 100 · B: 20 · C: 20",
+    "mistake": "Saying 360."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 25% of 80?",
+   "look_for": {
+    "right": "A: 100 · B: 20 · C: 20",
+    "mistake": "Writing 3.2 by dividing by 25."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find 10% of the total first.",
+   "ask": "If 150 children chose, what is 10%?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writing 1.5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "10% is 15, so 40% is 4 × 15.",
+   "ask": "How many chose strawberry?",
+   "look_for": {
+    "right": "60 (10% is 15, so 40% is 4 × 15)",
+    "mistake": "Writing 40 by reading the percent."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find football and dancing, then subtract.",
+   "ask": "How many more chose football?",
+   "look_for": {
+    "right": "30 (football 40, dancing 10)",
+    "mistake": "Writing 15 by subtracting the percents."
+   }
+  },
+  {
+   "n": 9,
+   "say": "4 lots of 25% make 100%.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writing 7.5 by dividing."
+   }
+  },
+  {
+   "n": 10,
+   "say": "50% is half and 25% is a quarter.",
+   "ask": "How many chose apple and banana?",
+   "look_for": {
+    "right": "20; 10 (orange is also 10)",
+    "mistake": "Writing 50 and 25."
+   }
+  },
+  {
+   "n": 11,
+   "say": "10 lots of 10% make the whole.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "90 (10 × 9)",
+    "mistake": "Writing 0.9."
+   }
+  },
+  {
+   "n": 12,
+   "say": "50% of different totals gives different amounts.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.",
+    "mistake": "Agreeing because both show 50%."
+   }
+  },
+  {
+   "n": 13,
+   "say": "10% of 300 is 30.",
+   "ask": "How many chose red?",
+   "look_for": {
+    "right": "b) 60",
+    "mistake": "Choosing 20."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many chose chess?",
+   "look_for": {
+    "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: 32 (40% is 8 × 5%: 8 × 4)",
+    "mistake": "Reading the wrong part of the chart."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the 40% part worth?",
+   "look_for": {
+    "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: 32 (40% is 8 × 5%: 8 × 4)",
+    "mistake": "Writing 40 by reading the percent."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many chose football?",
+   "look_for": {
+    "right": "1: 40 · 2: 120",
+    "mistake": "Writing 20 by reading the percent."
+   }
+  },
+  {
+   "n": 17,
+   "say": "All the parts add up to 100%.",
+   "ask": "What is the missing percent?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writing 80% by adding."
+   }
+  },
+  {
+   "n": 18,
+   "say": "50% is half.",
+   "ask": "How many chose games?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writing 50 by reading the percent."
+   }
+  },
+  {
+   "n": 19,
+   "say": "5 lots of 20% make the whole.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "80 (5 × 16)",
+    "mistake": "Writing 3.2 by dividing."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find each amount out of 200.",
+   "ask": "Which snacks have more than 50 children?",
+   "look_for": {
+    "right": "A (60) and C (70)",
+    "mistake": "Circling only C."
+   }
+  },
+  {
+   "n": 21,
+   "say": "25% is a quarter.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 25% is a quarter of the total: 120 ÷ 4 = 30 people.",
+    "mistake": "Agreeing that 25% means 25 people."
+   }
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "g5-multiply-fractions-by-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply a fraction by a fraction.",
+   "ask": "How do we multiply 2 fractions?",
+   "look_for": {
+    "right": "Multiply the numerators, then multiply the denominators.",
+    "mistake": "Adding the denominators."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 3/5 × 2?",
+   "look_for": {
+    "right": "1: 63 · 2: 6/5 · 3: 3,350 · 4: 3/4",
+    "mistake": "Writing 6/10."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 6/8 in simplest form?",
+   "look_for": {
+    "right": "1: 63 · 2: 6/5 · 3: 3,350 · 4: 3/4",
+    "mistake": "Dividing only the top: 3/8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/3 of 6?",
+   "look_for": {
+    "right": "A: 2 · B: 8/3 · C: 3/20",
+    "mistake": "Writing 18."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 6/40 in simplest form?",
+   "look_for": {
+    "right": "A: 2 · B: 8/3 · C: 3/20",
+    "mistake": "Writing 3/40."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Multiply the numerators, multiply the denominators, then simplify.",
+   "ask": "What is 1/2 × 1/3?",
+   "look_for": {
+    "right": "1/6",
+    "mistake": "Adding: 2/5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The overlap shows the product.",
+   "ask": "What is 1/2 × 1/3?",
+   "look_for": {
+    "right": "1/6",
+    "mistake": "Writing 2/5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Multiply the tops, then the bottoms.",
+   "ask": "What is 2/3 × 4/5?",
+   "look_for": {
+    "right": "8/15",
+    "mistake": "Writing 6/8 by adding."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Shade 1/4 one way and 1/3 the other way.",
+   "ask": "What is 1/4 × 1/3?",
+   "look_for": {
+    "right": "1/12",
+    "mistake": "Writing 1/7."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shade 3/4 one way and 1/2 the other way.",
+   "ask": "What is 3/4 × 1/2?",
+   "look_for": {
+    "right": "3/8",
+    "mistake": "Writing 4/6."
+   }
+  },
+  {
+   "n": 11,
+   "say": "6 is the same as 6/1.",
+   "ask": "What is 2/5 × 6?",
+   "look_for": {
+    "right": "12/5 = 2 2/5",
+    "mistake": "Writing 12/30."
+   }
+  },
+  {
+   "n": 12,
+   "say": "6 and 12 can both be divided by 6.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "Yes. 6/12 = 1/2 (divide by 6).",
+    "mistake": "Saying no because 6/12 looks different."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the area of the rectangle?",
+   "look_for": {
+    "right": "1: 1/8 · 2: 1/15 · 3: a) 8/15 · 4: 4/5 × 2/3 = 8/15 m²",
+    "mistake": "Adding: 1 7/15 m²."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 4/5 × 2/3?",
+   "look_for": {
+    "right": "1: 1/8 · 2: 1/15 · 3: a) 8/15 · 4: 4/5 × 2/3 = 8/15 m²",
+    "mistake": "Writing 6/8 by adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1/5 × 1/2?",
+   "look_for": {
+    "right": "1: 1/10 · 2: 6/36 = 1/6",
+    "mistake": "Writing 2/7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Shade 2/3 one way and 1/2 the other way.",
+   "ask": "What is 2/3 × 1/2?",
+   "look_for": {
+    "right": "2/6",
+    "mistake": "Writing 3/5."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Simplify by dividing by 2.",
+   "ask": "What is 3/8 × 2/5?",
+   "look_for": {
+    "right": "6/40 = 3/20",
+    "mistake": "Writing 5/13."
+   }
+  },
+  {
+   "n": 18,
+   "say": "10 × 5 = 50.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writing 40 by subtracting."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the area of the garden, then 2/3 of it.",
+   "ask": "What area do the flowers cover?",
+   "look_for": {
+    "right": "3/4 × 1/2 = 3/8 m²; 2/3 × 3/8 = 6/24 = 1/4 m²",
+    "mistake": "Stopping at 3/8 m²."
+   }
+  }
+ ]
+}

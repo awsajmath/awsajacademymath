@@ -1,0 +1,194 @@
+{
+ "slug": "g5-fraction-of-an-amount",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a fraction of an amount.",
+   "ask": "How do we find 5/6 of 30?",
+   "look_for": {
+    "right": "Divide by 6 to find one part, then multiply by 5.",
+    "mistake": "Dividing by 5 and multiplying by 6."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 11/4 as a mixed number?",
+   "look_for": {
+    "right": "1: 7 · 2: 3,000 · 3: 2 3/4 · 4: 45",
+    "mistake": "Writing 2 1/4."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "How many minutes from 2:45 to 3:30?",
+   "look_for": {
+    "right": "1: 7 · 2: 3,000 · 3: 2 3/4 · 4: 45",
+    "mistake": "Writing 85 minutes."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 1/3 of 12?",
+   "look_for": {
+    "right": "A: 300 · B: 4 · C: 6",
+    "mistake": "Choosing 36 by multiplying."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Which number is the denominator in 5/6?",
+   "look_for": {
+    "right": "A: 300 · B: 4 · C: 6",
+    "mistake": "Saying 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Divide by the denominator, then multiply by the numerator.",
+   "ask": "What is 1/6 of 30?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Multiplying: 180."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Split 30 into 6 equal parts.",
+   "ask": "What is 30 ÷ 6?",
+   "look_for": {
+    "right": "30 ÷ 6 = 5",
+    "mistake": "Writing 180."
+   }
+  },
+  {
+   "n": 8,
+   "say": "One part is 5, and we need 5 parts.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "5 × 5 = 25",
+    "mistake": "Writing 5, only 1 part."
+   }
+  },
+  {
+   "n": 9,
+   "say": "One part is 176 ÷ 8.",
+   "ask": "What is 3/8 of QR 176?",
+   "look_for": {
+    "right": "176 ÷ 8 = 22. 22 × 3 = 66. QR 66.",
+    "mistake": "Writing QR 22, only 1 part."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Divide by 3, then multiply by 2.",
+   "ask": "What is 2/3 of 36?",
+   "look_for": {
+    "right": "36 ÷ 3 = 12. 12 × 2 = 24.",
+    "mistake": "Writing 12, only 1 part."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Divide by 5, then multiply by 4.",
+   "ask": "What is 4/5 of 300?",
+   "look_for": {
+    "right": "300 ÷ 5 = 60. 60 × 4 = 240.",
+    "mistake": "Writing 60, only 1 part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Divide by 10, then multiply by 7.",
+   "ask": "What is 7/10 of 490 g?",
+   "look_for": {
+    "right": "490 ÷ 10 = 49. 49 × 7 = 343 g.",
+    "mistake": "Writing 49 g."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find half first, then a quarter of what is left.",
+   "ask": "How much does Dora have now?",
+   "look_for": {
+    "right": "1/2 of 120 = 60, so 60 is left. 1/4 of 60 = 15. 60 − 15 = QR 45.",
+    "mistake": "Taking 1/4 of 120 instead of 1/4 of 60."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/4 of 28?",
+   "look_for": {
+    "right": "1: 7 · 2: 60 (96 ÷ 8 = 12, 12 × 5 = 60) · 3: 540 ÷ 9 = 60, 4 × 60 = 240 girls. 540 − 240 = 300 boys. 1/2 of 300 = 150 boys.",
+    "mistake": "Multiplying: 112."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many boys play football?",
+   "look_for": {
+    "right": "1: 7 · 2: 60 (96 ÷ 8 = 12, 12 × 5 = 60) · 3: 540 ÷ 9 = 60, 4 × 60 = 240 girls. 540 − 240 = 300 boys. 1/2 of 300 = 150 boys.",
+    "mistake": "Finding half of the girls."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 3/5 of 200?",
+   "look_for": {
+    "right": "1: 120 (200 ÷ 5 = 40, 40 × 3 = 120) · 2: 200 m (240 ÷ 6 = 40, 40 × 5)",
+    "mistake": "Writing 40, only 1 part."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Divide by 4, then multiply by 3.",
+   "ask": "What is 3/4 of 28?",
+   "look_for": {
+    "right": "21",
+    "mistake": "Writing 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Divide by 5, then multiply by 2.",
+   "ask": "What is 2/5 of 45?",
+   "look_for": {
+    "right": "18 (45 ÷ 5 = 9, 9 × 2 = 18)",
+    "mistake": "Writing 9."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide by 7, then multiply by 3.",
+   "ask": "What is 3/7 of 63?",
+   "look_for": {
+    "right": "a) 27 (63 ÷ 7 = 9, 9 × 3 = 27)",
+    "mistake": "Choosing 9, only 1 part."
+   }
+  },
+  {
+   "n": 20,
+   "say": "One twelfth of 960 is 80.",
+   "ask": "How many 80s make 560?",
+   "look_for": {
+    "right": "7 (960 ÷ 12 = 80, 560 ÷ 80 = 7)",
+    "mistake": "Writing 560 ÷ 12."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check each one.",
+   "ask": "What is 3/4 of 20?",
+   "look_for": {
+    "right": "True. False ( 3/4 of 20 = 15).",
+    "mistake": "Saying true for 16."
+   }
+  }
+ ]
+}

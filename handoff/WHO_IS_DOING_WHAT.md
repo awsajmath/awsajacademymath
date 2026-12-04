@@ -101,3 +101,6 @@ Finished branches: `warmup-audit`, `preskills-pilot`, `regenerate-mockups`, `ans
 - 4 Dec: Tim asked for before/after mockups of 10 simplification ideas (Today button, 3-line Guide, 6-button toolbar, print pack, assessment week list, lesson part bar, one problem per slide, same pictures, stems on slide, pacing as class setting). Coordinator agents are making them.
 - 4 Dec: regen-engine merged to main (new files in lessons/regen/ and handoff/regen-engine/; regen_test 0 failed). Player wiring not built yet.
 - 4 Dec: drive-export merged to main (drive_export.py, drive_blocks.json, test, manifest; uploads nothing; 16 tests OK). Fix block names from Drive before the upload.
+- 4 Dec: alt-account-2 stopped (see handoff/alt-account-2/CONTINUE.md on guide3). Taken over by coordinator sub-sessions on the same branches: guide3 (continue), regen-strands (continue), regen-engine-2 (continue). New branch lesson-errors fixes the lesson errors the guide agents found (not CPV lessons). The other account should not resume these branches.
+- 4 Dec: ops-algebra-strand: report, then move operations and algebra lessons to the end of each grade and add the 8th Intervention strand. It touches pacing, strand and intervention data: other sessions must merge main after it lands.
+- 4 Dec: guide3 merged to main (all 935 lessons).

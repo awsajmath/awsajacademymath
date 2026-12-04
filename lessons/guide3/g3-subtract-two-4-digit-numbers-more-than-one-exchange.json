@@ -1,0 +1,22 @@
+{"slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+ "slides": [
+  {"n": 1, "say": "Today we subtract two 3-digit numbers with more than one exchange.", "ask": "Which column do we start with?", "look_for": {"right": "The ones column.", "mistake": "Takes the smaller digit from the bigger one in each column."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: 40 · 3: 94 · 4: 20 cm", "mistake": "Writes 4 for the 4 in 347: gives the digit, not its value."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 58 + 36?", "look_for": {"right": "1: 32 · 2: 40 · 3: 94 · 4: 20 cm", "mistake": "Writes 84 for 58 + 36: forgets the new ten."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 42 − 18?", "look_for": {"right": "A: 24 · B: 10 · C: ones", "mistake": "Writes 36 for A: takes 2 from 8."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many tens make 1 hundred?", "look_for": {"right": "A: 24 · B: 10 · C: ones", "mistake": "Says we start with the hundreds."}},
+  {"n": 6, "say": "Start with the ones; if there are not enough, exchange 1 from the next column.", "ask": "What happens to the column we take from?", "look_for": {"right": "It has 1 less.", "mistake": "Exchanges but forgets to cross out and write 1 less."}},
+  {"n": 7, "say": "5 ones is not enough to take 8, so I exchange a ten.", "ask": "What is 15 − 8?", "look_for": {"right": "167", "mistake": "Writes 233: takes the smaller digit from the bigger."}},
+  {"n": 8, "say": "There are no tens, so I exchange a hundred first.", "ask": "What is 12 − 9?", "look_for": {"right": "283", "mistake": "Writes 317: takes 2 from 9 and 0 from 1."}},
+  {"n": 9, "say": "500 has no tens and no ones, so I exchange twice.", "ask": "What is 10 − 4?", "look_for": {"right": "326", "mistake": "Writes 474: takes 0 from 4 and 0 from 7."}},
+  {"n": 10, "say": "Let's start with the ones: 1 is not enough to take 8.", "ask": "What is 11 − 8?", "look_for": {"right": "183", "mistake": "Writes 213: takes the smaller digit from the bigger."}},
+  {"n": 11, "say": "Let's check each column for each subtraction.", "ask": "Which subtraction needs 2 exchanges?", "look_for": {"right": "b) 435 − 136 (ones and tens)", "mistake": "Picks c): sees the big number, not the columns."}},
+  {"n": 12, "say": "Tiny says 413 − 234 = 221.", "ask": "Is Tiny right?", "look_for": {"right": "No: Tiny took the smaller digit from the bigger; 413 − 234 = 179.", "mistake": "Says yes: does not check with addition."}},
+  {"n": 13, "say": "Let's find the missing hundreds digit.", "ask": "What is 415 + 417?", "look_for": {"right": "8 (832 − 417 = 415)", "mistake": "Writes 0: takes 4 from 4."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 725 − 436?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 361 for 502 − 263: takes 2 from 3."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 634 − 275?", "look_for": {"right": "1: 359 · 2: 574", "mistake": "Writes 626 for 702 − 128: takes 2 from 8."}},
+  {"n": 17, "say": "Start with the ones: 0 is not enough to take 6.", "ask": "What is 910 − 456?", "look_for": {"right": "454", "mistake": "Writes 546: takes the smaller digit from the bigger."}},
+  {"n": 18, "say": "Work out 803 − 447, then circle it.", "ask": "Which answer is right?", "look_for": {"right": "b) 356", "mistake": "Picks a) 444: takes the smaller digit from the bigger."}},
+  {"n": 19, "say": "Check each subtraction with addition.", "ask": "What is 401 − 276?", "look_for": {"right": "True, False (125), True", "mistake": "Says 401 − 276 = 135 is true: forgets the hundred became 3."}}
+ ]}
