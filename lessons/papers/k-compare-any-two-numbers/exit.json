@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare any two numbers",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_any_two_numbers-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "9 tens ___ 2 tens\n70 ___ 80",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare any two numbers",
+    "url": "lessons/k-compare-any-two-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 tens > 2 tens · 70 < 80",
+   "answer_full": "9 tens > 2 tens · 70 < 80",
+   "work": "<p class=\"big\">9 tens <span class=\"box sm\"></span> 2 tens</p><p class=\"big\">70 <span class=\"box sm\"></span> 80</p>",
+   "teacher": {
+    "introduce": "In this problem we write 2 signs.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Compare_any_two_numbers-exit-2",
+   "n": 2,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "61 ___ 59",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "1.NBT.B.3",
+   "source_lesson": {
+    "title": "Compare any two numbers",
+    "url": "lessons/k-compare-any-two-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "61 > 59",
+   "answer_full": "61 > 59",
+   "work": "<p class=\"big\">61 <span class=\"box sm\"></span> 59</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 61 and 59.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

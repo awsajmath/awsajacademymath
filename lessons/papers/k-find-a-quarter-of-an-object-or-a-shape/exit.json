@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a quarter of an object or a shape",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_a_quarter_of_an_object_or_a_shape-exit-1",
+   "n": 1,
+   "prompt": "Split the rectangle into 4 equal parts. Color a quarter.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Split the rectangle into 4 equal parts. Color a quarter.\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a quarter of an object or a shape",
+    "url": "lessons/k-find-a-quarter-of-an-object-or-a-shape/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 equal parts, 1 colored",
+   "answer_full": "4 equal parts, 1 colored",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 188.0 108\" width=\"188.0\" height=\"108\"><rect x=\"4\" y=\"4\" width=\"180\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.8\" data-cell=\"0\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we split a rectangle and color a quarter.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud; allow a paper rectangle to fold."
+   }
+  },
+  {
+   "id": "K_Find_a_quarter_of_an_object_or_a_shape-exit-2",
+   "n": 2,
+   "prompt": "Is a quarter colored?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is a quarter colored?\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a quarter of an object or a shape",
+    "url": "lessons/k-find-a-quarter-of-an-object-or-a-shape/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 1 of 4 equal parts.",
+   "answer_full": "Yes. 1 of 4 equal parts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 138 138\" width=\"138\" height=\"138\"><rect x=\"4.0\" y=\"4.0\" width=\"65.0\" height=\"65.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"69.0\" y=\"4.0\" width=\"65.0\" height=\"65.0\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4.0\" y=\"69.0\" width=\"65.0\" height=\"65.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"69.0\" y=\"69.0\" width=\"65.0\" height=\"65.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check if a quarter is colored.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

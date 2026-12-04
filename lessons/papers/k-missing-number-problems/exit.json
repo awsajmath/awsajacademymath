@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Missing number problems",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Missing_number_problems-exit-1",
+   "n": 1,
+   "prompt": "Use the number line. Find the missing number.",
+   "kind": "number",
+   "answer_line": "2 + ___ = 9",
+   "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.D.8",
+   "source_lesson": {
+    "title": "Missing number problems",
+    "url": "lessons/k-missing-number-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "7. 2 + 7 = 9",
+   "answer_full": "7. 2 + 7 = 9",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 612 146\" width=\"612\" height=\"146\"><line x1=\"14\" y1=\"86\" x2=\"598\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"26\" y1=\"74\" x2=\"26\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"26\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">0</text><line x1=\"82\" y1=\"74\" x2=\"82\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"82\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">1</text><line x1=\"138\" y1=\"74\" x2=\"138\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"138\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">2</text><line x1=\"194\" y1=\"74\" x2=\"194\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"194\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">3</text><line x1=\"250\" y1=\"74\" x2=\"250\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"250\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">4</text><line x1=\"306\" y1=\"74\" x2=\"306\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"306\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">5</text><line x1=\"362\" y1=\"74\" x2=\"362\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"362\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">6</text><line x1=\"418\" y1=\"74\" x2=\"418\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"418\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">7</text><line x1=\"474\" y1=\"74\" x2=\"474\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"474\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">8</text><line x1=\"530\" y1=\"74\" x2=\"530\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"530\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">9</text><line x1=\"586\" y1=\"74\" x2=\"586\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"586\" y=\"132\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text></svg>",
+   "work": "<p class=\"frame\">2 + <span class=\"box\"></span> = 9</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem 2 + ___ = 9.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; allow a number line."
+   }
+  },
+  {
+   "id": "K_Missing_number_problems-exit-2",
+   "n": 2,
+   "prompt": "9 birds. Some fly away. Now there are 7. Find how many flew away.",
+   "kind": "number",
+   "answer_line": "9 − ___ = 7",
+   "read_aloud": "Say: \"9 birds. Some fly away. Now there are 7. Find how many flew away.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.D.8",
+   "source_lesson": {
+    "title": "Missing number problems",
+    "url": "lessons/k-missing-number-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "2. 9 − 2 = 7",
+   "answer_full": "2. 9 − 2 = 7",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 526 62\" width=\"526\" height=\"62\"><ellipse cx=\"31.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"43.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"50.125,20.875 55.75,24.25 50.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"44.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"89.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"101.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"108.125,20.875 113.75,24.25 108.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"102.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"147.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"159.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"166.125,20.875 171.75,24.25 166.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"160.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"205.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"217.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"224.125,20.875 229.75,24.25 224.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"218.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"263.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"275.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"282.125,20.875 287.75,24.25 282.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"276.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"321.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"333.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"340.125,20.875 345.75,24.25 340.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"334.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"379.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"391.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"398.125,20.875 403.75,24.25 398.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"392.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"437.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"449.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"456.125,20.875 461.75,24.25 456.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"450.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/><ellipse cx=\"495.0\" cy=\"33.25\" rx=\"18.0\" ry=\"12.375000000000002\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"507.375\" cy=\"23.125\" r=\"7.874999999999999\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"514.125,20.875 519.75,24.25 514.125,26.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle data-cell=\"0\" cx=\"508.95\" cy=\"21.55\" r=\"1.8\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"frame\">9 − <span class=\"box\"></span> = 7</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem 9 birds. Some fly away. 7 are left.",
+    "ell": "Read the story aloud.",
+    "tier2": "Read aloud; allow counters."
+   }
+  }
+ ]
+}

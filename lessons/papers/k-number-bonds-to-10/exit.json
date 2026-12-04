@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number bonds to 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Number_bonds_to_10-exit-1",
+   "n": 1,
+   "prompt": "The whole is 10. One part is 3. Find the other part.",
+   "kind": "number",
+   "answer_line": "3 + ___ = 10",
+   "read_aloud": "Say: \"The whole is 10. One part is 3. Find the other part.\" Point to the picture.",
+   "ccss": "K.OA.A.4",
+   "source_lesson": {
+    "title": "Number bonds to 10",
+    "url": "lessons/k-number-bonds-to-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "7. 3 + 7 = 10",
+   "answer_full": "7. 3 + 7 = 10",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 168 164.4\" width=\"168\" height=\"164.4\"><line x1=\"84.0\" y1=\"38\" x2=\"38\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"84.0\" y1=\"38\" x2=\"130\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"84.0\" cy=\"38\" r=\"34\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"84.0\" y=\"50.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">10</text><circle cx=\"38\" cy=\"126.4\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"38\" y=\"138.64000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">3</text><circle cx=\"130\" cy=\"126.4\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">3 + <span class=\"box\"></span> = 10</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find the other part. The whole is 10.",
+    "ell": "Read the question aloud and point to the whole and the part.",
+    "tier2": "Read aloud; allow a ten frame and counters."
+   }
+  },
+  {
+   "id": "K_Number_bonds_to_10-exit-2",
+   "n": 2,
+   "prompt": "8 and 2 are a bond to 10. True or false?",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"8 and 2 are a bond to 10. True or false?\" Point to the picture.",
+   "ccss": "K.OA.A.4",
+   "source_lesson": {
+    "title": "Number bonds to 10",
+    "url": "lessons/k-number-bonds-to-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. 8 + 2 = 10, the frame is full",
+   "answer_full": "True. 8 + 2 = 10, the frame is full",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 76\" width=\"178\" height=\"76\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"21.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"55.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"89.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"106\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"123.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"157.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"21.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"55.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"89.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"106\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"123.0\" cy=\"55.0\" r=\"12.58\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"157.0\" cy=\"55.0\" r=\"12.58\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check: are 8 and 2 a bond to 10?",
+    "ell": "Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the question aloud.",
+    "tier2": "Read aloud; let them touch-count the frame."
+   }
+  }
+ ]
+}

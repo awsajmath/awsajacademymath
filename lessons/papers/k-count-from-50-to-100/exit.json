@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count from 50 to 100",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_from_50_to_100-exit-1",
+   "n": 1,
+   "prompt": "Complete the number track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the number track.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count from 50 to 100",
+    "url": "lessons/k-count-from-50-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "59, 60, 61, 62, 63",
+   "answer_full": "59, 60, 61, 62, 63",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 64\" width=\"442\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">57</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">58</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"376\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we count forwards from 57, past 60.",
+    "say": "“Read it yourself. Say each number as you write it.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; allow the hundred square.",
+    "if_stuck": "Reteach the prerequisite: cross a ten: 39, 40. Build 39 with rods and cubes, add 1 cube, swap 10 cubes for a rod."
+   }
+  },
+  {
+   "id": "K_Count_from_50_to_100-exit-2",
+   "n": 2,
+   "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False\nAfter 79 comes ___ .",
+   "read_aloud": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count from 50 to 100",
+    "url": "lessons/k-count-from-50-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. After 79 comes 80.",
+   "answer_full": "False. After 79 comes 80.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 194 64\" width=\"194\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">77</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">78</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"159.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">79</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">After 79 comes <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we check Noor. Noor says after 79 comes 90.",
+    "say": "“Read it yourself. What comes after 79?”",
+    "ell": "Teach “true” (thumbs up) and “false” (thumbs down) before they start.",
+    "tier2": "Read aloud; let them count along the track.",
+    "if_stuck": "Reteach the prerequisite: cross a ten: 39, 40. Build 39 with rods and cubes, add 1 cube, swap 10 cubes for a rod."
+   }
+  }
+ ]
+}

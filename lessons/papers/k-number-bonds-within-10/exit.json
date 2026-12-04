@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number bonds within 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Number_bonds_within_10-exit-1",
+   "n": 1,
+   "prompt": "The whole is 8. One part is 6. Find the other part.",
+   "kind": "number",
+   "answer_line": "6 + ___ = 8",
+   "read_aloud": "Say: \"The whole is 8. One part is 6. Find the other part.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Number bonds within 10",
+    "url": "lessons/k-number-bonds-within-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "2. 6 + 2 = 8",
+   "answer_full": "2. 6 + 2 = 8",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">8</text><circle data-cell=\"0\" cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">6</text><circle data-cell=\"0\" cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">6 + <span class=\"box\"></span> = 8</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem the whole is 8 and one part is 6.",
+    "ell": "Read the question aloud; point to the whole and the part.",
+    "tier2": "Read aloud; allow counters."
+   }
+  },
+  {
+   "id": "K_Number_bonds_within_10-exit-2",
+   "n": 2,
+   "prompt": "Tiny says 5 + 1 is a bond to 5. Is Tiny right? Circle yes or no.",
+   "kind": "text",
+   "answer_line": "Yes No\n5 + 1 = ___",
+   "read_aloud": "Say: \"Tiny says 5 + 1 is a bond to 5. Is Tiny right? Circle yes or no.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Number bonds within 10",
+    "url": "lessons/k-number-bonds-within-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 5 + 1 = 6, not 5. A bond to 5 is e.g. 4 + 1",
+   "answer_full": "No. 5 + 1 = 6, not 5. A bond to 5 is e.g. 4 + 1",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316.8 48\" width=\"316.8\" height=\"48\"><circle data-cell=\"0\" cx=\"24\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"72\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"120\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"168\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"216\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"292.8\" cy=\"24\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">5 + 1 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny: is 5 + 1 a bond to 5?",
+    "ell": "Read aloud; thumbs up or down before they circle.",
+    "tier2": "Read aloud; let them touch-count the 6 counters."
+   }
+  }
+ ]
+}

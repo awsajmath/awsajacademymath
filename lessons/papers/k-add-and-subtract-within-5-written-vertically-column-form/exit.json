@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract within 5 written vertically (column form)",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Add_subtract_within_5_column-exit-1",
+   "n": 1,
+   "prompt": "Count. Write the answer.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture.",
+   "ccss": "K.OA.A.5",
+   "source_lesson": {
+    "title": "Add and subtract within 5 written vertically (column form)",
+    "url": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 318\" width=\"312\" height=\"318\"><svg x=\"0.0\" y=\"0\" width=\"312.0\" height=\"72.0\" viewBox=\"0 0 312 72\"><circle cx=\"36.0\" cy=\"36.0\" r=\"22.95\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"26.55\" cy=\"27.9\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"44.1\" cy=\"29.25\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"36.0\" cy=\"38.7\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"27.9\" cy=\"46.8\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"45.45\" cy=\"45.45\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"106.0\" cy=\"36.0\" r=\"22.95\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"96.55\" cy=\"27.9\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"114.1\" cy=\"29.25\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"106.0\" cy=\"38.7\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"97.9\" cy=\"46.8\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"115.45\" cy=\"45.45\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"176.0\" cy=\"36.0\" r=\"22.95\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"166.55\" cy=\"27.9\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"184.1\" cy=\"29.25\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"176.0\" cy=\"38.7\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"167.9\" cy=\"46.8\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"185.45\" cy=\"45.45\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"276.0\" cy=\"36.0\" r=\"22.95\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"266.55\" cy=\"27.9\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"284.1\" cy=\"29.25\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"276.0\" cy=\"38.7\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"267.9\" cy=\"46.8\" r=\"2.97\" fill=\"#4a2a10\"/><circle cx=\"285.45\" cy=\"45.45\" r=\"2.97\" fill=\"#4a2a10\"/></svg><svg x=\"89.0\" y=\"86.0\" width=\"134.0\" height=\"232.0\" viewBox=\"0 0 134 232\"><text x=\"116\" y=\"62\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" text-anchor=\"end\">3</text><text x=\"116\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" text-anchor=\"end\">1</text><text x=\"12\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\">+</text><line x1=\"8\" y1=\"152\" x2=\"126\" y2=\"152\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"162\" width=\"56\" height=\"64\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we add 3 cookies and 1 cookie.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow fingers."
+   }
+  },
+  {
+   "id": "K_Add_subtract_within_5_column-exit-2",
+   "n": 2,
+   "prompt": "Count. Write the answer.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture.",
+   "ccss": "K.OA.A.5",
+   "source_lesson": {
+    "title": "Add and subtract within 5 written vertically (column form)",
+    "url": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+    "problem": "Exit 2"
+   },
+   "answer": "2",
+   "answer_full": "2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 318\" width=\"352\" height=\"318\"><svg x=\"0.0\" y=\"0\" width=\"352.0\" height=\"72.0\" viewBox=\"0 0 352 72\"><circle cx=\"36.0\" cy=\"36.0\" r=\"20.25\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"29.25\" cy=\"29.25\" r=\"4.859999999999999\" fill=\"white\" opacity=\"0.8\"/><circle cx=\"106.0\" cy=\"36.0\" r=\"20.25\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"99.25\" cy=\"29.25\" r=\"4.859999999999999\" fill=\"white\" opacity=\"0.8\"/><circle cx=\"176.0\" cy=\"36.0\" r=\"20.25\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"169.25\" cy=\"29.25\" r=\"4.859999999999999\" fill=\"white\" opacity=\"0.8\"/><line x1=\"152.0\" y1=\"12.0\" x2=\"200.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"12.0\" x2=\"152.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"246.0\" cy=\"36.0\" r=\"20.25\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"239.25\" cy=\"29.25\" r=\"4.859999999999999\" fill=\"white\" opacity=\"0.8\"/><line x1=\"222.0\" y1=\"12.0\" x2=\"270.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"12.0\" x2=\"222.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"316.0\" cy=\"36.0\" r=\"20.25\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"309.25\" cy=\"29.25\" r=\"4.859999999999999\" fill=\"white\" opacity=\"0.8\"/><line x1=\"292.0\" y1=\"12.0\" x2=\"340.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"12.0\" x2=\"292.0\" y2=\"60.0\" stroke=\"#d62828\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg><svg x=\"109.0\" y=\"86.0\" width=\"134.0\" height=\"232.0\" viewBox=\"0 0 134 232\"><text x=\"116\" y=\"62\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" text-anchor=\"end\">5</text><text x=\"116\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" text-anchor=\"end\">3</text><text x=\"12\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\">−</text><line x1=\"8\" y1=\"152\" x2=\"126\" y2=\"152\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"162\" width=\"56\" height=\"64\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we take away 3 marbles from 5 marbles.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow fingers."
+   }
+  }
+ ]
+}

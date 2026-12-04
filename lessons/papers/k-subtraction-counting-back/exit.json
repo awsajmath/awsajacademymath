@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtraction - counting back",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Subtraction_counting_back-exit-1",
+   "n": 1,
+   "prompt": "Use the number line. Find 10 − 7.",
+   "kind": "number",
+   "answer_line": "10 − 7 = ___",
+   "read_aloud": "Say: \"Use the number line. Find 10 − 7.\" Point to the picture.",
+   "ccss": "K.OA.A.2, K.OA.A.1",
+   "source_lesson": {
+    "title": "Subtraction - counting back",
+    "url": "lessons/k-subtraction-counting-back/",
+    "problem": "Exit 1"
+   },
+   "answer": "10 − 7 = 3",
+   "answer_full": "10 − 7 = 3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 628 148\" width=\"628\" height=\"148\"><line x1=\"14\" y1=\"86\" x2=\"614\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"26\" y1=\"74\" x2=\"26\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"26\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">2</text><line x1=\"90\" y1=\"74\" x2=\"90\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"90\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">3</text><line x1=\"154\" y1=\"74\" x2=\"154\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"154\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">4</text><line x1=\"218\" y1=\"74\" x2=\"218\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"218\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">5</text><line x1=\"282\" y1=\"74\" x2=\"282\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"282\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">6</text><line x1=\"346\" y1=\"74\" x2=\"346\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"346\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><line x1=\"410\" y1=\"74\" x2=\"410\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"410\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">8</text><line x1=\"474\" y1=\"74\" x2=\"474\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"474\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">9</text><line x1=\"538\" y1=\"74\" x2=\"538\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"538\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">10</text><line x1=\"602\" y1=\"74\" x2=\"602\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"602\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">11</text></svg>",
+   "work": "<p class=\"frame\">10 − 7 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find 10 − 7 by counting back.",
+    "ell": "Frame: “Start at 10. Count back 7. I land on 3.” Point to each jump as you count.",
+    "tier2": "Walk it on a floor number line: stand on 10, step back 7 times. Or a number track and a counter."
+   }
+  },
+  {
+   "id": "K_Subtraction_counting_back-exit-2",
+   "n": 2,
+   "prompt": "Count the jumps from 8 to 4. Complete.",
+   "kind": "number",
+   "answer_line": "8 − ___ = 4",
+   "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture.",
+   "ccss": "K.OA.A.2, K.OA.A.1",
+   "source_lesson": {
+    "title": "Subtraction - counting back",
+    "url": "lessons/k-subtraction-counting-back/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 436 148\" width=\"436\" height=\"148\"><line x1=\"14\" y1=\"86\" x2=\"422\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"26\" y1=\"74\" x2=\"26\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"26\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">3</text><line x1=\"90\" y1=\"74\" x2=\"90\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"90\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">4</text><circle cx=\"90\" cy=\"122.48\" r=\"23.68\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><line x1=\"154\" y1=\"74\" x2=\"154\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"154\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">5</text><line x1=\"218\" y1=\"74\" x2=\"218\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"218\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">6</text><line x1=\"282\" y1=\"74\" x2=\"282\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"282\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><line x1=\"346\" y1=\"74\" x2=\"346\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"346\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">8</text><circle cx=\"346\" cy=\"122.48\" r=\"23.68\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><line x1=\"410\" y1=\"74\" x2=\"410\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"410\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"frame\">8 − <span class=\"box\"></span> = 4</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find 8 − ___ = 4.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud; allow a number track."
+   }
+  }
+ ]
+}

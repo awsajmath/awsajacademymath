@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make equal groups - grouping",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Make_equal_groups_grouping-exit-1",
+   "n": 1,
+   "prompt": "15 counters. Circle groups of 5.",
+   "kind": "number",
+   "answer_line": "___ groups of 5",
+   "read_aloud": "Say: \"15 counters. Circle groups of 5.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Make equal groups - grouping",
+    "url": "lessons/k-make-equal-groups-grouping/",
+    "problem": "Exit 1"
+   },
+   "answer": "3",
+   "answer_full": "3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 322 194\" width=\"322\" height=\"194\"><circle cx=\"33.0\" cy=\"33.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"97.0\" cy=\"33.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"161.0\" cy=\"33.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"225.0\" cy=\"33.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"289.0\" cy=\"33.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"33.0\" cy=\"97.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"97.0\" cy=\"97.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"161.0\" cy=\"97.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"225.0\" cy=\"97.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"289.0\" cy=\"97.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"33.0\" cy=\"161.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"97.0\" cy=\"161.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"161.0\" cy=\"161.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"225.0\" cy=\"161.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"289.0\" cy=\"161.0\" r=\"21.0\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> groups of 5</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we circle groups of 5.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  },
+  {
+   "id": "K_Make_equal_groups_grouping-exit-2",
+   "n": 2,
+   "prompt": "30 counters. Circle groups of 10.",
+   "kind": "number",
+   "answer_line": "___ groups of 10",
+   "read_aloud": "Say: \"30 counters. Circle groups of 10.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Make equal groups - grouping",
+    "url": "lessons/k-make-equal-groups-grouping/",
+    "problem": "Exit 2"
+   },
+   "answer": "3",
+   "answer_full": "3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 188\" width=\"512\" height=\"188\"><circle cx=\"40.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"88.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"136.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"184.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"232.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"280.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"328.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"376.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"424.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"472.0\" cy=\"36.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"40.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"88.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"136.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"184.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"232.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"280.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"328.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"376.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"424.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"472.0\" cy=\"94.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"40.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"88.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"136.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"184.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"232.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"280.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"328.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"376.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"424.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"472.0\" cy=\"152.0\" r=\"16.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> groups of 10</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we circle groups of 10.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  }
+ ]
+}

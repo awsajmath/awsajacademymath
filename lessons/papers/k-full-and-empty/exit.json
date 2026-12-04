@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Full and empty",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Full_and_empty-exit-1",
+   "n": 1,
+   "prompt": "Which can hold the most water? Circle.",
+   "kind": "text",
+   "answer_line": "A B",
+   "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture.",
+   "ccss": "K.MD.A.1",
+   "source_lesson": {
+    "title": "Full and empty",
+    "url": "lessons/k-full-and-empty/",
+    "problem": "Exit 1"
+   },
+   "answer": "B (the bucket)",
+   "answer_full": "B (the bucket)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340.0 192.0\" width=\"340.0\" height=\"192.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"142.0\" viewBox=\"0 0 136 142\"><svg x=\"0.0\" y=\"0.0\" width=\"136.0\" height=\"98.0\" viewBox=\"0 0 136.0 98.0\"><path d=\"M10,10 L10,90.0 L90.0,90.0 L90.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M90.0,30.0 Q122.0,30.0 118.0,50.0 Q114.0,67.6 90.0,66.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"68.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"186.0\" y=\"0\" width=\"154.0\" height=\"192.0\" viewBox=\"0 0 154 192\"><svg x=\"0.0\" y=\"0.0\" width=\"154.0\" height=\"148.0\" viewBox=\"0 0 154.0 148.0\"><polygon points=\"10,25.6 140.0,25.6 120.5,140.0 29.5,140.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\" data-cell=\"0\"/><path d=\"M16,25.6 Q75.0,-22.5 134.0,25.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg><text x=\"77.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare a cup and a bucket.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Full_and_empty-exit-2",
+   "n": 2,
+   "prompt": "Circle the glass that is nearly full.",
+   "kind": "text",
+   "answer_line": "A B C",
+   "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture.",
+   "ccss": "K.MD.A.1",
+   "source_lesson": {
+    "title": "Full and empty",
+    "url": "lessons/k-full-and-empty/",
+    "problem": "Exit 2"
+   },
+   "answer": "B",
+   "answer_full": "B",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 481.0 223.0\" width=\"481.0\" height=\"223.0\"><svg x=\"0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"16.0\" width=\"99.5\" height=\"153.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"177.0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"39.2\" width=\"99.5\" height=\"129.8\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg><svg x=\"354.0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"147.8\" width=\"99.5\" height=\"21.2\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span><span class=\"ch\">C</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find nearly full.",
+    "ell": "Read the words aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

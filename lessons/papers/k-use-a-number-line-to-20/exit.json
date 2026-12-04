@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use a number line to 20",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Use_a_number_line_to_20-exit-1",
+   "n": 1,
+   "prompt": "Count the crayons. Write the number.",
+   "kind": "number",
+   "answer_line": "___ crayons",
+   "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture.",
+   "ccss": "K.CC.A.3",
+   "source_lesson": {
+    "title": "Use a number line to 20",
+    "url": "lessons/k-use-a-number-line-to-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "9",
+   "answer_full": "9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 298\" width=\"270\" height=\"298\"><polygon points=\"6,36 23.0,6 40,36\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,36 79.0,6 96,36\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,36 135.0,6 152,36\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,36 191.0,6 208,36\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"230,36 247.0,6 264,36\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"6,192 23.0,162 40,192\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,192 79.0,162 96,192\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,192 135.0,162 152,192\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,192 191.0,162 208,192\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> crayons</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we count crayons.",
+    "say": "“Read it yourself. Touch each crayon once.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count objects to 10 with 1 touch each. Move each crayon as you count it."
+   }
+  },
+  {
+   "id": "K_Use_a_number_line_to_20-exit-2",
+   "n": 2,
+   "prompt": "The arrow points to 14. Write 1 more and 1 less.",
+   "kind": "text",
+   "answer_line": "1 more is ___ .\n1 less is ___ .",
+   "read_aloud": "Say: \"The arrow points to 14. Write 1 more and 1 less.\" Point to the picture.",
+   "ccss": "K.CC.A.3",
+   "source_lesson": {
+    "title": "Use a number line to 20",
+    "url": "lessons/k-use-a-number-line-to-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "15; 13",
+   "answer_full": "15; 13",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 134\" width=\"680\" height=\"134\"><line x1=\"12\" y1=\"64\" x2=\"668\" y2=\"64\" stroke=\"#222\" stroke-width=\"3.4\"/><polygon points=\"676,64 662,56 662,72\" fill=\"#222\"/><polygon points=\"4,64 18,56 18,72\" fill=\"#222\"/><line x1=\"34.0\" y1=\"48\" x2=\"34.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"34.0\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"95.2\" y1=\"48\" x2=\"95.2\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"95.2\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11</text><line x1=\"156.4\" y1=\"48\" x2=\"156.4\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"156.4\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">12</text><line x1=\"217.6\" y1=\"48\" x2=\"217.6\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"217.6\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">13</text><line x1=\"278.8\" y1=\"48\" x2=\"278.8\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"278.8\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">14</text><line x1=\"340.0\" y1=\"48\" x2=\"340.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"340.0\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">15</text><line x1=\"401.2\" y1=\"48\" x2=\"401.2\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"401.2\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text><line x1=\"462.4\" y1=\"48\" x2=\"462.4\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"462.4\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">17</text><line x1=\"523.6\" y1=\"48\" x2=\"523.6\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"523.6\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">18</text><line x1=\"584.8\" y1=\"48\" x2=\"584.8\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"584.8\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">19</text><line x1=\"646.0\" y1=\"48\" x2=\"646.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"646.0\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><line x1=\"278.8\" y1=\"14\" x2=\"278.8\" y2=\"52\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"278.8,58 269.8,42 287.8,42\" fill=\"#d62828\"/></svg>",
+   "work": "<p class=\"frame\">1 more is <span class=\"box\"></span>.</p><p class=\"frame\">1 less is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we find 1 more and 1 less.",
+    "say": "“Read it yourself. 1 jump forward, 1 jump back.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and hop 1 box forward, then 1 box back."
+   }
+  }
+ ]
+}

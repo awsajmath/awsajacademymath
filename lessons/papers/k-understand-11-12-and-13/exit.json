@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand 11, 12 and 13",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Understand_11_12_and_13-exit-1",
+   "n": 1,
+   "prompt": "How many beads?",
+   "kind": "text",
+   "answer_line": "1 ten and ___ ones. There are ___ .",
+   "read_aloud": "Say: \"How many beads?\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 11, 12 and 13",
+    "url": "lessons/k-understand-11-12-and-13/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 ones. There are 13.",
+   "answer_full": "3 ones. There are 13.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 524 50\" width=\"524\" height=\"50\"><line x1=\"2\" y1=\"25\" x2=\"522\" y2=\"25\" stroke=\"#555\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"63\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"101\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"139\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"177\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"215\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"253\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"291\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"329\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"367\" cy=\"25\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"419\" cy=\"25\" r=\"17\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"457\" cy=\"25\" r=\"17\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"495\" cy=\"25\" r=\"17\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">1 ten and <span class=\"box\"></span> ones. There are <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we count beads.",
+    "say": "“Read it yourself. How many white beads?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count on from 10. Point to a full frame, say “10”, then touch each extra cube: 11, 12, 13."
+   }
+  },
+  {
+   "id": "K_Understand_11_12_and_13-exit-2",
+   "n": 2,
+   "prompt": "Write the number.",
+   "kind": "number",
+   "answer_line": "1 ten and 3 ones is ___ .",
+   "read_aloud": "Say: \"Write the number.\"",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 11, 12 and 13",
+    "url": "lessons/k-understand-11-12-and-13/",
+    "problem": "Exit 2"
+   },
+   "answer": "13",
+   "answer_full": "13",
+   "work": "<p class=\"frame\">1 ten and 3 ones is <span class=\"box\"></span>.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we write 1 ten and 3 ones.",
+    "say": "“Read it yourself. Write the ten first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: write 10 to 13. Lay number card 10, put card 3 over the 0: 13, not 103."
+   }
+  }
+ ]
+}

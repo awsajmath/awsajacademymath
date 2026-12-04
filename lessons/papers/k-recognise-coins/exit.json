@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize coins (dirhams)",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Recognise_coins-exit-1",
+   "n": 1,
+   "prompt": "Circle the 50 dh coin.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the 50 dh coin.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize coins (dirhams)",
+    "url": "lessons/k-recognise-coins/",
+    "problem": "Exit 1"
+   },
+   "answer": "the 50 dh coin (2nd)",
+   "answer_full": "the 50 dh coin (2nd)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 222 70\" width=\"222\" height=\"70\" style=\"min-height:26mm\"><circle cx=\"33\" cy=\"35.0\" r=\"27\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"33\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text><circle cx=\"110\" cy=\"35.0\" r=\"32\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"110\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">50 dh</text><circle cx=\"188\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"188\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the 50 dh coin.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow paper coins."
+   }
+  },
+  {
+   "id": "K_Recognise_coins-exit-2",
+   "n": 2,
+   "prompt": "How many 25 dh coins?",
+   "kind": "number",
+   "answer_line": "___ coins",
+   "read_aloud": "Say: \"How many 25 dh coins?\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize coins (dirhams)",
+    "url": "lessons/k-recognise-coins/",
+    "problem": "Exit 2"
+   },
+   "answer": "2",
+   "answer_full": "2",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 70\" width=\"218\" height=\"70\" style=\"min-height:26mm\"><circle cx=\"36\" cy=\"35.0\" r=\"30\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"36\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">25 dh</text><circle cx=\"109\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"109\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text><circle cx=\"182\" cy=\"35.0\" r=\"30\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"182\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">25 dh</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> coins</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we count the 25 dh coins.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a finger to touch each coin."
+   }
+  }
+ ]
+}

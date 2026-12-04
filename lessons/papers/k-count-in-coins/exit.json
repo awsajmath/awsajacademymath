@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in coins (dirhams)",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_in_coins-exit-1",
+   "n": 1,
+   "prompt": "Count the 10 dh coins. Find the total.",
+   "kind": "number",
+   "answer_line": "___ dirhams",
+   "read_aloud": "Say: \"Count the 10 dh coins. Find the total.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count in coins (dirhams)",
+    "url": "lessons/k-count-in-coins/",
+    "problem": "Exit 1"
+   },
+   "answer": "50 dirhams",
+   "answer_full": "50 dirhams",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 70\" width=\"364\" height=\"70\" style=\"min-height:26mm\"><circle cx=\"34\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"34\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle cx=\"108\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"108\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle cx=\"182\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"182\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle cx=\"256\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"256\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle cx=\"330\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"330\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> dirhams</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count 10 dh coins.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow paper coins."
+   }
+  },
+  {
+   "id": "K_Count_in_coins-exit-2",
+   "n": 2,
+   "prompt": "Which is more? Circle.",
+   "kind": "text",
+   "answer_line": "10 dirhams 4 dirhams",
+   "read_aloud": "Say: \"Which is more? Circle.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count in coins (dirhams)",
+    "url": "lessons/k-count-in-coins/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 dirhams",
+   "answer_full": "10 dirhams",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 70\" width=\"432\" height=\"70\" style=\"min-height:26mm\"><circle cx=\"33\" cy=\"35.0\" r=\"27\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"33\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text><circle cx=\"105\" cy=\"35.0\" r=\"27\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"105\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text><circle cx=\"197\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"197\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text><circle cx=\"265\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"265\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text><circle cx=\"333\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"333\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text><circle cx=\"401\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"401\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">10 dirhams</span><span class=\"ch\">4 dirhams</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find which is more money.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow paper coins."
+   }
+  }
+ ]
+}

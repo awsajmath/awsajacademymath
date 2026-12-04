@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count from 20 to 50",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_from_20_to_50-exit-1",
+   "n": 1,
+   "prompt": "Count forwards. Complete the number track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count from 20 to 50",
+    "url": "lessons/k-count-from-20-to-50/",
+    "problem": "Exit 1"
+   },
+   "answer": "40, 41",
+   "answer_full": "40, 41",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 64\" width=\"318\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">38</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">39</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"283.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">42</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we count forwards across 40.",
+    "say": "“Read it yourself. 1 more each time.”",
+    "ell": "Read the numbers aloud.",
+    "tier2": "Read aloud; allow the grid.",
+    "if_stuck": "Reteach the prerequisite: a new ten. Build 29 with rods and cubes, add 1 cube: 10 cubes make a rod, 30."
+   }
+  },
+  {
+   "id": "K_Count_from_20_to_50-exit-2",
+   "n": 2,
+   "prompt": "Write the number before 44 and the number after 32.",
+   "kind": "text",
+   "answer_line": "Before 44: ___\nAfter 32: ___",
+   "read_aloud": "Say: \"Write the number before 44 and the number after 32.\"",
+   "ccss": "K.CC.A.1, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count from 20 to 50",
+    "url": "lessons/k-count-from-20-to-50/",
+    "problem": "Exit 2"
+   },
+   "answer": "43 · 33",
+   "answer_full": "43 · 33",
+   "work": "<p class=\"frame\">Before 44: <span class=\"box\"></span></p><p class=\"frame\">After 32: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we say the number before and after.",
+    "say": "“Read it yourself. Before, then after.”",
+    "ell": "Read “before” and “after” aloud with the gesture.",
+    "tier2": "Read aloud; let them point on the grid.",
+    "if_stuck": "Reteach the prerequisite: count back from 20. Chant 20 to 10 along a track, pointing to each box."
+   }
+  }
+ ]
+}

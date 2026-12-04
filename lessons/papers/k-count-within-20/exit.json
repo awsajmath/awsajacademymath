@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count within 20",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_within_20-exit-1",
+   "n": 1,
+   "prompt": "Fill in the track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Fill in the track.\" Point to the picture.",
+   "ccss": "K.CC.A.1, K.CC.A.2, K.CC.B.5",
+   "source_lesson": {
+    "title": "Count within 20",
+    "url": "lessons/k-count-within-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "18 and 19",
+   "answer_full": "18 and 19",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 72\" width=\"328\" height=\"72\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"36.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">16</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"100.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">17</text><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"292.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">20</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we fill in the track.",
+    "say": "“Read it yourself. Say each number.”",
+    "ell": "Read the numbers aloud.",
+    "tier2": "Allow a number track.",
+    "if_stuck": "Reteach the prerequisite: count to 20 on a number track, finger on each box, then count back from 20."
+   }
+  },
+  {
+   "id": "K_Count_within_20-exit-2",
+   "n": 2,
+   "prompt": "Count the counters. Write the number.",
+   "kind": "number",
+   "answer_line": "___ counters",
+   "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture.",
+   "ccss": "K.CC.A.1, K.CC.A.2, K.CC.B.5",
+   "source_lesson": {
+    "title": "Count within 20",
+    "url": "lessons/k-count-within-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "15",
+   "answer_full": "15",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 138 124\" width=\"138\" height=\"124\"><rect x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"68\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"81.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"68\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"81.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"68\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"81.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"68\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"81.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"68\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"81.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"94\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"30\" y=\"94\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"56\" y=\"94\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"82\" y=\"94\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"108\" y=\"94\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> counters</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count 15 counters.",
+    "say": "“Read it yourself. Start at 10.”",
+    "ell": "Read it aloud.",
+    "tier2": "Allow counters.",
+    "if_stuck": "Reteach the prerequisite: a full ten frame is 10. Fill a frame with 10 counters, count them once, then say “10” for a full frame."
+   }
+  }
+ ]
+}

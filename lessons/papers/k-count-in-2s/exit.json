@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in 2s",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_in_2s-exit-1",
+   "n": 1,
+   "prompt": "Count in 2s. Complete the track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count in 2s. Complete the track.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count in 2s",
+    "url": "lessons/k-count-in-2s/",
+    "problem": "Exit 1"
+   },
+   "answer": "12, 14, 18",
+   "answer_full": "12, 14, 18",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428 66\" width=\"428\" height=\"66\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">8</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">10</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">16</text><rect x=\"354\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we count on in 2s.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow the number line."
+   }
+  },
+  {
+   "id": "K_Count_in_2s-exit-2",
+   "n": 2,
+   "prompt": "Count back in 2s. Complete the track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count back in 2s. Complete the track.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count in 2s",
+    "url": "lessons/k-count-in-2s/",
+    "problem": "Exit 2"
+   },
+   "answer": "16, 14",
+   "answer_full": "16, 14",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 66\" width=\"358\" height=\"66\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">20</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">18</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"43.08\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">12</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we count back in 2s.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow the number line."
+   }
+  }
+ ]
+}

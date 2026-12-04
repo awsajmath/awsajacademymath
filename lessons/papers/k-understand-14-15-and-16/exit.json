@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand 14, 15 and 16",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Understand_14_15_and_16-exit-1",
+   "n": 1,
+   "prompt": "Write the number.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Write the number.\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 14, 15 and 16",
+    "url": "lessons/k-understand-14-15-and-16/",
+    "problem": "Exit 1"
+   },
+   "answer": "14",
+   "answer_full": "14",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570.0 112.0\" width=\"570.0\" height=\"112.0\"><svg x=\"0\" y=\"0\" width=\"268.0\" height=\"112.0\" viewBox=\"0 0 268 112\"><rect x=\"4\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"30.0\" cy=\"30.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"56\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"82.0\" cy=\"30.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"108\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"134.0\" cy=\"30.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"160\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"186.0\" cy=\"30.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"212\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"238.0\" cy=\"30.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"30.0\" cy=\"82.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"56\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"82.0\" cy=\"82.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"108\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"134.0\" cy=\"82.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"160\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"186.0\" cy=\"82.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"212\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"238.0\" cy=\"82.0\" r=\"19.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/></svg><svg x=\"302.0\" y=\"0\" width=\"268.0\" height=\"112.0\" viewBox=\"0 0 268 112\"><rect x=\"4\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"30.0\" cy=\"30.0\" r=\"19.24\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"56\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"82.0\" cy=\"30.0\" r=\"19.24\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"108\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"134.0\" cy=\"30.0\" r=\"19.24\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"160\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"186.0\" cy=\"30.0\" r=\"19.24\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"212\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"56\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"108\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"160\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"212\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we write 14.",
+    "say": "“Read it yourself. Write the ten first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: write the teen numbers. Lay number card 10, put card 4 over the 0: 14, not 41."
+   }
+  },
+  {
+   "id": "K_Understand_14_15_and_16-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "10 + ___ = 15",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 14, 15 and 16",
+    "url": "lessons/k-understand-14-15-and-16/",
+    "problem": "Exit 2"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "work": "<p class=\"frame\">10 + <span class=\"box\"></span> = 15</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find the missing number.",
+    "say": "“Read it yourself. 15 is 10 and how many?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: parts and the whole. Put 10 red and 5 yellow cubes on a part-whole mat, then push them together: 15."
+   }
+  }
+ ]
+}

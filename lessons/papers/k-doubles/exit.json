@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Doubles",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Doubles-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "Double 3 is ___ .\n3 + 3 = ___",
+   "read_aloud": "Say: \"Complete the sentences.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Doubles",
+    "url": "lessons/k-doubles/",
+    "problem": "Exit 1"
+   },
+   "answer": "Double 3 is 6. 3 + 3 = 6.",
+   "answer_full": "Double 3 is 6. 3 + 3 = 6.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 100\" width=\"140\" height=\"100\"><circle data-cell=\"0\" cx=\"24\" cy=\"24\" r=\"18\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"70\" cy=\"24\" r=\"18\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"116\" cy=\"24\" r=\"18\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"24\" cy=\"76\" r=\"18\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"70\" cy=\"76\" r=\"18\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"116\" cy=\"76\" r=\"18\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">Double 3 is <span class=\"box\"></span>.</p><p class=\"frame\">3 + 3 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we double 3: 2 rows of 3.",
+    "ell": "Read the sentences aloud.",
+    "tier2": "Read aloud; allow counters."
+   }
+  },
+  {
+   "id": "K_Doubles-exit-2",
+   "n": 2,
+   "prompt": "I double a number. I get 8. Find the number.",
+   "kind": "number",
+   "answer_line": "Double ___ is 8.",
+   "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Doubles",
+    "url": "lessons/k-doubles/",
+    "problem": "Exit 2"
+   },
+   "answer": "4. Double 4 is 8 (4 + 4 = 8).",
+   "answer_full": "4. Double 4 is 8 (4 + 4 = 8).",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 96\" width=\"228\" height=\"96\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"48\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"92\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"136\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"180\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"4\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"136\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"180\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">Double <span class=\"box\"></span> is 8.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem double what is 8?",
+    "ell": "Read aloud: “Double ___ is 8.”",
+    "tier2": "Read aloud; allow 8 counters to share."
+   }
+  }
+ ]
+}

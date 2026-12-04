@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Part-whole model",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Part_whole_model-exit-1",
+   "n": 1,
+   "prompt": "The parts are 3 and 5. Write the whole.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"The parts are 3 and 5. Write the whole.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Part-whole model",
+    "url": "lessons/k-part-whole-model/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 is a part. 5 is a part. The whole is 8.",
+   "answer_full": "3 is a part. 5 is a part. The whole is 8.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228.8 198.89999999999998\" width=\"228.8\" height=\"198.89999999999998\"><line x1=\"114.4\" y1=\"50\" x2=\"50\" y2=\"148.89999999999998\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"114.4\" y1=\"50\" x2=\"178.8\" y2=\"148.89999999999998\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"114.4\" cy=\"50\" r=\"46\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"148.89999999999998\" r=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"178.8\" cy=\"148.89999999999998\" r=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"50\" y=\"161.85999999999999\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"178.8\" y=\"161.85999999999999\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the whole: 3 and 5.",
+    "ell": "Read the question aloud; point to the parts and the whole.",
+    "tier2": "Read aloud; allow counters."
+   }
+  },
+  {
+   "id": "K_Part_whole_model-exit-2",
+   "n": 2,
+   "prompt": "The whole is 6. 2 is a part. Find the other part.",
+   "kind": "number",
+   "answer_line": "The other part is ___ .",
+   "read_aloud": "Say: \"The whole is 6. 2 is a part. Find the other part.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Part-whole model",
+    "url": "lessons/k-part-whole-model/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228.8 198.89999999999998\" width=\"228.8\" height=\"198.89999999999998\"><line x1=\"114.4\" y1=\"50\" x2=\"50\" y2=\"148.89999999999998\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"114.4\" y1=\"50\" x2=\"178.8\" y2=\"148.89999999999998\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"114.4\" cy=\"50\" r=\"46\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"148.89999999999998\" r=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"178.8\" cy=\"148.89999999999998\" r=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"114.4\" y=\"62.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"50\" y=\"161.85999999999999\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text></svg>",
+   "work": "<p class=\"frame\">The other part is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find a missing part.",
+    "ell": "Read it aloud. Point to the whole and the part.",
+    "tier2": "Allow 6 counters: move 2 to one part."
+   }
+  }
+ ]
+}

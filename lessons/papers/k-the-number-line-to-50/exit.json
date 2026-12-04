@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The number line to 50",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_The_number_line_to_50-exit-1",
+   "n": 1,
+   "prompt": "Complete the number line: 30, 31, ___, ___, ___, 35.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the number line: 30, 31, ___, ___, ___, 35.\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "The number line to 50",
+    "url": "lessons/k-the-number-line-to-50/",
+    "problem": "Exit 1"
+   },
+   "answer": "32, 33, 34",
+   "answer_full": "32, 33, 34",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 88\" width=\"560\" height=\"88\"><line x1=\"18.0\" y1=\"22\" x2=\"542.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"132.4\" y1=\"9\" x2=\"132.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"230.8\" y1=\"9\" x2=\"230.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"329.2\" y1=\"9\" x2=\"329.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"427.6\" y1=\"9\" x2=\"427.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"526.0\" y1=\"9\" x2=\"526.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"132.4\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">31</text><text x=\"526.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">35</text><rect x=\"199.8\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"298.2\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"396.6\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we fill a number line from 30 to 35.",
+    "say": "“Read it yourself. Touch every mark.”",
+    "ell": "Read the numbers aloud.",
+    "tier2": "Read aloud; let them touch the marks.",
+    "if_stuck": "Reteach the prerequisite: count on in 1s from a number. Walk a floor number line and say each number."
+   }
+  },
+  {
+   "id": "K_The_number_line_to_50-exit-2",
+   "n": 2,
+   "prompt": "A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?",
+   "kind": "text",
+   "answer_line": "It goes up in ___ .",
+   "read_aloud": "Say: \"A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "The number line to 50",
+    "url": "lessons/k-the-number-line-to-50/",
+    "problem": "Exit 2"
+   },
+   "answer": "20, 30. It goes up in 10s.",
+   "answer_full": "20, 30. It goes up in 10s.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 88\" width=\"560\" height=\"88\"><line x1=\"18.0\" y1=\"22\" x2=\"542.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"132.4\" y1=\"9\" x2=\"132.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"230.8\" y1=\"9\" x2=\"230.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"329.2\" y1=\"9\" x2=\"329.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"427.6\" y1=\"9\" x2=\"427.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"526.0\" y1=\"9\" x2=\"526.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"132.4\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">10</text><text x=\"427.6\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"526.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">50</text><rect x=\"199.8\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"298.2\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
+   "work": "<p class=\"frame\">It goes up in <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we fill a number line in 10s.",
+    "say": "“Read it yourself. Look at the first two numbers.”",
+    "ell": "Read “goes up in” aloud.",
+    "tier2": "Read aloud; point to 0 and 10.",
+    "if_stuck": "Reteach the prerequisite: count in 10s to 50. Lay down ten rods 1 at a time: 10, 20, 30, 40, 50."
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent objects",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Represent_objects-exit-1",
+   "n": 1,
+   "prompt": "There are 7 cars. Draw 7 counters.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"There are 7 cars. Draw 7 counters.\" Point to the picture.",
+   "ccss": "K.CC.A.3, K.CC.B.4",
+   "source_lesson": {
+    "title": "Represent objects",
+    "url": "lessons/k-represent-objects/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 counters: 5 on top, 2 below",
+   "answer_full": "7 counters: 5 on top, 2 below",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 278 116\" width=\"278\" height=\"116\"><rect x=\"4\" y=\"4\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"58\" y=\"4\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"112\" y=\"4\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"166\" y=\"4\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"4\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"58\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"58\" y=\"58\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"112\" y=\"58\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"166\" y=\"58\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"58\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw 7 counters.",
+    "say": "“Read it yourself. Fill the top row first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: 1 counter for each object. Put a real counter on each picture, then slide them onto a ten frame."
+   }
+  },
+  {
+   "id": "K_Represent_objects-exit-2",
+   "n": 2,
+   "prompt": "How many counters? Write the number.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture.",
+   "ccss": "K.CC.A.3, K.CC.B.4",
+   "source_lesson": {
+    "title": "Represent objects",
+    "url": "lessons/k-represent-objects/",
+    "problem": "Exit 2"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 248 104\" width=\"248\" height=\"104\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"28.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"52\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"76.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"100\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"124.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"148\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"172.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"196\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"220.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"52\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"100\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"148\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"196\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we write the number.",
+    "say": "“Read it yourself. Write the number.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: count with 1 touch for each object. Put a finger on each counter and say 1 number."
+   }
+  }
+ ]
+}

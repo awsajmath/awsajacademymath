@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Systematic number bonds within 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Systematic_number_bonds_within_10-exit-1",
+   "n": 1,
+   "prompt": "Complete the last 2 bonds to 5.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the last 2 bonds to 5.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Systematic number bonds within 10",
+    "url": "lessons/k-systematic-number-bonds-within-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "1 + 4 = 5 and 0 + 5 = 5",
+   "answer_full": "1 + 4 = 5 and 0 + 5 = 5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 140\" width=\"378\" height=\"140\"><circle cx=\"20\" cy=\"26.0\" r=\"14\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"26.0\" r=\"14\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"26.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"26.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"26.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"210.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">2</text><text x=\"245\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><text x=\"280.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">3</text><text x=\"315\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><text x=\"350.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">5</text><circle cx=\"20\" cy=\"70.0\" r=\"14\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"70.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"70.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"70.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"70.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"190\" y=\"50.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"245\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><rect x=\"260\" y=\"50.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"315\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"330\" y=\"50.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"114.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"114.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"114.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"114.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"114.0\" r=\"14\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"190\" y=\"94.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"245\" y=\"125.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><rect x=\"260\" y=\"94.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"315\" y=\"125.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"330\" y=\"94.0\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we finish the bonds to 5, in order.",
+    "ell": "Read the question aloud; show the staircase gesture for “in order”.",
+    "tier2": "Read aloud; allow 5 real counters."
+   }
+  },
+  {
+   "id": "K_Systematic_number_bonds_within_10-exit-2",
+   "n": 2,
+   "prompt": "Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.\"",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Systematic number bonds within 10",
+    "url": "lessons/k-systematic-number-bonds-within-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. Missing 4 + 0 and 0 + 4",
+   "answer_full": "No. Missing 4 + 0 and 0 + 4",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny's bonds to 4.",
+    "ell": "Read Tiny's list aloud; thumbs up or down before writing.",
+    "tier2": "Read aloud; allow 4 counters to check."
+   }
+  }
+ ]
+}

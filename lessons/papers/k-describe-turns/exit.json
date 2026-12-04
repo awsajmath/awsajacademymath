@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Describe turns",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Describe_turns-exit-1",
+   "n": 1,
+   "prompt": "The arrow turns. What turn is it?",
+   "kind": "text",
+   "answer_line": "a) quarter turn b) half turn c) full turn",
+   "read_aloud": "Say: \"The arrow turns. What turn is it?\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Describe turns",
+    "url": "lessons/k-describe-turns/",
+    "problem": "Exit 1"
+   },
+   "answer": "b) half turn",
+   "answer_full": "b) half turn",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 302 160\" width=\"302\" height=\"160\"><svg x=\"0\" y=\"0\" width=\"116.0\" height=\"116.0\" viewBox=\"0 0 116 116\"><rect x=\"3\" y=\"3\" width=\"110\" height=\"110\" rx=\"12\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"21.7,49.8 63.8,49.8 63.8,42.3 94.3,58.0 63.8,73.7 63.8,66.2 21.7,66.2\" fill=\"#c9ced4\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg><svg x=\"186.0\" y=\"0\" width=\"116.0\" height=\"116.0\" viewBox=\"0 0 116 116\"><rect x=\"3\" y=\"3\" width=\"110\" height=\"110\" rx=\"12\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"94.3,66.2 52.2,66.2 52.2,73.7 21.7,58.0 52.2,42.3 52.2,49.8 94.3,49.7\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg><text x=\"58.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Start</text><text x=\"244.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">End</text><text x=\"151.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#222\">→</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) quarter turn</span><span class=\"ch\">b) half turn</span><span class=\"ch\">c) full turn</span></p>",
+   "teacher": {
+    "introduce": "In this problem we name a turn from start and end.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Describe_turns-exit-2",
+   "n": 2,
+   "prompt": "Complete the sentence. Circle the turn.",
+   "kind": "text",
+   "answer_line": "This is a quarter turn half turn .",
+   "read_aloud": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Describe turns",
+    "url": "lessons/k-describe-turns/",
+    "problem": "Exit 2"
+   },
+   "answer": "quarter turn",
+   "answer_full": "quarter turn",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 198 198\" width=\"198\" height=\"198\"><circle cx=\"99.0\" cy=\"99.0\" r=\"91.2\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"99.0\" cy=\"99.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><polyline points=\"15.4,99.0 15.9,90.3 17.2,81.6 19.5,73.2 22.6,65.0 26.6,57.2 31.4,49.9 36.9,43.1 43.1,36.9 49.9,31.4 57.2,26.6 65.0,22.6 73.2,19.5 81.6,17.2 90.3,15.9 99.0,15.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><polygon points=\"115.0,14.6 92.9,24.8 91.9,6.7\" fill=\"#2f6fd1\" data-cell=\"0\"/><polygon points=\"99.0,106.1 61.5,106.1 61.5,112.5 34.4,99.0 61.5,85.5 61.5,91.9 99.0,91.9\" fill=\"#d9dde2\" stroke=\"#8a929b\" stroke-width=\"2.4\" data-cell=\"0\"/><polygon points=\"91.9,99.0 91.9,61.5 85.5,61.5 99.0,34.4 112.5,61.5 106.1,61.5 106.1,99.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">This is a <span class=\"pick\">quarter turn</span> <span class=\"pick\">half turn</span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we use the stem.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "1 less",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_1_less-exit-1",
+   "n": 1,
+   "prompt": "Take 1 cube away.",
+   "kind": "number",
+   "answer_line": "1 less than 6 is ___ .",
+   "read_aloud": "Say: \"Take 1 cube away.\" Point to the picture.",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 less",
+    "url": "lessons/k-1-less/",
+    "problem": "Exit 1"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 256\" width=\"160\" height=\"256\"><rect x=\"10\" y=\"208\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"10\" y=\"168\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"10\" y=\"128\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"10\" y=\"88\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"10\" y=\"48\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"10\" y=\"8\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"5 4\" data-cell=\"0\"/><rect x=\"110\" y=\"8\" width=\"40\" height=\"40\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><path d=\"M56,28.0 L102,28.0\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"106,28.0 94,20.0 94,36.0\" fill=\"#d62828\"/></svg>",
+   "work": "<p class=\"frame\">1 less than 6 is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we take 1 cube away.",
+    "say": "“Read it yourself. Take 1 away.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count back 1. Build a tower, lift 1 cube off, and count what is left."
+   }
+  },
+  {
+   "id": "K_1_less-exit-2",
+   "n": 2,
+   "prompt": "Find 1 less than 9.",
+   "kind": "number",
+   "answer_line": "1 less than 9 is ___ .",
+   "read_aloud": "Say: \"Find 1 less than 9.\"",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 less",
+    "url": "lessons/k-1-less/",
+    "problem": "Exit 2"
+   },
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\">1 less than 9 is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find 1 less than 9.",
+    "say": "“Read it yourself. What comes before 9?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the number before. Chant back along a 0 to 10 track, pointing to each box."
+   }
+  }
+ ]
+}

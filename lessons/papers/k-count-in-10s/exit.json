@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in 10s",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_in_10s-exit-1",
+   "n": 1,
+   "prompt": "Fill the track. Count back in 10s.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 10s",
+    "url": "lessons/k-count-in-10s/",
+    "problem": "Exit 1"
+   },
+   "answer": "30, 20",
+   "answer_full": "30, 20",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 68\" width=\"358\" height=\"68\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">50</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">40</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"319.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we count back in 10s.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; allow ten frames."
+   }
+  },
+  {
+   "id": "K_Count_in_10s-exit-2",
+   "n": 2,
+   "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture.",
+   "ccss": "K.CC.A.1, 2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 10s",
+    "url": "lessons/k-count-in-10s/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
+   "answer_full": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 68\" width=\"358\" height=\"68\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">6</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"44.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">16</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we count in 10s from 6.",
+    "ell": "Read aloud. Teach “will Sam say” as “does Sam say”.",
+    "tier2": "Read aloud; let them fill the track first."
+   }
+  }
+ ]
+}

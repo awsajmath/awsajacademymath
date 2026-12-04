@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compose shapes from smaller shapes",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compose_shapes-exit-1",
+   "n": 1,
+   "prompt": "Circle the shape the 2 triangles make.",
+   "kind": "text",
+   "answer_line": "rectangle circle",
+   "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture.",
+   "ccss": "K.G.B.6",
+   "source_lesson": {
+    "title": "Compose shapes from smaller shapes",
+    "url": "lessons/k-compose-shapes-from-smaller-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "rectangle",
+   "answer_full": "rectangle",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 466.0 80.0\" width=\"466.0\" height=\"80.0\"><svg x=\"0\" y=\"0\" width=\"140.0\" height=\"80.0\" viewBox=\"0 0 140 80\"><polygon points=\"10.0,10.0 130.0,10.0 10.0,70.0\" fill=\"#f9cfe0\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg><svg x=\"156.0\" y=\"0\" width=\"36.0\" height=\"50.0\" viewBox=\"0 0 36 50\"><text x=\"18\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text></svg><svg x=\"208.0\" y=\"0\" width=\"140.0\" height=\"80.0\" viewBox=\"0 0 140 80\"><polygon points=\"130.0,10.0 130.0,70.0 10.0,70.0\" fill=\"#f9cfe0\" stroke=\"#222\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg><svg x=\"364.0\" y=\"0\" width=\"36.0\" height=\"50.0\" viewBox=\"0 0 36 50\"><text x=\"18\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text></svg><svg x=\"416.0\" y=\"0\" width=\"50.0\" height=\"60.0\" viewBox=\"0 0 50 60\"><text x=\"25\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">?</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">rectangle</span><span class=\"ch\">circle</span></p>",
+   "teacher": {
+    "introduce": "In this problem 2 triangles make a larger shape.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow 2 paper triangles."
+   }
+  },
+  {
+   "id": "K_Compose_shapes-exit-2",
+   "n": 2,
+   "prompt": "Count the squares in the rectangle.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture.",
+   "ccss": "K.G.B.6",
+   "source_lesson": {
+    "title": "Compose shapes from smaller shapes",
+    "url": "lessons/k-compose-shapes-from-smaller-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 80\" width=\"260\" height=\"80\"><polygon points=\"10.0,10.0 250.0,10.0 250.0,70.0 10.0,70.0\" fill=\"white\" stroke=\"none\"/><polygon points=\"10.0,10.0 70.0,10.0 70.0,70.0 10.0,70.0\" fill=\"none\" stroke=\"#6b7782\" stroke-width=\"2.6\" stroke-dasharray=\"8 6\"/><polygon points=\"70.0,10.0 130.0,10.0 130.0,70.0 70.0,70.0\" fill=\"none\" stroke=\"#6b7782\" stroke-width=\"2.6\" stroke-dasharray=\"8 6\"/><polygon points=\"130.0,10.0 190.0,10.0 190.0,70.0 130.0,70.0\" fill=\"none\" stroke=\"#6b7782\" stroke-width=\"2.6\" stroke-dasharray=\"8 6\"/><polygon points=\"190.0,10.0 250.0,10.0 250.0,70.0 190.0,70.0\" fill=\"none\" stroke=\"#6b7782\" stroke-width=\"2.6\" stroke-dasharray=\"8 6\"/><polygon points=\"10.0,10.0 250.0,10.0 250.0,70.0 10.0,70.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we count the squares in a rectangle.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow a counter in each square."
+   }
+  }
+ ]
+}
