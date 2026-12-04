@@ -771,7 +771,7 @@
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
-        var first = t.from0 ? ri(r, 0, 1) * s : ri(r, t.cross ? 1 : 2, Math.floor(cap / s) - len) * s;
+        var first = t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
         if (seq[len - 1] > cap) continue;

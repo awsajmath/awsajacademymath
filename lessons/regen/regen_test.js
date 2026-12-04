@@ -148,7 +148,7 @@ const solve = {
     const cap = Math.max(step * 12, { PK: 10, K: 20, G1: 120, G2: 1000, G3: 1000, G4: 100000, G5: 1000000 }[p.grade]);
     const unit = step < 10 ? (cap <= 20 ? 10 : 100) : step < 100 ? 1000 : step < 1000 ? 10000 : 100000;
     const cross = Math.floor(lo / unit) !== Math.floor(hi / unit) && unit < cap ? 1 : 0;
-    return { answer: ans, score: [lo % step ? 1 : 0, cross, back ? 1 : 0, lo <= step ? 0 : 1] };
+    return { answer: ans, score: [lo % step ? 1 : 0, cross, back ? 1 : 0, lo <= 2 * step ? 0 : 1] };
   },
   numwords(p) {
     const n = parseWords(p.frame);
