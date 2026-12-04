@@ -51,6 +51,30 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | pk-create-own-maps-and-plans-from-story-situations | 14 | Built page says "Draw the way to Grandma's house"; the def says "Circle where the map leads" (stale page?). |
 | all PK4 | You Do answers, Warm-up answers | In screenshots the answers slides show no circled answers (may be revealed on click; check). |
 
+### Added by the G1 full read (picture checks)
+**Build bug (likely many lessons):** a raw "<" and stacked fractions are lost when the page is built. The def for g1-the-5-and-10-times-tables has `choices(["<", ">", "="])` and "Circle <, > or =.", but slide 11 shows "Circle or =." and only "> =" (the right answer "<" is missing). Same pattern in g1_the_5_times_table.py and g4_customary_length_and_weight.py, and the G2 "Compare. Write or =." slides. Fractions lose their bar: "1 4" for 1/4 (g1-find-a-quarter 7 to 12, 15 to 18), "1 2 of 8" (g1-find-a-half 7 to 10, 16, 20), "1 3 of 9" (g1-find-a-third), "4 4 3 5 5 4" (g1-count-in-fractions-up-to-a-whole 17).
+
+| lesson | slide(s) | problem |
+|---|---|---|
+| g1-shape-patterns-with-turns | 19 | Answer "flag turned to 270 (pointing left)" is wrong: at 270 the flag points up; the 3rd flag points left. |
+| g1-block-diagrams | 12, 16 | "Use the table" / "Use the tally chart" but no table or tally chart is on the slide (data only in the notes); not doable as shown. |
+| g1-interpret-pictograms-2-5-and-10 | 17 to 19 | Half symbols drawn as full circles with a line; they read as whole (golf 20, not 15). |
+| g1-add-two-2-digit-numbers-not-across-a-10 | 12, 20 | Khalid's bar shows 10 + 3 (the 13 more), not his 25; label cut off "Khalid: 13 mo". |
+| g1-introduction-to-parts-and-whole | 10 | "Find the whole" already prints 15 in the whole circle. |
+| g1-describe-movement | 13, 14 (You Do 5) | Answer "c) both" but no a/b/c choices. |
+| g1-measure-in-litres | Warm-up 3, Check B | Answers "b) 20", "b) 8" but no lettered choices. |
+| g1-hours-in-a-day | 14, 15; Check C | You Do item 2 has no question text; Check C answer reads "moon up". |
+| g1-the-2-times-table | 13, 14 | You Do item 2 has no instruction text. |
+| g1-count-vertices-on-3d-shapes (9), g1-write-numbers-to-100-in-expanded-form (11, 24), g1-tell-the-time-to-5-minutes (Warm-up 3, Check C) | | The answer is printed on the slide. |
+| g1-tell-time-to-the-hour | all | Title says "to the hour" but the lesson teaches "minutes to" the hour. |
+| g1-measure-in-kilograms | 11, 19 | "Complete the number line" but shows a sequence, not a line. |
+| g1-subtract-two-2-digit-numbers-across-a-10 | 22 | "33 − 17 =" with no answer box. |
+| g1-use-a-place-value-chart | You Do answers | "7 tens and 1 ones". |
+| g1-non-unit-fractions | You Do item 3 | Opening quote mark on its own line. |
+| several G1 | answers | Answer stems cut off: "Both sides are the", "The dots do not", "When I fold it, the sides do not". |
+| many G1 | You Do | Slides show only instructions, no numbers or pictures (work is on the printed sheet). |
+| all grades | Check answers, Exit | Slides say "tick" (UK; US "check"). The guide's stock lines follow the slides ("Tick each answer ...", about 800 lines); change slides and guide together. |
+
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
 |---|---|---|
