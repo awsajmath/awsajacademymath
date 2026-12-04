@@ -34,7 +34,7 @@
    "ask": "What is 3/7 in fourteenths?",
    "look_for": {
     "right": "5: 3/7 < 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )",
-    "mistake": "Writes 3/14 for B: changes the denominator but not the numerator."
+    "mistake": "Writes 3/14 for 6: changes the denominator but not the numerator."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is 7/12 greater than 1/2?",
    "look_for": {
     "right": "5: 3/7 < 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )",
-    "mistake": "Saying no because 7/12 looks small."
+    "mistake": "Says No for 7: thinks twelfths are small, so 7/12 is less than 1/2."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Fifths are bigger than eighths.",
+   "say": "The numerators are the same, so look at the denominators.",
    "ask": "Which is greater, 3/5 or 3/8?",
    "look_for": {
     "right": "3/5 > 3/8",
@@ -97,7 +97,7 @@
    "ask": "Which is smallest?",
    "look_for": {
     "right": "2/9 , 2/5 , 2/3",
-    "mistake": "Ordering 2/3, 2/5, 2/9."
+    "mistake": "Writes 2/3, 2/5, 2/9: thinks a bigger denominator means a bigger fraction."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Fourths are bigger than fifths.",
+   "say": "Let's check Tiny's reason with the fraction bars.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Fourths are bigger than fifths, so 1/4 > 1/5 .",
@@ -142,7 +142,7 @@
    "ask": "Which is smallest, 3/8, 3/11 or 3/5?",
    "look_for": {
     "right": "1: 4/7 < 4/5 ; 3/10 > 3/11 · 2: 3/11 , 3/8 , 3/5",
-    "mistake": "Ordering 3/5, 3/8, 3/11 for smallest to greatest."
+    "mistake": "Writes 3/5, 3/8, 3/11: thinks a bigger denominator means a bigger fraction."
    }
   }
  ]
