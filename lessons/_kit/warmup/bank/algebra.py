@@ -156,7 +156,7 @@ def g_rule(grade, level, rng):
     if sup:
         cells = [str(x) for x in seq[:3]] + ['?']
         ans = seq[3]
-        return mk('rule', grade, level, f'The rule is {opw}. What comes next?', dig(ans),
+        return mk('rule', grade, level, 'What comes next?', dig(ans),
                   P.jump_track(cells, op), calc=dict(seq=seq[:3], op=op.split()[0], k=int(op.split()[1]), find=4),
                   steps=[(f'The rule is {opw}.', op), (f'Start at the last number, {seq[2]}.', str(seq[2])),
                          (f'{seq[2]} {op} = {ans}.', str(ans))],
@@ -276,16 +276,15 @@ def g_orderops(grade, level, rng):
 def g_writeexpr(grade, level, rng):
     sup = level == 'Support'
     if sup:
-        a, b, m = rng.randint(1, 4), rng.randint(1, 4), rng.randint(2, 3)
-        right = f'{m} × ({a} + {b})'
-        a_ = choice(rng, right, [f'{m} × {a} + {b}', f'{a} + {b} × {m}'])
-        return mk('writeexpr', grade, level, f'Which one means: add {a} and {b}, then multiply by {m}?', a_,
-                  P.groups_sum(m, a, b), calc=dict(form='addmul', a=a, b=b, m=m, opts=a_['options']),
-                  steps=[(f'Add {a} and {b} first: write it in brackets.', f'({a} + {b})'), (f'Then multiply by {m}.', f'{m} × ({a} + {b})'),
-                         (f'The answer is {right}.', right)],
-                  mistakes=f'No brackets: {m} × {a} + {b} multiplies only the {a}.',
-                  say=f'{m} groups. Each group has {a} red and {b} blue.', stuck='Circle one group. Write what is in it. Then count the groups.',
-                  ell='Point: "add" then "times". Accept pointing to the answer.', tier2='Build the groups with counters.')
+        a, b, m = rng.randint(1, 3), rng.randint(1, 3), rng.randint(2, 3)
+        v = (a + b) * m
+        return mk('writeexpr', grade, level, f'Add {a} and {b}, then multiply by {m}.', dig(v),
+                  P.groups_sum(m, a, b), calc=dict(form='addmul_v', a=a, b=b, m=m),
+                  steps=[(f'Add {a} and {b} first: brackets.', f'({a} + {b}) = {a + b}'), (f'Then multiply by {m}.', f'{m} × {a + b} = {v}'),
+                         (f'{m} × ({a} + {b}) = {v}.', str(v))],
+                  mistakes=f'{a + b * m}: multiplied only the {b}. {a * m + b}: multiplied only the {a}.',
+                  say=f'{m} groups. Each group has {a} red and {b} blue.', stuck='Circle one group. Count it. Then count the groups.',
+                  ell='Point: "add" then "times".', tier2='Build the groups with counters.')
     t = rng.choice(['addmul', 'submul', 'times'])
     if t == 'times':
         x, y, m = rng.randint(1200, 19999), rng.randint(100, 999), rng.randint(2, 9)
@@ -321,8 +320,8 @@ def g_pairs(grade, level, rng):
     if sup:
         n = rng.randint(6, 10); a = rng.randint(2, n - 2); b = n - a
         x, y = rng.sample(['a', 'b', 'x', 'y', 'p', 'q'], 2) if False else ('a', 'b')
-        return mk('pairs', grade, level, f'a + b = {n} and a = {a}. Find b.', dig(b, prefix='b ='),
-                  P.bar([(a, str(a), '#d6ecd0'), (b, 'b', '#fdeebd')], str(n), 380 / n), calc=dict(op='+', n=n, a=a),
+        return mk('pairs', grade, level, f'a + b = {n}. Find b.', dig(b, prefix='b ='),
+                  P.bar([(a, str(a), '#d6ecd0'), (b, 'b', '#fdeebd')], str(n), 1), calc=dict(op='+', n=n, a=a),
                   steps=[(f'The whole is {n}. One part is {a}.', f'{n} = {a} + b'), (f'Take {a} from {n}.', f'{n} − {a} = {b}'), (f'b = {b}.', str(b))],
                   mistakes=f'{n + a}: added instead of finding the other part.',
                   say=f'The bar is {n}. One part is {a}. What is the other part?', stuck=f'Count on from {a} to {n} on your fingers or a number line.',
@@ -359,30 +358,27 @@ def g_pairs(grade, level, rng):
 def g_formeq(grade, level, rng):
     sup = level == 'Support'
     if sup:
-        k, c = rng.sample(range(1, 5), 2); k = max(k, 2) if k == 1 and c != 2 else k
-        if k == c: k = c + 1
+        k, c = rng.sample(range(1, 4), 2)
         x = rng.randint(2, 5); tot = k * x + c
-        right = f'{k}x + {c} = {tot}'
-        a_ = choice(rng, right, [f'{c}x + {k} = {tot}', f'{k + c}x = {tot}'])
-        return mk('formeq', grade, level, '1 cube is x and 1 counter is 1. Which equation is it?', a_,
-                  P.cubes_counters(k, c, tot), calc=dict(form='cubes', k=k, c=c, tot=tot, opts=a_['options']),
-                  steps=[(f'Count the cubes: {k} cubes is {k}x.', f'{k}x'), (f'Count the counters: {c}.', f'+ {c}'),
-                         (f'They make {tot}.', f'= {tot}'), (f'The answer is {right}.', right)],
-                  mistakes=f'{c}x + {k}: mixed up cubes and counters. {k + c}x: counted the counters as cubes.',
-                  say='Cubes are x. Counters are 1. Count each kind.', stuck='Sort the cubes and the counters into two groups first.',
+        eq = f'?x + {c} = {tot}'
+        return mk('formeq', grade, level, eq, dig(k), P.cubes_counters(k, c),
+                  calc=dict(form='cubes_d', k=k, c=c), read=f'What number goes before x? Question x plus {c} equals {tot}.',
+                  steps=[('Each cube is x. Count the cubes.', f'{k} cubes'), (f'{k} cubes is {k}x.', f'{k}x + {c} = {tot}'), (f'The answer is {k}.', str(k))],
+                  mistakes=f'{c}: counted the counters, not the cubes. {k + c}: counted everything.',
+                  say='Each cube is x. Each counter is 1. How many cubes?', stuck='Sort the cubes and the counters into two groups first.',
                   ell='Point: "cube, x". Point: "counter, 1".', tier2='Use real cubes and counters.')
-    t = rng.choice(['bar', 'think'])
+    t = rng.choice(['bags', 'think'])
     v = rng.choice(VARS)
-    if t == 'bar':
+    if t == 'bags':
         k, x = rng.randint(3, 6), rng.randint(4, 12); tot = k * x
         right = f'{k}{v} = {tot}'
         a_ = choice(rng, right, [f'{v} + {k} = {tot}', f'{tot}{v} = {k}'])
-        return mk('formeq', grade, level, 'Which equation matches the bar model?', a_,
-                  P.bar([(1, v, '#d6ecd0')] * k, str(tot), 380 / k), calc=dict(form='bar', k=k, tot=tot, v=v, opts=a_['options']),
-                  steps=[(f'There are {k} equal parts. Each part is {v}.', f'{k} × {v}'), (f'{k} × {v} is written {k}{v}.', f'{k}{v}'),
+        return mk('formeq', grade, level, f'{k} bags hold {v} dates each. There are {tot} dates. Which equation is it?', a_,
+                  calc=dict(form='bar', k=k, tot=tot, v=v, opts=a_['options']),
+                  steps=[(f'There are {k} bags. Each bag is {v}.', f'{k} × {v}'), (f'{k} × {v} is written {k}{v}.', f'{k}{v}'),
                          (f'The whole is {tot}.', f'{k}{v} = {tot}'), (f'The answer is {right}.', right)],
-                  mistakes=f'{v} + {k}: added the number of parts. {tot}{v} = {k}: swapped the numbers.',
-                  say=f'How many parts? Each part is {v}.', stuck='Count the parts. Say "groups of".')
+                  mistakes=f'{v} + {k}: added the number of bags. {tot}{v} = {k}: swapped the numbers.',
+                  say=f'How many bags? Each bag is {v}.', stuck='Draw a bar with one box for each bag.')
     k, c = rng.randint(2, 6), rng.randint(1, 9); x = rng.randint(2, 9); tot = k * x + c
     right = f'{k}{v} + {c} = {tot}'
     a_ = choice(rng, right, [f'{k} + {c}{v} = {tot}', f'{v} + {k} + {c} = {tot}'])
@@ -397,15 +393,17 @@ def g_formeq(grade, level, rng):
 def g_formexpr(grade, level, rng):
     sup = level == 'Support'
     if sup:
-        k, c = rng.sample(range(1, 5), 2)
-        right = f'{k}x + {c}' if k > 1 else f'x + {c}'
-        w1 = f'{c}x + {k}' if c > 1 else f'x + {k}'
-        a_ = choice(rng, right, [w1, f'{k + c}x'])
-        return mk('formexpr', grade, level, '1 cube is x and 1 counter is 1. Which expression is it?', a_,
-                  P.cubes_counters(k, c), calc=dict(form='cubes', k=k, c=c, opts=a_['options']),
-                  steps=[(f'Count the cubes: {k}.', f'{k}x' if k > 1 else 'x'), (f'Count the counters: {c}.', f'+ {c}'), (f'The answer is {right}.', right)],
-                  mistakes=f'{w1}: mixed up cubes and counters. {k + c}x: counted the counters as cubes.',
-                  say='Cubes are x. Counters are 1.', stuck='Sort the cubes and the counters first.',
+        k, c = rng.sample(range(1, 4), 2)
+        ask = rng.choice(['k', 'c'])
+        ex = f'?x + {c}' if ask == 'k' else (f'{k}x + ?' if k > 1 else 'x + ?')
+        ans = k if ask == 'k' else c
+        return mk('formexpr', grade, level, ex, dig(ans), P.cubes_counters(k, c),
+                  calc=dict(form='cubes_d', k=k, c=c, ask=ask),
+                  read=f'Each cube is x. Each counter is 1. What number goes in the question mark? {spoken(ex)}',
+                  steps=[(f'Count the cubes: {k}.', f'{k}x' if k > 1 else 'x'), (f'Count the counters: {c}.', f'+ {c}'),
+                         (f'The expression is {k}x + {c}. The answer is {ans}.', str(ans))],
+                  mistakes=f'{c if ask == "k" else k}: mixed up cubes and counters. {k + c}: counted everything.',
+                  say='Each cube is x. Each counter is 1.', stuck='Sort the cubes and the counters first.',
                   ell='Point: "cube, x". Point: "counter, 1".', tier2='Use real cubes and counters.')
     t = rng.choice(['more', 'times', 'simplify', 'less'])
     v = rng.choice(['s', 'h', 'n', 'm', 'y'])
@@ -493,13 +491,13 @@ def g_solve1(grade, level, rng):
         if t == 'add':
             a, x = rng.randint(2, 6), rng.randint(2, 9); b = a + x
             eq = f'{v} + {a} = {b}'
-            pic = P.bar([(x, v, '#d6ecd0'), (a, str(a), '#fdeebd')], str(b), 380 / b)
+            pic = P.bar([(x, v, '#d6ecd0'), (a, str(a), '#fdeebd')], str(b), 1)
             st = [(f'{b} is the whole. {a} is one part.', f'{v} + {a} = {b}'), (f'Undo + {a}: subtract {a}.', f'{b} − {a} = {x}'), (f'{v} = {x}.', str(x))]
             mis = f'{a + b}: added, not subtracted.'
         else:
             k, x = rng.randint(2, 4), rng.randint(2, 6); b = k * x
             eq = f'{k}{v} = {b}'
-            pic = P.bar([(1, v, '#d6ecd0')] * k, str(b), 360 / k)
+            pic = P.bar([(1, v, '#d6ecd0')] * k, str(b), 1)
             st = [(f'{k}{v} means {k} equal parts make {b}.', f'{k} × {v} = {b}'), (f'Undo × {k}: divide by {k}.', f'{b} ÷ {k} = {x}'), (f'{v} = {x}.', str(x))]
             mis = f'{b - k}: subtracted, not divided.'
         return mk('solve1', grade, level, f'Solve {eq}.', dig(x, prefix=f'{v} ='), pic, calc=dict(eq=eq, v=v), steps=st, mistakes=mis,
@@ -556,7 +554,7 @@ def g_twounk(grade, level, rng):
     if sup:
         b, d = rng.randint(2, 6), rng.randint(1, 4)
         tot = 2 * b + d
-        return mk('twounk', grade, level, f'a + b = {tot} and a is {d} more than b. Find b.', dig(b, prefix='b ='),
+        return mk('twounk', grade, level, f'a is {d} more than b. Find b.', dig(b, prefix='b ='),
                   P.two_bars(b, d, tot), calc=dict(form='diff', tot=tot, d=d, want='b'),
                   steps=[(f'Take away the extra {d}.', f'{tot} − {d} = {tot - d}'), ('Now the 2 bars are equal. Halve.', f'{tot - d} ÷ 2 = {b}'), (f'b = {b}.', str(b))],
                   mistakes=f'{(tot) // 2}: halved first. {b + d}: found a, not b.',
@@ -640,7 +638,7 @@ def g_twoseq(grade, level, rng):
     B = [k2 * i for i in range(n)]
     if sup or rng.random() < .4:
         cells_b = [str(x) for x in B[:-1]] + ['?']
-        return mk('twoseq', grade, level, f'Both start at 0. What number goes in the ? box?', dig(B[-1]),
+        return mk('twoseq', grade, level, 'What goes in the ? box?', dig(B[-1]),
                   P.two_rows([(f'Add {k1}', [str(x) for x in A]), (f'Add {k2}', cells_b)]), calc=dict(form='next', k1=k1, k2=k2, n=n),
                   steps=[(f'The bottom rule is add {k2}.', f'+ {k2}'), (f'{B[-2]} + {k2} = {B[-1]}.', str(B[-1])), (f'The answer is {B[-1]}.', str(B[-1]))],
                   mistakes=f'{B[-2] + k1}: used the top rule. {A[-1]}: copied the top row.',
@@ -662,12 +660,14 @@ def g_ratiosym(grade, level, rng):
     if sup or rng.random() < .35:
         (k1, c1, n1), (k2, c2, n2) = rng.sample(SHAPES, 2)
         a, b = rng.sample(range(1, 7 if sup else 9), 2)
+        ask = rng.choice([0, 1])
+        ex = f'{n1} : {n2} = ' + (f'? : {b}' if ask == 0 else f'{a} : ?')
+        ans = (a, b)[ask]
         right = f'{a} : {b}'
-        a_ = choice(rng, right, [f'{b} : {a}', f'{a} : {a + b}'])
-        return mk('ratiosym', grade, level, f'Write the ratio of {n1} to {n2}.', a_, P.token_rows([(k1, c1, a), (k2, c2, b)]),
-                  calc=dict(form='pic', first=k1, second=k2, opts=a_['options']),
-                  steps=[(f'Count the {n1}.', str(a)), (f'Count the {n2}.', str(b)), (f'{n1} first, then {n2}.', right), (f'The answer is {right}.', right)],
-                  mistakes=f'{b} : {a}: the wrong order. {a} : {a + b}: used the total.',
+        return mk('ratiosym', grade, level, ex, dig(ans), P.token_rows([(k1, c1, a), (k2, c2, b)]),
+                  calc=dict(form='pic', first=k1, second=k2, ask=ask),
+                  steps=[(f'Count the {n1}.', str(a)), (f'Count the {n2}.', str(b)), (f'{n1} first, then {n2}.', right), (f'The answer is {ans}.', str(ans))],
+                  mistakes=f'{(b, a)[ask]}: counted the other shape (the wrong order). {a + b}: counted all the shapes.',
                   say=f'{n1} first, {n2} second. The order matters.', stuck='Count each row. Write the first one first.',
                   ell=f'Point to each row: "{n1}", "{n2}".', tier2='Use real counters in two rows.')
     a, b = rng.sample(range(1, 10), 2)
@@ -684,8 +684,8 @@ def g_ratiosym(grade, level, rng):
 def g_ratiolang(grade, level, rng):
     sup = level == 'Support'
     if sup:
-        g = rng.randint(2, 4); per = rng.randint(2, 3)
-        return mk('ratiolang', grade, level, 'For every 1 star, how many circles are there?', dig(per),
+        g = rng.randint(2, 3); per = rng.randint(2, 3)
+        return mk('ratiolang', grade, level, 'For every 1 star, how many circles?', dig(per),
                   P.ratio_groups(g, [('star', 1), ('circle', per)], cols=('yellow', 'red')), calc=dict(form='pic'),
                   steps=[('Look at one group.', '1 star'), ('Count the circles in it.', f'{per} circles'), (f'For every 1 star, there are {per} circles.', str(per))],
                   mistakes=f'{g * per}: counted all the circles.', say='Look at one group only.', stuck='Put a finger on 1 star. Count the circles next to it.',
@@ -742,7 +742,7 @@ def g_ratioprob(grade, level, rng):
     sup = level == 'Support'
     if sup:
         per, g = rng.randint(2, 4), rng.randint(2, 4)
-        return mk('ratioprob', grade, level, f'For every 1 teacher there are {per} students. How many students go with {g} teachers?',
+        return mk('ratioprob', grade, level, f'Find the students for {g} teachers.',
                   dig(per * g), P.ratio_table(['teachers', 'students'], [['1', str(per)], [str(g), '?']], arrow=f'× {g}'),
                   calc=dict(form='scale', a=1, b=per, have=g),
                   steps=[(f'1 teacher has {per} students.', f'1 : {per}'), (f'{g} teachers: multiply both by {g}.', f'× {g}'),
@@ -781,8 +781,8 @@ def g_recipe(grade, level, rng):
     if sup:
         p0 = rng.choice([1, 2]); k = rng.randint(2, 3); amt = rng.choice([50, 100, 100, 200])
         p1 = p0 * k
-        return mk('recipe', grade, level, f'{dish} for {p0} uses {amt} {u} of {what}. Find the {what} for {p1} people.', dig(amt * k, unit=u),
-                  P.ratio_table(['people', f'{what} ({u})'], [[str(p0), str(amt)], [str(p1), '?']], arrow=f'× {k}'),
+        return mk('recipe', grade, level, f'{dish}: find the {what} for {p1} people.', dig(amt * k, unit=u),
+                  P.ratio_table(['people', what], [[str(p0), f'{amt} {u}'], [str(p1), '?']], arrow=f'× {k}'),
                   calc=dict(form='scale', p0=p0, amt=amt, p1=p1),
                   steps=[(f'{p0} → {p1} people: × {k}.', f'× {k}'), (f'Multiply the {what} by {k} too.', f'{amt} × {k} = {amt * k}'), (f'{amt * k} {u}.', f'{amt * k} {u}')],
                   mistakes=f'{amt + p1 - p0}: added, not multiplied. Every amount is multiplied by the same number.',
@@ -823,7 +823,7 @@ def g_proportion(grade, level, rng):
     sup = level == 'Support'
     if sup:
         n, p = rng.randint(3, 5), rng.randint(2, 6)
-        return mk('proportion', grade, level, f'1 notebook costs QR {p}. Find the cost of {n} notebooks.', dig(n * p, prefix='QR'),
+        return mk('proportion', grade, level, f'Find the cost of {n} notebooks.', dig(n * p, prefix='QR'),
                   P.notebooks(n, p), calc=dict(form='unit', n0=1, c0=p * 100, n1=n, pic='books'),
                   steps=[(f'Each notebook is QR {p}.', f'QR {p}'), (f'{n} notebooks: × {n}.', f'{p} × {n} = {n * p}'), (f'QR {n * p}.', f'QR {n * p}')],
                   mistakes=f'{n + p}: added, not multiplied.', say=f'Count in {p}s, once for each notebook.',
@@ -854,7 +854,7 @@ def g_scaledraw(grade, level, rng):
     if sup:
         k = rng.choice([2, 3, 5]); L = rng.randint(3, 7)
         return mk('scaledraw', grade, level, 'How long is the real line?', dig(k * L, unit='cm'),
-                  P.grid_line(L + 2, L, f'1 square = {k} cm', cell=40), calc=dict(form='line', k=k, pic='line'),
+                  P.grid_line(L + 2, L, f'1 square = {k} cm', cell=34), calc=dict(form='line', k=k, pic='line'),
                   steps=[('Count the squares under the line.', f'{L} squares'), (f'Each square is {k} cm.', f'{L} × {k}'), (f'The line is {k * L} cm.', f'{k * L} cm')],
                   mistakes=f'{L}: counted the squares only.', say=f'Count the squares. Each one is {k} cm.',
                   stuck=f'Write {k} in each square along the line. Count in {k}s.', ell='Point to each square as you count.', tier2='Count in steps with a number line.')
@@ -881,8 +881,8 @@ def g_scalefactor(grade, level, rng):
     sup = level == 'Support'
     if sup:
         a, b = rng.randint(2, 3), rng.randint(1, 2); k = 2
-        return mk('scalefactor', grade, level, 'Enlarge it by scale factor 2. How long is the new long side?', dig(a * k, unit='squares'),
-                  P.grid_rect(a + 2, b + 2, a, b, cell=46), calc=dict(form='enlarge', k=k, pic='rect', side='length'),
+        return mk('scalefactor', grade, level, 'Scale factor 2: find the new long side.', dig(a * k, unit='squares'),
+                  P.grid_rect(a + 3, b + 2, a, b, cell=40), calc=dict(form='enlarge', k=k, pic='rect', side='length'),
                   steps=[('Count the long side.', f'{a} squares'), ('Scale factor 2: double it.', f'{a} × 2 = {a * 2}'), (f'{a * 2} squares.', f'{a * 2} squares')],
                   mistakes=f'{a + 2}: added 2, not multiplied by 2.', say='Scale factor 2: every side is 2 times as long.',
                   stuck='Build it with cubes, then build one twice as long.', ell='Say "2 times as long".', tier2='Draw it on squared paper.')
@@ -1121,6 +1121,11 @@ def solve(it):
         return n_(_eq_solve(c['eq']))
     if sk == 'writeexpr':
         if c['form'] == 'times': return n_(c['m'])
+        if c['form'] == 'addmul_v':
+            red, blue = _count(pic, 'red'), _count(pic, 'blue')
+            groups = len(re.findall(r'stroke-dasharray="6 4"', pic))
+            assert (red, blue, groups) == (c['a'] * c['m'], c['b'] * c['m'], c['m'])
+            return n_(red + blue)
         if c['form'] in ('addmul', 'submul'):
             if c['form'] == 'addmul' and pic:
                 assert _count(pic, 'red') == c['a'] * c['m'] and _count(pic, 'blue') == c['b'] * c['m']
@@ -1136,13 +1141,17 @@ def solve(it):
                 p, q = map(int, re.findall(r'-?\d+', o))
                 if p - q == c['d']: return i
     if sk in ('formeq', 'formexpr'):
+        if c['form'] == 'cubes_d':
+            k, cc = _count(pic, 'cube'), _count(pic, 'one')
+            if sk == 'formeq': return n_(k)
+            return n_(k if c['ask'] == 'k' else cc)
         if c['form'] == 'cubes':
             k, cc = (_count(pic, 'cube'), _count(pic, 'one'))
             assert (k, cc) == (c['k'], c['c'])
             want = (f'{k}x' if k > 1 or sk == 'formeq' else 'x') + f' + {cc}' + (f' = {c["tot"]}' if sk == 'formeq' else '')
             return c['opts'].index(want)
         if c['form'] == 'bar':
-            assert _count(pic, 'part') == c['k']
+            if pic: assert _count(pic, 'part') == c['k']
             return c['opts'].index(f'{c["k"]}{c["v"]} = {c["tot"]}')
         if c['form'] == 'think':
             return c['opts'].index(f'{c["k"]}{c["v"]} + {c["c"]} = {c["tot"]}')
@@ -1188,7 +1197,7 @@ def solve(it):
         return n_(ratios.pop())
     if sk == 'ratiosym':
         if c['form'] == 'pic':
-            return c['opts'].index(f'{_count(pic, c["first"])} : {_count(pic, c["second"])}')
+            return n_((_count(pic, c['first']), _count(pic, c['second']))[c['ask']])
         return c['opts'].index(f'{c["b"]} : {c["a"]}')
     if sk == 'ratiolang':
         if c['form'] == 'pic': return n_(Fraction(_count(pic, 'circle'), _count(pic, 'star')))

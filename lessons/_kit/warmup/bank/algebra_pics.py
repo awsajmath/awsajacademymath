@@ -56,12 +56,14 @@ def wrap(w, h, body):
 
 
 # ---------------------------------------------------------------- sequences
-def jump_track(cells, jump='', cw=84, ch=62, qmark=True):
+def jump_track(cells, jump='', cw=None, ch=56, qmark=True):
     """Number boxes in a row; '' = an empty box, '?' = the box to find (dashed, blue ?). jump: the label on the arrows
     over each step ('+ 6'), '' for none."""
     n = len(cells)
-    top = 58 if jump else 8
-    gap = 22
+    top = 52 if jump else 8
+    wide = max(len(c) for c in cells)
+    cw = cw or (62 if wide <= 2 else 74 if wide <= 3 else 92)
+    gap = 14 if n >= 5 else 18
     W = n * cw + (n - 1) * gap + 8
     b = ''
     for i, c in enumerate(cells):
@@ -69,17 +71,17 @@ def jump_track(cells, jump='', cw=84, ch=62, qmark=True):
         dash = ' stroke-dasharray="7 5"' if c == '?' else ''
         b += f'<rect x="{x}" y="{top}" width="{cw}" height="{ch}" rx="8" fill="#fff" stroke="{INK}" stroke-width="2.5"{dash} data-k="cell"/>'
         if c:
-            b += T(x + cw / 2, top + ch / 2 + 10, c, fs=28, fill=BLUE_T if c == '?' else '#111')
+            b += T(x + cw / 2, top + ch / 2 + 9, c, fs=26 if wide <= 3 else 23, fill=BLUE_T if c == '?' else '#111')
         if jump and i < n - 1:
             x1, x2 = x + cw * .55, x + cw + gap + cw * .45
             mx = (x1 + x2) / 2
-            b += (f'<path d="M{x1:.1f},{top - 4} Q{mx:.1f},{top - 40} {x2:.1f},{top - 4}" fill="none" stroke="{BLUE_T}" stroke-width="2.6"/>'
+            b += (f'<path d="M{x1:.1f},{top - 4} Q{mx:.1f},{top - 30} {x2:.1f},{top - 4}" fill="none" stroke="{BLUE_T}" stroke-width="2.6"/>'
                   f'<polygon points="{x2 - 9:.1f},{top - 13} {x2 + 2:.1f},{top - 2} {x2 + 4:.1f},{top - 15}" fill="{BLUE_T}"/>')
-            b += T(mx, top - 30, jump, fs=21, fill=BLUE_T)
+            b += T(mx, top - 28, jump, fs=21, fill=BLUE_T)
     return wrap(W, top + ch + 6, b)
 
 
-def two_rows(rows, cw=70, ch=54, lw=118):
+def two_rows(rows, cw=54, ch=50, lw=92):
     """Two sequences as a table: rows = [(label, [cells])]; '?' is the box to find."""
     n = max(len(c) for _, c in rows)
     W = lw + n * cw + 8
@@ -87,20 +89,21 @@ def two_rows(rows, cw=70, ch=54, lw=118):
     for r, (lab, cells) in enumerate(rows):
         y = 4 + r * (ch + 12)
         b += f'<rect x="4" y="{y}" width="{lw - 6}" height="{ch}" rx="8" fill="#e3edf9" stroke="{INK}" stroke-width="2"/>'
-        b += T(4 + (lw - 6) / 2, y + ch / 2 + 8, lab, fs=22)
+        b += T(4 + (lw - 6) / 2, y + ch / 2 + 8, lab, fs=20)
         for i, c in enumerate(cells):
             x = lw + 2 + i * cw
             dash = ' stroke-dasharray="7 5"' if c == '?' else ''
             b += f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" fill="#fff" stroke="{INK}" stroke-width="2"{dash}/>'
-            b += T(x + cw / 2, y + ch / 2 + 9, c, fs=26, fill=BLUE_T if c == '?' else '#111')
+            b += T(x + cw / 2, y + ch / 2 + 8, c, fs=22 if len(c) <= 2 else 20, fill=BLUE_T if c == '?' else '#111')
     return wrap(W, 4 + 2 * ch + 12 + 4, b)
 
 
 # ---------------------------------------------------------------- patterns (PK, K, G1)
 def pattern_row(seq, r=26):
-    """Shapes in a row ((kind, color) each) and a dashed box with ? for the next one."""
+    """Shapes in a row ((kind, color) each) and a dashed box with ? for the next one, about 400 wide at most."""
     n = len(seq) + 1
-    step = 2 * r + 18
+    step = min(2 * r + 18, 400 / n)
+    r = min(r, (step - 12) / 2)
     W = n * step + 8
     H = 2 * r + 34
     b = ''
@@ -119,10 +122,10 @@ def frame_missing(a, total, cell=40):
     fw = 5 * cell + 8
     b = ''
     for f in range(frames):
-        ox = 4 + f * (fw + 20)
+        ox, oy = 4, 4 + f * (2 * cell + 14)
         for i in range(10):
             c, r = i % 5, i // 5
-            x, y = ox + c * cell, 4 + r * cell
+            x, y = ox + c * cell, oy + r * cell
             b += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             k = f * 10 + i
             cx, cy = x + cell / 2, y + cell / 2
@@ -130,7 +133,7 @@ def frame_missing(a, total, cell=40):
                 b += f'<circle cx="{cx}" cy="{cy}" r="{cell * .36:.1f}" fill="{COL["red"]}" stroke="{INK}" data-k="have"/>'
             elif k < total:
                 b += f'<circle cx="{cx}" cy="{cy}" r="{cell * .34:.1f}" fill="#fff" stroke="{BLUE_T}" stroke-width="2.2" stroke-dasharray="4 3" data-k="need"/>'
-    return wrap(4 + frames * fw + (frames - 1) * 20 + 4, 8 + 2 * cell + 4, b)
+    return wrap(fw + 4, 8 + frames * 2 * cell + (frames - 1) * 14, b)
 
 
 def frame_take(total, gone, cell=40):
@@ -139,10 +142,10 @@ def frame_take(total, gone, cell=40):
     fw = 5 * cell + 8
     b = ''
     for f in range(frames):
-        ox = 4 + f * (fw + 20)
+        ox, oy = 4, 4 + f * (2 * cell + 14)
         for i in range(10):
             c, r = i % 5, i // 5
-            x, y = ox + c * cell, 4 + r * cell
+            x, y = ox + c * cell, oy + r * cell
             b += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             k = f * 10 + i
             cx, cy = x + cell / 2, y + cell / 2
@@ -153,10 +156,10 @@ def frame_take(total, gone, cell=40):
                     d = cell * .3
                     b += (f'<line x1="{cx - d}" y1="{cy - d}" x2="{cx + d}" y2="{cy + d}" stroke="#111" stroke-width="3"/>'
                           f'<line x1="{cx - d}" y1="{cy + d}" x2="{cx + d}" y2="{cy - d}" stroke="#111" stroke-width="3"/>')
-    return wrap(4 + frames * fw + (frames - 1) * 20 + 4, 8 + 2 * cell + 4, b)
+    return wrap(fw + 4, 8 + frames * 2 * cell + (frames - 1) * 14, b)
 
 
-def ratio_groups(groups, kinds, cols=('red', 'blue'), r=17, per_row=None, boxed=True):
+def ratio_groups(groups, kinds, cols=('red', 'blue'), r=15, per_row=None, boxed=True):
     """`groups` equal groups, each with kinds[i][1] tokens of kinds[i][0]: e.g. 3 groups of (1 star, 2 circles).
     Each group is a column of tokens inside a rounded box (boxed) so the "for every" structure shows."""
     per = [n for _, n in kinds]
@@ -181,7 +184,7 @@ def ratio_groups(groups, kinds, cols=('red', 'blue'), r=17, per_row=None, boxed=
     return wrap(W, H, b)
 
 
-def token_rows(rows, r=18, gap=12):
+def token_rows(rows, r=17, gap=8):
     """Rows of tokens: rows = [(kind, color, n)]; one row per kind (to count and write a ratio)."""
     step = 2 * r + gap
     n = max(x[2] for x in rows)
@@ -214,9 +217,9 @@ def plus_array(a, rows, cols, r=15):
     return wrap(W, H, b)
 
 
-def groups_sum(m, a, b_, r=14):
+def groups_sum(m, a, b_, r=12):
     """m groups, each a red and b_ blue counters, in rounded boxes: (a + b) × m."""
-    g = 2 * r + 8
+    g = 2 * r + 6
     per_row = 5
     inner_rows = -(-max(a, b_) // per_row)
     gw = min(per_row, max(a, b_)) * g + 14
@@ -234,7 +237,7 @@ def groups_sum(m, a, b_, r=14):
     return wrap(W, H, out)
 
 
-def cubes_counters(k, c, total=None, label='x', s=46, key=None):
+def cubes_counters(k, c, total=None, label='x', s=40, key=None):
     """k cubes labelled `label` and c counters (1 each); `= total` after them when given; key: 'a = 5' under them."""
     out = ''
     x = 6
@@ -247,6 +250,7 @@ def cubes_counters(k, c, total=None, label='x', s=46, key=None):
     r = s * .34
     for i in range(c):
         out += f'<circle cx="{x + r + 2:.1f}" cy="{10 + s * .22 + s / 2:.1f}" r="{r:.1f}" fill="{COL["yellow"]}" stroke="{INK}" stroke-width="2" data-k="one"/>'
+        out += T(x + r + 2, 10 + s * .22 + s / 2 + 7, '1', fs=20)
         x += 2 * r + 8
     if total is not None:
         out += T(x + 16, 10 + s * .22 + s / 2 + 11, '=', fs=34)
@@ -256,13 +260,13 @@ def cubes_counters(k, c, total=None, label='x', s=46, key=None):
     if key:
         out += T(6, H + 22, key, fs=22, anchor='start', w=400)
         H += 34
-    return wrap(max(x + 6, 220), H, out)
+    return wrap(max(x + 6, 200 if not key else 12 * len(key) + 12), H, out)
 
 
-def squares_with_circles(s_n, per, s=60):
+def squares_with_circles(s_n, per, s=54):
     """s_n squares, each holding `per` small circles (formula c = per × s)."""
     out = ''
-    gap = 16
+    gap = 12
     for i in range(s_n):
         x = 6 + i * (s + gap)
         out += f'<rect x="{x}" y="6" width="{s}" height="{s}" rx="6" fill="#fde08a" stroke="{INK}" stroke-width="2.2" data-k="sq"/>'
@@ -279,13 +283,15 @@ def squares_with_circles(s_n, per, s=60):
 # ---------------------------------------------------------------- bar models
 def bar(parts, whole, unit, h=54, fs=24):
     """A bar model: whole on top (label), parts below sized by value. parts: [(value, label, fill)]."""
-    W = sum(p[0] for p in parts) * unit
+    tot = sum(p[0] for p in parts)
+    ws = [max(p[0] * 300 / tot, 44) for p in parts]          # about to scale; a small part keeps room for its label
+    ws = [w * 300 / sum(ws) for w in ws]
+    W = sum(ws)
     x0, y1, y2 = 6, 6, 6 + h + 10
     b = (f'<rect x="{x0}" y="{y1}" width="{W:.1f}" height="{h}" fill="#fff8e1" stroke="{INK}" stroke-width="2.2"/>'
          + T(x0 + W / 2, y1 + h / 2 + fs * .36, whole, fs=fs, fill=BLUE_T if whole == '?' else '#111'))
     x = x0
-    for v, lab, fill in parts:
-        w = v * unit
+    for (v, lab, fill), w in zip(parts, ws):
         b += f'<rect x="{x:.1f}" y="{y2}" width="{w:.1f}" height="{h}" fill="{fill}" stroke="{INK}" stroke-width="2.2" data-k="part" data-v="{lab}"/>'
         b += T(x + w / 2, y2 + h / 2 + fs * .36, lab, fs=fs, fill=BLUE_T if lab == '?' else '#111')
         x += w
@@ -294,7 +300,7 @@ def bar(parts, whole, unit, h=54, fs=24):
 
 def two_bars(b_val, d, total, names=('a', 'b'), unit=None):
     """Two unknowns: bar a = bar b + d (a darker extra piece), a brace with the total on the right."""
-    unit = unit or 300 / (b_val + d)
+    unit = unit or 220 / (b_val + d)
     h = 50
     lw = 40
     out = ''
@@ -332,7 +338,7 @@ def double_bars(p, names=('p', 'q'), total=None, unit=None, k=2):
 def ratio_bar(a, b, names=('blue', 'green'), cols=('blue', 'green'), cw=None):
     """A bar cut into a + b equal parts: a parts in the first color, b in the second, each run labelled above."""
     n = a + b
-    cw = cw or min(64, 440 / n)
+    cw = cw or min(56, 340 / n)
     h = 56
     top = 40
     out = ''
@@ -346,43 +352,44 @@ def ratio_bar(a, b, names=('blue', 'green'), cols=('blue', 'green'), cw=None):
 
 
 # ---------------------------------------------------------------- tables (ratio, recipe, proportion)
-def ratio_table(heads, rows, arrow=None, cw=150, ch=52):
+def ratio_table(heads, rows, arrow=None, cw=None, ch=48):
     """A 2-column ratio table: heads (2 labels), rows (lists of 2 strings, '?' to find). arrow: '× 3' drawn on both
     sides from row 1 to row 2 (the same number on both sides)."""
-    side = 74 if arrow else 8
+    cw = cw or max(110, 11 * max(len(h) for h in heads) + 16)
+    side = 62 if arrow else 8
     W = side * 2 + 2 * cw
     out = ''
     y = 6
     for i, hd in enumerate(heads):
         out += f'<rect x="{side + i * cw}" y="{y}" width="{cw}" height="{ch}" fill="#e3edf9" stroke="{INK}" stroke-width="2"/>'
-        out += T(side + i * cw + cw / 2, y + ch / 2 + 8, hd, fs=22)
+        out += T(side + i * cw + cw / 2, y + ch / 2 + 8, hd, fs=21)
     for r, row in enumerate(rows):
         yy = y + (r + 1) * ch
         for i, v in enumerate(row):
             dash = ' stroke-dasharray="7 5"' if v == '?' else ''
             out += f'<rect x="{side + i * cw}" y="{yy}" width="{cw}" height="{ch}" fill="#fff" stroke="{INK}" stroke-width="2"{dash}/>'
-            out += T(side + i * cw + cw / 2, yy + ch / 2 + 9, v, fs=26, fill=BLUE_T if v == '?' else '#111')
+            out += T(side + i * cw + cw / 2, yy + ch / 2 + 9, v, fs=25, fill=BLUE_T if v == '?' else '#111')
     if arrow:
         y1, y2 = y + ch * 1.5, y + ch * 2.5
         for xs, sgn in ((side - 6, -1), (side + 2 * cw + 6, 1)):
-            cx = xs + sgn * 30
+            cx = xs + sgn * 24
             out += f'<path d="M{xs},{y1} Q{cx},{y1} {cx},{(y1 + y2) / 2} Q{cx},{y2} {xs + sgn * 6},{y2}" fill="none" stroke="{BLUE_T}" stroke-width="2.6"/>'
             out += f'<polygon points="{xs - sgn * 2},{y2} {xs + sgn * 10},{y2 - 7} {xs + sgn * 10},{y2 + 7}" fill="{BLUE_T}"/>'
             out += T(cx + sgn * 2, (y1 + y2) / 2 + 8, arrow, fs=20, fill=BLUE_T, anchor='end' if sgn < 0 else 'start')
     return wrap(W, y + ch * (len(rows) + 1) + 8, out)
 
 
-def notebooks(n, price, w=62):
+def notebooks(n, price, w=56):
     """n notebooks, each with a price tag 'QR p'."""
-    gap = 18
+    gap = 8
     out = ''
     for i in range(n):
         x = 8 + i * (w + gap)
         out += f'<rect x="{x}" y="8" width="{w}" height="{w * 1.25:.0f}" rx="5" fill="{COL["green"]}" stroke="{INK}" stroke-width="2.2" data-k="book"/>'
         for j in range(5):
             out += f'<circle cx="{x}" cy="{18 + j * w * .23:.1f}" r="4" fill="#fff" stroke="{INK}" stroke-width="1.5"/>'
-        out += f'<rect x="{x + 8}" y="{8 + w * .3:.1f}" width="{w - 16}" height="{w * .55:.1f}" rx="4" fill="#fff" stroke="{INK}" stroke-width="1.5"/>'
-        out += T(x + w / 2, 8 + w * .3 + w * .55 / 2 + 7, f'QR {price}', fs=min(20, w * .3))
+        out += f'<rect x="{x + 5}" y="{8 + w * .3:.1f}" width="{w - 8}" height="{w * .55:.1f}" rx="4" fill="#fff" stroke="{INK}" stroke-width="1.5"/>'
+        out += T(x + w / 2 + 2, 8 + w * .3 + w * .55 / 2 + 7, f'QR {price}', fs=18)
     return wrap(8 + n * (w + gap) - gap + 10, w * 1.25 + 18, out)
 
 
@@ -419,10 +426,10 @@ def grid_line(gw, length, key, cell=34):
 
 def labelled_rect(lw_, lh_, unit='cm', px=None):
     """A rectangle with its length and width written on two sides (not to scale beyond the ratio)."""
-    px = px or 300 / max(lw_, lh_ * 1.6)
+    px = px or 210 / max(lw_, lh_ * 1.6)
     w, h = lw_ * px, lh_ * px
-    w = max(w, 140)
-    h = min(max(h, 60), 150)
+    w = max(w, 120)
+    h = min(max(h, 56), 130)
     out = (f'<rect x="20" y="16" width="{w:.1f}" height="{h:.1f}" fill="#9ecbe8" stroke="{INK}" stroke-width="3" data-k="shape" data-w="{lw_}" data-h="{lh_}"/>'
            + T(20 + w / 2, 16 + h + 32, f'{lw_} {unit}', fs=24)
            + T(20 + w + 12, 16 + h / 2 + 8, f'{lh_} {unit}', fs=24, anchor='start'))
