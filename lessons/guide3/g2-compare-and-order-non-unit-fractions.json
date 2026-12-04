@@ -1,0 +1,167 @@
+{
+ "slug": "g2-compare-and-order-non-unit-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare and order fractions.",
+   "ask": "With the same denominator, which fraction is greater?",
+   "look_for": {
+    "right": "The one with the greater numerator.",
+    "mistake": "Thinking a bigger denominator always means a bigger fraction."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the 4 worth in 347?",
+   "look_for": {
+    "right": "1: 13 · 2: 61 dirhams · 3: 40 · 4: 35",
+    "mistake": "Circling 4, not 40."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 52 − 17?",
+   "look_for": {
+    "right": "1: 13 · 2: 61 dirhams · 3: 40 · 4: 35",
+    "mistake": "Writing 45: working out 7 − 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "A: 3/7 · B: 5 (the top number) · C: 1/4 > 1/6",
+    "mistake": "Writing 7 over 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which number is the numerator in 5 eighths?",
+   "look_for": {
+    "right": "A: 3/7 · B: 5 (the top number) · C: 1/4 > 1/6",
+    "mistake": "Circling 8."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Same denominator: more parts is greater; same numerator: smaller parts is smaller.",
+   "ask": "Which is greater, 4 sevenths or 2 sevenths?",
+   "look_for": {
+    "right": "4 sevenths",
+    "mistake": "Comparing only the denominators."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The parts are the same size, so 4 parts is more than 2 parts.",
+   "ask": "Which is greater, 4 sevenths or 2 sevenths?",
+   "look_for": {
+    "right": "4/7 > 2/7",
+    "mistake": "Writing <."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Eighths are smaller parts than fifths.",
+   "ask": "Which is greater, 3 eighths or 3 fifths?",
+   "look_for": {
+    "right": "3/8 < 3/5",
+    "mistake": "Writing > because 8 is greater than 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at the bars and compare the shaded parts.",
+   "ask": "Which is greater, 5 ninths or 7 ninths?",
+   "look_for": {
+    "right": "5/9 < 7/9",
+    "mistake": "Writing >."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shade 2 parts of each bar, then compare.",
+   "ask": "Which is greater, 2 thirds or 2 fifths?",
+   "look_for": {
+    "right": "2/3 > 2/5",
+    "mistake": "Shading 3 parts and 5 parts."
+   }
+  },
+  {
+   "n": 11,
+   "say": "More equal parts means smaller parts.",
+   "ask": "Is Dexter right?",
+   "look_for": {
+    "right": "False. Eighths are smaller parts, so 5/8 < 5/6 .",
+    "mistake": "Agreeing with Dexter."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The denominators are the same, so look at the numerators.",
+   "ask": "Which fraction is the smallest?",
+   "look_for": {
+    "right": "1/10 , 3/10 , 7/10 , 9/10",
+    "mistake": "Writing 9 tenths first."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which is greater, 4 sixths or 1 sixth?",
+   "look_for": {
+    "right": "1: 4/6 > 1/6 · 2: 2/5 < 4/5 · 3: 5/7 > 2/7 and 3/8 = 3/8 · 4: 3/4 > 3/8 · 5: 2/9 < 2/5 and 4/7 > 4/12 · 6: 2/9 , 2/7 , 2/5 , 2/3",
+    "mistake": "Writing < for 4 sixths and 1 sixth."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "1: 4/6 > 1/6 · 2: 2/5 < 4/5 · 3: 5/7 > 2/7 and 3/8 = 3/8 · 4: 3/4 > 3/8 · 5: 2/9 < 2/5 and 4/7 > 4/12 · 6: 2/9 , 2/7 , 2/5 , 2/3",
+    "mistake": "Writing < or > for 3 eighths and 3 eighths."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which sign goes between 4 ninths and 4 ninths?",
+   "look_for": {
+    "right": "6/8 > 3/8 and 4/9 = 4/9",
+    "mistake": "Not using = for equal fractions."
+   }
+  },
+  {
+   "n": 16,
+   "say": "The parts are eighths, so compare the numerators.",
+   "ask": "Which fractions are greater than 3 eighths?",
+   "look_for": {
+    "right": "5/8 and 7/8",
+    "mistake": "Circling only 7 eighths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Sixths are bigger parts than ninths.",
+   "ask": "Which is greater, 5 sixths or 5 ninths?",
+   "look_for": {
+    "right": "5/6 : sixths are bigger parts than ninths.",
+    "mistake": "Choosing 5 ninths because 9 is bigger."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Fifths are bigger parts than sevenths.",
+   "ask": "Which is greater, 3 fifths or 3 sevenths?",
+   "look_for": {
+    "right": "3/5 : fifths are bigger parts than sevenths",
+    "mistake": "Choosing 3 sevenths because 7 is bigger."
+   }
+  }
+ ]
+}
