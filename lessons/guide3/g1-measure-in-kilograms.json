@@ -17,7 +17,7 @@
   {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 5 + 2 + 2?", "look_for": {"right": "1: 12 kg · 2: 17 kg · 3: 5 + 2 + 2 = 9; 5 + 2 + 1 + 1 = 9 (and other ways)", "mistake": "Writes 71 kg for 17 kg, swapping the digits."}},
   {"n": 16, "say": "Show me what you learned today on your own.", "ask": "What number is the pointer on?", "look_for": {"right": "6 kg", "mistake": "Reads the mark next to the pointer."}},
   {"n": 17, "say": "Read the number the pointer is on.", "ask": "What number is the pointer on?", "look_for": {"right": "8 kg", "mistake": "Reads the mark next to the pointer."}},
-  {"n": 18, "say": "Heavy things use kilograms.", "ask": "Which one is the heaviest?", "look_for": {"right": "c) a child", "mistake": "Circles the pencil."}},
+  {"n": 18, "say": "Heavy things use kilograms.", "ask": "Which one is the heaviest?", "look_for": {"right": "c) a child", "mistake": "Circles b) a pencil: thinks a long thing is heavy."}},
   {"n": 19, "say": "Find the jump first.", "ask": "What comes after 12 in 2s?", "look_for": {"right": "14; 18", "mistake": "Writes 13, counting in 1s."}},
   {"n": 20, "say": "Read the number on the scale.", "ask": "What number is the pointer on?", "look_for": {"right": "b) 40 kg", "mistake": "Circles 4 kg, forgetting the zero."}},
   {"n": 21, "say": "Think about heavy or light.", "ask": "Is a dog heavy or light?", "look_for": {"right": "heavy; gram", "mistake": "Says grams are better because they are small."}},

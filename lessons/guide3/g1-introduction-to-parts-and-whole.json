@@ -16,6 +16,6 @@
   {"n": 14, "say": "Show me what you learned today on your own.", "ask": "What is 4 + 3?", "look_for": {"right": "1: The whole is 7. The parts are 4 and 3. · 2: roof, door, window", "mistake": "Circles the ball as a part of the house."}},
   {"n": 15, "say": "The whole is on top.", "ask": "What is the whole?", "look_for": {"right": "10", "mistake": "Writes a part as the whole."}},
   {"n": 16, "say": "Look at the parts only.", "ask": "Which is bigger, 4 or 16?", "look_for": {"right": "16", "mistake": "Circles 20, which is the whole."}},
-  {"n": 17, "say": "More than one is right.", "ask": "Is a shoe part of a hand?", "look_for": {"right": "finger, thumb, nail", "mistake": "Circles the shoe."}},
+  {"n": 17, "say": "More than one is right.", "ask": "Is a shoe part of a hand?", "look_for": {"right": "finger, thumb, nail", "mistake": "Circles the shoe too: does not ask if it is part of a hand."}},
   {"n": 18, "say": "Do it in 2 steps.", "ask": "What is 4 + 3?", "look_for": {"right": "4 + 3 = 7 · 7 + 2 = 9 cubes", "mistake": "Writes 7, forgetting the 2 green cubes."}}
  ]}
