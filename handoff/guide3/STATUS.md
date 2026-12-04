@@ -64,14 +64,14 @@ G3 part A: 32 of 69 done (6s times-table to correspondence problems; next: g3-co
 
 ## G1
 
-- Lessons done: 124 / 128. Slides written: 2702.
-- Checker (`--grade g1`): 124 lessons, 2702 slides checked: 0 failures
+- Lessons done: 128 / 128. Slides written: 2,794.
+- Checker (`--grade g1`): 128 lessons, 2794 slides checked: 0 failures.
 - Odd things found so far (lessons not changed; for Tim):
   - Some slides use non-Qatar names (Max, Rosie, Sam, Jack, Kim, Alex, Ben, Ana, Lin, Dora, Ron, Eva, Tommy, Jo, Annie, Kay). The lines use the slide's own names.
   - g1-find-three-quarters slide 12 (We Do 4) and its Extra copy: the choices are labeled A to D but the answer says "b) 6" (lowercase). The lines say "b) 6" as the slide does.
   - Some slugs say "us-dollars-cents" or "pound" but the slides use riyals and dirhams. g1-measure-in-centimetres measures with cubes, not centimeters.
   - g1-recognise-tens-and-ones Extra 7: "Tiny says the number is 14" but the answer is 86, so the picture must carry the real number.
-- Stopped early because usage ran out. Still to do (4 lessons): g1-use-arrays, g1-use-lines-of-symmetry-to-complete-shapes, g1-write-numbers-to-100-in-expanded-form, g1-write-numbers-to-100-in-words.
+  - g1-use-arrays, g1-use-lines-of-symmetry-to-complete-shapes, g1-write-numbers-to-100-in-expanded-form, g1-write-numbers-to-100-in-words: no lesson errors found. Extra Practice slides that repeat a We Do slide reuse its lines word for word (e.g. g1-use-arrays 16 = 11, 22 = 12).
 
 ## G2
 
