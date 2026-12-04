@@ -170,11 +170,57 @@ async function assessments(b) {
   await noErr(p, 'assessments'); await ctx.close();
 }
 
+// the PDF is checked here, not opened (a headless browser cannot show a PDF tab)
+const SPY = () => { const f = window.__packBuild = window.__packBuild || AwsajPack.build; window.__packs = [];
+  AwsajPack.build = (l, parts) => f(l, parts, { open: false, note: false }).then(r => { window.__packs.push({ n: l.length, titles: l.map(x => x.title), parts, pages: r.pageCount, msg: r.message, err: r.error ? String(r.error) : '' }); return r; }); };
+async function printPack(b) {
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00');
+  await home(p); await p.waitForSelector('#maToday [data-pack=grade] [data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
+  await p.evaluate(SPY);
+  const G = '#maToday [data-pack=grade] ';
+  const parts = () => p.evaluate(g => [...document.querySelectorAll(g + '[data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart), G);
+  ok((await p.$$(G + '[data-pack-part]')).length === 5, "Print today's pack: 5 parts (Warm-up, Sheet, Exit ticket, Homework, Extra Practice)");
+  ok((await parts()).join() === 'warmup,sheet,exit', 'default parts: Warm-up, Sheet, Exit ticket');
+  const title = await p.evaluate(() => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent);
+  ok(await p.evaluate(([g, t]) => document.querySelector(g.trim()).innerText.includes(t + ' · one PDF'), [G, title]), "the pack names today's lesson");
+  ok(await p.evaluate(g => /Print 3 parts/.test(document.querySelector(g + '[data-act=printpack]').textContent), G), 'the button says how many parts');
+  // change the parts right there: remembered, and the same on every card
+  await p.click(G + '[data-pack-part=extra]'); await p.waitForTimeout(100);
+  ok((await parts()).join() === 'warmup,sheet,exit,extra', 'a part ticked right on the card');
+  ok(await p.evaluate(() => [...document.querySelectorAll('#maToday [data-pack=intervention] [data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart).join() === 'warmup,sheet,exit,extra'), 'the intervention card uses the same parts');
+  await p.reload(); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
+  ok((await parts()).join() === 'warmup,sheet,exit,extra', 'the parts are remembered after a reload');
+  await p.evaluate(SPY);
+  const ready = () => p.waitForFunction(g => !document.querySelector(g + '[data-act=printpack]').disabled, G);
+  await p.click(G + '[data-act=printpack]');
+  await p.waitForFunction(() => window.__packs.length === 1, null, { timeout: 30000 });
+  let r = await p.evaluate(() => window.__packs[0]);
+  ok(r.n === 1 && r.titles[0] === title && r.pages >= 4 && !r.err && !r.msg, "today's pack: one PDF " + JSON.stringify(r));
+  await ready(); await p.click(G + '[data-act=printweek]');
+  await p.waitForFunction(() => window.__packs.length === 2, null, { timeout: 60000 });
+  r = await p.evaluate(() => window.__packs[1]);
+  const nWeek = await p.evaluate(() => document.querySelectorAll('#maToday [data-today=grade] [data-week-lesson]').length);
+  ok(r.n === nWeek && r.n >= 3 && r.pages > 4 * r.n && !r.err && r.parts.join() === 'warmup,sheet,exit,extra', "this week's pack: every lesson of the week, the same parts " + JSON.stringify({ n: r.n, pages: r.pages, msg: r.msg }));
+  // Homework: no homework PDF yet, so the pack says so and prints the rest
+  await ready(); await p.click(G + '[data-pack-part=homework]'); await p.waitForTimeout(100);
+  await p.click(G + '[data-act=printpack]');
+  await p.waitForFunction(() => window.__packs.length === 3, null, { timeout: 30000 });
+  r = await p.evaluate(() => window.__packs[2]);
+  ok(r.pages > 0 && /Homework/.test(r.msg), 'a part that does not exist yet is listed, the rest still prints ' + JSON.stringify(r.msg));
+  // nothing ticked: Print waits
+  await ready();
+  for (const id of ['warmup', 'sheet', 'exit', 'homework', 'extra']) await p.click(G + `[data-pack-part=${id}]`);
+  ok(await p.evaluate(g => document.querySelector(g + '[data-act=printpack]').disabled, G), 'no parts: Print waits for a part');
+  ok(await p.evaluate(() => [...document.querySelectorAll('script[src]')].filter(s => /pdf-lib/.test(s.src)).every(s => /\/home\/vendor\/pdf-lib\.min\.js$/.test(s.src))), 'pdf-lib is the vendored copy (no CDN)');
+  await noErr(p, 'print pack'); await sideways(p, 'print pack'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
   try { await today(b); } catch (e) { ok(false, 'today crashed: ' + e.message); }
   try { await assessments(b); } catch (e) { ok(false, 'assessments crashed: ' + e.message); }
+  try { await printPack(b); } catch (e) { ok(false, 'print pack crashed: ' + e.message); }
   await b.close();
   console.log(`\nhome_test: ${pass} passed, ${fail} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   process.exit(fail ? 1 : 0);

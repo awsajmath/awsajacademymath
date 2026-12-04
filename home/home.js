@@ -283,6 +283,36 @@
           }))) : null,
         props.after || null));
   }
+  // ---------- Print today's pack (Tim, 4 Dec, Simplify 4; mockup handoff/simplify/04-print-pack.png): one PDF of the parts
+  // set once (remembered on this device, changeable right here); "Print this week's pack" uses the same parts (home/pack.js)
+  function usePackParts() {
+    var P = window.AwsajPack, s = React.useState(function () { return P ? P.getParts() : []; });
+    React.useEffect(function () { var f = function () { s[1](P ? P.getParts() : []); }; window.addEventListener("awsaj-pack", f); return function () { window.removeEventListener("awsaj-pack", f); }; }, []);
+    return [s[0], function (v) { if (P) P.setParts(v); s[1](P ? P.getParts() : v); window.dispatchEvent(new Event("awsaj-pack")); }];
+  }
+  function PrintPack(props) {
+    var P = window.AwsajPack; if (!P) return null;
+    var pp = usePackParts(), parts = pp[0], setParts = pp[1], b = React.useState(""), busy = b[0], setBusy = b[1];
+    var L = props.L, week = props.list.filter(function (x) { return x.path; });
+    var go = function (which, lessons) {
+      if (busy || !parts.length) return; setBusy(which);
+      P.build(lessons.map(function (x) { return { path: x.path, sheet: x.sheet, extra: x.extra, title: x.title }; }), parts).then(function () { setBusy(""); }, function () { setBusy(""); });
+    };
+    var n = parts.length, word = n === 1 ? "part" : "parts";
+    return h("div", { className: "hm-pack", "data-pack": props.id },
+      h("p", { className: "hm-packh" }, Ic("print", 20), h("b", null, "Print today's pack")),
+      h("p", { className: "hm-sub2" }, L.title + " · one PDF, in teaching order"),
+      h("div", { className: "hm-packparts", role: "group", "aria-label": "Parts in the pack" }, P.parts.map(function (x) {
+        var on = parts.indexOf(x.id) >= 0;
+        return h("button", { key: x.id, type: "button", role: "checkbox", "aria-checked": on, "data-pack-part": x.id,
+            onClick: function () { setParts(on ? parts.filter(function (y) { return y !== x.id; }) : parts.concat(x.id)); } },
+          h("i", { "aria-hidden": "true" }, on ? "✓" : ""), h("span", null, h("b", null, x.label), h("small", null, x.sub)));
+      })),
+      h("button", { type: "button", className: "hm-btn pri hm-packgo", "data-act": "printpack", disabled: !L.path || !n || !!busy, onClick: function () { go("today", [L]); } },
+        Ic("print", 20), busy === "today" ? "Making the PDF…" : n ? "Print " + n + " " + word : "Pick a part to print"),
+      week.length > 1 ? h("button", { type: "button", className: "hm-link-btn", "data-act": "printweek", disabled: !n || !!busy, onClick: function () { go("week", week); } },
+        busy === "week" ? "Making the week's PDF…" : "Print this week's pack (" + week.length + " lessons)") : null);
+  }
   function Today(props) {
     var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex();
     var g = gradeOf(c.grade), hr = new Date().getHours();
@@ -297,12 +327,12 @@
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
       gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
         : h(TodayCard, { id: "grade", w: w, list: gl, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
-          onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: props.extra && props.extra.grade, after: props.after && props.after.grade }),
+          onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: function (L, list) { return h(PrintPack, { id: "grade", L: L, list: list }); }, after: props.after && props.after.grade }),
       c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
         : h(TodayCard, { id: "intervention", w: w, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
           pills: [(iv.rung || "") + " rung", c.iv.pace + " pacing", "Rung week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
           empty: iv.of && iv.n > iv.of ? "The rung's lessons are done. Give the rung assessment, then choose the next rung in My class." : "No lessons on this rung yet.",
-          extra: props.extra && props.extra.intervention, after: props.after && props.after.intervention })) : null,
+          extra: function (L, list) { return h(PrintPack, { id: "intervention", L: L, list: list }); }, after: props.after && props.after.intervention })) : null,
       h(WeekAssessments, { c: c, w: w }));
   }
 

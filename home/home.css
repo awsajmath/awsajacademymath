@@ -104,3 +104,21 @@
 .hm-calrail small{font-size:14px;color:var(--ink-2)}
 @media (max-width:700px){.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
 @media print{html.hm-cal-open body>*:not(#maCalHost){display:none!important}html.hm-cal-open .hm-cal{position:static}html.hm-cal-open .hm-calb{overflow:visible}html.hm-cal-open .hm-cal .hm-btn,html.hm-cal-open .hm-x{display:none}}
+/* Print today's pack (Simplify 4, mockup handoff/simplify/04-print-pack.png) */
+.hm-acts{flex-wrap:nowrap}
+.hm-pack{flex:0 1 480px;border:1px solid var(--line-2);border-radius:14px;padding:10px 14px 12px;background:var(--paper);display:flex;flex-direction:column;gap:6px}
+.hm-packh{display:flex;align-items:center;gap:8px;margin:0;font-size:18px}
+.hm-pack>.hm-sub2{margin:0 0 4px;font-size:14.5px}
+.hm-packparts{display:grid;gap:5px}
+.hm-packparts button{display:flex;align-items:center;gap:10px;min-height:48px;padding:3px 10px;border-radius:10px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.hm-packparts button[aria-checked="true"]{background:#FFF4DC;border-color:#E8D2A8;color:#1A1614}
+.hm-packparts button[aria-checked="true"] small{color:#4A3F35}
+.hm-packparts i{flex:none;width:28px;height:28px;border-radius:7px;border:2px solid currentColor;display:grid;place-items:center;font-style:normal;font-weight:800}
+.hm-packparts button[aria-checked="true"] i{background:#1A1614;color:#fff;border-color:#1A1614}
+.hm-packparts span{display:flex;flex-direction:column;line-height:1.15}
+.hm-packparts b{font-size:15.5px}
+.hm-packparts small{font-size:13.5px;color:var(--ink-2)}
+.hm-packgo{width:100%;margin-top:4px}
+.hm-pack .hm-link-btn{align-self:center}
+.hm-link-btn:disabled{opacity:.55;cursor:default}
+@media (max-width:900px){.hm-acts{flex-wrap:wrap}.hm-pack{margin-left:0;max-width:none}}

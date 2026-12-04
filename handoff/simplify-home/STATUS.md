@@ -11,12 +11,12 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 1. **Class setup (item 10): done.** My class panel (grade, grade level pacing, intervention strand, rung, pacing and start week, 5 assessment switches, Copy my setup link). Home shows a short "Set up my class" card when there is no setup. Lesson lists show "pacing: Priority · 28 lessons · change"; the pacing tabs are gone.
 2. **Today + This week (item 1): done.** Home opens on Today: a card per pathway the class has (grade level, and intervention when a strand is set), today's lesson, one big Teach button, "Choose another lesson" small, and This week (the week's lessons; tap one to put it on the card for the day). "Today" comes from the pacing calendar (`PACING.weekDates`, the same week as the lesson list's "This week"); the week's lessons are spread over its school days in order. On a weekend it shows "This week starts Sunday 6 December" and the week's first lesson. Intervention: the rung's core steps for the pacing, 2 a week from the start week (see question 2).
 3. **Assessments (item 5): done.** Under the Today cards, "This week · W14": the week's assessments by day, only the types switched on in My class, for both pathways: the name, the type in small gray, and Print plus Key (papers) or Print plus Slides (weekly quizzes, in the paper player: `lessons/paper/?src=<quiz json>`, Print is its `&print=sheet.html` view). "Assessment calendar" opens the whole year by week (this week marked, opens there, Print button). Days follow the lesson list: strand assessment and unit pre-assessment on the day the unit's first lesson falls, post-assessment on its last lesson's day, the CCSS domain assessment and weekly quizzes on the week's last day. Strand assessment forms alternate A, B per strand. Intervention: strand assessment and rung pre-assessment on the start week's first day, a rung quiz each rung week, rung post-assessment at the end of the last rung week. Reads `lessons/tests/assess.js` (not changed) and the quiz list `lessons/tests/quiz-cpv-list/index.json` (`QUIZ_LISTS` in home.js: add each strand's list as it is built).
-4. Print pack (item 4): module drafted (`home/pack.js`, pdf-lib 1.17.1 vendored in `home/vendor/`), not wired yet.
+4. **Print pack (item 4): done.** Each Today card has "Print today's pack": the 5 parts as big tick boxes (Warm-up, Sheet, Exit ticket, Homework, Extra Practice), set once and changeable right there (remembered on this device, `awsajPack:parts`, the same on both cards), "Print 3 parts" makes ONE PDF in the browser and opens it in a new tab; "Print this week's pack (4 lessons)" uses the same parts for every lesson of the week. `home/pack.js` merges the lesson PDFs with pdf-lib 1.17.1, vendored in `home/vendor/` (MIT license file there), loaded only when a pack is built, by a URL relative to pack.js (works under a GitHub Pages subpath, no CDN). Parts: Warm-up = the sheet's warm-up page (or `lessons/<slug>/warmup.pdf` when it exists); Sheet = the other sheet pages (the exit ticket is covered when Exit ticket is not ticked); Exit ticket = on the sheet, or cut onto its own page when Sheet is not ticked (from the lesson's `sheetMap`); Homework = `lessons/<slug>/homework.pdf` (none yet); Extra Practice = `extra.pdf`. Missing parts are listed in a note and the rest still prints.
 
-## Tests (after step 3)
+## Tests (all 4 steps, main merged in)
 - menus_test 110 passed, 0 failed.
 - lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, since the tabs are gone).
-- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 66 passed, 0 failed.
+- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 80 passed, 0 failed.
 
 ## Screenshots (1366 x 768)
 - `handoff/simplify-home/1-home-no-setup.png`
@@ -26,9 +26,14 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 - `handoff/simplify-home/1-link-restored.png`
 - `handoff/simplify-home/2-today.png`, `2-today-intervention.png` (Tuesday 8 December, Week 13)
 - `handoff/simplify-home/3-this-week-assessments.png`, `3-assessment-calendar.png` (Tuesday 15 December, Week 14)
+- `handoff/simplify-home/4-print-pack.png`, `4-today-pack-pdf-pages.png` (the 5 pages of today's pack PDF)
 
 ## Questions for Tim (each with my recommendation)
 1. The mockup `10-pacing-setting.png` is not in `handoff/simplify/`, so My class follows the site's existing side panel (like My settings). Recommendation: keep it.
 2. Intervention pathway "today": there is no rung calendar. I count rung weeks from the week the group started (set in My class) at 2 lessons a week, the pace the weekly quiz pilot used. Recommendation: keep 2 a week until Tim sets a rung calendar.
 3. The weekly quiz and the CCSS domain assessment are placed on the week's last day (Thursday). Recommendation: keep; the quiz reviews the week.
 4. Strand assessment for the grade level pathway shows the form to use (A, then B, alternating per strand), with Print and Key for that form only. Recommendation: keep (WHEN in assess.js says to alternate).
+5. Homework: no lesson has a homework PDF yet (the warm-up and homework papers are HTML pilots on `warmup-audit`), so Homework is off by default and, when ticked, the pack says "Homework (no homework PDF yet)" and prints the rest. The mockup had Homework ticked. Recommendation: tick it by default once `lessons/<slug>/homework.pdf` exists; pack.js picks those files up by itself.
+
+## Left
+- Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.
