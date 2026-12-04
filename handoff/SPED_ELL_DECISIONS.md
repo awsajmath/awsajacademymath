@@ -51,4 +51,9 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
   1. **Fluency:** facts and quick skills from the fluency curriculum;
   2. **Long-term recall from various domains:** earlier years and earlier units, across different domains;
   3. **Shorter-term learning from this year:** the prerequisites for the current lessons, and the recent lessons themselves.
+- **Every daily warm-up starts with a fluency block** (Tim, 4 Dec):
+  - 4 to 10 quick problems;
+  - it follows a **fluency scope and sequence** per grade, moving a step each day;
+  - earlier facts keep coming back, so everything is hit and then reviewed again over the year.
+  - Base it on our fluency curriculum and the White Rose fluency materials.
 - Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
