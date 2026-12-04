@@ -1,5 +1,5 @@
 {
- "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. Built by lessons/_kit/render_weekly_quiz.py.",
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
  "kind": "quiz",
  "quiz_of": "unit",
  "unit": "K.NBT.2",
@@ -30,9 +30,9 @@
     "w09": {
      "name": "Weekly quiz W09",
      "week": 9,
-     "paper": "quiz-cpv-k-place-value-within-100/standard-w09.pdf",
-     "key": "quiz-cpv-k-place-value-within-100/standard-w09-key.pdf",
-     "pages": 3,
+     "paper": "quiz-cpv-k-place-value-within-100/standard-w09.json",
+     "key": "quiz-cpv-k-place-value-within-100/standard-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/standard-w09.json",
      "minutes": 10,
      "lessons": [
       {
@@ -123,7 +123,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-1.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -133,23 +133,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete the number track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 64\" width=\"442\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">57</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">58</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"376\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-        "work_html": "",
-        "answer_html": "59, 60, 61, 62, 63",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Count from 50 to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Count from 50 to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-count-from-50-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-2",
@@ -177,7 +161,7 @@
        "answer_line": "True False After 79 comes ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-2.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -187,23 +171,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Circle True or False. Jo says: “After 79 comes 90.”",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 194 64\" width=\"194\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">77</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">78</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"159.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">79</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">After 79 comes <span class=\"box\"></span>.</p>",
-        "answer_html": "False. After 79 comes 80.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Circle True or False. Jo says: “After 79 comes 90.”\" Point to the picture. Read the answer line: \"True False After 79 comes blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Count from 50 to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Count from 50 to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-count-from-50-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-3",
@@ -232,7 +200,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-3.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -242,23 +210,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "7 full ten frames. How many tens? What number?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 126\" width=\"570\" height=\"126\"><rect x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\">There are <span class=\"box\"></span> tens. This is equal to <span class=\"box\"></span>.</p>",
-        "answer_html": "7 tens. 70.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-4",
@@ -287,7 +239,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-4.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -297,23 +249,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "1 ten is equal to 10 ones. True or false?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 78\" width=\"304\" height=\"78\"><rect x=\"4\" y=\"4\" width=\"296\" height=\"26\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"4\" x2=\"32.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"62.0\" y1=\"4\" x2=\"62.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"92.0\" y1=\"4\" x2=\"92.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"122.0\" y1=\"4\" x2=\"122.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"152.0\" y1=\"4\" x2=\"152.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"182.0\" y1=\"4\" x2=\"182.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"212.0\" y1=\"4\" x2=\"212.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"242.0\" y1=\"4\" x2=\"242.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"4\" x2=\"272.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"4\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"34\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"94\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"154\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"184\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"214\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"244\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"274\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
-        "answer_html": "True",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-5",
@@ -341,7 +277,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-5.png",
+       "image": null,
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -351,23 +287,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What number is at the arrow?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 146\" width=\"600\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"582.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"87.2\" y1=\"75\" x2=\"87.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"140.4\" y1=\"75\" x2=\"140.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"193.6\" y1=\"75\" x2=\"193.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.8\" y1=\"75\" x2=\"246.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"75\" x2=\"300.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"353.2\" y1=\"75\" x2=\"353.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"406.4\" y1=\"75\" x2=\"406.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"459.6\" y1=\"75\" x2=\"459.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"512.8\" y1=\"75\" x2=\"512.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"75\" x2=\"566.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">70</text><text x=\"566.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">80</text><line x1=\"300.0\" y1=\"12\" x2=\"300.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"292.0,66 308.0,66 300.0,80\" fill=\"#e07b00\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow is at <span class=\"box\"></span>.</p>",
-        "answer_html": "75",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What number is at the arrow?\" Point to the picture. Read the answer line: \"The arrow is at blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach The number line to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach The number line to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-the-number-line-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-6",
@@ -399,7 +319,7 @@
        "answer_line": "It is about ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-6.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Estimate_on_a_number_line_to_50",
         "title": "Estimate on a number line to 50",
@@ -409,23 +329,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Estimate the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 146\" width=\"600\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"582.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"75\" x2=\"300.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"75\" x2=\"566.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"566.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">50</text><line x1=\"87.2\" y1=\"12\" x2=\"87.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"79.2,66 95.2,66 87.2,80\" fill=\"#e07b00\"/></svg>",
-        "work_html": "<p class=\"frame\">It is about <span class=\"box\"></span>.</p>",
-        "answer_html": "about 41 (accept 41 or 42). It is closer to 40.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Estimate the number at the arrow.\" Point to the picture. Read the answer line: \"It is about blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Estimate on a number line to 50 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Estimate on a number line to 50 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-estimate-on-a-number-line-to-50/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-standard-w09-7",
@@ -458,7 +362,7 @@
        "answer_line": "___ ones ___ tens",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-standard-w09-7.png",
+       "image": null,
        "source_lesson": {
         "id": "K_20_30_40_and_50",
         "title": "20, 30, 40 and 50",
@@ -468,23 +372,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete the sentences.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 60\" width=\"282\" height=\"60\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"148\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"161.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"174\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"187.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"200\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"213.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"226\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"239.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"252\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"265.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"148\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"161.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"174\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"187.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"200\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"213.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"226\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"239.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"252\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"265.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> ones</p><p class=\"frame\"><span class=\"box sm\"></span> tens</p>",
-        "answer_html": "20 ones · 2 tens",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank ones blank tens\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on 20, 30, 40 and 50 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put 20, 30, 40 and 50 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-20-30-40-and-50/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       }
      ]
     }
@@ -497,9 +385,9 @@
     "w10": {
      "name": "Weekly quiz W10",
      "week": 10,
-     "paper": "quiz-cpv-k-place-value-within-100/priority-w10.pdf",
-     "key": "quiz-cpv-k-place-value-within-100/priority-w10-key.pdf",
-     "pages": 3,
+     "paper": "quiz-cpv-k-place-value-within-100/priority-w10.json",
+     "key": "quiz-cpv-k-place-value-within-100/priority-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/priority-w10.json",
      "minutes": 10,
      "lessons": [
       {
@@ -587,7 +475,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-1.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -597,23 +485,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "7 full ten frames. How many tens? What number?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 126\" width=\"570\" height=\"126\"><rect x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\">There are <span class=\"box\"></span> tens. This is equal to <span class=\"box\"></span>.</p>",
-        "answer_html": "7 tens. 70.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-2",
@@ -642,7 +514,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-2.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -652,23 +524,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "1 ten is equal to 10 ones. True or false?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 78\" width=\"304\" height=\"78\"><rect x=\"4\" y=\"4\" width=\"296\" height=\"26\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"4\" x2=\"32.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"62.0\" y1=\"4\" x2=\"62.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"92.0\" y1=\"4\" x2=\"92.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"122.0\" y1=\"4\" x2=\"122.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"152.0\" y1=\"4\" x2=\"152.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"182.0\" y1=\"4\" x2=\"182.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"212.0\" y1=\"4\" x2=\"212.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"242.0\" y1=\"4\" x2=\"242.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"4\" x2=\"272.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"4\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"34\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"94\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"154\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"184\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"214\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"244\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"274\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
-        "answer_html": "True",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-3",
@@ -696,7 +552,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-3.png",
+       "image": null,
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -706,23 +562,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What number is at the arrow?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 146\" width=\"600\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"582.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"87.2\" y1=\"75\" x2=\"87.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"140.4\" y1=\"75\" x2=\"140.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"193.6\" y1=\"75\" x2=\"193.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.8\" y1=\"75\" x2=\"246.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"75\" x2=\"300.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"353.2\" y1=\"75\" x2=\"353.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"406.4\" y1=\"75\" x2=\"406.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"459.6\" y1=\"75\" x2=\"459.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"512.8\" y1=\"75\" x2=\"512.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"75\" x2=\"566.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">70</text><text x=\"566.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">80</text><line x1=\"300.0\" y1=\"12\" x2=\"300.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"292.0,66 308.0,66 300.0,80\" fill=\"#e07b00\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow is at <span class=\"box\"></span>.</p>",
-        "answer_html": "75",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What number is at the arrow?\" Point to the picture. Read the answer line: \"The arrow is at blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach The number line to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach The number line to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-the-number-line-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-4",
@@ -751,7 +591,7 @@
        "answer_line": "before after",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-4.png",
+       "image": null,
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -761,23 +601,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "On a 0 to 100 line, is 39 before or after the middle?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 78\" width=\"600\" height=\"78\"><line x1=\"18.0\" y1=\"22\" x2=\"582.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"87.2\" y1=\"9\" x2=\"87.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"140.4\" y1=\"9\" x2=\"140.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"193.6\" y1=\"9\" x2=\"193.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.8\" y1=\"9\" x2=\"246.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"9\" x2=\"300.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"353.2\" y1=\"9\" x2=\"353.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"406.4\" y1=\"9\" x2=\"406.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"459.6\" y1=\"9\" x2=\"459.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"512.8\" y1=\"9\" x2=\"512.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"9\" x2=\"566.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"5\" x2=\"300.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"300.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"566.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">100</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">before</span> <span class=\"pick\">after</span></p>",
-        "answer_html": "Before. 39 is less than 50 (left of the midpoint).",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"On a 0 to 100 line, is 39 before or after the middle?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach The number line to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach The number line to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-the-number-line-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-5",
@@ -809,7 +633,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-5.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -819,23 +643,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete the number track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 64\" width=\"442\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">57</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">58</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"376\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-        "work_html": "",
-        "answer_html": "59, 60, 61, 62, 63",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count from 50 to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count from 50 to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-count-from-50-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-6",
@@ -867,7 +675,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-6.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_20_to_50",
         "title": "Count from 20 to 50",
@@ -877,23 +685,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count forwards. Complete the number track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 64\" width=\"318\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">38</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">39</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"283.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">42</text></svg>",
-        "work_html": "",
-        "answer_html": "40, 41",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count from 20 to 50 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count from 20 to 50 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-count-from-20-to-50/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-priority-w10-7",
@@ -925,7 +717,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-priority-w10-7.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -935,23 +727,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count the crayons. Write the number.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 298\" width=\"270\" height=\"298\"><polygon points=\"6,36 23.0,6 40,36\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,36 79.0,6 96,36\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,36 135.0,6 152,36\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,36 191.0,6 208,36\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"230,36 247.0,6 264,36\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"6,192 23.0,162 40,192\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,192 79.0,162 96,192\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,192 135.0,162 152,192\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,192 191.0,162 208,192\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> crayons</p>",
-        "answer_html": "9",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Use a number line to 20 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Use a number line to 20 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-use-a-number-line-to-20/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       }
      ]
     }
@@ -964,9 +740,9 @@
     "w10": {
      "name": "Weekly quiz W10",
      "week": 10,
-     "paper": "quiz-cpv-k-place-value-within-100/essential-w10.pdf",
-     "key": "quiz-cpv-k-place-value-within-100/essential-w10-key.pdf",
-     "pages": 3,
+     "paper": "quiz-cpv-k-place-value-within-100/essential-w10.json",
+     "key": "quiz-cpv-k-place-value-within-100/essential-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/essential-w10.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1050,7 +826,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-1.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1060,23 +836,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "7 full ten frames. How many tens? What number?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 126\" width=\"570\" height=\"126\"><rect x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"4\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"436\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"462\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"475.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"488\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"501.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"527.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"540\" y=\"30\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"553.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"17.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"82\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"95.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"187.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"213.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"265.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"70\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"83.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"292\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"305.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"318\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"370\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"383.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"396\" y=\"96\" width=\"26\" height=\"26\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"409.0\" cy=\"109.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\">There are <span class=\"box\"></span> tens. This is equal to <span class=\"box\"></span>.</p>",
-        "answer_html": "7 tens. 70.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-2",
@@ -1105,7 +865,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-2.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1115,23 +875,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "1 ten is equal to 10 ones. True or false?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 78\" width=\"304\" height=\"78\"><rect x=\"4\" y=\"4\" width=\"296\" height=\"26\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"4\" x2=\"32.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"62.0\" y1=\"4\" x2=\"62.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"92.0\" y1=\"4\" x2=\"92.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"122.0\" y1=\"4\" x2=\"122.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"152.0\" y1=\"4\" x2=\"152.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"182.0\" y1=\"4\" x2=\"182.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"212.0\" y1=\"4\" x2=\"212.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"242.0\" y1=\"4\" x2=\"242.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"4\" x2=\"272.0\" y2=\"30\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"4\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"34\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"94\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"154\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"184\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"214\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"244\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"274\" y=\"48\" width=\"26\" height=\"26\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
-        "answer_html": "True",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-3",
@@ -1159,7 +903,7 @@
        "answer_line": "There are ___ apples.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-3.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1169,23 +913,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "How many apples?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 84\" width=\"556\" height=\"84\"><rect x=\"4\" y=\"4\" width=\"172\" height=\"76\" rx=\"8\" fill=\"#e9eef4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"26.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"26.0\" y1=\"16.119999999999997\" x2=\"28.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"30.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"58.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"58.0\" y1=\"16.119999999999997\" x2=\"60.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"62.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"90.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"90.0\" y1=\"16.119999999999997\" x2=\"92.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"94.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"122.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"122.0\" y1=\"16.119999999999997\" x2=\"124.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"126.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"154.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"154.0\" y1=\"16.119999999999997\" x2=\"156.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"158.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"26.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"26.0\" y1=\"48.12\" x2=\"28.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"30.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"58.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"58.0\" y1=\"48.12\" x2=\"60.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"62.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"90.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"90.0\" y1=\"48.12\" x2=\"92.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"94.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"122.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"122.0\" y1=\"48.12\" x2=\"124.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"126.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"154.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"154.0\" y1=\"48.12\" x2=\"156.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"158.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><rect x=\"192\" y=\"4\" width=\"172\" height=\"76\" rx=\"8\" fill=\"#e9eef4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"214.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"214.0\" y1=\"16.119999999999997\" x2=\"216.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"218.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"246.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"246.0\" y1=\"16.119999999999997\" x2=\"248.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"250.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"278.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"278.0\" y1=\"16.119999999999997\" x2=\"280.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"282.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"310.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"16.119999999999997\" x2=\"312.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"314.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"342.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"342.0\" y1=\"16.119999999999997\" x2=\"344.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"346.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"214.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"214.0\" y1=\"48.12\" x2=\"216.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"218.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"246.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"246.0\" y1=\"48.12\" x2=\"248.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"250.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"278.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"278.0\" y1=\"48.12\" x2=\"280.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"282.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"310.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"48.12\" x2=\"312.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"314.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"342.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"342.0\" y1=\"48.12\" x2=\"344.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"346.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><rect x=\"380\" y=\"4\" width=\"172\" height=\"76\" rx=\"8\" fill=\"#e9eef4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"402.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"402.0\" y1=\"16.119999999999997\" x2=\"404.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"406.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"434.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"434.0\" y1=\"16.119999999999997\" x2=\"436.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"438.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"466.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"466.0\" y1=\"16.119999999999997\" x2=\"468.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"470.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"498.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"498.0\" y1=\"16.119999999999997\" x2=\"500.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"502.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"530.0\" cy=\"28.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"530.0\" y1=\"16.119999999999997\" x2=\"532.0\" y2=\"11.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"534.42\" cy=\"14.299999999999999\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"402.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"402.0\" y1=\"48.12\" x2=\"404.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"406.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"434.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"434.0\" y1=\"48.12\" x2=\"436.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"438.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"466.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"466.0\" y1=\"48.12\" x2=\"468.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"470.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"498.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"498.0\" y1=\"48.12\" x2=\"500.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"502.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/><circle cx=\"530.0\" cy=\"60.0\" r=\"10.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"530.0\" y1=\"48.12\" x2=\"532.0\" y2=\"43.7\" stroke=\"#5a3a12\" stroke-width=\"2.5\"/><ellipse cx=\"534.42\" cy=\"46.3\" rx=\"3.6400000000000006\" ry=\"1.8200000000000003\" fill=\"#3f9b3a\"/></svg>",
-        "work_html": "<p class=\"frame\">There are <span class=\"box\"></span> apples.</p>",
-        "answer_html": "30 apples",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank apples.\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-4",
@@ -1214,7 +942,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-4.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1224,23 +952,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "How many tens? What number?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 188 122\" width=\"188\" height=\"122\"><rect x=\"4\" y=\"4\" width=\"180\" height=\"18\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"4\" x2=\"22\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"4\" x2=\"40\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"4\" x2=\"76\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"94\" y1=\"4\" x2=\"94\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"112\" y1=\"4\" x2=\"112\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"130\" y1=\"4\" x2=\"130\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"4\" x2=\"148\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"166\" y1=\"4\" x2=\"166\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><rect x=\"4\" y=\"28\" width=\"180\" height=\"18\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"28\" x2=\"22\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"28\" x2=\"40\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"28\" x2=\"58\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"94\" y1=\"28\" x2=\"94\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"112\" y1=\"28\" x2=\"112\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"130\" y1=\"28\" x2=\"130\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"28\" x2=\"148\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"166\" y1=\"28\" x2=\"166\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><rect x=\"4\" y=\"52\" width=\"180\" height=\"18\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"52\" x2=\"22\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"52\" x2=\"58\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"52\" x2=\"76\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"94\" y1=\"52\" x2=\"94\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"112\" y1=\"52\" x2=\"112\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"130\" y1=\"52\" x2=\"130\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"52\" x2=\"148\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"166\" y1=\"52\" x2=\"166\" y2=\"70\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><rect x=\"4\" y=\"76\" width=\"180\" height=\"18\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"76\" x2=\"22\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"76\" x2=\"40\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"76\" x2=\"58\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"94\" y1=\"76\" x2=\"94\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"112\" y1=\"76\" x2=\"112\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"130\" y1=\"76\" x2=\"130\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"76\" x2=\"148\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"166\" y1=\"76\" x2=\"166\" y2=\"94\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><rect x=\"4\" y=\"100\" width=\"180\" height=\"18\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"22\" y1=\"100\" x2=\"22\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"100\" x2=\"58\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"100\" x2=\"76\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"94\" y1=\"100\" x2=\"94\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"112\" y1=\"100\" x2=\"112\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"130\" y1=\"100\" x2=\"130\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"100\" x2=\"148\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/><line x1=\"166\" y1=\"100\" x2=\"166\" y2=\"118\" stroke=\"#8a6d00\" stroke-width=\"0.7\"/></svg>",
-        "work_html": "<p class=\"frame\">There are <span class=\"box\"></span> tens. This is equal to <span class=\"box\"></span>.</p>",
-        "answer_html": "5 tens. 50.",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Tens to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Tens to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/k-tens-to-100/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-5",
@@ -1272,7 +984,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-5.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1282,23 +994,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete the number track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 64\" width=\"442\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">57</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">58</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"376\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-        "work_html": "",
-        "answer_html": "59, 60, 61, 62, 63",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count from 50 to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count from 50 to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-count-from-50-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-6",
@@ -1330,7 +1026,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-6.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_from_20_to_50",
         "title": "Count from 20 to 50",
@@ -1340,23 +1036,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count forwards. Complete the number track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 64\" width=\"318\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">38</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">39</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"283.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">42</text></svg>",
-        "work_html": "",
-        "answer_html": "40, 41",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count from 20 to 50 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count from 20 to 50 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-count-from-20-to-50/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-k-place-value-within-100-essential-w10-7",
@@ -1389,7 +1069,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-k-place-value-within-100/paper/quiz-cpv-k-place-value-within-100-essential-w10-7.png",
+       "image": null,
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1399,23 +1079,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count on. Then count back. Fill in the tracks.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308.0 166.0\" width=\"308.0\" height=\"166.0\"><svg x=\"0\" y=\"0\" width=\"308.0\" height=\"72.0\" viewBox=\"0 0 308 72\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text><rect x=\"64\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"94.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">11</text><rect x=\"124\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"154.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">12</text><rect x=\"184\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"244\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg><svg x=\"0\" y=\"94.0\" width=\"308.0\" height=\"72.0\" viewBox=\"0 0 308 72\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"34.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">20</text><rect x=\"64\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"94.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">19</text><rect x=\"124\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"184\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"244\" y=\"4\" width=\"60\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></svg>",
-        "work_html": "",
-        "answer_html": "13, 14. 18, 17, 16.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count on. Then count back. Fill in the tracks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count within 20 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count within 20 in the warm-up every day next week.",
-        "lesson_url": "/lessons/k-count-within-20/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       }
      ]
     }

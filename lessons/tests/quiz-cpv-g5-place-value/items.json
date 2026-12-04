@@ -1,5 +1,5 @@
 {
- "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. Built by lessons/_kit/render_weekly_quiz.py.",
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
  "kind": "quiz",
  "quiz_of": "unit",
  "unit": "G5.NBT.1",
@@ -30,9 +30,9 @@
     "w01": {
      "name": "Weekly quiz W01",
      "week": 1,
-     "paper": "quiz-cpv-g5-place-value/standard-w01.pdf",
-     "key": "quiz-cpv-g5-place-value/standard-w01-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/standard-w01.json",
+     "key": "quiz-cpv-g5-place-value/standard-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/standard-w01.json",
      "minutes": 10,
      "lessons": [
       {
@@ -58,12 +58,6 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g5-place-value standard W01",
-        "rule": "review",
-        "msg": "nothing taught before this week in the strand: no review"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-cpv-g5-place-value standard W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -76,13 +70,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g5-place-value standard W01 5",
+        "where": "quiz-cpv-g5-place-value standard W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-cpv-g5-place-value standard W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g5-place-value standard W01 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -116,7 +116,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -126,23 +126,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the value of the 4 in 472,692.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "400,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the value of the 4 in 472,692.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-standard-w01-2",
@@ -172,7 +156,7 @@
        "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -182,23 +166,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">604,821 = 600,000 + <span class=\"box\"></span> + <span class=\"box\"></span> + 20 + 1</p>",
-        "answer_html": "4,000 and 800",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"604,821 = 600,000 + blank + blank + 20 + 1\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-standard-w01-3",
@@ -227,7 +195,7 @@
        "answer_line": "1360355 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -239,84 +207,11 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "1360325": "1360355"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1360355 = <span class=\"box\"></span></p>",
-        "answer_html": "1,360,355",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1360355 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
        "id": "quiz-cpv-g5-place-value-standard-w01-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Write the number with commas.",
-       "form_prompt": "Write the number with commas. 1460325 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1,460,325",
-       "accept": [
-        "1,460,325",
-        "1460325"
-       ],
-       "paper_answer": "1,460,325",
-       "answer_full": "1,460,325",
-       "points": 1,
-       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1460325 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-4.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_10000000",
-        "title": "Numbers to 10,000,000",
-        "url": "/lessons/g5-numbers-to-10000000/",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "same lesson problem as an assessment question, new numbers",
-       "numbers_changed": {
-        "1360325": "1460325"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1460325 = <span class=\"box\"></span></p>",
-        "answer_html": "1,460,325",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
-       }
-      },
-      {
-       "id": "quiz-cpv-g5-place-value-standard-w01-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -341,7 +236,7 @@
        "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -351,81 +246,11 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">Digits: <span class=\"box\" data-aw=\"11\"></span></p><p class=\"frame\">Half a million: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "2,083,012; 500,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g5-place-value-standard-w01-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Write 4,505,604 in words.",
-       "form_prompt": "Write 4,505,604 in words.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "four million, five hundred five thousand, six hundred four",
-       "accept": [
-        "four million, five hundred five thousand, six hundred four"
-       ],
-       "paper_answer": "four million, five hundred five thousand, six hundred four",
-       "answer_full": "four million, five hundred five thousand, six hundred four",
-       "points": 1,
-       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-6.png",
-       "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write 4,505,604 in words.",
-        "picture_svg": null,
-        "work_html": "<div class=\"wline\"></div><div class=\"wline\"></div>",
-        "answer_html": "four million, five hundred five thousand, six hundred four",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "quiz-cpv-g5-place-value-standard-w01-7",
-       "n": 7,
+       "id": "quiz-cpv-g5-place-value-standard-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -450,7 +275,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w01-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -463,32 +288,111 @@
        "numbers_changed": {
         "47": "27",
         "47000": "27000"
-       },
-       "paper": {
-        "prompt_html": "Find 27 × 1,000.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 507 228\" width=\"507\" height=\"228\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"34.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">HTh</text><rect x=\"64\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"94.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"124\" y=\"4\" width=\"60\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"154.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"184\" y=\"4\" width=\"60\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"214.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"244\" y=\"4\" width=\"60\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"304\" y=\"4\" width=\"60\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"124\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"184\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"244\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"304\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"4\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"71.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"124\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"131.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"184\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"191.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"244\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"251.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"304\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"311.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><line x1=\"274.0\" y1=\"102.8\" x2=\"94.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"94.0,156.8 87.0,143.8 101.0,143.8\" fill=\"#2f6fd1\"/><line x1=\"334.0\" y1=\"102.8\" x2=\"154.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"154.0,156.8 147.0,143.8 161.0,143.8\" fill=\"#2f6fd1\"/><text x=\"378.0\" y=\"141.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"start\">× 1,000</text></svg>",
-        "work_html": "",
-        "answer_html": "27,000",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find 27 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Powers of 10 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Powers of 10 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 1"
        }
+      },
+      {
+       "id": "quiz-cpv-g5-place-value-standard-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": "prior",
+        "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "from": "grade",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 5,400 ÷ 90.",
+       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60; 60",
+       "accept": [
+        "6; 60; 60",
+        "6, 60, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "6; 60; 60",
+       "points": 1,
+       "help": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g5-place-value-standard-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": "prior",
+        "lesson": "G4_Place_value_10_times_and_one_tenth",
+        "from": "grade",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.",
+       "form_prompt": "Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5,013",
+        "1,452",
+        "3,507"
+       ],
+       "answer": "3,507",
+       "accept": [
+        "3,507",
+        "3507"
+       ],
+       "paper_answer": "3,507",
+       "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
+       "points": 1,
+       "help": "Say: \"Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5,013 1,452 3,507",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "problem": "Exit ticket 2",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       }
      ]
     },
     "w02": {
      "name": "Weekly quiz W02",
      "week": 2,
-     "paper": "quiz-cpv-g5-place-value/standard-w02.pdf",
-     "key": "quiz-cpv-g5-place-value/standard-w02-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/standard-w02.json",
+     "key": "quiz-cpv-g5-place-value/standard-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/standard-w02.json",
      "minutes": 10,
      "lessons": [
       {
@@ -506,7 +410,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
@@ -517,12 +421,6 @@
        {
         "level": "WARN",
         "where": "quiz-cpv-g5-place-value standard W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g5-place-value standard W02 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -556,7 +454,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -568,22 +466,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "7000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"456.4\" y1=\"30\" x2=\"456.4\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"456.4,68 447.4,54 465.4,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "7,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -613,7 +495,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -625,22 +507,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "1000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"137.2\" y1=\"30\" x2=\"137.2\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"137.2,68 128.2,54 146.2,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "1,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -669,7 +535,7 @@
        "answer_line": "3,218,000 ___ 3,281,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_any_integers",
         "title": "Compare and order any integers",
@@ -679,23 +545,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write &lt;, &gt; or =.",
-        "picture_svg": null,
-        "work_html": "<p class=\"big\">3,218,000 <span class=\"box sm\"></span> 3,281,000</p>",
-        "answer_html": "&lt;",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write <, > or =.\" Read the answer line: \"3,218,000 blank 3,281,000\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare and order any integers in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare and order any integers again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-compare-and-order-any-integers/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-standard-w02-4",
@@ -724,7 +574,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_any_integers",
         "title": "Compare and order any integers",
@@ -734,23 +584,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Order from smallest to greatest. Write the letters.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1162.8 230.0\" width=\"1162.8\" height=\"230.0\"><rect x=\"4.0\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"30.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">A</text><text x=\"164.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6,503,102</text><rect x=\"297.2\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"323.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">B</text><text x=\"457.8\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">651,300</text><rect x=\"590.4\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"616.4\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">C</text><text x=\"751.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6,550,021</text><rect x=\"883.6\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"909.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">D</text><text x=\"1044.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">690,210</text><g transform=\"translate(316.4,110)\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"52.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">1st</text><text x=\"123.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"146\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"194.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">2nd</text><text x=\"265.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"288\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"336.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">3rd</text><text x=\"407.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"430\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"478.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">4th</text></g></svg>",
-        "work_html": "",
-        "answer_html": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare and order any integers in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare and order any integers again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-compare-and-order-any-integers/",
-        "lesson_problem": "You Do 4"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-standard-w02-5",
@@ -779,7 +613,7 @@
        "answer_line": "Rounded to the nearest 10,000: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -793,22 +627,6 @@
         "273815": "173815",
         "270000": "170000",
         "280000": "180000"
-       },
-       "paper": {
-        "prompt_html": "Round 173,815 to the nearest 10,000.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"38.69999999999999\" y1=\"86\" x2=\"661.3\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"28.69999999999999,86 42.69999999999999,78 42.69999999999999,94\" fill=\"#222\"/><polygon points=\"671.3,86 657.3,78 657.3,94\" fill=\"#222\"/><line x1=\"68.7\" y1=\"70\" x2=\"68.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"68.7\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">170,000</text><line x1=\"125.0\" y1=\"70\" x2=\"125.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"181.2\" y1=\"70\" x2=\"181.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"237.5\" y1=\"70\" x2=\"237.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"293.7\" y1=\"70\" x2=\"293.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"350.0\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">175,000</text><line x1=\"406.3\" y1=\"70\" x2=\"406.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"462.5\" y1=\"70\" x2=\"462.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"518.8\" y1=\"70\" x2=\"518.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"575.0\" y1=\"70\" x2=\"575.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"631.3\" y1=\"70\" x2=\"631.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"631.3\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">180,000</text><line x1=\"283.3\" y1=\"30\" x2=\"283.3\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"283.3,68 274.3,54 292.3,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">Rounded to the nearest 10,000: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "170,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 173,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -843,7 +661,7 @@
        "answer_line": "412 × 10 = ___ 412 × 100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -857,22 +675,6 @@
         "612": "412",
         "6120": "4120",
         "61200": "41200"
-       },
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">412 × 10 = <span class=\"box\"></span></p><p class=\"frame\">412 × 100 = <span class=\"box\"></span></p>",
-        "answer_html": "4,120; 41,200",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"412 × 10 = blank 412 × 100 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Powers of 10 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Powers of 10 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -887,51 +689,37 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
-       "form_prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 1460325 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3,020,503",
+       "answer": "1,460,325",
        "accept": [
-        "3,020,503",
-        "3020503"
+        "1,460,325",
+        "1460325"
        ],
-       "paper_answer": "3,020,503",
-       "answer_full": "3,020,503",
+       "paper_answer": "1,460,325",
+       "answer_full": "1,460,325",
        "points": 1,
-       "help": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1460325 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-standard-w02-7.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
         "url": "/lessons/g5-numbers-to-10000000/",
-        "problem": "Exit ticket 1",
-        "helper": "pvc"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the numeral: three million, twenty thousand, five hundred three.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 140\" width=\"456\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"13.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Millions</text><rect x=\"68\" y=\"4\" width=\"192\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousands</text><rect x=\"260\" y=\"4\" width=\"192\" height=\"34\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d9e8f5\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"68\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"132\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"196\" y=\"38\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"260\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"292.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"324\" y=\"38\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"388\" y=\"38\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"420.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"11.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"68\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"75.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"132\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"139.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"196\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"203.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"260\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"267.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"324\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"331.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"388\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"395.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
-        "work_html": "",
-        "answer_html": "3,020,503",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Numbers to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Numbers to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "1360325": "1460325"
        }
       }
      ]
@@ -945,9 +733,9 @@
     "w01": {
      "name": "Weekly quiz W01",
      "week": 1,
-     "paper": "quiz-cpv-g5-place-value/priority-w01.pdf",
-     "key": "quiz-cpv-g5-place-value/priority-w01-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/priority-w01.json",
+     "key": "quiz-cpv-g5-place-value/priority-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/priority-w01.json",
      "minutes": 10,
      "lessons": [
       {
@@ -973,12 +761,6 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g5-place-value priority W01",
-        "rule": "review",
-        "msg": "nothing taught before this week in the strand: no review"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-cpv-g5-place-value priority W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -991,13 +773,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g5-place-value priority W01 5",
+        "where": "quiz-cpv-g5-place-value priority W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-cpv-g5-place-value priority W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g5-place-value priority W01 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1031,7 +819,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -1041,23 +829,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the value of the 4 in 472,692.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "400,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the value of the 4 in 472,692.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-priority-w01-2",
@@ -1087,7 +859,7 @@
        "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -1097,23 +869,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">604,821 = 600,000 + <span class=\"box\"></span> + <span class=\"box\"></span> + 20 + 1</p>",
-        "answer_html": "4,000 and 800",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"604,821 = 600,000 + blank + blank + 20 + 1\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-priority-w01-3",
@@ -1142,7 +898,7 @@
        "answer_line": "1360355 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1154,84 +910,11 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "1360325": "1360355"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1360355 = <span class=\"box\"></span></p>",
-        "answer_html": "1,360,355",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1360355 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
        "id": "quiz-cpv-g5-place-value-priority-w01-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Write the number with commas.",
-       "form_prompt": "Write the number with commas. 1460325 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1,460,325",
-       "accept": [
-        "1,460,325",
-        "1460325"
-       ],
-       "paper_answer": "1,460,325",
-       "answer_full": "1,460,325",
-       "points": 1,
-       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1460325 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-4.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_10000000",
-        "title": "Numbers to 10,000,000",
-        "url": "/lessons/g5-numbers-to-10000000/",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "same lesson problem as an assessment question, new numbers",
-       "numbers_changed": {
-        "1360325": "1460325"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1460325 = <span class=\"box\"></span></p>",
-        "answer_html": "1,460,325",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
-       }
-      },
-      {
-       "id": "quiz-cpv-g5-place-value-priority-w01-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1256,7 +939,7 @@
        "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -1266,81 +949,11 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">Digits: <span class=\"box\" data-aw=\"11\"></span></p><p class=\"frame\">Half a million: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "2,083,012; 500,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g5-place-value-priority-w01-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Write 4,505,604 in words.",
-       "form_prompt": "Write 4,505,604 in words.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "four million, five hundred five thousand, six hundred four",
-       "accept": [
-        "four million, five hundred five thousand, six hundred four"
-       ],
-       "paper_answer": "four million, five hundred five thousand, six hundred four",
-       "answer_full": "four million, five hundred five thousand, six hundred four",
-       "points": 1,
-       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-6.png",
-       "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write 4,505,604 in words.",
-        "picture_svg": null,
-        "work_html": "<div class=\"wline\"></div><div class=\"wline\"></div>",
-        "answer_html": "four million, five hundred five thousand, six hundred four",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "quiz-cpv-g5-place-value-priority-w01-7",
-       "n": 7,
+       "id": "quiz-cpv-g5-place-value-priority-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1365,7 +978,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w01-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -1378,32 +991,111 @@
        "numbers_changed": {
         "47": "27",
         "47000": "27000"
-       },
-       "paper": {
-        "prompt_html": "Find 27 × 1,000.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 507 228\" width=\"507\" height=\"228\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"34.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">HTh</text><rect x=\"64\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"94.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"124\" y=\"4\" width=\"60\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"154.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"184\" y=\"4\" width=\"60\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"214.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"244\" y=\"4\" width=\"60\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"304\" y=\"4\" width=\"60\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"124\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"184\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"244\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"304\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"4\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"71.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"124\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"131.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"184\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"191.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"244\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"251.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"304\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"311.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><line x1=\"274.0\" y1=\"102.8\" x2=\"94.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"94.0,156.8 87.0,143.8 101.0,143.8\" fill=\"#2f6fd1\"/><line x1=\"334.0\" y1=\"102.8\" x2=\"154.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"154.0,156.8 147.0,143.8 161.0,143.8\" fill=\"#2f6fd1\"/><text x=\"378.0\" y=\"141.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"start\">× 1,000</text></svg>",
-        "work_html": "",
-        "answer_html": "27,000",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find 27 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Powers of 10 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Powers of 10 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 1"
        }
+      },
+      {
+       "id": "quiz-cpv-g5-place-value-priority-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": "prior",
+        "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "from": "grade",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 5,400 ÷ 90.",
+       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60; 60",
+       "accept": [
+        "6; 60; 60",
+        "6, 60, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "6; 60; 60",
+       "points": 1,
+       "help": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g5-place-value-priority-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": "prior",
+        "lesson": "G4_Place_value_10_times_and_one_tenth",
+        "from": "grade",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.",
+       "form_prompt": "Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5,013",
+        "1,452",
+        "3,507"
+       ],
+       "answer": "3,507",
+       "accept": [
+        "3,507",
+        "3507"
+       ],
+       "paper_answer": "3,507",
+       "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
+       "points": 1,
+       "help": "Say: \"Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5,013 1,452 3,507",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "problem": "Exit ticket 2",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       }
      ]
     },
     "w02": {
      "name": "Weekly quiz W02",
      "week": 2,
-     "paper": "quiz-cpv-g5-place-value/priority-w02.pdf",
-     "key": "quiz-cpv-g5-place-value/priority-w02-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/priority-w02.json",
+     "key": "quiz-cpv-g5-place-value/priority-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/priority-w02.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1421,7 +1113,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
@@ -1432,12 +1124,6 @@
        {
         "level": "WARN",
         "where": "quiz-cpv-g5-place-value priority W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g5-place-value priority W02 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1471,7 +1157,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -1483,22 +1169,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "7000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"456.4\" y1=\"30\" x2=\"456.4\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"456.4,68 447.4,54 465.4,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "7,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -1528,7 +1198,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -1540,22 +1210,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "1000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"137.2\" y1=\"30\" x2=\"137.2\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"137.2,68 128.2,54 146.2,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "1,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -1584,7 +1238,7 @@
        "answer_line": "3,218,000 ___ 3,281,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_any_integers",
         "title": "Compare and order any integers",
@@ -1594,23 +1248,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write &lt;, &gt; or =.",
-        "picture_svg": null,
-        "work_html": "<p class=\"big\">3,218,000 <span class=\"box sm\"></span> 3,281,000</p>",
-        "answer_html": "&lt;",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write <, > or =.\" Read the answer line: \"3,218,000 blank 3,281,000\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare and order any integers in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare and order any integers again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-compare-and-order-any-integers/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-priority-w02-4",
@@ -1639,7 +1277,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_any_integers",
         "title": "Compare and order any integers",
@@ -1649,23 +1287,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Order from smallest to greatest. Write the letters.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1162.8 230.0\" width=\"1162.8\" height=\"230.0\"><rect x=\"4.0\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"30.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">A</text><text x=\"164.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6,503,102</text><rect x=\"297.2\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"323.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">B</text><text x=\"457.8\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">651,300</text><rect x=\"590.4\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"616.4\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">C</text><text x=\"751.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6,550,021</text><rect x=\"883.6\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"909.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">D</text><text x=\"1044.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">690,210</text><g transform=\"translate(316.4,110)\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"52.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">1st</text><text x=\"123.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"146\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"194.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">2nd</text><text x=\"265.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"288\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"336.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">3rd</text><text x=\"407.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"430\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"478.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">4th</text></g></svg>",
-        "work_html": "",
-        "answer_html": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare and order any integers in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare and order any integers again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-compare-and-order-any-integers/",
-        "lesson_problem": "You Do 4"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-priority-w02-5",
@@ -1694,7 +1316,7 @@
        "answer_line": "Rounded to the nearest 10,000: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -1708,22 +1330,6 @@
         "273815": "173815",
         "270000": "170000",
         "280000": "180000"
-       },
-       "paper": {
-        "prompt_html": "Round 173,815 to the nearest 10,000.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"38.69999999999999\" y1=\"86\" x2=\"661.3\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"28.69999999999999,86 42.69999999999999,78 42.69999999999999,94\" fill=\"#222\"/><polygon points=\"671.3,86 657.3,78 657.3,94\" fill=\"#222\"/><line x1=\"68.7\" y1=\"70\" x2=\"68.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"68.7\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">170,000</text><line x1=\"125.0\" y1=\"70\" x2=\"125.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"181.2\" y1=\"70\" x2=\"181.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"237.5\" y1=\"70\" x2=\"237.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"293.7\" y1=\"70\" x2=\"293.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"350.0\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">175,000</text><line x1=\"406.3\" y1=\"70\" x2=\"406.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"462.5\" y1=\"70\" x2=\"462.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"518.8\" y1=\"70\" x2=\"518.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"575.0\" y1=\"70\" x2=\"575.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"631.3\" y1=\"70\" x2=\"631.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"631.3\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">180,000</text><line x1=\"283.3\" y1=\"30\" x2=\"283.3\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"283.3,68 274.3,54 292.3,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">Rounded to the nearest 10,000: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "170,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 173,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -1758,7 +1364,7 @@
        "answer_line": "412 × 10 = ___ 412 × 100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -1772,22 +1378,6 @@
         "612": "412",
         "6120": "4120",
         "61200": "41200"
-       },
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">412 × 10 = <span class=\"box\"></span></p><p class=\"frame\">412 × 100 = <span class=\"box\"></span></p>",
-        "answer_html": "4,120; 41,200",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"412 × 10 = blank 412 × 100 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Powers of 10 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Powers of 10 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -1802,51 +1392,37 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
-       "form_prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 1460325 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3,020,503",
+       "answer": "1,460,325",
        "accept": [
-        "3,020,503",
-        "3020503"
+        "1,460,325",
+        "1460325"
        ],
-       "paper_answer": "3,020,503",
-       "answer_full": "3,020,503",
+       "paper_answer": "1,460,325",
+       "answer_full": "1,460,325",
        "points": 1,
-       "help": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1460325 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-priority-w02-7.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
         "url": "/lessons/g5-numbers-to-10000000/",
-        "problem": "Exit ticket 1",
-        "helper": "pvc"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the numeral: three million, twenty thousand, five hundred three.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 140\" width=\"456\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"13.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Millions</text><rect x=\"68\" y=\"4\" width=\"192\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousands</text><rect x=\"260\" y=\"4\" width=\"192\" height=\"34\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d9e8f5\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"68\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"132\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"196\" y=\"38\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"260\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"292.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"324\" y=\"38\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"388\" y=\"38\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"420.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"11.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"68\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"75.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"132\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"139.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"196\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"203.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"260\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"267.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"324\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"331.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"388\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"395.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
-        "work_html": "",
-        "answer_html": "3,020,503",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Numbers to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Numbers to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "1360325": "1460325"
        }
       }
      ]
@@ -1860,9 +1436,9 @@
     "w01": {
      "name": "Weekly quiz W01",
      "week": 1,
-     "paper": "quiz-cpv-g5-place-value/essential-w01.pdf",
-     "key": "quiz-cpv-g5-place-value/essential-w01-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/essential-w01.json",
+     "key": "quiz-cpv-g5-place-value/essential-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/essential-w01.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1880,14 +1456,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g5-place-value essential W01",
-        "rule": "review",
-        "msg": "nothing taught before this week in the strand: no review"
-       },
        {
         "level": "WARN",
         "where": "quiz-cpv-g5-place-value essential W01 1",
@@ -1902,7 +1472,7 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g5-place-value essential W01 3",
+        "where": "quiz-cpv-g5-place-value essential W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -1948,7 +1518,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -1958,23 +1528,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the value of the 4 in 472,692.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "400,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the value of the 4 in 472,692.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w01-2",
@@ -2004,7 +1558,7 @@
        "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -2014,82 +1568,11 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">604,821 = 600,000 + <span class=\"box\"></span> + <span class=\"box\"></span> + 20 + 1</p>",
-        "answer_html": "4,000 and 800",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"604,821 = 600,000 + blank + blank + 20 + 1\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w01-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Find the missing part.",
-       "form_prompt": "Find the missing part. 1,000,000 = 900,000 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "100,000",
-       "accept": [
-        "100,000",
-        "100000"
-       ],
-       "paper_answer": "100,000",
-       "answer_full": "100,000",
-       "points": 1,
-       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,000,000 = 900,000 + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-3.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "problem": "You Do 6",
-        "helper": "pwl"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Find the missing part.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 191\" width=\"340\" height=\"191\"><line x1=\"170.1\" y1=\"35.5\" x2=\"86.1\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"170.1\" y1=\"35.5\" x2=\"261.2\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><ellipse cx=\"170.1\" cy=\"35.5\" rx=\"100.7\" ry=\"31.5\" fill=\"#fff3cf\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"170.1\" y=\"46.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1,000,000</text><ellipse cx=\"86.1\" cy=\"155.2\" rx=\"82.1\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"86.1\" y=\"166.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">900,000</text><ellipse cx=\"261.2\" cy=\"155.2\" rx=\"75.0\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
-        "work_html": "<p class=\"frame\">1,000,000 = 900,000 + <span class=\"box\"></span></p>",
-        "answer_html": "100,000",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 1,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 1,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "You Do 6"
-       }
-      },
-      {
-       "id": "quiz-cpv-g5-place-value-essential-w01-4",
-       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2114,7 +1597,7 @@
        "answer_line": "1360355 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -2126,27 +1609,11 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "1360325": "1360355"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1360355 = <span class=\"box\"></span></p>",
-        "answer_html": "1,360,355",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1360355 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
-       "id": "quiz-cpv-g5-place-value-essential-w01-5",
-       "n": 5,
+       "id": "quiz-cpv-g5-place-value-essential-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2171,7 +1638,7 @@
        "answer_line": "1460325 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -2183,27 +1650,11 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "1360325": "1460325"
-       },
-       "paper": {
-        "prompt_html": "Write the number with commas.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">1460325 = <span class=\"box\"></span></p>",
-        "answer_html": "1,460,325",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number with commas.\" Read the answer line: \"1460325 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
-       "id": "quiz-cpv-g5-place-value-essential-w01-6",
-       "n": 6,
+       "id": "quiz-cpv-g5-place-value-essential-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2228,7 +1679,7 @@
        "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -2238,86 +1689,108 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">Digits: <span class=\"box\" data-aw=\"11\"></span></p><p class=\"frame\">Half a million: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "2,083,012; 500,000",
-        "wide": true,
-        "calc": null
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g5-place-value-essential-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": "prior",
+        "lesson": "G4_Read_and_write_numbers_to_1000000",
+        "from": "grade",
+        "grade": "G4"
        },
-       "teacher": {
-        "say": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Write 207,045 in expanded form and in words.",
+       "form_prompt": "Write 207,045 in expanded form and in words.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+       "accept": [
+        "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+        "200000 + 7000 + 40 + 5; two hundred seven thousand, forty-five",
+        "200,000 + 7,000 + 40 + 5, two hundred seven thousand, forty-five"
+       ],
+       "paper_answer": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+       "answer_full": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+       "points": 1,
+       "help": "Say: \"Write 207,045 in expanded form and in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 207,045 in expanded form and in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Read_and_write_numbers_to_1000000",
+        "title": "Read and write numbers to 1,000,000",
+        "url": "/lessons/g4-read-and-write-numbers-to-1000000/",
+        "problem": "Exit ticket 1",
+        "helper": "Subscript"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w01-7",
        "n": 7,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": "prior",
+        "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "from": "grade",
+        "grade": "G4"
+       },
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.1",
+        "4.NBT.B.5"
        ],
-       "prompt": "Write 4,505,604 in words.",
-       "form_prompt": "Write 4,505,604 in words.",
-       "form": "as on paper",
+       "prompt": "Find 5,400 ÷ 90.",
+       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "four million, five hundred five thousand, six hundred four",
+       "answer": "6; 60; 60",
        "accept": [
-        "four million, five hundred five thousand, six hundred four"
+        "6; 60; 60",
+        "6, 60, 60"
        ],
-       "paper_answer": "four million, five hundred five thousand, six hundred four",
-       "answer_full": "four million, five hundred five thousand, six hundred four",
+       "paper_answer": "60",
+       "answer_full": "6; 60; 60",
        "points": 1,
-       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 5,400 ÷ 90.\" Read the answer line: \"54 ÷ 9 = blank 540 tens ÷ 9 tens = blank 5,400 ÷ 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w01-7.png",
+       "image": null,
        "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write 4,505,604 in words.",
-        "picture_svg": null,
-        "work_html": "<div class=\"wline\"></div><div class=\"wline\"></div>",
-        "answer_html": "four million, five hundred five thousand, six hundred four",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w02": {
      "name": "Weekly quiz W02",
      "week": 2,
-     "paper": "quiz-cpv-g5-place-value/essential-w02.pdf",
-     "key": "quiz-cpv-g5-place-value/essential-w02-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/essential-w02.json",
+     "key": "quiz-cpv-g5-place-value/essential-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/essential-w02.json",
      "minutes": 10,
      "lessons": [
       {
@@ -2385,7 +1858,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -2398,22 +1871,6 @@
        "numbers_changed": {
         "47": "27",
         "47000": "27000"
-       },
-       "paper": {
-        "prompt_html": "Find 27 × 1,000.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 507 228\" width=\"507\" height=\"228\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"34.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">HTh</text><rect x=\"64\" y=\"4\" width=\"60\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"94.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"124\" y=\"4\" width=\"60\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"154.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"184\" y=\"4\" width=\"60\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"214.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"244\" y=\"4\" width=\"60\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"304\" y=\"4\" width=\"60\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"124\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"184\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"244\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"274.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"304\" y=\"38\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"334.0\" y=\"82.1\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"4\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"64\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"71.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"124\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"131.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"184\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"191.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"244\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"251.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"304\" y=\"161\" width=\"60\" height=\"61\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"311.0\" y=\"166.8\" width=\"46.0\" height=\"48.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><line x1=\"274.0\" y1=\"102.8\" x2=\"94.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"94.0,156.8 87.0,143.8 101.0,143.8\" fill=\"#2f6fd1\"/><line x1=\"334.0\" y1=\"102.8\" x2=\"154.0\" y2=\"146.8\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><polygon points=\"154.0,156.8 147.0,143.8 161.0,143.8\" fill=\"#2f6fd1\"/><text x=\"378.0\" y=\"141.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"start\">× 1,000</text></svg>",
-        "work_html": "",
-        "answer_html": "27,000",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find 27 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Powers of 10 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Powers of 10 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -2444,7 +1901,7 @@
        "answer_line": "412 × 10 = ___ 412 × 100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -2458,22 +1915,6 @@
         "612": "412",
         "6120": "4120",
         "61200": "41200"
-       },
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">412 × 10 = <span class=\"box\"></span></p><p class=\"frame\">412 × 100 = <span class=\"box\"></span></p>",
-        "answer_html": "4,120; 41,200",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"412 × 10 = blank 412 × 100 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Powers of 10 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Powers of 10 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-powers-of-10/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -2503,7 +1944,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -2515,22 +1956,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "7000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"456.4\" y1=\"30\" x2=\"456.4\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"456.4,68 447.4,54 465.4,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "7,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -2560,7 +1985,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -2572,22 +1997,6 @@
        "reuse": "same lesson problem as an assessment question, new numbers",
        "numbers_changed": {
         "4000000": "1000000"
-       },
-       "paper": {
-        "prompt_html": "Write the number at the arrow.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"137.2\" y1=\"70\" x2=\"137.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"243.6\" y1=\"70\" x2=\"243.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"456.4\" y1=\"70\" x2=\"456.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"562.8\" y1=\"70\" x2=\"562.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text><line x1=\"137.2\" y1=\"30\" x2=\"137.2\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"137.2,68 128.2,54 146.2,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "1,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 10,000,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 10,000,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -2616,7 +2025,7 @@
        "answer_line": "3,218,000 ___ 3,281,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_any_integers",
         "title": "Compare and order any integers",
@@ -2626,23 +2035,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write &lt;, &gt; or =.",
-        "picture_svg": null,
-        "work_html": "<p class=\"big\">3,218,000 <span class=\"box sm\"></span> 3,281,000</p>",
-        "answer_html": "&lt;",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write <, > or =.\" Read the answer line: \"3,218,000 blank 3,281,000\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare and order any integers in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare and order any integers again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-compare-and-order-any-integers/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w02-6",
@@ -2656,52 +2049,36 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Write the value of the 9 in 591,036.",
-       "form_prompt": "Write the value of the 9 in 591,036.",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 1,000,000 = 900,000 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "90,000",
+       "answer": "100,000",
        "accept": [
-        "90,000",
-        "90000"
+        "100,000",
+        "100000"
        ],
-       "paper_answer": "90,000",
-       "answer_full": "90,000",
+       "paper_answer": "100,000",
+       "answer_full": "100,000",
        "points": 1,
-       "help": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1,000,000 = 900,000 + ___",
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-6.png",
+       "picture": true,
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "pwl"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the value of the 9 in 591,036.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\" data-aw=\"8\"></span></p>",
-        "answer_html": "90,000",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Numbers to 1,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Numbers to 1,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-numbers-to-1000000/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w02-7",
@@ -2734,7 +2111,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w02-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -2744,32 +2121,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the numeral: three million, twenty thousand, five hundred three.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 140\" width=\"456\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"13.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Millions</text><rect x=\"68\" y=\"4\" width=\"192\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousands</text><rect x=\"260\" y=\"4\" width=\"192\" height=\"34\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d9e8f5\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"68\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"132\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"196\" y=\"38\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"260\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"292.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"324\" y=\"38\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"388\" y=\"38\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"420.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"11.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"68\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"75.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"132\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"139.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"196\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"203.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"260\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"267.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"324\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"331.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"388\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"395.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
-        "work_html": "",
-        "answer_html": "3,020,503",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Numbers to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Numbers to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w03": {
      "name": "Weekly quiz W03",
      "week": 3,
-     "paper": "quiz-cpv-g5-place-value/essential-w03.pdf",
-     "key": "quiz-cpv-g5-place-value/essential-w03-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-g5-place-value/essential-w03.json",
+     "key": "quiz-cpv-g5-place-value/essential-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g5-place-value/essential-w03.json",
      "minutes": 10,
      "lessons": [
       {
@@ -2829,7 +2190,7 @@
        "answer_line": "Rounded to the nearest 10,000: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -2843,22 +2204,6 @@
         "273815": "173815",
         "270000": "170000",
         "280000": "180000"
-       },
-       "paper": {
-        "prompt_html": "Round 173,815 to the nearest 10,000.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"38.69999999999999\" y1=\"86\" x2=\"661.3\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"28.69999999999999,86 42.69999999999999,78 42.69999999999999,94\" fill=\"#222\"/><polygon points=\"671.3,86 657.3,78 657.3,94\" fill=\"#222\"/><line x1=\"68.7\" y1=\"70\" x2=\"68.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"68.7\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">170,000</text><line x1=\"125.0\" y1=\"70\" x2=\"125.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"181.2\" y1=\"70\" x2=\"181.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"237.5\" y1=\"70\" x2=\"237.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"293.7\" y1=\"70\" x2=\"293.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"350.0\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">175,000</text><line x1=\"406.3\" y1=\"70\" x2=\"406.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"462.5\" y1=\"70\" x2=\"462.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"518.8\" y1=\"70\" x2=\"518.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"575.0\" y1=\"70\" x2=\"575.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"631.3\" y1=\"70\" x2=\"631.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"631.3\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">180,000</text><line x1=\"283.3\" y1=\"30\" x2=\"283.3\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"283.3,68 274.3,54 292.3,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">Rounded to the nearest 10,000: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "170,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 173,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -2889,7 +2234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -2905,22 +2250,6 @@
         "68550": "78550",
         "69000": "79000",
         "70000": "80000"
-       },
-       "paper": {
-        "prompt_html": "Round 78,547 to the nearest:",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 588 296\" width=\"588\" height=\"296\"><rect x=\"4\" y=\"4\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"51.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 10</text><rect x=\"304\" y=\"16\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"76\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"123.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 100</text><rect x=\"304\" y=\"88\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"148\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"195.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 1,000</text><rect x=\"304\" y=\"160\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"220\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"267.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 10,000</text><rect x=\"304\" y=\"232\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/></svg>",
-        "work_html": "",
-        "answer_html": "78,550; 78,500; 79,000; 80,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 78,547 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 4"
        }
       },
       {
@@ -2950,7 +2279,7 @@
        "answer_line": "Rounded to the nearest 10,000: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -2964,22 +2293,6 @@
         "273815": "253815",
         "270000": "250000",
         "280000": "260000"
-       },
-       "paper": {
-        "prompt_html": "Round 253,815 to the nearest 10,000.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"38.69999999999999\" y1=\"86\" x2=\"661.3\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"28.69999999999999,86 42.69999999999999,78 42.69999999999999,94\" fill=\"#222\"/><polygon points=\"671.3,86 657.3,78 657.3,94\" fill=\"#222\"/><line x1=\"68.7\" y1=\"70\" x2=\"68.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"68.7\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">250,000</text><line x1=\"125.0\" y1=\"70\" x2=\"125.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"181.2\" y1=\"70\" x2=\"181.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"237.5\" y1=\"70\" x2=\"237.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"293.7\" y1=\"70\" x2=\"293.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"350.0\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">255,000</text><line x1=\"406.3\" y1=\"70\" x2=\"406.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"462.5\" y1=\"70\" x2=\"462.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"518.8\" y1=\"70\" x2=\"518.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"575.0\" y1=\"70\" x2=\"575.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"631.3\" y1=\"70\" x2=\"631.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"631.3\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">260,000</text><line x1=\"283.3\" y1=\"30\" x2=\"283.3\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"283.3,68 274.3,54 292.3,54\" fill=\"#d62828\"/></svg>",
-        "work_html": "<p class=\"frame\">Rounded to the nearest 10,000: <span class=\"box\" data-aw=\"9\"></span></p>",
-        "answer_html": "250,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 253,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 2"
        }
       },
       {
@@ -3010,7 +2323,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
@@ -3023,22 +2336,6 @@
        "numbers_changed": {
         "68547": "68537",
         "68550": "68540"
-       },
-       "paper": {
-        "prompt_html": "Round 68,537 to the nearest:",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 588 296\" width=\"588\" height=\"296\"><rect x=\"4\" y=\"4\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"51.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 10</text><rect x=\"304\" y=\"16\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"76\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"123.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 100</text><rect x=\"304\" y=\"88\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"148\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"195.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 1,000</text><rect x=\"304\" y=\"160\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"4\" y=\"220\" width=\"580\" height=\"72\" fill=\"#f4f8fc\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"18.0\" y=\"267.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">nearest 10,000</text><rect x=\"304\" y=\"232\" width=\"260\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\" data-cell=\"1\"/></svg>",
-        "work_html": "",
-        "answer_html": "68,540; 68,500; 69,000; 70,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Round 68,537 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Round any integer in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Round any integer again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g5-round-any-integer/",
-        "lesson_problem": "You Do 4"
        }
       },
       {
@@ -3072,7 +2369,7 @@
        "answer_line": "Each interval is worth ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -3082,23 +2379,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "A line from 0 to 10,000,000 has 5 equal parts. Find the value of each interval.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><line x1=\"54.0\" y1=\"86\" x2=\"646.0\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"44.0,86 58.0,78 58.0,94\" fill=\"#222\"/><polygon points=\"656.0,86 642.0,78 642.0,94\" fill=\"#222\"/><line x1=\"84.0\" y1=\"70\" x2=\"84.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"84.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"190.4\" y1=\"70\" x2=\"190.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"296.8\" y1=\"70\" x2=\"296.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"403.2\" y1=\"70\" x2=\"403.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"509.6\" y1=\"70\" x2=\"509.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"616.0\" y1=\"70\" x2=\"616.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"616.0\" y=\"136.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10,000,000</text></svg>",
-        "work_html": "<p class=\"frame\">Each interval is worth <span class=\"box\" data-aw=\"9\"></span>.</p>",
-        "answer_html": "2,000,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"A line from 0 to 10,000,000 has 5 equal parts. Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Number line to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Number line to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-number-line-to-10000000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w03-6",
@@ -3112,52 +2393,35 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Write in digits.",
-       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
+       "prompt": "Write 4,505,604 in words.",
+       "form_prompt": "Write 4,505,604 in words.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4,200,060",
+       "answer": "four million, five hundred five thousand, six hundred four",
        "accept": [
-        "4,200,060",
-        "4200060"
+        "four million, five hundred five thousand, six hundred four"
        ],
-       "paper_answer": "4,200,060",
-       "answer_full": "4,200,060",
+       "paper_answer": "four million, five hundred five thousand, six hundred four",
+       "answer_full": "four million, five hundred five thousand, six hundred four",
        "points": 1,
-       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "four million, two hundred thousand, sixty ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write in digits.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">four million, two hundred thousand, sixty</p><p class=\"frame\"><span class=\"box\" data-aw=\"11\"></span></p>",
-        "answer_html": "4,200,060",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Read and write numbers to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Read and write numbers to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-g5-place-value-essential-w03-7",
@@ -3190,7 +2454,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-g5-place-value/paper/quiz-cpv-g5-place-value-essential-w03-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -3200,23 +2464,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the number shown.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 213\" width=\"470\" height=\"213\"><rect x=\"4\" y=\"4\" width=\"66\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"37.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"14.025\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Millions</text><rect x=\"70\" y=\"4\" width=\"198\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"169.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousands</text><rect x=\"268\" y=\"4\" width=\"198\" height=\"34\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"367.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"38\" width=\"66\" height=\"34\" fill=\"#d9e8f5\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"37.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"70\" y=\"38\" width=\"66\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"103.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"136\" y=\"38\" width=\"66\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"169.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"202\" y=\"38\" width=\"66\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"235.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"268\" y=\"38\" width=\"66\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"301.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"334\" y=\"38\" width=\"66\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"367.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"400\" y=\"38\" width=\"66\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"433.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"24.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"49.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"37.0\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><rect x=\"70\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"103.0\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><rect x=\"136\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"156.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"181.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><rect x=\"202\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"222.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"247.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"222.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"247.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"235.0\" cy=\"140.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><rect x=\"268\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"288.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"313.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"288.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"313.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><rect x=\"334\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"400\" y=\"72\" width=\"66\" height=\"137\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"420.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"445.5\" cy=\"90.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"420.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"445.5\" cy=\"115.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"420.5\" cy=\"140.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/><circle cx=\"445.5\" cy=\"140.0\" r=\"10\" fill=\"#6b7480\" stroke=\"#222\" stroke-width=\"1.3\" data-cell=\"0\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\" data-aw=\"11\"></span></p>",
-        "answer_html": "3,125,406",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Numbers to 10,000,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Numbers to 10,000,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g5-numbers-to-10000000/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       }
      ]
     }

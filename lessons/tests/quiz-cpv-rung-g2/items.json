@@ -1,5 +1,5 @@
 {
- "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. Built by lessons/_kit/render_weekly_quiz.py.",
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
  "kind": "quiz",
  "quiz_of": "rung",
  "unit": "RUNG.counting-place-value.G2",
@@ -30,9 +30,9 @@
     "w01": {
      "name": "Weekly quiz Week 1",
      "week": 1,
-     "paper": "quiz-cpv-rung-g2/rung-w01.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w01-key.pdf",
-     "pages": 3,
+     "paper": "quiz-cpv-rung-g2/rung-w01.json",
+     "key": "quiz-cpv-rung-g2/rung-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w01.json",
      "minutes": 10,
      "lessons": [
       {
@@ -102,7 +102,7 @@
        "answer_line": "___ tens and ___ ones The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -112,23 +112,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count the beads.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 748 110\" width=\"748\" height=\"110\"><line x1=\"4\" y1=\"27\" x2=\"744\" y2=\"27\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"27\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"63\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"99\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"135\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"171\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"207\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"243\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"279\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"315\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"351\" cy=\"27\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"395\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"431\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"467\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"503\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"539\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"575\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"611\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"647\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"683\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"719\" cy=\"27\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><line x1=\"4\" y1=\"81\" x2=\"744\" y2=\"81\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"27\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"63\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"99\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"135\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"171\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"207\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"243\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"279\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"315\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"351\" cy=\"81\" r=\"17\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"395\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"431\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"467\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"503\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"539\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"575\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><circle cx=\"611\" cy=\"81\" r=\"17\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> tens and <span class=\"box\"></span> ones</p><p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
-        "answer_html": "3 tens and 7 ones. 37.",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count the beads.\" Point to the picture. Read the answer line: \"blank tens and blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Represent numbers to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Represent numbers to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-100/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w01-2",
@@ -156,7 +140,7 @@
        "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -166,23 +150,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the number.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 136\" width=\"264\" height=\"136\"><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"8\" x2=\"46\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"114\" y1=\"8\" x2=\"114\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"8\" x2=\"148\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"182\" y1=\"8\" x2=\"182\" y2=\"128\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"118\" r=\"9\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"230\" cy=\"94\" r=\"9\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"230\" cy=\"70\" r=\"9\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"230\" cy=\"46\" r=\"9\" fill=\"#222\" data-cell=\"0\"/></svg>",
-        "work_html": "<p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
-        "answer_html": "64",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Represent numbers to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Represent numbers to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-100/",
-        "lesson_problem": "You Do 3"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w01-3",
@@ -211,7 +179,7 @@
        "answer_line": "50 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -224,22 +192,6 @@
        "numbers_changed": {
         "70": "50",
         "74": "54"
-       },
-       "paper": {
-        "prompt_html": "Find the whole.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 272 265.6\" width=\"272\" height=\"265.6\"><line x1=\"136.0\" y1=\"60\" x2=\"60\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"136.0\" y1=\"60\" x2=\"212\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"136.0\" cy=\"60\" r=\"56\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60\" y=\"213.51999999999998\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">50</text><circle cx=\"212\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"212\" y=\"213.51999999999998\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">4</text></svg>",
-        "work_html": "<p class=\"frame\">50 + 4 = <span class=\"box\"></span></p>",
-        "answer_html": "54",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"50 + 4 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Partition numbers to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Partition numbers to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-100/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
@@ -269,7 +221,7 @@
        "answer_line": "90 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -282,22 +234,6 @@
        "numbers_changed": {
         "70": "90",
         "74": "94"
-       },
-       "paper": {
-        "prompt_html": "Find the whole.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 272 265.6\" width=\"272\" height=\"265.6\"><line x1=\"136.0\" y1=\"60\" x2=\"60\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"136.0\" y1=\"60\" x2=\"212\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"136.0\" cy=\"60\" r=\"56\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60\" y=\"213.51999999999998\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">90</text><circle cx=\"212\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"212\" y=\"213.51999999999998\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">4</text></svg>",
-        "work_html": "<p class=\"frame\">90 + 4 = <span class=\"box\"></span></p>",
-        "answer_html": "94",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"90 + 4 = blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Partition numbers to 100 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Partition numbers to 100 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-100/",
-        "lesson_problem": "You Do 3"
        }
       },
       {
@@ -307,7 +243,9 @@
        "review_of": {
         "week": 6,
         "gap": "prior",
-        "lesson": "G1_Count_in_2s_5s_and_10s"
+        "lesson": "G1_Count_in_2s_5s_and_10s",
+        "from": "rung",
+        "grade": "G1"
        },
        "ccss": [
         "1.NBT.A.1"
@@ -331,7 +269,7 @@
        "answer_line": "60, 65, 70, ___ , ___ , 85",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -341,23 +279,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count in 5s. Fill in the missing numbers.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">60, 65, 70, <span class=\"box sm\"></span>, <span class=\"box sm\"></span>, 85</p>",
-        "answer_html": "75, 80",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"60, 65, 70, blank , blank , 85\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count in 2s, 5s and 10s (preskill from the rung below): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count in 2s, 5s and 10s in the warm-up every day next week.",
-        "lesson_url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w01-6",
@@ -366,7 +288,9 @@
        "review_of": {
         "week": 6,
         "gap": "prior",
-        "lesson": "G1_Order_objects_and_numbers"
+        "lesson": "G1_Order_objects_and_numbers",
+        "from": "rung",
+        "grade": "G1"
        },
        "ccss": [
         "1.NBT.B.3"
@@ -390,7 +314,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -404,22 +328,6 @@
         "37": "47",
         "70": "90",
         "73": "93"
-       },
-       "paper": {
-        "prompt_html": "Write from greatest to smallest: 93, 47, 90",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box sm\"></span>, <span class=\"box sm\"></span>, <span class=\"box sm\"></span></p>",
-        "answer_html": "93, 90, 47",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write from greatest to smallest: 93, 47, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Order objects and numbers (preskill from the rung below): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Order objects and numbers in the warm-up every day next week.",
-        "lesson_url": "/lessons/g1-order-objects-and-numbers/",
-        "lesson_problem": "Exit ticket 1"
        }
       },
       {
@@ -429,7 +337,9 @@
        "review_of": {
         "week": 5,
         "gap": "prior",
-        "lesson": "G1_Count_on_to_120"
+        "lesson": "G1_Count_on_to_120",
+        "from": "rung",
+        "grade": "G1"
        },
        "ccss": [
         "1.NBT.A.1"
@@ -452,7 +362,7 @@
        "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w01-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
@@ -462,32 +372,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count the straws. Write the number.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 433.4 65.6\" width=\"433.4\" height=\"65.6\"><rect x=\"6.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"8.74\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"11.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"13.42\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"15.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"18.1\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"20.439999999999998\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"22.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"25.119999999999997\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"27.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"4.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"42.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"44.739999999999995\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"47.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"49.42\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"51.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"54.099999999999994\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"56.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"58.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"61.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"63.459999999999994\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"40.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"78.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"80.74000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"83.08000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"85.42\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"87.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"90.10000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"92.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"94.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"97.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"99.46000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"76.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"114.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"116.74000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"119.08000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"121.42\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"123.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"126.10000000000001\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"128.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"130.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"133.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"135.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"112.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"150.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"152.74\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"155.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"157.42000000000002\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"159.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"162.1\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"164.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"166.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"169.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"171.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"148.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"186.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"188.74\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"191.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"193.42000000000002\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"195.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"198.1\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"200.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"202.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"205.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"207.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"184.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"222.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"224.74\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"227.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"229.42000000000002\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"231.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"234.1\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"236.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"238.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"241.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"243.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"220.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"258.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"260.73999999999995\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"263.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"265.41999999999996\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"267.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"270.09999999999997\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"272.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"274.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"277.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"279.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"256.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"294.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"296.73999999999995\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"299.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"301.41999999999996\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"303.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"306.09999999999997\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"308.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"310.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"313.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"315.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"292.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"330.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"332.73999999999995\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"335.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"337.41999999999996\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"339.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"342.09999999999997\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"344.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"346.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"349.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"351.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"328.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"366.4\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"368.73999999999995\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"371.08\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"373.41999999999996\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"375.76\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"378.09999999999997\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"380.44\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"382.78\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"385.12\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"387.46\" y=\"4.0\" width=\"2.76\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"364.0\" y=\"29.343999999999998\" width=\"27.599999999999998\" height=\"6.6\" rx=\"3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"406.0\" y=\"4.0\" width=\"3.0\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"1\"/><rect x=\"413.8\" y=\"4.0\" width=\"3.0\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"1\"/><rect x=\"421.6\" y=\"4.0\" width=\"3.0\" height=\"57.599999999999994\" rx=\"2\" fill=\"#f6d55c\" stroke=\"#8a6d00\" stroke-width=\"1\"/></svg>",
-        "work_html": "<p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
-        "answer_html": "113",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Count on to 120 (preskill from the rung below): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Count on to 120 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g1-count-on-to-120/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w02": {
      "name": "Weekly quiz Week 2",
      "week": 2,
-     "paper": "quiz-cpv-rung-g2/rung-w02.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w02-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-rung-g2/rung-w02.json",
+     "key": "quiz-cpv-rung-g2/rung-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w02.json",
      "minutes": 10,
      "lessons": [
       {
@@ -550,7 +444,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -563,22 +457,6 @@
        "numbers_changed": {
         "6": "5",
         "600": "500"
-       },
-       "paper": {
-        "prompt_html": "There are 100 balloons in each bag. How many balloons?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 266 140\" width=\"266\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"43.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"94\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"133.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"184\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"223.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"4\" y=\"76\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"43.0\" y=\"115.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"94\" y=\"76\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"133.0\" y=\"115.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> balloons</p>",
-        "answer_html": "500 balloons",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Hundreds in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Hundreds again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -607,7 +485,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -620,22 +498,6 @@
        "numbers_changed": {
         "6": "4",
         "600": "400"
-       },
-       "paper": {
-        "prompt_html": "There are 100 balloons in each bag. How many balloons?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 266 140\" width=\"266\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"43.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"94\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"133.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"184\" y=\"4\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"223.0\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"4\" y=\"76\" width=\"78\" height=\"60\" rx=\"8\" fill=\"#fde2a7\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"43.0\" y=\"115.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">100</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> balloons</p>",
-        "answer_html": "400 balloons",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Hundreds in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Hundreds again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -665,7 +527,7 @@
        "answer_line": "Mo should say ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -675,23 +537,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What should Mo say last?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336 52\" width=\"336\" height=\"52\"><rect x=\"3\" y=\"3\" width=\"330\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"14\" y=\"22\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15\">Mo:</text><text x=\"14\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"15\">8 hundred, 9 hundred, 10 hundred.</text></svg>",
-        "work_html": "<p class=\"frame\">Mo should say <span class=\"box\"></span>.</p>",
-        "answer_html": "1,000",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Mo counts: 8 hundred, 9 hundred, 10 hundred. What should Mo say last?\" Point to the picture. Read the answer line: \"Mo should say blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Hundreds in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Hundreds again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w02-4",
@@ -720,7 +566,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -735,22 +581,6 @@
         "20": "30",
         "500": "700",
         "527": "736"
-       },
-       "paper": {
-        "prompt_html": "Complete the part-whole model.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224 146.0\" width=\"224\" height=\"146.0\"><line x1=\"112.0\" y1=\"34\" x2=\"34\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"34\" x2=\"112\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"34\" x2=\"190\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"112.0\" cy=\"34\" r=\"30\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"34\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">700</text><circle cx=\"112\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"112\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">30</text><circle cx=\"190\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"190\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">6</text></svg>",
-        "work_html": "",
-        "answer_html": "736",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Represent numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Represent numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-1000/",
-        "lesson_problem": "You Do 4"
        }
       },
       {
@@ -780,7 +610,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -795,22 +625,6 @@
         "20": "40",
         "500": "600",
         "527": "649"
-       },
-       "paper": {
-        "prompt_html": "Complete the part-whole model.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224 146.0\" width=\"224\" height=\"146.0\"><line x1=\"112.0\" y1=\"34\" x2=\"34\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"34\" x2=\"112\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"34\" x2=\"190\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"112.0\" cy=\"34\" r=\"30\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"34\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">600</text><circle cx=\"112\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"112\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">40</text><circle cx=\"190\" cy=\"112.0\" r=\"30\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"190\" y=\"119.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">9</text></svg>",
-        "work_html": "",
-        "answer_html": "649",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Represent numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Represent numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-1000/",
-        "lesson_problem": "You Do 4"
        }
       },
       {
@@ -844,7 +658,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -854,23 +668,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete the part-whole model.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432.0 238.0\" width=\"432.0\" height=\"238.0\"><svg x=\"0\" y=\"0\" width=\"148.0\" height=\"158.0\" viewBox=\"0 0 148 158\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"19\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"34\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"49\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"64\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"79\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"94\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"109\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"124\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"4\" y=\"139\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"4\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"19\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"34\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"49\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"64\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"79\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"94\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"109\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"124\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"26\" y=\"139\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"4\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"19\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"34\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"49\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"64\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"79\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"94\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"109\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"124\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"48\" y=\"139\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"4\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"19\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"34\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"49\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"64\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"79\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"94\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"109\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"124\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"70\" y=\"139\" width=\"15\" height=\"15\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"102\" y=\"139\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"123\" y=\"139\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"102\" y=\"118\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"123\" y=\"118\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"102\" y=\"97\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect data-cell=\"0\" x=\"123\" y=\"97\" width=\"15\" height=\"15\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/></svg><svg x=\"184.0\" y=\"0\" width=\"248.0\" height=\"238.0\" viewBox=\"0 0 248 238.0\"><line x1=\"124.0\" y1=\"54\" x2=\"54\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"124.0\" y1=\"54\" x2=\"194\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"54\" r=\"50\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"124.0\" y=\"61.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">46</text><circle cx=\"54\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"194\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg>",
-        "work_html": "",
-        "answer_html": "40 and 6",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Partition numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Partition numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-100/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w02-7",
@@ -902,7 +700,7 @@
        "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w02-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -912,32 +710,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "A bead string has 6 tens and 7 ones. Write the number.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
-        "answer_html": "67",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\" Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Represent numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Represent numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-100/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w03": {
      "name": "Weekly quiz Week 3",
      "week": 3,
-     "paper": "quiz-cpv-rung-g2/rung-w03.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w03-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-rung-g2/rung-w03.json",
+     "key": "quiz-cpv-rung-g2/rung-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w03.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1012,7 +794,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1027,22 +809,6 @@
         "40": "10",
         "900": "600",
         "947": "618"
-       },
-       "paper": {
-        "prompt_html": "Write the numeral for 10 + 8 + 600.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span></p>",
-        "answer_html": "618",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the numeral for 10 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 1,000 in words, numerals and expanded form in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 1,000 in words, numerals and expanded form again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "lesson_problem": "You Do 5"
        }
       },
       {
@@ -1071,7 +837,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1086,22 +852,6 @@
         "40": "20",
         "900": "700",
         "947": "729"
-       },
-       "paper": {
-        "prompt_html": "Write the numeral for 20 + 9 + 700.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span></p>",
-        "answer_html": "729",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the numeral for 20 + 9 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Read and write numbers to 1,000 in words, numerals and expanded form in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Read and write numbers to 1,000 in words, numerals and expanded form again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "lesson_problem": "You Do 5"
        }
       },
       {
@@ -1131,7 +881,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1141,23 +891,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What is the number? Complete the part-whole model.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 168\" width=\"338\" height=\"168\"><rect x=\"4\" y=\"4\" width=\"110\" height=\"36\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"59.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"4\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"25.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"25.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"59.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"59.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"93.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"93.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><rect x=\"114\" y=\"4\" width=\"110\" height=\"36\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"169.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"114\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"62\" r=\"14\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"135.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"224\" y=\"4\" width=\"110\" height=\"36\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"279.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"224\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"245.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"279.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"279.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"313.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"313.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"245.0\" cy=\"98\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"279.0\" cy=\"98\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"279.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text></svg>",
-        "work_html": "<div class=\"vis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"32\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"110\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"188\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"110.0\" cy=\"32\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"32\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"110\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"188\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></div>",
-        "answer_html": "315 · 300, 10 and 5",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Partition numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Partition numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-1000/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w03-4",
@@ -1186,7 +920,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1196,23 +930,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Partition 234. Complete the part-whole model.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 266 88\" width=\"266\" height=\"88\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"80\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"12\" y1=\"4\" x2=\"12\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"12\" x2=\"84\" y2=\"12\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"20\" y1=\"4\" x2=\"20\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"20\" x2=\"84\" y2=\"20\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"28\" y1=\"4\" x2=\"28\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"28\" x2=\"84\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"36\" y1=\"4\" x2=\"36\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"36\" x2=\"84\" y2=\"36\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"44\" y1=\"4\" x2=\"44\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"44\" x2=\"84\" y2=\"44\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"52\" y1=\"4\" x2=\"52\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"52\" x2=\"84\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"60\" y1=\"4\" x2=\"60\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"60\" x2=\"84\" y2=\"60\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"68\" y1=\"4\" x2=\"68\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"68\" x2=\"84\" y2=\"68\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"4\" x2=\"76\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"76\" x2=\"84\" y2=\"76\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"92\" y=\"4\" width=\"80\" height=\"80\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"4\" x2=\"100\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"12\" x2=\"172\" y2=\"12\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"108\" y1=\"4\" x2=\"108\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"20\" x2=\"172\" y2=\"20\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"28\" x2=\"172\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"124\" y1=\"4\" x2=\"124\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"36\" x2=\"172\" y2=\"36\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"132\" y1=\"4\" x2=\"132\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"44\" x2=\"172\" y2=\"44\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"4\" x2=\"140\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"52\" x2=\"172\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"148\" y1=\"4\" x2=\"148\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"60\" x2=\"172\" y2=\"60\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"156\" y1=\"4\" x2=\"156\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"68\" x2=\"172\" y2=\"68\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"164\" y1=\"4\" x2=\"164\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"92\" y1=\"76\" x2=\"172\" y2=\"76\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"188\" y=\"4\" width=\"8\" height=\"80\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"12\" x2=\"196\" y2=\"12\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"20\" x2=\"196\" y2=\"20\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"28\" x2=\"196\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"36\" x2=\"196\" y2=\"36\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"44\" x2=\"196\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"52\" x2=\"196\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"60\" x2=\"196\" y2=\"60\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"68\" x2=\"196\" y2=\"68\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"76\" x2=\"196\" y2=\"76\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"202\" y=\"4\" width=\"8\" height=\"80\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"202\" y1=\"12\" x2=\"210\" y2=\"12\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"20\" x2=\"210\" y2=\"20\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"28\" x2=\"210\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"36\" x2=\"210\" y2=\"36\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"44\" x2=\"210\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"52\" x2=\"210\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"60\" x2=\"210\" y2=\"60\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"68\" x2=\"210\" y2=\"68\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"202\" y1=\"76\" x2=\"210\" y2=\"76\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"216\" y=\"4\" width=\"8\" height=\"80\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"216\" y1=\"12\" x2=\"224\" y2=\"12\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"20\" x2=\"224\" y2=\"20\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"28\" x2=\"224\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"36\" x2=\"224\" y2=\"36\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"44\" x2=\"224\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"52\" x2=\"224\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"60\" x2=\"224\" y2=\"60\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"68\" x2=\"224\" y2=\"68\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"76\" x2=\"224\" y2=\"76\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"238\" y=\"76\" width=\"8\" height=\"8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"251\" y=\"76\" width=\"8\" height=\"8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"238\" y=\"63\" width=\"8\" height=\"8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"251\" y=\"63\" width=\"8\" height=\"8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/></svg>",
-        "work_html": "<div class=\"vis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"32\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"110\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"110.0\" y1=\"54.400000000000006\" x2=\"188\" y2=\"105.6\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"110.0\" cy=\"32\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"110.0\" y=\"40.64\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">234</text><circle cx=\"32\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"110\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"188\" cy=\"128\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></div>",
-        "answer_html": "200, 30 and 4",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Partition numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Partition numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-1000/",
-        "lesson_problem": "You Do 3"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w03-5",
@@ -1244,7 +962,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1254,23 +972,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What number is shown?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 298 98\" width=\"298\" height=\"98\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"90\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"13\" y1=\"4\" x2=\"13\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"13\" x2=\"94\" y2=\"13\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"22\" y1=\"4\" x2=\"22\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"22\" x2=\"94\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"31\" y1=\"4\" x2=\"31\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"31\" x2=\"94\" y2=\"31\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"4\" x2=\"40\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"40\" x2=\"94\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"49\" y1=\"4\" x2=\"49\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"49\" x2=\"94\" y2=\"49\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"58\" x2=\"94\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"67\" y1=\"4\" x2=\"67\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"67\" x2=\"94\" y2=\"67\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"76\" y1=\"4\" x2=\"76\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"76\" x2=\"94\" y2=\"76\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"85\" y1=\"4\" x2=\"85\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"85\" x2=\"94\" y2=\"85\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"104\" y=\"4\" width=\"90\" height=\"90\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"113\" y1=\"4\" x2=\"113\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"13\" x2=\"194\" y2=\"13\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"122\" y1=\"4\" x2=\"122\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"22\" x2=\"194\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"131\" y1=\"4\" x2=\"131\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"31\" x2=\"194\" y2=\"31\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"4\" x2=\"140\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"40\" x2=\"194\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"149\" y1=\"4\" x2=\"149\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"49\" x2=\"194\" y2=\"49\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"158\" y1=\"4\" x2=\"158\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"58\" x2=\"194\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"167\" y1=\"4\" x2=\"167\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"67\" x2=\"194\" y2=\"67\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"176\" y1=\"4\" x2=\"176\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"76\" x2=\"194\" y2=\"76\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"185\" y1=\"4\" x2=\"185\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"104\" y1=\"85\" x2=\"194\" y2=\"85\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"204\" y=\"4\" width=\"90\" height=\"90\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"213\" y1=\"4\" x2=\"213\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"13\" x2=\"294\" y2=\"13\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"222\" y1=\"4\" x2=\"222\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"22\" x2=\"294\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"231\" y1=\"4\" x2=\"231\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"31\" x2=\"294\" y2=\"31\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"240\" y1=\"4\" x2=\"240\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"40\" x2=\"294\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"249\" y1=\"4\" x2=\"249\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"49\" x2=\"294\" y2=\"49\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"258\" y1=\"4\" x2=\"258\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"58\" x2=\"294\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"267\" y1=\"4\" x2=\"267\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"67\" x2=\"294\" y2=\"67\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"4\" x2=\"276\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"76\" x2=\"294\" y2=\"76\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"285\" y1=\"4\" x2=\"285\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"204\" y1=\"85\" x2=\"294\" y2=\"85\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span></p>",
-        "answer_html": "300",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Hundreds (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Hundreds in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w03-6",
@@ -1303,7 +1005,7 @@
        "answer_line": "91 = 90 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -1313,23 +1015,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Find the missing part.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 272 265.6\" width=\"272\" height=\"265.6\"><line x1=\"136.0\" y1=\"60\" x2=\"60\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"136.0\" y1=\"60\" x2=\"212\" y2=\"205.6\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"136.0\" cy=\"60\" r=\"56\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"136.0\" y=\"67.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">91</text><circle cx=\"60\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60\" y=\"213.51999999999998\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">90</text><circle cx=\"212\" cy=\"205.6\" r=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
-        "work_html": "<p class=\"frame\">91 = 90 + <span class=\"box\"></span></p>",
-        "answer_html": "1",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"91 = 90 + blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Partition numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Partition numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-100/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w03-7",
@@ -1362,7 +1048,7 @@
        "answer_line": "___ tens and ___ ones",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w03-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -1372,32 +1058,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Draw 50 with lines and dots.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 300\" width=\"600\" height=\"300\"><rect x=\"4\" y=\"4\" width=\"592\" height=\"292\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span> tens and <span class=\"box\"></span> ones</p>",
-        "answer_html": "5 lines, 0 dots. 5 tens and 0 ones.",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Draw 50 with lines and dots.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Represent numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Represent numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-100/",
-        "lesson_problem": "You Do 4"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w04": {
      "name": "Weekly quiz Week 4",
      "week": 4,
-     "paper": "quiz-cpv-rung-g2/rung-w04.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w04-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-rung-g2/rung-w04.json",
+     "key": "quiz-cpv-rung-g2/rung-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w04.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1484,7 +1154,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -1494,23 +1164,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What number is shown?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 454 244\" width=\"454\" height=\"244\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"36\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"2\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"77.0\" cy=\"62\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"77.0\" y=\"66.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><circle cx=\"77.0\" cy=\"101\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"77.0\" y=\"105.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><rect x=\"152\" y=\"2\" width=\"150\" height=\"36\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"227.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"152\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"207.5\" cy=\"62\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"207.5\" y=\"67.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"207.5\" cy=\"101\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"207.5\" y=\"106.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"207.5\" cy=\"140\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"207.5\" y=\"145.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"207.5\" cy=\"179\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"207.5\" y=\"184.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"207.5\" cy=\"218\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"207.5\" y=\"223.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"246.5\" cy=\"62\" r=\"17\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"246.5\" y=\"67.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"302\" y=\"2\" width=\"150\" height=\"36\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"377.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"302\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"357.5\" cy=\"62\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"357.5\" y=\"67.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"357.5\" cy=\"101\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"357.5\" y=\"106.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"357.5\" cy=\"140\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"357.5\" y=\"145.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"357.5\" cy=\"179\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"357.5\" y=\"184.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"357.5\" cy=\"218\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"357.5\" y=\"223.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"396.5\" cy=\"62\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"396.5\" y=\"67.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"396.5\" cy=\"101\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"396.5\" y=\"106.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text><circle cx=\"396.5\" cy=\"140\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"396.5\" y=\"145.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span></p>",
-        "answer_html": "268",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Hundreds, tens and ones in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Hundreds, tens and ones again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-hundreds-tens-and-ones/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-2",
@@ -1538,7 +1192,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -1548,23 +1202,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "What number is shown?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378.0 120\" width=\"378.0\" height=\"120\"><circle cx=\"26\" cy=\"26\" r=\"20\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"26\" y=\"31.5\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15.6\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"78\" cy=\"33\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"78\" y=\"39.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"130\" cy=\"26\" r=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"130\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"182\" cy=\"33\" r=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"182\" y=\"39.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"234\" cy=\"26\" r=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"234\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"286\" cy=\"33\" r=\"20\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"286\" y=\"38.5\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15.6\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"338\" cy=\"26\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"338\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"40.0\" cy=\"83\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"40.0\" y=\"89.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"92.0\" cy=\"76\" r=\"20\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"81.5\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15.6\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"144.0\" cy=\"83\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"89.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"196.0\" cy=\"76\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"196.0\" y=\"82.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"248.0\" cy=\"83\" r=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"248.0\" y=\"89.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"300.0\" cy=\"76\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"300.0\" y=\"82.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"352.0\" cy=\"83\" r=\"20\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"352.0\" y=\"89.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19.0\" fill=\"#222\" text-anchor=\"middle\">10</text></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"box\"></span></p>",
-        "answer_html": "374",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Hundreds, tens and ones in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Hundreds, tens and ones again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-hundreds-tens-and-ones/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-3",
@@ -1592,7 +1230,7 @@
        "answer_line": "1 more: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1602,23 +1240,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Find 1 more than 325.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 168\" width=\"338\" height=\"168\"><rect x=\"4\" y=\"4\" width=\"110\" height=\"36\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"59.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"4\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"25.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"25.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"59.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"59.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"93.0\" cy=\"62\" r=\"14\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"93.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">100</text><rect x=\"114\" y=\"4\" width=\"110\" height=\"36\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"169.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"114\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"62\" r=\"14\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"135.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"169.0\" cy=\"62\" r=\"14\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"169.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"224\" y=\"4\" width=\"110\" height=\"36\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"279.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"224\" y=\"40\" width=\"110\" height=\"124\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"245.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"279.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"279.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"313.0\" cy=\"62\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"313.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"245.0\" cy=\"98\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"279.0\" cy=\"98\" r=\"14\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"279.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">1</text></svg>",
-        "work_html": "<p class=\"frame\">1 more: <span class=\"box\"></span></p>",
-        "answer_html": "326",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find 1 more than 325.\" Point to the picture. Read the answer line: \"1 more: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Find 1, 10 or 100 more or less in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Find 1, 10 or 100 more or less again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-4",
@@ -1646,7 +1268,7 @@
        "answer_line": "10 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1656,23 +1278,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Find 10 less than 547.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 68\" width=\"432\" height=\"68\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"60\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"10\" y1=\"4\" x2=\"10\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"10\" x2=\"64\" y2=\"10\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"16\" y1=\"4\" x2=\"16\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"16\" x2=\"64\" y2=\"16\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"22\" y1=\"4\" x2=\"22\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"22\" x2=\"64\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"28\" y1=\"4\" x2=\"28\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"28\" x2=\"64\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"34\" y1=\"4\" x2=\"34\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"34\" x2=\"64\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"40\" y1=\"4\" x2=\"40\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"40\" x2=\"64\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"46\" y1=\"4\" x2=\"46\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"46\" x2=\"64\" y2=\"46\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"52\" y1=\"4\" x2=\"52\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"52\" x2=\"64\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"58\" y1=\"4\" x2=\"58\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"58\" x2=\"64\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"72\" y=\"4\" width=\"60\" height=\"60\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"78\" y1=\"4\" x2=\"78\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"10\" x2=\"132\" y2=\"10\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"84\" y1=\"4\" x2=\"84\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"16\" x2=\"132\" y2=\"16\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"90\" y1=\"4\" x2=\"90\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"22\" x2=\"132\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"96\" y1=\"4\" x2=\"96\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"28\" x2=\"132\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"102\" y1=\"4\" x2=\"102\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"34\" x2=\"132\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"108\" y1=\"4\" x2=\"108\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"40\" x2=\"132\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"4\" x2=\"114\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"46\" x2=\"132\" y2=\"46\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"120\" y1=\"4\" x2=\"120\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"52\" x2=\"132\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"126\" y1=\"4\" x2=\"126\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"72\" y1=\"58\" x2=\"132\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"140\" y=\"4\" width=\"60\" height=\"60\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"146\" y1=\"4\" x2=\"146\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"10\" x2=\"200\" y2=\"10\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"152\" y1=\"4\" x2=\"152\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"16\" x2=\"200\" y2=\"16\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"158\" y1=\"4\" x2=\"158\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"22\" x2=\"200\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"164\" y1=\"4\" x2=\"164\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"28\" x2=\"200\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"170\" y1=\"4\" x2=\"170\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"34\" x2=\"200\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"176\" y1=\"4\" x2=\"176\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"182\" y1=\"4\" x2=\"182\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"46\" x2=\"200\" y2=\"46\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"188\" y1=\"4\" x2=\"188\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"52\" x2=\"200\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"194\" y1=\"4\" x2=\"194\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"140\" y1=\"58\" x2=\"200\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"208\" y=\"4\" width=\"60\" height=\"60\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"214\" y1=\"4\" x2=\"214\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"10\" x2=\"268\" y2=\"10\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"220\" y1=\"4\" x2=\"220\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"16\" x2=\"268\" y2=\"16\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"226\" y1=\"4\" x2=\"226\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"22\" x2=\"268\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"232\" y1=\"4\" x2=\"232\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"28\" x2=\"268\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"238\" y1=\"4\" x2=\"238\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"34\" x2=\"268\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"244\" y1=\"4\" x2=\"244\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"40\" x2=\"268\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"250\" y1=\"4\" x2=\"250\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"46\" x2=\"268\" y2=\"46\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"256\" y1=\"4\" x2=\"256\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"52\" x2=\"268\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"262\" y1=\"4\" x2=\"262\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"208\" y1=\"58\" x2=\"268\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"276\" y=\"4\" width=\"60\" height=\"60\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"282\" y1=\"4\" x2=\"282\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"10\" x2=\"336\" y2=\"10\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"288\" y1=\"4\" x2=\"288\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"16\" x2=\"336\" y2=\"16\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"294\" y1=\"4\" x2=\"294\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"22\" x2=\"336\" y2=\"22\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"300\" y1=\"4\" x2=\"300\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"28\" x2=\"336\" y2=\"28\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"306\" y1=\"4\" x2=\"306\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"34\" x2=\"336\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"312\" y1=\"4\" x2=\"312\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"40\" x2=\"336\" y2=\"40\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"318\" y1=\"4\" x2=\"318\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"46\" x2=\"336\" y2=\"46\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"324\" y1=\"4\" x2=\"324\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"52\" x2=\"336\" y2=\"52\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"330\" y1=\"4\" x2=\"330\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"276\" y1=\"58\" x2=\"336\" y2=\"58\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><rect x=\"352\" y=\"4\" width=\"6\" height=\"60\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"352\" y1=\"10\" x2=\"358\" y2=\"10\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"16\" x2=\"358\" y2=\"16\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"22\" x2=\"358\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"28\" x2=\"358\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"34\" x2=\"358\" y2=\"34\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"40\" x2=\"358\" y2=\"40\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"46\" x2=\"358\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"52\" x2=\"358\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"58\" x2=\"358\" y2=\"58\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"364\" y=\"4\" width=\"6\" height=\"60\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"364\" y1=\"10\" x2=\"370\" y2=\"10\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"16\" x2=\"370\" y2=\"16\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"22\" x2=\"370\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"28\" x2=\"370\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"40\" x2=\"370\" y2=\"40\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"46\" x2=\"370\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"52\" x2=\"370\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"58\" x2=\"370\" y2=\"58\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"376\" y=\"4\" width=\"6\" height=\"60\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"376\" y1=\"10\" x2=\"382\" y2=\"10\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"16\" x2=\"382\" y2=\"16\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"22\" x2=\"382\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"28\" x2=\"382\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"34\" x2=\"382\" y2=\"34\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"40\" x2=\"382\" y2=\"40\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"46\" x2=\"382\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"52\" x2=\"382\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"58\" x2=\"382\" y2=\"58\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"388\" y=\"4\" width=\"6\" height=\"60\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"388\" y1=\"10\" x2=\"394\" y2=\"10\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"16\" x2=\"394\" y2=\"16\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"22\" x2=\"394\" y2=\"22\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"28\" x2=\"394\" y2=\"28\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"34\" x2=\"394\" y2=\"34\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"40\" x2=\"394\" y2=\"40\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"46\" x2=\"394\" y2=\"46\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"52\" x2=\"394\" y2=\"52\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"58\" x2=\"394\" y2=\"58\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"408\" y=\"58\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"419\" y=\"58\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"408\" y=\"47\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"419\" y=\"47\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"408\" y=\"36\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"419\" y=\"36\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"408\" y=\"25\" width=\"6\" height=\"6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/></svg>",
-        "work_html": "<p class=\"frame\">10 less: <span class=\"box\"></span></p>",
-        "answer_html": "537",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find 10 less than 547.\" Point to the picture. Read the answer line: \"10 less: blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Find 1, 10 or 100 more or less in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Find 1, 10 or 100 more or less again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "lesson_problem": "You Do 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-5",
@@ -1709,7 +1315,7 @@
        "answer_line": "3 30 300",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1719,23 +1325,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Circle the value of the 3 in 390.",
-        "picture_svg": null,
-        "work_html": "<p class=\"choices\"><span class=\"ch\">3</span><span class=\"ch\">30</span><span class=\"ch\">300</span></p>",
-        "answer_html": "300",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Partition numbers to 1,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Partition numbers to 1,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-1000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-6",
@@ -1767,7 +1357,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1777,23 +1367,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Count in 100s. Complete the track.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 56\" width=\"472\" height=\"56\"><rect x=\"2\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"41.0\" y=\"36.64\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">200</text><rect x=\"80\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"119.0\" y=\"36.64\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">300</text><rect x=\"158\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"236\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"353.0\" y=\"36.64\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">600</text><rect x=\"392\" y=\"2\" width=\"78\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-        "work_html": "",
-        "answer_html": "400, 500, 700",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Count in 100s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Hundreds (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Hundreds in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "You Do 3"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w04-7",
@@ -1826,7 +1400,7 @@
        "answer_line": "47 = 4 tens and ___ ones 47 = 3 tens and ___ ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w04-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -1836,32 +1410,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Exchange 1 ten for 10 ones. Complete.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 208\" width=\"208\" height=\"208\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"20\" height=\"200\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"4\" y1=\"24\" x2=\"24\" y2=\"24\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"44\" x2=\"24\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"64\" x2=\"24\" y2=\"64\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"84\" x2=\"24\" y2=\"84\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"104\" x2=\"24\" y2=\"104\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"124\" x2=\"24\" y2=\"124\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"144\" x2=\"24\" y2=\"144\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"164\" x2=\"24\" y2=\"164\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"184\" x2=\"24\" y2=\"184\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect data-cell=\"0\" x=\"38\" y=\"4\" width=\"20\" height=\"200\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"24\" x2=\"58\" y2=\"24\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"44\" x2=\"58\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"64\" x2=\"58\" y2=\"64\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"84\" x2=\"58\" y2=\"84\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"104\" x2=\"58\" y2=\"104\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"124\" x2=\"58\" y2=\"124\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"144\" x2=\"58\" y2=\"144\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"164\" x2=\"58\" y2=\"164\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"184\" x2=\"58\" y2=\"184\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect data-cell=\"0\" x=\"72\" y=\"4\" width=\"20\" height=\"200\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"72\" y1=\"24\" x2=\"92\" y2=\"24\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"44\" x2=\"92\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"64\" x2=\"92\" y2=\"64\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"84\" x2=\"92\" y2=\"84\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"104\" x2=\"92\" y2=\"104\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"124\" x2=\"92\" y2=\"124\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"144\" x2=\"92\" y2=\"144\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"164\" x2=\"92\" y2=\"164\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"184\" x2=\"92\" y2=\"184\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect data-cell=\"0\" x=\"106\" y=\"4\" width=\"20\" height=\"200\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"24\" x2=\"126\" y2=\"24\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"44\" x2=\"126\" y2=\"44\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"64\" x2=\"126\" y2=\"64\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"84\" x2=\"126\" y2=\"84\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"104\" x2=\"126\" y2=\"104\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"124\" x2=\"126\" y2=\"124\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"144\" x2=\"126\" y2=\"144\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"164\" x2=\"126\" y2=\"164\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"106\" y1=\"184\" x2=\"126\" y2=\"184\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect data-cell=\"0\" x=\"152\" y=\"184\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"152\" y=\"160\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"152\" y=\"136\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"152\" y=\"112\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"152\" y=\"88\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"178\" y=\"184\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect data-cell=\"0\" x=\"178\" y=\"160\" width=\"20\" height=\"20\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
-        "work_html": "<p class=\"frame\">47 = 4 tens and <span class=\"box\"></span> ones</p><p class=\"frame\">47 = 3 tens and <span class=\"box\"></span> ones</p>",
-        "answer_html": "7; 17",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Exchange 1 ten for 10 ones. Complete.\" Point to the picture. Read the answer line: \"47 = 4 tens and blank ones 47 = 3 tens and blank ones\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Represent numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Represent numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-represent-numbers-to-100/",
-        "lesson_problem": "You Do 5"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w05": {
      "name": "Weekly quiz Week 5",
      "week": 5,
-     "paper": "quiz-cpv-rung-g2/rung-w05.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w05-key.pdf",
-     "pages": 2,
+     "paper": "quiz-cpv-rung-g2/rung-w05.json",
+     "key": "quiz-cpv-rung-g2/rung-w05.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w05.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1936,7 +1494,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -1949,22 +1507,6 @@
        "numbers_changed": {
         "295": "285",
         "372": "362"
-       },
-       "paper": {
-        "prompt_html": "Write &lt;, &gt; or =.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 478 98\" width=\"478\" height=\"98\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"35.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"4\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"35.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"97.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"66\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"97.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"159.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"128\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"159.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><g transform=\"translate(284,0)\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"35.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"4\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"35.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"97.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"66\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"97.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"159.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"128\" y=\"36\" width=\"62\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"159.0\" y=\"77.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text></g><circle cx=\"239.0\" cy=\"65\" r=\"28\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
-        "work_html": "",
-        "answer_html": "285 &lt; 362",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-compare-numbers-to-1000/",
-        "lesson_problem": "You Do 1"
        }
       },
       {
@@ -1993,7 +1535,7 @@
        "answer_line": "528 ___ 593",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -2006,22 +1548,6 @@
        "numbers_changed": {
         "538": "528",
         "583": "593"
-       },
-       "paper": {
-        "prompt_html": "Write &lt;, &gt; or =.",
-        "picture_svg": null,
-        "work_html": "<p class=\"big\">528 <span class=\"box sm\"></span> 593</p>",
-        "answer_html": "528 &lt; 593",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write <, > or =.\" Read the answer line: \"528 blank 593\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Compare numbers to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Compare numbers to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-compare-numbers-to-1000/",
-        "lesson_problem": "Exit ticket 1"
        }
       },
       {
@@ -2051,7 +1577,7 @@
        "answer_line": "Each interval is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -2061,23 +1587,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 76\" width=\"640\" height=\"76\"><line x1=\"30.32\" y1=\"22\" x2=\"609.68\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"46.3\" y1=\"9\" x2=\"46.3\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"101.1\" y1=\"9\" x2=\"101.1\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"155.8\" y1=\"9\" x2=\"155.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.5\" y1=\"9\" x2=\"210.5\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"265.3\" y1=\"9\" x2=\"265.3\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"320.0\" y1=\"9\" x2=\"320.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"374.7\" y1=\"9\" x2=\"374.7\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"429.5\" y1=\"9\" x2=\"429.5\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"484.2\" y1=\"9\" x2=\"484.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"538.9\" y1=\"9\" x2=\"538.9\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"593.7\" y1=\"9\" x2=\"593.7\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"46.3\" y=\"63\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"593.7\" y=\"63\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">1,000</text></svg>",
-        "work_html": "<p class=\"frame\">Each interval is <span class=\"box\"></span></p>",
-        "answer_html": "100",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Point to the picture. Read the answer line: \"Each interval is blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-number-line-to-1000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w05-4",
@@ -2106,7 +1616,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -2116,23 +1626,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the number.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 144\" width=\"520\" height=\"144\"><line x1=\"18.0\" y1=\"88\" x2=\"502.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"260.0\" y1=\"75\" x2=\"260.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"486.0\" y1=\"75\" x2=\"486.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">200</text><text x=\"486.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">400</text><rect x=\"221.0\" y=\"4\" width=\"78\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"260.0\" y1=\"44\" x2=\"260.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"252.0,66 268.0,66 260.0,80\" fill=\"#e07b00\"/></svg>",
-        "work_html": "",
-        "answer_html": "300",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-number-line-to-1000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w05-5",
@@ -2164,7 +1658,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -2174,23 +1668,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Draw counters to show 476.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 574 244\" width=\"574\" height=\"244\"><rect x=\"2\" y=\"2\" width=\"190\" height=\"36\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"97.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"2\" y=\"38\" width=\"190\" height=\"204\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"192\" y=\"2\" width=\"190\" height=\"36\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"287.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"192\" y=\"38\" width=\"190\" height=\"204\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"382\" y=\"2\" width=\"190\" height=\"36\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"477.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"382\" y=\"38\" width=\"190\" height=\"204\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"/></svg>",
-        "work_html": "",
-        "answer_html": "4 hundreds, 7 tens, 6 ones",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Draw counters to show 476.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Hundreds, tens and ones (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Hundreds, tens and ones in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-hundreds-tens-and-ones/",
-        "lesson_problem": "You Do 3"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w05-6",
@@ -2223,7 +1701,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -2233,23 +1711,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Partition 206.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 166 184\" width=\"166\" height=\"184\"><line x1=\"83.0\" y1=\"65.2\" x2=\"38\" y2=\"118.8\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"83.0\" y1=\"65.2\" x2=\"128\" y2=\"118.8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"83.0\" cy=\"38\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"83.0\" y=\"46.64\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">206</text><circle cx=\"38\" cy=\"146\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"128\" cy=\"146\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg>",
-        "work_html": "",
-        "answer_html": "200 and 6",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Partition 206.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Partition numbers to 1,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Partition numbers to 1,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-1000/",
-        "lesson_problem": "You Do 5"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w05-7",
@@ -2283,7 +1745,7 @@
        "answer_line": "67 has ___ tens and ___ ones. 67 = ___ + ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w05-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -2293,32 +1755,16 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Partition 67.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">67 has <span class=\"box\"></span> tens and <span class=\"box\"></span> ones.</p><p class=\"frame\">67 = <span class=\"box\"></span> + <span class=\"box\"></span></p>",
-        "answer_html": "6 tens 7 ones; 60 + 7",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Partition 67.\" Read the answer line: \"67 has blank tens and blank ones. 67 = blank + blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Partition numbers to 100 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Partition numbers to 100 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-partition-numbers-to-100/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       }
      ]
     },
     "w06": {
      "name": "Weekly quiz Week 6",
      "week": 6,
-     "paper": "quiz-cpv-rung-g2/rung-w06.pdf",
-     "key": "quiz-cpv-rung-g2/rung-w06-key.pdf",
-     "pages": 3,
+     "paper": "quiz-cpv-rung-g2/rung-w06.json",
+     "key": "quiz-cpv-rung-g2/rung-w06.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g2/rung-w06.json",
      "minutes": 10,
      "lessons": [
       {
@@ -2402,7 +1848,7 @@
        "answer_line": "934 is closer to 900 / 1,000",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -2412,23 +1858,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Is 934 closer to 900 or 1,000?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 142\" width=\"400\" height=\"142\"><line x1=\"32.56\" y1=\"88\" x2=\"367.44\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"75\" x2=\"48.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"78.8\" y1=\"75\" x2=\"78.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"109.1\" y1=\"75\" x2=\"109.1\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"139.4\" y1=\"75\" x2=\"139.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"169.7\" y1=\"75\" x2=\"169.7\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"75\" x2=\"200.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"230.3\" y1=\"75\" x2=\"230.3\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"260.6\" y1=\"75\" x2=\"260.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"290.9\" y1=\"75\" x2=\"290.9\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"321.2\" y1=\"75\" x2=\"321.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"351.4\" y1=\"75\" x2=\"351.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"71\" x2=\"200.0\" y2=\"105\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"48.6\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">900</text><text x=\"200.0\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">950</text><text x=\"351.4\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">1,000</text><rect x=\"120.5\" y=\"4\" width=\"62\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"151.5\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"22\" text-anchor=\"middle\">934</text><line x1=\"151.5\" y1=\"44\" x2=\"151.5\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"143.5,66 159.5,66 151.5,80\" fill=\"#e07b00\"/></svg>",
-        "work_html": "<p class=\"frame\">934 is closer to <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">900</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">1,000</span></p>",
-        "answer_html": "900 (halfway is 950; 934 is less than halfway)",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Estimate on a number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Estimate on a number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-2",
@@ -2458,7 +1888,7 @@
        "answer_line": "250 is more / less than halfway.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -2468,23 +1898,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Estimate where 250 belongs. Draw an arrow.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 106\" width=\"400\" height=\"106\"><line x1=\"32.56\" y1=\"48\" x2=\"367.44\" y2=\"48\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"35\" x2=\"48.6\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"35\" x2=\"200.0\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"351.4\" y1=\"35\" x2=\"351.4\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"31\" x2=\"200.0\" y2=\"65\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"48.6\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"200.0\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">500</text><text x=\"351.4\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">1,000</text></svg>",
-        "work_html": "<p class=\"frame\">250 is <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">more</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">less</span> than halfway.</p>",
-        "answer_html": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Estimate where 250 belongs. Draw an arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Estimate on a number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Estimate on a number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "lesson_problem": "Exit ticket 2"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-3",
@@ -2513,7 +1927,7 @@
        "answer_line": "Halfway is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -2523,23 +1937,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Find halfway between 600 and 800.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><line x1=\"18.0\" y1=\"22\" x2=\"382.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"9\" x2=\"200.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"366.0\" y1=\"9\" x2=\"366.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"5\" x2=\"200.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">600</text><text x=\"366.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">800</text></svg>",
-        "work_html": "<p class=\"frame\">Halfway is <span class=\"box\"></span></p>",
-        "answer_html": "700",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Find halfway between 600 and 800.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Estimate on a number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Estimate on a number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-4",
@@ -2568,7 +1966,7 @@
        "answer_line": "99 is to the left / right 501 is to the left / right",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -2578,23 +1976,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Halfway is 500. Circle left or right.",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 80\" width=\"400\" height=\"80\"><line x1=\"32.56\" y1=\"22\" x2=\"367.44\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"9\" x2=\"48.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"9\" x2=\"200.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"351.4\" y1=\"9\" x2=\"351.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"5\" x2=\"200.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"48.6\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"200.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">500</text><text x=\"351.4\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">1,000</text></svg>",
-        "work_html": "<p class=\"frame\">99 is to the <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">left</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">right</span></p><p class=\"frame\">501 is to the <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">left</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">right</span></p>",
-        "answer_html": "99: left · 501: right (just after halfway)",
-        "wide": null,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Halfway is 500. Circle left or right.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "Reteach Estimate on a number line to 1,000 in a small group next week (Group view; the instructional assistant can lead it).",
-        "if_most_miss": "Teach Estimate on a number line to 1,000 again to the whole class (its I Do and We Do) before new lessons.",
-        "lesson_url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "lesson_problem": "You Do 3"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-5",
@@ -2627,7 +2009,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -2637,23 +2019,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Write the missing numbers.",
-        "picture_svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 88\" width=\"760\" height=\"88\"><line x1=\"30.32\" y1=\"22\" x2=\"729.68\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"46.3\" y1=\"9\" x2=\"46.3\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"113.1\" y1=\"9\" x2=\"113.1\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"179.8\" y1=\"9\" x2=\"179.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.5\" y1=\"9\" x2=\"246.5\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"313.3\" y1=\"9\" x2=\"313.3\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"380.0\" y1=\"9\" x2=\"380.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"446.7\" y1=\"9\" x2=\"446.7\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"513.5\" y1=\"9\" x2=\"513.5\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"580.2\" y1=\"9\" x2=\"580.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"646.9\" y1=\"9\" x2=\"646.9\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"713.7\" y1=\"9\" x2=\"713.7\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"46.3\" y=\"63\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"713.7\" y=\"63\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">1,000</text><rect x=\"149.4\" y=\"42\" width=\"60.7\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"349.6\" y=\"42\" width=\"60.7\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"549.8\" y=\"42\" width=\"60.7\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
-        "work_html": "",
-        "answer_html": "200, 500, 800",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Number line to 1,000 (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Number line to 1,000 in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-number-line-to-1000/",
-        "lesson_problem": "You Do 1"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-6",
@@ -2685,7 +2051,7 @@
        "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -2695,23 +2061,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Tiny says, “My number is 51.” Is Tiny correct?",
-        "picture_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680.0 244.0\" width=\"680.0\" height=\"244.0\"><svg x=\"0\" y=\"0\" width=\"454.0\" height=\"244.0\" viewBox=\"0 0 454 244\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"36\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"2\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"152\" y=\"2\" width=\"150\" height=\"36\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"227.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"152\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"227.0\" cy=\"62\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"227.0\" y=\"66.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><circle cx=\"227.0\" cy=\"101\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"227.0\" y=\"105.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><circle cx=\"227.0\" cy=\"140\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"227.0\" y=\"144.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><circle cx=\"227.0\" cy=\"179\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"227.0\" y=\"183.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><circle cx=\"227.0\" cy=\"218\" r=\"17\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"227.0\" y=\"222.6\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"13.3\" fill=\"#fefefe\" text-anchor=\"middle\">100</text><rect x=\"302\" y=\"2\" width=\"150\" height=\"36\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"377.0\" y=\"27.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"302\" y=\"38\" width=\"150\" height=\"204\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"377.0\" cy=\"62\" r=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"377.0\" y=\"67.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"16.1\" fill=\"#fefefe\" text-anchor=\"middle\">1</text></svg><svg x=\"474.0\" y=\"0\" width=\"206.0\" height=\"52.0\" viewBox=\"0 0 206 52\"><rect x=\"3\" y=\"3\" width=\"200\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"14\" y=\"22\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15\">Tiny:</text><text x=\"14\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"15\">My number is 51.</text></svg></svg>",
-        "work_html": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
-        "answer_html": "No. The 100 counters are in the tens column. The number is 501",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Tiny says, “My number is 51.” Is Tiny correct?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Hundreds, tens and ones (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Hundreds, tens and ones in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-hundreds-tens-and-ones/",
-        "lesson_problem": "You Do 6"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "quiz-cpv-rung-g2-rung-w06-7",
@@ -2744,7 +2094,7 @@
        "answer_line": "100 = ___ tens 600 = ___ tens",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/quiz-cpv-rung-g2/paper/quiz-cpv-rung-g2-rung-w06-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -2754,23 +2104,7 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {},
-       "paper": {
-        "prompt_html": "Complete.",
-        "picture_svg": null,
-        "work_html": "<p class=\"frame\">100 = <span class=\"box\"></span> tens</p><p class=\"frame\">600 = <span class=\"box\"></span> tens</p>",
-        "answer_html": "10 · 60",
-        "wide": true,
-        "calc": null
-       },
-       "teacher": {
-        "say": "Say: \"Complete.\" Read the answer line: \"100 = blank tens 600 = blank tens\". Do not read out numbers that are only in the picture.",
-        "access": "The student may point, say or write the answer.",
-        "if_few_miss": "A short warm-up on Hundreds (taught earlier): 1 or 2 of its You Do problems.",
-        "if_most_miss": "Put Hundreds in the warm-up every day next week.",
-        "lesson_url": "/lessons/g2-hundreds/",
-        "lesson_problem": "Exit ticket 1"
-       }
+       "numbers_changed": {}
       }
      ]
     }
