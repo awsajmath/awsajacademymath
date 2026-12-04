@@ -48,7 +48,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
 G3 part B: 66 of 70 done (next: g3-understand-the-whole)
-G3 part A: 65 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-hundredths-as-decimals)
+G3 part A: 69 of 69 done (6s times-table to correspondence problems; then count beyond 1 to identify angles, 37 lessons, 741 slides; checker --grade g3: 0 failures). Lesson notes (lessons not changed): g3-hours-minutes-and-seconds slide 18, the guide's teaching point stops after "and 240" (the "<" in 240 < 250 seems to cut the text); several slides write hundredths as "100ths" ("36 100ths" g3-halves-and-quarters-as-decimals slides 2-3, "25 100ths" its slide 14, "7 100ths" and "30 100ths" g3-hundredths-as-fractions slides 14 and 19), the lines say "hundredths"; g3-estimate-with-money-us-dollars-cents uses QR and dh, the lines follow the slides; non-Qatar names on slides (Teddy, Dexter, Rosie, Whitney, Jack, Dora, Annie, Eva, Huan, Esther, Kim, Ron, Sam) kept as on the slides.
 
 ## K
 
