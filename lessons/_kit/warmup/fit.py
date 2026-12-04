@@ -227,7 +227,7 @@ class Card:
                 if f: self.figs.append(f)
             self._answer(it)
         self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
-        fill = self.prompt == 'Fill in the box.'
+        fill = self.prompt in ('Fill in the box.', 'Write <, > or =.')
         self.fact = 1 if self.plain and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
         w = 0
         for f in self.figs: w = max(w, fig_minw(f))

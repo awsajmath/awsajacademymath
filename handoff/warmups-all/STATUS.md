@@ -12,6 +12,7 @@ screenshots were NOT run. Tim runs them in his own Claude Code before anything g
 | G2 | verify 0 failures (2,233 bank items, 3,576 facts, 0 fallback); choice 0 on G2 papers; land 0 problems; publish OK | NOT RUN | this commit |
 | G3 | verify 0 failures (2,164 bank items, 3,456 facts, 2,736 items, 576 papers, 0 fallback); choice 0 on G2 and G3 papers; land 0 problems (419 lessons, 1,676 papers); publish OK (0.90 of 1 GB) | One page measured in a real browser (raw.githack.com, paper player print view): 202 of 576 papers over one page, list in over-one-page-g3.txt, every paper in pagecount-g3-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G3/ | this commit |
 | G1 | verify 0 failures (1,924 bank items, 3,072 facts, 2,428 items, 512 papers, 0 fallback); choice 0 on G1 papers (the only FAIL lines are the old K pilot papers); land 0 problems (530 lessons, 2,120 papers); publish OK (0.905 of 1 GB) | One page measured in a real browser at 3a5321f9d: 155 of 512 papers over one page (123 homework Core, 20 homework Support, 7 warm-up Core, 5 warm-up Support), by up to 119 mm; list in over-one-page-g1.txt, every paper in pagecount-g1-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G1/ | this commit |
+| G4 | verify 0 failures (2,248 bank items, 3,600 facts, 2,850 items, 600 papers, 0 fallback); choice 0 on G4 papers; land 0 problems (665 lessons, 2,660 papers); publish OK | One page measured in a real browser at e1ecadaf1: 77 of 600 papers over one page (53 homework Core, 7 homework Support, 6 warm-up Core, 11 warm-up Support), by up to 64 mm; list in over-one-page-g4.txt, every paper in pagecount-g4-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G4/ (area of rectangles, calculate with timetables) | e1ecadaf1 (papers), this commit (lists) |
 
 G2: paper_player_test fixture moved from g2-compare-numbers-to-1000 (the re-landed paper has no clock, and its answers
 changed) to g2-tell-the-time-to-the-minute homework Core (two "What time is it?" clocks; strip answers 1: 81, 9: 9:36).
@@ -36,6 +37,13 @@ open item, as for G3: fit.py is being matched to the player, then G1 to G3 are r
 Re-measure after the page-fit model was matched to the player (commit e2cc3a63a, G1 to G3 re-rendered and re-landed):
 G1 92 of 512 over one page (was 155), G2 104 of 596, G3 50 of 576 (was 202). About half are over by 10 mm or less.
 Lists: over-one-page-g1.txt, -g2.txt, -g3.txt; every paper in pagecount-g1-all.txt, -g2-all.txt, -g3-all.txt.
+
+G4: all banks written (no fallback); the K, G4 and G5 bank audits were merged first. Found in the G4 screenshots
+and being fixed for the next re-land: (1) narrow quarter-width cards can be too small for what is in them (a 4 or
+5 digit answer box pokes past the card border, a prompt like "930 + ? = 1,000" runs into the next card); fit.py is
+getting a minimum card width from its widest line. (2) A compare fact said "Fill in the box." with no hint to write a
+sign: it now says "Write <, > or =." (render.py; fit.py and paper.js treat it like Fill in the box). Lesson data noted,
+not changed: calculate-with-timetables' prerequisite card's if_stuck names Convert between metric and imperial units.
 
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
