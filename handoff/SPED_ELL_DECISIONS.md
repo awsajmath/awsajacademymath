@@ -236,3 +236,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Clock size (Tim, 4 Dec)
 - Analog clocks are too small on the papers. Every clock (lessons, warm-ups, homework, practice) is at least 3.5 cm across on paper and fills at least 60% of its space; the numbers are large and never hidden by the hands; the hour hand is thick and clearly shorter. One shared clock drawing everywhere.
+
+## Mixed skills in Quick facts (Tim, 4 Dec)
+- The Quick facts row and homework Facts mix this week's fluency facts with rotating mental number skills (+10, +100, bonds, rounding, x10 and so on), like Mr Barton's Plenty in 20. Design: handoff/warmups-all/MIXED_SKILLS.md.
