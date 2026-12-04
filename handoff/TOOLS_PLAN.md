@@ -16,6 +16,19 @@ Teachers and students use the tools by hand on a large Promethean board. Every t
 | 9 | Success test | **Both tests:** (a) a teacher who has never seen the tool loads the problem and models it in 30 seconds with no help text; (b) a first grader at the board can do the problem after one demonstration. |
 | 10 | Order | The tools used most in lessons come first. Also, **every problem is tagged with its 2 to 5 most effective tools**, best first. |
 
+## Decision, 4 Dec: fix all the problems in `tools-audit/`
+- **Keep the setting "Open tools with this problem's numbers" OFF.** Opening a tool never loads the problem by itself.
+- **Every tool gets a "Load this problem" button.** It loads the whole setup (every given number and model) with the answer hidden until Show answer.
+- **Also fix:**
+  - the about 5,500 load gaps;
+  - the about 1,500 problems that show the answer on load;
+  - pop-up menus and keypads, replaced by big buttons and − / + steppers;
+  - targets under 60 px;
+  - controls moved to the bottom;
+  - two models in one tool (for example the fraction bar showing ½ and tenths);
+  - the 29 planned tools that aren't built.
+- **The redesign runs at high effort.**
+
 ## Bug that triggered this
 On a ½ vs 5/10 fraction bar problem, loading the problem drew only the 5/10 bar, not the ½. Rule from now on: **Load this problem must encode the whole problem.** A test checks that every number and model in the problem appears in the loaded tool.
 
