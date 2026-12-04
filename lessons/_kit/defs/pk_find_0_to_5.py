@@ -6,6 +6,7 @@ in a bucket, sort zero and not zero cards, the give-away game on five frames) an
 All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, track, hand, match, pkpic, INK
+from defs._hands import ahand
 from defs._pk_b3 import V, opts, shape, dish, fishbowl, fist, blank, dotcard, dplate, hoops_txt, act, skycard
 import svg
 
@@ -30,7 +31,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the card that shows zero.{V(side(dotcard(2, 100), blank(100, 100), dotcard(4, 100), gap=30))}', a="the empty card (in the middle)",
              slide="Circle the card that shows zero."),
-        dict(q=f'Count the fingers.{V(hand(3, 150))}', a="3", slide="Count the fingers."),
+        dict(q=f'Count the fingers.{V(ahand(3, 150, tone='brown'))}', a="3", slide="Count the fingers."),
     ],
     intro=dict(
         vocab=[("how many", "the number we count"), ("zero", "none, nothing there"), ("count", "say one number for each thing")],
@@ -49,15 +50,15 @@ L = dict(
                    "ASK: 'How many fingers show 4?'"),
     ],
     wedo=[
-        dict(prompt="Sort: 0 or not 0.", svg=stack(side(blank(60, 70), numcard(2, w=60, h=70, fs=50), fist(80), hand(3, 80), gap=30), hoops_txt(("0", "not 0"), w=270, h=140), gap=20),
+        dict(prompt="Sort: 0 or not 0.", svg=stack(side(blank(60, 70), numcard(2, w=60, h=70, fs=50), ahand(0, 90, tone='dark'), ahand(3, 90, tone='light'), gap=30), hoops_txt(("0", "not 0"), w=270, h=140), gap=20),
              a="0: the blank card and the fist. Not 0: the 2 card and 3 fingers.",
              notes="Give out cards: numerals, dot cards, fingers, a blank card, a fist. A child names a card and puts it in a hoop. "
                    "ASK: 'How many? Is it zero?' Frame: 'I can see ___.'"),
-        dict(prompt="Count the bean bags in the bucket.", svg=side(_bucket(2, 200), _bucket(0, 200), gap=60),
+        dict(prompt="Count the bean bags in each bucket.", svg=side(_bucket(2, 200), _bucket(0, 200), gap=60),
              a="2 bean bags, then 0 bean bags (zero)",
              notes="Throw 3 bean bags at a bucket outside. Count how many land in. ASK: 'How many in the bucket?' "
                    "Then a turn where none land in: 'Zero bean bags.' Children record their score with a numeral card."),
-        dict(prompt="Find your partner: the same amount.", svg=side(numcard(3, w=90, h=110, fs=76), dotcard(3, 110), hand(3, 130), gap=36),
+        dict(prompt="Find your partner: the same amount.", svg=side(numcard(3, w=90, h=110, fs=76), dotcard(3, 110), ahand(3, 130, tone='dark'), gap=36),
              a="3, 3 dots and 3 fingers show the same amount",
              notes="Give each child a card (numerals, dots, fingers, 0 to 5). SAY: 'Find a partner with the same amount.' "
                    "ASK: 'How do you know it is the same?' Frame: 'I counted 3. You have 3.'"),
@@ -67,13 +68,13 @@ L = dict(
              a="2"),
         dict(stars=1, prompt="Circle the plate with 0 dates.", svg=stack(dish(3, s=46, W=220, H=120), dish(0, W=220, H=120), dish(1, s=46, W=220, H=120), gap=16, write=True),
              a="the empty plate (in the middle)"),
-        dict(stars=2, prompt="Match the cards with the same amount.", svg=match([hand(2, 100), blank(80, 90)], [0, 2], gap=60),
+        dict(stars=2, prompt="Match the cards with the same amount.", svg=match([ahand(2, 110, tone='light'), blank(80, 90)], [0, 2], gap=60),
              a="2 fingers to 2; the empty card to 0"),
         dict(stars=3, prompt="Count the fish. Circle the number.", svg=stack(fishbowl(0, 140), numcards([0, 1, 2], w=64, h=76, fs=54, gap=26, write=False), gap=18, write=True),
              a="0"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the card that shows zero.", svg=side(dotcard(4, 120), blank(120, 120), hand(2, 140), gap=60, write=True), work="",
+        dict(wide=True, prompt="Circle the card that shows zero.", svg=side(dotcard(4, 120), blank(120, 120), ahand(2, 140, tone='brown'), gap=60, write=True), work="",
              a="the empty card; on each card: 4, 0, 2"),
     ],
 )
@@ -331,7 +332,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='sort', prompt='Put each one in its group.', groups={'0': ['blank card', 'fist'], 'Not 0': ['2 card', '3 fingers']}, correct_when='Moves or points each one to its group: 0: blank card, fist; Not 0: 2 card, 3 fingers', tool={'k': 'tenframe', 'count': 0, 'five': True}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 bean bags, then 0 bean bags (zero)', tool={'k': 'countmat', 'n': 0, 'kind': 'beanbag', 'layout': 'scatter'}),
+        dict(mode='hold_up', card='number', prompt='Count the bean bags in each bucket.', steps=[{'prompt': 'This bucket: how many?', 'choices': [0, 1, 2], 'answer': 2}, {'prompt': 'That bucket: how many?', 'choices': [0, 1, 2], 'answer': 0}], correct_when='Shows 2 for the first bucket, then 0 for the empty bucket (zero)', tool={'k': 'countmat', 'n': 0, 'kind': 'beanbag', 'layout': 'scatter'}),
         dict(mode='point', prompt='Point to your partner: the same amount.', correct_when='Points to 3, 3 dots and 3 fingers show the same amount', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
     ],
     "youdo": [

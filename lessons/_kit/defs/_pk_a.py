@@ -761,6 +761,15 @@ def hand(n, s=150, col="#f2c9a0"):
     return svg._svg(W + 8, H + 4, body)
 
 
+def np_pic(s):
+    """any picture (an svg string) fitted into the 100 x 100 card the no-pencil board and cards.pdf draw
+    (set_nopencil pics={name: np_pic(...)}): so a "3 balls" card shows 3 balls, as on the slide."""
+    vb = re.search(r'viewBox="([^"]+)"', s).group(1)
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    return (f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">'
+            f'<svg x="3" y="3" width="94" height="94" viewBox="{vb}">{inner}</svg></svg>')
+
+
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):
     """a five frame with n pictures in the first boxes; ghost = extra dashed circles (a place to draw 1 more)."""
     body = ""

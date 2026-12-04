@@ -76,7 +76,7 @@ L = dict(
              a="3 loops of 4 children; circle 3"),
     ],
     exit=[
-        dict(wide=True, prompt="Show 3 raisins on each cookie. Count the cookies.", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
+        dict(wide=True, prompt="Show 3 raisins on each cookie. How many cookies have 3 raisins?", svg=stack(raisins(9, s=44, gap=18), cookies(0, 0, s=130, gap=30, empty=4), gap=26), work="",
              a="3 cookies (3 groups of 3); 1 cookie has none"),
     ],
 )
@@ -357,6 +357,6 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number of teams.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 loops of 4 children; circle 3', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'total': 12, 'item': 'children'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 cookies (3 groups of 3); 1 cookie has none', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies have 3 raisins.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 cookies have 3 raisins (3 groups of 3); 1 cookie has none', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
     ],
 })
