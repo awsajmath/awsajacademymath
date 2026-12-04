@@ -48,7 +48,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
 G3 part B: 39 of 70 done (next: g3-properties-of-multiplication-commutative-identity-and-distributive)
-G3 part A: 37 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-divide-a-3-digit-number-by-a-1-digit-number)
+G3 part A: 42 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-draw-2-d-shapes-on-a-grid)
 
 ## K
 
