@@ -8,9 +8,13 @@ from lessons import _gd
 from defs._pk_b1 import (one, choose, frame, side, stack, row, bal, tower, _w, V, RED, BLU, YEL, GRN)
 
 
-def hands(a, b, s=110):
-    """a child holding one object in each hand (a human balance): two objects on either side of a child."""
-    return side(one(a, s), one("child", s * 1.4), one(b, s), gap=20)
+from defs._pk_b1 import held
+
+
+def hands(a, b, s=110, heavy="left", skin=0):
+    """a child holding one object in each hand (a human balance): the heavier one pulls its hand down
+    (picture fixes, 4 Dec: no longer a child standing between the two choices)."""
+    return held(a, b, heavy=heavy, s=s, skin=skin)
 
 
 L = dict(
@@ -30,7 +34,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Show me the bigger one.{V(side(one("teddy", 70), one("teddy", 140), gap=60, valign="bottom"))}', a="the big teddy (right)", slide="Show me the bigger one."),
-        dict(q=f'Is it heavy or light?{V(side(one("suitcase", 130), one("feather", 110), gap=70))}', a="the suitcase is heavy; the feather is light", slide="Is it heavy or light?"),
+        dict(q=f'Circle the heavy one.{V(side(one("suitcase", 130), one("feather", 110), gap=70))}', a="the suitcase (the feather is light)", slide="Circle the heavy one."),
     ],
     intro=dict(
         vocab=[("heavy", "hard to lift"), ("light", "easy to lift"), ("balance", "the heavier side goes down")],
@@ -39,17 +43,17 @@ L = dict(
         stem="The ___ is heavier than the ___.",
     ),
     ido=[
-        dict(prompt="Which is heavier?", svg=hands("bucket", "beanbag", s=110),
-             a="the bucket of apples. “The bucket is heavier than the beanbag.”",
-             notes="Hold a bucket of apples in one hand and a beanbag in the other. Let one hand drop. SAY: 'This one pulls my hand down. It is heavy.' "
-                   "All say: 'The bucket is heavier than the beanbag.'"),
-        dict(prompt="On the balance: which is heavier?", svg=bal("bucket", "beanbag", heavy="left", s=100),
+        dict(prompt="Which is heavier?", svg=hands("applebucket", "teddy", s=110),
+             a="the bucket of apples. “The bucket is heavier than the teddy.”",
+             notes="Hold a bucket of apples in one hand and a teddy in the other. Let one hand drop. SAY: 'This one pulls my hand down. It is heavy.' "
+                   "All say: 'The bucket is heavier than the teddy.'"),
+        dict(prompt="On the balance: which is heavier?", svg=bal("applebucket", "teddy", heavy="left", s=100),
              a="the bucket (its side is down)",
              notes="Put the same two things on a balance scale. SAY: 'Look. This side went down. The heavier side goes down.' "
                    "Point up: 'The lighter side goes up.'"),
     ],
     wedo=[
-        dict(prompt="Which is lighter?", svg=hands("hat", "letter", s=110),
+        dict(prompt="Which is lighter?", svg=hands("hat", "letter", s=110, heavy="left", skin=1),
              a="the letter. “The letter is lighter than the hat.”",
              notes="A child is the human balance: one object in each hand. ASK: 'Which is lighter?' (the letter). All say: 'The letter is lighter than the hat.'"),
         dict(prompt="Which is heavier?", svg=bal("key", "bottle", heavy="right", s=100),
@@ -74,8 +78,8 @@ L = dict(
              a="any heavy object drawn on the low (left) pan"),
     ],
     exit=[
-        dict(wide=True, prompt="Hold a book and a pencil. Say: “The ___ is heavier than the ___.”", svg=hands("book", "pencil", s=120), work="",
-             a="“The book is heavier than the pencil.”"),
+        dict(wide=True, prompt="Circle the heavier one.", svg=_w(bal("book", "pencil", heavy="left", s=110)),
+             a="the book (its side is down). “The book is heavier than the pencil.”"),
     ],
 )
 L["warm4"] = [dict(L["warm"][0]["low"], strand="Size", when="last week"), dict(L["warm"][1]["high"], strand="Compare amounts", when="last week")]
@@ -90,18 +94,18 @@ L["guide"] = {
 <h4>Key model</h4><p>A human balance (one object in each hand), then a balance scale.</p>
 <h4>Avoid</h4><p>Weights and units (g, kg). “Weight” is fine to hear; we say heavy and light.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: big and small (last lesson), fewer (last week). Read each prompt aloud.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Show me the bigger teddy.</li><li>Heavy or light: a suitcase, a feather.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Show me the bigger teddy.</li><li>Circle the heavy one: a suitcase or a feather.</li></ul>
 <div class="dnm"><b>Gate:</b> pass round a heavy bag and a balloon. Children feel heavy and light before the pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>heavy</b> = hard to lift</li><li><b>light</b> = easy to lift</li><li><b>balance</b> = the heavier side goes down</li></ul>
 <h4>Teacher words</h4><ul><li>“Which object is heavier? How do you know?”</li><li>“What has happened to the balance scale?”</li><li>“Are big objects always heavy?”</li></ul>
 <h4>Routine</h4><p>Hold one in each hand, feel, put on the balance, say the stem.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Hold a bucket of apples and a beanbag: one hand drops.</li><li>Put them on the balance: that side goes down.</li><li>Say: “The bucket is heavier than the beanbag.”</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Hold a bucket of apples and a teddy: one hand drops.</li><li>Put them on the balance: that side goes down.</li><li>Say: “The bucket is heavier than the teddy.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks the side that is up is heavier:</b> “Heavy pulls down. Which side went down?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Human balance (hat, letter), key and bottle, balloon and suitcase, wrapped boxes.</p>
 <h4>Watch for</h4><ul><li><b>Says the big balloon is heavier:</b> “Big is not always heavy. Test it.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. A balance scale and objects on a table.</p>
 <h4>Skip if overloaded</h4><p>Protect: the heavier side goes down. Leave the ★★★ drawing until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, oral)</h4><ul><li>Child holds a book and a pencil: “The book is heavier than the pencil.”</li><li>If time: a big balloon and a small key. “Which is heavier? Test it.” (the key)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, oral)</h4><ul><li>A book and a pencil on the balance: circle the heavier one. Then hold them: “The book is heavier than the pencil.”</li><li>If time: a big balloon and a small key. “Which is heavier? Test it.” (the key)</li></ul>
 <h4>Show call</h4><p>Show a balance with one side down. “Which is heavier? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ is heavier than the ___.” “The ___ is lighter than the ___.” “The heavier object is down.”</p><h4>Support</h4><p>A real balance scale with the same objects.</p>
@@ -125,11 +129,11 @@ L["learn_guide"] = _gd(intro="In this lesson we will find the heavier one and th
                        tier2="Children hold one object in each hand before they look at the balance.",
                        watch="Thinking up means heavier. Response: “Heavy pulls down.”")
 for p, g in zip(L["ido"], [
-    _gd(intro="I hold the bucket and the beanbag.", steps=["Hold one in each hand.", "Feel: one pulls down.", "Say: “The bucket is heavier.”"],
-        tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and beanbag"}], point="Feel heavier: the heavier one pulls your hand down more.", say="“This one pulls my hand down. So it is heavier.”", student="“The bucket is heavier than the beanbag.”",
-        ell="Gesture: drop the heavy hand.", tier2="Children hold the real objects.", watch="Saying the beanbag is heavier (it is red and bright). Response: “Color does not make it heavy. Which hand went down?”"),
+    _gd(intro="I hold the bucket and the teddy.", steps=["Hold one in each hand.", "Feel: one pulls down.", "Say: “The bucket is heavier.”"],
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and teddy"}], point="Feel heavier: the heavier one pulls your hand down more.", say="“This one pulls my hand down. So it is heavier.”", student="“The bucket is heavier than the teddy.”",
+        ell="Gesture: drop the heavy hand.", tier2="Children hold the real objects.", watch="Saying the teddy is heavier (it is big and soft). Response: “Color does not make it heavy. Which hand went down?”"),
     _gd(intro="Now we use the balance.", steps=["Put one on each side.", "Look: this side goes down.", "Say: “The heavier side goes down.”"],
-        tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and beanbag"}], point="On a balance, the heavier side goes down because it pulls harder.", say="“What has happened to the balance? Why did that side go down?”", student="“The bucket side is down. It is heavier.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and teddy"}], point="On a balance, the heavier side goes down because it pulls harder.", say="“What has happened to the balance? Why did that side go down?”", student="“The bucket side is down. It is heavier.”",
         ell="Frame: “The heavier object is down.”", tier2="Use a real balance scale.", watch="Pointing to the side that is up. Response: “Push down on one side with your hand: it goes down. The heavier thing pushes it down.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -162,7 +166,7 @@ for p, g in zip(L["youdo"], [
         reveals="Knows the heavier side goes down. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Hold a book and a pencil.", steps=["Hold one in each hand.", "Feel which pulls down.", "Say: “The book is heavier than the pencil.”"],
+    _gd(intro="Look at the book and the pencil on the balance.", steps=["Find the side that is down.", "Circle the book.", "Say: “The book is heavier than the pencil.”"],
         tools=[{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["leaf"], "label": "Balance: book and pencil"}], point="Compare mass by feel or balance and say the stem; say how you know.", reveals="Feels and says which is heavier. Note who guesses by size.",
         ell="Frame: “The ___ is heavier than the ___.”", tier2="Allow the child to use a balance.",
         watch="Saying the pencil is heavier. Note it; do not correct during the exit ticket."),
@@ -207,9 +211,9 @@ _add26(L, {
     ],
     "ido": [
         (None, _S([HOLD, "The bucket pulls down: it is heavier."], ["Draw 2 hands.", "Draw the hand with the bucket lower."],
-                  "“The bucket pulls my hand down more. It is heavier.”", [BAL(["apple", "apple", "apple"], ["ball"], "bucket of apples and beanbag")])),
-        (None, _S(["Put the bucket and the beanbag on a balance.", "Watch: the bucket side goes down."], ["Draw the balance.", "Draw an arrow down on the bucket side."],
-                  "“The heavier side goes down.”", [BAL(["apple", "apple", "apple"], ["ball"], "bucket of apples and beanbag")])),
+                  "“The bucket pulls my hand down more. It is heavier.”", [BAL(["apple", "apple", "apple"], ["ball"], "bucket of apples and teddy")])),
+        (None, _S(["Put the bucket and the teddy on a balance.", "Watch: the bucket side goes down."], ["Draw the balance.", "Draw an arrow down on the bucket side."],
+                  "“The heavier side goes down.”", [BAL(["apple", "apple", "apple"], ["ball"], "bucket of apples and teddy")])),
     ],
     "wedo": [
         (None, _S([HOLD.replace("pulls your hand down", "is easy to hold up"), "The letter is easy: it is lighter."], ["Draw 2 hands.", "Draw the hand with the letter higher."],
@@ -267,7 +271,7 @@ from lessons import set_best, set_support_tools  # noqa: E402
 from defs import _bpka as b  # noqa: E402
 _B = lambda l, r, lab: dict(b.BAL(l, r), label=lab)
 _BC = lambda thing, n: dict(b.BAL([thing], ["cube"] * n), label=f"Balance: how many cubes balance the {thing}?")
-_A = (["apple", "apple", "apple"], ["ball"], "Balance: bucket of apples and beanbag")
+_A = (["apple", "apple", "apple"], ["ball"], "Balance: bucket of apples and teddy")
 set_best(L, {
     "warm": [
         [b.DI(2), b.DC(2, "dice"), b.FD(2, "dice")],
@@ -330,11 +334,11 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='build', prompt='Show me the bigger one.', correct_when='Builds it: the big teddy (right)', tool={'k': 'objects', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown', 'size': 'small'}, {'kind': 'teddy', 'n': 1, 'color': 'brown'}]}),
-        dict(mode='point', prompt='Point to show your answer.', choices=['heavy', 'light'], answer='heavy', correct_when='Points to the suitcase is heavy; the feather is light', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['leaf'], 'label': 'Balance: suitcase and feather'}),
+        dict(mode='point', prompt='Point to the heavy one.', choices=['suitcase', 'feather'], answer='suitcase', correct_when='Points to the suitcase (the feather is light)', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['leaf'], 'label': 'Balance: suitcase and feather'}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the one that is heavier.', correct_when='Points to the bucket of apples. “The bucket is heavier than the beanbag.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple', 'apple'], 'right': ['ball'], 'label': 'Balance: bucket of apples and beanbag'}),
-        dict(mode='point', prompt='Point to the one that is heavier.', correct_when='Points to the bucket (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple', 'apple'], 'right': ['ball'], 'label': 'Balance: bucket of apples and beanbag'}),
+        dict(mode='point', prompt='Point to the one that is heavier.', correct_when='Points to the bucket of apples. “The bucket is heavier than the teddy.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple', 'apple'], 'right': ['ball'], 'label': 'Balance: bucket of apples and teddy'}),
+        dict(mode='point', prompt='Point to the one that is heavier.', correct_when='Points to the bucket (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple', 'apple'], 'right': ['ball'], 'label': 'Balance: bucket of apples and teddy'}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the one that is lighter.', correct_when='Points to the letter. “The letter is lighter than the hat.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['leaf'], 'label': 'Balance: hat and letter'}),

@@ -679,8 +679,42 @@ def balance(left, right, heavy="left", s=110, W=None, col=(None, None)):
     for x, y, k, c in ((lx, ly, left, col[0]), (rx, ry, right, col[1])):
         body += (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+18}" stroke="{INK}" stroke-width="2"/>'
                  f'<path d="M{x-s*0.62},{y+18} L{x+s*0.62},{y+18} Q{x},{y+42} {x-s*0.62},{y+18} Z" fill="#c9ccd1" {K}/>')
-        body += pkpic(k, x, y + 18 - s / 2 + 4, s, c)
+        # the object sits IN its pan (picture fixes, 4 Dec): its lowest point rests on the pan floor, the pan's front
+        # lip is drawn again on top so the object is inside the pan, not floating above it
+        b = pic_bottom(k, s)
+        body += pkpic(k, x, y + 27 - b, s, c)
+        body += f'<path d="M{x-s*0.62},{y+18} Q{x},{y+42} {x+s*0.62},{y+18}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
     return svg._svg(W, cy + s * 0.75 + 6, body)
+
+
+_BOT = {}
+
+
+def pic_bottom(kind, s):
+    """how far below its centre a picture reaches (about), so it can be stood on a line or in a pan."""
+    if kind not in _BOT:
+        try:
+            m = pkpic(kind, 0, 1000, 100)
+        except Exception:
+            m = ""
+        ys = []
+        for t in re.finditer(r'<(circle|ellipse)\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "cy" in a:
+                ys.append(float(a["cy"]) + float(a.get("ry", a.get("r", 0))))
+        for t in re.finditer(r'<rect\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in re.finditer(r'<svg\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in re.finditer(r'(?:points|d|y1|y2)="([^"]*)"', m):
+            ys += [float(v) for v in re.findall(r'-?\d+\.?\d*', t.group(1)) if 940 <= float(v) <= 1070]
+        ys = [v for v in ys if 940 <= v <= 1070]
+        _BOT[kind] = (max(ys) - 1000) / 100 if ys else 0.5
+    return _BOT[kind] * s
 
 
 # ---------- numbers ----------
