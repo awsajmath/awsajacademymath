@@ -34,7 +34,7 @@
    "ask": "What is 180 − 139?",
    "look_for": {
     "right": "5: 139 · 6: 41 · 7: 55°",
-    "mistake": "Getting 51 or 49 when subtracting."
+    "mistake": "Gets 59: does 9 − 0 in the ones instead of regrouping."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 70 + 50 + 60?",
    "look_for": {
     "right": "180°",
-    "mistake": "Adding wrong and getting 170°."
+    "mistake": "Gets 170°: adds 70 + 50 as 110."
    }
   },
   {

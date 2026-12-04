@@ -12,15 +12,13 @@
   {"n": 10, "say": "Let's read the time on the clock.", "ask": "What time is it?", "look_for": {"right": "9", "mistake": "Writes 10: reads the next number."}},
   {"n": 11, "say": "Let's draw half past 2.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 2 and 3", "mistake": "Puts the short hand on 2: forgets it moves halfway."}},
   {"n": 12, "say": "Tiny says half past 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is half past 1.", "mistake": "Circles True: reads the next number, 2."}},
-  {"n": 13, "say": "Turn to page 4 and start at 1 star.", "ask": "What time is it?", "look_for": {"right": "1: 4 · 2: minute hand to 6; hour hand halfway between 5 and 6", "mistake": "Writes 5 for 1: reads the next number."}},
-  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: minute hand to 6; hour hand halfway between 5 and 6", "mistake": "Writes 5 for 1: reads the next number."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 10 · 3: half past 6 · 4: minute hand to 6; hour hand halfway between 5 and 6", "mistake": "Writes 5 for 1: reads the next number."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 10 · 3: half past 6 · 4: minute hand to 6; hour hand halfway between 5 and 6", "mistake": "Writes 5 for 1: reads the next number."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "8", "mistake": "Writes 9: reads the next number."}},
-  {"n": 16, "say": "Let's read the time on the clock.", "ask": "What time is it?", "look_for": {"right": "10", "mistake": "Writes 11: reads the next number."}},
-  {"n": 17, "say": "Let's choose 6 o’clock or half past 6.", "ask": "What time is it?", "look_for": {"right": "half past 6", "mistake": "Circles 6 o’clock: looks only at the hour hand."}},
-  {"n": 18, "say": "Let's find half past 8.", "ask": "Which clock shows half past 8?", "look_for": {"right": "C", "mistake": "Circles A (8 o’clock)."}},
-  {"n": 19, "say": "Let's say where the minute hand points at half past.", "ask": "At half past, where is the minute hand?", "look_for": {"right": "6", "mistake": "Circles 12: mixes up o’clock and half past."}},
-  {"n": 20, "say": "Tiny draws half past 11.", "ask": "Is Tiny right?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Circles True: does not check the hour hand."}},
-  {"n": 21, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Sam", "mistake": "Circles Ali: thinks half past comes first."}},
-  {"n": 22, "say": "Let's draw half past 11.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 11 and 12", "mistake": "Puts the short hand on 11: forgets it moves halfway."}},
-  {"n": 23, "say": "Tiny says half past 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is half past 1.", "mistake": "Circles True: reads the next number, 2."}}
+  {"n": 16, "say": "Tiny says half past 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is half past 1.", "mistake": "Circles True: reads the next number, 2."}},
+  {"n": 17, "say": "Let's find half past 8.", "ask": "Which clock shows half past 8?", "look_for": {"right": "C", "mistake": "Circles A (8 o’clock)."}},
+  {"n": 18, "say": "Let's say where the minute hand points at half past.", "ask": "At half past, where is the minute hand?", "look_for": {"right": "6", "mistake": "Circles 12: mixes up o’clock and half past."}},
+  {"n": 19, "say": "Tiny draws half past 11.", "ask": "Is Tiny right?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Circles True: does not check the hour hand."}},
+  {"n": 20, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Sam", "mistake": "Circles Ali: thinks half past comes first."}},
+  {"n": 21, "say": "Let's draw half past 11.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 11 and 12", "mistake": "Puts the short hand on 11: forgets it moves halfway."}}
  ]}

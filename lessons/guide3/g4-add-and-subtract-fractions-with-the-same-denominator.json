@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Count the quarters: the denominator stays 4.",
-   "ask": "What is 3/4 + 3/4?",
+   "ask": "Is Tiny right that 3/4 + 3/4 = 6/8?",
    "look_for": {
     "right": "No. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",
     "mistake": "Agrees with Tiny: adds 4 + 4 and writes 6/8."
@@ -160,7 +160,7 @@
    "ask": "What are the 2 answers?",
    "look_for": {
     "right": "6/7 and 5/7",
-    "mistake": "Adds when the sign is minus."
+    "mistake": "Writes 11/7 for 8/7 − 3/7: adds when the sign is minus."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What are the 2 answers?",
    "look_for": {
     "right": "17/9 = 1 8/9 and 16/5 = 3 1/5",
-    "mistake": "Adds every fraction and does not see the minus sign."
+    "mistake": "Writes 26/5 for 21/5 − 2/5 − 3/5: adds the last 2 fractions."
    }
   },
   {

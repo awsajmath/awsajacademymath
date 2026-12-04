@@ -43,7 +43,7 @@
    "ask": "What number is the arrow pointing to?",
    "look_for": {
     "right": "A: 4 · B: 2/3 · C: 3",
-    "mistake": "Counting the 0 mark as 1."
+    "mistake": "Says 4 for C: counts the 0 mark as 1."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What fraction is the arrow pointing to?",
    "look_for": {
     "right": "3/4",
-    "mistake": "Writing 5 parts: counting the lines."
+    "mistake": "Writes 3/5: counts the 5 marks, not the 4 parts."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How long is the ribbon?",
    "look_for": {
     "right": "1/2",
-    "mistake": "Saying 50 cm, not a fraction."
+    "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What fraction is the arrow pointing to?",
    "look_for": {
     "right": "1/3",
-    "mistake": "Writing 1 over 2."
+    "mistake": "Writes 1/4: counts the 4 marks, not the 3 parts."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How much water is in the jug?",
    "look_for": {
     "right": "3/4",
-    "mistake": "Writing 3 liters."
+    "mistake": "Writes 3 liters: counts the parts but forgets the whole is 1 liter."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How heavy is the bag?",
    "look_for": {
     "right": "1/4",
-    "mistake": "Counting back from 1 kg."
+    "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What are the missing fractions?",
    "look_for": {
     "right": "1/4, 2/4, 3/4",
-    "mistake": "Writing 1 half in the middle."
+    "mistake": "Writes 1/3, 2/3, 3/3: counts the 3 boxes, not the 4 parts."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What fraction is the arrow pointing to in problem 1?",
    "look_for": {
     "right": "1: 1/2 · 2: 3/4 · 3: False. Both have 1/2 liter. Choose liter.",
-    "mistake": "Writing 2 over 1."
+    "mistake": "Writes 2/1: swaps the numerator and the denominator."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How heavy is the bag?",
    "look_for": {
     "right": "3/4",
-    "mistake": "Writing 3 kg or 3 over 5."
+    "mistake": "Writes 3 kg: counts the parts but forgets the whole is 1 kg."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How long is the ribbon?",
    "look_for": {
     "right": "1/4",
-    "mistake": "Writing 25 cm, not a fraction."
+    "mistake": "Writes 1/5: counts the 5 marks, not the 4 parts."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "Where is the arrow?",
    "look_for": {
     "right": "b) 2/3",
-    "mistake": "Circling 1 third."
+    "mistake": "Circles 1/3: counts the part after the arrow."
    }
   },
   {
    "n": 19,
-   "say": "1 quarter is the first mark after 0.",
+   "say": "Count the equal parts, then find 1 quarter.",
    "ask": "Where does the arrow go?",
    "look_for": {
     "right": "An arrow at the first mark after 0.",
-    "mistake": "Putting the arrow at 1."
+    "mistake": "Puts the arrow at the 4th mark: thinks quarter means 4."
    }
   },
   {

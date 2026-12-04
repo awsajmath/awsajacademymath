@@ -79,7 +79,7 @@
    "ask": "What is 3/4 in twentieths?",
    "look_for": {
     "right": "15/20 − 8/20 = 7/20",
-    "mistake": "Subtracting tops and bottoms: 1/1."
+    "mistake": "Writes 1/20: changes to twentieths but subtracts the old tops, 3 − 2."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny added the tops and added the bottoms.",
+   "say": "Let's check Tiny's answer with twelfths.",
    "ask": "Is 2/7 the right answer?",
    "look_for": {
     "right": "No. 3/12 + 4/12 = 7/12.",
@@ -123,12 +123,39 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 1/2 + 1/3?",
    "look_for": {
-    "right": "1: 1/2 = 3/6 ; 1/3 = 2/6 ; 3/6 + 2/6 = 5/6 · 2: 3/4 = 9/12 ; 1/3 = 4/12 ; 9/12 − 4/12 = 5/12 · 3: 1/4 = 3/12 ; 5/6 = 10/12 ; 3/12 + 10/12 = 13/12 = 1 1/12 · 4: 4/5 = 16/20 ; 5/4 = 25/20 ; 16/20 + 25/20 = 41/20 = 2 1/20",
+    "right": "1/2 = 3/6 ; 1/3 = 2/6 ; 3/6 + 2/6 = 5/6",
     "mistake": "Writing 2/5 by adding tops and bottoms."
    }
   },
   {
    "n": 15,
+   "say": "Find a common multiple first.",
+   "ask": "What is 3/4 − 1/3 ?",
+   "look_for": {
+    "right": "3/4 = 9/12 ; 1/3 = 4/12 ; 9/12 − 4/12 = 5/12",
+    "mistake": "Subtracting the denominators ( 2/1 )."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find a common multiple first.",
+   "ask": "What is 1/4 + 5/6 ?",
+   "look_for": {
+    "right": "1/4 = 3/12 ; 5/6 = 10/12 ; 3/12 + 10/12 = 13/12 = 1 1/12",
+    "mistake": "Adding the denominators ( 6/10 )."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The answer is more than 1.",
+   "ask": "What is 4/5 + 5/4 ?",
+   "look_for": {
+    "right": "4/5 = 16/20 ; 5/4 = 25/20 ; 16/20 + 25/20 = 41/20 = 2 1/20",
+    "mistake": "Adding the denominators ( 9/9 )."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4/5 + 5/4 as a mixed number?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 1/5 + 3/4?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Ron and Eva use different common multiples.",
    "ask": "Are their answers equal?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Change both fractions to tenths.",
    "ask": "What is 1/5 + 1/2?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "The 8s and the 3s meet at 24.",
    "ask": "What is 7/8 in twenty-fourths?",
    "look_for": {
@@ -173,16 +200,16 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Noor drinks milk and water, so we add.",
    "ask": "What is 1/5 + 3/4?",
    "look_for": {
     "right": "4/20 + 15/20 = 19/20 liter",
-    "mistake": "Writing 4/9 liter."
+    "mistake": "Writes 4/9 liter: adds the tops and adds the bottoms."
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "First subtract 1/4, then add 1/3.",
    "ask": "How full is the tank now?",
    "look_for": {

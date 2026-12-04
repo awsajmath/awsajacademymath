@@ -44,7 +44,7 @@ def needs(L):
              'morefewer': [('more', 'more'), ('fewer', 'fewer')]}
     for c in pairs: out += [('pair', k, lab) for k, lab in PAIRS[c]]
     out += [('word', svg, w) for w, svg in words]
-    out += [('pic', svg, w) for w, svg in pics.items()]
+    out += [('pic', svg, w) for w, svg in pics.items() if w not in [x for x, _ in words]]   # no second card with the same name
     return out
 
 

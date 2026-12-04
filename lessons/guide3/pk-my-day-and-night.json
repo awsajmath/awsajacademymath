@@ -8,7 +8,7 @@
   {"n": 6, "say": "We do some things in the day, some at night.", "ask": "What do you do in the day?", "look_for": {"right": "In the day, I go to school.", "mistake": "Says sleep is a day thing."}},
   {"n": 7, "say": "It is morning and the sun is up.", "ask": "What do I do in the morning?", "look_for": {"right": "In the morning, I wake up.", "mistake": "Says night, but the sun is up."}},
   {"n": 8, "say": "It is night and the moon is up.", "ask": "What do I do at night?", "look_for": {"right": "At night, I go to sleep.", "mistake": "Says day, but it is dark."}},
-  {"n": 9, "say": "Let's sort the cards: day or night.", "ask": "When do we put on pajamas?", "look_for": {"right": "Day: school, breakfast, playing. Night: pajamas, bed, brushing teeth.", "mistake": "Sorts by color, not by when we do it."}},
+  {"n": 9, "say": "Let's sort the cards: day or night.", "ask": "When do we put on pajamas?", "look_for": {"right": "Day: school, breakfast, playing. Night: pajamas, bed, bedtime story.", "mistake": "Puts the book in day: does not think of a bedtime story."}},
   {"n": 10, "say": "Let's put the 2 cards in order.", "ask": "What do we do first?", "look_for": {"right": "First I wake up, then I go to school.", "mistake": "Puts school first."}},
   {"n": 11, "say": "Let's count the sleeps until the party.", "ask": "How many sleeps?", "look_for": {"right": "3 sleeps.", "mistake": "Counts the days already gone."}},
   {"n": 12, "say": "Do the problems on page 2.", "ask": "What do we do at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Circles the school for night."}},

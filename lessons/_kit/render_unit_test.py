@@ -894,7 +894,7 @@ def built():
             d = json.load(open(p, encoding='utf-8'))
         except Exception:
             continue
-        if 'versions' in d and 'unit' in d and d.get('kind') != 'rung': out[d['unit']] = d
+        if 'versions' in d and 'unit' in d and d.get('kind') not in ('rung', 'quiz'): out[d['unit']] = d   # weekly quizzes reuse unit ids
     return out
 
 

@@ -321,6 +321,31 @@ _DEN = {2: ("half", "halves"), 3: ("third", "thirds"), 4: ("quarter", "quarters"
 _FRW = re.compile(r'(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])')
 
 
+_ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen",
+         "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
+_TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+_ORDW = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth", "twelve": "twelfth"}
+
+
+def _cardinal(n):
+    if n < 20: return _ONES[n]
+    if n < 100: return _TENS[n // 10] + ("-" + _ONES[n % 10] if n % 10 else "")
+    if n < 1000: return _ONES[n // 100] + " hundred" + (" " + _cardinal(n % 100) if n % 100 else "")
+    return _cardinal(n // 1000) + " thousand" + (" " + _cardinal(n % 1000) if n % 1000 else "")
+
+
+def den_word(d, plural=True):
+    """a denominator in words for any d up to 999,999: 16 -> 'sixteenths', 100 -> 'hundredths', 24 -> 'twenty-fourths'
+    (never '16ths' or '100ths'). 100 and 1,000 read as 'hundredth' and 'thousandth', as in a place value chart."""
+    if d in (100, 1000): w = {100: "hundredth", 1000: "thousandth"}[d]
+    else:
+        c = _cardinal(d); head, _, last = c.rpartition("-") if "-" in c.split(" ")[-1] else c.rpartition(" ")
+        sep = "-" if "-" in c.split(" ")[-1] else " "
+        o = _ORDW.get(last, last[:-1] + "ieth" if last.endswith("y") else last + "th")
+        w = (head + sep if head else "") + o
+    return w + "s" if plural else w
+
+
 def fwords(t, four="quarter"):
     """'3/5' -> '3 fifths', '1 2/4' -> '1 and 2 quarters' in the TEXT of html (tags and attributes untouched).
     The slide notes are plain text, so a teacher reads the fraction in words there (the sheet and the guide panel
@@ -328,7 +353,7 @@ def fwords(t, four="quarter"):
     den = {**_DEN, **({4: ("fourth", "fourths")} if four == "fourth" else {})}
     def one(m):
         w, n, d = m.group(1), int(m.group(2)), int(m.group(3))
-        nm = den.get(d, (f"{d}th", f"{d}ths"))[0 if n == 1 else 1]
+        nm = den.get(d, (den_word(d, False), den_word(d)))[0 if n == 1 else 1]
         return f"{w} and {n} {nm}" if w else f"{n} {nm}"
     out, i = [], 0
     for m in re.finditer(r'<[^>]+>', t):

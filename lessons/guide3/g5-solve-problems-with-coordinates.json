@@ -25,7 +25,7 @@
    "ask": "How do you write 3 and 5 tenths?",
    "look_for": {
     "right": "1: 91 · 2: 9 · 3: 40 · 4: 3.5",
-    "mistake": "Writing 3.05 for box 4."
+    "mistake": "Writes 3.05 for 4: puts the 5 in the hundredths place."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What stays the same on a vertical line?",
    "look_for": {
     "right": "The x-coordinate.",
-    "mistake": "Mixes up horizontal and vertical."
+    "mistake": "Says the y-coordinate: mixes up vertical (up and down) with horizontal."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Every point on this line has y = 4.",
+   "say": "Look at the 2 points the line goes through.",
    "ask": "Which points have a y-coordinate of 4?",
    "look_for": {
     "right": "(0, 4) and (−2, 4)",
@@ -169,7 +169,7 @@
    "ask": "Which corner has the same x as D?",
    "look_for": {
     "right": "A: D has the x of A, so D = (−5, −1).",
-    "mistake": "Agreeing with Mo: swaps x and y."
+    "mistake": "Writes D = (−1, −5) like Mo: swaps x and y."
    }
   }
  ]

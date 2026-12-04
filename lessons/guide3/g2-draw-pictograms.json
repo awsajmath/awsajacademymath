@@ -25,7 +25,7 @@
    "ask": "What time is 30 minutes after 4:00?",
    "look_for": {
     "right": "1: 14 · 2: 4:30 · 3: 43 · 4: 75",
-    "mistake": "Writing 34:00 or 7:00."
+    "mistake": "Box 2: writes 7:00: adds 3 hours, not 30 minutes."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "If 1 circle = 2, how many circles show 6?",
    "look_for": {
     "right": "3 circles",
-    "mistake": "Drawing 6 circles."
+    "mistake": "Draws 6 circles: forgets that each circle is 2."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "1 circle is 2, so 3 needs 1 and a half circles.",
+   "say": "1 circle is 2 pieces, so I count in 2s.",
    "ask": "How many circles show the apples?",
    "look_for": {
     "right": "apple 3, orange 4, banana 1 and a half, pear 2 and a half circles",
-    "mistake": "Drawing 3 circles for 3."
+    "mistake": "Draws 3 circles for 3 bananas: forgets that each circle is 2."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the key?",
    "look_for": {
     "right": "1 triangle = 2 children",
-    "mistake": "Writing 4 or 8 as the key."
+    "mistake": "Writes 1 triangle = 8: puts the total in the key."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "How many children voted?",
    "look_for": {
     "right": "1. 6 + 7 + 5 + 2 = 20 children. 2. 7 − 2 = 5 more",
-    "mistake": "Adding for how many more."
+    "mistake": "2: writes 9: adds 7 and 2 instead of finding the difference."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many children voted?",
    "look_for": {
     "right": "1. 6 + 7 + 5 + 2 = 20 children. 2. 7 − 2 = 5 more",
-    "mistake": "Adding for how many more."
+    "mistake": "2: writes 9: adds 7 and 2 instead of finding the difference."
    }
   },
   {

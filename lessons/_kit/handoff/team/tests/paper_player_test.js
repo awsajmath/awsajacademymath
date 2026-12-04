@@ -35,12 +35,12 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
   const b = await chromium.launch();
-  const ITEMS = formItems('lessons/tests/g5-algebra/items.json', 'standard', 'pre');
+  const ITEMS = formItems('lessons/tests/g5-operations-and-algebra/items.json', 'standard', 'pre');
   const N = ITEMS.length;
 
   for (const layout of ['aplus', 'classic']) {
     const L = `unit assessment, student view (${layout})`;
-    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf&layout=${layout}`);
+    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf&layout=${layout}`);
     ok(layout !== 'aplus' || await p.evaluate(() => document.documentElement.classList.contains('aplus')), `${L}: A+ layout is on`);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
@@ -74,7 +74,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
   { // key view (DESIGN_RULES 4b): Show steps one at a time (Next, Back, Start over, "Step k of n"); Show answer = the final answer only
     const L = 'unit assessment, key view';
-    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf&layout=aplus');
+    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf&layout=aplus');
     ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-kp').length), `${L}: the key view has Show steps`);
     await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200);
     for (const [i, it] of ITEMS.entries()) {
@@ -176,11 +176,11 @@ const shown = p => p.evaluate(() => document.body.innerText);
   { // the one shared clock (Tim, 4 Dec): lessons/paper/clock.js is the same file as lessons/_kit/clock.js (not on the live site),
     // and every clock in a paper is drawn with it (hour hand blue, minute hand red), on slides and in print, at 4.5 cm or more
     ok(fs.readFileSync(path.join(ROOT, 'lessons/paper/clock.js'), 'utf8') === fs.readFileSync(path.join(ROOT, 'lessons/_kit/clock.js'), 'utf8'), 'clock.js: the paper player copy is the same as lessons/_kit/clock.js');
-    const C = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json';
+    const C = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json';  // warmups-all G2 paper: two "What time is it?" clocks
     const p = await open(b, C + '&layout=aplus');
-    const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /Circle 8:00/.test(x.textContent));
+    const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /What time is it\?/.test(x.textContent));
       return s ? { n: s.querySelectorAll('svg.aclock').length, old: s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, blue: !!s.querySelector('svg.aclock line[stroke="#1565C0"]'), red: !!s.querySelector('svg.aclock line[stroke="#D32F2F"]') } : null; });
-    ok(r && r.n === 2 && r.old === 0 && r.blue && r.red, `slides: the clocks are the shared clock ${JSON.stringify(r)}`);
+    ok(r && r.n === 1 && r.old === 0 && r.blue && r.red, `slides: the clocks are the shared clock ${JSON.stringify(r)}`);
     await p.context().close();
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
     await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
@@ -231,6 +231,14 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(pr.side === 2 && pr.pages <= 2 && pr.xy && pr.col, `grid card print: question-left cards, coordinate boxes, the column problem ${JSON.stringify(pr)}`);
     await ctx.close();
   }
+  { // the text step (Tim, 4 Dec): a paper that needs 2 pages at full text size fits one with its text a little smaller
+    const ctx = await b.newContext({ viewport: { width: 1000, height: 1300 } }), p = await ctx.newPage();
+    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g2-unit-fractions-of-a-set-of-objects/homework-support.json&print=sheet.html');
+    await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
+    const r = await p.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: (window.__fit || [{}])[0].text, pt: parseFloat(getComputedStyle(document.querySelector('.pp-pr')).fontSize) * 72 / 96 }));
+    ok(r.pages === 1 && r.text < 1 && r.text >= 0.85 && r.pt >= 11, `text step: one page with the text at ${r.text} (${r.pt.toFixed(1)} pt) ${JSON.stringify(r)}`);
+    await ctx.close();
+  }
   { // the fluency level switch (Tim, 4 Dec): Easier / Same / Harder change the fluency row only, one level a press,
     // remembered (localStorage, per grade and class), Same back to the lesson's level; the print view follows
     const U = 'lessons/paper/?src=lessons/paper/samples/g2-warmup-fluency.json';
@@ -247,12 +255,27 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.goto(BASE + U + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const pr = await p.evaluate(() => ({ lv: +document.querySelector('.ptools .pp-flu').dataset.level, pages: document.querySelectorAll('.page').length, flu: !!document.querySelector('.page .pp-flu') }));
     ok(pr.lv === a.lv - 1 && pr.pages === 1 && !pr.flu, `fluency switch: remembered in the print view (one level easier), the buttons not on the paper ${JSON.stringify(pr)}`);
+    // a landed paper (no paper.fluency): the grade's ladder lessons/papers/fluency/<grade>.json and its lessons map; the switch
+    // on each fluency-row slide too, staying on that slide; Support keeps the Support pool
+    const lad = await p.evaluate(B => fetch(B + 'lessons/papers/fluency/G2.json').then(r => r.ok ? r.json() : null).catch(() => null), BASE);
+    if (lad) {
+      await p.evaluate(() => localStorage.clear());
+      await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/warmup-support.json&back=lessons/g2-compare-numbers-to-1000/'); await p.waitForTimeout(2500);
+      const s0 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, n: document.querySelectorAll('#stage .pp-flu-s').length }));
+      await p.keyboard.press('ArrowRight'); await p.waitForTimeout(600);
+      await p.click('#stage section.on .pp-flu-s [data-flu="1"]'); await p.waitForTimeout(2500);
+      const s1 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, sec: document.querySelector('#stage section.on').dataset.sec, q1: document.querySelector('#stage section[data-sec="Question"] .pp-pr').textContent }));
+      const pool = lad.levels[s0.lv].items_support.map(it => it.prompt);
+      ok(s0.lv === lad.lessons['g2-compare-numbers-to-1000'] && s0.n === 4 && s1.lv === s0.lv + 1 && s1.sec === 'Question' && pool.includes(s1.q1),
+        `fluency switch on a landed paper: the ladder's level, on each fluency slide, stays on the slide, Support pool ${JSON.stringify([s0, s1])}`);
+      await p.click('#stage section.on .pp-flu-s [data-flu="0"]'); await p.waitForTimeout(2000);
+    } else console.log('  (no lessons/papers/fluency/G2.json here yet: landed-paper fluency check skipped)');
     ok(!errs.length, `fluency switch: no errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
   }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key
-    const H = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json&print=sheet.html';
-    const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g2-compare-numbers-to-1000/homework-core.json'), 'utf8'));
+    const H = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json&print=sheet.html';
+    const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'), 'utf8'));
     const N = d.sections.reduce((a, s) => a + s.items.length, 0);
     for (const key of [false, true]) {
       const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), p = await ctx.newPage();
@@ -261,7 +284,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
         return { n: s.querySelectorAll('span').length, text: s.textContent, rot: getComputedStyle(s.firstElementChild).transform, last: pg === all[all.length - 1],
           inside: s.getBoundingClientRect().bottom <= pg.querySelector('.pbody').getBoundingClientRect().bottom + 1 }; });
       if (key) ok(r === null, 'homework key: no upside-down strip (the key has the answers in red)');
-      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /9: 371/.test(r.text) && /1: 34/.test(r.text),
+      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /9: 9:36/.test(r.text) && /1: 81/.test(r.text),
         `homework paper: an upside-down answer strip with all ${N} answers (circle answers as the number to circle), inside the last page ${JSON.stringify(r)}`);
       await ctx.close();
     }

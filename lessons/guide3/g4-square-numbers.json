@@ -34,7 +34,7 @@
    "ask": "What is 6 × 6?",
    "look_for": {
     "right": "5: 36 · 6: 9 · 7: 16",
-    "mistake": "Writes 12 in box A: adds 6 + 6."
+    "mistake": "Writes 12 in box 5: adds 6 + 6."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 6 × 6?",
    "look_for": {
     "right": "5: 36 · 6: 9 · 7: 16",
-    "mistake": "Writes 12 in box A: adds 6 + 6."
+    "mistake": "Writes 12 in box 5: adds 6 + 6."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Why is 16 a square number?",
    "look_for": {
     "right": "4 × 4 = 16: its array is a square.",
-    "mistake": "Reads 4² as 4 × 2."
+    "mistake": "Reads 4² as 4 × 2: gets 8, not 16."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 5 × 5?",
    "look_for": {
     "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
-    "mistake": "Writes 10: multiplies by 2."
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 5 × 5?",
    "look_for": {
     "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
-    "mistake": "Writes 10: multiplies by 2."
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is 25 a square number?",
    "look_for": {
     "right": "1: 5 × 5 = 5². Yes. · 2: 6 × 6 = 36. Tiny did 6 × 2.",
-    "mistake": "Writes 5 × 2: reads the ² as × 2."
+    "mistake": "Agrees with Tiny: reads 6² as 6 × 2 = 12."
    }
   },
   {

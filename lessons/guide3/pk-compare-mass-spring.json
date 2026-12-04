@@ -10,7 +10,7 @@
   {"n": 8, "say": "I find the lighter object.", "ask": "Which object is lighter?", "look_for": {"right": "The feather is lighter than the brick.", "mistake": "Mixes up heavier and lighter."}},
   {"n": 9, "say": "Hold them first, then use the scale.", "ask": "Which object is heavier?", "look_for": {"right": "The teddy (its side is lower).", "mistake": "Guesses without holding them."}},
   {"n": 10, "say": "Look at the balance scale.", "ask": "Which object is lighter?", "look_for": {"right": "The pencil (its side is higher).", "mistake": "Picks the cubes because they are tall."}},
-  {"n": 11, "say": "A big feather and a small shell.", "ask": "Which one is heavier?", "look_for": {"right": "The small shell is heavier than the big feather.", "mistake": "Says the big feather is heavier."}},
+  {"n": 11, "say": "Here is a big feather and a small shell.", "ask": "Which one is heavier?", "look_for": {"right": "The small shell is heavier than the big feather.", "mistake": "Says the big feather is heavier."}},
   {"n": 12, "say": "Put 2 apples and 1 apple on the scale.", "ask": "Which side is heavier?", "look_for": {"right": "The side with 2 apples.", "mistake": "Thinks both sides are the same."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which object is heavier?", "look_for": {"right": "1: the bucket · 2: the shell", "mistake": "Circles the feather: picks the side that goes up."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Why is the shell heavier?", "look_for": {"right": "1: the bucket · 2: the shell", "mistake": "Circles the feather because it is big."}},

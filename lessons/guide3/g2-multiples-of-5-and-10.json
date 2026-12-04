@@ -16,7 +16,7 @@
    "ask": "What is half of 8?",
    "look_for": {
     "right": "1: 9 · 2: 6 vertices · 3: cm · 4: 4",
-    "mistake": "Writing 16: doubling."
+    "mistake": "Writes 16: doubles 8 instead of halving."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What comes after 60 on the 5s track?",
    "look_for": {
     "right": "5s: 45, 50, 55, 60, 65 · 10s: 60, 70, 80, 90, 100",
-    "mistake": "Losing the step after 40 on the 5s track."
+    "mistake": "Writes 50 after 40 on the 5s track: jumps in 10s, not 5s."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What does a multiple of 10 have in the ones place?",
    "look_for": {
     "right": "Shade 5, 10, 15 … 50. Circle 10, 20, 30, 40, 50. 0",
-    "mistake": "Shading from the wrong start."
+    "mistake": "Circles 15 and 25 too: thinks numbers ending in 5 are multiples of 10."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "25 is a multiple of 5 but not of 10.",
+   "say": "Look at the ones digits of the 5s and the 10s.",
    "ask": "Are all multiples of 5 multiples of 10?",
    "look_for": {
     "right": "True · False (25 ends in 5, so it is not a multiple of 10)",
@@ -115,7 +115,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "60 dirhams (40 + 20)",
-    "mistake": "Counting all the coins in 10s."
+    "mistake": "Writes 80: counts all 8 coins in 10s."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What comes after 20 when counting in 5s?",
    "look_for": {
     "right": "1: 20, 25, 35, 40 · 2: 30, 50, 60, 80 · 3: 15, 40, 65, 90 · 40 and 90 · 4: 35, 45 · 60, 100 · 82, 17",
-    "mistake": "Missing 25 after 20."
+    "mistake": "1: writes 30 after 20: jumps in 10s, not 5s."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is 90 a multiple of 5?",
    "look_for": {
     "right": "Yes and yes. The ones digit is 0.",
-    "mistake": "Saying no to multiple of 5."
+    "mistake": "Says no for 5: thinks multiples of 5 must end in 5."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "60 dirhams (40 + 20)",
-    "mistake": "Counting all the coins in 10s."
+    "mistake": "Writes 80: counts all 8 coins in 10s."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What should 469 be?",
    "look_for": {
     "right": "469 should be 470",
-    "mistake": "Writing 468 or 469 as the fix."
+    "mistake": "Circles 475: sees the jump from 469 to 475 is not 5."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "40 dirhams",
-    "mistake": "Counting the 5 dh coins as 10 dh."
+    "mistake": "Writes 50: counts the 5 dh coins as 10 dh."
    }
   },
   {

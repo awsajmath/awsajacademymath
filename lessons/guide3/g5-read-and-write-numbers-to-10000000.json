@@ -34,7 +34,7 @@
    "ask": "Where do the commas go in 4326509?",
    "look_for": {
     "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
-    "mistake": "Writing 432,650,9."
+    "mistake": "Writes 432,650,9: puts the commas in from the left, not the right."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 2 worth in 2,046,143?",
    "look_for": {
     "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
-    "mistake": "Saying 2,000."
+    "mistake": "Item 7: says 2,000: thinks the 2 is in the thousands place."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is two million, forty-six thousand, one hundred forty-three in digits?",
    "look_for": {
     "right": "2,046,143",
-    "mistake": "Writing 2,46,143."
+    "mistake": "Writes 2,46,143: leaves out the 0 in the thousands part."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is five million, three hundred seventeen thousand, four hundred eighteen?",
    "look_for": {
     "right": "5,317,418",
-    "mistake": "Writing 5,317,481."
+    "mistake": "Writes 5,317,481: hears eighteen as 81."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is three and a half million?",
    "look_for": {
     "right": "500,000; 3,500,000",
-    "mistake": "Writing 3,050,000."
+    "mistake": "Writes 3,050,000: puts the half million in the ten thousands place."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 5,408,190 in words?",
    "look_for": {
     "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: seven million, three hundred sixty-two thousand, forty-five",
-    "mistake": "Saying four hundred eighty thousand."
+    "mistake": "Item 2: writes four hundred eighty thousand: reads 408 as 480."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is two million, eighty-three thousand, twelve in digits?",
    "look_for": {
     "right": "1: 2,083,012; 500,000 · 2: four million, five hundred five thousand, six hundred four",
-    "mistake": "Writing 2,83,12."
+    "mistake": "Item 1: writes 2,83,12: leaves out the 0s that hold the places."
    }
   },
   {
    "n": 17,
-   "say": "The ones group is 060.",
+   "say": "Write 3 digits in each part.",
    "ask": "What is four million, two hundred thousand, sixty in digits?",
    "look_for": {
     "right": "4,200,060",
-    "mistake": "Writing 4,200,600."
+    "mistake": "Writes 4,200,600: puts the 6 in the hundreds place."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Thirteen thousand is 013 in the thousands group.",
+   "say": "Write 3 digits for each part, then compare.",
    "ask": "Which is six million, thirteen thousand, thirty?",
    "look_for": {
     "right": "b) 6,013,030",
-    "mistake": "Choosing 6,130,030."
+    "mistake": "Picks a): writes 130 thousand for thirteen thousand."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which numbers are greater than half a million?",
    "look_for": {
     "right": "550,000 and 1,500,000",
-    "mistake": "Circling 499,000."
+    "mistake": "Circles 499,000: it looks big, but it is less than 500,000."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Seventy thousand is 070 in the thousands group.",
+   "say": "Read Ali's number one part at a time.",
    "ask": "What is the correct number?",
    "look_for": {
     "right": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
-    "mistake": "Agreeing with 1,700,012."
+    "mistake": "Circles True: thinks the 7 in 1,700,012 is worth 70,000."
    }
   },
   {

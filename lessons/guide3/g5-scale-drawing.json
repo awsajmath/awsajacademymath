@@ -25,7 +25,7 @@
    "ask": "What is 1,205 × 4?",
    "look_for": {
     "right": "1: 8 · 2: 36 · 3: 115 · 4: 4,820",
-    "mistake": "Writing 4,802: forgets to regroup the ones."
+    "mistake": "Writes 4,800: drops the 2 tens carried from 5 × 4."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 15 ÷ 2 as a decimal?",
    "look_for": {
     "right": "5: 6 · 6: 4 · 7: 7.5",
-    "mistake": "Writing 7 for problem 7."
+    "mistake": "Item 7: writes 7: drops the half from 15 ÷ 2."
    }
   },
   {
@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "Each square represents 5 m.",
-   "ask": "How many meters is each square?",
+   "ask": "What are the real length and width of the classroom?",
    "look_for": {
     "right": "20 m and 15 m",
     "mistake": "Writing 4 m and 3 m: counts squares only."
@@ -88,12 +88,12 @@
    "ask": "How many squares make 30 cm?",
    "look_for": {
     "right": "10 squares by 2 squares",
-    "mistake": "Draws 30 by 6 squares."
+    "mistake": "Draws 30 squares by 6 squares: forgets the scale."
    }
   },
   {
    "n": 11,
-   "say": "Turning a shape does not change it.",
+   "say": "Count the sides of A and B in squares.",
    "ask": "What are the sides of B?",
    "look_for": {
     "right": "False. B is 6 by 2: both sides × 2. Turning keeps the shape.",
@@ -106,7 +106,7 @@
    "ask": "How many 3 cm squares make 12 cm?",
    "look_for": {
     "right": "4 · 3 · 1",
-    "mistake": "Multiplies 12 by the scale."
+    "mistake": "Writes 36 for 3 cm: multiplies 12 × 3 instead of dividing."
    }
   },
   {
@@ -160,13 +160,13 @@
    "ask": "What is 15 ÷ 5?",
    "look_for": {
     "right": "3 squares on each side",
-    "mistake": "Draws 15 squares on each side."
+    "mistake": "Draws 15 squares on each side: forgets the scale."
    }
   },
   {
    "n": 19,
    "say": "Each square represents 10 m.",
-   "ask": "How many squares long is the field?",
+   "ask": "What is the real length of the field?",
    "look_for": {
     "right": "60 m",
     "mistake": "Writing 6 m: counts squares only."
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "A wall can be half a square.",
+   "say": "Use the number line to find 3 m in squares.",
    "ask": "What is 3 ÷ 2?",
    "look_for": {
     "right": "False. 1 1/2 squares",
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Each square represents 2 m.",
-   "ask": "How many squares long and wide is the room?",
+   "ask": "What are the real length and width of the room?",
    "look_for": {
     "right": "12 m and 8 m",
     "mistake": "Writing 6 m and 4 m: counts squares only."

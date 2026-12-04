@@ -97,7 +97,7 @@
    "ask": "How much water is left?",
    "look_for": {
     "right": "0.85 L",
-    "mistake": "Writing 1.15 L or 0.65 L."
+    "mistake": "Writes 1.15 L: takes the smaller digit from the bigger in each column."
    }
   },
   {

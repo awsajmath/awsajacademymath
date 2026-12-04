@@ -25,7 +25,7 @@
    "ask": "How do you write 35 hundredths?",
    "look_for": {
     "right": "1: 48 · 2: 12 · 3: 35 cm² · 4: 0.35",
-    "mistake": "Writing 3.5 for box 4."
+    "mistake": "Item 4: writes 3.5: puts the 3 in the ones place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What does 4x mean?",
    "look_for": {
     "right": "5: 15 · 6: b) 4 × x · 7: 16",
-    "mistake": "Choosing 44 for problem 6."
+    "mistake": "Item 6: circles 44: puts the 4 and the x side by side."
    }
   },
   {
@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "Put 5 in place of a.",
-   "ask": "What is 2 × 5?",
+   "ask": "What is 2a + 1 when a = 5?",
    "look_for": {
     "right": "11",
     "mistake": "Writing 26: reads 2a as 25."
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Kim reads 2a as 25.",
+   "say": "Let's check what 2a means.",
    "ask": "What is 2 × 5?",
    "look_for": {
     "right": "10 · False: 2 times 5 is 10, not 25",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The slide tells us a = 4.",
+   "say": "Check Tiny's value for a against the problem.",
    "ask": "What is 3 × 4 + 1?",
    "look_for": {
     "right": "13 · False: the value of a is given as 4",

@@ -52,7 +52,7 @@
    "ask": "How do we change L to mL?",
    "look_for": {
     "right": "Multiply by 1,000.",
-    "mistake": "Multiplies by 100."
+    "mistake": "Writes 3 L = 300 mL: multiplies by 100, not 1,000."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many mL is 2 L 400 mL?",
    "look_for": {
     "right": "2,400 mL",
-    "mistake": "Writes 2,400 L or 240 mL."
+    "mistake": "Writes 240 mL: thinks 1 L is 100 mL."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1 m is 1,000 mm.",
+   "say": "Think about how many mm make 1 m.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 m = 1,000 mm.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
-    "mistake": "Multiplies by 100 instead of 1,000."
+    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
-    "mistake": "Multiplies by 100 instead of 1,000."
+    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
   {
@@ -165,16 +165,16 @@
   },
   {
    "n": 19,
-   "say": "0.5 L is half a liter, which is 500 mL.",
+   "say": "Change the 2 L first, then the 0.5 L.",
    "ask": "How many mL is 2.5 L?",
    "look_for": {
     "right": "2,500 mL",
-    "mistake": "Writes 25 mL or 250 mL."
+    "mistake": "Writes 25 mL: takes out the point instead of multiplying by 1,000."
    }
   },
   {
    "n": 20,
-   "say": "45 m is 45,000 mm, so 45 is too big.",
+   "say": "Divide 4,500 by 1,000 and compare the answer with 45.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",

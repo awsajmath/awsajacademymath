@@ -1,6 +1,6 @@
 {
  "about": "Unit to strand mapping, exported from the record template Units tab (28 Nov; checked the same against the current template 1_sTvb..., not OLD 2). The Sheet is the source of truth. The Sheet has 95 units (the handoff says 96).",
- "count": 95,
+ "count": 98,
  "strands": [
   {
    "name": "Counting and Place Value",
@@ -11,7 +11,7 @@
    "slug": "addition-subtraction"
   },
   {
-   "name": "Multiplication, Division, Operations",
+   "name": "Multiplication and Division",
    "slug": "multiplication-division-operations"
   },
   {
@@ -29,6 +29,10 @@
   {
    "name": "Statistics and Data",
    "slug": "statistics-data"
+  },
+  {
+   "name": "Operations and Algebra",
+   "slug": "operations-algebra"
   }
  ],
  "units": [
@@ -269,7 +273,7 @@
   {
    "unit": "PK.CC.8",
    "grade": "PK",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Sharing & Grouping; Doubles",
    "weeks": "W32 to W34",
@@ -296,8 +300,8 @@
   {
    "unit": "PK.G.7",
    "grade": "PK",
-   "strand": "Multiplication, Division, Operations",
-   "strand_slug": "multiplication-division-operations",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
    "name": "Consolidation: Patterns & Relationships",
    "weeks": "W39 to W39",
    "start": "W39",
@@ -344,7 +348,7 @@
   {
    "unit": "K.OA.3",
    "grade": "K",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division",
    "weeks": "W08 to W17",
@@ -655,7 +659,7 @@
   {
    "unit": "G1.OA.2",
    "grade": "G1",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division",
    "weeks": "W29 to W33",
@@ -701,7 +705,7 @@
   {
    "unit": "G2.OA.2",
    "grade": "G2",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division B",
    "weeks": "W09 to W12",
@@ -715,7 +719,7 @@
   {
    "unit": "G2.OA.1",
    "grade": "G2",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division A",
    "weeks": "W10 to W12",
@@ -733,9 +737,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Length and Perimeter",
-   "weeks": "W14 to W16",
-   "start": "W14",
-   "end": "W16",
+   "weeks": "W13 to W15",
+   "start": "W13",
+   "end": "W15",
    "ccss": [
     "2.MD.A.1",
     "2.MD.A.2",
@@ -749,9 +753,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Mass and Capacity",
-   "weeks": "W18 to W18",
-   "start": "W18",
-   "end": "W18",
+   "weeks": "W17 to W17",
+   "start": "W17",
+   "end": "W17",
    "ccss": []
   },
   {
@@ -760,9 +764,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Money",
-   "weeks": "W19 to W20",
-   "start": "W19",
-   "end": "W20",
+   "weeks": "W18 to W19",
+   "start": "W18",
+   "end": "W19",
    "ccss": [
     "2.MD.C.8"
    ]
@@ -773,9 +777,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Time",
-   "weeks": "W20 to W23",
-   "start": "W20",
-   "end": "W23",
+   "weeks": "W19 to W22",
+   "start": "W19",
+   "end": "W22",
    "ccss": [
     "2.MD.C.7"
    ]
@@ -786,9 +790,9 @@
    "strand": "Statistics and Data",
    "strand_slug": "statistics-data",
    "name": "Statistics",
-   "weeks": "W23 to W25",
-   "start": "W23",
-   "end": "W25",
+   "weeks": "W22 to W24",
+   "start": "W22",
+   "end": "W24",
    "ccss": [
     "2.MD.D.10"
    ]
@@ -799,9 +803,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Fractions A",
-   "weeks": "W26 to W27",
-   "start": "W26",
-   "end": "W27",
+   "weeks": "W25 to W26",
+   "start": "W25",
+   "end": "W26",
    "ccss": [
     "2.G.A.3",
     "2.MD.B.6"
@@ -813,9 +817,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Shape",
-   "weeks": "W28 to W29",
-   "start": "W28",
-   "end": "W29",
+   "weeks": "W27 to W28",
+   "start": "W27",
+   "end": "W28",
    "ccss": [
     "2.G.A.1",
     "2.MD.A.1"
@@ -833,9 +837,22 @@
    "ccss": []
   },
   {
+   "unit": "G2.OA.4",
+   "grade": "G2",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
+   "name": "Operations and Algebra",
+   "weeks": "W29 to W30",
+   "start": "W29",
+   "end": "W30",
+   "ccss": [
+    "2.OA.A.1"
+   ]
+  },
+  {
    "unit": "G3.OA.1",
    "grade": "G3",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division A",
    "weeks": "W02 to W05",
@@ -851,7 +868,7 @@
   {
    "unit": "G3.OA.2",
    "grade": "G3",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division B",
    "weeks": "W04 to W07",
@@ -890,9 +907,9 @@
    "strand": "Counting and Place Value",
    "strand_slug": "counting-place-value",
    "name": "Place Value",
-   "weeks": "W11 to W14",
-   "start": "W11",
-   "end": "W14",
+   "weeks": "W10 to W13",
+   "start": "W10",
+   "end": "W13",
    "ccss": [
     "3.NBT.A.1"
    ]
@@ -903,9 +920,9 @@
    "strand": "Addition and Subtraction",
    "strand_slug": "addition-subtraction",
    "name": "Addition and Subtraction",
-   "weeks": "W14 to W17",
-   "start": "W14",
-   "end": "W17",
+   "weeks": "W13 to W16",
+   "start": "W13",
+   "end": "W16",
    "ccss": [
     "3.NBT.A.1",
     "3.NBT.A.2"
@@ -917,9 +934,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Area",
-   "weeks": "W19 to W19",
-   "start": "W19",
-   "end": "W19",
+   "weeks": "W18 to W18",
+   "start": "W18",
+   "end": "W18",
    "ccss": [
     "3.MD.C.5",
     "3.MD.C.6"
@@ -931,9 +948,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Length and Perimeter",
-   "weeks": "W20 to W22",
-   "start": "W20",
-   "end": "W22",
+   "weeks": "W19 to W21",
+   "start": "W19",
+   "end": "W21",
    "ccss": [
     "3.MD.D.8"
    ]
@@ -944,9 +961,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Money",
-   "weeks": "W22 to W23",
-   "start": "W22",
-   "end": "W23",
+   "weeks": "W21 to W22",
+   "start": "W21",
+   "end": "W22",
    "ccss": [
     "3.NBT.A.1",
     "3.OA.D.8"
@@ -958,9 +975,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Time",
-   "weeks": "W24 to W26",
-   "start": "W24",
-   "end": "W26",
+   "weeks": "W23 to W25",
+   "start": "W23",
+   "end": "W25",
    "ccss": [
     "3.MD.A.1"
    ]
@@ -971,9 +988,9 @@
    "strand": "Statistics and Data",
    "strand_slug": "statistics-data",
    "name": "Statistics",
-   "weeks": "W26 to W27",
-   "start": "W26",
-   "end": "W27",
+   "weeks": "W25 to W26",
+   "start": "W25",
+   "end": "W26",
    "ccss": [
     "3.MD.B.3"
    ]
@@ -984,9 +1001,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Shape",
-   "weeks": "W28 to W30",
-   "start": "W28",
-   "end": "W30",
+   "weeks": "W27 to W29",
+   "start": "W27",
+   "end": "W29",
    "ccss": [
     "3.G.A.1"
    ]
@@ -1002,6 +1019,21 @@
    "end": "W38",
    "ccss": [
     "3.G.A.1"
+   ]
+  },
+  {
+   "unit": "G3.OA.4",
+   "grade": "G3",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
+   "name": "Operations and Algebra",
+   "weeks": "W29 to W30",
+   "start": "W29",
+   "end": "W30",
+   "ccss": [
+    "3.OA.B.5",
+    "3.OA.D.8",
+    "3.OA.D.9"
    ]
   },
   {
@@ -1037,7 +1069,7 @@
   {
    "unit": "G4.NBT.3",
    "grade": "G4",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division B",
    "weeks": "W06 to W10",
@@ -1053,7 +1085,7 @@
   {
    "unit": "G4.OA.1",
    "grade": "G4",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Multiplication and Division A",
    "weeks": "W06 to W09",
@@ -1085,9 +1117,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Fractions B",
-   "weeks": "W16 to W17",
-   "start": "W16",
-   "end": "W17",
+   "weeks": "W15 to W16",
+   "start": "W15",
+   "end": "W16",
    "ccss": [
     "4.NF.B.4"
    ]
@@ -1098,9 +1130,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Decimals (tenths and hundredths)",
-   "weeks": "W17 to W20",
-   "start": "W17",
-   "end": "W20",
+   "weeks": "W16 to W19",
+   "start": "W16",
+   "end": "W19",
    "ccss": [
     "4.MD.A.2",
     "4.NF.C.5",
@@ -1114,9 +1146,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Shape",
-   "weeks": "W21 to W23",
-   "start": "W21",
-   "end": "W23",
+   "weeks": "W20 to W22",
+   "start": "W20",
+   "end": "W22",
    "ccss": [
     "4.G.A.1",
     "4.G.A.2",
@@ -1130,9 +1162,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Position and Direction",
-   "weeks": "W23 to W25",
-   "start": "W23",
-   "end": "W25",
+   "weeks": "W22 to W24",
+   "start": "W22",
+   "end": "W24",
    "ccss": [
     "4.G.A.1",
     "4.G.A.3"
@@ -1144,9 +1176,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Perimeter and Area",
-   "weeks": "W26 to W27",
-   "start": "W26",
-   "end": "W27",
+   "weeks": "W25 to W26",
+   "start": "W25",
+   "end": "W26",
    "ccss": [
     "4.MD.A.3"
    ]
@@ -1171,9 +1203,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Converting Units",
-   "weeks": "W29 to W31",
-   "start": "W29",
-   "end": "W31",
+   "weeks": "W28 to W30",
+   "start": "W28",
+   "end": "W30",
    "ccss": [
     "4.MD.A.1",
     "4.MD.A.2"
@@ -1185,9 +1217,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Volume",
-   "weeks": "W32 to W32",
-   "start": "W32",
-   "end": "W32",
+   "weeks": "W31 to W31",
+   "start": "W31",
+   "end": "W31",
    "ccss": []
   },
   {
@@ -1200,6 +1232,20 @@
    "start": "W37",
    "end": "W38",
    "ccss": []
+  },
+  {
+   "unit": "G4.OA.3",
+   "grade": "G4",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
+   "name": "Operations and Algebra",
+   "weeks": "W31 to W32",
+   "start": "W31",
+   "end": "W32",
+   "ccss": [
+    "4.OA.A.3",
+    "4.OA.C.5"
+   ]
   },
   {
    "unit": "G5.NBT.1",
@@ -1218,7 +1264,7 @@
   {
    "unit": "G5.NBT.2",
    "grade": "G5",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "strand_slug": "multiplication-division-operations",
    "name": "Four Operations",
    "weeks": "W02 to W11",
@@ -1254,14 +1300,16 @@
   {
    "unit": "G5.OA.2",
    "grade": "G5",
-   "strand": "Multiplication, Division, Operations",
-   "strand_slug": "multiplication-division-operations",
-   "name": "Algebra",
-   "weeks": "W12 to W12",
-   "start": "W12",
-   "end": "W12",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
+   "name": "Operations and Algebra",
+   "weeks": "W28 to W30",
+   "start": "W28",
+   "end": "W30",
    "ccss": [
-    "5.OA.A.2"
+    "5.OA.A.1",
+    "5.OA.A.2",
+    "5.OA.B.3"
    ]
   },
   {
@@ -1270,9 +1318,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Fractions A",
-   "weeks": "W14 to W16",
-   "start": "W14",
-   "end": "W16",
+   "weeks": "W12 to W14",
+   "start": "W12",
+   "end": "W14",
    "ccss": [
     "5.NF.A.1",
     "5.NF.A.2"
@@ -1284,9 +1332,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Fractions B",
-   "weeks": "W16 to W18",
-   "start": "W16",
-   "end": "W18",
+   "weeks": "W14 to W16",
+   "start": "W14",
+   "end": "W16",
    "ccss": [
     "5.NF.B.4",
     "5.NF.B.6",
@@ -1299,9 +1347,9 @@
    "strand": "Fractions, Decimals and Percentages",
    "strand_slug": "fractions-decimals-percentages",
    "name": "Fractions and Decimals",
-   "weeks": "W19 to W19",
-   "start": "W19",
-   "end": "W19",
+   "weeks": "W17 to W17",
+   "start": "W17",
+   "end": "W17",
    "ccss": [
     "5.NF.B.3"
    ]
@@ -1312,9 +1360,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Converting Units",
-   "weeks": "W20 to W21",
-   "start": "W20",
-   "end": "W21",
+   "weeks": "W18 to W19",
+   "start": "W18",
+   "end": "W19",
    "ccss": [
     "5.MD.A.1"
    ]
@@ -1325,9 +1373,9 @@
    "strand": "Measurement",
    "strand_slug": "measurement",
    "name": "Area, Perimeter and Volume",
-   "weeks": "W21 to W23",
-   "start": "W21",
-   "end": "W23",
+   "weeks": "W19 to W21",
+   "start": "W19",
+   "end": "W21",
    "ccss": [
     "5.MD.C.4",
     "5.MD.C.5"
@@ -1339,9 +1387,9 @@
    "strand": "Statistics and Data",
    "strand_slug": "statistics-data",
    "name": "Statistics",
-   "weeks": "W25 to W28",
-   "start": "W25",
-   "end": "W28",
+   "weeks": "W23 to W26",
+   "start": "W23",
+   "end": "W26",
    "ccss": [
     "5.G.A.2"
    ]
@@ -1352,9 +1400,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Shape",
-   "weeks": "W26 to W28",
-   "start": "W26",
-   "end": "W28",
+   "weeks": "W24 to W26",
+   "start": "W24",
+   "end": "W26",
    "ccss": []
   },
   {
@@ -1363,9 +1411,9 @@
    "strand": "Geometry",
    "strand_slug": "geometry",
    "name": "Position and Direction",
-   "weeks": "W29 to W30",
-   "start": "W29",
-   "end": "W30",
+   "weeks": "W27 to W28",
+   "start": "W27",
+   "end": "W28",
    "ccss": [
     "5.G.A.1",
     "5.G.A.2"
@@ -1374,12 +1422,12 @@
   {
    "unit": "G5.OA.1",
    "grade": "G5",
-   "strand": "Multiplication, Division, Operations",
-   "strand_slug": "multiplication-division-operations",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
    "name": "Ratio",
-   "weeks": "W31 to W33",
-   "start": "W31",
-   "end": "W33",
+   "weeks": "W29 to W29",
+   "start": "W29",
+   "end": "W29",
    "ccss": [
     "5.NF.B.5"
    ]
@@ -1387,8 +1435,8 @@
   {
    "unit": "G5.OA.3",
    "grade": "G5",
-   "strand": "Multiplication, Division, Operations",
-   "strand_slug": "multiplication-division-operations",
+   "strand": "Operations and Algebra",
+   "strand_slug": "operations-algebra",
    "name": "Projects & Taskmaster",
    "weeks": "W38 to W38",
    "start": "W38",

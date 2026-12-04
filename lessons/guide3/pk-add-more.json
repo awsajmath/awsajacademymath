@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check our answers.", "ask": "What is 4 and 1 more?", "look_for": {"right": "A: 6 · B: 5", "mistake": "Circles 4: does not count the new one."}},
   {"n": 6, "say": "When we add more, the group gets bigger.", "ask": "What does now mean?", "look_for": {"right": "Now is how many after we add.", "mistake": "Says the first number again."}},
   {"n": 7, "say": "I show 5 fingers, then 2 more.", "ask": "How many fingers now?", "look_for": {"right": "7. 5 and 2 more is 7.", "mistake": "Says 2: gives only the new part."}},
-  {"n": 8, "say": "First 6 counters, then 3 more.", "ask": "How many counters now?", "look_for": {"right": "9. Now there are 9 in all.", "mistake": "Clears the frame and starts again."}},
+  {"n": 8, "say": "First 6 counters, then 3 more.", "ask": "How many counters now?", "look_for": {"right": "9. Now there are 9 in all.", "mistake": "Says 3: counts only the new yellow counters."}},
   {"n": 9, "say": "First 4 counters, then 4 more.", "ask": "How many counters now?", "look_for": {"right": "8. Now there are 8 in all.", "mistake": "Says 4: gives one part only."}},
   {"n": 10, "say": "First 8 counters, then 2 more.", "ask": "How many counters now?", "look_for": {"right": "10. The ten frame is full.", "mistake": "Says 9: adds only 1 more."}},
   {"n": 11, "say": "First 2 children on the bus, then 2 more.", "ask": "How many children now?", "look_for": {"right": "4 children now.", "mistake": "Says 2: forgets the first children."}},

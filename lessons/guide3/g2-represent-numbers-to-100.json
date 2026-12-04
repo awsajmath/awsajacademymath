@@ -7,7 +7,7 @@
    "ask": "What number is 4 tens and 2 ones?",
    "look_for": {
     "right": "42",
-    "mistake": "Counting each rod as 1."
+    "mistake": "Says 6: counts each ten as 1."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many ones make 1 ten?",
    "look_for": {
     "right": "10",
-    "mistake": "Counting each rod as 1."
+    "mistake": "Says 1: counts the rod as 1, not 10 ones."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Break 1 ten into 10 ones: 3 tens and 11 ones.",
+   "say": "Break 1 ten into 10 ones and add them to the 1 one.",
    "ask": "What is 41 = 3 tens and how many ones?",
    "look_for": {
     "right": "1; 11",
-    "mistake": "Writing 3 tens and 1 one."
+    "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Break 1 ten into 10 ones: 3 tens and 11 ones.",
+   "say": "Break 1 ten into 10 ones and add them to the 1 one.",
    "ask": "What is 41 = 3 tens and how many ones?",
    "look_for": {
     "right": "1; 11",
-    "mistake": "Writing 3 tens and 1 one."
+    "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "How do you draw 50?",
    "look_for": {
     "right": "5 lines, 0 dots. 5 tens and 0 ones.",
-    "mistake": "Drawing 5 dots."
+    "mistake": "Draws 5 dots: uses dots for the tens."
    }
   },
   {
    "n": 19,
-   "say": "Break 1 ten into 10 ones: 3 tens and 17 ones.",
+   "say": "Break 1 ten into 10 ones and add them to the 7 ones.",
    "ask": "What is 47 = 3 tens and how many ones?",
    "look_for": {
     "right": "7; 17",
-    "mistake": "Writing 7 in the second line."
+    "mistake": "Writes 7 in the second line: forgets to add the 10 new ones."
    }
   },
   {

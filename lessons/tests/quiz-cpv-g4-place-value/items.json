@@ -290,7 +290,7 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 14,
+        "week": 13,
         "gap": "prior",
         "lesson": "G3_Round_to_nearest_10_100_or_1000",
         "from": "grade",
@@ -339,7 +339,7 @@
        "n": 7,
        "section": "review",
        "review_of": {
-        "week": 14,
+        "week": 13,
         "gap": "prior",
         "lesson": "G3_Round_to_the_nearest_100",
         "from": "grade",
@@ -2038,7 +2038,7 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 14,
+        "week": 13,
         "gap": "prior",
         "lesson": "G3_Round_to_nearest_10_100_or_1000",
         "from": "grade",
@@ -2087,7 +2087,7 @@
        "n": 7,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G3_Round_to_the_nearest_100",
         "from": "grade",
@@ -4142,7 +4142,7 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G3_Round_to_nearest_10_100_or_1000",
         "from": "grade",
@@ -4191,7 +4191,7 @@
        "n": 7,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G3_Round_to_the_nearest_100",
         "from": "grade",
@@ -5631,12 +5631,12 @@
       }
      ]
     },
-    "w32": {
-     "name": "Weekly quiz W32",
-     "week": 32,
-     "paper": "quiz-cpv-g4-place-value/essential-w32.json",
-     "key": "quiz-cpv-g4-place-value/essential-w32.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g4-place-value/essential-w32.json",
+    "w31": {
+     "name": "Weekly quiz W31",
+     "week": 31,
+     "paper": "quiz-cpv-g4-place-value/essential-w31.json",
+     "key": "quiz-cpv-g4-place-value/essential-w31.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g4-place-value/essential-w31.json",
      "minutes": 10,
      "lessons": [
       {
@@ -5650,43 +5650,43 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 1",
+        "where": "quiz-cpv-g4-place-value essential W31 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 2",
+        "where": "quiz-cpv-g4-place-value essential W31 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 3",
+        "where": "quiz-cpv-g4-place-value essential W31 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 4",
+        "where": "quiz-cpv-g4-place-value essential W31 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 5",
+        "where": "quiz-cpv-g4-place-value essential W31 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 6",
+        "where": "quiz-cpv-g4-place-value essential W31 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g4-place-value essential W32 7",
+        "where": "quiz-cpv-g4-place-value essential W31 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -5694,7 +5694,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-1",
+       "id": "quiz-cpv-g4-place-value-essential-w31-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -5734,7 +5734,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-2",
+       "id": "quiz-cpv-g4-place-value-essential-w31-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -5773,7 +5773,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-3",
+       "id": "quiz-cpv-g4-place-value-essential-w31-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -5811,7 +5811,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-4",
+       "id": "quiz-cpv-g4-place-value-essential-w31-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -5850,12 +5850,12 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-5",
+       "id": "quiz-cpv-g4-place-value-essential-w31-5",
        "n": 5,
        "section": "review",
        "review_of": {
         "week": 7,
-        "gap": 25,
+        "gap": 24,
         "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts"
        },
        "ccss": [
@@ -5894,12 +5894,12 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-6",
+       "id": "quiz-cpv-g4-place-value-essential-w31-6",
        "n": 6,
        "section": "review",
        "review_of": {
         "week": 6,
-        "gap": 26,
+        "gap": 25,
         "lesson": "G4_Place_value_10_times_and_one_tenth"
        },
        "ccss": [
@@ -5936,43 +5936,43 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g4-place-value-essential-w32-7",
+       "id": "quiz-cpv-g4-place-value-essential-w31-7",
        "n": 7,
        "section": "review",
        "review_of": {
         "week": 3,
-        "gap": 29,
-        "lesson": "G4_Compare_and_order_numbers_to_1000000"
+        "gap": 28,
+        "lesson": "G4_Round_within_1000000"
        },
        "ccss": [
-        "4.NBT.A.2"
+        "4.NBT.A.3"
        ],
-       "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Round 230,000 to the nearest 100,000.",
+       "form_prompt": "Round 230,000 to the nearest 100,000. 230,000 rounds to ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7; 069; 7; 096",
+       "answer": "200,000",
        "accept": [
-        "7; 069; 7; 096",
-        "7, 069, 7, 096"
+        "200,000",
+        "200000"
        ],
-       "paper_answer": "7,069, 7,096, 7,906, 7,960",
-       "answer_full": "7,069, 7,096, 7,906, 7,960",
+       "paper_answer": "200,000",
+       "answer_full": "200,000",
        "points": 1,
-       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …, …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …, …\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 230,000 to the nearest 100,000.\" Point to the picture. Point to each box as you read: \"230,000 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 230,000 to the nearest 100,000.\" Point to the picture. Point to each box as you read: \"230,000 rounds to …\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "230,000 rounds to ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "G4_Compare_and_order_numbers_to_1000000",
-        "title": "Compare and order numbers to 1,000,000",
-        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
-        "problem": "You Do 4",
-        "helper": "num_cards"
+        "id": "G4_Round_within_1000000",
+        "title": "Round within 1,000,000",
+        "url": "/lessons/g4-round-within-1000000/",
+        "problem": "You Do 1",
+        "helper": "RL"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",

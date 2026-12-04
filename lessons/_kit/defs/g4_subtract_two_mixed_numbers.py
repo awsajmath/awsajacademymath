@@ -157,7 +157,7 @@ finish(L, {
         n_gen("We circle all the subtractions that break a whole.", "Compare the first fraction with the second in the same denominator: A 1/5 &lt; 3/5 (break), B 7/8 &gt; 3/8, C 1/4 &lt; 2/4 (break), D 5/6 &gt; 2/6.",
               ["A: 1/5 and 3/5: break.", "B: 7/8 and 3/8: no break.", "C: 1/2 = 2/4, and 1/4 &lt; 2/4: break.", "D: 1/3 = 2/6, and 5/6 &gt; 2/6: no break.", "Circle A and C."],
               "Frame: “___ breaks a whole because ___ is less than ___.”", "Strips for each pair of fraction parts.",
-              "Circling only one (test: “all that apply” can be more than 1). Response: “Check every one.”", [tools_fl([4, 5, 6, 8])],
+              "Circling only one (in an assessment, “all that apply” can be more than 1). Response: “Check every one.”", [tools_fl([4, 5, 6, 8])],
               tell="“There can be more than 1 answer.”", reveals="Decides when to break the whole (assessment format: circle all that apply)."),
     ],
     "exit": [

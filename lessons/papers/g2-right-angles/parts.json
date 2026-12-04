@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-right-angles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-right-angles/warmup-core.json",
+    "support": "lessons/papers/g2-right-angles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-right-angles/homework-core.json",
+    "support": "lessons/papers/g2-right-angles/homework-support.json"
+   }
+  }
+ ]
+}

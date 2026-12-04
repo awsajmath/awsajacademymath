@@ -13,15 +13,13 @@
   {"n": 11, "say": "Let's find the most water.", "ask": "Which glass has the most water?", "look_for": {"right": "B", "mistake": "Circles D (empty)."}},
   {"n": 12, "say": "Tiny thinks the same height means the same water.", "ask": "Is Tiny right?", "look_for": {"right": "False. B is wider, so B has more water.", "mistake": "Thinks they have the same water."}},
   {"n": 13, "say": "Let's draw water in glass B.", "ask": "Is B's water higher or lower than A's?", "look_for": {"right": "any water lower than A's", "mistake": "Draws B's water higher than A's."}},
-  {"n": 14, "say": "Turn to page 4 and start at the star.", "ask": "Does glass A have more or less water?", "look_for": {"right": "1: more · 2: B", "mistake": "Circles less: compares glass B to glass A."}},
-  {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: more · 2: B", "mistake": "Circles less: looks at the empty part of the glass."}},
+  {"n": 14, "say": "Turn to page 4 and start at the star.", "ask": "Does glass A have more or less water?", "look_for": {"right": "1: more · 2: less · 3: B · 4: B", "mistake": "Circles less: compares glass B to glass A."}},
+  {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: more · 2: less · 3: B · 4: B", "mistake": "Circles less: looks at the empty part of the glass."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "Does glass A have more or less water?", "look_for": {"right": "more", "mistake": "Circles less: mixes up more and less."}},
   {"n": 17, "say": "Let's draw water in glass B.", "ask": "Is B's water higher or lower than A's?", "look_for": {"right": "any water lower than A's", "mistake": "Draws B's water higher than A's."}},
-  {"n": 18, "say": "Let's compare 2 glasses.", "ask": "Does glass A have more or less water?", "look_for": {"right": "less", "mistake": "Circles more: compares glass B to glass A."}},
-  {"n": 19, "say": "Let's find half full.", "ask": "Which glass is half full?", "look_for": {"right": "B", "mistake": "Circles A: picks the full glass."}},
-  {"n": 20, "say": "Let's compare 2 jugs.", "ask": "Does jug B have more or less water?", "look_for": {"right": "less", "mistake": "Circles more: talks about jug A, not jug B."}},
-  {"n": 21, "say": "Let's order 3 glasses.", "ask": "What is the order, least first?", "look_for": {"right": "B, A, C", "mistake": "Writes C, A, B: starts with the most."}},
-  {"n": 22, "say": "Tiny thinks the same height is the same water.", "ask": "Is Tiny right?", "look_for": {"right": "False. A is wider, so A has more water.", "mistake": "Thinks they have the same water."}},
-  {"n": 23, "say": "Let's draw water in glass A.", "ask": "Is A's water higher or lower than B's?", "look_for": {"right": "any water lower than B's", "mistake": "Draws A's water higher than B's."}},
-  {"n": 24, "say": "Let's draw half full.", "ask": "Where is halfway up the glass?", "look_for": {"right": "water halfway up", "mistake": "Fills the glass to the top."}}
+  {"n": 18, "say": "Let's compare 2 jugs.", "ask": "Does jug B have more or less water?", "look_for": {"right": "less", "mistake": "Circles more: talks about jug A, not jug B."}},
+  {"n": 19, "say": "Let's order 3 glasses.", "ask": "What is the order, least first?", "look_for": {"right": "B, A, C", "mistake": "Writes C, A, B: starts with the most."}},
+  {"n": 20, "say": "Tiny thinks the same height is the same water.", "ask": "Is Tiny right?", "look_for": {"right": "False. A is wider, so A has more water.", "mistake": "Thinks they have the same water."}},
+  {"n": 21, "say": "Let's draw water in glass A.", "ask": "Is A's water higher or lower than B's?", "look_for": {"right": "any water lower than B's", "mistake": "Draws A's water higher than B's."}},
+  {"n": 22, "say": "Let's draw half full.", "ask": "Where is halfway up the glass?", "look_for": {"right": "water halfway up", "mistake": "Fills the glass to the top."}}
  ]}

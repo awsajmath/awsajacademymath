@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "The total is the whole row: 5 + 4.",
+   "say": "The total is the whole row added together.",
    "ask": "What is the total for Swim?",
    "look_for": {
     "right": "9",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The total is the whole row: 7 + 5.",
+   "say": "The total is the whole row added together.",
    "ask": "What is the total for Apple?",
    "look_for": {
     "right": "12",

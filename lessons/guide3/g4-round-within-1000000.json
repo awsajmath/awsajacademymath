@@ -7,7 +7,7 @@
    "ask": "How do we round 704,872 to the nearest 100,000?",
    "look_for": {
     "right": "It is before halfway, 750,000, so it rounds to 700,000.",
-    "mistake": "Looks at the wrong digit."
+    "mistake": "Says 800,000: looks at the 7, not the ten thousands digit 0."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 23,000 to the nearest 10,000?",
    "look_for": {
     "right": "5: 20,000 · 6: 500,000 · 7: 25,000",
-    "mistake": "Writes 30,000 in box A: always rounds up."
+    "mistake": "Writes 30,000 in box 5: always rounds up."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 23,000 to the nearest 10,000?",
    "look_for": {
     "right": "5: 20,000 · 6: 500,000 · 7: 25,000",
-    "mistake": "Writes 30,000 in box A: always rounds up."
+    "mistake": "Writes 30,000 in box 5: always rounds up."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is halfway between 700,000 and 800,000?",
    "look_for": {
     "right": "750,000",
-    "mistake": "Looks at the wrong column to decide."
+    "mistake": "Says 75,000: drops a 0."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What does 620,000 round to?",
    "look_for": {
     "right": "600,000",
-    "mistake": "Writes 700,000 or 620,000."
+    "mistake": "Writes 700,000: always rounds up."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 547,639 to each place?",
    "look_for": {
     "right": "547,600; 548,000; 550,000; 500,000",
-    "mistake": "Writes 547,000 for the nearest thousand."
+    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What does 82,519 round to?",
    "look_for": {
     "right": "b) 83,000",
-    "mistake": "Circles c) 82,500: not a multiple of 1,000."
+    "mistake": "Circles c) 82,500: keeps the hundreds digit."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 362,815 to the nearest 100,000 and 10,000?",
    "look_for": {
     "right": "1: 400,000; 360,000 · 2: 765,000",
-    "mistake": "Writes 300,000 or 370,000."
+    "mistake": "Writes 300,000 for the nearest 100,000: looks at the 3, not the 6."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What do 612,000 and 450,000 round to?",
    "look_for": {
     "right": "600,000; 500,000",
-    "mistake": "Writes 400,000 for 450,000."
+    "mistake": "Writes 400,000 for 450,000: rounds halfway down."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which number rounds to 300,000?",
    "look_for": {
     "right": "c) 275,600",
-    "mistake": "Circles d) 350,000: it rounds to 400,000."
+    "mistake": "Circles d) 350,000: thinks halfway rounds down."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
     "right": "550,000; 649,999",
-    "mistake": "Writes 650,000 as the greatest."
+    "mistake": "Writes 650,000 as the greatest: forgets that halfway rounds up."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "What does 82,519 round to?",
    "look_for": {
     "right": "b) 83,000",
-    "mistake": "Circles c) 82,500: not a multiple of 1,000."
+    "mistake": "Circles c) 82,500: keeps the hundreds digit."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "How many boxes does the cafe need?",
    "look_for": {
     "right": "96; 108; 9 boxes",
-    "mistake": "Writes 8: 96 eggs are not enough."
+    "mistake": "Writes 8 boxes: rounds 100 eggs down, but 96 eggs are not enough."
    }
   }
  ]

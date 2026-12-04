@@ -140,17 +140,16 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "PK",
    "units": [
-    "PK.CC.8",
-    "PK.G.7"
+    "PK.CC.8"
    ],
    "note": "",
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "K",
    "units": [
     "K.OA.3"
@@ -159,7 +158,7 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G1",
    "units": [
     "G1.OA.2"
@@ -168,7 +167,7 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G2",
    "units": [
     "G2.OA.2",
@@ -178,7 +177,7 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G3",
    "units": [
     "G3.OA.1",
@@ -188,7 +187,7 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G4",
    "units": [
     "G4.NBT.3",
@@ -198,13 +197,10 @@
    "status": "To build"
   },
   {
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G5",
    "units": [
-    "G5.NBT.2",
-    "G5.OA.2",
-    "G5.OA.1",
-    "G5.OA.3"
+    "G5.NBT.2"
    ],
    "note": "",
    "status": "To build"
@@ -489,6 +485,67 @@
    "grade": "G5",
    "units": [
     "G5.MD.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "PK",
+   "units": [
+    "PK.G.7"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "K",
+   "units": [],
+   "note": "No unit at this grade: the strand has no Kindergarten or Grade 1 level (Tim, 4 Dec)",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "G1",
+   "units": [],
+   "note": "No unit at this grade: the strand has no Kindergarten or Grade 1 level (Tim, 4 Dec)",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "G2",
+   "units": [
+    "G2.OA.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "G3",
+   "units": [
+    "G3.OA.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "G4",
+   "units": [
+    "G4.OA.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Operations and Algebra",
+   "grade": "G5",
+   "units": [
+    "G5.OA.2",
+    "G5.OA.1",
+    "G5.OA.3"
    ],
    "note": "",
    "status": "To build"

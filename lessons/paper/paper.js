@@ -3,8 +3,8 @@
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
    (handoff/assessment-player/PAPER_ITEM_FORMAT.md), writes the slides and window.LESSON in the lesson format, then
    loads the lesson player (player.js, nav.js; A+ is the default layout as in every lesson).
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf        the paper (items.json in the same folder)
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf    its key (the key view)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf        the paper (items.json in the same folder)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf    its key (the key view)
      lessons/paper/?src=<file.json>&form=standard/pre[&view=key]
    Student view: no answer is ever written into the page or window.LESSON (only fields the format marks for all are
    copied). Key view: the Answer button shows the answer one step at a time (Show answer), then hides it.
@@ -74,22 +74,35 @@
      this paper; nothing else on the page changes, and the page is fitted again. */
   const FKEY = g => 'awsajFluency:' + g + ':' + (Q.get('class') || 'my class');
   const fOffset = g => { try { return parseInt(localStorage.getItem(FKEY(g)) || '0', 10) || 0; } catch (e) { return 0; } };
+  // the grade's ladder: paper.fluency.ladder, else lessons/papers/fluency/<grade>.json (warmups-all, awsaj-fluency/1) for a
+  // warm-up or homework with a fluency row
+  function ladderUrl(F) {
+    const g = F.generic; if (!g || !F.items.some(it => it.fluency)) return '';
+    if (g.fluency && g.fluency.ladder) return g.fluency.ladder;
+    return /^(PK|K|G[1-5])$/i.test(g.grade || '') && /warm|home/i.test(g.kind || g.title || '') ? 'lessons/papers/fluency/' + String(g.grade).toUpperCase() + '.json' : '';
+  }
   function applyFluency(F, ladder) {
-    const fl = F.generic && F.generic.fluency; if (!fl || !ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
-    const g = String(ladder.grade || F.generic.grade || ''), max = ladder.levels.length, base = Math.max(1, Math.min(max, +fl.level || 1));
+    const P = F.generic || {}; if (!ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
+    const max = ladder.levels.length, slug = (String(P.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1];
+    // the lesson's own level: paper.fluency.level, else the ladder's lessons map, else from the paper's fluency week
+    const own = (P.fluency && +P.fluency.level) || (ladder.lessons && slug && +ladder.lessons[slug]) || (P.fluency_week && Math.ceil(P.fluency_week / 2)) || 0;
+    if (!own) return null;
+    const g = String(ladder.grade || P.grade || ''), base = Math.max(1, Math.min(max, own));
     const lv = Math.max(1, Math.min(max, base + fOffset(g))), L = ladder.levels[lv - 1] || {};
     const info = { grade: g, base, level: lv, max, name: L.name || '' };
     const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
-    if (lv === base || !row.length || !(L.items || []).length) return info;
+    // Support keeps the Support pool (its pictures and number ranges)
+    const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
+    if (lv === base || !row.length || !src.length) return info;
     // a fixed order for this paper (a small seeded shuffle), then as many as the row has
     let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-    const pool = L.items.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
     row.forEach((ix, k) => { const old = F.items[ix], nw = pool[k % pool.length];
       F.items[ix] = Object.assign({}, nw, { n: old.n, id: (old.id || 'f') + '-L' + lv, _sec: old._sec, _col: old._col, fluency: nw.fluency || { stage: L.stages && L.stages[0] } }); });
     return info;
   }
-  const fluencyBar = (info, print) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
-    `<span><b>Fluency row</b> level ${info.level} of ${info.max}${info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
+  const fluencyBar = (info, print, small) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}${small ? ' pp-flu-s' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
+    `<span>${small ? `Level ${info.level}` : `<b>Fluency row</b> level ${info.level} of ${info.max}`}${small ? '' : info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
     `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
     `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`;
   // a press: one more level (from where it is now), or back to the lesson's level; then the page is built and fitted again
@@ -504,7 +517,7 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
@@ -559,6 +572,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
 .chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
 .keyc{color:#C62828}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:.5mm solid currentColor}
 .score{display:flex;justify-content:space-between;align-items:center;font:400 10pt Lexend,sans-serif;margin:2mm 0 1mm}.score b{margin-right:2mm}
 .sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
 .pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:2mm}
@@ -566,6 +580,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
 .pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
 .pp-card[data-fact="1"]{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.pp-card[data-fact="1"] .pp-aline{flex:1;justify-content:flex-start}
+.gf .pp-card[data-fact="2"]{grid-column:span 2;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.gf .pp-card[data-fact="2"] .pp-aline{flex:1;justify-content:flex-start}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
@@ -670,7 +685,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
         const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
-        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs, .pp-column') && line <= 18 ? 1 : '';
+        // a quick fact: one short line (1); a fact with its box inside a sentence ("Fill in the box." 54 + [ ] = 100,
+        // warmups-all mental skills): two of the facts' columns (2), so the Facts block stays 4 to a row
+        const plain = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs, .pp-column');
+        const fill = (c.querySelector('.pp-pr') || {}).textContent === 'Fill in the box.';
+        c.dataset.fact = plain && line <= 18 ? 1 : plain && fill && line <= 40 ? 2 : '';
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
@@ -772,6 +791,19 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
       return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
     const first = pagesEl.querySelector('.page');
+    /* a last step before a second page (Tim, 4 Dec: "we can make the text slightly smaller to fit if needed"): the
+       question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
+       boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
+    let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
+    if (!best(first).ok) {
+      const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
+      const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
+      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+        st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
+        if (best(first).ok) { tk = k; break; }
+      }
+      if (tk === 1) st.remove();
+    }
     if (!best(first).ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
       // repeats its bar; every later page has the title line and the footer
@@ -817,7 +849,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const dmm = parseFloat(getComputedStyle(pagesEl.querySelector('.page')).getPropertyValue('--dw')) || 12;
     pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
-    window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
+    window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
   }
 
@@ -876,7 +908,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');
     let flu = null;
-    if (F.generic && F.generic.fluency && F.generic.fluency.ladder) { try { const x = new XMLHttpRequest(); x.open('GET', site(F.generic.fluency.ladder), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
+    if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
     printPage(d, F, isKey, flu);
     return;
   }
@@ -900,7 +932,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
     let flu = null;
-    if (F.generic && F.generic.fluency && F.generic.fluency.ladder) { try { flu = applyFluency(F, await getJSON(site(F.generic.fluency.ladder))); } catch (e) { flu = null; } }
+    if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
     const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
     document.open(); document.write(html); document.close();
   })();

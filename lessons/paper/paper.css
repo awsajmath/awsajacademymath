@@ -92,3 +92,11 @@
 .pp-flu{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:30px;font:400 28px Lexend,sans-serif;color:#333}
 .pp-flu button{min-height:64px;min-width:150px;font:700 26px Lexend,sans-serif;border-radius:14px;border:3px solid #0F7C7A;background:#fff;color:#0F7C7A;cursor:pointer}
 .pp-flu button:disabled{opacity:.35;cursor:default}
+/* the fluency switch on each fluency-row slide, small, in the slide's top bar */
+.bar .pp-flu-s{margin:0;gap:8px;font:700 20px Lexend,sans-serif;color:#fff;flex:none}
+.bar .pp-flu-s span{margin-right:4px;font-size:24px}
+.pp-q .bar:has(.pp-flu-s) small{margin-left:auto;margin-right:20px}
+.bar .pp-flu-s button{min-height:56px;min-width:0;padding:0 16px;font:700 22px Lexend,sans-serif;border:2px solid #fff;border-radius:10px;background:rgba(255,255,255,.92);color:#0F5F5D}
+
+/* a stacked fraction (warm-up banks): <span class="frac"><i>3</i><u>4</u></span> */
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:3px solid currentColor}

@@ -18,9 +18,9 @@
   {"n": 16, "say": "Mark every point where two sides meet.", "ask": "Did Tiny count the inside vertices?", "look_for": {"right": "No. Tiny missed the inside vertices. It has 10 vertices.", "mistake": "Agrees with Tiny and counts only the outside points."}},
   {"n": 17, "say": "Write the name and the number.", "ask": "How many vertices does a square have?", "look_for": {"right": "A square has 4 vertices.", "mistake": "Writes the number but not the name."}},
   {"n": 18, "say": "Count each vertex, then name the shape.", "ask": "What is the name of a shape with 6 vertices?", "look_for": {"right": "A hexagon has 6 vertices.", "mistake": "Calls it a pentagon."}},
-  {"n": 19, "say": "Some shapes look like triangles but have 4 vertices.", "ask": "How many vertices does shape C have?", "look_for": {"right": "B, C and E", "mistake": "Circles only the squares."}},
-  {"n": 20, "say": "Check the inside vertices too.", "ask": "How many vertices does shape D have?", "look_for": {"right": "A, C and D", "mistake": "Circles only the regular hexagon."}},
-  {"n": 21, "say": "A square has 4 and a triangle has 3, so add them.", "ask": "What is 4 + 3 + 4 + 3?", "look_for": {"right": "4, 7, 11. Term 4 (square, triangle, square, triangle) has 14 vertices.", "mistake": "Writes 15, adding one shape too many."}},
+  {"n": 19, "say": "Some shapes look like triangles but have 4 vertices.", "ask": "How many vertices does shape C have?", "look_for": {"right": "B, C and E", "mistake": "Circles only B, missing the dart C and the thin rectangle E."}},
+  {"n": 20, "say": "Check the inside vertices too.", "ask": "How many vertices does shape D have?", "look_for": {"right": "A, C and D", "mistake": "Circles only A, the hexagon, missing C and D."}},
+  {"n": 21, "say": "A square has 4 and a triangle has 3, so add them.", "ask": "What is 4 + 3 + 4 + 3?", "look_for": {"right": "4, 7, 11. Term 4 (square, triangle, square, triangle) has 14 vertices.", "mistake": "Writes 15: adds a square to term 3, not a triangle."}},
   {"n": 22, "say": "Circle each vertex and count.", "ask": "How many vertices are there?", "look_for": {"right": "7 vertices", "mistake": "Counts a vertex twice and says 8."}},
   {"n": 23, "say": "Think about what the shape could be.", "ask": "Which shapes have 4 vertices?", "look_for": {"right": "A, C and F (square, rectangle, kite)", "mistake": "Circles only the square."}}
  ]}

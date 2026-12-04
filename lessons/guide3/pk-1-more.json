@@ -10,14 +10,14 @@
   {"n": 8, "say": "1 counter, and 1 more.", "ask": "How many counters now?", "look_for": {"right": "2. 1 more than 1 is 2.", "mistake": "Says 1 again: does not count the new one."}},
   {"n": 9, "say": "3 ducks, and 1 more.", "ask": "How many ducks now?", "look_for": {"right": "4. 1 more than 3 is 4.", "mistake": "Says 3: does not count the new duck."}},
   {"n": 10, "say": "2 apples, and 1 more.", "ask": "How many apples now?", "look_for": {"right": "3. 1 more than 2 is 3.", "mistake": "Says 4: adds 2 more, not 1."}},
-  {"n": 11, "say": "4 balls, and 1 more.", "ask": "Is the five frame full?", "look_for": {"right": "5. The five frame is full.", "mistake": "Thinks 1 more than 4 is 6."}},
+  {"n": 11, "say": "4 balls, and 1 more.", "ask": "How many balls now?", "look_for": {"right": "5. The five frame is full.", "mistake": "Says 4: does not count the new ball."}},
   {"n": 12, "say": "Each tower is 1 more.", "ask": "Which tower is missing?", "look_for": {"right": "The tower of 3 (1 more than 2).", "mistake": "Builds 4 cubes: skips the tower of 3."}},
   {"n": 13, "say": "The caterpillar eats 1 more each day.", "ask": "How many on day 4?", "look_for": {"right": "4 strawberries on day 4.", "mistake": "Says 3: gives the day before."}},
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many fish now?", "look_for": {"right": "1: 4 · 2: 3", "mistake": "Circles 3: does not count the new fish."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "How many balls now?", "look_for": {"right": "1: 4 · 2: 3", "mistake": "Circles 2: does not count the new ball."}},
-  {"n": 16, "say": "Put 1 more counter on the track.", "ask": "How many counters now?", "look_for": {"right": "4. Points to 4; then 1 more than 4 is 5.", "mistake": "Points to 3 on the track."}},
+  {"n": 16, "say": "Put 1 more counter in the five frame.", "ask": "How many counters now?", "look_for": {"right": "4. 1 more than 3 is 4.", "mistake": "Points to 3: does not count the new counter."}},
   {"n": 17, "say": "1 car, and 1 more.", "ask": "How many cars now?", "look_for": {"right": "2 cars.", "mistake": "Circles 1: does not count the new car."}},
   {"n": 18, "say": "Draw 1 more date on the dish.", "ask": "How many dates now?", "look_for": {"right": "1 date drawn; now there are 4 dates.", "mistake": "Draws 2 or more dates."}},
   {"n": 19, "say": "Here are 3 ducks.", "ask": "Which group has 1 more?", "look_for": {"right": "The group of 4 ducks (on the left).", "mistake": "Circles the 5 ducks because it is more."}},
-  {"n": 20, "say": "Draw 1 more flower.", "ask": "How many flowers now?", "look_for": {"right": "1 flower drawn; 5 flowers.", "mistake": "Counts from 1 every time and loses track."}}
+  {"n": 20, "say": "Draw 1 more flower.", "ask": "How many flowers now?", "look_for": {"right": "1 flower drawn; 5 flowers.", "mistake": "Says 4: does not count the new flower."}}
  ]}

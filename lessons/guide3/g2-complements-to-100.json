@@ -7,7 +7,7 @@
    "ask": "What is the complement of 60 to make 100?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 50: making the tens add to 10 as well."
+    "mistake": "Says 4: gives the tens digit, not the number 40."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 9 + 6?",
    "look_for": {
     "right": "1: 15 · 2: 3 quarters · 3: 342 · 4: 36",
-    "mistake": "Writing 14 for 9 + 6."
+    "mistake": "Writes 14: counts on from 9 and counts the 9 too."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 40 + ___ = 100?",
    "look_for": {
     "right": "A: 6 · B: 60 · C: 90",
-    "mistake": "Writing 6, not 60."
+    "mistake": "Writes 6 for B: uses 4 + 6 = 10, not 4 tens + 6 tens."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is the next ten after 23?",
    "look_for": {
     "right": "30",
-    "mistake": "Counting on in ones all the way to 100."
+    "mistake": "Says 24: gives the next number, not the next ten."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the complement of 52?",
    "look_for": {
     "right": "52 + 8 = 60 · 60 + 40 = 100 · 8 + 40 = 48",
-    "mistake": "Writing 58: jumping 50 for the tens."
+    "mistake": "Writes 58: makes the tens add to 10, not 9."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: sees the ones make 10 and stops checking."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Do 64 and 46 make 100?",
    "look_for": {
     "right": "Yes · No (110) · Yes · No (110)",
-    "mistake": "Circling Yes for 64 + 46."
+    "mistake": "Circles Yes for 64 + 46: checks only that the ones make 10."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the complement of 19?",
    "look_for": {
     "right": "+1 to 20 · +80 to 100 · 81",
-    "mistake": "Writing 71: jumping 9 first."
+    "mistake": "Writes 91: makes the tens add to 10, not 9."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How much more does Noor need?",
    "look_for": {
     "right": "62 dirhams · 62 + 38 = 100 · 38 dirhams more",
-    "mistake": "Writing 48 dirhams."
+    "mistake": "Writes 48: makes the tens add to 10, not 9."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 65 + ___ = 100?",
    "look_for": {
     "right": "35 · 83",
-    "mistake": "Writing 45 for 65."
+    "mistake": "Writes 45 for 65: makes the tens add to 10, not 9."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No (42 + 68 = 110) · 42 + 58 = 100",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: sees the ones make 10 and stops checking."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How much more does Noor need?",
    "look_for": {
     "right": "62 dirhams · 62 + 38 = 100 · 38 dirhams more",
-    "mistake": "Writing 48 dirhams."
+    "mistake": "Writes 48: makes the tens add to 10, not 9."
    }
   }
  ]

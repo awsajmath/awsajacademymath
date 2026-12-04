@@ -14,7 +14,7 @@
   {"n": 12, "say": "Feel in the bag for a triangle.", "ask": "How do you know it is a triangle?", "look_for": {"right": "A triangle: I can feel 3 corners.", "mistake": "Guesses without feeling the corners."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which shapes are triangles?", "look_for": {"right": "1: the 1st and 3rd shapes · 2: the 3 circles colored", "mistake": "Misses the upside-down triangle."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "How many circles did you color?", "look_for": {"right": "1: the 1st and 3rd shapes · 2: the 3 circles colored", "mistake": "Colors only the big circle."}},
-  {"n": 15, "say": "Find the triangle and say how you know.", "ask": "How do you know it is a triangle?", "look_for": {"right": "The middle shape: it has 3 straight sides and 3 corners.", "mistake": "Says the green one: names the color, not the shape."}},
+  {"n": 15, "say": "Find the triangle and say how you know.", "ask": "How do you know it is a triangle?", "look_for": {"right": "The middle shape: it has 3 straight sides and 3 corners.", "mistake": "Picks a circle: thinks a triangle that points down is not one."}},
   {"n": 16, "say": "Trace the circle slowly.", "ask": "Does a circle have corners?", "look_for": {"right": "The circle traced, round with no corners.", "mistake": "Makes corners as it traces."}},
   {"n": 17, "say": "Draw a triangle.", "ask": "How many corners will you draw?", "look_for": {"right": "A triangle with 3 straight sides and 3 corners.", "mistake": "Draws curved sides."}}
  ]}

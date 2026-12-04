@@ -34,7 +34,7 @@
    "ask": "What are the coordinates of A?",
    "look_for": {
     "right": "5: (4, 3) · 6: slide · 7: 4",
-    "mistake": "Writes (3, 4) in box A: goes up first."
+    "mistake": "Writes (3, 4) in box 5: goes up first."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "What are the coordinates of A?",
    "look_for": {
     "right": "5: (4, 3) · 6: slide · 7: 4",
-    "mistake": "Writes (3, 4) in box A: goes up first."
+    "mistake": "Writes (3, 4) in box 5: goes up first."
    }
   },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "What do right and up do to the numbers?",
+   "ask": "How many squares right does the triangle move?",
    "look_for": {
-    "right": "Right adds to x; up adds to y.",
-    "mistake": "Swaps x and y."
+    "right": "5 squares right: only the x-coordinates change.",
+    "mistake": "Says 3: counts the gap between the 2 triangles, not the move."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Right changes the x-coordinate.",
+   "say": "Move (3, 2) 4 squares right in your head.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. (7, 2)",
@@ -142,7 +142,7 @@
    "ask": "What is (5, 3) moved 2 right and 4 up?",
    "look_for": {
     "right": "1: (7, 7) · 2: (5, 1)",
-    "mistake": "Swaps the numbers."
+    "mistake": "Writes (3, 3) for problem 2: takes 5 from x and 3 from y."
    }
   }
  ]

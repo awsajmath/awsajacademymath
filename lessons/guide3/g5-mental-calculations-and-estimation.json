@@ -97,7 +97,7 @@
    "ask": "What is 3,001 − 2,999?",
    "look_for": {
     "right": "2",
-    "mistake": "Writing 1,002 by column subtraction mistakes."
+    "mistake": "Writes 1,998: takes the smaller digit from the larger in every column."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is QR 10 − QR 5.99?",
    "look_for": {
     "right": "1: 60, 13, 73 · 2: QR 130. QR 130 − QR 2 = QR 128. · 3: True. False (40 + 13 − 1: we added 1 too many). True. · 4: QR 0.01 + QR 4 = QR 4.01 · 5: 4 × 5 = 20. 20 × 23 = 460.",
-    "mistake": "Writing QR 5.01 or QR 4.11."
+    "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "30 × 60 = 1,800, and both numbers are smaller.",
+   "say": "Think about 30 × 60 first.",
    "ask": "Is 29 × 59 more or less than 1,800?",
    "look_for": {
     "right": "Less. 30 × 60 = 1,800, and 29 and 59 are both smaller, so the answer is less.",

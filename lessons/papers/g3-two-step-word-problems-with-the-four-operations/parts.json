@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-two-step-word-problems-with-the-four-operations",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-two-step-word-problems-with-the-four-operations/warmup-core.json",
+    "support": "lessons/papers/g3-two-step-word-problems-with-the-four-operations/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-two-step-word-problems-with-the-four-operations/homework-core.json",
+    "support": "lessons/papers/g3-two-step-word-problems-with-the-four-operations/homework-support.json"
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which number is 6 tens and 3 ones?", "look_for": {"right": "1: 8 · 2: 63 · 3: the square · 4: 13", "mistake": "Box 2: circles 36 or 603, mixing up the digits."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 7 + 6?", "look_for": {"right": "1: 8 · 2: 63 · 3: the square · 4: 13", "mistake": "Box 1: writes 16 for 12 − 4, adding instead."}},
   {"n": 4, "say": "Show me what you already know about tens and ones.", "ask": "How many tens and ones are in 14?", "look_for": {"right": "A: 11 · B: 1 ten 4 ones · C: 56", "mistake": "B: writes 4 tens 1 one, swapping the digits."}},
-  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 35 + 21?", "look_for": {"right": "A: 11 · B: 1 ten 4 ones · C: 56", "mistake": "C: writes 551, adding 3 + 2 and 5 + 1 the wrong way round."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 35 + 21?", "look_for": {"right": "A: 11 · B: 1 ten 4 ones · C: 56", "mistake": "C: writes 65: swaps the tens and the ones."}},
   {"n": 6, "say": "10 ones or more means we swap 10 ones for 1 ten.", "ask": "What is 36 + 25?", "look_for": {"right": "61. 11 ones is 1 ten and 1 one.", "mistake": "Writes 511, not swapping 10 ones for a ten."}},
   {"n": 7, "say": "10 ones are the same as 1 ten, so we can swap them.", "ask": "How many ones are left after the swap?", "look_for": {"right": "1 ten and 4 ones", "mistake": "Writes 14 tens, mixing up tens and ones."}},
   {"n": 8, "say": "Add the ones, swap, then add all the tens.", "ask": "What is 5 + 7?", "look_for": {"right": "12 ones = 1 ten 2 ones · 82", "mistake": "Writes 72, forgetting the new ten."}},

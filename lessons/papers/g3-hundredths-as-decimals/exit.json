@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Hundredths as decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Hundredths_as_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write 82 hundredths as a decimal.",
+   "kind": "text",
+   "answer_line": "82 hundredths = ___",
+   "read_aloud": "Say: \"Write 82 hundredths as a decimal.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Hundredths as decimals",
+    "url": "lessons/g3-hundredths-as-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.82",
+   "answer_full": "0.82",
+   "work": "<p class=\"frame\">82 hundredths = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 82 hundredths as a decimal.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Hundred square allowed; no adult prompting."
+   }
+  },
+  {
+   "id": "G3_Hundredths_as_decimals-exit-2",
+   "n": 2,
+   "prompt": "Partition 0.36 into tenths and hundredths.",
+   "kind": "text",
+   "answer_line": "0.36 = ___ + 0.06",
+   "read_aloud": "Say: \"Partition 0.36 into tenths and hundredths.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Hundredths as decimals",
+    "url": "lessons/g3-hundredths-as-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.3",
+   "answer_full": "0.3",
+   "work": "<p class=\"frame\">0.36 = <span class=\"box\"></span> + 0.06</p>",
+   "teacher": {
+    "introduce": "In this problem we partition 0.36.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Hundred square allowed; no adult prompting."
+   }
+  }
+ ]
+}

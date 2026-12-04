@@ -53,8 +53,8 @@ L = dict(
              notes="4 counters, but each has a value of 5. Count in 5s: 5, 10, 15, 20."),
     ],
     wedo=[
-        dict(prompt="Circle the coin with the same value as the counter.", svg=counters([10], r=64),
-             work=vis(coins([1, 5, 10])), a="the 10 dh coin",
+        dict(prompt="Circle the coin with the same value as the counter.", svg=nc(svg.side_by_side(counters([10], r=64), coins([1, 5, 10]), gap=70)),
+             work="", a="the 10 dh coin",
              notes="The counter has 10 dots: value 10. The 10 dh coin is worth 10 dirhams."),
         dict(prompt="What is the total value? Count in 2s.", svg=counters([2, 2, 2], r=46), work=fr(TOT), a="6",
              notes="Each counter has a value of 2. Count in 2s: 2, 4, 6."),
@@ -70,8 +70,8 @@ L = dict(
         dict(stars=1, prompt="What is the total value?", svg=counters([1, 1, 1], r=46), work=fr(TOT), a="3"),
         dict(stars=2, prompt="What is the total value? Count in 2s.", svg=counters([2, 2, 2, 2], r=42, per=2), work=fr(TOT), a="8"),
         dict(stars=2, prompt="What is the total value? Count in 5s.", svg=counters([5, 5, 5], r=50, per=2), work=fr(TOT), a="15"),
-        dict(stars=2, prompt="Circle the coin with the same value as the counter.", svg=counters([5], r=60),
-             work=vis(coins([10, 1, 5])), a="the 5 dh coin"),
+        dict(stars=2, prompt="Circle the coin with the same value as the counter.", svg=nc(svg.side_by_side(counters([5], r=60), coins([10, 1, 5]), gap=70)),
+             work="", a="the 5 dh coin"),
         dict(stars=3, prompt="What is the total value? Count in 10s.", svg=nc(coins_svg([[10, 10], [10, 10]], gap=18, sep=18, grade="Kindergarten")),
              work=fr("{B} dirhams"), a="40 dirhams"),
         dict(stars=3, prompt="Circle the set with a total value of 10.", svg=labeled([counters([5, 5], r=40), counters([2, 2, 2], r=40)], gap=60),
@@ -79,8 +79,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="What is the total value? Count in 2s.", svg=counters([2, 2, 2, 2, 2], r=44), work=fr(TOT), a="10"),
-        dict(wide=True, prompt="Circle the coin with the same value as the counter.", svg=counters([1], r=56),
-             work=vis(coins([5, 10, 1])), a="the 1 dh coin"),
+        dict(wide=True, prompt="Circle the coin with the same value as the counter.", svg=nc(svg.side_by_side(counters([1], r=56), coins([5, 10, 1]), gap=70)),
+             work="", a="the 1 dh coin"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the value of a counter. One counter can be worth more than 1. We count in its value."

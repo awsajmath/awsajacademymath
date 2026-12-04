@@ -25,7 +25,7 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "1: 40 · 2: 10:40 · 3: 41 · 4: 4",
-    "mistake": "Writes 8:10 for box 2: mixes up the hands."
+    "mistake": "Says 8:50: swaps the hour hand and the minute hand."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many Mondays are in June?",
    "look_for": {
     "right": "4",
-    "mistake": "Counts all the dates in June."
+    "mistake": "Says 5: counts the empty first box in the Monday column."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "In a leap year, February gets 1 extra day.",
+   "say": "Think about February in a leap year.",
    "ask": "Does a leap year have 366 days?",
    "look_for": {
     "right": "True",
@@ -151,12 +151,12 @@
    "ask": "What day is June 15?",
    "look_for": {
     "right": "Tuesday",
-    "mistake": "Writes Monday: reads the next column."
+    "mistake": "Writes Monday: reads the column to the left."
    }
   },
   {
    "n": 18,
-   "say": "A leap year adds 1 day to February.",
+   "say": "Think about what a leap year changes.",
    "ask": "How many days are in February in a leap year?",
    "look_for": {
     "right": "b) 29",

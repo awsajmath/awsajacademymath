@@ -79,7 +79,7 @@
    "ask": "What is 5,372 ÷ 4?",
    "look_for": {
     "right": "5,372 ÷ 4 = 1,343",
-    "mistake": "Forgets to exchange the remainder 1 each time."
+    "mistake": "Writes 1,010: drops the remainder 1 each time instead of exchanging it."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "We can exchange 3 thousands for 30 hundreds.",
+   "say": "Let's check Tiny's idea with short division.",
    "ask": "Can we work out 3,150 ÷ 7?",
    "look_for": {
     "right": "No. 3,150 ÷ 7 = 450",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
-    "mistake": "Leaves out a 0 in the answer, or forgets to exchange the remainder."
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
-    "mistake": "Leaves out a 0 in the answer, or forgets to exchange the remainder."
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "There are no 3s in 0 tens, so write 0.",
+   "say": "Divide one place at a time, from the thousands.",
    "ask": "What is 9,306 ÷ 3?",
    "look_for": {
     "right": "0 in the tens. 9,306 ÷ 3 = 3,102",
