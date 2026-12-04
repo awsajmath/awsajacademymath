@@ -999,6 +999,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         inner = RH.stack_fracs(flatten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
         inner = lettered_choices(inner)                                       # Tim, 4 Dec: lettered choices (A, B, C)
         inner = left_boxes(inner, L.get('grade'))                             # no number answer left in one wide box
+        inner = _AB.given_points(inner)                                       # given decimals: a bold point
         inner = _cap_minh(inner)
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
@@ -1044,7 +1045,7 @@ FRAC_SHEET_CSS = (".sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4m
 # Tim, 4 Dec: digit strips print as ONE joined box with dashed dividers (answer_boxes.py). Every renderer puts
 # FRAC_SHEET_CSS in its page style, so the joined-box style rides along here.
 import answer_boxes as _AB
-FRAC_SHEET_CSS += _AB.JOINED_CSS
+FRAC_SHEET_CSS += _AB.JOINED_CSS + _AB.POINT_CSS
 FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 
@@ -1305,8 +1306,16 @@ def digit_strip(an, grade, style='', k=1, key=None):
     in red (an answer key; default the module's KEY)."""
     key = KEY if key is None else key
     S = strip_sq(grade, k)
-    cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else
-                    (f'<span class="dc"><span class="kd">{c}</span></span>' if key else '<span class="dc"></span>') for c in an)
+    if '.' in an:
+        # a decimal answer (Tim, 4 Dec): a blank circle on EVERY divider, no printed point, so the place of the point is
+        # not given away; the student fills one in. A key fills the right one red.
+        ds, at = [c for c in an if c.isdigit()], len(an.split('.')[0].replace(',', ''))
+        cells = ''.join((f'<span class="dpt{" on" if key and i == at else ""}"></span>' if i else '') +
+                        (f'<span class="dc"><span class="kd">{c}</span></span>' if key else '<span class="dc"></span>')
+                        for i, c in enumerate(ds))
+    else:
+        cells = ''.join(f'<span class="dsep" data-c="{c}">{c}</span>' if not c.isdigit() else
+                        (f'<span class="dc"><span class="kd">{c}</span></span>' if key else '<span class="dc"></span>') for c in an)
     return (f'<span class="box dstrip" data-an="{an}" data-nd="{sum(c.isdigit() for c in an)}" '
             f'style="height:{S:.2f}mm;width:{an_mm(an, grade, k) - JOIN_MM:.2f}mm;--dsq:{S:.2f}mm">{cells}</span>')
 
@@ -1327,7 +1336,7 @@ def dgt_strip(an, grade):
     points printed between the boxes. Used for boxes marked dgt (the audit 05 split items)."""
     S = DGT_MM.get(grade, 12)
     nd = sum(c.isdigit() for c in an)
-    cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else f'<span class="dc" data-d="{c}"></span>' for c in an)
+    cells = ''.join(f'<span class="dsep" data-c="{c}">{c}</span>' if not c.isdigit() else f'<span class="dc" data-d="{c}"></span>' for c in an)
     return (f'<span class="box dstrip dgt" data-an="{an}" style="height:{S:.1f}mm;width:{nd * S + (len(an) - nd) * SEP_MM:.1f}mm;--dsq:{S:.1f}mm">'
             f'{cells}</span>')
 
@@ -1445,10 +1454,11 @@ def annotate_answers(p):
         boxes = re.findall(r'<span class="box( sm| dgt)?"></span>', w)     # dgt: one box per digit (audit 05 items)
         if not boxes or len(boxes) != len(BOXRE_ALL.findall(w)): continue
         # a box between two numbers ("47 [ ] 91", "81 [ ] 18") is for <, > or =, never a number: leave the line alone
-        flat = _text(re.sub(r'<svg\b.*?</svg>', ' ', re.sub(r'<span class="box( sm| dgt)?"></span>', '\x00', w), flags=re.S)).replace('&nbsp;', ' ')
+        flat = '\n'.join(_text(re.sub(r'<svg\b.*?</svg>', ' ', ln, flags=re.S)).replace('&nbsp;', ' ')     # line by line
+                         for ln in re.split(r'</p>|<br\s*/?>', re.sub(r'<span class="box( sm| dgt)?"></span>', '\x00', w)))
         # a box with a number right after it ("35% [ ] 3/5", "3² [ ] 2³", "The rule is [ ] 4") holds <, > or = or a sign;
         # a box inside a number ("14,[ ]00", "43[ ],500") holds one digit of it: neither is a number answer of its own
-        if re.search(r'\x00\s*[\u2212-]?\d|[\d,]\x00', flat): continue
+        if re.search(r'\x00[ \t]*[\u2212-]?\d|[\d,]\x00', flat): continue
         # a box that is a fraction's numerator or denominator is not a number answer; a box after a fraction sum is
         if re.search(r'class="f[nd]">\s*<span class="box', w) or 'frac' in w and 'fbox' in w: continue
         seen = _an_tokens(' '.join(str(p.get(k) or '') for k in ('prompt', 'q', 'work')))

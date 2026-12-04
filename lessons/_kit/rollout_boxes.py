@@ -29,6 +29,7 @@ def _qs(html):
 
 def _words(s):
     """the words of a page part without its boxes, pictures, styles and badges (to tell a box-only change)."""
+    s = re.sub(r'<b class="gdp">\.</b>', '.', s)                       # a given decimal's bold point
     s = re.sub(r'<(style|script|svg|template)\b.*?</\1>', ' ', s, flags=re.S)
     s = re.sub(r'<b class="badge[^"]*">[^<]*</b>', ' ', s)
     s = re.sub(r'<span class="(?:num|L)">[^<]*</span>', ' ', s)        # numbers of problems, choice letters (A, B, C)

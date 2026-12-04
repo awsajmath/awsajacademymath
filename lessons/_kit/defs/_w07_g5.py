@@ -165,7 +165,7 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
         px = x(-1)
         body += f'<line x1="{px}" y1="4" x2="{px}" y2="{y2 + rh}" stroke="#222" stroke-width="3.5"/>'
         for yy in (y1, y2):
-            body += f'<circle cx="{px}" cy="{yy + rh * 0.74}" r="7" fill="#222"/>'
+            body += f'<circle cx="{px}" cy="{yy + rh * 0.74}" r="12" fill="#222"/>'   # Tim, 4 Dec: about 3x
     # top row
     for e, d in ds:
         body += _t(x(e) + cw / 2, y1 + rh / 2 + fs * 0.36, d, fs, fill="#222" if e in real else GREY)

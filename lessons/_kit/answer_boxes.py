@@ -45,6 +45,22 @@ KEY_CSS = (" /* key note on the ccss line */ .ccssl.kline { display: flex; justi
            " gap: 2mm; line-height: 1.15; } .ccssl.kline .knote { position: static !important; flex: 0 1 auto; max-width: none;"
            " margin: 0 auto 0 0; font-size: 8.5pt; padding: 0.1mm 1.4mm; line-height: 1.15; }")
 KEY_MARK = '/* key note on the ccss line */'
+# v2 (Tim, 4 Dec): big bold commas; decimal circles; given decimals' points bold; a bigger chart point
+POINT_CSS = (" /* joined box v2: big commas, decimal circles */"
+    " .box.dstrip .dsep { font-size: 0 !important; line-height: 0 !important; position: relative; overflow: hidden; }"
+    " .box.dstrip .dsep::after { content: attr(data-c); position: absolute; left: 50%; transform: translateX(-50%);"
+    " bottom: calc(var(--dsq) * .02); font: 900 calc(var(--dsq) * 1.05)/1 Andika, sans-serif; color: #111; }"
+    " .box.dstrip .dpt { display: inline-block; position: relative; width: 0; height: calc(var(--dsq) - 5px); vertical-align: top; z-index: 2; }"
+    " .box.dstrip .dpt::after { content: ''; position: absolute; width: calc(var(--dsq) * .33); height: calc(var(--dsq) * .33);"
+    " left: calc(var(--dsq) * -.165); bottom: calc(var(--dsq) * .05); border-radius: 50%; border: max(1.5px, calc(var(--dsq) * .03)) solid #333;"
+    " background: #fff; box-sizing: border-box; }"
+    " .box.dstrip .dpt.on::after { background: #c62828; border-color: #c62828; }"
+    " .box.dstrip .dpt + .dc { border-left: 2px dashed #888; }"
+    " .pfoot { gap: 4mm; } .pfoot > span:first-child { flex: 1 1 auto; min-width: 0; } .pfoot .pn { flex: none; white-space: nowrap; }"
+    " b.gdp { font-weight: inherit; position: relative; -webkit-text-fill-color: transparent; }"
+    " b.gdp::after { content: ''; position: absolute; left: 50%; bottom: 0.3em; width: 0.24em; height: 0.24em; margin-left: -0.12em;"
+    " border-radius: 50%; background: currentColor; }")
+POINT_MARK = '/* joined box v2'
 MARK = '/* joined answer box (Option 2'
 ANCHOR = '.cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }'      # the end of render_sheet2.FRAC_SHEET_CSS
 
@@ -55,6 +71,61 @@ def key_note(html):
     html = re.sub(r'(<div class="knote(?: kn5)?">(?:(?!</div>).)*</div>)(<div class="ccssl">)',
                   lambda m: '<div class="ccssl kline">' + m.group(1), html, flags=re.S)
     return html.replace('</head>', f'<style>{KEY_CSS}</style></head>', 1)
+
+
+def slide_css(html):
+    """a slide deck (player page): its joined-box and given-point styles brought up to date (render_html)."""
+    if 'class="jbox"' not in html and 'class="gdp"' not in html: return html
+    import render_html as RH
+    html = re.sub(r'<style>\.jbox\{.*?</style>', lambda m: f'<style>{RH.JBOX_CSS}</style>', html, flags=re.S)
+    gd = re.search(r'"<style>(b\.gdp\{.*?)</style>"', open(RH.__file__, encoding='utf-8').read())
+    if gd: html = re.sub(r'<style>b\.gdp\{.*?</style>', lambda m: f'<style>{gd.group(1)}</style>', html, flags=re.S)
+    return html
+
+
+def points(html):
+    """a page with the v2 look (POINT_CSS): its decimal digit strips get a circle on every divider (the key's right
+    one red), its given decimals a bold point (text only, not inside pictures, and an SVG text gets a bold tspan),
+    its place value chart points 3x bigger. Unchanged when it has no digit strip and no decimal."""
+    import render_sheet2 as R2
+    i = html.find('<body'); head, body = html[:i], html[i:]
+    m = re.search(r'<body class="[^"]*\b(pk|k|g[1-5])\b', html)
+    grade = GRADE_OF.get(m.group(1)) if m else None
+    def strip(m):
+        an = m.group(1)
+        if '.' not in an or 'class="dpt' in m.group(0): return m.group(0)
+        dsq = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
+        return R2.digit_strip(an, grade, key='class="kd"' in m.group(0), k=dsq / R2.strip_sq(grade))
+    body = re.sub(r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>', strip, body)
+    body = re.sub(r'<span class="dsep">([^<]*)</span>', lambda m: f'<span class="dsep" data-c="{m.group(1)}">{m.group(1)}</span>', body)
+    body = given_points(body)
+    if 'gdp' in body or 'class="dstrip' in body or 'box dstrip' in body or 'class="pfoot"' in body:
+        head = re.sub(r'<style> /\* joined box v2.*?</style>', '', head, flags=re.S)       # (an older v2 is replaced)
+        head = head.replace('</head>', f'<style>{POINT_CSS}</style></head>', 1)
+    return head + body
+
+
+def given_points(body):
+    """given decimals: a bold point (in text, between two digits; never in style, script or attribute values); an
+    SVG text gets a bold tspan; the place value chart's decimal point dot is drawn about 3x bigger."""
+    if 'class="gdp"' in body: return body
+    def text(t):
+        return re.sub(r'(?<=\d)\.(?=\d)', '<b class="gdp">.</b>', t)
+    def svgtext(t):
+        return re.sub(r'(?<=\d)\.(?=\d)', '<tspan font-weight="900" font-size="1.6em">.</tspan>', t)
+    parts = re.split(r'(<style\b.*?</style>|<script\b.*?</script>|<svg\b.*?</svg>|<[^>]+>)', body, flags=re.S)
+    out = []
+    for x in parts:
+        if not x: continue
+        if x.startswith('<svg'):
+            x = re.sub(r'(<text\b[^>]*>)([^<]*)(</text>)', lambda t: t.group(1) + svgtext(t.group(2)) + t.group(3), x)
+            # the place value chart's decimal point (a dot on the Ones | Tenths line): about 3x bigger
+            x = re.sub(r'(<line [^>]*stroke="#222" stroke-width="3.5"/>)((?:<circle cx="[0-9.]+" cy="[0-9.]+" r=")7(" fill="#222"/>))+',
+                       lambda t: t.group(0).replace('r="7" fill="#222"', 'r="12" fill="#222"'), x)
+            out.append(x)
+        elif x.startswith('<'): out.append(x)
+        else: out.append(text(x))
+    return ''.join(out)
 
 
 def restyle(html):
@@ -92,8 +163,8 @@ def digits(html, grade=None, key=False):
         if not R2.is_strip(an): return m.group(0)
         # a box with a number right after it holds <, > or = or a sign; a box inside a number holds one digit of it
         # (render_sheet2.annotate_answers has the same rule; older pages stored a number on such boxes)
-        after = re.sub(r'<[^>]+>', '', body[m.end():m.end() + 300]).replace('&nbsp;', ' ')
-        before = re.sub(r'<[^>]+>', '', body[max(0, m.start() - 300):m.start()]).replace('&nbsp;', ' ')
+        after = re.sub(r'<[^>]+>', '', re.split(r'</p>|<br|<div|</div>', body[m.end():m.end() + 300])[0]).replace('&nbsp;', ' ')
+        before = re.sub(r'<[^>]+>', '', re.split(r'<p\b[^>]*>|<br[^>]*>|<div\b[^>]*>|</div>', body[max(0, m.start() - 300):m.start()])[-1]).replace('&nbsp;', ' ')
         if re.match(r'\s*[\u2212-]?\d', after) or re.search(r'[\d,]$', before): return m.group(0)
         k = 1
         # inside a sentence line ("It turns [ ]°."), the page was laid out for the old box: the digit boxes shrink only as
@@ -105,8 +176,8 @@ def digits(html, grade=None, key=False):
     body = re.sub(r'<span (?:data-an="([^"]*)" )?class="box(?! dstrip)[^"]*"(?: data-an="([^"]*)")?[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>',
                   lambda m: one(m) if (m.group(1) or m.group(2)) else m.group(0), body)
     def symbol(m):                            # a digit strip where a <, > or = box belongs (older renders): a plain box
-        after = re.sub(r'<[^>]+>', '', body[m.end():m.end() + 300]).replace('&nbsp;', ' ')
-        before = re.sub(r'<[^>]+>', '', body[max(0, m.start() - 300):m.start()]).replace('&nbsp;', ' ')
+        after = re.sub(r'<[^>]+>', '', re.split(r'</p>|<br|<div|</div>', body[m.end():m.end() + 300])[0]).replace('&nbsp;', ' ')
+        before = re.sub(r'<[^>]+>', '', re.split(r'<p\b[^>]*>|<br[^>]*>|<div\b[^>]*>|</div>', body[max(0, m.start() - 300):m.start()])[-1]).replace('&nbsp;', ' ')
         if not (re.match(r'\s*[\u2212-]?\d', after) or re.search(r'[\d,]$', before)): return m.group(0)
         hgt = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
         return f'<span class="box" style="width:{1.6 * hgt:.1f}mm;height:{hgt:.1f}mm"></span>'
@@ -120,7 +191,7 @@ def digits(html, grade=None, key=False):
     nw = len(set(re.findall(r'data-q="warm-(\d+)"', body)))
     if nw: body = re.sub(r'(data-q="pre-(\d+)"[^>]*>(?:<div class="cband[^"]*">)?<span class="num">)([A-F])(?=</span>)',
                          lambda m: m.group(1) + str(nw + 1 + int(m.group(2))), body)
-    return wording(key_note(restyle(head + body)))
+    return points(wording(key_note(restyle(head + body))))
 
 
 CELL_RE = re.compile(r'<div data-q="([^"]+)"[^>]*\bclass="[^"]*\bcell\b[^"]*"')
@@ -231,7 +302,13 @@ def main(files):
 
 
 if __name__ == '__main__':
-    if sys.argv[1:2] == ['--digits']:
+    if sys.argv[1:2] == ['--points']:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        for f in sys.argv[2:]:
+            h = open(f, encoding='utf-8', newline='').read()
+            h2 = slide_css(h) if f.endswith('index.html') else points(h)
+            if h2 != h: open(f, 'w', encoding='utf-8', newline='').write(h2); print(f)
+    elif sys.argv[1:2] == ['--digits']:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         for f in sys.argv[2:]:
             h = open(f, encoding='utf-8', newline='').read()

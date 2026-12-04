@@ -61,9 +61,9 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "margin:.14em .12em;white-space:nowrap;line-height:1}.jbox>.jd{display:inline-block;width:var(--js);height:var(--js);"
             "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd,.jbox>.jp+.jd{border-left:3px dashed #888}.jbox>.js,.jbox>.jp{display:inline-block;"
             "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:calc(var(--js) * -.13);"
-            "bottom:calc(var(--js) * -.12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}"
-            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .27);height:calc(var(--js) * .27);"
-            "left:calc(var(--js) * -.135);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
+            "bottom:calc(var(--js) * .12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}"
+            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .33);height:calc(var(--js) * .33);"
+            "left:calc(var(--js) * -.165);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
             "box-sizing:border-box}.jbox>.jp.on::after,section:has(.answer:not([hidden])) .jbox>.jp.ans::after{background:#c62828;"
             "border-color:#c62828}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
             "justify-content:center;color:#c62828;font-weight:700}")
@@ -376,7 +376,7 @@ def slide(sec, inner, notes="", answer=""):
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
         inner = _AB.given_points(inner)
-        if 'class="gdp"' in inner: inner = "<style>b.gdp{font-weight:900;font-size:1.6em;line-height:0}</style>" + inner
+        if 'class="gdp"' in inner: inner = "<style>b.gdp{font-weight:inherit;position:relative;-webkit-text-fill-color:transparent}b.gdp::after{content:'';position:absolute;left:50%;bottom:.3em;width:.24em;height:.24em;margin-left:-.12em;border-radius:50%;background:currentColor}</style>" + inner
     except (ImportError, AttributeError):
         pass
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
