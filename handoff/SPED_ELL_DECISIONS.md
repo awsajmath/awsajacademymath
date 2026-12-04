@@ -155,3 +155,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Slide size fix (Tim, 4 Dec)
 - The player scales each problem UP to fill the usable area (cap about 2x) and centers it, mirroring today's shrink-to-fit. Slides that need working out keep NO labeled box: the work space is left blank or shown as grid paper (Tim, 4 Dec). Pilot on one lesson per grade first, with screenshots, before turning it on everywhere.
+
+## Answer-box rollout approved (Tim, 4 Dec)
+- Approved. Rule: every number answer with a known answer uses ONE large outer box split into digit spaces by dashed lines (the joined box), on sheets, slides, assessments and keys. No plain single box where the digit count is known. Roll out one grade at a time, Grade 4 first, with screenshots after each grade.
