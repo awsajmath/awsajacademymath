@@ -1,0 +1,212 @@
+{
+ "slug": "g4-find-the-difference",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find the difference between a positive and a negative number.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find the difference between a positive and a negative number.",
+    "mistake": "Counts the numbers, not the jumps: says the difference between −3 and 1 is 5."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is bigger: 3/8 or 5/8?",
+   "look_for": {
+    "right": "1: 54 · 2: 5/8 · 3: 490 · 4: 28 cm",
+    "mistake": "Picks 3/8: thinks the smaller top number is bigger."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is bigger: 3/8 or 5/8?",
+   "look_for": {
+    "right": "1: 54 · 2: 5/8 · 3: 490 · 4: 28 cm",
+    "mistake": "Picks 3/8: thinks the smaller top number is bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number goes between −4 and −2?",
+   "look_for": {
+    "right": "A: −3 · B: 4 · C: 7",
+    "mistake": "Writes −1 or 3: counts the wrong way below 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number goes between −4 and −2?",
+   "look_for": {
+    "right": "A: −3 · B: 4 · C: 7",
+    "mistake": "Writes −1 or 3: counts the wrong way below 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find the difference across 0?",
+   "look_for": {
+    "right": "Jump to 0, jump from 0 to the other number, then add the 2 jumps.",
+    "mistake": "Subtracts the two numbers: writes 9 − 8 = 1 for 9 and −8."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the jumps, not the numbers.",
+   "ask": "What is the difference between 3 and −2?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 6: counts the numbers, not the jumps."
+   }
+  },
+  {
+   "n": 8,
+   "say": "From −8 to 0 is 8, and from 0 to 9 is 9.",
+   "ask": "What is the difference between 9 and −8?",
+   "look_for": {
+    "right": "17",
+    "mistake": "Writes 1: subtracts 9 − 8."
+   }
+  },
+  {
+   "n": 9,
+   "say": "From −7 to 0 is 7, then 8 more to 8.",
+   "ask": "How much warmer is London?",
+   "look_for": {
+    "right": "15 °C (7 to 0, then 8 more: 7 + 8 = 15)",
+    "mistake": "Writes 1 °C: subtracts 8 − 7."
+   }
+  },
+  {
+   "n": 10,
+   "say": "From −1 to 0 is 1, then 2 more.",
+   "ask": "What is the difference between −1 and 2?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 1: subtracts 2 − 1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Jump to 0, then jump to 7.",
+   "ask": "What is the difference between −5 and 7?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 2: subtracts 7 − 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the jumps, not the numbers.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "False. Kim counted the numbers, not the jumps. There are 4 jumps, so the difference is 4.",
+    "mistake": "Agrees with Kim: counts the numbers, not the jumps."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Both numbers are below 0, so do not jump to 0.",
+   "ask": "What is the difference between −11 and −7?",
+   "look_for": {
+    "right": "a) 4",
+    "mistake": "Picks b) 18: adds 11 + 7."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5 · 2: 12 · 3: 97",
+    "mistake": "Subtracts the numbers instead of adding the 2 jumps."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5 · 2: 12 · 3: 97",
+    "mistake": "Subtracts the numbers instead of adding the 2 jumps."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the difference between 5 and −4?",
+   "look_for": {
+    "right": "4 + 5 = 9",
+    "mistake": "Writes 1: subtracts 5 − 4."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Both numbers are below 0, so do not jump to 0.",
+   "ask": "What is the difference between −11 and −7?",
+   "look_for": {
+    "right": "a) 4",
+    "mistake": "Picks b) 18: adds 11 + 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Jump to 0 first.",
+   "ask": "What is the difference between −2 and 5?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 3: subtracts 5 − 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Each number is 3 away from 0.",
+   "ask": "What is the difference between 3 and −3?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 0: subtracts 3 − 3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "3 floors up to 0, then 18 more.",
+   "ask": "How many floors up is it?",
+   "look_for": {
+    "right": "21 floors (3 up to floor 0, then 18 more)",
+    "mistake": "Writes 15: subtracts 18 − 3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check every pair with jumps to 0.",
+   "ask": "Which pair has a difference of 10?",
+   "look_for": {
+    "right": "a) −4 and 6",
+    "mistake": "Picks b): subtracts 10 − 4 the wrong way."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Jump to 0, then add the 2 jumps.",
+   "ask": "What is the difference between 54 and −47?",
+   "look_for": {
+    "right": "Jump to 0 and from 0: 54 + 47 = 101",
+    "mistake": "Writes 7: subtracts 54 − 47."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Both numbers are below 0, so count the jumps between them.",
+   "ask": "What is the difference between −11 and −7?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 18: adds 11 + 7."
+   }
+  }
+ ]
+}

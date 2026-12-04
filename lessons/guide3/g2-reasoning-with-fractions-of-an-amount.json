@@ -1,0 +1,212 @@
+{
+ "slug": "g2-reasoning-with-fractions-of-an-amount",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use a bar model to find the rest, or the whole.",
+   "ask": "If 3/5 of 15 are red, how many are not?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Answering the part we found, not the part asked."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 56 − 23?",
+   "look_for": {
+    "right": "1: 30 · 2: 5 sides · 3: 33 · 4: 4:15",
+    "mistake": "Writing 79: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What time does the clock show?",
+   "look_for": {
+    "right": "1: 30 · 2: 5 sides · 3: 33 · 4: 4:15",
+    "mistake": "Reading the hands the wrong way."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 3/5 of 15?",
+   "look_for": {
+    "right": "A: 9 · B: 2/5 · C: 50",
+    "mistake": "Circling 3: one part."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 100 ÷ 2?",
+   "look_for": {
+    "right": "A: 9 · B: 2/5 · C: 50",
+    "mistake": "Circling 98: subtracting."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Draw the bar, find one part, then find what the question asks.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "One part.",
+    "mistake": "Answering the part we found, not the part asked."
+   }
+  },
+  {
+   "n": 7,
+   "say": "15 ÷ 5 is 3, and the rest is 2 parts.",
+   "ask": "How many balloons are green?",
+   "look_for": {
+    "right": "15 ÷ 5 = 3. The rest is 2 parts: 2 × 3 = 6 green balloons.",
+    "mistake": "Answering 9: the red ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "10 ÷ 5 is 2, and 1 part is left.",
+   "ask": "How far is left?",
+   "look_for": {
+    "right": "10 ÷ 5 = 2. 1 part is left: 2 km.",
+    "mistake": "Answering 8 km: the part run."
+   }
+  },
+  {
+   "n": 9,
+   "say": "40 dirhams is 2 parts, so 1 part is 20.",
+   "ask": "How much did Sam have?",
+   "look_for": {
+    "right": "40 dirhams is 2 parts. 40 ÷ 2 = 20 in one part. 3 × 20 = 60 dirhams.",
+    "mistake": "Answering 40 or 120."
+   }
+  },
+  {
+   "n": 10,
+   "say": "32 ÷ 8 is 4, and 1 part does not.",
+   "ask": "How many children do not have a brother or sister?",
+   "look_for": {
+    "right": "32 ÷ 8 = 4. 1 part does not: 4 children.",
+    "mistake": "Answering 28."
+   }
+  },
+  {
+   "n": 11,
+   "say": "4/5 of 20 is 16, and 20 − 4 is 16.",
+   "ask": "Is it true?",
+   "look_for": {
+    "right": "True. 4/5 of 20 = 16. 20 − 4 = 16.",
+    "mistake": "Saying false because the signs are different."
+   }
+  },
+  {
+   "n": 12,
+   "say": "2 + 6 + 3 is 11 votes in all.",
+   "ask": "What fraction chose juice?",
+   "look_for": {
+    "right": "3/11 (2 + 6 + 3 = 11 in all)",
+    "mistake": "Writing 3/8: milk and water only."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Half of 100 is 50, and half of 70 is 35.",
+   "ask": "How much does each child get?",
+   "look_for": {
+    "right": "100 ÷ 2 = 50. 70 ÷ 2 = 35. 50 + 35 = 85 dirhams.",
+    "mistake": "Writing 80: halving only 160."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many dates are left in problem 1?",
+   "look_for": {
+    "right": "1: 9 dates (3 eaten, 3 parts of 3 left) · 2: 18 ÷ 3 = 6. The rest is 1 part: 6 plain cakes. · 3: 24 ÷ 4 = 6 eaten, 18 left. 18 ÷ 3 = 6 to Mo. 18 − 6 = 12 candies.",
+    "mistake": "Answering 3: the ones eaten."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many candies does Eva have now?",
+   "look_for": {
+    "right": "1: 9 dates (3 eaten, 3 parts of 3 left) · 2: 18 ÷ 3 = 6. The rest is 1 part: 6 plain cakes. · 3: 24 ÷ 4 = 6 eaten, 18 left. 18 ÷ 3 = 6 to Mo. 18 − 6 = 12 candies.",
+    "mistake": "Taking 1/3 of 24, not of the rest."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many cakes are plain?",
+   "look_for": {
+    "right": "9 (15 ÷ 5 = 3, 3 parts × 3)",
+    "mistake": "Answering 6: the iced cakes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "20 ÷ 4 is 5, and 1 part is left.",
+   "ask": "How far is left?",
+   "look_for": {
+    "right": "5 km (20 ÷ 4 = 5, 1 part left)",
+    "mistake": "Answering 15 km."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1/3 of 9 is 3, and 2/3 of 9 is 6.",
+   "ask": "Is 1/3 of 9 + 2/3 of 9 = 6 true?",
+   "look_for": {
+    "right": "True (6 + 2 = 8). False (3 + 6 = 9).",
+    "mistake": "Circling True for both."
+   }
+  },
+  {
+   "n": 19,
+   "say": "2 fifths and 3 fifths make the whole bar.",
+   "ask": "What is 8 + what = 20?",
+   "look_for": {
+    "right": "12. 2 fifths + 3 fifths = 5 fifths, the whole bar, so 8 + 12 = 20.",
+    "mistake": "Choosing the numbers are small."
+   }
+  },
+  {
+   "n": 20,
+   "say": "8 dirhams is 2 parts, so 1 part is 4.",
+   "ask": "How much did Sam have?",
+   "look_for": {
+    "right": "12 dirhams (8 is 2 parts, 4 each, 3 × 4)",
+    "mistake": "Answering 24 or 8."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Half of 100 is 50, and half of 70 is 35.",
+   "ask": "How much does each child get?",
+   "look_for": {
+    "right": "100 ÷ 2 = 50. 70 ÷ 2 = 35. 50 + 35 = 85 dirhams.",
+    "mistake": "Writing 80: halving only 160."
+   }
+  },
+  {
+   "n": 22,
+   "say": "30 dirhams is 3 parts, so 1 part is 10.",
+   "ask": "How much did Ali have?",
+   "look_for": {
+    "right": "a) 40 dirhams (30 is 3 parts, 10 in each, 4 parts = 40)",
+    "mistake": "Circling 120: 30 × 4."
+   }
+  },
+  {
+   "n": 23,
+   "say": "3/5 of 10 is 6, and 1/5 of 10 is 2.",
+   "ask": "What is 3/5 of 10 + 1/5 of 10?",
+   "look_for": {
+    "right": "8 (6 + 2)",
+    "mistake": "Writing 4 fifths."
+   }
+  }
+ ]
+}

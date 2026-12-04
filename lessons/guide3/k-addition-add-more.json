@@ -1,0 +1,23 @@
+{"slug": "k-addition-add-more",
+ "slides": [
+  {"n": 1, "say": "Today we will add more.", "ask": "What will we learn today?", "look_for": {"right": "Start with a group, add more and find how many now.", "mistake": "Counts the start as one of the more (3 then “3, 4”)."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27", "mistake": "Counts a counter twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the greater number: 7 or 4?", "look_for": {"right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27", "mistake": "Circles 4."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 8 · B: 7 · C: 6", "mistake": "Starts again at 1."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What is 1 more than 5?", "look_for": {"right": "A: 8 · B: 7 · C: 6", "mistake": "Writes 4 (1 less)."}},
+  {"n": 6, "say": "Let's add more.", "ask": "What does “more” mean?", "look_for": {"right": "More means a bigger amount.", "mistake": "Thinks the new group is the answer."}},
+  {"n": 7, "say": "Let's tell a story.", "ask": "What is the number sentence?", "look_for": {"right": "First 3. Then 2 more. Now there are 5. 3 + 2 = 5", "mistake": "Counts the 2 new birds as the answer."}},
+  {"n": 8, "say": "Let's jump on a number line.", "ask": "What is the number sentence?", "look_for": {"right": "4 + 2 = 6", "mistake": "Starts at 0: 2 jumps from 0 land on 2, not 6."}},
+  {"n": 9, "say": "7 children sit down.", "ask": "What is the number sentence?", "look_for": {"right": "7 + 2 = 9", "mistake": "Says “7, 8” for 2 more (counting the 7 again)."}},
+  {"n": 10, "say": "Let's tell a story with beads.", "ask": "What is the number sentence?", "look_for": {"right": "First there were 4", "mistake": "Writes 4 + 5 (writing the now as the more)."}},
+  {"n": 11, "say": "Let's start on 7 and jump 3 more.", "ask": "What is the number sentence?", "look_for": {"right": "7 + 3 = 10", "mistake": "Counts the start number as a jump."}},
+  {"n": 12, "say": "Let's find how many more.", "ask": "How many more?", "look_for": {"right": "3 more. 4 + 3 = 7", "mistake": "Writes 7 or 11 in the box."}},
+  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "How many frogs now?", "look_for": {"right": "1: 6 frogs. 2 + 4 = 6 · 2: 7 children. 5 + 2 = 7 · 3: 6 + 1 = 7 · 4: 7. 3 + 4 = 7", "mistake": "Writes 4 (only the new frogs)."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 frogs. 2 + 4 = 6 · 2: 7 children. 5 + 2 = 7 · 3: 6 + 1 = 7 · 4: 7. 3 + 4 = 7", "mistake": "Writes 4 (only the new frogs)."}},
+  {"n": 15, "say": "Show me what you learned today.", "ask": "What is 6 + 2?", "look_for": {"right": "1: 8. 6 + 2 = 8 · 2: 8. 5 + 3 = 8", "mistake": "Writes 6 + 8 (putting the now in the more box)."}},
+  {"n": 16, "say": "Let's find how many more.", "ask": "How many more?", "look_for": {"right": "3 more. 4 + 3 = 7", "mistake": "Writes 7 or 11 in the box."}},
+  {"n": 17, "say": "Mo has 4 coins.", "ask": "How many coins now?", "look_for": {"right": "9 coins. 4 + 5 = 9", "mistake": "Writes 4 + 5 = 10 from losing count."}},
+  {"n": 18, "say": "Let's start on 6 and jump 3 more.", "ask": "What is 6 + 3?", "look_for": {"right": "9. 6 + 3 = 9", "mistake": "Counts 6 as the first jump, landing on 8."}},
+  {"n": 19, "say": "Kim has 3 coins.", "ask": "Can you draw more to make 8?", "look_for": {"right": "5 more. 3 + 5 = 8", "mistake": "Writes 8 in the box."}},
+  {"n": 20, "say": "Let's add 0 more.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 + 0 = 5. Adding 0 changes nothing", "mistake": "Agrees with Tiny (thinking add always means 1 more)."}}
+ ]}

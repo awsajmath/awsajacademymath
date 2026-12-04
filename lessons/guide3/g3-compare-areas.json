@@ -1,0 +1,23 @@
+{"slug": "g3-compare-areas",
+ "slides": [
+  {"n": 1, "say": "Today we compare areas by counting squares.", "ask": "How do we know which shape has the greater area?", "look_for": {"right": "It covers more squares.", "mistake": "Picks the longest or tallest shape."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: 80 · 3: 8 · 4: 812", "mistake": "Writes 8 or 800 for 40 × 2: forgets 8 tens is 80."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 325 + 487?", "look_for": {"right": "1: 32 · 2: 80 · 3: 8 · 4: 812", "mistake": "Writes 7112 for 325 + 487: does not exchange."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which is greater, 24 or 18?", "look_for": {"right": "A: > · B: 24 · C: 9, 12, 15", "mistake": "Writes 10 for 4 × 6: adds instead of multiplies."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Which number is the smallest?", "look_for": {"right": "A: > · B: 24 · C: 9, 12, 15", "mistake": "Writes the numbers in the order given for C."}},
+  {"n": 6, "say": "Count the squares in each shape; more squares means a greater area.", "ask": "Which shape has the greater area?", "look_for": {"right": "B has the greater area: 9 > 7.", "mistake": "Picks A because it is longer."}},
+  {"n": 7, "say": "I count the squares in A and in B.", "ask": "Which is greater, 7 or 6?", "look_for": {"right": "7 and 6. A > B.", "mistake": "Writes A < B: points the sign the wrong way."}},
+  {"n": 8, "say": "One shape is tall and one is wide.", "ask": "How many squares does A cover?", "look_for": {"right": "8 and 10. B has the greater area.", "mistake": "Says A because it is tall."}},
+  {"n": 9, "say": "Let's count the squares in each shape.", "ask": "Are 9 and 8 the same?", "look_for": {"right": "9 and 8. A > B.", "mistake": "Writes = : thinks the shapes look the same size."}},
+  {"n": 10, "say": "Let's count both shapes carefully.", "ask": "How many squares are in B?", "look_for": {"right": "12 and 12. A = B.", "mistake": "Writes A > B because A is taller."}},
+  {"n": 11, "say": "Count each shape, then order them, smallest first.", "ask": "Which shape covers the fewest squares?", "look_for": {"right": "C (8), A (10), B (12)", "mistake": "Orders the shapes by how wide they look."}},
+  {"n": 12, "say": "Tiny says A is longer, so A has the greater area.", "ask": "How many squares does each shape cover?", "look_for": {"right": "No. A covers 7 squares and B covers 9.", "mistake": "Agrees with Tiny: judges by length."}},
+  {"n": 13, "say": "Now do the problems on page 4.", "ask": "Which is greater, 6 or 8?", "look_for": {"right": "1: B (8 squares) · 2: B (5 squares) · 3: 30 square units · 4: 22 − 19 = 3 square units", "mistake": "Circles the greater area for box 2, not the smaller."}},
+  {"n": 14, "say": "Let's check your answers.", "ask": "Which color is the playing field?", "look_for": {"right": "1: B (8 squares) · 2: B (5 squares) · 3: 30 square units · 4: 22 − 19 = 3 square units", "mistake": "Compares the gardens, not the playing fields, for box 4."}},
+  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "Which is greater, 9 or 7?", "look_for": {"right": "1: 9 and 7. A > B. · 2: B (9 squares)", "mistake": "Writes A < B: points the sign the wrong way."}},
+  {"n": 16, "say": "Tiny says A is longer, so A has the greater area.", "ask": "How many squares does each shape cover?", "look_for": {"right": "No. A covers 7 squares and B covers 9.", "mistake": "Agrees with Tiny: judges by length."}},
+  {"n": 17, "say": "Count each shape, then write the sign.", "ask": "Which is greater, 10 or 12?", "look_for": {"right": "10 and 12. A < B.", "mistake": "Writes A > B: points the sign the wrong way."}},
+  {"n": 18, "say": "Count all 4 shapes, then compare the counts.", "ask": "Which shape covers the most squares?", "look_for": {"right": "c (13)", "mistake": "Circles a because it is the longest."}},
+  {"n": 19, "say": "Count A and B, then check each sentence.", "ask": "How many squares does B cover?", "look_for": {"right": "True. True (6 > 5). False (B is 5).", "mistake": "Circles True for line 3: miscounts B as 6."}},
+  {"n": 20, "say": "Count A, then draw a shape with 2 more squares.", "ask": "What is 11 + 2?", "look_for": {"right": "A is 11. Any shape of 13 squares.", "mistake": "Draws a shape of 11 squares again."}}
+ ]}

@@ -1,0 +1,20 @@
+{"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+ "slides": [
+  {"n": 1, "say": "Today we split a 3-digit number into parts we can divide.", "ask": "How can we find 844 ÷ 4?", "look_for": {"right": "Split it into 800, 40 and 4, divide each part, then add.", "mistake": "Divides only the hundreds and stops."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 8?", "look_for": {"right": "1: 56 · 2: < · 3: 6 · 4: 3:50", "mistake": "Writes > for 435 and 453: compares the ones first."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 435 less than 453?", "look_for": {"right": "1: 56 · 2: < · 3: 6 · 4: 3:50", "mistake": "Writes 15 for 7 × 8: adds instead."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 600 ÷ 3?", "look_for": {"right": "A: 20 · B: 200 · C: 800 + 40 + 4", "mistake": "Writes 2 for 600 ÷ 3: forgets it is 2 hundreds."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What are the parts of 844?", "look_for": {"right": "A: 20 · B: 200 · C: 800 + 40 + 4", "mistake": "Writes 8 + 4 + 4 for C: uses digits, not values."}},
+  {"n": 6, "say": "Split into parts you can divide, divide each part, then add.", "ask": "What do we do after we divide each part?", "look_for": {"right": "Add the answers together.", "mistake": "Divides only the first part."}},
+  {"n": 7, "say": "I divide 800, 40 and 4 by 4, one part at a time.", "ask": "What is 800 ÷ 4?", "look_for": {"right": "200 + 10 + 1 = 211", "mistake": "Writes 2 + 1 + 1: uses digits, not values."}},
+  {"n": 8, "say": "4 cannot share 500 into whole hundreds, so I use 400.", "ask": "Can 4 divide 70 into equal tens?", "look_for": {"right": "100 + 40 + 4 = 144", "mistake": "Splits 576 into 500 + 70 + 6."}},
+  {"n": 9, "say": "Split 639 into hundreds, tens and ones.", "ask": "What is 600 ÷ 3?", "look_for": {"right": "200 + 10 + 3 = 213", "mistake": "Writes 23: forgets 600 ÷ 3 is 200."}},
+  {"n": 10, "say": "Use 300 + 150 + 6 to divide by 3.", "ask": "What is 15 tens ÷ 3?", "look_for": {"right": "100 + 50 + 2 = 152", "mistake": "Writes 5 for 150 ÷ 3: forgets it is 5 tens."}},
+  {"n": 11, "say": "This time a part has some left over.", "ask": "What is 8 ÷ 3?", "look_for": {"right": "200 + 10 + 2 r 2 = 212 r 2", "mistake": "Writes 212 and forgets the remainder."}},
+  {"n": 12, "say": "Now divide on page 4.", "ask": "What is 486 ÷ 2?", "look_for": {"right": "1: 200 + 40 + 3 = 243 · 2: 321; 221 · 3: 100; 5; 105 · 4: b) 104 · 5: 73; 73 − 20 = 53 pencils", "mistake": "Writes 15 for 525 ÷ 5: drops the 0 tens."}},
+  {"n": 13, "say": "Let's check your answers.", "ask": "Why is 728 ÷ 7 not 14?", "look_for": {"right": "1: 200 + 40 + 3 = 243 · 2: 321; 221 · 3: 100; 5; 105 · 4: b) 104 · 5: 73; 73 − 20 = 53 pencils", "mistake": "Circles a) 14: drops the hundreds."}},
+  {"n": 14, "say": "Do the exit ticket on your own.", "ask": "What is 848 ÷ 4?", "look_for": {"right": "1: 100; 6; 106 · 2: 212 cm", "mistake": "Writes 16 for 636 ÷ 6: drops the 0 tens."}},
+  {"n": 15, "say": "Check each division fact.", "ask": "What is 400 ÷ 4?", "look_for": {"right": "True, True, False (102)", "mistake": "Circles True for 408 ÷ 4 = 12."}},
+  {"n": 16, "say": "Use 300 + 60 + 15 to divide by 3.", "ask": "What is 6 tens ÷ 3?", "look_for": {"right": "100 + 20 + 5 = 125", "mistake": "Writes 2 for 60 ÷ 3: forgets it is 2 tens."}},
+  {"n": 17, "say": "Tiny says 317 ÷ 5 = 63 r 2.", "ask": "What is 5 × 63 + 2?", "look_for": {"right": "True: 5 × 63 = 315; 315 + 2 = 317.", "mistake": "Circles False without checking by multiplying."}}
+ ]}

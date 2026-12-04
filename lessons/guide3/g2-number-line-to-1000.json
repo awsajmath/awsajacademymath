@@ -1,0 +1,239 @@
+{
+ "slug": "g2-number-line-to-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and write numbers on a number line to 1,000.",
+   "ask": "If 0 to 1,000 has 10 intervals, what is each worth?",
+   "look_for": {
+    "right": "100",
+    "mistake": "Counting the marks, not the intervals."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 64 + 25?",
+   "look_for": {
+    "right": "1: 20 · 2: 14 · 3: 12 · 4: 89",
+    "mistake": "Writing 69: adding only the 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is double 7?",
+   "look_for": {
+    "right": "1: 20 · 2: 14 · 3: 12 · 4: 89",
+    "mistake": "Writing 9: adding 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes next: 200, 300?",
+   "look_for": {
+    "right": "A: 70 · B: 400 · C: 150",
+    "mistake": "Writing 301."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What comes next: 50, 100?",
+   "look_for": {
+    "right": "A: 70 · B: 400 · C: 150",
+    "mistake": "Writing 200."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read the start and end, then count the intervals.",
+   "ask": "What is halfway between 600 and 700?",
+   "look_for": {
+    "right": "650",
+    "mistake": "Counting the marks, not the intervals."
+   }
+  },
+  {
+   "n": 7,
+   "say": "0 to 1,000 has 10 intervals, so each is 100.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "400 and 700 · each interval is 100",
+    "mistake": "Counting 11 marks."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Halfway between 600 and 700 is 650.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "650",
+    "mistake": "Writing 605."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each interval is 50 on this line.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "each interval is 50 · 150 and 350",
+    "mistake": "Writing 300 and 700: counting in 100s."
+   }
+  },
+  {
+   "n": 10,
+   "say": "1,000 ÷ 10 is 100, so each interval is 100.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "300, 600",
+    "mistake": "Writing 3 and 6: counting marks in 1s."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find what each interval is worth first.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "240 and 270",
+    "mistake": "Writing 600 and 900."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each interval is 100, so 600 is the 6th mark.",
+   "ask": "Where does the arrow go?",
+   "look_for": {
+    "right": "An arrow at the 6th mark",
+    "mistake": "Counting 0 as 100 and using the 7th mark."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the number in the middle of the two ends.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "700",
+    "mistake": "Writing 600."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Find what each interval is worth, then count on.",
+   "ask": "What number is it?",
+   "look_for": {
+    "right": "214",
+    "mistake": "Writing 250."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What are the missing numbers in problem 1?",
+   "look_for": {
+    "right": "1: 200, 500, 800 · 2: 130 and 180 · 3: 300, 700",
+    "mistake": "Writing 2, 5, 8."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's check your You Do answers.",
+   "ask": "What are the missing numbers in problem 2?",
+   "look_for": {
+    "right": "1: 200, 500, 800 · 2: 130 and 180 · 3: 300, 700",
+    "mistake": "Writing 300 and 800."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "1: 100 · 2: 300",
+    "mistake": "Writing 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each interval is 100, so 600 is the 6th mark.",
+   "ask": "Where does the arrow go?",
+   "look_for": {
+    "right": "An arrow at the 6th mark",
+    "mistake": "Counting 0 as 100 and using the 7th mark."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the number in the middle of the two ends.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "700",
+    "mistake": "Writing 600."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Halfway between 300 and 400 is 350.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "350",
+    "mistake": "Writing 305."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Share the gap by the number of intervals.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writing 100."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each interval is 10, so count on 8 marks.",
+   "ask": "Where does 480 go?",
+   "look_for": {
+    "right": "An arrow at the 8th mark",
+    "mistake": "Putting the arrow at 470 or 490."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find what each interval is worth first.",
+   "ask": "What is each interval worth?",
+   "look_for": {
+    "right": "20 · 60",
+    "mistake": "Writing 30: counting in 10s."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Each interval is 50, not 100.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No · each interval is 50",
+    "mistake": "Circling Yes."
+   }
+  },
+  {
+   "n": 25,
+   "say": "100 less than 450 is 350.",
+   "ask": "What number is B?",
+   "look_for": {
+    "right": "350",
+    "mistake": "Writing 440 or 400."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find what each interval is worth, then count on.",
+   "ask": "What number is it?",
+   "look_for": {
+    "right": "214",
+    "mistake": "Writing 250."
+   }
+  }
+ ]
+}
