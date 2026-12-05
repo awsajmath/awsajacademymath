@@ -1,7 +1,32 @@
 # answers-5dec: Tim's 5 Dec evening answers (assessment wording, homework fit, G3 "check")
 
-Branch `answers-5dec`, from origin/main a073f307d, with origin/main merged again before the tests. Not pushed to main.
-The head is the commit that adds this file.
+Branch `answers-5dec`, from origin/main a073f307d, finished against main a7f8cb28f (drawing-rules-g4, slide-fit-2).
+Not pushed to main. The head is the commit that adds this update.
+
+## Round 2 (against main a7f8cb28f; Tim, 5 Dec night)
+- **Merge** (106a65c99): the 242 conflicted assessment files (lessons/tests html, pdf, items.json) and the
+  g3-draw-2-d-shapes-on-a-grid sheet/extra PDFs: main's version taken (hops redrawn, no decimal circles).
+- **Wording again, now a script** (1260e7bdf): `lessons/_kit/assessment_wording.py` (the acdee8e99 logic: wording, then
+  re-print the PDFs it changed; `--no-pdf`, `--pdf files`). Re-run over every assessment. Checks against origin/main:
+  items.json 43 identical, 122 differ only in name/about/msg, 0 other; 768 changed HTML pages equal main's page with
+  the wording applied; the other 28 are the hop pages below. Page counts unchanged.
+- **Hop charts at their old full size** (29c7810a5): `lessons/_kit/hops_reflow.py` (needs the pages before the swap:
+  `git archive 088277a56^ lessons/tests`). Each chart fitted into its old box by hops_swap_straight --fit is drawn at
+  the old chart's scale; its block gets the extra height; the other growing blocks on the page give it up in equal
+  shares and their pictures lose the same height. 28 pages, 28 charts (g4-place-value, g5-place-value,
+  rung-counting-place-value-g5, rung-multiplication-division-operations-g4, strand-counting-place-value). PDFs
+  re-printed (page counts unchanged), paper cut-outs re-cut (158, 47 changed). Items unchanged.
+  Left fitted: g4-multiplication-and-division-a (12 pages, 24 charts): its 2 charts are the only growing blocks on
+  page 1, so there is no room to take; full size there needs item 2 moved to another page (a re-pagination).
+  Screenshots: `hop-chart-before.png` (main, fitted), `hop-chart-after.png` (rung M&D G4 post, page 1).
+- **G1 chart homework, 1 Before card** (c917ac60c): scheduler ONE_BEFORE for g1-make-tally-charts, g1-block-diagrams,
+  g1-interpret-pictograms-2-5-and-10 (Core) and g1-interpret-pictograms-1-1 (Support). All 4 now print on one page.
+  Over one page: 23 -> **19 of 3,740** (G1 now 2: g1-temperature Core, g1-quarter-past-and-quarter-to Support).
+  Screenshot: `G1-tally-homework-1-before.png`.
+- **Tests on the merge (head 29c7810a5, served on 8810):** menus 110/0, lessonlist 3057/0, paper_player 134/0,
+  papers_land 8156/0, home 167/0, guide_tabs 660/0, probsteps 228/0, fullscreen_link 77/0, station_timer 87/0,
+  regen_buttons 110/0; check_guide3 0 failures (935 lessons, 21,345 slides); escape_scan 0 failed (4,229 pages);
+  publish --check OK (0.876 GB).
 
 **Base note:** the homework rules build on `warmups-all-2` Phase B (fitloop.py, print_pages.js, fit_overrides.json,
 the 32 papers), which was not on main yet, so origin/warmups-all-2 (e61d321d8) is merged into this branch (b2d36da2b).
@@ -72,7 +97,7 @@ Screenshots (deviceScaleFactor 2, page 1 of the print view, each prints on 1 pag
 (g5-negative-numbers, was 37 mm over), `G2-column-homework.png` (g2-add-two-numbers-across-a-100, was 20 mm over),
 `G1-chart-homework.png` (g1-tables, 2 Before cards), `G2-chart-homework.png` (g2-draw-bar-charts).
 
-## Tests (after merging origin/main 09f30af80; repo served with python3 -m http.server 8810)
+## Tests (round 1, after merging origin/main 09f30af80; repo served with python3 -m http.server 8810)
 
 | Test | Result |
 |---|---|
@@ -90,8 +115,10 @@ Screenshots (deviceScaleFactor 2, page 1 of the print view, each prints on 1 pag
 - paper.js (lessons/paper/) got one line (COL_DW); no player.js, probsteps.js, aplus.js, nav.js, regen or G4 def change.
 
 ## Questions for Tim
-1. G1 chart homework still 10 to 11 mm over on 3 papers with 2 Before cards. Allow 1 Before card on those, or 2 pages?
-   Recommendation: 1 Before card on chart lessons whose paper is still over.
+1. (Answered 5 Dec night: 1 Before card. Done.)
+4. Hop pages: the other pictures on a re-flowed page get smaller to give the chart its room (on the rung M&D G4 post,
+   the item 2 column grid and item 3 area model; see hop-chart-after.png). OK, or move an item to another page instead?
+5. g4-multiplication-and-division-a keeps its fitted charts (no room on page 1). Re-paginate it (items unchanged)?
 2. g2-record-the-measurement-data-in-a-table (a table) and g1-temperature (a thermometer): treat them like charts
    (2 Before cards)? Recommendation: yes for the table lesson.
 3. items.json form names now say "Pre-assessment" / "Post-assessment" (the Forms themselves were not changed). OK?
