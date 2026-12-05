@@ -439,3 +439,6 @@ Magic color colors any part of a picture, a number, a box (answer boxes included
 
 ## One corner button per problem (Tim, 5 Dec, night)
 Each problem (slides, sheets, papers, warm-ups, Checks, PDF view) has ONE small square button in its corner. Touching it opens a small row/grid of small square icon buttons: Steps, Easier, Regenerate (Same), Harder, Practice, Feedback (only the ones that problem has). Each is a small square icon with a short label or tooltip. Tapping outside closes it. Replaces the column of separate buttons beside the problem. Shared component used everywhere.
+
+## Bottom bar (Tim, 5 Dec, night)
+Magic color on the bottom bar by default. Take the Tools button off the bottom bar. Show answer must work (it is usually greyed out / not working): enabled on every problem that has an answer, reveals that problem's answer.
