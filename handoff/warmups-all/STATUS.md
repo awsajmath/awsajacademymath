@@ -2,6 +2,26 @@
 
 Nothing merged to main. No pull request, no Cloudflare deploy.
 
+## Homework over one page, measured in a real browser at d8cc93106 (5 Dec, cloud session)
+Counted with handoff/warmups-all/pagecount.html (the paper player's own print layout, papers=homework). Lists are in
+over-one-page-<grade>-homework.txt; every paper with its pages and mm over (negative means room to spare) is in
+pagecount-<grade>-homework-all.txt.
+
+| Grade | Homework papers over one page, before (b36ebf062 / 3ba679555) | Now (d8cc93106) | Worst now |
+|---|---|---|---|
+| PK4 | 38 of 220 | 12 (all Core) | pk-give-instructions-to-build Core, 20 mm |
+| K | 27 of 238 | 9 (Core 6, Support 3) | k-part-whole-model Core, 19 mm |
+| G1 | 61 of 256 | 11 (Core 9, Support 2) | g1-block-diagrams Core, 29 mm |
+| G2 | 60 of 298 | 14 (Core 12, Support 2) | g2-show-measurement-data-on-a-line-plot Core, 21 mm |
+| G3 | 25 of 288 | 4 (all Core) | g3-interpret-charts Core, 15 mm |
+| G4 | 48 of 300 | 8 (all Core) | g4-translation Core, 12 mm |
+| G5 | 47 of 270 | 19 (Core 8, Support 11) | g5-negative-numbers Support, 37 mm |
+
+All 77 left are over by 37 mm or less. Most are tall charts and grids (pictograms, block diagrams, coordinate grids,
+pie charts, bar charts). Most of the G5 Support ones carry double ten frames on their facts; they would fit without
+them, which is a content question for Tim. paper_player_test, menus_test, lessonlist_test and check_pages.js NOT RUN
+(no Chromium for Playwright in the cloud session).
+
 ## G1 to G5 homework: more papers on one page (5 Dec, cloud session)
 Same questions and the same homework mix (Core 8 facts + 3 This year + 3 Before, Support 6 + 3 + 2); nothing assessed
 changed and no drawing is smaller. PK4 and K papers are byte-identical. What changed:
