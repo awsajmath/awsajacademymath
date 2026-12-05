@@ -468,3 +468,7 @@ Chosen: handoff/sequence-dots/mock-B.png, a thin timeline at the very bottom und
 
 ## Placeholder Steps (Tim, 5 Dec, night)
 Many Steps runs are placeholders (generic dots, a "?" box or a number badge instead of the problem's picture; text-only steps), e.g. warm-up "How many tally marks?" draws 7 gold dots. Identify every placeholder run in all lessons and replace it with a real run on the problem's own picture (tally: show the marks big, ring the gate of 5, highlight each single mark counting on, write the answer).
+
+## Tally marks Steps (Tim, 5 Dec)
+
+The Steps run for "Count the tally marks" must show the problem's own tally marks large in the centre, with a large number beside them that changes as each mark is made or counted (gate of 5 → 5, next mark → 6, next → 7), so the tally visibly equals the number. Then the answer goes in the box. No dots or stand-in pictures. The same pattern (real objects in the centre, plus a big running number) applies to every counting-type Steps run.
