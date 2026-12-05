@@ -194,7 +194,7 @@
       choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0 };
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0 };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
@@ -285,9 +285,10 @@
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
-    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+    return `<div class="pp-card${cls}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
       // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
-      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside)
+      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
+      // pic_span 2 (data-span): the fact takes 2 columns of the facts grid, so a wide picture has its box beside it
       (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm${fpicW(o)}" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
   }
   // a quick fact's picture width at its printed height (its svg's width and height attributes), as ";--pw:..mm"
@@ -521,6 +522,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
    a long dot row) keeps its own line above the answer, centered (the auto margins), as before. fit.py Card._fact1. */
 .pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-ch,.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .knote{flex:0 0 100%}
 .pfside .pp-card[data-fact="1"] > .pp-fpic{width:var(--pw,100%);max-width:100%;margin:0 auto}.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-aline{margin:0}
+/* a fact on 2 columns (item pic_span 2, data-span; PK4 and K from 5 Dec): its wide picture and its answer box side by
+   side, the pair centered under the prompt */
+.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic){justify-content:center;column-gap:8mm}.pfside .gf .pp-card[data-span][data-fact="1"] > .pp-fpic{margin:0}.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic) > .pp-aline{flex:none}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 .pkey .pp-right{color:#C62828;font-weight:700}
@@ -655,9 +659,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         // a card takes the full row only when its drawings cannot keep their minimum size in one column, or its widest
         // line (a 4-digit box, a sum kept on one line) is wider than a column
         const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || Math.max(minc(c), +c.dataset.pw || 0) > colMM + .3);
-        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s)
-        const gfSpan = c => { const s = c.dataset.fact === '2' ? 2 : 1, w = Math.max(minc(c), +c.dataset.pw || 0);
-          return w <= s * colMM + (s - 1) * 2 + .3 ? '' : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
+        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s); a fact with
+        // data-span (item pic_span) at least that many columns
+        const gfSpan = c => { const s = Math.min(Math.max(c.dataset.fact === '2' ? 2 : 1, +c.dataset.span || 1), n), w = Math.max(minc(c), +c.dataset.pw || 0);
+          return w <= s * colMM + (s - 1) * 2 + .3 ? (s > 1 ? `span ${s}` : '') : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)

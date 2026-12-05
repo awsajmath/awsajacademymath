@@ -229,7 +229,8 @@ def fact_pic_paper(f, young):
     """A quick fact's picture for the paper player, drawn small so the fact stays a card in the facts grid: (svg sized at
     its print size, its height in mm), or ('', 0). 18 mm tall (PK4 and K count dots 20 mm: every mm of a picture adds to
     its row of facts), and no wider than one facts column (40 mm; PK4 and K 52 mm), so a long dot row is shorter. Two ten
-    frames side by side and base-ten blocks may take two columns (88 mm; PK4 and K 120 mm)."""
+    frames side by side and base-ten blocks may take two columns (88 mm; PK4 and K 120 mm), and so may a fact the scheduler
+    puts on 2 columns (pic_span 2, PK4 and K: a long dot row back at its 20 mm, at most 85 mm wide, its box beside it)."""
     s = fact_pic_svg(f)
     m = re.match(r'(<svg\b[^>]*?\bwidth=")([\d.]+)("[^>]*?\bheight=")([\d.]+)(")', s)
     if not m: return s, 0
@@ -237,6 +238,7 @@ def fact_pic_paper(f, young):
     k = (f.get('pic') or ('dots',))[0]
     h = 20 if young and k == 'dots' else 18
     wmax = (120 if young else 88) if k in ('frames', 'frames2', 'b10') else (52 if young else 40)
+    if young and f.get('pic_span', 1) > 1: wmax = max(wmax, 85)
     h = round(min(h, wmax / ar), 1)
     px = 96 / 25.4
     s = f'{m.group(1)}{h * ar * px:.0f}{m.group(3)}{h * px:.0f}{m.group(5)}' + s[m.end():]
@@ -558,6 +560,7 @@ def _fact_item(n, f, slug, kind):
     svg, ph = fact_pic_paper(f, slug.split('-')[0] in ('pk', 'k'))
     if svg: it['svg'] = svg
     if ph: it['pic_mm'] = ph          # the player draws it this tall inside the facts grid (PK4 to G2: beside the box when both fit)
+    if ph and f.get('pic_span', 1) > 1: it['pic_span'] = f['pic_span']   # the scheduler's choice (scheduler._widen_facts): 2 columns, the box beside the picture
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
