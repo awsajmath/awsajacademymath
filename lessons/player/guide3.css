@@ -148,3 +148,7 @@ html.aplus[data-theme=dark] #guide .g3cvx{background:#1b2433;color:#E6EDF7}
 #guide .g3cvfb{display:block;margin:6px 0 0;min-height:40px;padding:0 12px;border:1.5px solid #2E7D32;border-radius:9px;background:#fff;color:#1b5e20;font:700 15px Lexend,sans-serif;cursor:pointer}
 #guide .g3cvfb:hover,#guide .g3cvfb:focus-visible{background:#e8f5e9}
 html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;border-color:#4caf50}
+/* No writing access, Always show off (Tim, 5 Dec night): grey switch, knob on the left; it shows only under More help */
+#guide .g3np-off{background:#f4f4f2;border-color:#d0d0cc}
+#guide .g3sw[aria-checked="false"] .g3sw-k{background:#9a9a96}
+#guide .g3sw[aria-checked="false"] .g3sw-k::after{right:auto;left:3px}
