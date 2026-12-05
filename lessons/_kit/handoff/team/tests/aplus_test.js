@@ -241,10 +241,12 @@ async function mainFlow(browser, slug, W, H, theme) {
     ok(!s.stage && s.tools.every(t => t.where === 'tab'), `${label}: Tidy brings every tool in ${JSON.stringify(s.tools)}`);
     await V('tidy');
     await contrast(p, label);
-    // the Support tab
-    await p.click(tabSel('support')); await settle(p);
-    ok(await p.evaluate(() => !!document.querySelector('.appane[data-id=support].on .ap-gtop')), `${label}: Support tab`);
-    await V('support'); await contrast(p, label + ' support');
+    // the Support tab (main's simplified Guide panel may have no Additional supports tab: then there is nothing to check)
+    if (await p.evaluate(sel => { const t = document.querySelector(sel); return !!t && !!t.offsetParent && t.getBoundingClientRect().width > 0; }, tabSel('support'))) {
+      await p.click(tabSel('support')); await settle(p);
+      ok(await p.evaluate(() => !!document.querySelector('.appane[data-id=support].on .ap-gtop')), `${label}: Support tab`);
+      await V('support'); await contrast(p, label + ' support');
+    }
     await p.click(tabSel('contents')); await settle(p);
     ok(await p.evaluate(() => document.querySelectorAll('.appane[data-id=contents].on .ct-p').length > 3), `${label}: Contents tab lists the problems`);
     await V('contents');

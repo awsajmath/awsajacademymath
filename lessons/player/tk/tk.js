@@ -508,8 +508,8 @@
     bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
+    bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
-    bar.classList.add('wy-short3b'); if (one()) return;      // icons give their room back before the bar takes a second row
     bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +

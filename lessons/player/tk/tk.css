@@ -444,6 +444,7 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar.wy-short2 .wy-gearb .wl { display: none; }
 .wy-bar.wy-short3 > .wyfb .wyfbw { display: none; }
 .wy-bar.wy-short3b .wy-bl .wy-b .ic, .wy-bar.wy-short3b .wy-bl .wy-eye svg { display: none; }   /* last before a second row */
+.wy-bar.wy-short3b .wy-bl .wy-b, .wy-bar.wy-short3b .wy-bl .wy-eye { padding: 0 9px; } .wy-bar.wy-short3b .wy-bl { gap: 6px; }
 /* still too wide (a narrow tab): the bar takes two rows (a tab has height to spare) */
 .wy-bar.wy-short4 { flex-wrap: wrap; }
 /* a narrow bar: hidden Answer / Steps give their room back (they hold their place only where there is room) */
