@@ -13,11 +13,14 @@
   {"n": 11, "say": "There are 0 flowers in each of 8 vases.", "ask": "How many flowers in all?", "look_for": {"right": "8 × 0 = 0", "mistake": "Writes 8 × 0 = 8: counts the vases."}},
   {"n": 12, "say": "Tiny says 9 × 0 = 9.", "ask": "Is Tiny right?", "look_for": {"right": "False: 9 lots of 0 = 0.", "mistake": "Circles True: mixes up × 0 and × 1."}},
   {"n": 13, "say": "Let's find each product, then compare.", "ask": "What is 379 × 0?", "look_for": {"right": "b) 1 × 7 = 7", "mistake": "Picks 379 × 0: thinks the big number makes a big product."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 7 × 0?", "look_for": {"right": "1: 5 × 1 = 5 · 2: 3, 9, 0 · 3: b) 95 × 0 and c) 0 × 16 · 4: b = 3", "mistake": "Misses 0 × 16: thinks the 0 must come second."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How did you find b without working it out?", "look_for": {"right": "1: 5 × 1 = 5 · 2: 3, 9, 0 · 3: b) 95 × 0 and c) 0 × 16 · 4: b = 3", "mistake": "Writes 7 × 0 = 7: treats × 0 like + 0."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 15 lots of 0?", "look_for": {"right": "1: 11 and 0 · 2: False, 15 lots of 0 = 0.", "mistake": "Writes 12 for 11 × 1: adds 1."}},
-  {"n": 17, "say": "Find the number that makes each fact true.", "ask": "What times 12 makes 0?", "look_for": {"right": "14, 0", "mistake": "Writes 13 for 1 × ? = 14: thinks it is + 1."}},
-  {"n": 18, "say": "Use the rules for × 0 and × 1.", "ask": "What times 25 makes 25?", "look_for": {"right": "b = 0; b = 1", "mistake": "Writes b = 1 for 37 × b = 0: mixes up × 1 and × 0."}},
-  {"n": 19, "say": "Eva says 1 × 8 = 9.", "ask": "Is Eva right?", "look_for": {"right": "False: 1 lot of 8 = 8; Eva added.", "mistake": "Circles True: adds 1 + 8."}},
-  {"n": 20, "say": "Look at all the cards before you multiply.", "ask": "Is there a 0 on a card?", "look_for": {"right": "0: one factor is 0, so the product is 0.", "mistake": "Multiplies 3 × 4 × 9 and misses the 0."}}
+  {"n": 14, "say": "In this problem we write a multiplication.", "ask": "What is 5 × 1?", "look_for": {"right": "5 × 1 = 5", "mistake": "Writes 5 × 5."}},
+  {"n": 15, "say": "In this problem we complete × 1 and × 0 facts.", "ask": "What is 1 × 9?", "look_for": {"right": "3, 9, 0", "mistake": "7 × 0 = 7."}},
+  {"n": 16, "say": "In this problem we find missing factors.", "ask": "Which rule fits?", "look_for": {"right": "14, 0", "mistake": "Writes 13."}},
+  {"n": 17, "say": "In this problem we circle all products of 0.", "ask": "What is 39 × 1?", "look_for": {"right": "b) 95 × 0 and c) 0 × 16", "mistake": "Misses 0 × 16."}},
+  {"n": 18, "say": "In this problem we find b without working it out.", "ask": "What do you do first?", "look_for": {"right": "b = 0; b = 1", "mistake": "b = 37."}},
+  {"n": 19, "say": "In this problem we check Eva's work.", "ask": "What is 1 × 8?", "look_for": {"right": "False. 1 lot of 8 = 8. Eva added.", "mistake": "Circles True."}},
+  {"n": 20, "say": "In this problem we find b with 3 factors.", "ask": "What is 3 × 6?", "look_for": {"right": "b = 3 (the same 3 factors, grouped in a different way)", "mistake": "Working out 144."}},
+  {"n": 21, "say": "In this problem we multiply 6 cards.", "ask": "What is the product?", "look_for": {"right": "0. One factor is 0, so the product is 0.", "mistake": "Multiplies 3 × 4 × 9 ..."}},
+  {"n": 22, "say": "Let's check your answers.", "ask": "What is 5 × 1?", "look_for": {"right": "1: 5 × 1 = 5 · 2: 3, 9, 0 · 3: 14, 0 · 4: b) 95 × 0 and c) 0 × 16 · 5: b = 0; b = 1 · 6: False. 1 lot of 8 = 8. Eva added. · 7: b = 3 (the same 3 factors, grouped in a different way) · 8: 0. One factor is 0, so the product is 0.", "mistake": "Writes 5 × 5."}},
+  {"n": 23, "say": "Do the exit ticket on your own.", "ask": "What is 15 lots of 0?", "look_for": {"right": "1: 11 and 0 · 2: False, 15 lots of 0 = 0.", "mistake": "Writes 12 for 11 × 1: adds 1."}}
  ]}

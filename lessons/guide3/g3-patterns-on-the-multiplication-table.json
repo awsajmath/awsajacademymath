@@ -13,12 +13,14 @@
   {"n": 11, "say": "Let's look at the factors in 6 × 7.", "ask": "Is 6 even or odd?", "look_for": {"right": "even (6 × 7 = 42)", "mistake": "Circles odd because 7 is odd."}},
   {"n": 12, "say": "Let's find every 12 on this chart.", "ask": "Which facts make 12?", "look_for": {"right": "3: 6 × 2, 4 × 3, 3 × 4", "mistake": "Finds only one 12 and stops looking."}},
   {"n": 13, "say": "Tiny says the 10 column is double the 5 column.", "ask": "What is 10 × 4?", "look_for": {"right": "Yes: 5 × 4 = 20, 10 × 4 = 40, double.", "mistake": "Says no: thinks the 10 column is 5 more."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 2 × 3?", "look_for": {"right": "1: 6, 8 · 2: 45, 54, 63, down · 3: Yes, 3 × 4 = 12, 6 × 4 = 24", "mistake": "Writes 44, 55, 66 in the 9 column: repeats the digits."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How do the ones digits change in the 9 column?", "look_for": {"right": "1: 6, 8 · 2: 45, 54, 63, down · 3: Yes, 3 × 4 = 12, 6 × 4 = 24", "mistake": "Says the ones go up by 1 in the 9 column."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is 5 × 8 even or odd?", "look_for": {"right": "1: 16, 20 · 2: even (40)", "mistake": "Circles odd because 5 is odd."}},
-  {"n": 17, "say": "Look at the 10 column.", "ask": "What digit does every product end in?", "look_for": {"right": "0", "mistake": "Says 1: looks at the tens digit."}},
-  {"n": 18, "say": "Look at each fact and its factors.", "ask": "Is 4 × 7 even or odd?", "look_for": {"right": "odd, even, even", "mistake": "Says 4 × 7 is odd because 7 is odd."}},
-  {"n": 19, "say": "Find every 24 on this chart.", "ask": "Which facts make 24?", "look_for": {"right": "3: 8 × 3, 6 × 4, 4 × 6", "mistake": "Finds only 6 × 4 and stops looking."}},
-  {"n": 20, "say": "Check if 7 and 9 are even or odd.", "ask": "Is 7 × 9 even or odd?", "look_for": {"right": "odd, odd: so the product is odd (63)", "mistake": "Says even: thinks odd × odd is even."}},
-  {"n": 21, "say": "Look at the even products in the 5 column.", "ask": "What digit do 10, 20 and 30 end in?", "look_for": {"right": "0 (10, 20, 30, 40)", "mistake": "Says 5: picks the odd products."}}
+  {"n": 14, "say": "We fill the 2 column.", "ask": "What do you do first?", "look_for": {"right": "6, 8", "mistake": "Writes 7, 8."}},
+  {"n": 15, "say": "We look at the 10 column.", "ask": "What do you do first?", "look_for": {"right": "0", "mistake": "Writes 10."}},
+  {"n": 16, "say": "We fill the 9 column.", "ask": "What do you do first?", "look_for": {"right": "45, 54, 63. down", "mistake": "Writes 46 (added 10)."}},
+  {"n": 17, "say": "Amira says the 6 column is double the 3 column.", "ask": "What is 3 × 4?", "look_for": {"right": "Yes. e.g. 3 × 4 = 12, 6 × 4 = 24: double.", "mistake": "Writes an example from different rows."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 6, 8 · 2: 0 · 3: 45, 54, 63. down · 4: Yes. e.g. 3 × 4 = 12, 6 × 4 = 24: double.", "mistake": "Writes 7, 8."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Is 5 × 8 even or odd?", "look_for": {"right": "1: 16, 20 · 2: even (40)", "mistake": "Circles odd because 5 is odd."}},
+  {"n": 20, "say": "Look at each fact and its factors.", "ask": "Is 4 × 7 even or odd?", "look_for": {"right": "odd, even, even", "mistake": "Says 4 × 7 is odd because 7 is odd."}},
+  {"n": 21, "say": "Find every 24 on this chart.", "ask": "Which facts make 24?", "look_for": {"right": "3: 8 × 3, 6 × 4, 4 × 6", "mistake": "Finds only 6 × 4 and stops looking."}},
+  {"n": 22, "say": "Check if 7 and 9 are even or odd.", "ask": "Is 7 × 9 even or odd?", "look_for": {"right": "odd, odd: so the product is odd (63)", "mistake": "Says even: thinks odd × odd is even."}},
+  {"n": 23, "say": "Look at the even products in the 5 column.", "ask": "What digit do 10, 20 and 30 end in?", "look_for": {"right": "0 (10, 20, 30, 40)", "mistake": "Says 5: picks the odd products."}}
  ]}

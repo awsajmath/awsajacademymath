@@ -12,12 +12,14 @@
   {"n": 10, "say": "Split 11 into 10 and 1 to find 11 × 12.", "ask": "What is 120 + 12?", "look_for": {"right": "120; 12; 132", "mistake": "Writes 1212: puts the 2 parts side by side."}},
   {"n": 11, "say": "Let's count in 11s to divide.", "ask": "How many 11s make 88?", "look_for": {"right": "8; 6", "mistake": "Writes 11: copies the divisor."}},
   {"n": 12, "say": "Tiny says the 11s always have 2 digits the same.", "ask": "Are all the digits in 110 the same?", "look_for": {"right": "False. 110 and 121 do not repeat the digits.", "mistake": "Says True: only checks 11 to 99."}},
-  {"n": 13, "say": "Now do the problems on page 4.", "ask": "What is 30 + 3?", "look_for": {"right": "1: 30; 3; 33 · 2: 7; 44 · 3: 42 players", "mistake": "Writes 15 for ___ ÷ 11 = 4: adds 11 and 4."}},
-  {"n": 14, "say": "Let's check your answers.", "ask": "Why do we take 2 from 44?", "look_for": {"right": "1: 30; 3; 33 · 2: 7; 44 · 3: 42 players", "mistake": "Stops at 44 players: forgets that 2 are hurt."}},
-  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 90 + 9?", "look_for": {"right": "1: 90; 99 · 2: 5; 4", "mistake": "Writes 90 for 11 × 9: forgets 1 lot of 9."}},
-  {"n": 16, "say": "Use 10 lots and 1 lot for each one.", "ask": "What is 60 + 6?", "look_for": {"right": "66; 22", "mistake": "Writes 60 for 6 × 11: forgets the extra group."}},
-  {"n": 17, "say": "Count in 11s to fill the track.", "ask": "What is 33 + 11?", "look_for": {"right": "22; 44; 66", "mistake": "Writes 43: adds 10, not 11."}},
-  {"n": 18, "say": "Count in 11s to check each number.", "ask": "What is 11 × 11?", "look_for": {"right": "a) 22, c) 88 and d) 121", "mistake": "Misses 121: thinks 11s only have 2 digits."}},
-  {"n": 19, "say": "Check each fact with 10 lots and 1 lot.", "ask": "What is 10 × 11?", "look_for": {"right": "True; False (110); True", "mistake": "Circles True for 1,010: writes 10 and 10 side by side."}},
-  {"n": 20, "say": "Use 10 × 11 to find 11 × 11.", "ask": "What is 110 + 11?", "look_for": {"right": "110; 110 + 11 = 121", "mistake": "Writes 111: adds 1, not 11."}}
+  {"n": 13, "say": "In this problem we use 10 and 1.", "ask": "What is 1.10 × 3?", "look_for": {"right": "30; 3; 33", "mistake": "Writes 30."}},
+  {"n": 14, "say": "In this problem we find unknown numbers.", "ask": "What is 44 ÷ 11?", "look_for": {"right": "7; 44", "mistake": "Writes 15 (11 + 4)."}},
+  {"n": 15, "say": "In this problem we solve a 2-step problem.", "ask": "How many players can still play?", "look_for": {"right": "44; 44 − 2 = 42 players", "mistake": "Stops at 44."}},
+  {"n": 16, "say": "Let's check your answers.", "ask": "Why do we take 2 from 44?", "look_for": {"right": "1: 30; 3; 33 · 2: 7; 44 · 3: 42 players", "mistake": "Stops at 44 players: forgets that 2 are hurt."}},
+  {"n": 17, "say": "Do the exit ticket on your own.", "ask": "What is 90 + 9?", "look_for": {"right": "1: 90; 99 · 2: 5; 4", "mistake": "Writes 90 for 11 × 9: forgets 1 lot of 9."}},
+  {"n": 18, "say": "Use 10 lots and 1 lot for each one.", "ask": "What is 60 + 6?", "look_for": {"right": "66; 22", "mistake": "Writes 60 for 6 × 11: forgets the extra group."}},
+  {"n": 19, "say": "Count in 11s to fill the track.", "ask": "What is 33 + 11?", "look_for": {"right": "22; 44; 66", "mistake": "Writes 43: adds 10, not 11."}},
+  {"n": 20, "say": "Count in 11s to check each number.", "ask": "What is 11 × 11?", "look_for": {"right": "a) 22, c) 88 and d) 121", "mistake": "Misses 121: thinks 11s only have 2 digits."}},
+  {"n": 21, "say": "Check each fact with 10 lots and 1 lot.", "ask": "What is 10 × 11?", "look_for": {"right": "True; False (110); True", "mistake": "Circles True for 1,010: writes 10 and 10 side by side."}},
+  {"n": 22, "say": "Use 10 × 11 to find 11 × 11.", "ask": "What is 110 + 11?", "look_for": {"right": "110; 110 + 11 = 121", "mistake": "Writes 111: adds 1, not 11."}}
  ]}

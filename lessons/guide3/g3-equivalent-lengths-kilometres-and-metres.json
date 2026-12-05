@@ -13,12 +13,15 @@
   {"n": 11, "say": "Fill the table in km and m.", "ask": "How many km is 8,000 m?", "look_for": {"right": "4,000 m; 8 km", "mistake": "Writes 4,000 km: uses the wrong unit."}},
   {"n": 12, "say": "Find the whole thousands in 3,500 m.", "ask": "How many whole 1,000s are in 3,500?", "look_for": {"right": "3 km 500 m", "mistake": "Writes 35 km: drops the zeros and reads 3,500 as 35."}},
   {"n": 13, "say": "Share 1,000 m into 4 equal parts.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "250 m", "mistake": "Writes 25 m: shares 100, not 1,000."}},
-  {"n": 14, "say": "Now convert lengths on page 4.", "ask": "How many meters is 3 km?", "look_for": {"right": "1: 3,000 m · 2: 8 km · 3: False, True, True · 4: 1,200 m; 300 m farther", "mistake": "Circles True for 6 km = 600 m: uses 100 m in 1 km."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many meters is 1 km 200 m?", "look_for": {"right": "1: 3,000 m · 2: 8 km · 3: False, True, True · 4: 1,200 m; 300 m farther", "mistake": "Subtracts 900 from 1 km 200 m without converting first."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How many whole km are in 6,450 m?", "look_for": {"right": "1: 7,000 m; 9 km · 2: 6 km 450 m", "mistake": "Writes 700 m for 7 km: multiplies by 100, not 1,000."}},
-  {"n": 17, "say": "Share 1,000 m into 4 equal parts.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "250 m", "mistake": "Writes 25 m: shares 100, not 1,000."}},
-  {"n": 18, "say": "1 km is 1,000 m, then add the 600 m.", "ask": "What is 1,000 + 600?", "look_for": {"right": "1,600 m", "mistake": "Writes 1,000,600: puts the numbers side by side."}},
-  {"n": 19, "say": "Find the whole thousands in 5,300 m.", "ask": "How many meters are left after 5 km?", "look_for": {"right": "c) 5 km 300 m", "mistake": "Circles a) 53 km: drops the zeros of 5,300."}},
-  {"n": 20, "say": "Change both distances to meters first.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; Beach", "mistake": "Circles Park: thinks 2 km is more than 2,500 m."}},
-  {"n": 21, "say": "Tiny says 4 km 70 m = 470 m.", "ask": "How many meters is 4 km?", "look_for": {"right": "4,070 m: 4 km is 4,000 m, not 400 m.", "mistake": "Writes 4,700: puts 70 in the hundreds."}}
+  {"n": 14, "say": "In this problem we convert km to m.", "ask": "What do you do first?", "look_for": {"right": "3,000 m", "mistake": "Writes 300."}},
+  {"n": 15, "say": "In this problem we convert m to km.", "ask": "How many 1,000s are in 8,000?", "look_for": {"right": "8 km", "mistake": "Writes 800."}},
+  {"n": 16, "say": "In this problem we check 3 statements.", "ask": "What do you do first?", "look_for": {"right": "False, True, True", "mistake": "Agrees 6 km = 600 m."}},
+  {"n": 17, "say": "In this problem we find a difference.", "ask": "How much farther does Noor run?", "look_for": {"right": "1,200 m; 300 m", "mistake": "Writes 1 km 200 − 900."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "How many meters is 1 km 200 m?", "look_for": {"right": "1: 3,000 m · 2: 8 km · 3: False, True, True · 4: 1,200 m; 300 m farther", "mistake": "Subtracts 900 from 1 km 200 m without converting first."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How many whole km are in 6,450 m?", "look_for": {"right": "1: 7,000 m; 9 km · 2: 6 km 450 m", "mistake": "Writes 700 m for 7 km: multiplies by 100, not 1,000."}},
+  {"n": 20, "say": "Share 1,000 m into 4 equal parts.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "250 m", "mistake": "Writes 25 m: shares 100, not 1,000."}},
+  {"n": 21, "say": "1 km is 1,000 m, then add the 600 m.", "ask": "What is 1,000 + 600?", "look_for": {"right": "1,600 m", "mistake": "Writes 1,000,600: puts the numbers side by side."}},
+  {"n": 22, "say": "Find the whole thousands in 5,300 m.", "ask": "How many meters are left after 5 km?", "look_for": {"right": "c) 5 km 300 m", "mistake": "Circles a) 53 km: drops the zeros of 5,300."}},
+  {"n": 23, "say": "Change both distances to meters first.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; Beach", "mistake": "Circles Park: thinks 2 km is more than 2,500 m."}},
+  {"n": 24, "say": "Tiny says 4 km 70 m = 470 m.", "ask": "How many meters is 4 km?", "look_for": {"right": "4,070 m: 4 km is 4,000 m, not 400 m.", "mistake": "Writes 4,700: puts 70 in the hundreds."}}
  ]}

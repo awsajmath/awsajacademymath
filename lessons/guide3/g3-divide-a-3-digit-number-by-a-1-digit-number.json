@@ -11,10 +11,14 @@
   {"n": 9, "say": "Split 639 into hundreds, tens and ones.", "ask": "What is 600 ÷ 3?", "look_for": {"right": "200 + 10 + 3 = 213", "mistake": "Writes 23: forgets 600 ÷ 3 is 200."}},
   {"n": 10, "say": "Use 300 + 150 + 6 to divide by 3.", "ask": "What is 15 tens ÷ 3?", "look_for": {"right": "100 + 50 + 2 = 152", "mistake": "Writes 5 for 150 ÷ 3: forgets it is 5 tens."}},
   {"n": 11, "say": "This time a part has some left over.", "ask": "What is 8 ÷ 3?", "look_for": {"right": "200 + 10 + 2 r 2 = 212 r 2", "mistake": "Writes 212 and forgets the remainder."}},
-  {"n": 12, "say": "Now divide on page 4.", "ask": "What is 486 ÷ 2?", "look_for": {"right": "1: 200 + 40 + 3 = 243 · 2: 321; 221 · 3: 100; 5; 105 · 4: b) 104 · 5: 73; 73 − 20 = 53 pencils", "mistake": "Writes 15 for 525 ÷ 5: drops the 0 tens."}},
-  {"n": 13, "say": "Let's check your answers.", "ask": "Why is 728 ÷ 7 not 14?", "look_for": {"right": "1: 200 + 40 + 3 = 243 · 2: 321; 221 · 3: 100; 5; 105 · 4: b) 104 · 5: 73; 73 − 20 = 53 pencils", "mistake": "Circles a) 14: drops the hundreds."}},
-  {"n": 14, "say": "Do the exit ticket on your own.", "ask": "What is 848 ÷ 4?", "look_for": {"right": "1: 100; 6; 106 · 2: 212 cm", "mistake": "Writes 16 for 636 ÷ 6: drops the 0 tens."}},
-  {"n": 15, "say": "Check each division fact.", "ask": "What is 400 ÷ 4?", "look_for": {"right": "True, True, False (102)", "mistake": "Circles True for 408 ÷ 4 = 12: drops the 0 tens."}},
-  {"n": 16, "say": "Use 300 + 60 + 15 to divide by 3.", "ask": "What is 6 tens ÷ 3?", "look_for": {"right": "100 + 20 + 5 = 125", "mistake": "Writes 2 for 60 ÷ 3: forgets it is 2 tens."}},
-  {"n": 17, "say": "Tiny says 317 ÷ 5 = 63 r 2.", "ask": "What is 5 × 63 + 2?", "look_for": {"right": "True: 5 × 63 = 315; 315 + 2 = 317.", "mistake": "Circles False without checking by multiplying."}}
+  {"n": 12, "say": "In this problem we divide 486 by 2.", "ask": "What is 486 ÷ 2?", "look_for": {"right": "400 + 80 + 6: 200 + 40 + 3 = 243", "mistake": "Writes 24 + 3."}},
+  {"n": 13, "say": "In this problem we divide on grid paper.", "ask": "What is 884 ÷ 4?", "look_for": {"right": "321; 221", "mistake": "Writes 32."}},
+  {"n": 14, "say": "In this problem the answer has a 0.", "ask": "What is 525 ÷ 5?", "look_for": {"right": "100; 5; 105", "mistake": "Writes 15."}},
+  {"n": 15, "say": "In this problem we choose the answer.", "ask": "What is 728 ÷ 7?", "look_for": {"right": "b) 104", "mistake": "Circles 14 (drops the hundreds)."}},
+  {"n": 16, "say": "In this problem pencils are shared, then given away.", "ask": "How many pencils does each class have now?", "look_for": {"right": "73; 73 − 20 = 53 pencils", "mistake": "Stops at 73."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "Why is 728 ÷ 7 not 14?", "look_for": {"right": "1: 200 + 40 + 3 = 243 · 2: 321; 221 · 3: 100; 5; 105 · 4: b) 104 · 5: 73; 73 − 20 = 53 pencils", "mistake": "Circles a) 14: drops the hundreds."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is 848 ÷ 4?", "look_for": {"right": "1: 100; 6; 106 · 2: 212 cm", "mistake": "Writes 16 for 636 ÷ 6: drops the 0 tens."}},
+  {"n": 19, "say": "Check each division fact.", "ask": "What is 400 ÷ 4?", "look_for": {"right": "True, True, False (102)", "mistake": "Circles True for 408 ÷ 4 = 12: drops the 0 tens."}},
+  {"n": 20, "say": "Use 300 + 60 + 15 to divide by 3.", "ask": "What is 6 tens ÷ 3?", "look_for": {"right": "100 + 20 + 5 = 125", "mistake": "Writes 2 for 60 ÷ 3: forgets it is 2 tens."}},
+  {"n": 21, "say": "Tiny says 317 ÷ 5 = 63 r 2.", "ask": "What is 5 × 63 + 2?", "look_for": {"right": "True: 5 × 63 = 315; 315 + 2 = 317.", "mistake": "Circles False without checking by multiplying."}}
  ]}

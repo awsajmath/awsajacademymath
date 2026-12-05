@@ -10,7 +10,14 @@
   {"n": 8, "say": "The scale goes up in 2s, so I check between the lines.", "ask": "How many children chose music?", "look_for": {"right": "3 children", "mistake": "Says 2 or 4: reads the nearest gridline."}},
   {"n": 9, "say": "Tiny says 1 circle stands for 1 child.", "ask": "Is Tiny right?", "look_for": {"right": "False: the key says 1 circle = 2 children.", "mistake": "Circles True: does not read the key."}},
   {"n": 10, "say": "Let's draw each bar to its number on the scale.", "ask": "Where does the bar for 5 end?", "look_for": {"right": "Bars to 8, 5 (between 4 and 6), 13 (between 12 and 14) and 12.", "mistake": "Draws 5 to the 6 line: forgets the scale goes up in 2s."}},
-  {"n": 11, "say": "Now do the problems on page 3.", "ask": "What does 1 circle stand for in problem 1?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 4 for apples: counts the symbols, not what they stand for."}},
-  {"n": 12, "say": "Let's check your answers.", "ask": "How did you find the total in the table?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 1 for dates and pears: counts the extra symbol as 1."}},
-  {"n": 13, "say": "Do the exit ticket on your own.", "ask": "What does 1 circle stand for?", "look_for": {"right": "1: 8 · 2: False, 1 circle = 2 children.", "mistake": "Writes 4: counts the circles, not 2 children for each."}}
+  {"n": 11, "say": "In this problem we read a key of 2.", "ask": "How many children chose apples?", "look_for": {"right": "8", "mistake": "Writes 4."}},
+  {"n": 12, "say": "In this problem we read a scale in 5s.", "ask": "How many children walk to school?", "look_for": {"right": "15", "mistake": "Writes 3 (gridlines)."}},
+  {"n": 13, "say": "In this problem we read the key.", "ask": "What does 1 circle stand for?", "look_for": {"right": "c) 10 cars", "mistake": "Circles 1 car."}},
+  {"n": 14, "say": "In this problem we read a half symbol.", "ask": "How many books did Sara read?", "look_for": {"right": "7", "mistake": "Writes 6 and a half."}},
+  {"n": 15, "say": "In this problem we read between gridlines.", "ask": "How many goals did Team B score?", "look_for": {"right": "9", "mistake": "Writes 8."}},
+  {"n": 16, "say": "In this problem we compare 2 rows.", "ask": "How many more children chose dates than pears?", "look_for": {"right": "2", "mistake": "Writes 1 (1 extra symbol)."}},
+  {"n": 17, "say": "In this problem we draw a bar graph.", "ask": "What do you do first?", "look_for": {"right": "Bars to 6, 11 (between 10 and 12), 3 (between 2 and 4) and 9 (between 8 and 10).", "mistake": "Bars for odd numbers on the wrong line."}},
+  {"n": 18, "say": "In this problem we find the total from the table.", "ask": "How many children in all?", "look_for": {"right": "6 + 11 + 3 + 9 = 29 children", "mistake": "Adds only 3 numbers."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "How did you find the total in the table?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 1 for dates and pears: counts the extra symbol as 1."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What does 1 circle stand for?", "look_for": {"right": "1: 8 · 2: False, 1 circle = 2 children.", "mistake": "Writes 4: counts the circles, not 2 children for each."}}
  ]}
