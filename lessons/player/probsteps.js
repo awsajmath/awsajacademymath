@@ -1097,6 +1097,13 @@
     c.appendChild(b); it.cl = c;
     it.el.appendChild(c); it.el.classList.add('ps-host', 'ps-host-' + it.kind);
   }
+  // the top of a one-problem slide's button column: under the title bar and the "I can" line (stems.js), the same place
+  // as the Regenerate column (regenbtns.js), so the button sits in the problem's own room, never on the "I can" line
+  function slideTop(sec) {
+    const v = parseFloat(sec.style.getPropertyValue('--st-top'));
+    if (v && document.documentElement.classList.contains('stems') && sec.classList.contains('st')) return v;
+    const bar = sec.querySelector(':scope > .bar'); return bar ? bar.offsetTop + bar.offsetHeight + 14 : 40;
+  }
   // own corners: 46 px on screen whatever the slide's scale; on a one-problem slide under the title bar
   function sizeOwn() {
     if (!P || P.nav.mode() !== 'slides') return;
@@ -1105,7 +1112,7 @@
       const b = c.querySelector('.rgb-b'), r = b.getBoundingClientRect(); if (!r.width) return;
       const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
       if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
-      if (c.classList.contains('psb-slide')) { const bar = sec.querySelector(':scope > .bar'); const t = (bar ? bar.offsetTop + bar.offsetHeight + 14 : 40) + 'px'; if (c.style.top !== t) c.style.top = t; }
+      if (c.classList.contains('psb-slide')) { const t = slideTop(sec) + 'px'; if (c.style.top !== t) c.style.top = t; }
     });
     // a problem box with a Steps button (its own corner or the Regenerate cluster): the words, the picture and the topic label
     // keep clear of the button column (--psw, in the box's own px); when that room changes, the slide fills again, so the
