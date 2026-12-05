@@ -143,3 +143,8 @@ html.aplus[data-theme=dark] #guide .g3sync{background:#2c2410;color:#F2E6C4}
 html.aplus[data-theme=dark] #guide details.gsupport.g3cv{background:#16261a;border-color:#4caf50}html.aplus[data-theme=dark] #guide details.gsupport.g3cv > summary{color:#E6EDF7}
 html.aplus[data-theme=dark] #guide .g3cvx{background:#1b2433;color:#E6EDF7}
 #guide details.gsupport.g3cv > summary::after{content:none}
+/* PK4 to G2: the card shows only its Concrete and Visual lines; "Full card" shows the tools and Teacher words too */
+#guide details.gsupport.g3cvshort .g3cvmore{display:none!important}
+#guide .g3cvfb{display:block;margin:6px 0 0;min-height:40px;padding:0 12px;border:1.5px solid #2E7D32;border-radius:9px;background:#fff;color:#1b5e20;font:700 15px Lexend,sans-serif;cursor:pointer}
+#guide .g3cvfb:hover,#guide .g3cvfb:focus-visible{background:#e8f5e9}
+html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;border-color:#4caf50}

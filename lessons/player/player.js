@@ -247,6 +247,10 @@
   if (FILL) document.body.classList.add('fill');
   // growth caps: an instruction ("Write <, > or =.") 2x, a problem line ("153 ☐ 160") 2.5x, a picture 3x (a very sparse slide)
   const FILL_MAX = 3, FILL_LINE = 2.5, FILL_TEXT = 2, FILL_MIN = 0.35;
+  // a drawn picture (svg) may grow to 6x so it can fill the slide's height or width (Tim, 5 Dec, night: the picture fills the
+  // height beside the words or the full width under them); a photo or bitmap (img) stays at 3x so it does not blur
+  const FILL_PICMAX = 6;
+  const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
   const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
@@ -279,7 +283,7 @@
   // each block (instruction, problem line, picture) grows on its own, up to the area's width and its cap; when the blocks
   // do not fit the height together, every block's growth is pulled back by the same share (binary search); still too tall
   // at their own size: everything shrinks (never below 0.35x). Nothing ends up past the area.
-  function fillBlocks(area, hShare) {
+  function fillBlocks(area, hShare, wordsCap) {
     const inn = area.querySelector(':scope > .fillin');
     const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
     inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
@@ -287,7 +291,7 @@
     if (!W || !H || !kids.length) return;
     inn.style.width = W + 'px';                              // the blocks line up on the area, never wider than it
     const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
-      const cap = e.matches(FILL_INSTR) ? FILL_TEXT : e.matches(FILL_PIC) ? FILL_MAX : FILL_LINE;
+      const cap = e.matches(FILL_PIC) ? picCap(e) : Math.min(wordsCap || 9, e.matches(FILL_INSTR) ? FILL_TEXT : FILL_LINE);
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
     const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
@@ -311,7 +315,7 @@
   // a problem box with one picture (a grid, a chart, a clock, a ten frame ...): the words on the left, the picture on the
   // right as big as the box allows (Tim, 4 Dec "Small grids, graphs and charts on cards": question left, picture the full
   // height on the right). Returns the picture's size, or 0 when the side layout does not fit.
-  function fillSide(area, wMax) {
+  function fillSide(area, wMax, minK) {
     const inn = area.querySelector(':scope > .fillin');
     const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
     const pics = kids.filter(e => e.matches(FILL_PIC)), words = kids.filter(e => !e.matches(FILL_PIC));
@@ -322,7 +326,7 @@
     inn.style.width = W + 'px';
     const pb = inkBox(pic); if (!pb || !pb.w || !pb.h) { unSide(area); return 0; }
     // the picture: the full height, at most 60% of the width (the words keep at least 40%; a one-problem slide: 66%)
-    let kp = Math.min(FILL_MAX, H / pb.h, (W * (wMax || 0.6)) / pb.w);
+    let kp = Math.min(picCap(pic), H / pb.h, (W * (wMax || 0.6)) / pb.w);
     // the words: as big as fits their column (never past it), never below 0.35x
     const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * 0.3) return 0;
       pic.style.zoom = kp; pic.style.width = (wp / kp + 2) + 'px';
@@ -335,8 +339,9 @@
       if (!ok) { set(FILL_MIN); if (!good()) return 0; ok = FILL_MIN; }
       set(ok); return ok; };
     let kt = fit(kp);
-    for (let n = 0; n < 6 && kt < 0.9 && kp > 0.5; n++) { kp *= 0.85; kt = fit(kp); }   // the words too small: give them room
-    if (!kt || kt < 0.75) { unSide(area); return 0; }
+    const want = minK || 0.9;
+    for (let n = 0; n < 6 && kt < want && kp > 0.5; n++) { kp *= 0.9; kt = fit(kp); }   // the words too small: give them room
+    if (!kt || kt < Math.min(0.75, want)) { unSide(area); return 0; }
     const r = inkBox(pic); return r ? r.w * r.h : 0;
   }
   function unSide(area) {
@@ -344,13 +349,28 @@
     [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) {
+  function fillCellBox(area) { fillPicture(area, [0.6, 0.7]); }
+  // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
+  // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
+  // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
+  // the rule with the biggest picture is kept; when none meets it, the one that comes closest.
+  const FILL_RULE = 0.85;
+  function fillPicture(area, wMaxes) {
     unSide(area); fillBlocks(area);
     const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
     if (pic.length !== 1 || inn.children.length < 2) return;
-    const r0 = inkBox(pic[0]), stacked = r0 ? r0.w * r0.h : 0;
-    const side = fillSide(area);
-    if (!side || side < stacked * 1.25) { unSide(area); fillBlocks(area); }
+    const A = slideRect(area); if (!A.w || !A.h) return;
+    const score = () => { const r = inkBox(pic[0]); return r ? { s: Math.min(1, Math.max(r.h / A.h, r.w / A.w)), a: r.w * r.h } : { s: 0, a: 0 }; };
+    // each try lays the problem out and says whether it could (the side layout cannot when the words would be too small)
+    const tries = [() => { unSide(area); fillBlocks(area); return true; }, () => { unSide(area); fillBlocks(area, 1, 1.2); return true; },
+      () => { unSide(area); fillBlocks(area, 1, 1); return true; }]
+      .concat(wMaxes.map(w => () => fillSide(area, w, 0.75) > 0));
+    let best = -1, bs = null;
+    tries.forEach((t, i) => { if (i && !t()) return;          // try 0 is the layout already there
+      const sc = score(), pass = sc.s >= FILL_RULE - 0.005;
+      const better = !bs || (pass && !bs.pass) || (pass === bs.pass && (pass ? sc.a > bs.a * 1.02 : sc.s > bs.s + 0.01));
+      if (better) { best = i; bs = Object.assign(sc, { pass }); } });
+    if (best !== tries.length - 1 && !(best > 0 && tries[best]())) tries[0]();      // lay out the best again (the last try is still there)
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
@@ -389,6 +409,10 @@
           if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
         }
         a.style.top = a.style.bottom = '';
+        // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night)
+        const cr = slideRect(c), lab = [...c.querySelectorAll(':scope > .badge, :scope > .wtag')].map(slideRect).filter(r => r.w > 1);
+        const under = Math.ceil(Math.max(0, ...lab.map(r => r.y + r.h - cr.y)) + 6);
+        if (under > slideRect(a).y - cr.y) a.style.top = under + 'px';
         fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
         if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
           const i = inkBox(a), r = slideRect(av);
@@ -434,15 +458,7 @@
   // one problem on the slide (I Do, We Do, You Do one at a time): a square or tall picture (a grid, a clock, an array, a
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
-  const FILL_WIDE = 1.7;
-  function fillOne(area) {
-    unSide(area); fillBlocks(area);
-    const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
-    if (pic.length !== 1 || inn.children.length < 2) return;
-    const r0 = inkBox(pic[0]); if (!r0 || !r0.h || r0.w / r0.h > FILL_WIDE) return;
-    const side = fillSide(area, 0.66);
-    if (!side || side < r0.w * r0.h * 1.1) { unSide(area); fillBlocks(area); }
-  }
+  function fillOne(area) { fillPicture(area, [0.66, 0.74, 0.8]); }
   function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
     sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
   }
