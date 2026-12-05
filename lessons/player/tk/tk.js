@@ -273,6 +273,7 @@
   }
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
      "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
+  let lastPk = null;
   function problemChanged() {
     const pk = probKey(); if (pk === 'none') return;
     LIVE.forEach(ctx => {
@@ -293,8 +294,10 @@
         closePops(); ctx.draw();
       } catch (e) { }
     });
-    // a tool open in its tab: switch to this problem's first best tool, loaded (Tim, 4 Dec)
-    if (window.AwsajAplus && [...LIVE].some(c => c.root.isConnected && c.root.closest && c.root.closest('.appane-tool'))) openBest(0);
+    // a tool open in its tab: switch to this problem's first best tool, loaded (Tim, 4 Dec). Only when the teacher moves
+    // to another problem: not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
+    if (moved && window.AwsajAplus && [...LIVE].some(c => c.root.isConnected && c.root.closest && c.root.closest('.appane-tool'))) openBest(0);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;

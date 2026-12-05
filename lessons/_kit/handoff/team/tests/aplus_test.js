@@ -263,7 +263,7 @@ async function mainFlow(browser, slug, W, H, theme) {
       await p.reload(); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(900);
       const after = await st(p);
       ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: theme remembered`);
-      ok(after.tabs.join() === before.tabs.join() && Math.abs(after.deckW - before.deckW) < 2, `${label}: tabs and width remembered ${before.tabs} -> ${after.tabs} (${Math.round(before.deckW)} -> ${Math.round(after.deckW)})`);
+      ok(after.tabs.join() === before.tabs.join() && Math.abs(after.deckW - before.deckW) < 2, `${label}: tabs and width remembered ${before.tabs} -> ${after.tabs} (${Math.round(before.deckW)} -> ${Math.round(after.deckW)}, active ${before.active} -> ${after.active})`);
       await V('after reload');
     }
   } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split("\n").slice(0, 3).join(" ")}`); }
