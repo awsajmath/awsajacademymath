@@ -3,11 +3,29 @@
  "lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/warmup-core.json",
+    "support": "lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/homework-core.json",
+    "support": "lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/homework-support.json"
    }
   }
  ]

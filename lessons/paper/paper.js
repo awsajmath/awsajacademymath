@@ -160,12 +160,41 @@
   /* a generic item's answer area as the paper prints it (item.work, PAPER_ITEM_FORMAT.md): answer lines with joined
      digit boxes (data-n digit spaces; 0 = a box for a word or sign), words to circle in place (.pick), choices to circle
      (.choices .ch), write lines (.wline) and drawings (.vis svg), in the paper's order, after the focus drawing (svg).
-     Key view only: box_answers fill the boxes (red, shown at the last step), pick_answers mark the right words. */
+     Key view only: box_answers fill the boxes (red, shown at the last step), pick_answers mark the right words.
+     The words between the blocks are part of the question too (5 Dec: only the elements were read, so the text between
+     them was dropped, and a fraction or a box outside a block lost its own element: "Is 1 2" with no bar and no
+     "shaded? Circle.", "A hexagon has" with no box and no "sides."). An item's prompt may run on into its work:
+       - its run-on words before the work's first block, with no answer box, word to circle or drawing in them
+         ("Write 7 tenths" <br> "as a decimal.", "Is" "1/2 shaded? Circle.", "What number is" "IV?") finish the question
+         line: they are returned as lead, the HTML the card writes after the prompt (a <br> before them kept);
+       - any other run of words (text, inline elements, a box, a fraction; "<box> sides.") is one answer line of its own,
+         in its place, whole, a <br> at either end dropped.
+     Returns {parts, lead}. lessons/_kit/tests/check_prompt_text.js checks every landed item; warmup/fit.py models it. */
+  const BLOCK = /^(p|div|ul|ol|table|h[1-6]|svg)$/i;
   function workParts(o, isKey) {
     const parts = [], BA = (isKey && o.box_answers) || [], PA = (isKey && o.pick_answers) || [];
     const doc = new DOMParser().parseFromString(`<div id="w">${o.svg ? `<div class="vis">${o.svg}</div>` : ''}${o.work || ''}</div>`, 'text/html');
-    let bi = 0, pi = 0;
-    [...doc.getElementById('w').children].forEach(el => {
+    const W = doc.getElementById('w'), pic = o.svg ? W.firstElementChild : null;      // the item's drawing, before its work
+    let bi = 0, pi = 0, run = null, lead = '';
+    const blocks = [], isBr = n => !!n && n.nodeType === 1 && n.tagName.toLowerCase() === 'br';
+    const endRun = () => {
+      const r = run; run = null;
+      if (!r) return;
+      const br = isBr(r.firstChild);
+      while (isBr(r.firstChild)) r.firstChild.remove();
+      while (isBr(r.lastChild)) r.lastChild.remove();
+      if (!r.textContent.trim() && !r.querySelector('*')) return;
+      if (blocks.every(b => b === pic) && !r.querySelector('.box, .pick, svg')) { lead = (br ? '<br>' : ' ') + r.innerHTML; return; }
+      blocks.push(r);
+    };
+    [...W.childNodes].forEach(n => {
+      if (n.nodeType === 1 && BLOCK.test(n.tagName)) { endRun(); blocks.push(n); return; }
+      if (n.nodeType !== 1 && n.nodeType !== 3) return;                 // a comment
+      if (!run) run = doc.createElement('p');
+      run.appendChild(n);
+    });
+    endRun();
+    blocks.forEach(el => {
       if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
       if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
       if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
@@ -179,7 +208,7 @@
       cl.querySelectorAll('svg').forEach(sv => { const f = fitSvg(sv); if (f) { const t = doc.createElement('span'); t.className = 'pp-isvg'; t.innerHTML = f.h; sv.replaceWith(t); } });
       parts.push({ t: 'ans', h: cl.innerHTML });
     });
-    return parts;
+    return { parts, lead };
   }
 
   /* the shared clock (Tim, 4 Dec: one clock drawing everywhere; hour hand blue and short, minute hand red, numbers
@@ -280,24 +309,43 @@
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null };
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0 };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
-    if (o.svg) { const c = chartSvg(o.svg, o.prompt); if (c) { o.svg = c; o.side = true; } }
+    if (o.svg && !o.pic_mm) { const c = chartSvg(o.svg, o.prompt); if (c) { o.svg = c; o.side = true; } }
     o.column = columnOf(o);
-    if (o.work != null) o.parts = workParts(o, isKey);
+    if (o.work != null) { const w = workParts(o, isKey); o.parts = w.parts; o.lead = w.lead; }
     return o;
   }
   // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
-  const plain = x => String(x == null ? '' : x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  // a choice that is ONE stacked fraction (data-fr="3/4"; a mixed number may come as data-v="1 4/8" round its .frac):
+  // its value, so it reads 1/2, not 12 (and frFace draws it with its bar; 5 Dec: "2 2/8" printed "2&#8202;28")
+  const frOf = x => { x = String(x == null ? '' : x); const m = /data-fr="([^"]+)"/.exec(x) || (/class="frac"/.test(x) && /data-v="((?:\d+ )?\d+\/\d+)"/.exec(x)); return m ? m[1] : ''; };
+  const plain = x => { const t = plain0(x), fr = frOf(x);
+    return fr && t.replace(/\s/g, '') === fr.replace(/[\s/]/g, '') ? fr : t; };
+  // strips real tags only (a letter or / after <), so a prompt like "Write <, > or =." keeps its signs (it printed "Write  or =.");
+  // a character reference (&#8202;, a hair space) is read as its character, not printed as its letters
+  const plain0 = x => String(x == null ? '' : x).replace(/<\/?[a-z][^>]*>/gi, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&#(\d+);/g, (m, d) => String.fromCodePoint(+d)).replace(/&#x([0-9a-f]+);/gi, (m, d) => String.fromCodePoint(parseInt(d, 16))).replace(/&amp;/g, '&').trim();
+  // the whole question line as words (the guide's intro, the notes): the prompt and its run-on words (workParts lead)
+  const words0 = o => (o.prompt + (o.lead ? ' ' + plain0(o.lead.replace(/<span class="fn">([^<]*)<\/span><span class="fd">([^<]*)<\/span>/g, '$1/$2').replace(/<br>/g, ' ')) : '')).replace(/\s+/g, ' ').trim();
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
-  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : esc(plain(x)));
+  // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
+  const frFace = x => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(frOf(x)); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
+  // a picture WITH its number (Support banks: base-ten blocks or a ten frame, the number under or over it, as
+  // <div style=..><svg>..</svg><span>83</span></div>): both, in the bank's order, the picture 12 mm tall on paper (one
+  // scale for every choice of a question, so the rods match) and the number at the answer line's size (it printed only
+  // the number, 5 Dec). fit.py Card._circle measures it the same way.
+  const isPicCh = x => !isSvg(x) && /^\s*<div\b[^>]*>[\s\S]*<svg[\s>]/i.test(String(x || ''));
+  const picFace = x => '<span class="pp-chpic">' + String(x).replace(/^\s*<div\b[^>]*>|<\/div>\s*$/gi, '').split(/(<svg\b[\s\S]*?<\/svg>)/i)
+    .map(p => /^<svg/i.test(p) ? `<span class="pp-cpic">${p}</span>` : plain(p) ? `<span class="pp-cnum">${esc(plain(p))}</span>` : '').join('') + '</span>';
+  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : isPicCh(x) ? picFace(x) : frFace(x) || esc(plain(x)));
   // the right choice: an index (warm-up builder) or the choice's words
   const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
   // the key's steps: the builder's own steps, else the parts of answer_full (no invented working), then the answer
@@ -354,10 +402,13 @@
       const figs = o.parts.filter(pt => pt.t === 'fig').length, hasAns = o.parts.some(pt => pt.t !== 'fig');
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
       const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';
-      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}${o.lead || ''}</span></div>` +
         body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
-    if (o.column) {
+    // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
+    const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
+    if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
+    else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
       const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
       const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
@@ -382,9 +433,15 @@
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     if (o.side) cls += ' pp-side';
     const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
-    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
-      (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
+    return `<div class="pp-card${cls}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
+      // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
+      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
+      // pic_span 2 (data-span): the fact takes 2 columns of the facts grid, so a wide picture has its box beside it
+      (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm${fpicW(o)}" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
   }
+  // a quick fact's picture width at its printed height (its svg's width and height attributes), as ";--pw:..mm"
+  const fpicW = o => { const m = /<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"/.exec(o.svg || '');
+    return m && +m[2] ? `;--pw:${(o.pic_mm * m[1] / m[2]).toFixed(2)}mm` : ''; };
   /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
      from the start (nothing moves); each step says what we do in a few words, with the number change beside it, and
      acts on the picture in the step's color (data: step.light = selectors in the drawing). Earlier steps are dimmed, the
@@ -520,8 +577,8 @@
       stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
-      GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
-      notes.push(esc(o.read_aloud || o.prompt));
+      GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: words0(o) };
+      notes.push(esc(o.read_aloud || words0(o)));
     });
     const L = {
       id: 'paper:' + srcPath + ':' + (F.id || '') + (isKey ? ':key' : ''), grade, gradeName: gname(grade), title: A.title + (isKey ? ' (key)' : ''),
@@ -572,7 +629,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
 .chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
 .keyc{color:#C62828}
-.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:.5mm solid currentColor}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:.5mm solid currentColor}.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.5mm solid currentColor}.sfrac .box{display:inline-block}
 .score{display:flex;justify-content:space-between;align-items:center;font:400 10pt Lexend,sans-serif;margin:2mm 0 1mm}.score b{margin-right:2mm}
 .sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
 .pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:2mm}
@@ -580,7 +637,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
 .pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
 .pp-card[data-fact="1"]{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.pp-card[data-fact="1"] .pp-aline{flex:1;justify-content:flex-start}
-.gf .pp-card[data-fact="2"]{grid-column:span 2;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.gf .pp-card[data-fact="2"] .pp-aline{flex:1;justify-content:flex-start}
+.gf{grid-auto-flow:row}.gf .pp-card[data-fact="2"]{grid-column:span 2;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:center}.gf .pp-card[data-fact="2"] .pp-aline{flex:none;justify-content:flex-start;row-gap:.5mm}
+/* G1 to G5 (5 Dec): a Fill in the box fact's sentence sits beside "Fill in the box." when the whole sentence fits there on
+   one line, else on its own line under it (the sentence is never broken to stay beside the words). fit.py Card._fact_h. */
+body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}body:not(.pyoung) .gf .pp-card[data-fact="2"] .pp-aline{flex:0 1 auto}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
@@ -590,8 +650,16 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
 .pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.pp-fig svg{width:100%;height:100%;display:block}
+.pp-fig > svg{width:100%;height:100%;display:block}
+/* G1 to G5 (5 Dec, lay() sets .pbside per width): a card that is the question line, one drawing and one answer (an answer
+   line, lettered choices in words, words to circle) puts the drawing BESIDE the answer (drawing left, answer right) when
+   the drawing at its smallest fits beside the answer kept on one line; the drawing then adds only what it is taller than
+   the answer. fit.py Card.beside. */
+.pp-card.pbside{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm;row-gap:1.2mm}.pbside > .pp-ch,.pbside > .knote{flex:0 0 100%}
+.pbside > .pp-fig{flex:0 0 auto;width:calc(var(--fh,0px) * var(--far,1))}.pbside > .pp-aline,.pbside > .pp-choices,.pbside > .pp-circle{flex:1 1 0;min-width:0}.pbside > .pp-aline{justify-content:flex-start}
+.gstretch .pp-card.pbside{align-content:center}.gstretch .pp-card.pbside > *{margin-top:0;margin-bottom:0}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
+.pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
 .pp-box i{font-style:normal;width:var(--dw);height:calc(var(--dw) * 1.12);display:flex;align-items:center;justify-content:center;font:700 calc(var(--dw) * .72) Andika,sans-serif;color:#C62828}
 .pp-box i+i{border-left:2px dashed #888}
@@ -603,11 +671,25 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
 .pp-circle{flex-wrap:wrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
-.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
-.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
-.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg > svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg > svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
+.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg > svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
+.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg > svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk > svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg > svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
+/* a picture with its number (picFace): the picture 12 mm tall, the number under or over it at the answer line's size; the
+   choice is a flex box (no line box of the circle's 1.6x font around it), 1 mm padding each side. fit.py Card.ans_h cpic. */
+.pp-circle span:has(> .pp-chpic){display:flex;flex:none;padding:0 1mm}.pp-circle .pp-chpic,.pp-circle .pp-chpic span{padding:0}
+.pp-chpic{display:flex;flex-direction:column;align-items:center;gap:1mm;max-width:100%;font:400 var(--lf) Andika,sans-serif;line-height:1.15}
+.pp-cpic{display:block;max-width:100%}.pp-cpic > svg{height:12mm;width:auto;max-width:100%;display:block}.pp-cnum{white-space:nowrap}
+.pp-fpic{flex:none;width:100%;height:var(--ph);display:flex;align-items:center;justify-content:center;min-width:0}.pp-fpic > svg{height:100%;width:auto;max-width:100%;display:block}
+/* PK4 to G2 (body.pfside): a quick fact with a picture puts its answer box BESIDE the picture (picture left, box right,
+   both centered on one line under the prompt) when both fit the card's width; a picture too wide for that (ten frames,
+   a long dot row) keeps its own line above the answer, centered (the auto margins), as before. fit.py Card._fact1. */
+.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-ch,.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .knote{flex:0 0 100%}
+.pfside .pp-card[data-fact="1"] > .pp-fpic{width:var(--pw,100%);max-width:100%;margin:0 auto}.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-aline{margin:0}
+/* a fact on 2 columns (item pic_span 2, data-span; PK4 and K from 5 Dec): its wide picture and its answer box side by
+   side, the pair centered under the prompt */
+.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic){justify-content:center;column-gap:8mm}.pfside .gf .pp-card[data-span][data-fact="1"] > .pp-fpic{margin:0}.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic) > .pp-aline{flex:none}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 /* a column addition or subtraction: headings, the numbers in their columns, a line, the answer row (joined box) */
@@ -624,6 +706,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
+.pkey .pp-circle span.pp-right:has(> .pp-chpic){border-radius:2mm}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
 .pans{margin-top:auto;border-top:0.4mm dashed #999;padding-top:1.2mm;font:400 9pt Lexend,sans-serif;color:#444}
 .pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
@@ -663,7 +746,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const st = document.createElement('style');
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
-    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();
@@ -682,14 +765,18 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     if (printOrig == null) {
       const pg = pagesEl.querySelector('.page');
       pg.querySelectorAll('.pp-card').forEach(c => {
-        const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
+        const f = c.querySelector('.pp-fig > svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
         const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
         // a quick fact: one short line (1); a fact with its box inside a sentence ("Fill in the box." 54 + [ ] = 100,
         // warmups-all mental skills): two of the facts' columns (2), so the Facts block stays 4 to a row
         const plain = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs, .pp-column');
-        const fill = (c.querySelector('.pp-pr') || {}).textContent === 'Fill in the box.';
-        c.dataset.fact = plain && line <= 18 ? 1 : plain && fill && line <= 40 ? 2 : '';
+        const fill = ['Fill in the box.', 'Write <, > or =.'].includes((c.querySelector('.pp-pr') || {}).textContent);
+        // G1 to G5 (5 Dec): a fact with a 5- or 6-digit answer box ("85,773 + 1,000 =", "Round 326,966 to the nearest
+        // 1,000") is still a quick fact (it spans 2 of the facts' columns); before, it made the whole Facts block 2 cards
+        // to a row, about 40 mm taller. PK4 and K keep 18.
+        const lmax = document.body.classList.contains('pyoung') ? 18 : 24;
+        c.dataset.fact = plain && !fill && line <= lmax ? 1 : plain && fill && line <= 40 ? 2 : '';     // a Fill in the box fact: always 2 columns, so its sentence stays on one line
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
@@ -698,7 +785,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0; });
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
-      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg svg');
+      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg > svg');
         if (sv.length && !isClock(x.innerHTML)) { x.classList.add('pcx'); x.dataset.n = sv.length; x.dataset.min = 15;
           x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1)));
           // long thin things to compare (pencils, ribbons): one under the other from the same left edge (DESIGN_RULES 2)
@@ -713,9 +800,26 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        // pictures with their numbers (picFace): side by side on one line, each 12 mm tall at its own width, 1 mm padding
+        // each side, 2 mm apart (at most the page's width; past it they wrap)
+        c.querySelectorAll('.pp-circle').forEach(x => { const p = x.querySelectorAll('.pp-chpic'); if (!p.length) return;
+          const pw = [...p].map(q => [...q.querySelectorAll('.pp-cpic > svg')].reduce((m, sv) => Math.max(m, 12 * (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)), 0) + 2);
+          w = Math.max(w, Math.min(pw.reduce((a, b) => a + b, 0) + (p.length - 1) * 2, 186)); });
         if (c.classList.contains('pp-side')) w = Math.max(w, 150);      // question left, drawing right: the full row
-        c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
+        c.dataset.minw = w ? Math.ceil(w + 6) : 0;
+        // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
+        c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
+          const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1); c.dataset.pw = Math.max(+c.dataset.pw || 0, +p.dataset.ph * ar + 5); }); });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
+      // G1 to G5 (5 Dec): a card that may put its drawing beside its answer (lay() decides at each width): the question
+      // line, then one drawing, then one answer line, lettered choices in words or words to circle, and nothing else;
+      // --far: the drawing's aspect
+      if (!document.body.classList.contains('pyoung')) pg.querySelectorAll('.pp-card:not(.pp-side)').forEach(c => {
+        const k = [...c.children].filter(x => !x.matches('.knote, .pp-konly')), sv = k[1] && k[1].querySelector(':scope > svg');
+        if (k.length === 3 && k[0].matches('.pp-ch') && k[1].matches('.pp-fig') && sv && (k[2].matches('.pp-aline') ||
+            (k[2].matches('.pp-circle:not(.pcx)') && !k[2].querySelector('svg, .pp-chpic')) ||
+            (k[2].matches('.pp-choices') && !k[2].querySelector('svg, .pp-fr')))) {
+          c.dataset.bs = 1; k[1].style.setProperty('--far', (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)); } });
       printOrig = pagesEl.innerHTML;
     }
     pagesEl.innerHTML = printOrig;
@@ -733,34 +837,55 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
       const f = fg.querySelector('svg'), side = c.classList.contains('pp-side');
       const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
-      const w = Math.min((side ? c.clientWidth * 0.58 : c.clientWidth - 8 * PX) / (ar || 1), side ? 110 * PX : 75 * PX), m = Math.min((side ? 55 : +fg.dataset.min) * PX, w);
+      // beside its answer line (.pbside): the width the answer line and the 3 mm gap leave; beside the question (.pp-side): 58% of the card
+      const cw8 = c.clientWidth - 8 * PX - (c.classList.contains('pbside') ? 3 * PX + c.__aw : 0);
+      const w = Math.min((side ? c.clientWidth * 0.58 : cw8) / (ar || 1), side ? 110 * PX : 75 * PX), m = Math.min((side ? 55 : +fg.dataset.min) * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
       return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
         // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
-        tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
+        tooNarrow: lab > cw8 / (ar || 1) + 1 || cw8 / (ar || 1) < 10 * PX }; });
     // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
-    const lay = (pg, cols) => {
+    const lay = (pg, cols, fcols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
+      cs.forEach(c => c.classList.remove('pbside'));
       let gi = 0;
+      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
+      // a card's widest line (mm): its min-content width (the prompt's longest unbreakable run, the widest answer box)
+      const minc = c => { if (c.__mc == null) { const w0 = c.style.width; c.style.width = 'min-content'; c.__mc = c.getBoundingClientRect().width / PX; c.style.width = w0; } return c.__mc; };
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
         // cols: one number for every review block, or a list (one per review block)
-        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
-        // a card takes the full row only when its drawings cannot keep their minimum size in one column
-        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && +c.dataset.minw > colMM;
+        const gf = g.classList.contains('gf'), n = gf ? (fcols || (young ? 3 : 4)) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
+        // a card takes the full row only when its drawings cannot keep their minimum size in one column, or its widest
+        // line (a 4-digit box, a sum kept on one line) is wider than a column
+        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || Math.max(minc(c), +c.dataset.pw || 0) > colMM + .3);
+        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s); a fact with
+        // data-span (item pic_span) at least that many columns
+        const gfSpan = c => { const s = Math.min(Math.max(c.dataset.fact === '2' ? 2 : 1, +c.dataset.span || 1), n), w = Math.max(minc(c), +c.dataset.pw || 0);
+          return w <= s * colMM + (s - 1) * 2 + .3 ? (s > 1 ? `span ${s}` : '') : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)
           const end = i === a.length - 1 || isFull(a[i + 1]);
-          c.style.gridColumn = !gf && !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
+          c.style.gridColumn = gf ? gfSpan(c) : !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
-      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
+      // the drawing beside its answer line (.pbside) when, at its smallest (15 mm, a clock 45 mm, its labels at 3.5 mm),
+      // it fits beside the answer line kept on one line (c.__aw: the line's width on one line, px)
+      cs.filter(c => c.dataset.bs).forEach(c => {
+        const fg = c.querySelector(':scope > .pp-fig'), al = fg.nextElementSibling, sv = fg.querySelector('svg');
+        if (c.__aw == null) { const w0 = al.style.width; al.style.width = 'max-content'; c.__aw = al.getBoundingClientRect().width; al.style.width = w0; }
+        const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1), hmin = Math.max(+fg.dataset.min, (+fg.dataset.lab || 0) * 3.5);
+        c.classList.toggle('pbside', hmin * ar * PX <= c.clientWidth - 8 * PX - 3 * PX - c.__aw - .3 * PX); });
       const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 2 * PX * Math.max(0, pb.children.length - 1);   // the flex gap
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
       let narrow = false;
       // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
-      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F, side: c.classList.contains('pp-side') }; });
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true;
+        // ah: beside its answer line, a drawing adds only what it is taller than the line
+        const ah = c.classList.contains('pbside') ? c.querySelector(':scope > .pp-fig').nextElementSibling.getBoundingClientRect().height : -1;
+        return { c, rest: c.getBoundingClientRect().height, F, ah, side: c.classList.contains('pp-side') }; });
+      const add = (x, v) => x.ah >= 0 ? Math.max(0, v - x.ah) : v;
       const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
       /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
          held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
@@ -768,7 +893,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
          the drawings up to their full size: never blank space while a drawing could still grow. */
       const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
       const capOf = (x, f, capped) => x.side ? 1e9 : Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left); beside the question: no cap
-      const cardH = (x, h, capped) => { const fs = x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0); return x.side ? Math.max(x.rest, fs + 6 * PX) : x.rest + fs; };
+      const cardH = (x, h, capped) => { const fs = x.F.reduce((s2, f) => s2 + (x.side ? figH(f, h, capOf(x, f, capped)) : add(x, figH(f, h, capOf(x, f, capped)))), 0); return x.side ? Math.max(x.rest, fs + 6 * PX) : x.rest + fs; };
       const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
         const h1 = Math.max(...r.map(x => cardH(x, h, capped))); return a + h1 - h0; }, 0);
       const room = pb.clientHeight, fits = total(0, true) <= room + 1;
@@ -787,9 +912,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
       const nG = pg.querySelectorAll('.pbody > .grid:not(.gf)').length;
       const combos = nG && nG <= 4 ? [...Array(1 << nG).keys()].map(k => [...Array(nG).keys()].map(i => (k >> i) & 1 ? 3 : 2)) : [2, 3];
-      let r = null, c0 = combos[0];
-      for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
-      return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
+      // the quick facts 4 to a row, or 3 when their boxes would not fit beside the fact (G1 and G2: 1.5 cm boxes)
+      let r = null, c0 = combos[0], f0 = young ? 3 : 4;
+      for (const fc of young ? [3] : [4, 3]) for (const c of combos) { const x = lay(pg, c, fc);
+        if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02)) || (!x.ok && !r.ok && x.need < r.need - 1)) { r = x; c0 = c; f0 = fc; } }
+      return Object.assign(lay(pg, c0, f0), { cols: (Array.isArray(c0) ? c0.join('') : c0) + (f0 === 3 && !young ? 'f3' : '') }); };
     const first = pagesEl.querySelector('.page');
     /* a last step before a second page (Tim, 4 Dec: "we can make the text slightly smaller to fit if needed"): the
        question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
@@ -804,7 +931,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       }
       if (tk === 1) st.remove();
     }
-    if (!best(first).ok) {
+    const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
+    // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
+    window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),
+      cards: [...b.querySelectorAll(':scope > .pp-card')].map(c => ({ n: (c.querySelector('.pp-n, .pp-num') || {}).textContent || '', h_mm: +(c.getBoundingClientRect().height / PX).toFixed(1),
+        w_mm: +(c.getBoundingClientRect().width / PX).toFixed(1), minw: +c.dataset.minw || 0, fact: c.dataset.fact || '', full: c.classList.contains('full'),
+        figs: [...c.querySelectorAll('.pp-fig, .pp-circle.pcx')].map(f => +(f.getBoundingClientRect().height / PX).toFixed(1)) })) })) };
+    if (!r1.ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
       // repeats its bar; every later page has the title line and the footer
       const cards = [...first.querySelectorAll('.pp-card')];
@@ -886,6 +1019,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
   }
 
   /* ---------------------------------------------------------------- go */
+  // the words check (lessons/_kit/tests/check_prompt_text.js, under Node with a small DOM): it gets the functions that
+  // build a question's words and nothing else runs. No page sets window.__paperCheck.
+  if (typeof window.__paperCheck === 'function') { window.__paperCheck({ forms, pickItem, card, plain }); return; }
   // second run, at the end of the written page: the player is loaded
   if (document.currentScript && document.currentScript.dataset.after) {
     const L = window.LESSON || {};

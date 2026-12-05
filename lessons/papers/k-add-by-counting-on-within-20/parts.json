@@ -3,11 +3,29 @@
  "lesson": "k-add-by-counting-on-within-20",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-add-by-counting-on-within-20/warmup-core.json",
+    "support": "lessons/papers/k-add-by-counting-on-within-20/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-add-by-counting-on-within-20/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-add-by-counting-on-within-20/homework-core.json",
+    "support": "lessons/papers/k-add-by-counting-on-within-20/homework-support.json"
    }
   }
  ]

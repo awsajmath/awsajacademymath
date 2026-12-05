@@ -3,11 +3,29 @@
  "lesson": "k-months-of-the-year",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-months-of-the-year/warmup-core.json",
+    "support": "lessons/papers/k-months-of-the-year/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-months-of-the-year/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-months-of-the-year/homework-core.json",
+    "support": "lessons/papers/k-months-of-the-year/homework-support.json"
    }
   }
  ]

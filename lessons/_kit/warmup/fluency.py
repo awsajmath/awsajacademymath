@@ -261,13 +261,17 @@ G3_PLUS = [(0, 0, 'through10s', {}, 'Add and subtract through 10s (G2 step)', 'B
            (0, 0, 'addtens', {}, 'Add and subtract 10s (G2 step)', 'Bee Y3 S2·B2')]
 GAPS = [1, 2, 4, 8, 16]
 PAPERS = {('warm', False): 6, ('warm', True): 4, ('home', False): 8, ('home', True): 6}
+# PK4 and K homework Facts (Tim, 5 Dec: the paper must fit ONE printed page, 9 questions Core and 7 Support). Core 5
+# (+ 3 This year + 1 Before = 9): Core facts are compact, 3 to a row, while a Before card is a whole review card.
+# Support 2 (+ 3 + 2 = 7): Support facts carry pictures (ten frames, part-whole) that often span 2 columns.
+HOME_SMALL = {False: 5, True: 2}
 
 
 def _small(g): return g in ('PK', 'K')
 
 
 def paper_n(g, paper, support):
-    if paper == 'home' and _small(g): return 4 if support else 6
+    if paper == 'home' and _small(g): return HOME_SMALL[support]
     return PAPERS[(paper, support)]
 
 

@@ -3,11 +3,29 @@
  "lesson": "pk-compare-mass-spring",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compare-mass-spring/warmup-core.json",
+    "support": "lessons/papers/pk-compare-mass-spring/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-compare-mass-spring/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-compare-mass-spring/homework-core.json",
+    "support": "lessons/papers/pk-compare-mass-spring/homework-support.json"
    }
   }
  ]

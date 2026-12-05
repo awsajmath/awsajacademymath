@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-problem-solving-across-strands",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-problem-solving-across-strands/warmup-core.json",
+    "support": "lessons/papers/g5-problem-solving-across-strands/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-problem-solving-across-strands/homework-core.json",
+    "support": "lessons/papers/g5-problem-solving-across-strands/homework-support.json"
+   }
+  }
+ ]
+}

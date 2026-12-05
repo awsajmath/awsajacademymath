@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-four-operations-with-mass",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-four-operations-with-mass/warmup-core.json",
+    "support": "lessons/papers/g1-four-operations-with-mass/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-four-operations-with-mass/homework-core.json",
+    "support": "lessons/papers/g1-four-operations-with-mass/homework-support.json"
+   }
+  }
+ ]
+}

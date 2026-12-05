@@ -3,11 +3,29 @@
  "lesson": "pk-compare-capacity",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compare-capacity/warmup-core.json",
+    "support": "lessons/papers/pk-compare-capacity/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-compare-capacity/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-compare-capacity/homework-core.json",
+    "support": "lessons/papers/pk-compare-capacity/homework-support.json"
    }
   }
  ]

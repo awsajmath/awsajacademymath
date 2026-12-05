@@ -3,11 +3,29 @@
  "lesson": "pk-play-with-and-build-doubles",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-play-with-and-build-doubles/warmup-core.json",
+    "support": "lessons/papers/pk-play-with-and-build-doubles/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-play-with-and-build-doubles/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-play-with-and-build-doubles/homework-core.json",
+    "support": "lessons/papers/pk-play-with-and-build-doubles/homework-support.json"
    }
   }
  ]

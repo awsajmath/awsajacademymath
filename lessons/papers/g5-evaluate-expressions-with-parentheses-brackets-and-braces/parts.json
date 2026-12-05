@@ -3,11 +3,29 @@
  "lesson": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-evaluate-expressions-with-parentheses-brackets-and-braces/warmup-core.json",
+    "support": "lessons/papers/g5-evaluate-expressions-with-parentheses-brackets-and-braces/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-evaluate-expressions-with-parentheses-brackets-and-braces/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-evaluate-expressions-with-parentheses-brackets-and-braces/homework-core.json",
+    "support": "lessons/papers/g5-evaluate-expressions-with-parentheses-brackets-and-braces/homework-support.json"
    }
   }
  ]

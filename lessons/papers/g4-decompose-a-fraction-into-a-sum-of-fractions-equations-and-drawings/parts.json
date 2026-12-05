@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/warmup-core.json",
+    "support": "lessons/papers/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/homework-core.json",
+    "support": "lessons/papers/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/homework-support.json"
+   }
+  }
+ ]
+}

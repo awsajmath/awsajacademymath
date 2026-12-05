@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 10,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-compare-numbers-to-10/warmup-core.json",
     "support": "lessons/papers/pk-compare-numbers-to-10/warmup-support.json"
@@ -22,7 +22,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-compare-numbers-to-10/homework-core.json",
     "support": "lessons/papers/pk-compare-numbers-to-10/homework-support.json"

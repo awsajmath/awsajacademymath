@@ -22,7 +22,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 12,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-order-objects-and-numbers/homework-core.json",
     "support": "lessons/papers/k-order-objects-and-numbers/homework-support.json"

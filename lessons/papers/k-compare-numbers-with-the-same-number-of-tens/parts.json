@@ -3,11 +3,29 @@
  "lesson": "k-compare-numbers-with-the-same-number-of-tens",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/warmup-core.json",
+    "support": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/homework-core.json",
+    "support": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/homework-support.json"
    }
   }
  ]

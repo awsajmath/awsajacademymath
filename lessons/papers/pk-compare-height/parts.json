@@ -3,11 +3,29 @@
  "lesson": "pk-compare-height",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compare-height/warmup-core.json",
+    "support": "lessons/papers/pk-compare-height/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-compare-height/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-compare-height/homework-core.json",
+    "support": "lessons/papers/pk-compare-height/homework-support.json"
    }
   }
  ]

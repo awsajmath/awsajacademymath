@@ -3,11 +3,29 @@
  "lesson": "pk-explore-length",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-explore-length/warmup-core.json",
+    "support": "lessons/papers/pk-explore-length/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-explore-length/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-explore-length/homework-core.json",
+    "support": "lessons/papers/pk-explore-length/homework-support.json"
    }
   }
  ]

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-the-equivalence-of-a-half-and-two-quarters/warmup-core.json",
+    "support": "lessons/papers/g1-recognise-the-equivalence-of-a-half-and-two-quarters/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-the-equivalence-of-a-half-and-two-quarters/homework-core.json",
+    "support": "lessons/papers/g1-recognise-the-equivalence-of-a-half-and-two-quarters/homework-support.json"
+   }
+  }
+ ]
+}

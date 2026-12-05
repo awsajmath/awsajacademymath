@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-volume-of-composite-solids",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-volume-of-composite-solids/warmup-core.json",
+    "support": "lessons/papers/g5-volume-of-composite-solids/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-volume-of-composite-solids/homework-core.json",
+    "support": "lessons/papers/g5-volume-of-composite-solids/homework-support.json"
+   }
+  }
+ ]
+}

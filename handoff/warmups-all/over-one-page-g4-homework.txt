@@ -1,0 +1,9 @@
+# G4 homework papers over one page at commit d8cc93106: 8 of 300 (homework-core 8). Every paper is in pagecount-g4-homework-all.txt.
+g4-translation/homework-core 2 12
+g4-compare-calculations/homework-core 2 11
+g4-read-and-plot-coordinates/homework-core 2 10
+g4-draw-lines-and-angles-accurately/homework-core 2 9
+g4-order-fractions-less-than-1/homework-core 2 9
+g4-calculate-with-timetables/homework-core 2 3
+g4-estimate-area/homework-core 2 3
+g4-measure-angles-up-to-180/homework-core 2 3

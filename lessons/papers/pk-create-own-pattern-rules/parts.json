@@ -3,11 +3,29 @@
  "lesson": "pk-create-own-pattern-rules",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-create-own-pattern-rules/warmup-core.json",
+    "support": "lessons/papers/pk-create-own-pattern-rules/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-create-own-pattern-rules/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-create-own-pattern-rules/homework-core.json",
+    "support": "lessons/papers/pk-create-own-pattern-rules/homework-support.json"
    }
   }
  ]

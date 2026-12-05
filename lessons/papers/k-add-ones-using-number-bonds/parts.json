@@ -3,11 +3,29 @@
  "lesson": "k-add-ones-using-number-bonds",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-add-ones-using-number-bonds/warmup-core.json",
+    "support": "lessons/papers/k-add-ones-using-number-bonds/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-add-ones-using-number-bonds/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-add-ones-using-number-bonds/homework-core.json",
+    "support": "lessons/papers/k-add-ones-using-number-bonds/homework-support.json"
    }
   }
  ]

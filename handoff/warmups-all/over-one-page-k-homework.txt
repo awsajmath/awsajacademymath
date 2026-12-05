@@ -1,0 +1,10 @@
+# K homework papers over one page at commit d8cc93106: 9 of 238 (homework-core 6, homework-support 3). Every paper is in pagecount-k-homework-all.txt.
+k-part-whole-model/homework-core 2 19
+k-part-whole-model/homework-support 2 14
+k-tell-the-time-to-the-half-hour/homework-support 2 11
+k-count-backwards-within-10/homework-core 2 9
+k-count-objects-from-a-larger-group/homework-core 2 7
+k-count-objects/homework-core 2 7
+k-the-number-line-to-50/homework-support 2 5
+k-patterns-with-2d-and-3d-shapes/homework-core 2 4
+k-use-a-number-line-to-20/homework-core 2 1

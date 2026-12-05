@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-make-equal-groups",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-make-equal-groups/warmup-core.json",
+    "support": "lessons/papers/g1-make-equal-groups/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-make-equal-groups/homework-core.json",
+    "support": "lessons/papers/g1-make-equal-groups/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-introduction-to-long-division",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-introduction-to-long-division/warmup-core.json",
+    "support": "lessons/papers/g5-introduction-to-long-division/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-introduction-to-long-division/homework-core.json",
+    "support": "lessons/papers/g5-introduction-to-long-division/homework-support.json"
+   }
+  }
+ ]
+}

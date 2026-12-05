@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 9,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-build-numbers-beyond-10-10-13/warmup-core.json",
     "support": "lessons/papers/pk-build-numbers-beyond-10-10-13/warmup-support.json"

@@ -3,11 +3,29 @@
  "lesson": "g5-multiply-fractions-by-integers",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-fractions-by-integers/warmup-core.json",
+    "support": "lessons/papers/g5-multiply-fractions-by-integers/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-multiply-fractions-by-integers/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-fractions-by-integers/homework-core.json",
+    "support": "lessons/papers/g5-multiply-fractions-by-integers/homework-support.json"
    }
   }
  ]

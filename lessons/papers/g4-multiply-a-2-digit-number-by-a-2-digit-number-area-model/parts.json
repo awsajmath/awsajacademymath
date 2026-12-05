@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/warmup-core.json",
+    "support": "lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/homework-core.json",
+    "support": "lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/homework-support.json"
+   }
+  }
+ ]
+}

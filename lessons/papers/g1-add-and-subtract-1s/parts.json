@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-add-and-subtract-1s",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-add-and-subtract-1s/warmup-core.json",
+    "support": "lessons/papers/g1-add-and-subtract-1s/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-add-and-subtract-1s/homework-core.json",
+    "support": "lessons/papers/g1-add-and-subtract-1s/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-introduce-the-multiplication-symbol",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-introduce-the-multiplication-symbol/warmup-core.json",
+    "support": "lessons/papers/g1-introduce-the-multiplication-symbol/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-introduce-the-multiplication-symbol/homework-core.json",
+    "support": "lessons/papers/g1-introduce-the-multiplication-symbol/homework-support.json"
+   }
+  }
+ ]
+}

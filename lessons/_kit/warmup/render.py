@@ -206,27 +206,53 @@ def row_sizes(facts, size, card_mm):
     return bx, fs
 
 
+def fact_pic_svg(f):
+    """The picture for a quick fact (a count fact's dots, a Support fact's ten frames), or '' for none."""
+    if not (f.get('pic') or f.get('form') == 'count'): return ''
+    from . import items as I
+    p = f.get('pic') or ('dots', int(f['answer']))
+    k = p[0]
+    if k == 'dots': s = I.dot_card(p[1])
+    elif k == 'frame': s = I.svg.ten_frame(p[1], 16)
+    elif k == 'line': s = I.svg.dots(p[1], 5, 11, 28)
+    elif k == 'frame2': s = I.ten_frame_two(p[1], p[2], 16)
+    elif k == 'framex': s = I.ten_frame_cross(p[1], p[2], 16)
+    elif k == 'frames': s = I.frames_row(p[1], 12)
+    elif k == 'frames2': s = I.svg.side_by_side(I.ten_frame_two(p[1], 0, 11), I.ten_frame_two(0, p[2], 11), gap=4)
+    elif k == 'b10': s = I.svg.base10_hto(0, p[1], p[2], s=5)
+    elif k == 'array': s = I.svg.dot_array(p[1], p[2], 6, 15)
+    else: s = ''
+    return s
+
+
+def fact_pic_paper(f, young):
+    """A quick fact's picture for the paper player, drawn small so the fact stays a card in the facts grid: (svg sized at
+    its print size, its height in mm), or ('', 0). 18 mm tall (PK4 and K count dots 20 mm: every mm of a picture adds to
+    its row of facts), and no wider than one facts column (40 mm; PK4 and K 52 mm), so a long dot row is shorter. Two ten
+    frames side by side and base-ten blocks may take two columns (88 mm; PK4 and K 120 mm), and so may a fact the scheduler
+    puts on 2 columns (pic_span 2, PK4 and K: a long dot row back at its 20 mm, at most 85 mm wide, its box beside it)."""
+    s = fact_pic_svg(f)
+    m = re.match(r'(<svg\b[^>]*?\bwidth=")([\d.]+)("[^>]*?\bheight=")([\d.]+)(")', s)
+    if not m: return s, 0
+    ar = float(m.group(2)) / float(m.group(4))
+    k = (f.get('pic') or ('dots',))[0]
+    h = 20 if young and k == 'dots' else 18
+    wmax = (120 if young else 88) if k in ('frames', 'frames2', 'b10') else (52 if young else 40)
+    if young and f.get('pic_span', 1) > 1: wmax = max(wmax, 85)
+    h = round(min(h, wmax / ar), 1)
+    px = 96 / 25.4
+    s = f'{m.group(1)}{h * ar * px:.0f}{m.group(3)}{h * px:.0f}{m.group(5)}' + s[m.end():]
+    return s, h
+
+
 def fact_card(i, f, size, key, card_mm, pich=46, bx=None, fs=None):
     ans = f['answer']
     nd = ndig(ans)
     bx = bx or min(size, (card_mm - 3) / max(nd, 1))
     txt = fact_html(f, bx)
     pic = ''
-    if f.get('pic') or f.get('form') == 'count':
-        from . import items as I
-        p = f.get('pic') or ('dots', int(ans))
-        k = p[0]
-        if k == 'dots': s = I.dot_card(p[1])
-        elif k == 'frame': s = I.svg.ten_frame(p[1], 16)
-        elif k == 'line': s = I.svg.dots(p[1], 5, 11, 28)
-        elif k == 'frame2': s = I.ten_frame_two(p[1], p[2], 16)
-        elif k == 'framex': s = I.ten_frame_cross(p[1], p[2], 16)
-        elif k == 'frames': s = I.frames_row(p[1], 12)
-        elif k == 'frames2': s = I.svg.side_by_side(I.ten_frame_two(p[1], 0, 11), I.ten_frame_two(0, p[2], 11), gap=4)
-        elif k == 'b10': s = I.svg.base10_hto(0, p[1], p[2], s=5)
-        elif k == 'array': s = I.svg.dot_array(p[1], p[2], 6, 15)
-        else: s = ''
-        if s: pic = f'<div class="vis" style="margin:0 0 1mm">{fit_svg(s, card_mm * 3.2, pich * (1.5 if f.get("form") == "count" else 1))}</div>'
+    s = fact_pic_svg(f)
+    if s: pic = f'<div class="vis" style="margin:0 0 1mm">{fit_svg(s, card_mm * 3.2, pich * (1.5 if f.get("form") == "count" else 1))}</div>'
     if fs is None:
         vis_len = len(re.sub(r'<[^>]+>', '', txt or ''))
         fs = min(24, int(card_mm * 3.6 / max(4, vis_len * .52))) if txt else 24
@@ -358,7 +384,7 @@ def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
     elif t == 'circle':
         if all(str(o).lstrip().startswith('<svg') for o in a['options']):
             comp = composite(a['options'], a['right'], key, box_aspect, stack=True if a.get('stack') else None)
-            body = q + f'<div class="comp">{fit_svg(comp, maxw, h_px)}</div>'
+            body = q + pic + f'<div class="comp">{fit_svg(comp, maxw, h_px * (.7 if pic else 1))}</div>'   # keep the item's own picture
         else:
             cells = ''
             for i, o in enumerate(a['options']):
@@ -510,7 +536,7 @@ def sources(kind, P):
 def _fact_item(n, f, slug, kind):
     e, form = f['expr'], f.get('form', '')
     if form.startswith('div'):
-        a, b = e; prompt = f'{a} ÷ {b} ='
+        a, b = e; prompt = f'{a:,} ÷ {b:,} ='
         display = {'div-sign': 'sign', 'div-bar': 'fraction-bar', 'div-bracket': 'long-division-bracket'}[form]
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
@@ -520,7 +546,7 @@ def _fact_item(n, f, slug, kind):
         # sentence twice (the prompt and its answer line). No blank ("100 more than 971"): the box after it.
         line = e.replace('□', '___').strip()
         if line.endswith('= ___') and line.count('___') == 1: prompt, display = line[:-4].rstrip(), 'sign'
-        elif '___' in line: prompt, display = 'Fill in the box.', 'sentence'
+        elif '___' in line: prompt, display = ('Write <, > or =.' if str(f['answer']) in ('<', '>', '=') else 'Fill in the box.'), 'sentence'
         else: prompt, display = line, 'sign'
     else:
         prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
@@ -531,6 +557,10 @@ def _fact_item(n, f, slug, kind):
           'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display == 'sentence' else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
+    svg, ph = fact_pic_paper(f, slug.split('-')[0] in ('pk', 'k'))
+    if svg: it['svg'] = svg
+    if ph: it['pic_mm'] = ph          # the player draws it this tall inside the facts grid (PK4 to G2: beside the box when both fit)
+    if ph and f.get('pic_span', 1) > 1: it['pic_span'] = f['pic_span']   # the scheduler's choice (scheduler._widen_facts): 2 columns, the box beside the picture
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
@@ -554,6 +584,8 @@ def _item(n, c, slug, kind):
             it['answer_full'] = ans_text(c)
     elif t == 'fraction':
         it.update(kind='fraction', answer=a['value'], paper_answer=a['value'])
+        m = re.match(r'\s*(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)\s*$', str(a['value']))
+        if m: it['frac_boxes'] = [len(m.group(1) or ''), len(m.group(2)), len(m.group(3))]   # whole, top, bottom: stacked boxes
     elif t == 'work':
         it.update(kind={'circle': 'circle', 'number': 'number'}.get(a['kind'], 'text'), work=a['work'], answer=a['value'],
                   paper_answer=a['value'], answer_full=a['full'])
@@ -619,6 +651,27 @@ def paper_json(kind, X, slug):
             'sections': sections}
 
 
+# US spelling (handoff rules) for text the papers print; many lesson titles keep UK spelling ("Recognise a half"), and
+# their slugs and links keep it too (never inside a word joined by - or /, so URLs and slugs are untouched)
+_US = {'recognise': 'recognize', 'recognised': 'recognized', 'recognising': 'recognizing', 'subitise': 'subitize',
+       'subitising': 'subitizing', 'unitising': 'unitizing', 'visualise': 'visualize', 'organise': 'organize',
+       'analogue': 'analog', 'millilitres': 'milliliters', 'millilitre': 'milliliter', 'litres': 'liters', 'litre': 'liter',
+       'centimetres': 'centimeters', 'centimetre': 'centimeter', 'kilometres': 'kilometers', 'kilometre': 'kilometer',
+       'millimetres': 'millimeters', 'millimetre': 'millimeter', 'metres': 'meters', 'metre': 'meter', 'colour': 'color',
+       'colours': 'colors', 'centre': 'center', 'favourite': 'favorite', 'grey': 'gray', 'neighbour': 'neighbor'}
+_US_RE = re.compile(r'(?<![\w/-])(' + '|'.join(sorted(_US, key=len, reverse=True)) + r')(?![\w/-])', re.I)
+
+
+def us_spell(x, key=None):
+    """x with UK spellings in its printed text made US; ids, slugs, links and file paths left as they are."""
+    if isinstance(x, str):
+        if key in ('url', 'src', 'html', 'slug', 'id', 'lesson'): return x
+        return _US_RE.sub(lambda m: (lambda w: w[0].upper() + w[1:] if m.group(1)[0].isupper() else w)(_US[m.group(1).lower()]), x)
+    if isinstance(x, list): return [us_spell(v) for v in x]
+    if isinstance(x, dict): return {k: us_spell(v, k) for k, v in x.items()}
+    return x
+
+
 def strip_svg(it):
     """Item JSON for the player: pictures stay as SVG strings; nothing else is HTML."""
     return it
@@ -639,7 +692,7 @@ def build(slug, out=OUT, week=None, folder=None):
     for lv in ('Core', 'Support'):
         for kind, X in (('warm-up', Wp[lv]), ('homework', Hp[lv])):
             fn = f'{"warmup" if kind == "warm-up" else "homework"}-{lv.lower()}.json'
-            json.dump(paper_json(kind, X, slug), open(os.path.join(d, fn), 'w', encoding='utf-8'),
+            json.dump(us_spell(paper_json(kind, X, slug)), open(os.path.join(d, fn), 'w', encoding='utf-8'),
                       ensure_ascii=False, separators=(',', ':'))
     return d
 

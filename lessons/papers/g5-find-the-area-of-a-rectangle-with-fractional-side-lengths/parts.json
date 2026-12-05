@@ -3,11 +3,29 @@
  "lesson": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/warmup-core.json",
+    "support": "lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/homework-core.json",
+    "support": "lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/homework-support.json"
    }
   }
  ]

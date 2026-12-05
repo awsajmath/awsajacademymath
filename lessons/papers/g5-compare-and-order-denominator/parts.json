@@ -3,11 +3,29 @@
  "lesson": "g5-compare-and-order-denominator",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-denominator/warmup-core.json",
+    "support": "lessons/papers/g5-compare-and-order-denominator/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-compare-and-order-denominator/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-compare-and-order-denominator/homework-core.json",
+    "support": "lessons/papers/g5-compare-and-order-denominator/homework-support.json"
    }
   }
  ]

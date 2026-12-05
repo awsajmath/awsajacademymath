@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-square-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-square-numbers/warmup-core.json",
+    "support": "lessons/papers/g4-square-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-square-numbers/homework-core.json",
+    "support": "lessons/papers/g4-square-numbers/homework-support.json"
+   }
+  }
+ ]
+}

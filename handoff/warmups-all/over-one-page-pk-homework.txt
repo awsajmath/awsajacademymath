@@ -1,0 +1,13 @@
+# PK homework papers over one page at commit d8cc93106: 12 of 220 (homework-core 12). Every paper is in pagecount-pk-homework-all.txt.
+pk-give-instructions-to-build/homework-core 2 20
+pk-copy-and-continue-simple-patterns/homework-core 2 9
+pk-create-own-maps-from-familiar-places/homework-core 2 9
+pk-compare-height/homework-core 2 6
+pk-explore-height/homework-core 2 6
+pk-continue-patterns-beyond-10-10-13/homework-core 2 4
+pk-copy-and-continue-patterns/homework-core 2 4
+pk-create-own-maps-and-plans-from-story-situations/homework-core 2 4
+pk-create-simple-patterns/homework-core 2 4
+pk-take-away/homework-core 2 4
+pk-verbal-counting-patterns/homework-core 2 3
+pk-build-numbers-beyond-10-14-20/homework-core 2 2

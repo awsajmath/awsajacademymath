@@ -64,7 +64,16 @@ def frames_row(n, cell=20):
     parts, left = [], n
     while left > 0:
         parts.append(svg.ten_frame(min(10, left), cell)); left -= 10
-    return svg.side_by_side(*parts, gap=10) if len(parts) > 1 else parts[0]
+    if len(parts) == 1: return parts[0]
+    # side by side in ONE <svg> (frames moved with <g transform>): the paper player counts every <svg> inside a picture
+    # choice as a choice of its own, so nested <svg>s made "the group with more" print 3 times too small
+    out, x, H = '', 0.0, 0.0
+    for s in parts:
+        w = float(re.search(r'width="([\d.]+)"', s).group(1)); h = float(re.search(r'height="([\d.]+)"', s).group(1))
+        out += f'<g transform="translate({x:g},0)">' + re.sub(r'^<svg[^>]*>|</svg>$', '', s) + '</g>'
+        x += w + 10; H = max(H, h)
+    W = x - 10
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:g} {H:g}" width="{W:g}" height="{H:g}">{out}</svg>'
 
 
 def dot_card(n, r=13):

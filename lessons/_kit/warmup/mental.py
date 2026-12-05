@@ -240,24 +240,24 @@ def make(skill, grade, rng, support=False):
     elif skill == 'mentalx':
         t, n = rng.randint(2, 5 if support else 9), rng.randint(2, 9)
         if rng.random() < .5:
-            show, ans = f'{t} × {n * 10} = □', t * n * 10; chk = f'{t} * {n * 10}'
+            show, ans = f'{t} × {fmt(n * 10)} = □', t * n * 10; chk = f'{t} * {n * 10}'
         else:
-            show, ans = f'{t * n * 10} ÷ {t} = □', n * 10; chk = f'{t * n * 10} / {t}'
+            show, ans = f'{fmt(t * n * 10)} ÷ {t} = □', n * 10; chk = f'{t * n * 10} / {t}'
         f = dict(show=show, answer=ans, chk=chk, steps=[S(f'Use the fact {t} × {n} = {t * n}.', f'{t} × {n}'), S(f'10 times bigger: {ans}.', fmt(ans))])
     elif skill == 'related':
         t, n = rng.randint(2, 9), rng.randint(2, 9)
         k = rng.choice([10, 100]) if not support else 10
         if rng.random() < .5:
-            show, ans, chk = f'{t * k} × {n} = □', t * k * n, f'{t * k} * {n}'
+            show, ans, chk = f'{fmt(t * k)} × {n} = □', t * k * n, f'{t * k} * {n}'
         else:
-            show, ans, chk = f'{t * n * k} ÷ {n} = □', t * k, f'{t * n * k} / {n}'
+            show, ans, chk = f'{fmt(t * n * k)} ÷ {n} = □', t * k, f'{t * n * k} / {n}'
         f = dict(show=show, answer=ans, chk=chk, steps=[S(f'Use the fact {t} × {n} = {t * n}.', f'{t} × {n}'), S(f'{k} times bigger: {fmt(ans)}.', fmt(ans))])
     elif skill == 'fracof':
         d = rng.choice([2, 3, 4, 5] if support or g == 'G3' else [3, 4, 5, 8, 10])
         num = 1 if g == 'G3' or support else rng.randint(1, d - 1)
         whole = d * rng.randint(2, 6 if support else 12)
         ans = whole // d * num
-        f = dict(show=f'{num}/{d} of {whole} = □', answer=ans, chk=f'frac({num}, {d}) * {whole}',
+        f = dict(show=f'{num}/{d} of {fmt(whole)} = □', answer=ans, chk=f'frac({num}, {d}) * {whole}',
                  steps=[S(f'Divide {whole} into {d} equal parts.', f'{whole} ÷ {d} = {whole // d}'),
                         S(f'Take {num} part{"s" if num > 1 else ""}.', f'{whole // d} × {num} = {ans}')])
     elif skill == 'factor':

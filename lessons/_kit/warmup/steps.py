@@ -30,7 +30,7 @@ def steps_fact(f):
     if form == 'count':
         return [S('Touch each dot and count.', f'1 … {a}'), S(f'There are {a}.', a)]
     if isinstance(e, tuple):
-        x, y = e
+        x, y = (f'{v:,}' if isinstance(v, int) else v for v in e)
         how = {'div-bar': f'The bar means divide: {x} ÷ {y}.', 'div-bracket': f'{y} outside, {x} inside: {x} ÷ {y}.'}.get(form, f'{x} ÷ {y}: how many {y}s make {x}?')
         return [S(how, f'{x} ÷ {y}'), S(f'Think of the times table: {y} × ? = {x}.', f'{y} × {a} = {x}'), S(f'{x} ÷ {y} = {a}.', a)]
     if form == 'seq':

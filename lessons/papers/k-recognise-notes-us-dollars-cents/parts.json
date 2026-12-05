@@ -3,11 +3,29 @@
  "lesson": "k-recognise-notes-us-dollars-cents",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-recognise-notes-us-dollars-cents/warmup-core.json",
+    "support": "lessons/papers/k-recognise-notes-us-dollars-cents/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-recognise-notes-us-dollars-cents/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-recognise-notes-us-dollars-cents/homework-core.json",
+    "support": "lessons/papers/k-recognise-notes-us-dollars-cents/homework-support.json"
    }
   }
  ]

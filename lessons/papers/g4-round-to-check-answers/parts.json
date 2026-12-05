@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-round-to-check-answers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-round-to-check-answers/warmup-core.json",
+    "support": "lessons/papers/g4-round-to-check-answers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-round-to-check-answers/homework-core.json",
+    "support": "lessons/papers/g4-round-to-check-answers/homework-support.json"
+   }
+  }
+ ]
+}

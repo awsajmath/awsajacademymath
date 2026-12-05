@@ -3,11 +3,29 @@
  "lesson": "k-measure-mass",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-measure-mass/warmup-core.json",
+    "support": "lessons/papers/k-measure-mass/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-measure-mass/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-measure-mass/homework-core.json",
+    "support": "lessons/papers/k-measure-mass/homework-support.json"
    }
   }
  ]

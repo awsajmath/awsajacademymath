@@ -3,11 +3,29 @@
  "lesson": "k-near-doubles",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-near-doubles/warmup-core.json",
+    "support": "lessons/papers/k-near-doubles/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-near-doubles/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-near-doubles/homework-core.json",
+    "support": "lessons/papers/k-near-doubles/homework-support.json"
    }
   }
  ]

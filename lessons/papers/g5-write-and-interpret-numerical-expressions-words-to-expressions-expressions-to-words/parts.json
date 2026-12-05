@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/warmup-core.json",
+    "support": "lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/homework-core.json",
+    "support": "lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/homework-support.json"
+   }
+  }
+ ]
+}

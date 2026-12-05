@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 9,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-find-6-7-and-8/warmup-core.json",
     "support": "lessons/papers/pk-find-6-7-and-8/warmup-support.json"

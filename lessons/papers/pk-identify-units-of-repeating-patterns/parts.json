@@ -3,11 +3,29 @@
  "lesson": "pk-identify-units-of-repeating-patterns",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-identify-units-of-repeating-patterns/warmup-core.json",
+    "support": "lessons/papers/pk-identify-units-of-repeating-patterns/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-identify-units-of-repeating-patterns/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-identify-units-of-repeating-patterns/homework-core.json",
+    "support": "lessons/papers/pk-identify-units-of-repeating-patterns/homework-support.json"
    }
   }
  ]

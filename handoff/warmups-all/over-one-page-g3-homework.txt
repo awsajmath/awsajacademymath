@@ -1,0 +1,5 @@
+# G3 homework papers over one page at commit d8cc93106: 4 of 288 (homework-core 4). Every paper is in pagecount-g3-homework-all.txt.
+g3-interpret-charts/homework-core 2 15
+g3-translate-on-a-grid/homework-core 2 12
+g3-describe-translation-on-a-grid/homework-core 2 8
+g3-understand-improper-fractions/homework-core 2 7

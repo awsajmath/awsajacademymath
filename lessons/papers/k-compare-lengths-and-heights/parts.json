@@ -3,11 +3,29 @@
  "lesson": "k-compare-lengths-and-heights",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-lengths-and-heights/warmup-core.json",
+    "support": "lessons/papers/k-compare-lengths-and-heights/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-compare-lengths-and-heights/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-compare-lengths-and-heights/homework-core.json",
+    "support": "lessons/papers/k-compare-lengths-and-heights/homework-support.json"
    }
   }
  ]

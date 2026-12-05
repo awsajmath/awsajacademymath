@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-mental-calculations-and-estimation",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-mental-calculations-and-estimation/warmup-core.json",
+    "support": "lessons/papers/g5-mental-calculations-and-estimation/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-mental-calculations-and-estimation/homework-core.json",
+    "support": "lessons/papers/g5-mental-calculations-and-estimation/homework-support.json"
+   }
+  }
+ ]
+}

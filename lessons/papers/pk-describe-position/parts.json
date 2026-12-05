@@ -3,11 +3,29 @@
  "lesson": "pk-describe-position",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-describe-position/warmup-core.json",
+    "support": "lessons/papers/pk-describe-position/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-describe-position/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-describe-position/homework-core.json",
+    "support": "lessons/papers/pk-describe-position/homework-support.json"
    }
   }
  ]

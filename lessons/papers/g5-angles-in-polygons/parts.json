@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-angles-in-polygons",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-angles-in-polygons/warmup-core.json",
+    "support": "lessons/papers/g5-angles-in-polygons/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-angles-in-polygons/homework-core.json",
+    "support": "lessons/papers/g5-angles-in-polygons/homework-support.json"
+   }
+  }
+ ]
+}

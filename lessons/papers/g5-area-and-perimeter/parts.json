@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-area-and-perimeter",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-area-and-perimeter/warmup-core.json",
+    "support": "lessons/papers/g5-area-and-perimeter/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-area-and-perimeter/homework-core.json",
+    "support": "lessons/papers/g5-area-and-perimeter/homework-support.json"
+   }
+  }
+ ]
+}

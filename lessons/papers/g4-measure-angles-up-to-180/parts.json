@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-measure-angles-up-to-180",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-measure-angles-up-to-180/warmup-core.json",
+    "support": "lessons/papers/g4-measure-angles-up-to-180/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-measure-angles-up-to-180/homework-core.json",
+    "support": "lessons/papers/g4-measure-angles-up-to-180/homework-support.json"
+   }
+  }
+ ]
+}

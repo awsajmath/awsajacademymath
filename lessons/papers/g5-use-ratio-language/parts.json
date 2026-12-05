@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-use-ratio-language",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-use-ratio-language/warmup-core.json",
+    "support": "lessons/papers/g5-use-ratio-language/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-use-ratio-language/homework-core.json",
+    "support": "lessons/papers/g5-use-ratio-language/homework-support.json"
+   }
+  }
+ ]
+}

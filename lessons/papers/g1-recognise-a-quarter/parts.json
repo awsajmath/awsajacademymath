@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-recognise-a-quarter",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-a-quarter/warmup-core.json",
+    "support": "lessons/papers/g1-recognise-a-quarter/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-a-quarter/homework-core.json",
+    "support": "lessons/papers/g1-recognise-a-quarter/homework-support.json"
+   }
+  }
+ ]
+}

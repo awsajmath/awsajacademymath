@@ -3,11 +3,29 @@
  "lesson": "k-full-and-empty",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-full-and-empty/warmup-core.json",
+    "support": "lessons/papers/k-full-and-empty/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-full-and-empty/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-full-and-empty/homework-core.json",
+    "support": "lessons/papers/k-full-and-empty/homework-support.json"
    }
   }
  ]

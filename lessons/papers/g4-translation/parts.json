@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-translation",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-translation/warmup-core.json",
+    "support": "lessons/papers/g4-translation/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-translation/homework-core.json",
+    "support": "lessons/papers/g4-translation/homework-support.json"
+   }
+  }
+ ]
+}

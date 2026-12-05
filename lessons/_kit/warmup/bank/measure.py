@@ -139,7 +139,7 @@ def sup(lv): return lv == 'Support'
 
 
 def key_clock(g, lv):
-    return G.index(g) <= G.index('G1') or (g == 'G2' and sup(lv))
+    return sup(lv) and G.index(g) <= G.index('G2')      # the key only on PK4 to G2 Support papers (handoff rules)
 
 
 # ---------------------------------------------------------------- LENGTH

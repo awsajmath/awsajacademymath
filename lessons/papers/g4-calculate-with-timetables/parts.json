@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-calculate-with-timetables",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-calculate-with-timetables/warmup-core.json",
+    "support": "lessons/papers/g4-calculate-with-timetables/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-calculate-with-timetables/homework-core.json",
+    "support": "lessons/papers/g4-calculate-with-timetables/homework-support.json"
+   }
+  }
+ ]
+}

@@ -3,11 +3,29 @@
  "lesson": "pk-my-day-and-night",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-my-day-and-night/warmup-core.json",
+    "support": "lessons/papers/pk-my-day-and-night/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 2,
    "levels": {
     "core": "lessons/papers/pk-my-day-and-night/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-my-day-and-night/homework-core.json",
+    "support": "lessons/papers/pk-my-day-and-night/homework-support.json"
    }
   }
  ]

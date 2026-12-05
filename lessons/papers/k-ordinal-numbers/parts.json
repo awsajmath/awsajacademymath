@@ -3,11 +3,29 @@
  "lesson": "k-ordinal-numbers",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-ordinal-numbers/warmup-core.json",
+    "support": "lessons/papers/k-ordinal-numbers/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-ordinal-numbers/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-ordinal-numbers/homework-core.json",
+    "support": "lessons/papers/k-ordinal-numbers/homework-support.json"
    }
   }
  ]

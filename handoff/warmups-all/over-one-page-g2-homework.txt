@@ -1,0 +1,15 @@
+# G2 homework papers over one page at commit d8cc93106: 14 of 298 (homework-core 12, homework-support 2). Every paper is in pagecount-g2-homework-all.txt.
+g2-show-measurement-data-on-a-line-plot/homework-core 2 21
+g2-draw-bar-charts/homework-support 2 17
+g2-record-the-measurement-data-in-a-table/homework-core 2 14
+g2-draw-bar-charts/homework-core 2 11
+g2-tell-the-time-to-the-minute/homework-core 2 9
+g2-interpret-bar-charts/homework-support 2 8
+g2-interpret-pictograms/homework-core 2 5
+g2-partition-the-whole/homework-core 2 5
+g2-equivalent-fractions-on-a-number-line/homework-core 2 4
+g2-tell-the-time-to-5-minutes/homework-core 2 4
+g2-fractions-and-scales/homework-core 2 1
+g2-understand-the-numerators-of-non-unit-fractions/homework-core 2 1
+g2-read-time-on-a-digital-clock/homework-core 2 0
+g2-measure-in-centimetres-and-millimetres/homework-core 2 -3

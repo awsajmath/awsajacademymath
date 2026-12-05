@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-estimate-area",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-estimate-area/warmup-core.json",
+    "support": "lessons/papers/g4-estimate-area/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-estimate-area/homework-core.json",
+    "support": "lessons/papers/g4-estimate-area/homework-support.json"
+   }
+  }
+ ]
+}

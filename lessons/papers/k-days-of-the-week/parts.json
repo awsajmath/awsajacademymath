@@ -3,11 +3,29 @@
  "lesson": "k-days-of-the-week",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-days-of-the-week/warmup-core.json",
+    "support": "lessons/papers/k-days-of-the-week/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-days-of-the-week/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-days-of-the-week/homework-core.json",
+    "support": "lessons/papers/k-days-of-the-week/homework-support.json"
    }
   }
  ]

@@ -29,10 +29,17 @@ def norm(s):
 
 
 def _split(q):
-    """(prompt words, the rest as the work HTML)."""
+    """(prompt words, the rest as the work HTML).
+
+    One sentence with its box in the middle and words after it ("Start measuring at <box> on a ruler.", no line or
+    drawing in the question) stays one sentence: the prompt is "Fill in the box." and the sentence is the answer line
+    (5 Dec: it printed "Start measuring at" with the box squeezed beside it and "on a ruler." after the box)."""
     m = re.search(r'<(div|p|span|svg|br)\b', q)
     head, rest = (q[:m.start()], q[m.start():]) if m else (q, '')
     prompt = plain(head)
+    if prompt and re.match(r'<span class="box[^"]*"[^>]*></span>', rest) and not re.search(r'<(div|p|svg|br)\b', q) \
+            and len(re.findall(r'<span class="box', q)) == 1 and re.search(r'[A-Za-z]', plain(re.sub(r'^<span[^>]*></span>', '', rest))):
+        return 'Fill in the box.', f'<p class="big">{q.strip()}</p>'
     if not prompt and rest:                               # the words are inside the first line
         m2 = re.match(r'\s*<p[^>]*>(.*?)</p>', rest, re.S)
         if m2 and '<span class="box' not in m2.group(1) and '<svg' not in m2.group(1):
@@ -160,6 +167,22 @@ def shared_clocks(it, key=False):
         for pat, f in ((r"\b(\d{1,2}) o'clock", lambda n: (n, 0)), (r'\bhalf past (\d{1,2})\b', lambda n: (n, 30)),
                        (r'\bquarter past (\d{1,2})\b', lambda n: (n, 15)), (r'\bquarter to (\d{1,2})\b', lambda n: ((n - 2) % 12 + 1, 45))):
             times += [tuple(f'{x:02d}' if i else str(x) for i, x in enumerate(f(int(g)))) for g in re.findall(pat, full)]
+    if len(svgs) == 1 and w.count('<svg') == 1 and len(set(times)) != 1:
+        # the answer is not a time ("20" with "minutes past 2", "2" with "o'clock" after the box): read the time from the
+        # clock's own hands, and use it only when the answer and the words around the box agree with it
+        hm = _hands(svgs[0].group(0))
+        if hm:
+            text = re.sub(r'<svg\b.*?</svg>', ' ', w, flags=re.S); text = re.sub(r'<[^>]+>', ' ', text)
+            ans = re.findall(r'\d+', full)
+            past = re.findall(r'past (\d{1,2})\b', text); to = re.findall(r'\bto (\d{1,2})\b', text)
+            h0, m0 = hm
+            ok = (past and int(past[0]) == h0 and ans == [str(m0)]) or \
+                 (to and int(to[0]) == h0 % 12 + 1 and ans == [str(60 - m0)]) or \
+                 (m0 == 0 and ans == [str(h0)]) or ('half past' in text and m0 == 30 and ans == [str(h0)]) or \
+                 ('quarter past' in text and m0 == 15 and ans == [str(h0)]) or \
+                 ('quarter to' in text and m0 == 45 and ans == [str(h0 % 12 + 1)]) or \
+                 (ans and len(ans) == 2 and int(ans[0]) == h0 and int(ans[1]) == m0)
+            if ok: times = [(str(h0), f'{m0:02d}')]
     if len(svgs) != 1 or len(set(times)) != 1 or w.count('<svg') != 1: return it
     h, m = int(times[0][0]), int(times[0][1])
     if not (0 <= h <= 24 and 0 <= m < 60): return it
@@ -169,4 +192,36 @@ def shared_clocks(it, key=False):
     g = svgs[0]
     it['answer']['work'] = w[:g.start()] + clock_svg(h % 12 or 12, m, key=key) + w[g.end():]
     it['min_h_mm'] = max(it.get('min_h_mm') or 0, 45)
+    it['shared_clock'] = True
     return it
+
+
+def has_own_clock(it):
+    """True when the card still shows a lesson's own clock drawing (not the shared clock)."""
+    w = (it.get('answer') or {}).get('work') or ''
+    return not it.get('shared_clock') and any(_is_clock(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', w, re.S))
+
+
+def _hands(svg):
+    """(hour 1 to 12, minute) read from a clock drawing's two hands (lines from the centre), or None."""
+    import math
+    c = re.search(r'<circle\b[^>]*\bcx="([\d.]+)"[^>]*\bcy="([\d.]+)"[^>]*\br="([\d.]+)"', svg)
+    if not c: return None
+    cx, cy, r = map(float, c.groups())
+    hands = []
+    for ln in re.finditer(r'<line\b([^>]*)/?>', svg):
+        a = dict(re.findall(r'\b(x1|y1|x2|y2)="(-?[\d.]+)"', ln.group(1)))
+        if len(a) != 4: continue
+        x1, y1, x2, y2 = (float(a[k]) for k in ('x1', 'y1', 'x2', 'y2'))
+        if math.hypot(x1 - cx, y1 - cy) > 3: x1, y1, x2, y2 = x2, y2, x1, y1
+        if math.hypot(x1 - cx, y1 - cy) > 3: continue
+        L = math.hypot(x2 - x1, y2 - y1)
+        if L < .2 * r: continue
+        hands.append((L, math.degrees(math.atan2(x2 - x1, -(y2 - y1))) % 360))
+    if len(hands) != 2: return None
+    (_, ah), (_, am) = sorted(hands)
+    m = round(am / 6) % 60
+    if abs((am - m * 6 + 180) % 360 - 180) > 2: return None
+    h = round(((ah - m * .5) % 360) / 30) % 12 or 12
+    if abs((ah - (h % 12) * 30 - m * .5 + 180) % 360 - 180) > 6: return None
+    return h, m

@@ -22,7 +22,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-understand-11-12-and-13/homework-core.json",
     "support": "lessons/papers/k-understand-11-12-and-13/homework-support.json"

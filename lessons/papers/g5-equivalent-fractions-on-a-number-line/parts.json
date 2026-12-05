@@ -3,11 +3,29 @@
  "lesson": "g5-equivalent-fractions-on-a-number-line",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-equivalent-fractions-on-a-number-line/warmup-core.json",
+    "support": "lessons/papers/g5-equivalent-fractions-on-a-number-line/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g5-equivalent-fractions-on-a-number-line/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-equivalent-fractions-on-a-number-line/homework-core.json",
+    "support": "lessons/papers/g5-equivalent-fractions-on-a-number-line/homework-support.json"
    }
   }
  ]

@@ -418,10 +418,11 @@ QNAME = {1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}
 UP = {'N': 'up', 'E': 'right', 'S': 'down', 'W': 'left'}
 
 
-def _turn_opts(start, q, cw, sup):
+def _turn_opts(start, q, cw, sup, said_way=True):
     i0 = D.DIRS.index(start)
     right = D.DIRS[(i0 + (q if cw else -q)) % 4]
-    if q == 1: wrong = [D.DIRS[(i0 + (-1 if cw else 1)) % 4], start if sup else D.DIRS[(i0 + 2) % 4]]
+    if q == 1 and not said_way: wrong = [D.DIRS[(i0 + 2) % 4], start]   # no way named: no arrow a quarter turn the other way
+    elif q == 1: wrong = [D.DIRS[(i0 + (-1 if cw else 1)) % 4], start if sup else D.DIRS[(i0 + 2) % 4]]
     elif q == 2: wrong = [D.DIRS[(i0 + 1) % 4], D.DIRS[(i0 - 1) % 4]]
     else: wrong = [D.DIRS[(i0 + (-3 if cw else 3)) % 4], D.DIRS[(i0 + 2) % 4]]
     return right, wrong, sorted([right] + wrong, key=D.DIRS.index)
@@ -456,8 +457,9 @@ def turnsize(grade, level, rng):
     q = rng.choice([1, 2] if sup else [1, 2, 3])
     cw = True if sup else rng.random() < .6
     start = 'N' if sup else rng.choice(D.DIRS)
-    right, wrong, opts = _turn_opts(start, q, cw, sup)
-    way = '' if sup else (' clockwise' if cw else ' counterclockwise')
+    right, wrong, opts = _turn_opts(start, q, cw, sup, said_way=not sup)
+    if sup: rng.shuffle(opts)                             # the right arrow is not always in the middle
+    way = '' if sup else (' clockwise' if cw else ' counterclockwise')   # Support: only one choice is a quarter turn
     return mk('turnsize', grade, level, f'The arrow points {UP[start]}. Circle it after a {QNAME[q]}{way}.',
               circle([D.arrow_only(o, 170, 170) for o in opts], opts.index(right)), '', focus=False,
               read=f'The arrow points {UP[start]}. It makes a {QNAME[q]}{way or " clockwise"}. Circle the arrow now.',

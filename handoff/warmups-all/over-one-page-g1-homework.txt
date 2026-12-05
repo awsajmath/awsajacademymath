@@ -1,0 +1,12 @@
+# G1 homework papers over one page at commit d8cc93106: 11 of 256 (homework-core 9, homework-support 2). Every paper is in pagecount-g1-homework-all.txt.
+g1-block-diagrams/homework-core 2 29
+g1-temperature/homework-core 2 18
+g1-interpret-pictograms-1-1/homework-core 2 13
+g1-interpret-pictograms-2-5-and-10/homework-core 2 6
+g1-order-lengths-and-heights/homework-support 2 6
+g1-order-lengths-and-heights/homework-core 2 4
+g1-block-diagrams/homework-support 2 3
+g1-describe-movement/homework-core 2 3
+g1-tell-time-to-the-hour/homework-core 2 3
+g1-estimate-numbers-on-a-number-line/homework-core 2 2
+g1-four-operations-with-lengths-and-heights/homework-core 2 2

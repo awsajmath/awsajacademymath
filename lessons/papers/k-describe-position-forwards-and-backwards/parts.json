@@ -3,11 +3,29 @@
  "lesson": "k-describe-position-forwards-and-backwards",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-forwards-and-backwards/warmup-core.json",
+    "support": "lessons/papers/k-describe-position-forwards-and-backwards/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/k-describe-position-forwards-and-backwards/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-forwards-and-backwards/homework-core.json",
+    "support": "lessons/papers/k-describe-position-forwards-and-backwards/homework-support.json"
    }
   }
  ]

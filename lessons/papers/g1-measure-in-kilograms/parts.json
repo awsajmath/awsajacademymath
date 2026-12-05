@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-measure-in-kilograms",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-measure-in-kilograms/warmup-core.json",
+    "support": "lessons/papers/g1-measure-in-kilograms/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-measure-in-kilograms/homework-core.json",
+    "support": "lessons/papers/g1-measure-in-kilograms/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-make-a-pound",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-make-a-pound/warmup-core.json",
+    "support": "lessons/papers/g1-make-a-pound/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-make-a-pound/homework-core.json",
+    "support": "lessons/papers/g1-make-a-pound/homework-support.json"
+   }
+  }
+ ]
+}
