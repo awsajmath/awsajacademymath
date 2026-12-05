@@ -143,3 +143,7 @@ html.aplus[data-theme=dark] #guide .g3sync{background:#2c2410;color:#F2E6C4}
 html.aplus[data-theme=dark] #guide details.gsupport.g3cv{background:#16261a;border-color:#4caf50}html.aplus[data-theme=dark] #guide details.gsupport.g3cv > summary{color:#E6EDF7}
 html.aplus[data-theme=dark] #guide .g3cvx{background:#1b2433;color:#E6EDF7}
 #guide details.gsupport.g3cv > summary::after{content:none}
+/* No writing access, Always show off (Tim, 5 Dec night): grey switch, knob on the left; it shows only under More help */
+#guide .g3np-off{background:#f4f4f2;border-color:#d0d0cc}
+#guide .g3sw[aria-checked="false"] .g3sw-k{background:#9a9a96}
+#guide .g3sw[aria-checked="false"] .g3sw-k::after{right:auto;left:3px}
