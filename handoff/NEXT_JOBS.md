@@ -94,6 +94,8 @@ Prompt:
 - warmups-all-2 (warm-ups and homework for every lesson, re-rendered on main; Phase B, homework to one page, in progress).
 - regen-practice-3 (sequence rule type, practice borrowing, True or False family, coverage 42% to 44%; questions in handoff/regen-practice-3/STATUS.md).
 
+Full ladder rule for 5, 5b, 5c: see SPED_ELL_DECISIONS "Easier / Harder: a full ladder for every problem".
+
 ## 5b. Regen coverage, number strands: four branches `regen-cover-cpv`, `-addsub`, `-fdp`, `-multdiv` (after job 5 regen check)
 Coverage today 3,533 / 7,960 (44%): CPV 1,192/2,836 (picture, choose, two-ask items), add/sub 641/1,493 (G3 46, G4 69), FDP 1,201/2,274 (G2 6), mult/div 499/1,357 (PK 0, G1 8). Target 80%+ per strand, each new generator made-and-checked (same model, grade range, one step Easier/Harder, full-size picture, matching printed practice). One agent per strand.
 
