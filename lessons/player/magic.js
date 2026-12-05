@@ -22,6 +22,12 @@
   const SHAPES = 'rect,circle,ellipse,polygon,path';
   let mode = null;                           // null, 'color' or 'answer'
   let col = (() => { try { const c = localStorage.getItem('awsajPlayer:magicColor'); return COLORS.some(x => x[0] === c) ? c : COLORS[0][0]; } catch (e) { return COLORS[0][0]; } })();
+  // Transparency (Tim, 5 Dec, night): 0 to 80 %, remembered on this device; 0 is a solid fill, as before
+  const T_MAX = 80;
+  let trans = (() => { try { const v = localStorage.getItem('awsajPlayer:magicT'); return v === null || isNaN(+v) ? 0 : Math.max(0, Math.min(T_MAX, +v)); } catch (e) { return 0; } })();
+  const alpha = () => Math.round((1 - trans / 100) * 100) / 100;
+  function setTrans(v) { trans = Math.max(0, Math.min(T_MAX, Math.round(+v) || 0)); try { localStorage.setItem('awsajPlayer:magicT', String(trans)); } catch (e) { } }
+  const rgba = (c, a) => { const n = parseInt(c.slice(1), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`; };
   const toast = t => { try { P.nav.toast(t); } catch (e) { } };
   const pmode = () => { try { return P.nav.mode(); } catch (e) { return document.body.classList.contains('sheetmode') ? 'sheet' : 'slides'; } };
   const slides = [...document.querySelectorAll('#stage section')];
@@ -33,7 +39,9 @@
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
-.mg-blank{display:inline-block;position:relative}`;
+.mg-blank{display:inline-block;position:relative}
+.mg-tx{border-radius:.18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mg-tx[data-mg-tx=word]{padding:0 .06em;margin:0 -.06em}`;
   function addCss(doc) {
     if (!doc || doc.getElementById('mgMarkCss')) return;
     const s = doc.createElement('style'); s.id = 'mgMarkCss'; s.textContent = MARK_CSS; (doc.head || doc.documentElement).appendChild(s);
@@ -43,7 +51,7 @@
   /* ---------- toolbar: 🪄 and ✨ after Clear, the same two on the big touch palette, colours above the 🪄 ---------- */
   const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';     // Lucide (vendor/lucide.js)
   const bar = $('bar'), clr = $('clear');
-  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic color: tap part of a picture to color it (M)';
+  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic color: tap part of a picture, a number, a box or a word to color it in (M)';
   bc.innerHTML = LU('paintbrush') + '<i class="mgdot"></i>';
   const ba = document.createElement('button'); ba.id = 'mgAns'; ba.className = 'mgb'; ba.title = 'Magic answer: tap an empty answer box to show its answer';
   ba.innerHTML = LU('scan-eye');
@@ -78,7 +86,7 @@
     if (m && pdfOnlySheet()) { toast('Magic pens are off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
-    if (m === 'color') toast('Magic color: tap part of a picture. Tap it again to clear it.');
+    if (m === 'color') toast('Magic color: tap part of a picture, a number, a box or a word. Tap it again to clear it.');
     if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
   }
   function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }
@@ -220,6 +228,8 @@
     root.querySelectorAll('[data-mg-on]').forEach(hideSlot);
     root.querySelectorAll('.mg-circ').forEach(x => x.classList.remove('mg-circ'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
+    root.querySelectorAll('.mg-tx').forEach(unwrap);
+    root.querySelectorAll('[data-mg-bg]').forEach(unbox);
   }
   const act = (live, fn) => Object.assign(fn, { live });
 
@@ -235,8 +245,19 @@
     const p = userPt(el, x, y); if (!p) return false;
     try { return el.isPointInFill(p) || el.isPointInStroke(p); } catch (e) { return false; }
   }
+  /* Magic color (Tim, 5 Dec, night): part of a picture (below), else a number or a word under the finger (a number's digits
+     are coloured; a word gets a soft highlight, the whole word), else a box (an answer box, a write-in box, any small
+     framed box: it is filled). Tap again with the same colour to clear it. */
   function colorAt(ctx) {
+    if (colorPicture(ctx)) return true;
+    if (ctx.kind === 'steps') return false;
+    return colorText(ctx) || colorBox(ctx);
+  }
+  function colorPicture(ctx) {
     const svg = outerSvg(ctx.el); if (!svg) return false;
+    // a number or a word printed in the picture: its letters take the colour
+    const tx = ctx.el.closest('text, tspan');
+    if (tx && svg.contains(tx) && tx.textContent.trim() && !tx.dataset.mg && hitsBox(tx, ctx.x, ctx.y)) { toggleFill(ctx, tx); return true; }
     if (!svg.closest('#stage section, #ydpop, .page, .ps-layer')) return false;
     const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
     const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s));
@@ -256,21 +277,159 @@
     if (s.tagName.toLowerCase() === 'rect') { const c = cellOf(svg, s, ctx.x, ctx.y); if (c) { addCell(ctx, s, c); return true; } }
     toggleFill(ctx, s); return true;
   }
-  function fill(s, c) {
+  function fill(s, c, a) {
     if (!s.hasAttribute('data-mg-fill')) s.setAttribute('data-mg-fill', s.getAttribute('style') || '');
-    s.style.setProperty('fill', c, 'important'); s.style.setProperty('fill-opacity', '1', 'important');
-    s.setAttribute('data-mg-c', c);
+    if (a == null) a = alpha();
+    s.style.setProperty('fill', c, 'important'); s.style.setProperty('fill-opacity', String(a), 'important');
+    s.setAttribute('data-mg-c', c); s.setAttribute('data-mg-a', a);
   }
   function unfill(s) {
     const o = s.getAttribute('data-mg-fill'); if (o === null) return;
     if (o) s.setAttribute('style', o); else s.removeAttribute('style');
-    s.removeAttribute('data-mg-fill'); s.removeAttribute('data-mg-c');
+    s.removeAttribute('data-mg-fill'); s.removeAttribute('data-mg-c'); s.removeAttribute('data-mg-a');
   }
   function toggleFill(ctx, s) {
-    const was = s.getAttribute('data-mg-c');
+    const was = s.getAttribute('data-mg-c'), wa = s.getAttribute('data-mg-a');
     if (was === col) unfill(s); else fill(s, col);
-    push(ctx, act(() => s.isConnected, () => { if (was) fill(s, was); else unfill(s); }));
+    push(ctx, act(() => s.isConnected, () => { if (was) fill(s, was, wa == null ? 1 : +wa); else unfill(s); }));
   }
+  function hitsBox(el, x, y) { const r = el.getBoundingClientRect(); return hitsRect(r, x, y, 2); }
+  const hitsRect = (b, x, y, p) => x >= b.left - p && x <= b.right + p && y >= b.top - p && y <= b.bottom + p;
+
+  // ----- a number or a word: the run of digits (with a decimal point or a thousands comma inside it) or of letters -----
+  const isD = ch => /[0-9]/.test(ch), isL = ch => /[A-Za-zÀ-ɏ؀-ۿ]/.test(ch);
+  function caretAt(doc, x, y) {
+    if (doc.caretRangeFromPoint) { const r = doc.caretRangeFromPoint(x, y); return r ? { node: r.startContainer, off: r.startOffset } : null; }
+    if (doc.caretPositionFromPoint) { const p = doc.caretPositionFromPoint(x, y); return p ? { node: p.offsetNode, off: p.offset } : null; }
+    return null;
+  }
+  const NO_TEXT = 'svg, script, style, template, button, input, textarea, select, .mg-a, .answer, .badge, .num, .ps-layer';
+  function colorText(ctx) {
+    const d = ctx.doc, c = caretAt(d, ctx.x, ctx.y); if (!c || !c.node || c.node.nodeType !== 3) return false;
+    const n = c.node, t = n.data, par = n.parentNode;
+    if (!par || par.closest(NO_TEXT) || !ctx.root.contains(n)) return false;
+    // the character really under the finger (the caret is between two of them, or on the nearest one of the line)
+    let i = -1; const r = d.createRange();
+    for (const k of [c.off, c.off - 1]) {
+      if (k < 0 || k >= t.length || !(isD(t[k]) || isL(t[k]))) continue;
+      r.setStart(n, k); r.setEnd(n, k + 1);
+      const b = r.getBoundingClientRect(); if (b.width && hitsRect(b, ctx.x, ctx.y, 3)) { i = k; break; }
+    }
+    if (i < 0) return false;
+    const num = isD(t[i]), inRun = (k, ch) => num ? isD(ch) || (/[.,]/.test(ch) && isD(t[k - 1] || '') && isD(t[k + 1] || ''))
+      : isL(ch) || (/['’-]/.test(ch) && isL(t[k - 1] || '') && isL(t[k + 1] || ''));
+    let a = i, b = i + 1;
+    while (a > 0 && inRun(a - 1, t[a - 1])) a--;
+    while (b < t.length && inRun(b, t[b])) b++;
+    // tapped again: the word or number is coloured already (its span holds just that word)
+    if (par.classList && par.classList.contains('mg-tx')) {
+      const was = par.getAttribute('data-mg-c'), wa = +par.getAttribute('data-mg-a');
+      if (was === col) {
+        const host = par.parentNode, txt = par.textContent, kind = par.dataset.mgTx; unwrap(par);
+        push(ctx, act(() => host.isConnected, () => rewrap(host, txt, kind, was, wa)));
+      } else { paintTx(par, col, alpha()); push(ctx, act(() => par.isConnected, () => paintTx(par, was, wa))); }
+      return true;
+    }
+    r.setStart(n, a); r.setEnd(n, b);
+    const sp = d.createElement('span'); sp.className = 'mg-tx'; sp.dataset.mgTx = num ? 'num' : 'word';
+    try { r.surroundContents(sp); } catch (e) { return false; }
+    paintTx(sp, col, alpha());
+    push(ctx, act(() => sp.isConnected, () => unwrap(sp)));
+    return true;
+  }
+  function paintTx(sp, c, a) {
+    sp.setAttribute('data-mg-c', c); sp.setAttribute('data-mg-a', a);
+    if (sp.dataset.mgTx === 'num') { const v = rgba(c, Math.max(0.2, a)); sp.style.setProperty('color', v, 'important'); sp.style.setProperty('-webkit-text-fill-color', v, 'important'); }
+    else sp.style.setProperty('background-color', rgba(c, Math.round(a * 0.55 * 100) / 100), 'important');
+  }
+  function rewrap(host, txt, kind, c, a) {            // Undo of a clear: colour the same word again (its first match)
+    const w = host.ownerDocument.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode, k = n.data.indexOf(txt); if (k < 0 || n.parentNode.closest('.mg-tx')) continue;
+      const r = host.ownerDocument.createRange(); r.setStart(n, k); r.setEnd(n, k + txt.length);
+      const sp = host.ownerDocument.createElement('span'); sp.className = 'mg-tx'; sp.dataset.mgTx = kind; r.surroundContents(sp); paintTx(sp, c, a); return;
+    }
+  }
+
+  // ----- a box: an answer box, a write-in box, a cell of a table, any small framed box -----
+  const BOX_SEL = '.box, .sbox, .jbox, .mg-blank, .cq, input, textarea';
+  const SIDES = ['Top', 'Right', 'Bottom', 'Left'];
+  function boxOf(ctx) {
+    const rr = ctx.root.getBoundingClientRect(), ra = Math.max(1, rr.width * rr.height), win = ctx.doc.defaultView;
+    for (let e = ctx.el; e && e !== ctx.root && e.nodeType === 1 && ctx.root.contains(e); e = e.parentElement) {
+      if (e.closest('svg') || e.matches('.mg-a, .mg-tx')) continue;
+      const r = e.getBoundingClientRect(); if (!r.width || !r.height) continue;
+      const small = r.width * r.height < ra * 0.15;
+      if (!small) return null;               // bigger than a box: a panel, a problem card, the page
+      if (e.matches(BOX_SEL)) return e;
+      const cs = win.getComputedStyle(e);
+      const framed = SIDES.every(sd => (parseFloat(cs['border' + sd + 'Width']) || 0) >= 1 && cs['border' + sd + 'Style'] !== 'none' && !/rgba\(.*,\s*0\)$/.test(cs['border' + sd + 'Color']));
+      if (framed && e.tagName !== 'IMG') return e;
+    }
+    return null;
+  }
+  function colorBox(ctx) {
+    const e = boxOf(ctx); if (!e) return false;
+    const was = e.getAttribute('data-mg-c'), wa = e.getAttribute('data-mg-a');
+    if (was === col) unbox(e); else box(e, col, alpha());
+    push(ctx, act(() => e.isConnected, () => { if (was) box(e, was, +wa); else unbox(e); }));
+    return true;
+  }
+  function box(e, c, a) {
+    if (!e.hasAttribute('data-mg-bg')) e.setAttribute('data-mg-bg', e.getAttribute('style') || '');
+    e.style.setProperty('background', rgba(c, a), 'important');
+    e.setAttribute('data-mg-c', c); e.setAttribute('data-mg-a', a);
+  }
+  function unbox(e) {
+    const o = e.getAttribute('data-mg-bg'); if (o === null) return;
+    if (o) e.setAttribute('style', o); else e.removeAttribute('style');
+    e.removeAttribute('data-mg-bg'); e.removeAttribute('data-mg-c'); e.removeAttribute('data-mg-a');
+  }
+
+  /* ---------- the Eraser rubs out Magic color too: every mark under the eraser on this slide, pop-up or sheet page ---------- */
+  function eraseRoots(x, y) {
+    const out = [];
+    const ps = stepsOpen() && document.querySelector('.ps-layer .ps-parts');
+    if (ps) { const r = ps.getBoundingClientRect(); if (hitsRect(r, x, y, 0)) out.push({ root: ps, x, y }); return out; }
+    if (pmode() === 'sheet') {
+      document.querySelectorAll('#sheet .spage').forEach(pg => {
+        const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument || !fr.contentDocument.body) return;
+        const r = fr.getBoundingClientRect(); if (!r.width || !hitsRect(r, x, y, 0)) return;
+        out.push({ root: fr.contentDocument.body, x: (x - r.left) * fr.offsetWidth / r.width, y: (y - r.top) * fr.offsetHeight / r.height });
+      });
+      return out;
+    }
+    const pop = $('ydpop'); out.push({ root: pop && !pop.hidden ? pop : slides[cur()], x, y });
+    return out;
+  }
+  function eraseAt(x, y, rad) {
+    let n = 0;
+    eraseRoots(x, y).forEach(({ root, x: lx, y: ly }) => {
+      if (!root) return;
+      root.querySelectorAll('[data-mg-fill], [data-mg="cell"], [data-mg-bg], .mg-tx').forEach(m => {
+        if (!hitsRect(m.getBoundingClientRect(), lx, ly, rad || 8)) return;
+        n++;
+        if (m.hasAttribute('data-mg-fill')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); pushNow(() => m.isConnected, () => fill(m, c, a)); }
+        else if (m.dataset.mg === 'cell') { const par = m.parentNode, next = m.nextSibling; m.remove(); pushNow(() => par.isConnected, () => par.insertBefore(m, next)); }
+        else if (m.hasAttribute('data-mg-bg')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unbox(m); pushNow(() => m.isConnected, () => box(m, c, a)); }
+        else { const host = m.parentNode, txt = m.textContent, kind = m.dataset.mgTx, c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unwrap(m); pushNow(() => host.isConnected, () => rewrap(host, txt, kind, c, a)); }
+      });
+    });
+    return n;
+  }
+  function pushNow(live, undo) { hist.push({ scope: scopeNow(), t: performance.now(), undo: act(live, undo) }); }
+  let erasing = null;
+  const eraserOn = () => { try { return P.tool && P.tool() === 'eraser'; } catch (e) { return false; } };
+  const eraseR = () => { try { return Math.max(6, (P.penW ? P.penW() : 8) * 1.2); } catch (e) { return 10; } };
+  window.addEventListener('pointerdown', e => {
+    if (!eraserOn() || e.button > 0) return;
+    const t = e.target; if (!t || !t.matches || !t.matches('#ink, canvas.sink, .ps-layer canvas')) return;
+    erasing = e.pointerId; eraseAt(e.clientX, e.clientY, eraseR());
+  }, true);
+  window.addEventListener('pointermove', e => { if (erasing === e.pointerId && eraserOn()) eraseAt(e.clientX, e.clientY, eraseR()); }, true);
+  const stopErase = e => { if (erasing === e.pointerId) erasing = null; };
+  window.addEventListener('pointerup', stopErase, true); window.addEventListener('pointercancel', stopErase, true);
+
   // a rect cut by lines into squares (a hundred flat, a ten frame) or parts (a fraction bar): the cell under the tap.
   // A long thin rect cut into squares is a rod: the whole rod is coloured.
   function cellOf(svg, rect, x, y) {
@@ -303,15 +462,15 @@
     const o = rect.ownerDocument.createElementNS('http://www.w3.org/2000/svg', 'rect');
     ['x', 'y', 'w', 'h'].forEach(k => o.setAttribute({ w: 'width', h: 'height' }[k] || k, c[k]));
     if (rect.getAttribute('transform')) o.setAttribute('transform', rect.getAttribute('transform'));
-    o.setAttribute('fill', col); o.setAttribute('stroke', 'none'); o.dataset.mg = 'cell'; o.dataset.mgk = c.key; o._base = rect;
+    o.setAttribute('fill', col); o.setAttribute('fill-opacity', alpha()); o.setAttribute('stroke', 'none'); o.dataset.mg = 'cell'; o.dataset.mgk = c.key; o._base = rect;
     o.style.pointerEvents = 'none';
     rect.after(o);
     push(ctx, act(() => o.isConnected, () => o.remove()));
   }
   function toggleCell(ctx, o) {
-    const was = o.getAttribute('fill'), par = o.parentNode, next = o.nextSibling;
-    if (was === col) o.remove(); else o.setAttribute('fill', col);
-    push(ctx, act(() => par.isConnected, () => { o.setAttribute('fill', was); if (!o.isConnected) par.insertBefore(o, next); }));
+    const was = o.getAttribute('fill'), wa = o.getAttribute('fill-opacity') || '1', par = o.parentNode, next = o.nextSibling;
+    if (was === col) o.remove(); else { o.setAttribute('fill', col); o.setAttribute('fill-opacity', alpha()); }
+    push(ctx, act(() => par.isConnected, () => { o.setAttribute('fill', was); o.setAttribute('fill-opacity', wa); if (!o.isConnected) par.insertBefore(o, next); }));
   }
 
   /* ---------- ✨ magic answer ---------- */
@@ -692,6 +851,6 @@
     return o;
   }
 
-  window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+  window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();

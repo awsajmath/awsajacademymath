@@ -76,7 +76,7 @@
     { id: 'pen', label: 'Pen', ic: 'pen-line', el: inkSel('pen'), run: toggleInk('pen'), title: 'Pen (P). Tap again for the pointer' },
     { id: 'eraser', label: 'Eraser', ic: 'eraser', el: inkSel('eraser'), run: toggleInk('eraser'), title: 'Eraser (E). Tap again for the pointer' },
     // Magic color on the bar by default (Tim, 5 Dec, option A); taps open pictures and problems big until it is picked
-    { id: 'mgcolor', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture to color it (M). Tap again to stop' },
+    { id: 'mgcolor', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture, a number, a box or a word to color it in (M). Tap again to stop' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer on this slide (A)', cls: 'ans',
       word: el => /hide/i.test((el && el.textContent) || '') ? 'Hide answer' : 'Show answer', icw: el => /hide/i.test((el && el.textContent) || '') ? 'eye-off' : 'eye' },
     { id: 'tools', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), title: 'Math tools for this problem and the tool library' }
