@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Identify a set",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Identify_a_set-exit-1",
+   "n": 1,
+   "prompt": "Is it a set? Say why.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Is it a set? Say why.\" Point to the picture.",
+   "ccss": "K.MD.B.3 (readiness)",
+   "source_lesson": {
+    "title": "Identify a set",
+    "url": "lessons/pk-identify-a-set/",
+    "problem": "Exit 1"
+   },
+   "answer": "no. The pencil does not belong. Take it out and put in a drink.",
+   "answer_full": "no. The pencil does not belong. Take it out and put in a drink.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"380\" height=\"220\"><svg x=\"20.0\" y=\"41.6\" width=\"86.0\" height=\"86.0\" viewBox=\"-0.83 -0.83 33.67 33.67\" overflow=\"visible\"><g stroke=\"#222\" stroke-width=\"1.27\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M2.5 29.5L16 6L29.5 29.5Z\" fill=\"#222\"/><path d=\"M2 27.6C3.5 25.4 4.8 28.6 6.4 26.4C8 24.3 9.3 27.6 10.9 25.4C12.5 23.3 13.8 26.6 15.4 24.4C17 22.3 18.3 25.6 19.9 23.4C21.5 21.3 22.8 24.6 24.4 22.4C26 20.3 27.8 25 30.2 25.2L30.6 28.4L1.6 28.8Z\" fill=\"#222\"/><path d=\"M3.6 23.6H28.6L29.6 25.8H2.8Z\" fill=\"#222\"/><path d=\"M3 21.8H29.2L28.4 23.8H3.6Z\" fill=\"#222\"/><path d=\"M3 21.8L16 2.5L29 21.8Z\" fill=\"#222\"/><circle cx=\"13\" cy=\"15\" r=\"0.6\" fill=\"#222\"/><circle cx=\"18.5\" cy=\"13\" r=\"0.6\" fill=\"#222\"/><circle cx=\"16\" cy=\"18\" r=\"0.6\" fill=\"#222\"/><circle cx=\"20.5\" cy=\"17.6\" r=\"0.6\" fill=\"#222\"/><circle cx=\"11\" cy=\"18.8\" r=\"0.6\" fill=\"#222\"/></g><path d=\"M2.5 29.5L16 6L29.5 29.5Z\" fill=\"#D9A45A\" stroke=\"#B57A33\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M2 27.6C3.5 25.4 4.8 28.6 6.4 26.4C8 24.3 9.3 27.6 10.9 25.4C12.5 23.3 13.8 26.6 15.4 24.4C17 22.3 18.3 25.6 19.9 23.4C21.5 21.3 22.8 24.6 24.4 22.4C26 20.3 27.8 25 30.2 25.2L30.6 28.4L1.6 28.8Z\" fill=\"#5DB04A\"/><path d=\"M3.6 23.6H28.6L29.6 25.8H2.8Z\" fill=\"#E5483B\"/><path d=\"M3 21.8H29.2L28.4 23.8H3.6Z\" fill=\"#FFD23F\"/><path d=\"M3 21.8L16 2.5L29 21.8Z\" fill=\"#FBE6B5\" stroke=\"#C98A3C\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"13\" cy=\"15\" r=\"0.6\" fill=\"#E3C483\"/><circle cx=\"18.5\" cy=\"13\" r=\"0.6\" fill=\"#E3C483\"/><circle cx=\"16\" cy=\"18\" r=\"0.6\" fill=\"#E3C483\"/><circle cx=\"20.5\" cy=\"17.6\" r=\"0.6\" fill=\"#E3C483\"/><circle cx=\"11\" cy=\"18.8\" r=\"0.6\" fill=\"#E3C483\"/></svg><circle cx=\"190.0\" cy=\"88.89999999999999\" r=\"33.54\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"58.8\" x2=\"194.3\" y2=\"43.74999999999999\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"203.76\" cy=\"49.339999999999996\" rx=\"10.75\" ry=\"5.16\" fill=\"#3f9b3a\"/><rect x=\"307.97\" y=\"65.25\" width=\"18.06\" height=\"53.75\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"307.97\" y=\"119.0\" width=\"18.06\" height=\"8.6\" fill=\"#f4a6b8\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"307.97,65.25 317.0,41.599999999999994 326.03,65.25\" fill=\"#f3d9b1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"313.9298,49.339999999999996 317.0,41.599999999999994 320.0702,49.339999999999996\" fill=\"#222\"/><path d=\"M4,110.0 L376,110.0 L358,216 L22,216 Z\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"10\" y1=\"132.0\" x2=\"370\" y2=\"132.0\" stroke=\"#5d8f22\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "Look in this lunch box. Is it a set?",
+    "say": "“Is it a set? Say why.”",
+    "ell": "Frame: “It is not a set because ___.”",
+    "tier2": "Allow the child to unpack a real lunch box.",
+    "if_stuck": "Reteach the prerequisite: name the lunch things. Hold up a real sandwich, apple and drink: “Do we eat it?”"
+   }
+  }
+ ]
+}

@@ -21,22 +21,22 @@
   {
    "id": "PK_Represent_6_7_and_8-exit-1",
    "n": 1,
-   "prompt": "1. Build 7 on the ten frame. 2. How many are in the top row?",
+   "prompt": "Draw 7 counters on the ten frame. Fill the top row first.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. How many are in the top row?\" Point to the picture.",
+   "read_aloud": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture.",
    "ccss": "K.CC.A.3, K.CC.B.5",
    "source_lesson": {
     "title": "Represent 6, 7 and 8",
     "url": "lessons/pk-represent-6-7-and-8/",
     "problem": "Exit 1"
    },
-   "answer": "7: top row 5 and 2 below; the full top row is 5",
-   "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+   "answer": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
+   "answer_full": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 666.0 178.0\" width=\"666.0\" height=\"178.0\"><svg x=\"0\" y=\"0.0\" width=\"178.0\" height=\"178.0\" viewBox=\"0 0 178 178\"><circle cx=\"89.0\" cy=\"89.0\" r=\"85.0\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"71.39999999999999\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"10.2\" fill=\"#222\"/><circle cx=\"137.45\" cy=\"89.0\" r=\"10.2\" fill=\"#222\"/><circle cx=\"113.22500000000001\" cy=\"130.95893081335606\" r=\"10.2\" fill=\"#222\"/><circle cx=\"64.775\" cy=\"130.95893081335606\" r=\"10.2\" fill=\"#222\"/><circle cx=\"40.550000000000004\" cy=\"89.0\" r=\"10.2\" fill=\"#222\"/><circle cx=\"64.77499999999998\" cy=\"47.04106918664396\" r=\"10.2\" fill=\"#222\"/><circle cx=\"113.22500000000001\" cy=\"47.04106918664395\" r=\"10.2\" fill=\"#222\"/></svg><svg x=\"208.0\" y=\"71.0\" width=\"70.0\" height=\"36.0\" viewBox=\"0 0 70 36\"><line x1=\"4\" y1=\"18.0\" x2=\"52\" y2=\"18.0\" stroke=\"#222\" stroke-width=\"5\"/><polygon points=\"48,5.0 68,18.0 48,31.0\" fill=\"#222\"/></svg><svg x=\"308.0\" y=\"15.0\" width=\"358.0\" height=\"148.0\" viewBox=\"0 0 358 148\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"4\" y=\"74\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"74\" y=\"4\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"74\" y=\"74\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"144\" y=\"74\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"214\" y=\"74\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"284\" y=\"74\" width=\"70\" height=\"70\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></svg>",
    "teacher": {
-    "introduce": "In this problem we build 7 on the ten frame.",
-    "say": "“Build 7. The top row is full. How many is that?”",
+    "introduce": "In this problem we draw 7 on the ten frame.",
+    "say": "“Draw 7. Fill the top row first. The top row is full. How many is that?”",
     "ell": "Frame: “There are 7. 5 and 2 more.”",
     "tier2": "Allow real counters on a real ten frame."
    }

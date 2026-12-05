@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Related facts",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Related_facts-exit-1",
+   "n": 1,
+   "prompt": "6 + 2 = 8. True or false?",
+   "kind": "text",
+   "answer_line": "2 + 6 = 8   True False\n8 − 6 = 2   True False\n6 − 8 = 2   True False",
+   "read_aloud": "Say: \"6 + 2 = 8. True or false?\"",
+   "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4",
+   "source_lesson": {
+    "title": "Related facts",
+    "url": "lessons/k-related-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "True · True · False",
+   "answer_full": "True · True · False",
+   "work": "<p class=\"frame\">2 + 6 = 8&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">8 − 6 = 2&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">6 − 8 = 2&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide true or false.",
+    "ell": "Teach “true” (thumbs up) and “false” (thumbs down).",
+    "tier2": "Read aloud; allow counters."
+   }
+  }
+ ]
+}

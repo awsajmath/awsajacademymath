@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "1 more",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_1_more-exit-1",
+   "n": 1,
+   "prompt": "Draw 1 more counter. Write the number.",
+   "kind": "number",
+   "answer_line": "1 more than 6 is ___ .",
+   "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture.",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 more",
+    "url": "lessons/k-1-more/",
+    "problem": "Exit 1"
+   },
+   "answer": "7",
+   "answer_full": "7",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 258 108\" width=\"258\" height=\"108\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"29.0\" cy=\"29.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"79.0\" cy=\"29.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"129.0\" cy=\"29.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"154\" y=\"4\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"179.0\" cy=\"29.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"204\" y=\"4\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"229.0\" cy=\"29.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"29.0\" cy=\"79.0\" r=\"18.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"154\" y=\"54\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"204\" y=\"54\" width=\"50\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">1 more than 6 is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we draw 1 more.",
+    "say": "“Read it yourself. Draw 1 more counter.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count on from a number. Hold up the number on fingers, then say the next number."
+   }
+  },
+  {
+   "id": "K_1_more-exit-2",
+   "n": 2,
+   "prompt": "Write the missing number.",
+   "kind": "number",
+   "answer_line": "1 more than ___ is 4.",
+   "read_aloud": "Say: \"Write the missing number.\"",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 more",
+    "url": "lessons/k-1-more/",
+    "problem": "Exit 2"
+   },
+   "answer": "3",
+   "answer_full": "3",
+   "work": "<p class=\"frame\">1 more than <span class=\"box\"></span> is 4.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find the missing number.",
+    "say": "“Read it yourself. 1 more than what is 4?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the number before. Step back 1 box from 4."
+   }
+  }
+ ]
+}

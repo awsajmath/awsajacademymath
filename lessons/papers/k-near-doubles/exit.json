@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Near doubles",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Near_doubles-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "7 + 7 = ___\n7 + 8 = ___",
+   "read_aloud": "Say: \"Complete the sentences.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Near doubles",
+    "url": "lessons/k-near-doubles/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 + 7 = 14. 1 more: 7 + 8 = 15.",
+   "answer_full": "7 + 7 = 14. 1 more: 7 + 8 = 15.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 136\" width=\"462\" height=\"136\"><circle cx=\"30\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"86\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"142\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"198\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"254\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"310\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"366\" cy=\"30\" r=\"22\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"30\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"86\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"142\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"198\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"254\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"310\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"366\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"422\" cy=\"96\" r=\"22\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"422\" cy=\"96\" r=\"31\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\" stroke-dasharray=\"7 5\"/></svg>",
+   "work": "<p class=\"frame\">7 + 7 = <span class=\"box\"></span></p><p class=\"frame\">7 + 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 7 + 8.",
+    "ell": "Frame: “Double 7 is 14. 1 more is 15.” Point to the ringed counter: “1 more.”",
+    "tier2": "Build 7 and 7 with real counters in 2 rows, then add 1. Count on from 14."
+   }
+  },
+  {
+   "id": "K_Near_doubles-exit-2",
+   "n": 2,
+   "prompt": "Is it true? 10 is double 4 and 1 more. Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False\n4 + 4 = ___",
+   "read_aloud": "Say: \"Is it true? 10 is double 4 and 1 more. Circle True or False.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Near doubles",
+    "url": "lessons/k-near-doubles/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. Double 4 is 8. 1 more is 9.",
+   "answer_full": "False. Double 4 is 8. 1 more is 9.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 266 128\" width=\"266\" height=\"128\"><circle cx=\"28\" cy=\"28\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"78\" cy=\"28\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"128\" cy=\"28\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178\" cy=\"28\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"28\" cy=\"90\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"78\" cy=\"90\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"128\" cy=\"90\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178\" cy=\"90\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"228\" cy=\"90\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"228\" cy=\"90\" r=\"29\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\" stroke-dasharray=\"7 5\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">4 + 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we check: is 10 double 4 and 1 more?",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; allow counters."
+   }
+  }
+ ]
+}

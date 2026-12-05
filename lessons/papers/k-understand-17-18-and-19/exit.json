@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand 17, 18 and 19",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Understand_17_18_and_19-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentence.",
+   "kind": "text",
+   "answer_line": "19 is ___ ten and ___ ones.",
+   "read_aloud": "Say: \"Complete the sentence.\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 17, 18 and 19",
+    "url": "lessons/k-understand-17-18-and-19/",
+    "problem": "Exit 1"
+   },
+   "answer": "1; 9",
+   "answer_full": "1; 9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238.0 222.0\" width=\"238.0\" height=\"222.0\"><svg x=\"0\" y=\"0\" width=\"238.0\" height=\"100.0\" viewBox=\"0 0 238 100\"><rect x=\"4\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"27.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"50\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"73.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"96\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"119.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"142\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"165.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"188\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"211.0\" cy=\"27.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"27.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"50\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"73.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"96\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"119.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"142\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"165.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"188\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"211.0\" cy=\"73.0\" r=\"17.02\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"122.0\" width=\"238.0\" height=\"100.0\" viewBox=\"0 0 238 100\"><rect x=\"4\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"27.0\" cy=\"27.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"50\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"73.0\" cy=\"27.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"96\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"119.0\" cy=\"27.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"142\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"165.0\" cy=\"27.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"188\" y=\"4\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"211.0\" cy=\"27.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"27.0\" cy=\"73.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"50\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"73.0\" cy=\"73.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"96\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"119.0\" cy=\"73.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"142\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"165.0\" cy=\"73.0\" r=\"17.02\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"188\" y=\"50\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg></svg>",
+   "work": "<p class=\"frame\">19 is <span class=\"box\"></span> ten and <span class=\"box\"></span> ones.</p>",
+   "teacher": {
+    "introduce": "In this problem we say 19 as 1 ten and ones.",
+    "say": "“Read it yourself. How many tens? How many ones?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters and count to 10."
+   }
+  },
+  {
+   "id": "K_Understand_17_18_and_19-exit-2",
+   "n": 2,
+   "prompt": "Write the number.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Write the number.\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 17, 18 and 19",
+    "url": "lessons/k-understand-17-18-and-19/",
+    "problem": "Exit 2"
+   },
+   "answer": "18",
+   "answer_full": "18",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 478.0 96.0\" width=\"478.0\" height=\"96.0\"><svg x=\"0\" y=\"0\" width=\"228.0\" height=\"96.0\" viewBox=\"0 0 228 96\"><rect x=\"4\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"26.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"48\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"70.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"92\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"114.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"136\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"158.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"180\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"202.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"26.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"70.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"114.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"136\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"158.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"180\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"202.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/></svg><svg x=\"250.0\" y=\"0\" width=\"228.0\" height=\"96.0\" viewBox=\"0 0 228 96\"><rect x=\"4\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"26.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"48\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"70.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"92\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"114.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"136\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"158.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"180\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"202.0\" cy=\"26.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"26.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"70.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"114.0\" cy=\"70.0\" r=\"16.28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"136\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"180\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we write the number.",
+    "say": "“Read it yourself. Write the ten first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: write the teen numbers. Lay number card 10, put card 8 over the 0: 18, not 108 or 81."
+   }
+  }
+ ]
+}

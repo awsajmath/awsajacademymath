@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Doubles to 10 (find a double)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Doubles_to_10_find_a_double-exit-1",
+   "n": 1,
+   "prompt": "1. Show double 4 on your fingers. 2. Find the double card.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"1. Show double 4 on your fingers. 2. Find the double card.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Doubles to 10 (find a double)",
+    "url": "lessons/pk-doubles-to-10-find-a-double/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 and 4: “Double 4 is 8.” 2 and 2 is a double (on the right); 1 and 2 is not.",
+   "answer_full": "4 and 4: “Double 4 is 8.” 2 and 2 is a double (on the right); 1 and 2 is not.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 658.0 164.0\" width=\"658.0\" height=\"164.0\"><svg x=\"0\" y=\"0.0\" width=\"294.0\" height=\"164.0\" viewBox=\"0 0 294.0 164.0\"><rect x=\"3\" y=\"3\" width=\"288.0\" height=\"158.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"268.0\" height=\"138.0\" viewBox=\"0 0 268 138\"><rect x=\"4\" y=\"4\" width=\"260\" height=\"130\" rx=\"12\" fill=\"#fffdf4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"134\" y1=\"10\" x2=\"134\" y2=\"128\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"69.0\" cy=\"69.0\" r=\"11.05\" fill=\"#222\"/><circle cx=\"166.5\" cy=\"36.5\" r=\"11.05\" fill=\"#222\"/><circle cx=\"231.5\" cy=\"101.5\" r=\"11.05\" fill=\"#222\"/></svg></svg><svg x=\"364.0\" y=\"0.0\" width=\"294.0\" height=\"164.0\" viewBox=\"0 0 294.0 164.0\"><rect x=\"3\" y=\"3\" width=\"288.0\" height=\"158.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"268.0\" height=\"138.0\" viewBox=\"0 0 268 138\"><rect x=\"4\" y=\"4\" width=\"260\" height=\"130\" rx=\"12\" fill=\"#fffdf4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"134\" y1=\"10\" x2=\"134\" y2=\"128\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"36.5\" cy=\"36.5\" r=\"11.05\" fill=\"#222\"/><circle cx=\"101.5\" cy=\"101.5\" r=\"11.05\" fill=\"#222\"/><circle cx=\"166.5\" cy=\"36.5\" r=\"11.05\" fill=\"#222\"/><circle cx=\"231.5\" cy=\"101.5\" r=\"11.05\" fill=\"#222\"/></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we show double 4 and find a double card.",
+    "say": "“Show double 4 on your fingers. Then point to the double card.”",
+    "ell": "Frame: “Double ___ is ___.”",
+    "tier2": "Allow counters on each side of the cards.",
+    "if_stuck": "Reteach the prerequisite: the same on each side: put counters in 2 lines and match them one to one. None left over: the same."
+   }
+  }
+ ]
+}

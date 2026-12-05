@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a part",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_a_part-exit-1",
+   "n": 1,
+   "prompt": "The whole is 5. One part is 2. Find the other part.",
+   "kind": "number",
+   "answer_line": "If the whole is 5 and 2 is a part, then the other part is ___ .",
+   "read_aloud": "Say: \"The whole is 5. One part is 2. Find the other part.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Find a part",
+    "url": "lessons/k-find-a-part/",
+    "problem": "Exit 1"
+   },
+   "answer": "3. 2 + 3 = 5",
+   "answer_full": "3. 2 + 3 = 5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text><circle data-cell=\"0\" cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text><circle data-cell=\"0\" cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">If the whole is 5 and 2 is a part, then the other part is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem the whole is 5 and one part is 2.",
+    "ell": "Read the stem aloud.",
+    "tier2": "Counters allowed on the model."
+   }
+  },
+  {
+   "id": "K_Find_a_part-exit-2",
+   "n": 2,
+   "prompt": "Complete the number sentence.",
+   "kind": "number",
+   "answer_line": "3 + ___ = 7",
+   "read_aloud": "Say: \"Complete the number sentence.\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Find a part",
+    "url": "lessons/k-find-a-part/",
+    "problem": "Exit 2"
+   },
+   "answer": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+   "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">7</text><circle data-cell=\"0\" cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">3</text><circle data-cell=\"0\" cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">3 + <span class=\"box\"></span> = 7</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we complete 3 + ___ = 7.",
+    "ell": "Stem: “I know because 3 and 4 make 7.”",
+    "tier2": "A ten frame is allowed."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add more",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Add_more-exit-1",
+   "n": 1,
+   "prompt": "Start with 4. Add 3 more. Circle how many now.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture.",
+   "ccss": "K.OA.A.1, K.OA.A.2",
+   "source_lesson": {
+    "title": "Add more",
+    "url": "lessons/pk-add-more/",
+    "problem": "Exit 1"
+   },
+   "answer": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+   "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 768.0 282.0\" width=\"768.0\" height=\"282.0\"><svg x=\"180.0\" y=\"0\" width=\"408.0\" height=\"168.0\" viewBox=\"0 0 408 168\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"44.0\" cy=\"44.0\" r=\"28.799999999999997\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"84\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"124.0\" cy=\"44.0\" r=\"28.799999999999997\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"164\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"204.0\" cy=\"44.0\" r=\"28.799999999999997\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"244\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"284.0\" cy=\"44.0\" r=\"28.799999999999997\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"324\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"4\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"84\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"164\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"244\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"324\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/></svg><svg x=\"0.0\" y=\"198.0\" width=\"768.0\" height=\"84.0\" viewBox=\"0 0 768 84\"><rect x=\"4\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"42.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">1</text><rect x=\"80\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"118.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">2</text><rect x=\"156\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"194.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">3</text><rect x=\"232\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"270.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"308\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"346.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"384\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"422.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">6</text><rect x=\"460\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"498.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"536\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"574.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"612\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"650.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">9</text><rect x=\"688\" y=\"4\" width=\"76\" height=\"76\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"726.0\" y=\"58.72\" font-family=\"Andika, sans-serif\" font-size=\"39.52\" font-weight=\"700\" text-anchor=\"middle\">10</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we add 3 more to 4.",
+    "ell": "Frame: “Now there are ___ in all.”",
+    "tier2": "Allow real counters or fingers."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "How many did I add",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_How_many_did_I_add-exit-1",
+   "n": 1,
+   "prompt": "Add yellow counters to make 7. Say how many you added.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Add yellow counters to make 7. Say how many you added.\" Point to the picture.",
+   "ccss": "K.OA.A.1, K.OA.A.2",
+   "source_lesson": {
+    "title": "How many did I add",
+    "url": "lessons/pk-how-many-did-i-add/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 were added. Then: “I had 6, now I have 6”: 0 were added",
+   "answer_full": "3 were added. Then: “I had 6, now I have 6”: 0 were added",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 582.0 176.0\" width=\"582.0\" height=\"176.0\"><svg x=\"0\" y=\"0.0\" width=\"428.0\" height=\"176.0\" viewBox=\"0 0 428 176\"><rect x=\"4\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"46.0\" cy=\"46.0\" r=\"30.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"88\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"130.0\" cy=\"46.0\" r=\"30.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"172\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"214.0\" cy=\"46.0\" r=\"30.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"256\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><circle cx=\"298.0\" cy=\"46.0\" r=\"30.24\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"340\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"4\" y=\"88\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"88\" y=\"88\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"172\" y=\"88\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"256\" y=\"88\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><rect x=\"340\" y=\"88\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/></svg><svg x=\"478.0\" y=\"6.599999999999994\" width=\"104.0\" height=\"162.8\" viewBox=\"0 0 104.0 162.8\"><svg x=\"0.0\" y=\"0\" width=\"104.0\" height=\"120.0\" viewBox=\"0 0 104 120\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"112\" rx=\"12\" fill=\"#e6f4ea\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"52.0\" y=\"85.2\" font-family=\"Andika, sans-serif\" font-size=\"70\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg><text x=\"52.0\" y=\"154.4\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">now</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we find how many were added to make 7.",
+    "ell": "Frame: “___ were added.”",
+    "tier2": "Allow real counters."
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find 6, 7 and 8",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Find_6_7_and_8-exit-1",
+   "n": 1,
+   "prompt": "Count the dots. Point to the number.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count the dots. Point to the number.\" Point to the picture.",
+   "ccss": "K.CC.B.4, K.CC.B.5",
+   "source_lesson": {
+    "title": "Find 6, 7 and 8",
+    "url": "lessons/pk-find-6-7-and-8/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 (points to the 6 card); then counts out 8 cubes from a pile",
+   "answer_full": "6 (points to the 6 card); then counts out 8 cubes from a pile",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 602.0 208.0\" width=\"602.0\" height=\"208.0\"><svg x=\"0\" y=\"0.0\" width=\"208.0\" height=\"208.0\" viewBox=\"0 0 208 208\"><circle cx=\"104.0\" cy=\"104.0\" r=\"100.0\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"104.0\" cy=\"104.0\" r=\"84.0\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"104.0\" r=\"12.0\" fill=\"#222\"/><circle cx=\"132.5\" cy=\"153.363448015713\" r=\"12.0\" fill=\"#222\"/><circle cx=\"75.50000000000001\" cy=\"153.363448015713\" r=\"12.0\" fill=\"#222\"/><circle cx=\"47.0\" cy=\"104.0\" r=\"12.0\" fill=\"#222\"/><circle cx=\"75.49999999999997\" cy=\"54.63655198428701\" r=\"12.0\" fill=\"#222\"/><circle cx=\"132.5\" cy=\"54.636551984287\" r=\"12.0\" fill=\"#222\"/></svg><svg x=\"278.0\" y=\"52.0\" width=\"324.0\" height=\"104.0\" viewBox=\"0 0 324.0 104.0\"><svg x=\"0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"75.03999999999999\" font-family=\"Andika, sans-serif\" font-size=\"64\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg><svg x=\"118.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"75.03999999999999\" font-family=\"Andika, sans-serif\" font-size=\"64\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg><svg x=\"236.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"75.03999999999999\" font-family=\"Andika, sans-serif\" font-size=\"64\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we count the dots and find the number.",
+    "say": "“Count the dots. Point to the number.” Then: “Give me 8 cubes.”",
+    "ell": "Frame: “There are 6.”",
+    "tier2": "Allow the child to touch the dots.",
+    "if_stuck": "Reteach the prerequisite: one touch, one number. Move 6 counters into a ten frame, one at a time."
+   }
+  }
+ ]
+}

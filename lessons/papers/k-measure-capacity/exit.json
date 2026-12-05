@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure capacity",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Measure_capacity-exit-1",
+   "n": 1,
+   "prompt": "2 cups fill 1 glass. How many cups fill 2 glasses?",
+   "kind": "number",
+   "answer_line": "___ cups",
+   "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture.",
+   "ccss": "K.MD.A.1, K.MD.A.2 (readiness)",
+   "source_lesson": {
+    "title": "Measure capacity",
+    "url": "lessons/k-measure-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325.0 166.0\" width=\"325.0\" height=\"166.0\"><g transform=\"translate(0,0.0)\"><rect x=\"12\" y=\"16.0\" width=\"41.0\" height=\"134.5\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,152.5 L55.0,152.5 L55.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><text x=\"99.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><g transform=\"translate(131.0,90.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(226.0,90.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cups</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we fill 2 glasses.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud; allow counters."
+   }
+  },
+  {
+   "id": "K_Measure_capacity-exit-2",
+   "n": 2,
+   "prompt": "Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture.",
+   "ccss": "K.MD.A.1, K.MD.A.2 (readiness)",
+   "source_lesson": {
+    "title": "Measure capacity",
+    "url": "lessons/k-measure-capacity/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. Each cup must be full.",
+   "answer_full": "No. Each cup must be full.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 568.0 122.0\" width=\"568.0\" height=\"122.0\"><g transform=\"translate(0,0.0)\"><polygon points=\"10.0,21.7 107.5,21.7 92.9,107.5 24.6,107.5\" fill=\"#8cc8f0\" data-cell=\"0\"/><polygon points=\"10,21.7 107.5,21.7 92.9,107.5 24.6,107.5\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\" data-cell=\"0\"/><path d=\"M16,21.7 Q58.8,-14.4 101.5,21.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></g><text x=\"152.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><g transform=\"translate(184.0,46.0)\"><rect x=\"12\" y=\"34.9\" width=\"44.0\" height=\"21.1\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(279.0,46.0)\"><rect x=\"12\" y=\"34.9\" width=\"44.0\" height=\"21.1\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(374.0,46.0)\"><rect x=\"12\" y=\"34.9\" width=\"44.0\" height=\"21.1\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(469.0,46.0)\"><rect x=\"12\" y=\"34.9\" width=\"44.0\" height=\"21.1\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

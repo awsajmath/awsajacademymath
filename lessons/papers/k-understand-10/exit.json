@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Understand_10-exit-1",
+   "n": 1,
+   "prompt": "Does the ten frame show 10? Circle yes or no.",
+   "kind": "text",
+   "answer_line": "yes no",
+   "read_aloud": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 10",
+    "url": "lessons/k-understand-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "yes. 2 and 8 fill it.",
+   "answer_full": "yes. 2 and 8 fill it.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 128\" width=\"308\" height=\"128\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"34.0\" cy=\"34.0\" r=\"22.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"64\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"94.0\" cy=\"34.0\" r=\"22.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"124\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"154.0\" cy=\"34.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"184\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"214.0\" cy=\"34.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"244\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"274.0\" cy=\"34.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"34.0\" cy=\"94.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"64\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"94.0\" cy=\"94.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"124\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"154.0\" cy=\"94.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"184\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"214.0\" cy=\"94.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"244\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"274.0\" cy=\"94.0\" r=\"22.2\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">yes</span><span class=\"ch\">no</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a ten frame.",
+    "say": "“Read it yourself. Is every space full?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: full and empty. Fill a real ten frame with cubes, then take 1 out: “Now it is not full.”"
+   }
+  },
+  {
+   "id": "K_Understand_10-exit-2",
+   "n": 2,
+   "prompt": "Draw counters to fill the ten frame.",
+   "kind": "number",
+   "answer_line": "1 and ___ make 10.",
+   "read_aloud": "Say: \"Draw counters to fill the ten frame.\" Point to the picture.",
+   "ccss": "K.NBT.A.1",
+   "source_lesson": {
+    "title": "Understand 10",
+    "url": "lessons/k-understand-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "9",
+   "answer_full": "9",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 128\" width=\"308\" height=\"128\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"34.0\" cy=\"34.0\" r=\"22.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"64\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"124\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"184\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"244\" y=\"4\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"4\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"64\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"124\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"184\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"244\" y=\"64\" width=\"60\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">1 and <span class=\"box\"></span> make 10.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we fill the frame.",
+    "say": "“Read it yourself. Draw 1 in each empty space.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: make 10 on a ten frame. Put 6 red cubes on it, fill the gaps with yellow and count all: 10."
+   }
+  }
+ ]
+}

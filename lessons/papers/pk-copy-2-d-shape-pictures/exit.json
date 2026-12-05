@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Copy 2-D shape pictures",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Copy_2_D_shape_pictures-exit-1",
+   "n": 1,
+   "prompt": "Copy the house. Draw the 2 missing shapes.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Copy the house. Draw the 2 missing shapes.\" Point to the picture.",
+   "ccss": "K.G.B.6",
+   "source_lesson": {
+    "title": "Copy 2-D shape pictures",
+    "url": "lessons/pk-copy-2-d-shape-pictures/",
+    "problem": "Exit 1"
+   },
+   "answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+   "answer_full": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482.0 278.5\" width=\"482.0\" height=\"278.5\"><svg x=\"0\" y=\"0.0\" width=\"241.0\" height=\"278.5\" viewBox=\"0 0 241.0 278.5\"><rect x=\"3\" y=\"3\" width=\"235.0\" height=\"272.5\" rx=\"14\" fill=\"#fff7d6\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"15\" y=\"15\" width=\"211.0\" height=\"248.5\" viewBox=\"0 0 211.0 248.5\"><polygon points=\"23.0,98.0 188.0,98.0 188.0,240.5 23.0,240.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"8.0,98.0 203.0,98.0 105.5,8.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"69.5\" cy=\"146.8\" r=\"22.5\" fill=\"#7cc4f0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg></svg><svg x=\"301.0\" y=\"60.0\" width=\"181.0\" height=\"158.5\" viewBox=\"0 0 181.0 158.5\"><polygon points=\"8.0,8.0 173.0,8.0 173.0,150.5 8.0,150.5\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Copy the house. Draw the 2 missing shapes.",
+    "ell": "Frame: “I can see a ___ on top of the ___.”",
+    "tier2": "Allow real tiles instead of drawing."
+   }
+  }
+ ]
+}

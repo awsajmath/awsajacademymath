@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtraction - take away (How many left )",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Subtraction_take_away_How_many_left-exit-1",
+   "n": 1,
+   "prompt": "8 counters. Cross out 2. Write the subtraction.",
+   "kind": "text",
+   "answer_line": "___ − ___ = ___",
+   "read_aloud": "Say: \"8 counters. Cross out 2. Write the subtraction.\" Point to the picture.",
+   "ccss": "K.OA.A.2",
+   "source_lesson": {
+    "title": "Subtraction - take away (How many left )",
+    "url": "lessons/k-subtraction-take-away-how-many-left/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 − 2 = 6",
+   "answer_full": "8 − 2 = 6",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 76\" width=\"178\" height=\"76\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"21.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"55.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"89.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"106\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"123.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"4\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"157.0\" cy=\"21.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"21.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"55.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"89.0\" cy=\"55.0\" r=\"12.58\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"106\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"140\" y=\"38\" width=\"34\" height=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we cross out 2 of the 8 counters.",
+    "ell": "Read the question aloud and point to the counters.",
+    "tier2": "Read aloud; allow real counters."
+   }
+  },
+  {
+   "id": "K_Subtraction_take_away_How_many_left-exit-2",
+   "n": 2,
+   "prompt": "Ron has 7 candies. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False\n___ − ___ = ___",
+   "read_aloud": "Say: \"Ron has 7 candies. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.\" Point to the picture.",
+   "ccss": "K.OA.A.2",
+   "source_lesson": {
+    "title": "Subtraction - take away (How many left )",
+    "url": "lessons/k-subtraction-take-away-how-many-left/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 7 − 3 = 4",
+   "answer_full": "False. 7 − 3 = 4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 94\" width=\"232\" height=\"94\"><polygon points=\"15.719999999999999,24.0 7.439999999999998,17.375999999999998 7.439999999999998,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"32.28,24.0 40.56,17.375999999999998 40.56,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"24.0\" cy=\"24.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"61.72,24.0 53.44,17.375999999999998 53.44,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"78.28,24.0 86.56,17.375999999999998 86.56,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"70.0\" cy=\"24.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"107.72,24.0 99.44,17.375999999999998 99.44,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"124.28,24.0 132.56,17.375999999999998 132.56,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"116.0\" cy=\"24.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"153.72,24.0 145.44,17.375999999999998 145.44,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"170.28,24.0 178.56,17.375999999999998 178.56,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"162.0\" cy=\"24.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"199.72,24.0 191.44,17.375999999999998 191.44,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"216.28,24.0 224.56,17.375999999999998 224.56,30.624000000000002\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"208.0\" cy=\"24.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"192.88\" y1=\"8.88\" x2=\"223.12\" y2=\"39.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"223.12\" y1=\"8.88\" x2=\"192.88\" y2=\"39.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><polygon points=\"15.719999999999999,70.0 7.439999999999998,63.376 7.439999999999998,76.624\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"32.28,70.0 40.56,63.376 40.56,76.624\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"24.0\" cy=\"70.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"8.88\" y1=\"54.88\" x2=\"39.12\" y2=\"85.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"39.12\" y1=\"54.88\" x2=\"8.88\" y2=\"85.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><polygon points=\"61.72,70.0 53.44,63.376 53.44,76.624\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"78.28,70.0 86.56,63.376 86.56,76.624\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"70.0\" cy=\"70.0\" rx=\"10.2672\" ry=\"7.452000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"54.88\" y1=\"54.88\" x2=\"85.12\" y2=\"85.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"85.12\" y1=\"54.88\" x2=\"54.88\" y2=\"85.12\" stroke=\"#1f5fbf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Ron. Ron writes 3 − 7 = 4.",
+    "ell": "Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the story aloud.",
+    "tier2": "Read aloud; let them point to the 7 candies first."
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Composition to 10",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Composition_to_10-exit-1",
+   "n": 1,
+   "prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture.",
+   "ccss": "K.OA.A.3",
+   "source_lesson": {
+    "title": "Composition to 10",
+    "url": "lessons/pk-composition-to-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+   "answer_full": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1123.0 223.0\" width=\"1123.0\" height=\"223.0\"><g transform=\"translate(0.00 36.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"4\" y=\"4\" width=\"117\" height=\"143\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"62.5\" y=\"108.97999999999999\" font-family=\"Andika, sans-serif\" font-size=\"93\" font-weight=\"700\" text-anchor=\"middle\">8</text></g><g transform=\"translate(165.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><g transform=\"translate(0.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"111.5\" cy=\"111.5\" r=\"107.5\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"111.5\" cy=\"111.5\" r=\"92.45\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><g transform=\"translate(30.50 18.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"81.0\" cy=\"66.0\" r=\"21.0\" fill=\"#222\"/><circle cx=\"53.5\" cy=\"116.0\" r=\"21.0\" fill=\"#222\"/><circle cx=\"108.5\" cy=\"116.0\" r=\"21.0\" fill=\"#222\"/></g></g><g transform=\"translate(245.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"111.5\" cy=\"111.5\" r=\"107.5\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"111.5\" cy=\"111.5\" r=\"92.45\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><g transform=\"translate(30.50 18.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"56.0\" cy=\"68.5\" r=\"21.0\" fill=\"#222\"/><circle cx=\"106.0\" cy=\"68.5\" r=\"21.0\" fill=\"#222\"/><circle cx=\"56.0\" cy=\"118.5\" r=\"21.0\" fill=\"#222\"/><circle cx=\"106.0\" cy=\"118.5\" r=\"21.0\" fill=\"#222\"/></g></g><g transform=\"translate(490.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"111.5\" cy=\"111.5\" r=\"107.5\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"111.5\" cy=\"111.5\" r=\"92.45\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><g transform=\"translate(30.50 18.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"43.5\" cy=\"56.0\" r=\"21.0\" fill=\"#222\"/><circle cx=\"118.5\" cy=\"56.0\" r=\"21.0\" fill=\"#222\"/><circle cx=\"81.0\" cy=\"93.5\" r=\"21.0\" fill=\"#222\"/><circle cx=\"43.5\" cy=\"131.0\" r=\"21.0\" fill=\"#222\"/><circle cx=\"118.5\" cy=\"131.0\" r=\"21.0\" fill=\"#222\"/></g></g><g transform=\"translate(735.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"111.5\" cy=\"111.5\" r=\"107.5\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"111.5\" cy=\"111.5\" r=\"92.45\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><g transform=\"translate(30.50 18.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><circle cx=\"56.0\" cy=\"93.5\" r=\"21.0\" fill=\"#222\"/><circle cx=\"106.0\" cy=\"93.5\" r=\"21.0\" fill=\"#222\"/></g></g></g></svg>",
+   "teacher": {
+    "introduce": "Find 2 plates that make 8.",
+    "say": "“Say the whole first. Which 2 plates make 8?”",
+    "ell": "Frame: “The whole is ___. I see ___ and ___.”",
+    "tier2": "Allow counters.",
+    "if_stuck": "Reteach the prerequisite: count the dots on 2 plates. Touch each dot once and say 1 number."
+   }
+  }
+ ]
+}

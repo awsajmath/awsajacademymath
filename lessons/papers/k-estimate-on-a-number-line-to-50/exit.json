@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate on a number line to 50",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Estimate_on_a_number_line_to_50-exit-1",
+   "n": 1,
+   "prompt": "Where does 38 go? Circle.",
+   "kind": "text",
+   "answer_line": "left of 35 right of 35",
+   "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 50",
+    "url": "lessons/k-estimate-on-a-number-line-to-50/",
+    "problem": "Exit 1"
+   },
+   "answer": "right of 35",
+   "answer_full": "right of 35",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 80\" width=\"600\" height=\"80\"><line x1=\"18.0\" y1=\"22\" x2=\"582.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"9\" x2=\"300.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"9\" x2=\"566.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"5\" x2=\"300.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"300.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">35</text><text x=\"566.0\" y=\"67\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">left of 35</span><span class=\"ch\">right of 35</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find where 38 goes.",
+    "say": "“Read it yourself. Find halfway first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; allow a 30 to 40 line.",
+    "if_stuck": "Reteach the prerequisite: left and right on 0 to 10. Stand on 5 on a floor number line, walk to 7: right is bigger."
+   }
+  },
+  {
+   "id": "K_Estimate_on_a_number_line_to_50-exit-2",
+   "n": 2,
+   "prompt": "Estimate the number at the arrow.",
+   "kind": "text",
+   "answer_line": "It is about ___ .",
+   "read_aloud": "Say: \"Estimate the number at the arrow.\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 50",
+    "url": "lessons/k-estimate-on-a-number-line-to-50/",
+    "problem": "Exit 2"
+   },
+   "answer": "about 41 (accept 41 or 42). It is closer to 40.",
+   "answer_full": "about 41 (accept 41 or 42). It is closer to 40.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 146\" width=\"600\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"582.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"75\" x2=\"300.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"75\" x2=\"566.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"566.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">50</text><line x1=\"87.2\" y1=\"12\" x2=\"87.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"79.2,66 95.2,66 87.2,80\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">It is about <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we estimate the number at the arrow.",
+    "say": "“Read it yourself. Which end is it near?”",
+    "ell": "Read “closer to” aloud.",
+    "tier2": "Read aloud; point to the ends.",
+    "if_stuck": "Reteach the prerequisite: count along a 30 to 40 number track, finger on each box."
+   }
+  }
+ ]
+}

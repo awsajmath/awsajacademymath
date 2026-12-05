@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a half of an object or a shape",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_a_half_of_an_object_or_a_shape-exit-1",
+   "n": 1,
+   "prompt": "Draw a line to split the rectangle in half.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw a line to split the rectangle in half.\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a half of an object or a shape",
+    "url": "lessons/k-find-a-half-of-an-object-or-a-shape/",
+    "problem": "Exit 1"
+   },
+   "answer": "a line through the middle",
+   "answer_full": "a line through the middle",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 228\" width=\"228\" height=\"228\"><polygon points=\"14.0,61.1 214.0,61.1 214.0,166.9 14.0,166.9\" fill=\"#cfe3f7\" stroke=\"none\"/><polygon points=\"14.0,61.1 214.0,61.1 214.0,166.9 14.0,166.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we split the rectangle in half.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Read aloud; no other help."
+   }
+  },
+  {
+   "id": "K_Find_a_half_of_an_object_or_a_shape-exit-2",
+   "n": 2,
+   "prompt": "Is the shape split in half? Circle Yes or No. Circle equal or not equal.",
+   "kind": "text",
+   "answer_line": "Yes No\nequal not equal",
+   "read_aloud": "Say: \"Is the shape split in half? Circle Yes or No. Circle equal or not equal.\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a half of an object or a shape",
+    "url": "lessons/k-find-a-half-of-an-object-or-a-shape/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. The parts are not equal.",
+   "answer_full": "No. The parts are not equal.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 168 168\" width=\"168\" height=\"168\"><polygon points=\"14.0,14.0 154.0,14.0 154.0,154.0 14.0,154.0\" fill=\"#cdeac0\" stroke=\"none\"/><polygon points=\"14.0,14.0 154.0,14.0 154.0,154.0 14.0,154.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"119.0\" x2=\"154.0\" y2=\"119.0\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"choices\"><span class=\"ch\">equal</span><span class=\"ch\">not equal</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check if the shape is split in half.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Read aloud; no other help."
+   }
+  }
+ ]
+}

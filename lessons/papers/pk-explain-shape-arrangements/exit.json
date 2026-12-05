@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Explain shape arrangements",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Explain_shape_arrangements-exit-1",
+   "n": 1,
+   "prompt": "Find the square. Explain where it is.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the square. Explain where it is.\" Point to the picture.",
+   "ccss": "K.G.B.6",
+   "source_lesson": {
+    "title": "Explain shape arrangements",
+    "url": "lessons/pk-explain-shape-arrangements/",
+    "problem": "Exit 1"
+   },
+   "answer": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
+   "answer_full": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"340\" height=\"340\"><rect x=\"3\" y=\"3\" width=\"334\" height=\"334\" rx=\"18\" fill=\"#fbf7ee\" stroke=\"#c9b48a\" stroke-width=\"2.4\"/><svg x=\"34.0\" y=\"40.45\" width=\"112.0\" height=\"99.1\" viewBox=\"0 0 112 99.1\"><polygon points=\"8.0,91.1 104.0,91.1 56.0,8.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"197.0\" y=\"37.0\" width=\"106.0\" height=\"106.0\" viewBox=\"0 0 106.0 106.0\"><circle cx=\"53.0\" cy=\"53.0\" r=\"45.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"37.0\" y=\"197.0\" width=\"106.0\" height=\"106.0\" viewBox=\"0 0 106 106\"><polygon points=\"8.0,8.0 98.0,8.0 98.0,98.0 8.0,98.0\" fill=\"#29a8e0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"170.6\" y=\"202.1\" width=\"158.8\" height=\"95.8\" viewBox=\"0 0 158.8 95.8\"><polygon points=\"8.0,8.0 150.8,8.0 150.8,87.8 8.0,87.8\" fill=\"#3fae5a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Find the square. Where is it?",
+    "ell": "Frame: “The square is ___ the ___.”",
+    "tier2": "Allow pointing to word cards."
+   }
+  }
+ ]
+}

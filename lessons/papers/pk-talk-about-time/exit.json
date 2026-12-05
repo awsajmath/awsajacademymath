@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Talk about time",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Talk_about_time-exit-1",
+   "n": 1,
+   "prompt": "Today is Wednesday. Circle yesterday.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Today is Wednesday. Circle yesterday.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Talk about time",
+    "url": "lessons/pk-talk-about-time/",
+    "problem": "Exit 1"
+   },
+   "answer": "Tuesday (the day before the yellow day). Then: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”",
+   "answer_full": "Tuesday (the day before the yellow day). Then: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 150\" width=\"680\" height=\"150\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"42\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Sun</text><rect x=\"4\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100\" y=\"4\" width=\"96\" height=\"42\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"148.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Mon</text><rect x=\"100\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196\" y=\"4\" width=\"96\" height=\"42\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"244.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Tue</text><rect x=\"196\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"292\" y=\"4\" width=\"96\" height=\"42\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"340.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Wed</text><rect x=\"292\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fff3a8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"388\" y=\"4\" width=\"96\" height=\"42\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"436.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Thu</text><rect x=\"388\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"484\" y=\"4\" width=\"96\" height=\"42\" fill=\"#f8c4dc\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"532.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Fri</text><rect x=\"484\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"580\" y=\"4\" width=\"96\" height=\"42\" fill=\"#f8c4dc\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"628.0\" y=\"35\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Sat</text><rect x=\"580\" y=\"46\" width=\"96\" height=\"96\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "Today is Wednesday. Find yesterday on the week strip.",
+    "ell": "Frames: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”",
+    "tier2": "Point back and forward on the week strip."
+   }
+  }
+ ]
+}

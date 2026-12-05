@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Ordinal numbers",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Ordinal_numbers-exit-1",
+   "n": 1,
+   "prompt": "Start at the front. Circle the 3rd one.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture.",
+   "ccss": "K.CC.B.4 (readiness)",
+   "source_lesson": {
+    "title": "Ordinal numbers",
+    "url": "lessons/k-ordinal-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "the apple",
+   "answer_full": "the apple",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 124\" width=\"450\" height=\"124\"><circle data-cell=\"0\" cx=\"87.68\" cy=\"26.800000000000008\" r=\"11.52\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"132.32\" cy=\"26.800000000000008\" r=\"11.52\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"110.0\" cy=\"51.28000000000001\" r=\"29.52\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><circle data-cell=\"0\" cx=\"99.2\" cy=\"45.52\" r=\"3.6\" fill=\"#222\"/><circle data-cell=\"0\" cx=\"120.8\" cy=\"45.52\" r=\"3.6\" fill=\"#222\"/><ellipse cx=\"110.0\" cy=\"61.00000000000001\" rx=\"7.92\" ry=\"5.3999999999999995\" fill=\"#222\"/><circle data-cell=\"0\" cx=\"208.0\" cy=\"48.400000000000006\" r=\"28.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M179.2,48.400000000000006 Q208.0,30.400000000000006 236.8,48.400000000000006\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><svg x=\"266.0\" y=\"10.8\" width=\"80.0\" height=\"80.0\" viewBox=\"0 0 100.0 100.0\"><g transform=\"scale(1.000)\"><circle data-cell=\"0\" cx=\"40\" cy=\"58\" r=\"30\" fill=\"#e04b3c\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"60\" cy=\"58\" r=\"30\" fill=\"#e04b3c\" stroke=\"#222\" stroke-width=\"2.5\"/><ellipse cx=\"50\" cy=\"58\" rx=\"26\" ry=\"28\" fill=\"#e04b3c\"/><path d=\"M50 30 L54 14\" stroke=\"#6b4a2b\" stroke-width=\"4\"/><path d=\"M54 20 C66 10 76 16 78 20 C68 26 60 24 54 20 Z\" fill=\"#5fae4a\" stroke=\"#222\" stroke-width=\"1.5\"/></g></svg><g transform=\"translate(808.0,0) scale(-1,1)\"><path d=\"M366.0,66.22 L366.0,49.728 L382.72,48.7856 L393.36,30.880000000000003 L420.72,30.880000000000003 L431.36,48.7856 L442.0,52.084 L442.0,66.22 Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><polygon points=\"396.4,34.6496 417.68,34.6496 425.28,47.843199999999996 391.08,47.843199999999996\" fill=\"#cfe8fb\" stroke=\"#222\" stroke-width=\"1.6\"/><circle data-cell=\"0\" cx=\"439.72\" cy=\"58.2096\" r=\"4.56\" fill=\"#fff6a0\" stroke=\"#222\" stroke-width=\"1.4\"/><circle data-cell=\"0\" cx=\"384.24\" cy=\"68.576\" r=\"10.64\" fill=\"#333\" stroke=\"#222\" stroke-width=\"1.6\"/><circle data-cell=\"0\" cx=\"423.76\" cy=\"68.576\" r=\"10.64\" fill=\"#333\" stroke=\"#222\" stroke-width=\"1.6\"/></g><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"86\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,6 58,16 30,26\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"30.0\" y=\"114.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">front</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the 3rd one.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Ordinal_numbers-exit-2",
+   "n": 2,
+   "prompt": "Color the 5th star. Is it the last one? Circle.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture.",
+   "ccss": "K.CC.B.4 (readiness)",
+   "source_lesson": {
+    "title": "Ordinal numbers",
+    "url": "lessons/k-ordinal-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "the 5th star; Yes, it is last",
+   "answer_full": "the 5th star; Yes, it is last",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 116\" width=\"508\" height=\"116\"><polygon points=\"106.0,6.0 115.5,28.9 140.2,30.9 121.4,47.0 127.2,71.1 106.0,58.2 84.8,71.1 90.6,47.0 71.8,30.9 96.5,28.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><polygon points=\"196.0,6.0 205.5,28.9 230.2,30.9 211.4,47.0 217.2,71.1 196.0,58.2 174.8,71.1 180.6,47.0 161.8,30.9 186.5,28.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><polygon points=\"286.0,6.0 295.5,28.9 320.2,30.9 301.4,47.0 307.2,71.1 286.0,58.2 264.8,71.1 270.6,47.0 251.8,30.9 276.5,28.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><polygon points=\"376.0,6.0 385.5,28.9 410.2,30.9 391.4,47.0 397.2,71.1 376.0,58.2 354.8,71.1 360.6,47.0 341.8,30.9 366.5,28.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><polygon points=\"466.0,6.0 475.5,28.9 500.2,30.9 481.4,47.0 487.2,71.1 466.0,58.2 444.8,71.1 450.6,47.0 431.8,30.9 456.5,28.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"78\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"30,6 58,16 30,26\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"30.0\" y=\"106.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">front</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem 5th is last.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

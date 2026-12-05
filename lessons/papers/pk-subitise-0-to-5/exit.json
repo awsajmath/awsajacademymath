@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subitize 0 to 5",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Subitise_0_to_5-exit-1",
+   "n": 1,
+   "prompt": "Circle how many dots.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle how many dots.\" Point to the picture.",
+   "ccss": "K.CC.B.5",
+   "source_lesson": {
+    "title": "Subitize 0 to 5",
+    "url": "lessons/pk-subitise-0-to-5/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 (the middle card), then 0 (the first card). Then show it: 5 fingers, then a closed hand",
+   "answer_full": "5 (the middle card), then 0 (the first card). Then show it: 5 fingers, then a closed hand",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 582.0 250.0\" width=\"582.0\" height=\"250.0\"><svg x=\"0\" y=\"0.0\" width=\"256.0\" height=\"250.0\" viewBox=\"0 0 256.0 250.0\"><svg x=\"54.0\" y=\"0\" width=\"148.0\" height=\"148.0\" viewBox=\"0 0 148 148\"><circle cx=\"74.0\" cy=\"74.0\" r=\"70.0\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"74.0\" cy=\"74.0\" r=\"58.8\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"48.8\" cy=\"48.8\" r=\"9.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"99.2\" cy=\"48.8\" r=\"9.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"74.0\" cy=\"74.0\" r=\"9.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"48.8\" cy=\"99.2\" r=\"9.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"99.2\" cy=\"99.2\" r=\"9.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/></svg><svg x=\"0.0\" y=\"166.0\" width=\"256.0\" height=\"84.0\" viewBox=\"0 0 256.0 84.0\"><svg x=\"0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">4</text></svg><svg x=\"92.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg><svg x=\"184.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg></svg></svg><svg x=\"326.0\" y=\"0.0\" width=\"256.0\" height=\"250.0\" viewBox=\"0 0 256.0 250.0\"><svg x=\"54.0\" y=\"0\" width=\"148.0\" height=\"148.0\" viewBox=\"0 0 148 148\"><circle cx=\"74.0\" cy=\"74.0\" r=\"70.0\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"74.0\" cy=\"74.0\" r=\"58.8\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/></svg><svg x=\"0.0\" y=\"166.0\" width=\"256.0\" height=\"84.0\" viewBox=\"0 0 256.0 84.0\"><svg x=\"0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">0</text></svg><svg x=\"92.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">1</text></svg><svg x=\"184.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg></svg></svg></svg>",
+   "teacher": {
+    "introduce": "Circle how many dots.",
+    "say": "“How many dots? Circle the number. Then show me.”",
+    "ell": "Frame: “I can subitize ___.”",
+    "tier2": "Allow the 0 to 5 cards to point to."
+   }
+  }
+ ]
+}

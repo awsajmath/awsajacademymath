@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Shapes in the environment",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Shapes_in_the_environment-exit-1",
+   "n": 1,
+   "prompt": "Circle a triangle. Circle a circle.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Shapes in the environment",
+    "url": "lessons/pk-shapes-in-the-environment/",
+    "problem": "Exit 1"
+   },
+   "answer": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+   "answer_full": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" width=\"640\" height=\"250\"><path d=\"M6,20 Q215.0,90 424,20\" fill=\"none\" stroke=\"#555\" stroke-width=\"3\"/><polygon points=\"13.800000000000004,30.60000000000001 81.80000000000001,30.60000000000001 47.800000000000004,98.60000000000001\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"97.39999999999998,47.39999999999999 165.39999999999998,47.39999999999999 131.39999999999998,115.39999999999999\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"181.0,53.0 249.0,53.0 215.0,121.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"264.59999999999997,47.4 332.59999999999997,47.4 298.59999999999997,115.4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"348.2,30.599999999999994 416.2,30.599999999999994 382.2,98.6\" fill=\"#7b4bb7\" stroke=\"#222\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><rect x=\"535.5\" y=\"144.5\" width=\"9.0\" height=\"51.00000000000001\" fill=\"#888\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"540\" cy=\"103.25\" r=\"51.00000000000001\" fill=\"#d9534f\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"540\" cy=\"103.25\" r=\"36.0\" fill=\"none\" stroke=\"white\" stroke-width=\"4\"/></svg>",
+   "teacher": {
+    "introduce": "Look at the picture. Find a triangle and a circle.",
+    "ell": "Frame: “I can see a ___.”",
+    "tier2": "Allow the child to trace the shape before naming it."
+   }
+  }
+ ]
+}

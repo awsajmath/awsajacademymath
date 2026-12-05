@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Copy and continue patterns",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Copy_and_continue_patterns-exit-1",
+   "n": 1,
+   "prompt": "1. Show the same pattern. 2. Show the next 2.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Copy and continue patterns",
+    "url": "lessons/pk-copy-and-continue-patterns/",
+    "problem": "Exit 1"
+   },
+   "answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
+   "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770.0 253.2\" width=\"770.0\" height=\"253.2\"><svg x=\"0.0\" y=\"0\" width=\"770.0\" height=\"114.6\" viewBox=\"0 0 770 114.6\"><path d=\"M4,57.3 L33.0,33.0 L97.0,81.6 L161.0,33.0 L225.0,81.6 L289.0,33.0 L353.0,81.6 L417.0,33.0 L481.0,81.6 L545.0,33.0 L609.0,81.6 L673.0,33.0 L766,57.3\" fill=\"none\" stroke=\"#555\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"33.0\" cy=\"33.0\" r=\"27.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"33.0\" cy=\"33.0\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"97.0\" cy=\"81.6\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"97.0\" cy=\"81.6\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"161.0\" cy=\"33.0\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"161.0\" cy=\"33.0\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"225.0\" cy=\"81.6\" r=\"27.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"225.0\" cy=\"81.6\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"289.0\" cy=\"33.0\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"289.0\" cy=\"33.0\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"353.0\" cy=\"81.6\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"353.0\" cy=\"81.6\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"417.0\" cy=\"33.0\" r=\"27.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"417.0\" cy=\"33.0\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"481.0\" cy=\"81.6\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"481.0\" cy=\"81.6\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"545.0\" cy=\"33.0\" r=\"27.0\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"545.0\" cy=\"33.0\" r=\"5.4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"609.0\" cy=\"81.6\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text x=\"609.0\" y=\"92.4\" font-family=\"Andika, sans-serif\" font-size=\"29.700000000000003\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">?</text><circle cx=\"673.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text x=\"673.0\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"29.700000000000003\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">?</text></svg><svg x=\"64.0\" y=\"138.6\" width=\"642.0\" height=\"114.6\" viewBox=\"0 0 642 114.6\"><path d=\"M4,57.3 L33.0,33.0 L97.0,81.6 L161.0,33.0 L225.0,81.6 L289.0,33.0 L353.0,81.6 L417.0,33.0 L481.0,81.6 L545.0,33.0 L638,57.3\" fill=\"none\" stroke=\"#555\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"33.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"97.0\" cy=\"81.6\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"161.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"225.0\" cy=\"81.6\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"289.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"353.0\" cy=\"81.6\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"417.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"481.0\" cy=\"81.6\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><circle cx=\"545.0\" cy=\"33.0\" r=\"27.0\" fill=\"#f4f8fd\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we copy red, blue, blue. We add 2 more.",
+    "ell": "Frame: “The pattern is ___, ___, ___.”",
+    "tier2": "Allow real beads."
+   }
+  }
+ ]
+}
