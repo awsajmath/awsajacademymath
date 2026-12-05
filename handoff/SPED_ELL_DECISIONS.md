@@ -442,3 +442,8 @@ Each problem (slides, sheets, papers, warm-ups, Checks, PDF view) has ONE small 
 
 ## Bottom bar (Tim, 5 Dec, night)
 Magic color on the bottom bar by default. Take the Tools button off the bottom bar. Show answer must work (it is usually greyed out / not working): enabled on every problem that has an answer, reveals that problem's answer.
+
+## Slide fit part 3 answers (Tim, 5 Dec, night)
+1. Words never shrink below 0.75x to make a picture bigger; pictures beside 2+ lines of words may stay under 85%.
+2. Learn slides: change the renderer so the picture is its own block (follows the picture rule), then re-render every lesson. Queued as job 1d-2.
+3. Papers: square/tall pictures go beside the words only when the paper still fits on one page (one page wins).

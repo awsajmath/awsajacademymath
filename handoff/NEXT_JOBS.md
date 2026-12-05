@@ -58,6 +58,9 @@ After steps-audit merges. Run handoff/steps-audit/tools audit on ALL 935 lessons
 ## 1d. Slide fit part 3: branch `slide-fit-3`
 New picture rule (fill height beside the words, or full width under), no overlaps anywhere on a slide (audit any two text/picture boxes that overlap, e.g. G3 "Count the candies" prompt over the I CAN line), Steps / Regenerate / Practice buttons inside their own problem box on slides, sheets and papers (PDF view side column stays), PK4-G2 Concrete/visual card shows only its Concrete and Visual lines, warm-up picture problems a full row, square/tall paper figures beside the words (pp-side). See handoff/slide-fit-2/STATUS.md.
 
+## 1d-2. Learn slides picture block: branch `learn-pictures` (Tim, 5 Dec: yes)
+Renderer change so the Learn slide picture is its own block and follows the picture rule (224 misses in handoff/slide-fit-3/STATUS.md); re-render every lesson; full tests; before/after screenshots. Words floor 0.75x.
+
 ## 1e. Intervention pathway redesign to match the grade level pathway: branch `intervention-look` (Tim, 5 Dec, night)
 Full plan: handoff/intervention-look/PLAN.md
 Tim: "these intervention lessons still look the old way. I want them to look like the grade level pathway as much as possible. Redesign the look and organization to look more like the grade level."
