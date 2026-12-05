@@ -447,3 +447,6 @@ Magic color on the bottom bar by default. Take the Tools button off the bottom b
 1. Words never shrink below 0.75x to make a picture bigger; pictures beside 2+ lines of words may stay under 85%.
 2. Learn slides: change the renderer so the picture is its own block (follows the picture rule), then re-render every lesson. Queued as job 1d-2.
 3. Papers: square/tall pictures go beside the words only when the paper still fits on one page (one page wins).
+
+## Steps follow the lesson's strategy (Tim, 5 Dec, night)
+On "4 + 4 + 4" Steps drew 8 + 4 as +2 to 10 then +2. Tim: "normally you would just add another 4." Steps use the strategy the lesson teaches: bridging through 10 only in bridging / make-10 lessons; otherwise one hop of the number added. Repeated addition, equal groups and skip counting: one hop per group of the group size, on one number line with a running total (no Part 1 / Part 2 with "carry down").
