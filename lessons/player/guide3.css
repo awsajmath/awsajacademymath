@@ -142,3 +142,4 @@ html.aplus[data-theme=dark] #guide .g3sync{background:#2c2410;color:#F2E6C4}
 #guide .g3cvx:hover,#guide .g3cvx:focus-visible{border-color:#1F5FA8;color:#1F5FA8}
 html.aplus[data-theme=dark] #guide details.gsupport.g3cv{background:#16261a;border-color:#4caf50}html.aplus[data-theme=dark] #guide details.gsupport.g3cv > summary{color:#E6EDF7}
 html.aplus[data-theme=dark] #guide .g3cvx{background:#1b2433;color:#E6EDF7}
+#guide details.gsupport.g3cv > summary::after{content:none}
