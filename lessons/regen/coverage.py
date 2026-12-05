@@ -32,7 +32,7 @@ RULES = [  # first match wins
     ("partition", r"\bPartition\b|expanded form|= \s*\+|Find the whole"),
     ("numwords", r"numeral for"),
     ("sequence", r"\bCount (on|back|in \d)\b|number track|What comes (after|before)|missing number|Keep counting|comes next"),
-    ("tensones", r"Write the number shown|tens and .*ones|Write the number\.? \| \[PIC\]|How many .*(blocks|counters)\?|The number is"),
+    ("tensones", r"Write the number shown|What number is shown\?|tens and .*ones|Write the number\.? \| \[PIC\]|How many .*(blocks|counters)\?|The number is"),
     ("count", r"How many|Count the|\bCount\.|Touch and count"),
 ]
 RULES = [(t, re.compile(p, re.I)) for t, p in RULES]

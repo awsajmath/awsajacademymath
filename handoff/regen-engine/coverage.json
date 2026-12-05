@@ -1,6 +1,6 @@
 {
- "problems": 2833,
- "covered": 1141,
+ "problems": 2836,
+ "covered": 1178,
  "lessons": 147,
  "skipped_lessons": [
   [
@@ -17,12 +17,12 @@
   ]
  ],
  "by_type": {
-  "not yet": 1692,
-  "count": 195,
-  "sequence": 175,
+  "not yet": 1658,
+  "count": 200,
+  "sequence": 177,
+  "tensones": 119,
   "round": 96,
   "compare": 95,
-  "tensones": 89,
   "moreless": 87,
   "partition": 66,
   "numberline": 60,
@@ -60,7 +60,7 @@
   "story_round": 1
  },
  "lessons_by_type": {
-  "count": 63,
+  "count": 64,
   "sequence": 40,
   "tiny_count": 3,
   "match_words": 1,
@@ -83,7 +83,7 @@
   "tiny_tensones": 10,
   "tf_place": 3,
   "match_parts": 4,
-  "tensones": 17,
+  "tensones": 20,
   "partition": 15,
   "tiny_partition": 5,
   "match_ways": 3,
@@ -103,9 +103,9 @@
  },
  "by_grade": {
   "PK": {
-   "not yet": 591,
-   "count": 110,
-   "sequence": 22,
+   "not yet": 587,
+   "count": 115,
+   "sequence": 24,
    "tiny_count": 1
   },
   "K": {
@@ -139,9 +139,9 @@
   },
   "G1": {
    "sequence": 43,
-   "not yet": 175,
+   "not yet": 174,
    "count": 17,
-   "tensones": 39,
+   "tensones": 40,
    "match_ways": 1,
    "story_tensones": 2,
    "tiny_tensones": 4,
@@ -163,8 +163,8 @@
    "order": 9
   },
   "G2": {
-   "not yet": 196,
-   "tensones": 13,
+   "not yet": 183,
+   "tensones": 26,
    "tiny_tensones": 2,
    "partition": 15,
    "tiny_partition": 1,
@@ -200,12 +200,12 @@
    "tiny_round": 1
   },
   "G4": {
-   "not yet": 166,
+   "tensones": 17,
    "digitvalue": 13,
+   "not yet": 150,
    "sort_place": 3,
    "partition": 13,
    "numberline": 9,
-   "tensones": 1,
    "tiny_tensones": 1,
    "compare": 19,
    "numwords": 1,
@@ -251,7 +251,7 @@
   }
  },
  "total_by_grade": {
-  "PK": 724,
+  "PK": 727,
   "K": 807,
   "G1": 372,
   "G2": 320,
