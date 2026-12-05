@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Write &gt;, &lt; or =.</p><p class=a>Answer: <b>&lt;. &lt;. =.</b></p></div></li><li><span class="n">2</span><div><p>True or false? 0.5 &lt; 0.72. Explain why.</p><p class=a>Answer: <b>True. 5 tenths are less than 7 tenths.</b></p></div></li></ol><p><b>Watch for:</b> Reading the digits after the point as a whole number. Response: “Say it digit by digit: zero point four eight.”</p></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.</p><p class=a>Answer: <b>3: 1 X · 4: 1 X · 5: 3 Xs</b></p></div></li><li><span class="n">2</span><div><p>Count the spoons that are 7 inches long.</p><p class=a>Answer: <b>2 spoons</b></p></div></li></ol><p><b>Watch for:</b> Students who put Xs side by side. Response: “Stack the Xs straight up.”</p></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

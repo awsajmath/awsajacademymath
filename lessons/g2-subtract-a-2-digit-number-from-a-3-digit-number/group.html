@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Work out 463 − 38. Line up the digits.</p><p class=a>Answer: <b>13 − 8 = 5 · 5 − 3 = 2 · 4 · 425</b></p></div></li><li><span class="n">2</span><div><p>302 has no tens. Work out 302 − 45.</p><p class=a>Answer: <b>Exchange a hundred, then a ten: 2 hundreds, 9 tens, 12 ones · 12 − 5 = 7 · 9 − 4 = 5 · 2 · 257</b></p></div></li></ol></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

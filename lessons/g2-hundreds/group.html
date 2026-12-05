@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Complete.</p><p class=a>Answer: <b>10 · 60</b></p></div></li><li><span class="n">2</span><div><p>Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?</p><div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 52"><rect x="3" y="3" width="330" height="46" rx="12" fill="white" stroke="#222" stroke-width="2"/><text x="14" y="22" font-family="Andika, sans-serif" font-weight="700" font-size="15">Mo:</text><text x="14" y="42" font-family="Andika, sans-serif" font-size="15">8 hundred, 9 hundred, 10 hundred.</text></svg></div><p class=a>Answer: <b>1,000</b></p></div></li></ol></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>
