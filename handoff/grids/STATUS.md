@@ -40,7 +40,7 @@ Branch `grids`, from origin/main, with origin/main merged again before the tests
 | papers_land | 3939 passed, 0 failed |
 | home | 144 passed, 0 failed |
 | guide_tabs | 660 passed, 0 failed |
-| probsteps | PROBSTEPS |
+| probsteps | 172 passed, 0 failed |
 | check_guide3 | 935 lessons, 20089 slides, 0 failures |
 | escape_scan | 4230 pages, 0 failed |
 | publish --check | OK (13402 files, 814.3 MB) |
