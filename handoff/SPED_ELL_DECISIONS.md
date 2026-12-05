@@ -450,3 +450,6 @@ Magic color on the bottom bar by default. Take the Tools button off the bottom b
 
 ## Steps follow the lesson's strategy (Tim, 5 Dec, night)
 On "4 + 4 + 4" Steps drew 8 + 4 as +2 to 10 then +2. Tim: "normally you would just add another 4." Steps use the strategy the lesson teaches: bridging through 10 only in bridging / make-10 lessons; otherwise one hop of the number added. Repeated addition, equal groups and skip counting: one hop per group of the group size, on one number line with a running total (no Part 1 / Part 2 with "carry down").
+
+## Steps for equal / unequal parts (Tim, 5 Dec, night)
+On "Are the parts the same size?" the picture sat in the corner with a "?" box in the middle. The picture goes in the centre, big. Each step shows what it says: "One is thin" highlights the thin part; next step "One is wide" highlights the wide part; next step shows they are not equal (side by side or overlaid, with a big ≠ sign), then the answer. Equal parts: matching overlay, a big =, "Yes".
