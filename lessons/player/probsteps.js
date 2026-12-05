@@ -102,6 +102,7 @@
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
+    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
     // coordinates: a point on the plane (its pair in the answer, or the pair to plot): start at 0, hop across, hop up
     const plane = planeOf(src, P, A, S);
     if (plane) return plane;
@@ -158,7 +159,8 @@
     }
     if (fromSw.length >= 2 && ((!fromP.length && !exP.length) || (fromP.length === 1 && near(fromSw[0].a, fromP[0].a) && near(fromSw[0].b, fromP[0].b) && fromSw[0].op === fromP[0].op))) { const e1 = fromSw[0], e2 = fromSw.find((e, i) => i > 0 && (near(e.a, e1.r) || near(e.b, e1.r)) && !near(e.r, e1.r) && !near(e.r, e1.a) && !near(e.r, e1.b));   // not the inverse check (335 + 185 = 520)
       if (e2) return { kind: 'parts', parts: [partOf(e1, type, colSteps), partOf(near(e2.a, e1.r) ? e2 : { a: e1.r, op: e2.op, b: e2.a, r: e2.r }, type, colSteps)] }; }
-    if (eqs.length) { const e = eqs[0]; const p = partOf(e, type, colSteps); if (p) return { kind: 'parts', parts: [p] }; }
+    // one equation with no picture of its own (boxes): the card's picture when it has one (a scale, a number line, loops)
+    if (eqs.length) { const e = eqs[0]; const p = partOf(e, type, colSteps); if (p && p.vis === 'eq' && src.pic) return picM(); if (p) return { kind: 'parts', parts: [p] }; }
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
@@ -183,7 +185,6 @@
     // counting objects
     const last = src.steps.length ? nums(src.steps[src.steps.length - 1].text + ' ' + src.steps[src.steps.length - 1].change) : [];
     const cnt = an[0] != null ? an[0] : last[last.length - 1];
-    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
     if (/how many|count/.test(low) && cnt != null && Number.isInteger(cnt) && cnt > 0 && cnt <= 40) return src.pic && src.pic.objs.length === cnt ? picM() : { kind: 'count', n: cnt };
     // a problem about its own picture: the steps play on the card's picture
     if (src.pic) return picM();
@@ -403,6 +404,9 @@
       if (last && a.type !== 'ring') { const r = target(raw + ' ' + (ans || ''), k); if (r.length) a = { type: 'ring', objs: r, keep: a }; }
       if (a.type === 'ring') { lastRing = a.objs; lastP = !!a.p; }
       const by = /\bin (2|5|10|3|4)s\b/.exec(t); if (a.type === 'count' && by) a.by = +by[1];
+      // the numbers under the objects never disagree with the step ("Count the gaps: 5" over 3 objects): outline them instead
+      if (a.type === 'count') { const ns = nums(raw).filter(x => Number.isInteger(x) && x > 0), tot = a.objs.length * (a.by || 1);
+        if (ns.length && !ns.some(x => x === tot) && !(a.by == null && ns.length >= 2 && ns.every((x, i) => x === i + 1))) a = { type: 'all', objs: a.objs, p: a.p }; }
       acts.push(a);
     });
     return acts;
