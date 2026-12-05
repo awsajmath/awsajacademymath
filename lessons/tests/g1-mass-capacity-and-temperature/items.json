@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.MD.3",
  "name": "Mass, Capacity and Temperature",
  "grade": "G1",
@@ -148,7 +148,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-mass-capacity-and-temperature/standard-pre.pdf",
      "key": "g1-mass-capacity-and-temperature/standard-pre-key.pdf",
      "pages": 2,
@@ -323,7 +323,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-mass-capacity-and-temperature/standard-post.pdf",
      "key": "g1-mass-capacity-and-temperature/standard-post-key.pdf",
      "pages": 2,
@@ -622,7 +622,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-mass-capacity-and-temperature/priority-pre.pdf",
      "key": "g1-mass-capacity-and-temperature/priority-pre-key.pdf",
      "pages": 2,
@@ -797,7 +797,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-mass-capacity-and-temperature/priority-post.pdf",
      "key": "g1-mass-capacity-and-temperature/priority-post-key.pdf",
      "pages": 2,
@@ -1096,7 +1096,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-mass-capacity-and-temperature/essential-pre.pdf",
      "key": "g1-mass-capacity-and-temperature/essential-pre-key.pdf",
      "pages": 2,
@@ -1271,7 +1271,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-mass-capacity-and-temperature/essential-post.pdf",
      "key": "g1-mass-capacity-and-temperature/essential-post-key.pdf",
      "pages": 2,

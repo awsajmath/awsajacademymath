@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.counting-place-value.PK",
- "name": "Counting and Place Value",
+ "name": "Counting and Place Value, PK4",
  "grade": "PK",
  "strand": "Counting and Place Value",
  "slug": "rung-counting-place-value-pk",
@@ -51,6 +51,15 @@
     {
      "id": "PK_Sort_objects_to_a_type",
      "title": "Sort objects to a type",
+     "week": "W02",
+     "codes": [
+      "K.MD.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Create_sorting_rules",
+     "title": "Create sorting rules",
      "week": "W02",
      "codes": [
       "K.MD.B.3"
@@ -273,6 +282,15 @@
      "tested": false
     },
     {
+     "id": "PK_Double_to_8_make_a_double",
+     "title": "Double to 8 (make a double)",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
      "id": "PK_Combine_2_groups",
      "title": "Combine 2 groups",
      "week": "W18",
@@ -352,6 +370,16 @@
      "tested": false
     },
     {
+     "id": "PK_Bonds_to_10_3_parts",
+     "title": "Bonds to 10 (3 parts)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.4"
+     ],
+     "tested": false
+    },
+    {
      "id": "PK_Build_numbers_beyond_10_10_13",
      "title": "Build numbers beyond 10 (10 -13)",
      "week": "W27",
@@ -413,7 +441,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 50,
+    "warn": 53,
     "findings": [
      {
       "level": "WARN",
@@ -455,7 +483,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of PK_Bonds_to_10_2_parts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Bonds_to_10_2_parts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -497,7 +525,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Make_pairs_odd_and_even as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
      },
      {
       "level": "WARN",
@@ -540,6 +568,12 @@
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
       "msg": "\"Sort objects to a type\" (PK_Sort_objects_to_a_type, W02) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Create sorting rules\" (PK_Create_sorting_rules, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -665,6 +699,12 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Rung",
+      "rule": "sampled",
       "msg": "\"Find 9 and 10\" (PK_Find_9_and_10, W20) has no item: the 8-minute test samples the lessons"
      },
      {
@@ -695,6 +735,12 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
+      "msg": "\"Bonds to 10 (3 parts)\" (PK_Bonds_to_10_3_parts, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Rung",
+      "rule": "sampled",
       "msg": "\"Continue patterns beyond 10 (10-13)\" (PK_Continue_patterns_beyond_10_10_13, W27) has no item: the 8-minute test samples the lessons"
      },
      {
@@ -719,7 +765,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "rung-counting-place-value-pk/rung-pre.pdf",
      "key": "rung-counting-place-value-pk/rung-pre-key.pdf",
      "pages": 3,
@@ -732,8 +778,6 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the picture that shows zero.",
        "form_prompt": "Circle the picture that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -749,8 +793,6 @@
        "help": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-1.png",
        "source_lesson": {
@@ -771,26 +813,21 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.OA.A.3",
-       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
-       "form_prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+       "prompt": "How many dots? Circle the number.",
+       "form_prompt": "How many dots? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“I see 1 and 4",
+       "answer": "5",
        "accept": [
-        "“I see 1 and 4",
-        "“i see 1 and 4"
+        "5"
        ],
-       "paper_answer": "“I see 1 and 4",
-       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
+       "paper_answer": "5",
+       "answer_full": "5 (“I see 1 and 4. There are 5 altogether.”)",
        "points": 1,
-       "help": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
+       "read_aloud": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-2.png",
        "source_lesson": {
@@ -811,8 +848,6 @@
         "K.MD.B.3",
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3 · K.CC.C.6",
        "prompt": "Make pairs. Circle odd or even.",
        "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -823,13 +858,11 @@
         "1"
        ],
        "paper_answer": "even",
-       "answer_full": "even (6: 3 pairs, everyone has a partner). Then, with real cubes: add 1 more: 7 is odd (one left over)",
+       "answer_full": "even (6: 3 pairs, everyone has a partner)",
        "points": 1,
-       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-3.png",
        "source_lesson": {
@@ -850,26 +883,21 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "2 here and 5 here. Circle how many in all.",
-       "form_prompt": "2 here and 5 here. Circle how many in all.",
+       "prompt": "2 here and 5 here. How many altogether?",
+       "form_prompt": "2 here and 5 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 5 make 7.” “There are 7 in all.”",
+       "answer": "7",
        "accept": [
-        "“2 and 5 make 7.” “There are 7 in all.”",
-        "“2 and 5 make 7.” “there are 7 in all.”"
+        "7"
        ],
-       "paper_answer": "“2 and 5 make 7.” “There are 7 in all.”",
-       "answer_full": "“2 and 5 make 7.” “There are 7 in all.”",
+       "paper_answer": "“2 and 5 make 7.” “There are 7 altogether.”",
+       "answer_full": "“2 and 5 make 7.” “There are 7 altogether.”",
        "points": 1,
-       "help": "Say: \"2 here and 5 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 5 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 here and 5 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 5 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-4.png",
        "source_lesson": {
@@ -878,7 +906,7 @@
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
         "problem": "Exit ticket 1",
-        "helper": "side"
+        "helper": "two_mats"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -890,8 +918,6 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the group with more.",
        "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -907,8 +933,6 @@
        "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-5.png",
        "source_lesson": {
@@ -932,25 +956,21 @@
         "K.OA.A.3",
         "K.OA.A.4"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.3 · K.OA.A.4",
-       "prompt": "8 and ___ make 10. Write the part.",
-       "form_prompt": "8 and ___ make 10. Write the part.",
-       "form": "as on paper",
+       "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "2",
        "accept": [
         "2"
        ],
-       "paper_answer": "2",
-       "answer_full": "2. 8 and 2 make 10.",
+       "paper_answer": "any two parts that make 10",
+       "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
        "points": 1,
-       "help": "Say: \"8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-6.png",
        "source_lesson": {
@@ -958,7 +978,7 @@
         "title": "Bonds to 10 (2 parts)",
         "url": "/lessons/pk-bonds-to-10-2-parts/",
         "week": "W22",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -971,8 +991,6 @@
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
        "prompt": "Build 13. Say: “13 has 10 and ___.”",
        "form_prompt": "Build 13. Say: “13 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -988,8 +1006,6 @@
        "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-7.png",
        "source_lesson": {
@@ -1010,25 +1026,21 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Circle what comes next.",
-       "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Say what comes after 19. Say what comes after 29.",
+       "form_prompt": "Say what comes after 19. Say what comes after 29. What comes after 19? Type the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "20",
        "accept": [
         "20"
        ],
-       "paper_answer": "20",
-       "answer_full": "20 (after 19), then 30 (after 29)",
+       "paper_answer": "20 and 30",
+       "answer_full": "20 and 30",
        "points": 1,
-       "help": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-8.png",
        "source_lesson": {
@@ -1037,7 +1049,7 @@
         "url": "/lessons/pk-verbal-counting-patterns/",
         "week": "W28",
         "problem": "Exit ticket 1",
-        "helper": "side"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1045,10 +1057,10 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "rung-counting-place-value-pk/rung-post.pdf",
      "key": "rung-counting-place-value-pk/rung-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 10,
      "items": [
       {
@@ -1058,8 +1070,6 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the bowl with zero fish.",
        "form_prompt": "Circle the bowl with zero fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1075,8 +1085,6 @@
        "help": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-1.png",
        "source_lesson": {
@@ -1097,10 +1105,8 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.OA.A.3",
-       "prompt": "Circle how many in all.",
-       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
+       "prompt": "Circle how many altogether.",
+       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1111,11 +1117,9 @@
        "paper_answer": "3",
        "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-2.png",
        "source_lesson": {
@@ -1136,8 +1140,6 @@
         "K.MD.B.3",
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3 · K.CC.C.6",
        "prompt": "Draw a loop around each pair.",
        "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1153,8 +1155,6 @@
        "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-3.png",
        "source_lesson": {
@@ -1162,7 +1162,7 @@
         "title": "Make pairs-odd and even",
         "url": "/lessons/pk-make-pairs-odd-and-even/",
         "week": "W17",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1175,10 +1175,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count each group. Circle how many in all.",
-       "form_prompt": "Count each group. Circle how many in all.",
+       "prompt": "Count each group. Circle how many altogether.",
+       "form_prompt": "Count each group. Circle how many altogether.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1189,11 +1187,9 @@
        "paper_answer": "4",
        "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count each group. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count each group. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count each group. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-4.png",
        "source_lesson": {
@@ -1214,8 +1210,6 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.CC.C.7",
        "prompt": "Circle the group with more.",
        "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1231,8 +1225,6 @@
        "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-5.png",
        "source_lesson": {
@@ -1256,8 +1248,6 @@
         "K.OA.A.3",
         "K.OA.A.4"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.3 · K.OA.A.4",
        "prompt": "Draw counters to make 10.",
        "form_prompt": "Draw counters to make 10. How many do you draw? Type the number.",
        "form": "rephrased",
@@ -1273,8 +1263,6 @@
        "help": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-6.png",
        "source_lesson": {
@@ -1295,8 +1283,6 @@
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
        "prompt": "Count the pom-poms. Circle the number.",
        "form_prompt": "Count the pom-poms. Circle the number.",
        "form": "as on paper",
@@ -1312,8 +1298,6 @@
        "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-7.png",
        "source_lesson": {
@@ -1334,10 +1318,8 @@
         "K.CC.A.1",
         "K.CC.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle the number that comes after 39.",
-       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes after 39. Which number comes after 39? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1351,8 +1333,6 @@
        "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-8.png",
        "source_lesson": {
@@ -1406,6 +1386,16 @@
    ]
   },
   {
+   "step": "pk-create-sorting-rules",
+   "title": "Create sorting rules",
+   "ccss": "K.MD.B.3",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Create_sorting_rules"
+   ]
+  },
+  {
    "step": "pk-compare-amounts",
    "title": "Compare amounts",
    "ccss": "K.CC.C.6",
@@ -1427,7 +1417,7 @@
   },
   {
    "step": "pk-subitise-1-2-and-3",
-   "title": "Subitise 1, 2 and 3",
+   "title": "Subitize 1, 2 and 3",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1487,7 +1477,7 @@
   },
   {
    "step": "pk-subitise-4-and-5",
-   "title": "Subitise 4 and 5",
+   "title": "Subitize 4 and 5",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1547,7 +1537,7 @@
   },
   {
    "step": "pk-subitise-0-to-5",
-   "title": "Subitise 0 to 5",
+   "title": "Subitize 0 to 5",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1577,7 +1567,7 @@
   },
   {
    "step": "pk-conceptual-subitising-to-5",
-   "title": "Conceptual subitising to 5",
+   "title": "Conceptual subitizing to 5",
    "ccss": "K.CC.B.5, K.OA.A.3",
    "critical": true,
    "connection": false,
@@ -1636,6 +1626,16 @@
    ]
   },
   {
+   "step": "pk-double-to-8-make-a-double",
+   "title": "Double to 8 (make a double)",
+   "ccss": "K.OA.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Double_to_8_make_a_double"
+   ]
+  },
+  {
    "step": "pk-combine-2-groups",
    "title": "Combine 2 groups",
    "ccss": "K.OA.A.1, K.OA.A.2",
@@ -1677,7 +1677,7 @@
   },
   {
    "step": "pk-conceptual-subitising-to-10",
-   "title": "Conceptual subitising to 10",
+   "title": "Conceptual subitizing to 10",
    "ccss": "K.CC.B.5, K.OA.A.3",
    "critical": true,
    "connection": false,
@@ -1713,6 +1713,16 @@
    "connection": false,
    "lessons": [
     "PK_Make_arrangements_of_10"
+   ]
+  },
+  {
+   "step": "pk-bonds-to-10-3-parts",
+   "title": "Bonds to 10 (3 parts)",
+   "ccss": "K.OA.A.1, K.OA.A.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Bonds_to_10_3_parts"
    ]
   },
   {

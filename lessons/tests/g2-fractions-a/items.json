@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.G.1",
  "name": "Fractions A",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W26",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -105,7 +105,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-fractions-a/standard-pre.pdf",
      "key": "g2-fractions-a/standard-pre-key.pdf",
      "pages": 2,
@@ -143,7 +143,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -181,7 +181,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -219,7 +219,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -261,7 +261,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
@@ -271,7 +271,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-fractions-a/standard-post.pdf",
      "key": "g2-fractions-a/standard-post-key.pdf",
      "pages": 2,
@@ -309,7 +309,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -347,7 +347,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -385,7 +385,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -401,13 +401,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
-       "form": "as on paper",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -423,7 +423,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -437,12 +437,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W27",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.2"
      ],
@@ -451,7 +451,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -515,7 +515,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-fractions-a/priority-pre.pdf",
      "key": "g2-fractions-a/priority-pre-key.pdf",
      "pages": 2,
@@ -553,7 +553,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -591,7 +591,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -629,7 +629,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -671,7 +671,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
@@ -681,7 +681,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-fractions-a/priority-post.pdf",
      "key": "g2-fractions-a/priority-post-key.pdf",
      "pages": 2,
@@ -719,7 +719,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -757,7 +757,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -795,7 +795,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -811,13 +811,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
-       "form": "as on paper",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -833,7 +833,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -847,12 +847,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W27",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.2"
      ],
@@ -861,7 +861,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -925,7 +925,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-fractions-a/essential-pre.pdf",
      "key": "g2-fractions-a/essential-pre-key.pdf",
      "pages": 2,
@@ -963,7 +963,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -1001,7 +1001,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -1039,7 +1039,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -1081,7 +1081,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
@@ -1091,7 +1091,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-fractions-a/essential-post.pdf",
      "key": "g2-fractions-a/essential-post-key.pdf",
      "pages": 2,
@@ -1129,7 +1129,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -1167,7 +1167,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1205,7 +1205,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -1221,13 +1221,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
-       "form": "as on paper",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -1243,7 +1243,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "BAR"
        },

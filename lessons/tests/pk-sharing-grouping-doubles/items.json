@@ -1,9 +1,9 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.8",
  "name": "Sharing & Grouping; Doubles",
  "grade": "PK",
- "strand": "Multiplication and Division",
+ "strand": "Multiplication, Division, Operations",
  "slug": "pk-sharing-grouping-doubles",
  "ways": [
   "Student online",
@@ -128,7 +128,7 @@
       "level": "WARN",
       "where": "PK.CC.8 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Even_and_odd_sharing as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -176,7 +176,7 @@
       "level": "WARN",
       "where": "PK.CC.8 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Even_and_odd_sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -188,7 +188,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-sharing-grouping-doubles/standard-pre.pdf",
      "key": "pk-sharing-grouping-doubles/standard-pre-key.pdf",
      "pages": 3,
@@ -200,8 +200,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -240,8 +238,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form": "as on paper",
@@ -252,7 +248,7 @@
         "4 on each plate"
        ],
        "paper_answer": "4 on each plate",
-       "answer_full": "4 on each plate (8 in all)",
+       "answer_full": "4 on each plate (8 altogether)",
        "points": 1,
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -278,10 +274,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
-       "form_prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle. How many do you put? Type the number.",
+       "prompt": "Draw 2 sheep in each field. Circle how many fields you use.",
+       "form_prompt": "Draw 2 sheep in each field. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -289,11 +283,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3 fields",
-       "answer_full": "3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in each pot: 2 pots, 1 left over",
+       "paper_answer": "3",
+       "answer_full": "3 (3 groups of 2: 6 sheep in all)",
        "points": 1,
-       "help": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
+       "read_aloud": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -316,8 +310,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Draw 2 raisins on each cookie.",
        "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -354,10 +346,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Show 8 counters in 2 groups. Circle odd or even.",
-       "form_prompt": "Show 8 counters in 2 groups. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw the 4 counters on the 2 plates.",
+       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -365,11 +355,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "4 and 4: even",
-       "answer_full": "4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)",
+       "paper_answer": "2 counters on each plate",
+       "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -380,8 +370,8 @@
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -392,10 +382,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Double 4. Draw 4 more counters. Circle how many.",
-       "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
+       "prompt": "Draw 4 more counters. Circle how many.",
+       "form_prompt": "Draw 4 more counters. How many now? Type the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -404,10 +392,10 @@
         "8"
        ],
        "paper_answer": "8",
-       "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+       "answer_full": "8 (4 and 4: double 4 is 8)",
        "points": 1,
-       "help": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 4 more counters. Circle how many.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: \"This is 6. Which number was doubled?\" (3)",
+       "read_aloud": "Say: \"Draw 4 more counters. Circle how many.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: \"This is 6. Which number was doubled?\" (3)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -419,7 +407,7 @@
         "url": "/lessons/pk-play-with-and-build-doubles/",
         "week": "W34",
         "problem": "Exit ticket 1",
-        "helper": "stack"
+        "helper": "tenframe"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -427,7 +415,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-sharing-grouping-doubles/standard-post.pdf",
      "key": "pk-sharing-grouping-doubles/standard-post-key.pdf",
      "pages": 2,
@@ -439,8 +427,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -479,8 +465,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form": "as on paper",
@@ -517,8 +501,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Count the groups of 2. Circle the number.",
        "form_prompt": "Count the groups of 2. Circle the number.",
        "form": "as on paper",
@@ -555,10 +537,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -569,8 +549,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -593,22 +573,20 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count all the counters. Circle even or odd.",
+       "form_prompt": "Count all the counters. Are they even or odd? Type even or odd.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "even",
        "accept": [
-        "1"
+        "even"
        ],
-       "paper_answer": "2 counters on each plate",
-       "answer_full": "2 counters on each plate (4 is even)",
+       "paper_answer": "even",
+       "answer_full": "even (6: 3 and 3, none left over)",
        "points": 1,
-       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -619,7 +597,7 @@
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -631,8 +609,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Draw the same spots on the other wing.",
        "form_prompt": "Draw the same spots on the other wing. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -837,7 +813,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-sharing-grouping-doubles/priority-pre.pdf",
      "key": "pk-sharing-grouping-doubles/priority-pre-key.pdf",
      "pages": 3,
@@ -849,8 +825,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -889,8 +863,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -927,8 +899,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form": "as on paper",
@@ -939,7 +909,7 @@
         "4 on each plate"
        ],
        "paper_answer": "4 on each plate",
-       "answer_full": "4 on each plate (8 in all)",
+       "answer_full": "4 on each plate (8 altogether)",
        "points": 1,
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -965,8 +935,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form": "as on paper",
@@ -1003,10 +971,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
-       "form_prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle. How many do you put? Type the number.",
+       "prompt": "Draw 2 sheep in each field. Circle how many fields you use.",
+       "form_prompt": "Draw 2 sheep in each field. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1014,11 +980,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3 fields",
-       "answer_full": "3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in each pot: 2 pots, 1 left over",
+       "paper_answer": "3",
+       "answer_full": "3 (3 groups of 2: 6 sheep in all)",
        "points": 1,
-       "help": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
+       "read_aloud": "Say: \"Draw 2 sheep in each field. Circle how many fields you use.\" Point to the picture. The child draws, then circles a number. Record what they show. Then, not scored: 7 pencils, 3 in each pot. (2 pots, 1 left over)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1041,8 +1007,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Draw 2 raisins on each cookie.",
        "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1076,7 +1040,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-sharing-grouping-doubles/priority-post.pdf",
      "key": "pk-sharing-grouping-doubles/priority-post-key.pdf",
      "pages": 2,
@@ -1088,8 +1052,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -1128,8 +1090,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Circle the plates that are fair.",
        "form_prompt": "Circle the plates that are fair. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -1166,8 +1126,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 3 apples between 3 teddies. Circle how many each.",
        "form_prompt": "Share 3 apples between 3 teddies. Circle how many each.",
        "form": "as on paper",
@@ -1204,19 +1162,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 8 buttons between 4 teddies. Draw them.",
        "form_prompt": "Share 8 buttons between 4 teddies. Draw them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2 buttons for each teddy",
+       "answer": "2 buttons on each plate",
        "accept": [
-        "2 buttons for each teddy"
+        "2 buttons on each plate"
        ],
-       "paper_answer": "2 buttons for each teddy",
-       "answer_full": "2 buttons for each teddy",
+       "paper_answer": "2 buttons on each plate",
+       "answer_full": "2 buttons on each plate",
        "points": 1,
        "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1242,8 +1198,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Count the groups of 2. Circle the number.",
        "form_prompt": "Count the groups of 2. Circle the number.",
        "form": "as on paper",
@@ -1280,10 +1234,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1294,8 +1246,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1420,7 +1372,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-sharing-grouping-doubles/essential-pre.pdf",
      "key": "pk-sharing-grouping-doubles/essential-pre-key.pdf",
      "pages": 2,
@@ -1432,8 +1384,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form": "as on paper",
@@ -1444,7 +1394,7 @@
         "4 on each plate"
        ],
        "paper_answer": "4 on each plate",
-       "answer_full": "4 on each plate (8 in all)",
+       "answer_full": "4 on each plate (8 altogether)",
        "points": 1,
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1470,8 +1420,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form": "as on paper",
@@ -1508,8 +1456,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Draw 2 raisins on each cookie.",
        "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1546,10 +1492,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1560,8 +1504,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1581,10 +1525,10 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-sharing-grouping-doubles/essential-post.pdf",
      "key": "pk-sharing-grouping-doubles/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 5,
      "items": [
       {
@@ -1593,8 +1537,6 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 3 apples between 3 teddies. Circle how many each.",
        "form_prompt": "Share 3 apples between 3 teddies. Circle how many each.",
        "form": "as on paper",
@@ -1631,19 +1573,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
        "prompt": "Share 8 buttons between 4 teddies. Draw them.",
        "form_prompt": "Share 8 buttons between 4 teddies. Draw them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2 buttons for each teddy",
+       "answer": "2 buttons on each plate",
        "accept": [
-        "2 buttons for each teddy"
+        "2 buttons on each plate"
        ],
-       "paper_answer": "2 buttons for each teddy",
-       "answer_full": "2 buttons for each teddy",
+       "paper_answer": "2 buttons on each plate",
+       "answer_full": "2 buttons on each plate",
        "points": 1,
        "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1669,22 +1609,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "1. Circle groups of 3. 2. Color the one left over.",
-       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle groups of 3. Color the one left over.",
+       "form_prompt": "Circle groups of 3. Color the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
        "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 3. Color the one left over.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 3. Color the one left over.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1707,10 +1645,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle groups of 2. Circle the number of groups.",
+       "form_prompt": "Circle groups of 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1721,8 +1657,8 @@
        "paper_answer": "3 loops of 2; circle 3",
        "answer_full": "3 loops of 2; circle 3",
        "points": 1,
-       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of 2. Circle the number of groups.\" Point to the picture. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

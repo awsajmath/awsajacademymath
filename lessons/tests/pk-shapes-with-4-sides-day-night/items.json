@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.3",
  "name": "Shapes with 4 Sides; Day & Night",
  "grade": "PK",
@@ -168,7 +168,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-shapes-with-4-sides-day-night/standard-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/standard-pre-key.pdf",
      "pages": 3,
@@ -180,10 +180,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Circle a triangle. Circle a circle.",
-       "form_prompt": "Circle a triangle. Circle a circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -191,11 +189,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a flag circled",
-       "answer_full": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
        "points": 1,
-       "help": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -218,8 +216,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the things that are circles.",
        "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -256,8 +252,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shapes with 4 sides.",
        "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -294,8 +288,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the square.",
        "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -332,15 +324,14 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
        "prompt": "Fold the square. Circle the shape you make.",
        "form_prompt": "Fold the square. Circle the shape you make.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the rectangle",
+       "answer": "rectangle",
        "accept": [
+        "rectangle",
         "the rectangle"
        ],
        "paper_answer": "the rectangle",
@@ -371,16 +362,14 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -406,7 +395,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-shapes-with-4-sides-day-night/standard-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/standard-post-key.pdf",
      "pages": 3,
@@ -418,16 +407,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -456,8 +443,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Match each one to its shape.",
        "form_prompt": "Match each one to its shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -494,8 +479,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the shapes with 4 sides.",
        "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -532,8 +515,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the rectangle.",
        "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -570,8 +551,6 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape they make.",
        "form_prompt": "Circle the shape they make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -609,8 +588,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
        "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -804,7 +781,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-shapes-with-4-sides-day-night/priority-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/priority-pre-key.pdf",
      "pages": 3,
@@ -816,10 +793,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Circle a triangle. Circle a circle.",
-       "form_prompt": "Circle a triangle. Circle a circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -827,11 +802,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a flag circled",
-       "answer_full": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
        "points": 1,
-       "help": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -854,8 +829,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the things that are circles.",
        "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -892,8 +865,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shapes with 4 sides.",
        "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -930,8 +901,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the square.",
        "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -969,16 +938,14 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -1008,8 +975,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
        "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1043,7 +1008,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-shapes-with-4-sides-day-night/priority-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/priority-post-key.pdf",
      "pages": 3,
@@ -1055,16 +1020,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -1093,8 +1056,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Match each one to its shape.",
        "form_prompt": "Match each one to its shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1131,8 +1092,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the shapes with 4 sides.",
        "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1169,8 +1128,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the rectangle.",
        "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1208,8 +1165,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do in the day.",
        "form_prompt": "Circle what we do in the day. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1247,8 +1202,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Match each picture to day or night.",
        "form_prompt": "Match each picture to day or night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1409,7 +1362,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-shapes-with-4-sides-day-night/essential-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/essential-pre-key.pdf",
      "pages": 2,
@@ -1421,8 +1374,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shapes with 4 sides.",
        "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1459,8 +1410,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the square.",
        "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1498,16 +1447,14 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -1537,8 +1484,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
        "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1572,7 +1517,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-shapes-with-4-sides-day-night/essential-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/essential-post-key.pdf",
      "pages": 2,
@@ -1584,8 +1529,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the shapes with 4 sides.",
        "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1622,8 +1565,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the rectangle.",
        "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1661,8 +1602,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do in the day.",
        "form_prompt": "Circle what we do in the day. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1700,8 +1639,6 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Match each picture to day or night.",
        "form_prompt": "Match each picture to day or night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.NBT.2",
  "name": "Addition and Subtraction",
  "grade": "G2",
@@ -196,6 +196,16 @@
      "tested": false
     },
     {
+     "id": "G2_Estimate_answers",
+     "title": "Estimate answers",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.7",
+      "3.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
      "id": "G2_Inverse_operations",
      "title": "Inverse operations",
      "week": "W08",
@@ -236,7 +246,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 19,
     "findings": [
      {
       "level": "WARN",
@@ -344,13 +354,19 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.2 Standard",
+      "rule": "sampled",
       "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-addition-and-subtraction/standard-pre.pdf",
      "key": "g2-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 3,
@@ -694,7 +710,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-addition-and-subtraction/standard-post.pdf",
      "key": "g2-addition-and-subtraction/standard-post-key.pdf",
      "pages": 3,
@@ -1174,6 +1190,16 @@
      "tested": false
     },
     {
+     "id": "G2_Estimate_answers",
+     "title": "Estimate answers",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.7",
+      "3.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
      "id": "G2_Inverse_operations",
      "title": "Inverse operations",
      "week": "W09",
@@ -1214,7 +1240,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -1298,13 +1324,19 @@
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.2 Priority",
+      "rule": "sampled",
       "msg": "\"Make decisions\" (G2_Make_decisions, W09) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-addition-and-subtraction/priority-pre.pdf",
      "key": "g2-addition-and-subtraction/priority-pre-key.pdf",
      "pages": 3,
@@ -1648,7 +1680,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-addition-and-subtraction/priority-post.pdf",
      "key": "g2-addition-and-subtraction/priority-post-key.pdf",
      "pages": 3,
@@ -2194,7 +2226,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-addition-and-subtraction/essential-pre.pdf",
      "key": "g2-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 3,
@@ -2538,7 +2570,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-addition-and-subtraction/essential-post.pdf",
      "key": "g2-addition-and-subtraction/essential-post-key.pdf",
      "pages": 3,

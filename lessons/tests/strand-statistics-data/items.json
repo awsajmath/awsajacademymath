@@ -1,5 +1,5 @@
 {
- "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Statistics and Data",
  "slug": "statistics-data",
  "pass_mark": 2,
@@ -235,7 +235,7 @@
         "eight"
        ],
        "read_aloud": "Look at the tally chart. Count the tally marks for apple. What is the total?",
-       "picture": "A tally chart with 3 columns Fruit | Tally | Total: apple 8 tally marks (1 gate of 5 and 3), total box empty; banana tally box empty, total 5; pear 4 tally marks, total box empty",
+       "picture": "A tally chart with 3 columns Fruit | Tally | Total: apple 8 tally marks (1 group of 5 and 3), total box empty; banana tally box empty, total 5; pear 4 tally marks, total box empty",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-A2.png",
        "source_lesson": "g1-make-tally-charts"
       },
@@ -777,7 +777,7 @@
         "twelve"
        ],
        "read_aloud": "Look at the tally chart. Count the tally marks for red. What is the total?",
-       "picture": "A tally chart with 3 columns Color | Tally | Total: red 12 (2 gates of 5 and 2), blue 7 (1 gate and 2), green 4; the Total boxes are empty",
+       "picture": "A tally chart with 3 columns Color | Tally | Total: red 12 (2 groups of 5 and 2), blue 7 (1 group of 5 and 2), green 4; the Total boxes are empty",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-B2.png",
        "source_lesson": "g1-tables"
       },

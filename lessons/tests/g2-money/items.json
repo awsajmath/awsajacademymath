@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.MD.3",
  "name": "Money",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W19",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G2_Pounds_and_pence",
      "title": "Riyals and dirhams",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.8"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Convert_pounds_and_pence",
      "title": "Convert riyals and dirhams",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.8"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G2_Add_money",
      "title": "Add money (riyals and dirhams)",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.8"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Subtract_money",
      "title": "Subtract money (riyals and dirhams)",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.8"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G2_Find_change",
      "title": "Find change (riyals and dirhams)",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "1.OA.A.1",
       "2.MD.C.8"
@@ -156,13 +156,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Standard",
       "rule": "sampled",
-      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W19) has no problem that makes an assessment item"
+      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W20) has no problem that makes a test item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-money/standard-pre.pdf",
      "key": "g2-money/standard-pre-key.pdf",
      "pages": 3,
@@ -200,7 +200,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -239,7 +239,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "C"
        },
@@ -278,7 +278,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "C"
        },
@@ -316,7 +316,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -355,7 +355,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -400,7 +400,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "M"
        },
@@ -439,7 +439,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -485,7 +485,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -495,10 +495,10 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-money/standard-post.pdf",
      "key": "g2-money/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -532,7 +532,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "C"
        },
@@ -574,7 +574,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "M"
        },
@@ -613,7 +613,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -652,7 +652,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -691,7 +691,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -736,7 +736,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "shop"
        },
@@ -775,7 +775,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -819,7 +819,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -833,12 +833,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G2_Pounds_and_pence",
      "title": "Riyals and dirhams",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.8"
      ],
@@ -847,7 +847,7 @@
     {
      "id": "G2_Convert_pounds_and_pence",
      "title": "Convert riyals and dirhams",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.8"
      ],
@@ -856,7 +856,7 @@
     {
      "id": "G2_Add_money",
      "title": "Add money (riyals and dirhams)",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.8"
      ],
@@ -865,7 +865,7 @@
     {
      "id": "G2_Subtract_money",
      "title": "Subtract money (riyals and dirhams)",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.8"
      ],
@@ -874,7 +874,7 @@
     {
      "id": "G2_Find_change",
      "title": "Find change (riyals and dirhams)",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "1.OA.A.1",
       "2.MD.C.8"
@@ -962,13 +962,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Priority",
       "rule": "sampled",
-      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W20) has no problem that makes an assessment item"
+      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W21) has no problem that makes a test item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-money/priority-pre.pdf",
      "key": "g2-money/priority-pre-key.pdf",
      "pages": 3,
@@ -1006,7 +1006,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -1045,7 +1045,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "C"
        },
@@ -1084,7 +1084,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "C"
        },
@@ -1122,7 +1122,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1161,7 +1161,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -1206,7 +1206,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "M"
        },
@@ -1245,7 +1245,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1291,7 +1291,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1301,10 +1301,10 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-money/priority-post.pdf",
      "key": "g2-money/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -1338,7 +1338,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "C"
        },
@@ -1380,7 +1380,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "M"
        },
@@ -1419,7 +1419,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1458,7 +1458,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1497,7 +1497,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -1542,7 +1542,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "shop"
        },
@@ -1581,7 +1581,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1625,7 +1625,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -1639,12 +1639,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W21",
+   "test_week": "W22",
    "lessons": [
     {
      "id": "G2_Pounds_and_pence",
      "title": "Riyals and dirhams",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.8"
      ],
@@ -1653,7 +1653,7 @@
     {
      "id": "G2_Convert_pounds_and_pence",
      "title": "Convert riyals and dirhams",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.8"
      ],
@@ -1662,7 +1662,7 @@
     {
      "id": "G2_Add_money",
      "title": "Add money (riyals and dirhams)",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.8"
      ],
@@ -1671,7 +1671,7 @@
     {
      "id": "G2_Subtract_money",
      "title": "Subtract money (riyals and dirhams)",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.8"
      ],
@@ -1680,7 +1680,7 @@
     {
      "id": "G2_Find_change",
      "title": "Find change (riyals and dirhams)",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "1.OA.A.1",
       "2.MD.C.8"
@@ -1768,13 +1768,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Essential",
       "rule": "sampled",
-      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W21) has no problem that makes an assessment item"
+      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W22) has no problem that makes a test item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-money/essential-pre.pdf",
      "key": "g2-money/essential-pre-key.pdf",
      "pages": 3,
@@ -1812,7 +1812,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -1851,7 +1851,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "C"
        },
@@ -1890,7 +1890,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 3",
         "helper": "C"
        },
@@ -1928,7 +1928,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1967,7 +1967,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -2012,7 +2012,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "M"
        },
@@ -2051,7 +2051,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2097,7 +2097,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2107,10 +2107,10 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-money/essential-post.pdf",
      "key": "g2-money/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -2144,7 +2144,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "C"
        },
@@ -2186,7 +2186,7 @@
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "M"
        },
@@ -2225,7 +2225,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2264,7 +2264,7 @@
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2303,7 +2303,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -2348,7 +2348,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "shop"
        },
@@ -2387,7 +2387,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2431,7 +2431,7 @@
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": "bar2"
        },

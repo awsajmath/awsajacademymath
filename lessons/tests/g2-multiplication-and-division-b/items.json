@@ -1,9 +1,9 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.OA.2",
  "name": "Multiplication and Division B",
  "grade": "G2",
- "strand": "Multiplication and Division",
+ "strand": "Multiplication, Division, Operations",
  "slug": "g2-multiplication-and-division-b",
  "ways": [
   "Student online",
@@ -82,7 +82,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-multiplication-and-division-b/standard-pre.pdf",
      "key": "g2-multiplication-and-division-b/standard-pre-key.pdf",
      "pages": 3,
@@ -340,7 +340,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-multiplication-and-division-b/standard-post.pdf",
      "key": "g2-multiplication-and-division-b/standard-post-key.pdf",
      "pages": 3,
@@ -603,7 +603,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W12",
+   "test_week": "W13",
    "lessons": [
     {
      "id": "G2_Multiples_of_10",
@@ -618,7 +618,7 @@
     {
      "id": "G2_Reasoning_about_multiplication",
      "title": "Reasoning about multiplication",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "2.OA.C.4",
       "3.OA.B.5"
@@ -658,7 +658,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-multiplication-and-division-b/priority-pre.pdf",
      "key": "g2-multiplication-and-division-b/priority-pre-key.pdf",
      "pages": 3,
@@ -771,7 +771,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "roomy"
        },
@@ -812,7 +812,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -854,7 +854,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -899,7 +899,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -916,7 +916,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-multiplication-and-division-b/priority-post.pdf",
      "key": "g2-multiplication-and-division-b/priority-post-key.pdf",
      "pages": 3,
@@ -1030,7 +1030,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "roomy"
        },
@@ -1071,7 +1071,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -1113,7 +1113,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -1158,7 +1158,7 @@
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
         "url": "/lessons/g2-reasoning-about-multiplication/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bars"
        },
@@ -1236,7 +1236,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-multiplication-and-division-b/essential-pre.pdf",
      "key": "g2-multiplication-and-division-b/essential-pre-key.pdf",
      "pages": 2,
@@ -1359,7 +1359,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-multiplication-and-division-b/essential-post.pdf",
      "key": "g2-multiplication-and-division-b/essential-post-key.pdf",
      "pages": 2,

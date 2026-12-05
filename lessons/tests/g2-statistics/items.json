@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.MD.5",
  "name": "Statistics",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W24",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Interpret_pictograms",
      "title": "Interpret pictograms",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Draw_pictograms",
      "title": "Draw pictograms",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "2.MD.D.10"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G2_Collect_and_represent_data",
      "title": "Collect and represent data",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G2_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -140,7 +140,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-statistics/standard-pre.pdf",
      "key": "g2-statistics/standard-pre-key.pdf",
      "pages": 2,
@@ -177,7 +177,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -215,7 +215,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -256,7 +256,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "C6"
        },
@@ -294,7 +294,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -333,7 +333,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "tchart"
        },
@@ -374,7 +374,7 @@
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "ttable"
        },
@@ -384,7 +384,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-statistics/standard-post.pdf",
      "key": "g2-statistics/standard-post-key.pdf",
      "pages": 2,
@@ -421,7 +421,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -459,7 +459,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -501,7 +501,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "C6"
        },
@@ -539,7 +539,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "bar_graph"
        },
@@ -578,7 +578,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "tchart"
        },
@@ -619,7 +619,7 @@
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "ttable"
        },
@@ -633,12 +633,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W24",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Interpret_pictograms",
      "title": "Interpret pictograms",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -647,7 +647,7 @@
     {
      "id": "G2_Draw_pictograms",
      "title": "Draw pictograms",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "2.MD.D.10"
      ],
@@ -656,7 +656,7 @@
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -665,7 +665,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -764,7 +764,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-statistics/priority-pre.pdf",
      "key": "g2-statistics/priority-pre-key.pdf",
      "pages": 3,
@@ -801,7 +801,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -839,7 +839,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -877,7 +877,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -918,7 +918,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -956,7 +956,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "C6"
        },
@@ -995,7 +995,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "C6"
        },
@@ -1033,7 +1033,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -1071,7 +1071,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "bar_graph"
        },
@@ -1081,7 +1081,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-statistics/priority-post.pdf",
      "key": "g2-statistics/priority-post-key.pdf",
      "pages": 2,
@@ -1124,7 +1124,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 3",
         "helper": "Name"
        },
@@ -1167,7 +1167,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -1205,7 +1205,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1246,7 +1246,7 @@
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
         "url": "/lessons/g2-draw-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 3",
         "helper": "pictogram"
        },
@@ -1284,7 +1284,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
@@ -1328,7 +1328,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
@@ -1366,7 +1366,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1404,7 +1404,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "bar_graph"
        },
@@ -1418,12 +1418,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W24",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Interpret_pictograms",
      "title": "Interpret pictograms",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "2.MD.D.10"
      ],
@@ -1432,7 +1432,7 @@
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -1441,7 +1441,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -1528,10 +1528,10 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g2-statistics/essential-pre.pdf",
      "key": "g2-statistics/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1565,7 +1565,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -1603,7 +1603,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -1641,7 +1641,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "C6"
        },
@@ -1680,7 +1680,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "C6"
        },
@@ -1718,7 +1718,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -1756,7 +1756,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "bar_graph"
        },
@@ -1766,7 +1766,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g2-statistics/essential-post.pdf",
      "key": "g2-statistics/essential-post-key.pdf",
      "pages": 2,
@@ -1809,7 +1809,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 3",
         "helper": "Name"
        },
@@ -1852,7 +1852,7 @@
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -1890,7 +1890,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
@@ -1934,7 +1934,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
@@ -1972,7 +1972,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -2010,7 +2010,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "bar_graph"
        },

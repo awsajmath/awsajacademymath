@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.geometry.K",
- "name": "Geometry",
+ "name": "Geometry, Kindergarten",
  "grade": "K",
  "strand": "Geometry",
  "slug": "rung-geometry-k",
@@ -252,7 +252,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "rung-geometry-k/rung-pre.pdf",
      "key": "rung-geometry-k/rung-pre-key.pdf",
      "pages": 4,
@@ -666,7 +666,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "rung-geometry-k/rung-post.pdf",
      "key": "rung-geometry-k/rung-post-key.pdf",
      "pages": 3,

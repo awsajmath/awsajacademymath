@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.6",
  "name": "Patterns, Position & Maps",
  "grade": "PK",
@@ -34,21 +34,21 @@
      "title": "Identify units of repeating patterns",
      "week": "W34",
      "codes": [],
-     "tested": false
+     "tested": true
     },
     {
      "id": "PK_Create_own_pattern_rules",
      "title": "Create own pattern rules",
      "week": "W35",
      "codes": [],
-     "tested": true
+     "tested": false
     },
     {
      "id": "PK_Explore_own_pattern_rules",
      "title": "Explore own pattern rules",
      "week": "W35",
      "codes": [],
-     "tested": false
+     "tested": true
     },
     {
      "id": "PK_Replicate_and_build_scenes_and_constructions",
@@ -56,15 +56,6 @@
      "week": "W35",
      "codes": [
       "K.G.B.5"
-     ],
-     "tested": true
-    },
-    {
-     "id": "PK_Visualise_from_different_positions",
-     "title": "Visualize from different positions",
-     "week": "W36",
-     "codes": [
-      "K.G.A.1"
      ],
      "tested": false
     },
@@ -119,7 +110,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 29,
+    "warn": 32,
     "findings": [
      {
       "level": "WARN",
@@ -137,13 +128,25 @@
       "level": "WARN",
       "where": "PK.G.6 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Create_own_pattern_rules as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Explore_own_pattern_rules as the lesson has it"
      },
      {
       "level": "WARN",
@@ -209,13 +212,25 @@
       "level": "WARN",
       "where": "PK.G.6 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Create_own_pattern_rules as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Explore_own_pattern_rules as the lesson has it"
      },
      {
       "level": "WARN",
@@ -269,19 +284,13 @@
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Identify units of repeating patterns\" (PK_Identify_units_of_repeating_patterns, W34) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Create own pattern rules\" (PK_Create_own_pattern_rules, W35) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Explore own pattern rules\" (PK_Explore_own_pattern_rules, W35) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.6 Standard",
-      "rule": "sampled",
-      "msg": "\"Visualize from different positions\" (PK_Visualise_from_different_positions, W36) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Replicate and build scenes and constructions\" (PK_Replicate_and_build_scenes_and_constructions, W35) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -299,10 +308,10 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-patterns-position-maps/standard-pre.pdf",
      "key": "pk-patterns-position-maps/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -312,10 +321,8 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
-       "prompt": "Color a necklace with your rule. Say: “My rule is ___.”",
-       "form_prompt": "Color a necklace with your rule. Say: “My rule is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Show the repeat. Say: “The repeat is ___.”",
+       "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -323,23 +330,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any rule repeated",
-       "answer_full": "any rule repeated (e.g. red, red, blue 3 times); child says “My rule is red, red, blue.”",
+       "paper_answer": "red, blue, blue",
+       "answer_full": "red, blue, blue (“The repeat is red, blue, blue.”)",
        "points": 1,
-       "help": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/paper/PK_G_6-standard-pre-1.png",
        "source_lesson": {
-        "id": "PK_Create_own_pattern_rules",
-        "title": "Create own pattern rules",
-        "url": "/lessons/pk-create-own-pattern-rules/",
-        "week": "W35",
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
         "problem": "Exit ticket 1",
-        "helper": "plate_ring"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -348,36 +355,35 @@
        "id": "PK_G_6-standard-pre-2",
        "n": 2,
        "ccss": [
+        "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Circle the cat behind the tree.",
-       "form_prompt": "Circle the cat behind the tree. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Draw the same pattern.",
+       "form_prompt": "Draw the same pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "second",
+       "answer": "1",
        "accept": [
-        "second"
+        "1"
        ],
-       "paper_answer": "the second picture",
-       "answer_full": "the second picture (the cat is behind the tree). Then with toys: copies the scene and says “The cat is behind the tree.”",
+       "paper_answer": "shell, stone, shell, stone",
+       "answer_full": "shell, stone, shell, stone",
        "points": 1,
-       "help": "Say: \"Circle the cat behind the tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cat behind the tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/paper/PK_G_6-standard-pre-2.png",
        "source_lesson": {
-        "id": "PK_Replicate_and_build_scenes_and_constructions",
-        "title": "Replicate and build scenes and constructions",
-        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
+        "id": "PK_Explore_own_pattern_rules",
+        "title": "Explore own pattern rules",
+        "url": "/lessons/pk-explore-own-pattern-rules/",
         "week": "W35",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "fit"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -388,8 +394,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the dog under the bench.",
        "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -426,22 +430,20 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the road on the map.",
+       "form_prompt": "Circle the road on the map. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "names a place",
+       "answer": "1",
        "accept": [
-        "names a place"
+        "1"
        ],
-       "paper_answer": "names a place",
-       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "paper_answer": "the road",
+       "answer_full": "the road (the dark gray strip below the parking lot)",
        "points": 1,
-       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
+       "read_aloud": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -465,10 +467,8 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
-       "prompt": "Circle the house on the map and the model.",
-       "form_prompt": "Circle the house on the map and the model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "1. Find the house on the map. 2. Find it on the model.",
+       "form_prompt": "1. Find the house on the map. 2. Find it on the model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -476,11 +476,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the house on the map and the house on the model; “The house is next to the tree.”",
-       "answer_full": "the house on the map and the house on the model; “The house is next to the tree.”",
+       "paper_answer": "points to the house on both; “The house is next to the tree.”",
+       "answer_full": "points to the house on both; “The house is next to the tree.”",
        "points": 1,
-       "help": "Say: \"Circle the house on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the house on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -504,23 +504,20 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
-       "prompt": "Find the end of the map path.",
-       "form_prompt": "Find the end of the map path.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "The girl starts at the school. Circle the end of the path.",
+       "form_prompt": "The girl starts at the school. Circle the end of the path. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "to the park. “I followed the map",
+       "answer": "1",
        "accept": [
-        "to the park. “I followed the map",
-        "to the park. “i followed the map"
+        "1"
        ],
-       "paper_answer": "to the park. “I followed the map",
-       "answer_full": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
+       "paper_answer": "the park",
+       "answer_full": "the park (the swing and the slide)",
        "points": 1,
-       "help": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The girl starts at the school. Circle the end of the path.\" Point to the picture. The child traces with a finger, then circles. Record what they show. Then, not scored: \"What is next to the path?\" (the shop)",
+       "read_aloud": "Say: \"The girl starts at the school. Circle the end of the path.\" Point to the picture. The child traces with a finger, then circles. Record what they show. Then, not scored: \"What is next to the path?\" (the shop)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -540,7 +537,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-patterns-position-maps/standard-post.pdf",
      "key": "pk-patterns-position-maps/standard-post-key.pdf",
      "pages": 2,
@@ -553,10 +550,8 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
-       "prompt": "Color the plate: blue, yellow.",
-       "form_prompt": "Color the plate: blue, yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the repeat.",
+       "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -564,21 +559,21 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "blue, yellow, blue, yellow, blue, yellow around the plate",
-       "answer_full": "blue, yellow, blue, yellow, blue, yellow around the plate",
+       "paper_answer": "the stone, shell card",
+       "answer_full": "the stone, shell card (on the left)",
        "points": 1,
-       "help": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/paper/PK_G_6-standard-post-1.png",
        "source_lesson": {
-        "id": "PK_Create_own_pattern_rules",
-        "title": "Create own pattern rules",
-        "url": "/lessons/pk-create-own-pattern-rules/",
-        "week": "W35",
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "fit"
        },
@@ -589,36 +584,35 @@
        "id": "PK_G_6-standard-post-2",
        "n": 2,
        "ccss": [
+        "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Circle the copy that is the same.",
-       "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Color the jewels. Show the same pattern.",
+       "form_prompt": "Color the jewels. Show the same pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
-       "paper_answer": "the picture on the right",
-       "answer_full": "the picture on the right (the ball is in front of the house)",
+       "paper_answer": "purple, red, green",
+       "answer_full": "purple, red, green",
        "points": 1,
-       "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/paper/PK_G_6-standard-post-2.png",
        "source_lesson": {
-        "id": "PK_Replicate_and_build_scenes_and_constructions",
-        "title": "Replicate and build scenes and constructions",
-        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
+        "id": "PK_Explore_own_pattern_rules",
+        "title": "Explore own pattern rules",
+        "url": "/lessons/pk-explore-own-pattern-rules/",
         "week": "W35",
-        "problem": "You Do 1",
-        "helper": "_w"
+        "problem": "You Do 3",
+        "helper": "fit"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -629,8 +623,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the fruit under the bananas.",
        "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -667,8 +659,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the playground.",
        "form_prompt": "Circle the playground. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -679,7 +669,7 @@
         "1"
        ],
        "paper_answer": "the playground",
-       "answer_full": "the playground (the orange place with the slide), below the road",
+       "answer_full": "the playground (the swing and the slide), below the road",
        "points": 1,
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -706,8 +696,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Circle the tree on the map and the model.",
        "form_prompt": "Circle the tree on the map and the model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -745,8 +733,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Draw the way to Grandma's house.",
        "form_prompt": "Draw the way to Grandma's house. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -756,8 +742,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a line traced along the path to Grandma's house",
-       "answer_full": "a line traced along the path to Grandma's house",
+       "paper_answer": "a line drawn along the path to Grandma's house",
+       "answer_full": "a line drawn along the path from the girl to Grandma's house (bottom left)",
        "points": 1,
        "help": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -872,7 +858,7 @@
       "level": "WARN",
       "where": "PK.G.6 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
      },
      {
       "level": "WARN",
@@ -926,7 +912,7 @@
       "level": "WARN",
       "where": "PK.G.6 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
      },
      {
       "level": "WARN",
@@ -944,7 +930,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-patterns-position-maps/priority-pre.pdf",
      "key": "pk-patterns-position-maps/priority-pre-key.pdf",
      "pages": 2,
@@ -957,8 +943,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Show the repeat. Say: “The repeat is ___.”",
        "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -996,8 +980,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Color a necklace with your rule. Say: “My rule is ___.”",
        "form_prompt": "Color a necklace with your rule. Say: “My rule is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1034,22 +1016,20 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Circle the cat behind the tree.",
-       "form_prompt": "Circle the cat behind the tree. Which one? Type first, second or third.",
+       "prompt": "Circle the copy that is the same.",
+       "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "second",
+       "answer": "right",
        "accept": [
-        "second"
+        "right"
        ],
-       "paper_answer": "the second picture",
-       "answer_full": "the second picture (the cat is behind the tree). Then with toys: copies the scene and says “The cat is behind the tree.”",
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right (the ball is in front of the house)",
        "points": 1,
-       "help": "Say: \"Circle the cat behind the tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cat behind the tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1060,8 +1040,8 @@
         "title": "Replicate and build scenes and constructions",
         "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
         "week": "W36",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1072,8 +1052,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the dog under the bench.",
        "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -1110,22 +1088,20 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the road on the map.",
+       "form_prompt": "Circle the road on the map. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "names a place",
+       "answer": "1",
        "accept": [
-        "names a place"
+        "1"
        ],
-       "paper_answer": "names a place",
-       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "paper_answer": "the road",
+       "answer_full": "the road (the dark gray strip below the parking lot)",
        "points": 1,
-       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
+       "read_aloud": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1145,7 +1121,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-patterns-position-maps/priority-post.pdf",
      "key": "pk-patterns-position-maps/priority-post-key.pdf",
      "pages": 2,
@@ -1158,8 +1134,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Circle the repeat.",
        "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1197,8 +1171,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Color the plate: blue, yellow.",
        "form_prompt": "Color the plate: blue, yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1235,22 +1207,20 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Circle the copy that is the same.",
-       "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Color the tower the same.",
+       "form_prompt": "Color the tower the same. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
-       "paper_answer": "the picture on the right",
-       "answer_full": "the picture on the right (the ball is in front of the house)",
+       "paper_answer": "green at the bottom, red in the middle, blue at the top",
+       "answer_full": "green at the bottom, red in the middle, blue at the top",
        "points": 1,
-       "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1261,7 +1231,7 @@
         "title": "Replicate and build scenes and constructions",
         "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
         "week": "W36",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1273,8 +1243,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the fruit under the bananas.",
        "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1311,8 +1279,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the playground.",
        "form_prompt": "Circle the playground. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1323,7 +1289,7 @@
         "1"
        ],
        "paper_answer": "the playground",
-       "answer_full": "the playground (the orange place with the slide), below the road",
+       "answer_full": "the playground (the swing and the slide), below the road",
        "points": 1,
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1473,7 +1439,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-patterns-position-maps/essential-pre.pdf",
      "key": "pk-patterns-position-maps/essential-pre-key.pdf",
      "pages": 2,
@@ -1486,8 +1452,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Show the repeat. Say: “The repeat is ___.”",
        "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1525,8 +1489,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Circle the repeat.",
        "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1563,8 +1525,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the dog under the bench.",
        "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -1601,8 +1561,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the fruit under the bananas.",
        "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1636,7 +1594,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-patterns-position-maps/essential-post.pdf",
      "key": "pk-patterns-position-maps/essential-post-key.pdf",
      "pages": 2,
@@ -1649,8 +1607,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Draw a loop around 1 repeat.",
        "form_prompt": "Draw a loop around 1 repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1688,8 +1644,6 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1 · K.G.B.5",
        "prompt": "Color the repeat. Then color it again.",
        "form_prompt": "Color the repeat. Then color it again. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1726,8 +1680,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Draw a ball in front of the school.",
        "form_prompt": "Draw a ball in front of the school. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1764,17 +1716,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
-       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The ball is in between the slide and the swing.”",
+       "answer": "1",
        "accept": [
-        "“The ball is in between the slide and the swing.”",
-        "“the ball is in between the slide and the swing.”"
+        "1"
        ],
        "paper_answer": "“The ball is in between the slide and the swing.”",
        "answer_full": "“The ball is in between the slide and the swing.”",

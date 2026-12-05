@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.MD.5",
  "name": "Statistics",
  "grade": "G1",
@@ -80,25 +80,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 2,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "G1.MD.5 Standard pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "G1.MD.5 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.5 Standard post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
@@ -110,7 +98,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-statistics/standard-pre.pdf",
      "key": "g1-statistics/standard-pre-key.pdf",
      "pages": 3,
@@ -165,22 +153,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Find how many more chose chocolate than vanilla.",
-       "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13 − 7 = 6",
+       "answer": "star 2, circle 5",
        "accept": [
-        "13 − 7 = 6"
+        "star 2, circle 5"
        ],
-       "paper_answer": "13 − 7 = 6 more",
-       "answer_full": "13 − 7 = 6 more",
+       "paper_answer": "star 2, circle 5",
+       "answer_full": "star 2, circle 5",
        "points": 1,
-       "help": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-2.png",
@@ -189,11 +177,14 @@
         "title": "Tables",
         "url": "/lessons/g1-tables/",
         "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "dtable"
+        "problem": "You Do 3",
+        "helper": "mixed"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5"
+       }
       },
       {
        "id": "G1_MD_5-standard-pre-3",
@@ -321,7 +312,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-statistics/standard-post.pdf",
      "key": "g1-statistics/standard-post-key.pdf",
      "pages": 2,
@@ -376,26 +367,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Which pet is the most popular? Circle.",
-       "form_prompt": "Which pet is the most popular? Circle.",
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "fish",
-        "dog",
-        "cat"
-       ],
-       "answer": "dog",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 8",
        "accept": [
-        "dog"
+        "star 2, circle 8"
        ],
-       "paper_answer": "dog",
-       "answer_full": "dog (12 is the biggest)",
+       "paper_answer": "star 2, circle 8",
+       "answer_full": "star 2, circle 8",
        "points": 1,
-       "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "fish dog cat",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-2.png",
@@ -404,11 +391,14 @@
         "title": "Tables",
         "url": "/lessons/g1-tables/",
         "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "mixed"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       }
       },
       {
        "id": "G1_MD_5-standard-post-3",
@@ -579,7 +569,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -589,15 +579,9 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.MD.5 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
@@ -619,15 +603,9 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Tables as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.MD.5 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Tables as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
@@ -645,7 +623,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-statistics/priority-pre.pdf",
      "key": "g1-statistics/priority-pre-key.pdf",
      "pages": 3,
@@ -738,6 +716,47 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 5",
+       "accept": [
+        "star 2, circle 5"
+       ],
+       "paper_answer": "star 2, circle 5",
+       "answer_full": "star 2, circle 5",
+       "points": 1,
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Find how many more chose chocolate than vanilla.",
        "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
        "form": "as on paper",
@@ -756,7 +775,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -766,48 +785,6 @@
         "helper": "dtable"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_5-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Which pet is the most popular? Circle.",
-       "form_prompt": "Which pet is the most popular? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "fish",
-        "dog",
-        "cat"
-       ],
-       "answer": "dog",
-       "accept": [
-        "dog"
-       ],
-       "paper_answer": "dog",
-       "answer_full": "dog (12 is the biggest)",
-       "points": 1,
-       "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "fish dog cat",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Tables",
-        "title": "Tables",
-        "url": "/lessons/g1-tables/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -974,7 +951,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-statistics/priority-post.pdf",
      "key": "g1-statistics/priority-post-key.pdf",
      "pages": 3,
@@ -1067,20 +1044,20 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Find how many children chose banana.",
-       "form_prompt": "Find how many children chose banana.",
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "star 2, circle 8",
        "accept": [
-        "4"
+        "star 2, circle 8"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "star 2, circle 8",
+       "answer_full": "star 2, circle 8",
        "points": 1,
-       "help": "Say: \"Find how many children chose banana.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children chose banana.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1091,11 +1068,14 @@
         "title": "Tables",
         "url": "/lessons/g1-tables/",
         "week": "W23",
-        "problem": "You Do 1",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "mixed"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       }
       },
       {
        "id": "G1_MD_5-priority-post-4",
@@ -1105,27 +1085,26 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Which fruit is the most popular? Circle.",
-       "form_prompt": "Which fruit is the most popular? Circle.",
+       "prompt": "Which pet is the most popular? Circle.",
+       "form_prompt": "Which pet is the most popular? Circle.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "grapes",
-        "apple",
-        "banana",
-        "orange"
+        "fish",
+        "dog",
+        "cat"
        ],
-       "answer": "orange",
+       "answer": "dog",
        "accept": [
-        "orange"
+        "dog"
        ],
-       "paper_answer": "orange",
-       "answer_full": "orange (9)",
+       "paper_answer": "dog",
+       "answer_full": "dog (12 is the biggest)",
        "points": 1,
-       "help": "Say: \"Which fruit is the most popular? Circle.\" Point to the picture. Read the choices: \"grapes\", \"apple\", \"banana\", \"orange\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fruit is the most popular? Circle.\" Point to the picture. Read the choices: \"grapes\", \"apple\", \"banana\", \"orange\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "grapes apple banana orange",
+       "answer_line": "fish dog cat",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-4.png",
@@ -1134,7 +1113,7 @@
         "title": "Tables",
         "url": "/lessons/g1-tables/",
         "week": "W23",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1385,7 +1364,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-statistics/essential-pre.pdf",
      "key": "g1-statistics/essential-pre-key.pdf",
      "pages": 3,
@@ -1634,7 +1613,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-statistics/essential-post.pdf",
      "key": "g1-statistics/essential-post-key.pdf",
      "pages": 2,

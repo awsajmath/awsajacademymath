@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.MD.1",
  "name": "Mass & Capacity",
  "grade": "PK",
@@ -68,7 +68,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -127,12 +127,6 @@
      {
       "level": "WARN",
       "where": "PK.MD.1 Standard post 4",
-      "rule": "language",
-      "msg": "prompt has 17 words (the lesson's own wording)"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.MD.1 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of PK_Compare_capacity as the lesson has it"
      },
@@ -152,7 +146,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-mass-capacity/standard-pre.pdf",
      "key": "pk-mass-capacity/standard-pre-key.pdf",
      "pages": 3,
@@ -164,10 +158,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -176,10 +168,10 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -191,7 +183,7 @@
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "_w"
+        "helper": "hands"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -202,8 +194,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -240,8 +230,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Show the cup that holds more. Say: “The ___ holds more.”",
        "form_prompt": "Show the cup that holds more. Say: “The ___ holds more.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -278,8 +266,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the one that holds more.",
        "form_prompt": "Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -316,17 +302,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cubes. Circle the number.",
        "form_prompt": "Count the cubes. Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "answer": "3",
        "accept": [
-        "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
-        "3: “the mass of the plum is 3 cubes.” heavier objects need more cubes"
+        "3"
        ],
        "paper_answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
        "answer_full": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.",
@@ -355,10 +338,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -366,11 +347,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -390,7 +371,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-mass-capacity/standard-post.pdf",
      "key": "pk-mass-capacity/standard-post-key.pdf",
      "pages": 2,
@@ -402,8 +383,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -440,8 +419,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -478,8 +455,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the full cup.",
        "form_prompt": "Circle the full cup. Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -516,10 +491,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Match the big teddy and the small ball to a box each fits in. Draw a line.",
-       "form_prompt": "Match the big teddy and the small ball to a box each fits in. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match each toy to a box it fits in. Draw a line.",
+       "form_prompt": "Match each toy to a box it fits in. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -530,8 +503,8 @@
        "paper_answer": "the big teddy to the big box; the small ball to the small box",
        "answer_full": "the big teddy to the big box; the small ball to the small box",
        "points": 1,
-       "help": "Say: \"Match the big teddy and the small ball to a box each fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Match the big teddy and the small ball to a box each fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -554,8 +527,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cubes. Circle the number.",
        "form_prompt": "Count the cubes. Circle the number.",
        "form": "as on paper",
@@ -592,16 +563,14 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -708,7 +677,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-mass-capacity/priority-pre.pdf",
      "key": "pk-mass-capacity/priority-pre-key.pdf",
      "pages": 2,
@@ -720,10 +689,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -732,10 +699,10 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -747,7 +714,7 @@
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "_w"
+        "helper": "hands"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -758,8 +725,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -796,10 +761,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -807,11 +770,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -834,16 +797,14 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -869,7 +830,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-mass-capacity/priority-post.pdf",
      "key": "pk-mass-capacity/priority-post-key.pdf",
      "pages": 1,
@@ -881,8 +842,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -919,8 +878,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -957,8 +914,6 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Count the shells in the jug. Circle the number.",
        "form_prompt": "Count the shells in the jug. Circle the number.",
        "form": "as on paper",
@@ -995,16 +950,14 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",
@@ -1111,7 +1064,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-mass-capacity/essential-pre.pdf",
      "key": "pk-mass-capacity/essential-pre-key.pdf",
      "pages": 2,
@@ -1123,10 +1076,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1135,10 +1086,10 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1150,7 +1101,7 @@
         "url": "/lessons/pk-compare-mass/",
         "week": "W13",
         "problem": "Exit ticket 1",
-        "helper": "_w"
+        "helper": "hands"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1161,8 +1112,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1199,10 +1148,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1210,11 +1157,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1237,16 +1184,14 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -1272,7 +1217,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-mass-capacity/essential-post.pdf",
      "key": "pk-mass-capacity/essential-post-key.pdf",
      "pages": 1,
@@ -1284,8 +1229,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1322,8 +1265,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1360,8 +1301,6 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Count the shells in the jug. Circle the number.",
        "form_prompt": "Count the shells in the jug. Circle the number.",
        "form": "as on paper",
@@ -1398,16 +1337,14 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",

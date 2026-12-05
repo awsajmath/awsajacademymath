@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.MD.2",
  "name": "Length, Height & Time",
  "grade": "PK",
@@ -124,7 +124,7 @@
       "level": "WARN",
       "where": "PK.MD.2 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Talk_about_time as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Talk_about_time as the lesson has it"
      },
      {
       "level": "WARN",
@@ -184,7 +184,7 @@
       "level": "WARN",
       "where": "PK.MD.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Talk_about_time as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Talk_about_time as the lesson has it"
      },
      {
       "level": "WARN",
@@ -208,10 +208,10 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-length-height-time/standard-pre.pdf",
      "key": "pk-length-height-time/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -220,23 +220,20 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Point to the long one. Point to the short one.",
-       "form_prompt": "Point to the long one. Point to the short one.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the long one. Cross out the short one.",
+       "form_prompt": "Circle the long one. Cross out the short one.",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The scarf is long",
+       "answer": "1",
        "accept": [
-        "“The scarf is long",
-        "“the scarf is long"
+        "1"
        ],
-       "paper_answer": "“The scarf is long",
-       "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+       "paper_answer": "the long scarf circled, the short scarf crossed out",
+       "answer_full": "long scarf circled, short scarf crossed out",
        "points": 1,
-       "help": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the long one. Cross out the short one.\" Point to the picture. Record what they show. Then, not scored: \"The scarf is long.\" The child makes a dough worm long.",
+       "read_aloud": "Say: \"Circle the long one. Cross out the short one.\" Point to the picture. Record what they show. Then, not scored: \"The scarf is long.\" The child makes a dough worm long.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -259,17 +256,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Compare the ends. Circle the longer one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "1",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "1"
        ],
        "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
        "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
@@ -298,8 +292,6 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "1. Show the tall tower. 2. Show the short tower.",
        "form_prompt": "1. Show the tall tower. 2. Show the short tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -336,8 +328,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the taller one.",
        "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -375,23 +365,20 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Today is Wednesday. Circle yesterday.",
-       "form_prompt": "Today is Wednesday. Circle yesterday.",
-       "form": "as on paper",
+       "prompt": "Circle the timer that has finished.",
+       "form_prompt": "Circle the timer that has finished. Which one? Type left, middle or right.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Tuesday",
+       "answer": "right",
        "accept": [
-        "Tuesday",
-        "tuesday"
+        "right"
        ],
-       "paper_answer": "Tuesday",
-       "answer_full": "Tuesday (the day before the yellow day). Then: “In 30 seconds I can do ___ claps.” “Yesterday I ___.”",
+       "paper_answer": "the right timer",
+       "answer_full": "the right timer (all the sand at the bottom)",
        "points": 1,
-       "help": "Say: \"Today is Wednesday. Circle yesterday.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Today is Wednesday. Circle yesterday.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -402,8 +389,8 @@
         "title": "Talk about time",
         "url": "/lessons/pk-talk-about-time/",
         "week": "W19",
-        "problem": "Exit ticket 1",
-        "helper": "week"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -415,8 +402,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle what comes first.",
        "form_prompt": "Circle what comes first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -450,7 +435,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-length-height-time/standard-post.pdf",
      "key": "pk-length-height-time/standard-post-key.pdf",
      "pages": 2,
@@ -462,8 +447,6 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Circle the long one.",
        "form_prompt": "Circle the long one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -500,8 +483,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the longer worm.",
        "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -538,8 +519,6 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
        "prompt": "Circle the tall tree.",
        "form_prompt": "Circle the tall tree. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -576,8 +555,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the shorter tower.",
        "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -615,22 +592,20 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the timer that has finished.",
-       "form_prompt": "Circle the timer that has finished. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count Huda's marbles. Circle the number.",
+       "form_prompt": "Count Huda's marbles. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "6",
        "accept": [
-        "right"
+        "6"
        ],
-       "paper_answer": "the right timer",
-       "answer_full": "the right timer (all the sand at the bottom)",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -641,7 +616,7 @@
         "title": "Talk about time",
         "url": "/lessons/pk-talk-about-time/",
         "week": "W19",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -654,8 +629,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle what happens next.",
        "form_prompt": "Circle what happens next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -666,7 +639,7 @@
         "1"
        ],
        "paper_answer": "the flower",
-       "answer_full": "the flower (bottom right)",
+       "answer_full": "the flower (bottom right): seed, then sprout, next the flower",
        "points": 1,
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -849,7 +822,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-length-height-time/priority-pre.pdf",
      "key": "pk-length-height-time/priority-pre-key.pdf",
      "pages": 2,
@@ -861,17 +834,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Compare the ends. Circle the longer one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "1",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "1"
        ],
        "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
        "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
@@ -900,8 +870,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the longer worm.",
        "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -938,8 +906,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the taller one.",
        "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -976,8 +942,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the shorter tower.",
        "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1015,8 +979,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle what comes first.",
        "form_prompt": "Circle what comes first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1054,8 +1016,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle what happens next.",
        "form_prompt": "Circle what happens next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1066,7 +1026,7 @@
         "1"
        ],
        "paper_answer": "the flower",
-       "answer_full": "the flower (bottom right)",
+       "answer_full": "the flower (bottom right): seed, then sprout, next the flower",
        "points": 1,
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1089,7 +1049,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-length-height-time/priority-post.pdf",
      "key": "pk-length-height-time/priority-post-key.pdf",
      "pages": 3,
@@ -1101,8 +1061,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the shorter pencil.",
        "form_prompt": "Circle the shorter pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1139,8 +1097,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the 2 ribbons that are the same length.",
        "form_prompt": "Circle the 2 ribbons that are the same length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1177,8 +1133,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the tallest flower.",
        "form_prompt": "Circle the tallest flower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1215,17 +1169,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Find the taller one. Explain: “The ___ is taller.”",
-       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the child in green. “The girl is taller than the boy.”",
+       "answer": "1",
        "accept": [
-        "the child in green. “The girl is taller than the boy.”",
-        "the child in green. “the girl is taller than the boy.”"
+        "1"
        ],
        "paper_answer": "the child in green. “The girl is taller than the boy.”",
        "answer_full": "the child in green. “The girl is taller than the boy.”",
@@ -1255,8 +1206,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Order the towers from short to tall. Write 1, 2, 3.",
        "form_prompt": "Order the towers from short to tall. Write 1, 2, 3.",
        "form": "as on paper",
@@ -1264,7 +1213,8 @@
        "choices": [],
        "answer": "3, 1, 2",
        "accept": [
-        "3, 1, 2"
+        "3, 1, 2",
+        "3; 1; 2"
        ],
        "paper_answer": "3, 1, 2",
        "answer_full": "3, 1, 2 (the tower of 1 is first, then 3, then 5)",
@@ -1294,8 +1244,6 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Order the pictures. Explain: “First ___, then ___, finally ___.”",
        "form_prompt": "Order the pictures. Explain: “First ___, then ___, finally ___.”",
        "form": "as on paper",
@@ -1411,7 +1359,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-length-height-time/essential-pre.pdf",
      "key": "pk-length-height-time/essential-pre-key.pdf",
      "pages": 2,
@@ -1423,17 +1371,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Compare the ends. Circle the longer one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "1",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "1"
        ],
        "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
        "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
@@ -1462,8 +1407,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the longer worm.",
        "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1500,8 +1443,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the taller one.",
        "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1538,8 +1479,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the shorter tower.",
        "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1573,7 +1512,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-length-height-time/essential-post.pdf",
      "key": "pk-length-height-time/essential-post-key.pdf",
      "pages": 2,
@@ -1585,8 +1524,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the shorter pencil.",
        "form_prompt": "Circle the shorter pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1623,8 +1560,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the 2 ribbons that are the same length.",
        "form_prompt": "Circle the 2 ribbons that are the same length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1661,8 +1596,6 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the tallest flower.",
        "form_prompt": "Circle the tallest flower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1699,17 +1632,14 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
        "prompt": "Find the taller one. Explain: “The ___ is taller.”",
-       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the child in green. “The girl is taller than the boy.”",
+       "answer": "1",
        "accept": [
-        "the child in green. “The girl is taller than the boy.”",
-        "the child in green. “the girl is taller than the boy.”"
+        "1"
        ],
        "paper_answer": "the child in green. “The girl is taller than the boy.”",
        "answer_full": "the child in green. “The girl is taller than the boy.”",

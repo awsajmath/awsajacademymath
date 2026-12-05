@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.CC.2",
  "name": "Place Value within 20",
  "grade": "K",
@@ -177,7 +177,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "k-place-value-within-20/standard-pre.pdf",
      "key": "k-place-value-within-20/standard-pre-key.pdf",
      "pages": 3,
@@ -461,7 +461,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "k-place-value-within-20/standard-post.pdf",
      "key": "k-place-value-within-20/standard-post-key.pdf",
      "pages": 3,
@@ -896,7 +896,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "k-place-value-within-20/priority-pre.pdf",
      "key": "k-place-value-within-20/priority-pre-key.pdf",
      "pages": 3,
@@ -1180,7 +1180,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "k-place-value-within-20/priority-post.pdf",
      "key": "k-place-value-within-20/priority-post-key.pdf",
      "pages": 3,
@@ -1585,7 +1585,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "k-place-value-within-20/essential-pre.pdf",
      "key": "k-place-value-within-20/essential-pre-key.pdf",
      "pages": 3,
@@ -1787,7 +1787,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "k-place-value-within-20/essential-post.pdf",
      "key": "k-place-value-within-20/essential-post-key.pdf",
      "pages": 3,

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.1",
  "name": "Match, Sort & Compare",
  "grade": "PK",
@@ -149,7 +149,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Identify_a_set as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Identify_a_set as the lesson has it"
      },
      {
       "level": "WARN",
@@ -167,7 +167,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -185,7 +185,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Match_objects as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Match_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -203,7 +203,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Match_pictures_and_objects as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Match_pictures_and_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -221,7 +221,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Identify_a_set as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Identify_a_set as the lesson has it"
      },
      {
       "level": "WARN",
@@ -239,7 +239,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -251,7 +251,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-match-sort-compare/standard-pre.pdf",
      "key": "pk-match-sort-compare/standard-pre-key.pdf",
      "pages": 3,
@@ -264,15 +264,14 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -303,16 +302,14 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the ball card",
+       "answer": "1",
        "accept": [
-        "the ball card"
+        "1"
        ],
        "paper_answer": "the ball card",
        "answer_full": "the ball card (last). “The ball matches the picture.”",
@@ -342,10 +339,8 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
-       "prompt": "Circle the lunch box that is a set.",
-       "form_prompt": "Circle the lunch box that is a set. Which one? Type first, second or third.",
+       "prompt": "Circle the lunch box with only food.",
+       "form_prompt": "Circle the lunch box with only food. Which one? Type first or second.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -356,8 +351,8 @@
        "paper_answer": "the second lunch box",
        "answer_full": "the second lunch box (sandwich, apple, drink)",
        "points": 1,
-       "help": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the lunch box with only food.\" Point to the picture. The child circles or points. Record what they show.",
+       "read_aloud": "Say: \"Circle the lunch box with only food.\" Point to the picture. The child circles or points. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -368,7 +363,7 @@
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
         "week": "W01",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -380,8 +375,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Sort the buttons. Say: “I sorted by ___.”",
        "form_prompt": "Sort the buttons. Say: “I sorted by ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -418,17 +411,14 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the round button. “My rule is: all the buttons are stars.”",
+       "answer": "1",
        "accept": [
-        "the round button. “My rule is: all the buttons are stars.”",
-        "the round button. “my rule is: all the buttons are stars.”"
+        "1"
        ],
        "paper_answer": "the round button. “My rule is: all the buttons are stars.”",
        "answer_full": "the round button. “My rule is: all the buttons are stars.”",
@@ -457,11 +447,9 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -483,7 +471,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -492,7 +480,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-match-sort-compare/standard-post.pdf",
      "key": "pk-match-sort-compare/standard-post-key.pdf",
      "pages": 2,
@@ -505,8 +493,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the match.",
        "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -531,7 +517,7 @@
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -544,8 +530,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the card that matches.",
        "form_prompt": "Circle the card that matches. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -570,7 +554,7 @@
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "obj_cards"
        },
        "how": "as in the lesson, no number to change",
@@ -583,8 +567,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Draw the missing apple.",
        "form_prompt": "Draw the missing apple. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -609,7 +591,7 @@
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -621,8 +603,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle all the big buttons.",
        "form_prompt": "Circle all the big buttons. How many do you circle? Type the number.",
        "form": "rephrased",
@@ -659,8 +639,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the odd one out.",
        "form_prompt": "Circle the odd one out. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -697,8 +675,6 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Match each mug to a spoon. Circle the set with more.",
        "form_prompt": "Match each mug to a spoon. Circle the set with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -723,7 +699,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -858,7 +834,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Identify_a_set as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Identify_a_set as the lesson has it"
      },
      {
       "level": "WARN",
@@ -876,7 +852,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -894,7 +870,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Match_objects as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Match_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -912,7 +888,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Match_pictures_and_objects as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Match_pictures_and_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -930,7 +906,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Identify_a_set as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Identify_a_set as the lesson has it"
      },
      {
       "level": "WARN",
@@ -948,7 +924,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -960,7 +936,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-match-sort-compare/priority-pre.pdf",
      "key": "pk-match-sort-compare/priority-pre-key.pdf",
      "pages": 3,
@@ -973,15 +949,14 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -1012,16 +987,14 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the ball card",
+       "answer": "1",
        "accept": [
-        "the ball card"
+        "1"
        ],
        "paper_answer": "the ball card",
        "answer_full": "the ball card (last). “The ball matches the picture.”",
@@ -1051,10 +1024,8 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
-       "prompt": "Circle the lunch box that is a set.",
-       "form_prompt": "Circle the lunch box that is a set. Which one? Type first, second or third.",
+       "prompt": "Circle the lunch box with only food.",
+       "form_prompt": "Circle the lunch box with only food. Which one? Type first or second.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1065,8 +1036,8 @@
        "paper_answer": "the second lunch box",
        "answer_full": "the second lunch box (sandwich, apple, drink)",
        "points": 1,
-       "help": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the lunch box with only food.\" Point to the picture. The child circles or points. Record what they show.",
+       "read_aloud": "Say: \"Circle the lunch box with only food.\" Point to the picture. The child circles or points. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1077,7 +1048,7 @@
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
         "week": "W01",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1089,8 +1060,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Sort the buttons. Say: “I sorted by ___.”",
        "form_prompt": "Sort the buttons. Say: “I sorted by ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1127,17 +1096,14 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the round button. “My rule is: all the buttons are stars.”",
+       "answer": "1",
        "accept": [
-        "the round button. “My rule is: all the buttons are stars.”",
-        "the round button. “my rule is: all the buttons are stars.”"
+        "1"
        ],
        "paper_answer": "the round button. “My rule is: all the buttons are stars.”",
        "answer_full": "the round button. “My rule is: all the buttons are stars.”",
@@ -1166,11 +1132,9 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1192,7 +1156,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1201,7 +1165,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-match-sort-compare/priority-post.pdf",
      "key": "pk-match-sort-compare/priority-post-key.pdf",
      "pages": 2,
@@ -1214,8 +1178,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the match.",
        "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1240,7 +1202,7 @@
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1253,8 +1215,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the card that matches.",
        "form_prompt": "Circle the card that matches. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1279,7 +1239,7 @@
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "obj_cards"
        },
        "how": "as in the lesson, no number to change",
@@ -1292,8 +1252,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Draw the missing apple.",
        "form_prompt": "Draw the missing apple. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1318,7 +1276,7 @@
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1330,8 +1288,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle all the big buttons.",
        "form_prompt": "Circle all the big buttons. How many do you circle? Type the number.",
        "form": "rephrased",
@@ -1368,8 +1324,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the odd one out.",
        "form_prompt": "Circle the odd one out. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1406,8 +1360,6 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Match each mug to a spoon. Circle the set with more.",
        "form_prompt": "Match each mug to a spoon. Circle the set with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1432,7 +1384,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1513,7 +1465,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Match_objects as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Match_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1531,13 +1483,13 @@
       "level": "WARN",
       "where": "PK.CC.1 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.1 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1555,7 +1507,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Match_objects as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Match_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1573,7 +1525,7 @@
       "level": "WARN",
       "where": "PK.CC.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of PK_Match_objects as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Match_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1585,25 +1537,25 @@
       "level": "WARN",
       "where": "PK.CC.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Sort_objects_to_a_type as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Sort_objects_to_a_type as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_amounts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Compare_amounts as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_amounts as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-match-sort-compare/essential-pre.pdf",
      "key": "pk-match-sort-compare/essential-pre-key.pdf",
      "pages": 3,
@@ -1616,15 +1568,14 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form_prompt": "Find the match. Say: “The ___ matches the ___.”",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -1655,8 +1606,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the match.",
        "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1681,7 +1630,7 @@
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1693,22 +1642,20 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Sort. Say: “These are ___. These are not ___.”",
+       "form_prompt": "Sort. Say: “These are ___. These are not ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "cars and not cars",
+       "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1731,8 +1678,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle all the acorns.",
        "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
        "form": "rephrased",
@@ -1758,7 +1703,7 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "week": "W01",
         "problem": "You Do 1",
-        "helper": "mixed"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1769,11 +1714,9 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1795,7 +1738,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1807,8 +1750,6 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Match each mug to a spoon. Circle the set with more.",
        "form_prompt": "Match each mug to a spoon. Circle the set with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1833,7 +1774,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1842,7 +1783,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-match-sort-compare/essential-post.pdf",
      "key": "pk-match-sort-compare/essential-post-key.pdf",
      "pages": 2,
@@ -1855,8 +1796,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Match. Draw a line.",
        "form_prompt": "Match. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1881,7 +1820,7 @@
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1894,8 +1833,6 @@
         "K.CC.C.6",
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.MD.B.3",
        "prompt": "Circle the match.",
        "form_prompt": "Circle the match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1920,7 +1857,7 @@
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
         "week": "W01",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1932,8 +1869,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Circle all the star buttons.",
        "form_prompt": "Circle all the star buttons. How many do you circle? Type the number.",
        "form": "rephrased",
@@ -1959,7 +1894,7 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "week": "W01",
         "problem": "You Do 2",
-        "helper": "mixed"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1970,8 +1905,6 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "K.MD.B.3",
        "prompt": "Match each one to its hoop. Draw a line.",
        "form_prompt": "Match each one to its hoop. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1996,7 +1929,7 @@
         "title": "Sort objects to a type",
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "week": "W01",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2008,11 +1941,9 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -2034,7 +1965,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2046,8 +1977,6 @@
        "ccss": [
         "K.CC.C.6"
        ],
-       "review": false,
-       "ccss_label": "K.CC.C.6",
        "prompt": "Match each mug to a spoon. Circle the set with more.",
        "form_prompt": "Match each mug to a spoon. Circle the set with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2072,7 +2001,7 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",

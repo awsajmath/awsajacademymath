@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.4",
  "name": "3-D Shapes & Patterns",
  "grade": "PK",
@@ -247,7 +247,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-3-d-shapes-patterns/standard-pre.pdf",
      "key": "pk-3-d-shapes-patterns/standard-pre-key.pdf",
      "pages": 3,
@@ -349,7 +349,7 @@
         "1"
        ],
        "paper_answer": "the cylinder",
-       "answer_full": "the cylinder (in the middle: lying down, it rolls on its curved surface)",
+       "answer_full": "the cylinder (it rolls)",
        "points": 1,
        "help": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -379,7 +379,7 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle the part that repeats.",
-       "form_prompt": "Circle the part that repeats. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle the part that repeats.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -390,8 +390,8 @@
        "paper_answer": "clap, clap, stamp",
        "answer_full": "clap, clap, stamp (the first 3 cards)",
        "points": 1,
-       "help": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the part that repeats.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Clap and stamp the same pattern.\"",
+       "read_aloud": "Say: \"Circle the part that repeats.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Clap and stamp the same pattern.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -418,13 +418,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -489,7 +489,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-3-d-shapes-patterns/standard-post.pdf",
      "key": "pk-3-d-shapes-patterns/standard-post-key.pdf",
      "pages": 3,
@@ -878,7 +878,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-3-d-shapes-patterns/priority-pre.pdf",
      "key": "pk-3-d-shapes-patterns/priority-pre-key.pdf",
      "pages": 2,
@@ -1048,20 +1048,20 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Circle the cylinder.",
-       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle the cylinders.",
+       "form_prompt": "Circle the cylinders.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "The tin: a curved surface and circle faces",
-       "answer_full": "The tin: a curved surface and circle faces. (Then, said: a cube in the room, such as a dice or a cube-shaped box.)",
+       "paper_answer": "the can and the purple cylinder",
+       "answer_full": "the can and the purple cylinder",
        "points": 1,
-       "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cylinders.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find a cube in our room.\" (a dice or a box with all square faces)",
+       "read_aloud": "Say: \"Circle the cylinders.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find a cube in our room.\" (a dice or a box with all square faces)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1073,7 +1073,7 @@
         "url": "/lessons/pk-3-d-shapes-in-the-environment/",
         "week": "W26",
         "problem": "Exit ticket 1",
-        "helper": "row_fit"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1088,13 +1088,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1120,7 +1120,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-3-d-shapes-patterns/priority-post.pdf",
      "key": "pk-3-d-shapes-patterns/priority-post-key.pdf",
      "pages": 3,
@@ -1175,13 +1175,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the sphere: it rolls",
+       "answer": "1",
        "accept": [
-        "the sphere: it rolls"
+        "1"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",
@@ -1490,7 +1490,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-3-d-shapes-patterns/essential-pre.pdf",
      "key": "pk-3-d-shapes-patterns/essential-pre-key.pdf",
      "pages": 2,
@@ -1584,13 +1584,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1655,7 +1655,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-3-d-shapes-patterns/essential-post.pdf",
      "key": "pk-3-d-shapes-patterns/essential-post-key.pdf",
      "pages": 2,
@@ -1710,13 +1710,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the sphere: it rolls",
+       "answer": "1",
        "accept": [
-        "the sphere: it rolls"
+        "1"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",

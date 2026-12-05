@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.2",
  "name": "Circles & Triangles; Position",
  "grade": "PK",
@@ -146,10 +146,10 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-circles-triangles-position/standard-pre.pdf",
      "key": "pk-circles-triangles-position/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -158,17 +158,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -197,8 +194,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -235,17 +230,14 @@
        "ccss": [
         "K.G.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.4",
        "prompt": "Is this a triangle? Say how you know.",
-       "form_prompt": "Is this a triangle? Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Is this a triangle? Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "yes: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "yes: “It has 3 straight sides and 3 corners.”",
-        "yes: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "yes: “It has 3 straight sides and 3 corners.”",
        "answer_full": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
@@ -274,8 +266,6 @@
        "ccss": [
         "K.G.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.4",
        "prompt": "Circle the shape that is different.",
        "form_prompt": "Circle the shape that is different. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -312,10 +302,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Circle a triangle. Circle a circle.",
-       "form_prompt": "Circle a triangle. Circle a circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -323,11 +311,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a flag circled",
-       "answer_full": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
        "points": 1,
-       "help": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -350,17 +338,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -386,7 +371,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-circles-triangles-position/standard-post.pdf",
      "key": "pk-circles-triangles-position/standard-post-key.pdf",
      "pages": 3,
@@ -398,16 +383,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -436,8 +419,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the circles.",
        "form_prompt": "Color the circles. How many do you color? Type the number.",
        "form": "rephrased",
@@ -474,8 +455,6 @@
        "ccss": [
         "K.G.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.4",
        "prompt": "Match the same shapes.",
        "form_prompt": "Match the same shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -512,8 +491,6 @@
        "ccss": [
         "K.G.B.4"
        ],
-       "review": false,
-       "ccss_label": "K.G.B.4",
        "prompt": "Color all the triangles.",
        "form_prompt": "Color all the triangles. How many do you color? Type the number.",
        "form": "rephrased",
@@ -550,8 +527,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the things that are circles.",
        "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -588,8 +563,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the cat on the table.",
        "form_prompt": "Circle the cat on the table. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -737,7 +710,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-circles-triangles-position/priority-pre.pdf",
      "key": "pk-circles-triangles-position/priority-pre-key.pdf",
      "pages": 3,
@@ -749,17 +722,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -788,8 +758,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -826,10 +794,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Circle a triangle. Circle a circle.",
-       "form_prompt": "Circle a triangle. Circle a circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -837,11 +803,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a flag circled",
-       "answer_full": "a flag circled (triangle) and the sign circled (circle); then says “I can see a triangle / circle.”",
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
        "points": 1,
-       "help": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle a triangle. Circle a circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -864,8 +830,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the things that are circles.",
        "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -902,17 +866,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -941,8 +902,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the cat on the table.",
        "form_prompt": "Circle the cat on the table. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -976,7 +935,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-circles-triangles-position/priority-post.pdf",
      "key": "pk-circles-triangles-position/priority-post-key.pdf",
      "pages": 3,
@@ -988,16 +947,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -1026,8 +983,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the circles.",
        "form_prompt": "Color the circles. How many do you color? Type the number.",
        "form": "rephrased",
@@ -1064,16 +1019,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -1102,8 +1055,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Match each one to its shape.",
        "form_prompt": "Match each one to its shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1140,8 +1091,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Color the duck under the chair.",
        "form_prompt": "Color the duck under the chair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1178,16 +1127,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Draw a ball on the table.",
-       "form_prompt": "Draw a ball on the table. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a ball on the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "a ball drawn on top of the table",
        "answer_full": "a ball drawn on top of the table",
@@ -1294,7 +1241,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "pk-circles-triangles-position/essential-pre.pdf",
      "key": "pk-circles-triangles-position/essential-pre-key.pdf",
      "pages": 2,
@@ -1306,17 +1253,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -1345,8 +1289,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Circle the triangles.",
        "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1383,17 +1325,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -1422,8 +1361,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Circle the cat on the table.",
        "form_prompt": "Circle the cat on the table. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -1457,7 +1394,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "pk-circles-triangles-position/essential-post.pdf",
      "key": "pk-circles-triangles-position/essential-post-key.pdf",
      "pages": 2,
@@ -1469,16 +1406,14 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -1507,8 +1442,6 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.2",
        "prompt": "Color the circles.",
        "form_prompt": "Color the circles. How many do you color? Type the number.",
        "form": "rephrased",
@@ -1545,8 +1478,6 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Color the duck under the chair.",
        "form_prompt": "Color the duck under the chair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1583,16 +1514,14 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
        "prompt": "Draw a ball on the table.",
-       "form_prompt": "Draw a ball on the table. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a ball on the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "a ball drawn on top of the table",
        "answer_full": "a ball drawn on top of the table",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.MD.2",
  "name": "Length and Height",
  "grade": "G1",
@@ -105,7 +105,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-length-and-height/standard-pre.pdf",
      "key": "g1-length-and-height/standard-pre-key.pdf",
      "pages": 3,
@@ -118,8 +118,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -160,8 +158,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -201,8 +197,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -239,18 +233,15 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -279,8 +270,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -321,8 +310,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -358,7 +345,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-length-and-height/standard-post.pdf",
      "key": "g1-length-and-height/standard-post-key.pdf",
      "pages": 2,
@@ -371,8 +358,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -413,8 +398,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -454,8 +437,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -492,8 +473,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -530,8 +509,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -572,8 +549,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -691,7 +666,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-length-and-height/priority-pre.pdf",
      "key": "g1-length-and-height/priority-pre-key.pdf",
      "pages": 3,
@@ -704,8 +679,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -746,8 +719,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -787,8 +758,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -825,18 +794,15 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -865,8 +831,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -907,8 +871,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -944,7 +906,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-length-and-height/priority-post.pdf",
      "key": "g1-length-and-height/priority-post-key.pdf",
      "pages": 2,
@@ -957,8 +919,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -999,8 +959,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -1040,8 +998,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1078,8 +1034,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -1116,8 +1070,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1158,8 +1110,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1277,7 +1227,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Pre-test",
      "paper": "g1-length-and-height/essential-pre.pdf",
      "key": "g1-length-and-height/essential-pre-key.pdf",
      "pages": 3,
@@ -1290,8 +1240,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -1332,8 +1280,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -1373,8 +1319,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -1411,18 +1355,15 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -1451,8 +1392,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1493,8 +1432,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1530,7 +1467,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Post-test",
      "paper": "g1-length-and-height/essential-post.pdf",
      "key": "g1-length-and-height/essential-post-key.pdf",
      "pages": 2,
@@ -1543,8 +1480,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -1585,8 +1520,6 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -1626,8 +1559,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1664,8 +1595,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -1702,8 +1631,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1744,8 +1671,6 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
