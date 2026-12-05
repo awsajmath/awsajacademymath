@@ -305,11 +305,26 @@ def lgraph(xs, series, ymax, ystep, xtitle="", ytitle="", title=None, cw=None, p
 
 
 # ---------------------------------------------------------------- coordinate grids
+MARK = "#333333"          # grid marks: neutral dark (Tim, 5 Dec evening)
+
+
+def _neutral(c):
+    """a red or blue mark colour -> MARK (the slides' axes are blue x, red y); any other colour stays."""
+    import re
+    m = re.fullmatch(r"#([0-9a-fA-F]{2})([0-9a-fA-F]{2})([0-9a-fA-F]{2})", c or "")
+    if not m:
+        return MARK if c in ("red", "blue") else c
+    r, g, b_ = (int(x, 16) for x in m.groups())
+    return MARK if (r > 150 and g < 110 and b_ < 110) or (b_ > 150 and r < 110 and g < 170) else c
+
+
 def qgrid(n=6, cell=34, pts=None, polys=(), lines=(), fs=19, write=False, quads=False, m=None, step=1, plot=(),
           ny=None):
     """a four-quadrant coordinate grid from -n to n on x (and -ny to ny on y). pts: {"A": (x, y)} crosses with
     letters. polys: [[(x, y), ...]] shapes. lines: [((x, y), (x, y), color)]. quads: write the quadrant names.
-    plot: points already marked as dots (no letter)."""
+    plot: points already marked as dots (no letter). Marks (points, letters, shapes, lines) are a neutral dark
+    colour (Tim, 5 Dec evening): on the slides the axes are blue (x) and red (y), so nothing else is red or blue;
+    a red or blue colour asked for is drawn in MARK."""
     ny = ny or n
     pad = fs * 2 + 8
     Wd, Hd = 2 * n * cell, 2 * ny * cell
@@ -337,23 +352,24 @@ def qgrid(n=6, cell=34, pts=None, polys=(), lines=(), fs=19, write=False, quads=
             b += (f'<rect x="{X(sx * n / 2) - 34:.1f}" y="{Y(sy * ny / 2) - 20:.1f}" width="68" height="36" rx="8" fill="#fff3c4" stroke="{ORANGE}" stroke-width="2" data-cell="0"/>'
                   + T(X(sx * n / 2), Y(sy * ny / 2) + 7, t, fs, fill=ORANGE))
     for poly in polys:
-        col = BLU
+        col = MARK
         if isinstance(poly, tuple) and len(poly) == 2 and isinstance(poly[1], str):
             poly, col = poly
+        col = _neutral(col)
         d = " ".join(f"{X(x)},{Y(y)}" for x, y in poly)
         b += f'<polygon points="{d}" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-width="3.4" data-cell="0"/>'
     for ln in lines:
         p, q_ = ln[0], ln[1]
-        col = ln[2] if len(ln) > 2 else RED
+        col = _neutral(ln[2] if len(ln) > 2 else MARK)
         b += f'<line x1="{X(p[0])}" y1="{Y(p[1])}" x2="{X(q_[0])}" y2="{Y(q_[1])}" stroke="{col}" stroke-width="3.6"/>'
     for x, y in plot:
         b += f'<circle cx="{X(x)}" cy="{Y(y)}" r="5.5" fill="{INK}" data-cell="0"/>'
     for name, (x, y) in (pts or {}).items():
         cx, cy = X(x), Y(y)
-        b += (f'<line x1="{cx - 7}" y1="{cy - 7}" x2="{cx + 7}" y2="{cy + 7}" stroke="{RED}" stroke-width="3.6"/>'
-              f'<line x1="{cx - 7}" y1="{cy + 7}" x2="{cx + 7}" y2="{cy - 7}" stroke="{RED}" stroke-width="3.6"/>')
+        b += (f'<line x1="{cx - 7}" y1="{cy - 7}" x2="{cx + 7}" y2="{cy + 7}" stroke="{MARK}" stroke-width="3.6"/>'
+              f'<line x1="{cx - 7}" y1="{cy + 7}" x2="{cx + 7}" y2="{cy - 7}" stroke="{MARK}" stroke-width="3.6"/>')
         dx = 14 if x >= 0 else -14
-        b += T(cx + dx, cy - 10, name, fs + 6, fill=RED, anchor="start" if x >= 0 else "end")
+        b += T(cx + dx, cy - 10, name, fs + 6, fill=MARK, anchor="start" if x >= 0 else "end")
     out = uniq(svg._svg(Wd + 2 * pad, Hd + 2 * pad, b))
     return W(out) if write else nc(out)
 
@@ -371,12 +387,12 @@ def qgrid1(n=8, cell=34, pts=None, polys=(), fs=19):
     b += (f'<line x1="{pad}" y1="{Y(0)}" x2="{X(n) + 6}" y2="{Y(0)}" stroke="{INK}" stroke-width="3"/>'
           f'<line x1="{pad}" y1="{pad - 6}" x2="{pad}" y2="{Y(0)}" stroke="{INK}" stroke-width="3"/>')
     for poly in polys:
-        b += f'<polygon points="{" ".join(f"{X(x)},{Y(y)}" for x, y in poly)}" fill="{BLU}" fill-opacity="0.18" stroke="{BLU}" stroke-width="3.4" data-cell="0"/>'
+        b += f'<polygon points="{" ".join(f"{X(x)},{Y(y)}" for x, y in poly)}" fill="{MARK}" fill-opacity="0.18" stroke="{MARK}" stroke-width="3.4" data-cell="0"/>'
     for name, (x, y) in (pts or {}).items():
         cx, cy = X(x), Y(y)
-        b += (f'<line x1="{cx - 7}" y1="{cy - 7}" x2="{cx + 7}" y2="{cy + 7}" stroke="{RED}" stroke-width="3.6"/>'
-              f'<line x1="{cx - 7}" y1="{cy + 7}" x2="{cx + 7}" y2="{cy - 7}" stroke="{RED}" stroke-width="3.6"/>'
-              + T(cx + 12, cy - 10, name, fs + 6, fill=RED, anchor="start"))
+        b += (f'<line x1="{cx - 7}" y1="{cy - 7}" x2="{cx + 7}" y2="{cy + 7}" stroke="{MARK}" stroke-width="3.6"/>'
+              f'<line x1="{cx - 7}" y1="{cy + 7}" x2="{cx + 7}" y2="{cy - 7}" stroke="{MARK}" stroke-width="3.6"/>'
+              + T(cx + 12, cy - 10, name, fs + 6, fill=MARK, anchor="start"))
     return nc(svg._svg(X(n) + pad, Y(0) + pad, b))
 
 
