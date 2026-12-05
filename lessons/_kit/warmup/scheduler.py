@@ -417,6 +417,10 @@ def _order_cards(H, key, fr):
 HOME_LEAN_SMALL = 15                     # PK4 and K homework: keep swapping until 15 mm to spare (G1 to G5: FIT.LEAN)
 
 
+ONE_BEFORE = {('g1-make-tally-charts', 'Core'), ('g1-block-diagrams', 'Core'), ('g1-interpret-pictograms-2-5-and-10', 'Core'),
+              ('g1-interpret-pictograms-1-1', 'Support')}
+
+
 def n_before(g, sup):
     """Before cards on homework: Core 3, Support 2. PK4 and K (Tim, 5 Dec: one printed page, 9 questions Core and 7
     Support): Core 1, Support 2 (Facts 5 and 2, fluency.HOME_SMALL; This year 3)."""
@@ -455,6 +459,8 @@ def homework(slug, level, week=None):
     own = [c for c in this_year if c.get('source_step') == slug]
     if g in ('G1', 'G2') and (r.get('bank') == 'stats' or any(FIT.is_chart(c.get('picture') or '', c.get('prompt') or '') for c in own)):
         nb = min(nb, 2)
+    # G1 tally charts, block diagrams and pictograms still over one page with 2 (Tim, 5 Dec night): 1 Before card
+    if (slug, level) in ONE_BEFORE: nb = 1
     before = review_items(slug, g, level, nb, rng('before'), avoid=avoid)
     if len(before) < nb:
         before += review_items(slug, g, level, nb - len(before), rng('before2'), avoid={c.get('domain') for c in before})

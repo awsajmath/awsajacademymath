@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 14,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/g1-interpret-pictograms-2-5-and-10/homework-core.json",
     "support": "lessons/papers/g1-interpret-pictograms-2-5-and-10/homework-support.json"
