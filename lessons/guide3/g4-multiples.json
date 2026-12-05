@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4, 8, 12, 16, 20 · 2: 25, 40, 70, 85 · 3: 105, 120, 135, 150",
+    "right": "4, 8, 12, 16, 20",
     "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
    }
   },
@@ -123,12 +123,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4, 8, 12, 16, 20 · 2: 25, 40, 70, 85 · 3: 105, 120, 135, 150",
+    "right": "25, 40, 70, 85",
     "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "105, 120, 135, 150",
+    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 4, 8, 12, 16, 20 · 2: 25, 40, 70, 85 · 3: 105, 120, 135, 150",
+    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the first 5 multiples of 6?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Check your count with the numbers in the track.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "The first box comes before 8.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Count in 4s near 47 and check.",
    "ask": "Is 47 a multiple of 4?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Circle the one that is not a multiple.",
    "ask": "Which number is not a multiple of 8?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The number must work for Rosie and for Jack.",
    "ask": "What number could they both think of?",
    "look_for": {

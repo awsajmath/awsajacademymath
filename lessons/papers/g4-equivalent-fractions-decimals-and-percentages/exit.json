@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions, decimals and percentages",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Equivalent_fractions_decimals_and_percentages-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "1/4 = ___ = ___ %\n9/10 = ___ = ___ %",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Equivalent fractions, decimals and percentages",
+    "url": "lessons/g4-equivalent-fractions-decimals-and-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.25 = 25%. 0.9 = 90%.",
+   "answer_full": "0.25 = 25%. 0.9 = 90%.",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> = <span class=\"box\"></span> = <span class=\"box\"></span>%</p><p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">9</span><span class=\"fd\">10</span></span> = <span class=\"box\"></span> = <span class=\"box\"></span>%</p>",
+   "teacher": {
+    "introduce": "In this problem we write quarters and tenths 2 more ways.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a 100% bar."
+   }
+  },
+  {
+   "id": "G4_Equivalent_fractions_decimals_and_percentages-exit-2",
+   "n": 2,
+   "prompt": "Which is larger, 3/10 or 25%? Explain.",
+   "kind": "text",
+   "answer_line": "3/10 25%",
+   "read_aloud": "Say: \"Which is larger, 3/10 or 25%? Explain.\"",
+   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Equivalent fractions, decimals and percentages",
+    "url": "lessons/g4-equivalent-fractions-decimals-and-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "3/10 = 30%. 3/10 is larger, because 30% is more than 25%.",
+   "answer_full": "3/10 = 30%. 3/10 is larger, because 30% is more than 25%.",
+   "work": "<p class=\"frame\"><span class=\"pick\"><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span></span> <span class=\"pick\">25%</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we compare a fraction and a percentage.",
+    "ell": "Read it aloud. Point to the 2 choices.",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

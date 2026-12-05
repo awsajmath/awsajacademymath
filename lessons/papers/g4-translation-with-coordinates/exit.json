@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Translation with coordinates",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Translation_with_coordinates-exit-1",
+   "n": 1,
+   "prompt": "Translate (5, 3) 2 right and 4 up. Write the new coordinates.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Translate (5, 3) 2 right and 4 up. Write the new coordinates.\" Point to the picture.",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translation with coordinates",
+    "url": "lessons/g4-translation-with-coordinates/",
+    "problem": "Exit 1"
+   },
+   "answer": "(7, 7)",
+   "answer_full": "(7, 7)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 258 68\" width=\"258\" height=\"68\"><text x=\"14.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"44.8\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"28\" y=\"4\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"3\"/><text x=\"128.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"41.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"140\" y=\"4\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"3\"/><text x=\"242.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"44.8\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we slide right and up.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Translation_with_coordinates-exit-2",
+   "n": 2,
+   "prompt": "Translate (8, 6) 3 left and 5 down. Write the new coordinates.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Translate (8, 6) 3 left and 5 down. Write the new coordinates.\" Point to the picture.",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translation with coordinates",
+    "url": "lessons/g4-translation-with-coordinates/",
+    "problem": "Exit 2"
+   },
+   "answer": "(5, 1)",
+   "answer_full": "(5, 1)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 258 68\" width=\"258\" height=\"68\"><text x=\"14.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"44.8\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"28\" y=\"4\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"3\"/><text x=\"128.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"41.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"140\" y=\"4\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"3\"/><text x=\"242.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"44.8\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we slide left and down.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

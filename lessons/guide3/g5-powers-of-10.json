@@ -120,15 +120,33 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 47 × 1,000?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What are the answers to question 2?",
    "look_for": {
-    "right": "1: 47,000 · 2: 6,120; 61,200 · 3: 5,800",
-    "mistake": "Writes 4,700 for 1: moves the digits 2 places, not 3."
+    "right": "47,000",
+    "mistake": "Moving the digits the wrong way."
    }
   },
   {
    "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What are the answers to question 2?",
+   "look_for": {
+    "right": "6,120; 61,200",
+    "mistake": "Moving the digits the wrong way."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What are the answers to question 2?",
+   "look_for": {
+    "right": "5,800",
+    "mistake": "Moving the digits the wrong way."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What are the answers to question 2?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 5,241 × 100?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Count the places the digits move.",
    "ask": "What times 63 makes 6,300?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Do × 1,000 first, then ÷ 100.",
    "ask": "What is the output?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Work out 35 × 10 × 10 to check.",
    "ask": "Is Rami right?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "÷ 100 moves the digits 2 places to the right.",
    "ask": "What is 39,000 ÷ 100?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "1,000 times the size moves the digits 3 places to the left.",
    "ask": "What is 85 × 1,000?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Each way must make × 100.",
    "ask": "Which ways make 4,700 from 47?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Work backwards.",
    "ask": "What times 100 makes 52,000?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Look at where the 6 is in each answer.",
    "ask": "How many more places does the 6 move each time?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Divide by 10 for 1 week, then multiply by 100.",
    "ask": "How far does the bus drive in 1 week?",
    "look_for": {

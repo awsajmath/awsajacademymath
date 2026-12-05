@@ -15,7 +15,7 @@ SQ = lambda u: fr("Area = {B} square&nbsp;" + u)
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication", "fluency"),
-    Wm(wq("Is the angle acute or obtuse?", angle(95, L=110)) + choices(["acute", "obtuse"]), "obtuse", "Is a 95° angle acute or obtuse?", "Angles", "last week"),
+    Wm(wq("Is a 95° angle acute or obtuse?", angle(95, L=110)) + choices(["acute", "obtuse"]), "obtuse", "Is a 95° angle acute or obtuse?", "Angles", "last week"),
     Wm(big("0.7 = {B} tenths"), "7", "0.7 = ___ tenths", "Decimals", "last month"),
     calc("36 × 4 =", "144", "Multiplication", "last term"),
 ]
@@ -29,7 +29,7 @@ L = dict(
     ccss="4.MD.A.3, 3.MD.C.7",
     wrm="WRM Year 5 · Spring Block 4 · Step 4",
     prereq=[
-        dict(q=wq("Count the squares.", area(5, 3, rect_cells(0, 0, 4, 2), s=30), "{B} squares"), a="8", slide="How many squares are shaded?"),
+        dict(q=wq("How many squares are shaded?", area(5, 3, rect_cells(0, 0, 4, 2), s=30), "{B} squares"), a="8", slide="How many squares are shaded?"),
         dict(q=big("6 × 4 = {B}"), a="24", slide="6 × 4 = ___"),
         dict(q=big("3 rows of 5 = {B}"), a="15", slide="3 rows of 5 is ___"),
     ],

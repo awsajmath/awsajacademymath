@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which fractions are non-unit fractions?",
    "look_for": {
-    "right": "A: 3/5 and 5/6 · B: 2 · C: 9 and 5",
+    "right": "5: 3/5 and 5/6 · 6: 2 · 7: 9 and 5",
     "mistake": "Circles 1/8 and 1/3: mixes up unit and non-unit."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which fractions are non-unit fractions?",
    "look_for": {
-    "right": "A: 3/5 and 5/6 · B: 2 · C: 9 and 5",
+    "right": "5: 3/5 and 5/6 · 6: 2 · 7: 9 and 5",
     "mistake": "Circles 1/8 and 1/3: mixes up unit and non-unit."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "right": "2/3 = 6/9",
     "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "right": "4/5 = 8/10",
     "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2/5 = 6/15",
+    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "× 3: 4/7 = 12/21",
+    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4/5 = 12/15 and 7/9 = 21/27",
+    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "12/18 and 2/3",
+    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Pick a number and multiply the top and the bottom by it.",
    "ask": "What are three fractions equal to 4/7?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Check the top arrow and the bottom arrow.",
    "ask": "Is 2/7 equal to 10/30?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "We must multiply or divide, not add.",
    "ask": "Is Tiny right?",
    "look_for": {

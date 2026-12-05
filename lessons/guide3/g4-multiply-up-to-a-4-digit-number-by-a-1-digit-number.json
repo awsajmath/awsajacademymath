@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9,378 · 2: 7,510 · 3: 5,232 · 4: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
+    "right": "9,378",
     "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
    }
   },
@@ -132,21 +132,12 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9,378 · 2: 7,510 · 3: 5,232 · 4: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
+    "right": "7,510",
     "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 2,607 × 4?",
-   "look_for": {
-    "right": "1: 8,580 · 2: about 10,400 (2,600 × 4) or 12,000 (3,000 × 4); 10,428",
-    "mistake": "Writes 8,428: forgets the exchange from the hundreds."
-   }
-  },
-  {
-   "n": 17,
    "say": "Round first, then multiply.",
    "ask": "Which estimate is closest?",
    "look_for": {
@@ -155,7 +146,43 @@
    }
   },
   {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "5,232",
+    "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
+    "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 9,378 · 2: 7,510 · 3: b) 10,000 (5,000 × 2) · 4: 5,232 · 5: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
+    "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 2,607 × 4?",
+   "look_for": {
+    "right": "1: 8,580 · 2: about 10,400 (2,600 × 4) or 12,000 (3,000 × 4); 10,428",
+    "mistake": "Writes 8,428: forgets the exchange from the hundreds."
+   }
+  },
+  {
+   "n": 21,
    "say": "Estimate: 4,000 × 6 is 24,000.",
    "ask": "What is 4,132 × 6?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "4 equal groups means multiply.",
    "ask": "How many people come in all?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Think about what 0 groups of a number means.",
    "ask": "Is Ron right?",
    "look_for": {

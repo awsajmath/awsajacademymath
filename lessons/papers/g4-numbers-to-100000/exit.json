@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Numbers to 100,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Numbers_to_100000-exit-1",
+   "n": 1,
+   "prompt": "Write 58,036 in words. Write the value of the 5.",
+   "kind": "text",
+   "answer_line": "The 5 is worth ___ .",
+   "read_aloud": "Say: \"Write 58,036 in words. Write the value of the 5.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 100,000",
+    "url": "lessons/g4-numbers-to-100000/",
+    "problem": "Exit 1"
+   },
+   "answer": "fifty-eight thousand, thirty-six; 50,000",
+   "answer_full": "fifty-eight thousand, thirty-six; 50,000",
+   "work": "<div class=\"wline\"></div><p class=\"frame\">The 5 is worth <span class=\"box\" data-aw=\"4\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we write words and a value.",
+    "say": "“Read it yourself. Read it in 2 parts.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit in a 4-digit number. In 5,402, the 5 is 5 thousands: 5,000."
+   }
+  },
+  {
+   "id": "G4_Numbers_to_100000-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "70,300 = ___ + ___",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 100,000",
+    "url": "lessons/g4-numbers-to-100000/",
+    "problem": "Exit 2"
+   },
+   "answer": "70,000 + 300",
+   "answer_full": "70,000 + 300",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 191\" width=\"326\" height=\"191\"><line x1=\"163.0\" y1=\"35.5\" x2=\"79.0\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"163.0\" y1=\"35.5\" x2=\"247.0\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><ellipse cx=\"163.0\" cy=\"35.5\" rx=\"72.8\" ry=\"31.5\" fill=\"#fff3cf\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"163.0\" y=\"46.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">70,300</text><ellipse cx=\"79.0\" cy=\"155.2\" rx=\"75.0\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><ellipse cx=\"247.0\" cy=\"155.2\" rx=\"75.0\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">70,300 = <span class=\"box\" data-aw=\"4\"></span> + <span class=\"box\" data-aw=\"4\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition 70,300.",
+    "say": "“Read it yourself. One part for each place that is not 0.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit in a 4-digit number. In 5,402, the 5 is 5 thousands: 5,000."
+   }
+  }
+ ]
+}

@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5.85 · 2: 2.321 · 3: 11.46 + 4.19 = 15.65",
+    "right": "5.85",
     "mistake": "Lines up the last digits on the right, not the decimal points."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 5.85 · 2: 2.321 · 3: 11.46 + 4.19 = 15.65",
-    "mistake": "Lines up the last digits on the right, not the decimal points."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 2.36 + 1.9?",
-   "look_for": {
-    "right": "1: 4.26 · 2: 12.49",
-    "mistake": "Writes 2.55: lines up the 9 under the 6."
-   }
-  },
-  {
-   "n": 17,
    "say": "4.7 is 4.70.",
    "ask": "What is 4.7 + 2.15?",
    "look_for": {
@@ -155,7 +137,43 @@
    }
   },
   {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2.321",
+    "mistake": "Lines up the last digits on the right, not the decimal points."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "11.46 + 4.19 = 15.65",
+    "mistake": "Lines up the last digits on the right, not the decimal points."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5.85 · 2: 6.85 · 3: 2.321 · 4: 11.46 + 4.19 = 15.65",
+    "mistake": "Lines up the last digits on the right, not the decimal points."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 2.36 + 1.9?",
+   "look_for": {
+    "right": "1: 4.26 · 2: 12.49",
+    "mistake": "Writes 2.55: lines up the 9 under the 6."
+   }
+  },
+  {
+   "n": 20,
    "say": "13.8 is 13.80.",
    "ask": "What is 6.15 + 13.8?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Put all 3 decimal points in one column.",
    "ask": "What is 3.2 + 1.84 + 0.931?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Line up the points and write the unit, km.",
    "ask": "What is the total distance?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Work one place at a time, then check by adding.",
    "ask": "What are the 2 missing digits?",
    "look_for": {

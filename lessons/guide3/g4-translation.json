@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "Where is the new point in problem 1?",
+   "say": "Check if B is to the left or right of A.",
+   "ask": "How far, and which way?",
    "look_for": {
-    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
-    "mistake": "1: marks the point 1 square up, not 1 square down."
+    "right": "3 left; 1 up",
+    "mistake": "Circles right: reads the way wrong."
    }
   },
   {
@@ -132,26 +132,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Where is the new point in problem 1?",
    "look_for": {
-    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up",
+    "right": "each vertex 4 squares left",
     "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Where is the new shape?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Where is the new point in problem 1?",
    "look_for": {
-    "right": "each vertex 5 right and 3 down",
-    "mistake": "Moves the shape 3 right and 5 down: swaps the 2 numbers."
+    "right": "5",
+    "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
   {
    "n": 17,
-   "say": "Check if B is to the left or right of A.",
-   "ask": "How far, and which way?",
+   "say": "Compare A and B, and check how far each vertex moves.",
+   "ask": "Is Tiny right?",
    "look_for": {
-    "right": "3 left; 1 up",
-    "mistake": "Circles right: reads the way wrong."
+    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "mistake": "Circles Yes: does not check the size."
    }
   },
   {
@@ -165,6 +165,69 @@
   },
   {
    "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "B and D (C is flipped)",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "Where is the new point in problem 1?",
+   "look_for": {
+    "right": "2 right; 2 down",
+    "mistake": "1: marks the point 1 square up, not 1 square down."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Compare A and B, and check how far each vertex moves.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "mistake": "Circles Yes: does not check the size."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Where is the new point in problem 1?",
+   "look_for": {
+    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up. Same squares, opposite way.",
+    "mistake": "1: marks the point 1 square up, not 1 square down."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Where is the new shape?",
+   "look_for": {
+    "right": "each vertex 5 right and 3 down",
+    "mistake": "Moves the shape 3 right and 5 down: swaps the 2 numbers."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Check if B is to the left or right of A.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 left; 1 up",
+    "mistake": "Circles right: reads the way wrong."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Compare A and B, and check how far each vertex moves.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "mistake": "Circles Yes: does not check the size."
+   }
+  },
+  {
+   "n": 26,
    "say": "Count from the same vertex on A and B.",
    "ask": "How far, and which way?",
    "look_for": {

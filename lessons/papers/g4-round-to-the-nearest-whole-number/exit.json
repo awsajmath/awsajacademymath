@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest whole number",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Round_to_the_nearest_whole_number-exit-1",
+   "n": 1,
+   "prompt": "Round to the nearest whole number.",
+   "kind": "text",
+   "answer_line": "6.4: ___\n6.85: ___",
+   "read_aloud": "Say: \"Round to the nearest whole number.\"",
+   "ccss": "5.NBT.A.4",
+   "source_lesson": {
+    "title": "Round to the nearest whole number",
+    "url": "lessons/g4-round-to-the-nearest-whole-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "6; 7",
+   "answer_full": "6; 7",
+   "work": "<p class=\"frame\">6.4: <span class=\"box\"></span></p><p class=\"frame\">6.85: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 2 numbers.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Round_to_the_nearest_whole_number-exit-2",
+   "n": 2,
+   "prompt": "Round 5.38 to the nearest whole number. Complete the sentence.",
+   "kind": "text",
+   "answer_line": "5.38: ___\nIt is less than ___ .",
+   "read_aloud": "Say: \"Round 5.38 to the nearest whole number. Complete the sentence.\"",
+   "ccss": "5.NBT.A.4",
+   "source_lesson": {
+    "title": "Round to the nearest whole number",
+    "url": "lessons/g4-round-to-the-nearest-whole-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "5; 5.5",
+   "answer_full": "5; 5.5",
+   "work": "<p class=\"frame\">5.38: <span class=\"box\"></span></p><p class=\"frame\">It is less than <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we explain a rounding.",
+    "ell": "Read the frame aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

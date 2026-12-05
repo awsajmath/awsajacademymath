@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What does 32,442 round to?",
    "look_for": {
-    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
+    "right": "30,000; 30,000",
     "mistake": "Writes 40,000 for 32,442: always rounds up."
    }
   },
@@ -123,12 +123,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What does 32,442 round to?",
    "look_for": {
-    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
+    "right": "10,000; 10,000",
     "mistake": "Writes 40,000 for 32,442: always rounds up."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 32,442 round to?",
+   "look_for": {
+    "right": "60,000; 60,000",
+    "mistake": "Writes 40,000 for 32,442: always rounds up."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 32,442 round to?",
+   "look_for": {
+    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
+    "mistake": "Writes 40,000 for 32,442: always rounds up."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "What does 46,830 round to?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Look at the thousands digit, just right of the ten thousands digit.",
    "ask": "Is it True or False?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Halfway rounds to the next multiple.",
    "ask": "Which numbers round to 90,000?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Round to a multiple of 10,000.",
    "ask": "What does 78,675 round to?",
    "look_for": {
@@ -164,16 +182,16 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Look at a different digit for each row.",
    "ask": "What does each number round to?",
    "look_for": {
-    "right": "72,320, 72,300, 72,000, 70,000 · 15,560, 15,600, 16,000, 20,000",
+    "right": "72,320, 72,300, 72,000, 70,000",
     "mistake": "Writes 72,310 for 72,315 to the nearest 10: rounds the 5 down."
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "45,000 is halfway to 50,000.",
    "ask": "Which number rounds to 40,000?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Look at the thousands digit.",
    "ask": "What does 24,555 round to?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "95,000 rounds to 100,000.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Look at a different digit for each place.",
    "ask": "What is 38,472 to the nearest 100 and 1,000?",
    "look_for": {

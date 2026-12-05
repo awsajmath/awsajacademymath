@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare and order numbers to 100,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Compare_and_order_numbers_to_100000-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "418,532 ___ 418,352",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order numbers to 100,000",
+    "url": "lessons/g4-compare-and-order-numbers-to-100000/",
+    "problem": "Exit 1"
+   },
+   "answer": ">",
+   "answer_full": ">",
+   "work": "<p class=\"big\">418,532 <span class=\"box sm\"></span> 418,352</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 6-digit numbers. This is an assessment question.",
+    "say": "“Read it yourself. Start at the greatest column.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: line up the ones. Write both numbers in a chart, one under the other, ones under ones."
+   }
+  },
+  {
+   "id": "G4_Compare_and_order_numbers_to_100000-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest.",
+   "kind": "text",
+   "answer_line": "9,000 908 90,000 972\n___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order numbers to 100,000",
+    "url": "lessons/g4-compare-and-order-numbers-to-100000/",
+    "problem": "Exit 2"
+   },
+   "answer": "908, 972, 9,000, 90,000",
+   "answer_full": "908, 972, 9,000, 90,000",
+   "work": "<p class=\"choices\"><span class=\"ch\">9,000</span><span class=\"ch\">908</span><span class=\"ch\">90,000</span><span class=\"ch\">972</span></p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 numbers.",
+    "say": "“Read it yourself. Count the digits first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers first. Put 2 cards in a chart; then add the next card."
+   }
+  }
+ ]
+}

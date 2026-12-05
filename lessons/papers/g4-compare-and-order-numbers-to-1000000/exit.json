@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare and order numbers to 1,000,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Compare_and_order_numbers_to_1000000-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "538,204 ___ 538,402   87,650 ___ 87,560",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order numbers to 1,000,000",
+    "url": "lessons/g4-compare-and-order-numbers-to-1000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "<; >",
+   "answer_full": "<; >",
+   "work": "<p class=\"frame\">538,204 <span class=\"box\"></span> 538,402&nbsp;&nbsp;&nbsp;87,650 <span class=\"box\"></span> 87,560</p>",
+   "teacher": {
+    "introduce": "In this problem we compare.",
+    "say": "“Read it yourself. Compare from the left.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: compare 4-digit numbers from the left. Build 3,562 and 3,526 with counters and match each column."
+   }
+  },
+  {
+   "id": "G4_Compare_and_order_numbers_to_1000000-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest: 50,500 · 5,550 · 55,000",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest: 50,500 · 5,550 · 55,000\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order numbers to 1,000,000",
+    "url": "lessons/g4-compare-and-order-numbers-to-1000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "5,550, 50,500, 55,000",
+   "answer_full": "5,550, 50,500, 55,000",
+   "work": "<p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order.",
+    "say": "“Read it yourself. Count the digits first.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers first. Put 2 cards in a table; then add the next card."
+   }
+  }
+ ]
+}

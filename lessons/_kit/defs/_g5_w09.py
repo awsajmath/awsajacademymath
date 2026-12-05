@@ -94,19 +94,24 @@ def rainbow(factors, blanks=(), cell=60, fs=30, arcs=True):
 
 
 # ---------------------------------------------------------------- Venn diagram
-def venn(lt, rt, left=(), both=(), right=(), outside=(), w=520, h=230, fs=28, write=False):
-    """two overlapping circles; numbers placed in left only, both, right only. outside = list shown above."""
+def venn(lt, rt, left=(), both=(), right=(), outside=(), w=520, h=230, fs=28, write=False, gap=0.14):
+    """two overlapping circles; numbers placed in left only, both, right only. outside = list shown above.
+    gap (picture fixes G4): each center's distance from the middle, as a part of w (smaller = a wider overlap)."""
     top = 36 + (44 if outside else 0)
     r = h / 2 - 10
-    c1, c2 = w * 0.36, w * 0.64
+    c1, c2 = w * (0.5 - gap), w * (0.5 + gap)
     cy = top + h / 2
     body = ""
     if outside:
         body += _t(w / 2, 30, "   ".join(map(str, outside)), fs, w="700")
     body += f'<circle cx="{c1}" cy="{cy}" r="{r}" fill="#dbeaf7" fill-opacity="0.75" stroke="#1f6fb2" stroke-width="3"/>'
     body += f'<circle cx="{c2}" cy="{cy}" r="{r}" fill="#fde3c0" fill-opacity="0.6" stroke="{ORANGE}" stroke-width="3"/>'
-    body += _t(c1 - r * 0.35, top - 8, lt, fs - 2, fill="#1f6fb2")
-    body += _t(c2 + r * 0.35, top - 8, rt, fs - 2, fill="#b35f00")
+    if gap >= 0.14:
+        body += _t(c1 - r * 0.35, top - 8, lt, fs - 2, fill="#1f6fb2")
+        body += _t(c2 + r * 0.35, top - 8, rt, fs - 2, fill="#b35f00")
+    else:    # closer circles: the 2 titles end and start a little apart from the middle, so they never touch
+        body += _t(w / 2 - fs * 0.6, top - 8, lt, fs - 2, fill="#1f6fb2", anchor="end")
+        body += _t(w / 2 + fs * 0.6, top - 8, rt, fs - 2, fill="#b35f00", anchor="start")
 
     def place(vals, x, colw):
         per = 4

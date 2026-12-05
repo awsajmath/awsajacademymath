@@ -93,10 +93,10 @@
   },
   {
    "n": 11,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 45/100 = 0.45 = 45% · 2: c) 0.8 · 3: 10% come by car",
+    "right": "45/100 = 0.45 = 45%",
     "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
    }
   },
@@ -105,12 +105,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 45/100 = 0.45 = 45% · 2: c) 0.8 · 3: 10% come by car",
+    "right": "c) 0.8",
     "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
    }
   },
   {
    "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "10% come by car",
+    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 45/100 = 0.45 = 45%. · 2: c) 0.8 · 3: 2/5 = 40%. 40% + 50% = 90%. 100% − 90% = 10%.",
+    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+   }
+  },
+  {
+   "n": 15,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1/4 as a decimal and a percentage?",
    "look_for": {
@@ -119,7 +137,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 16,
    "say": "Percent means out of 100.",
    "ask": "What are 1/2 and 7/10 as percentages?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Each fraction has one decimal and one percentage.",
    "ask": "Which cards are equal?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "More than one card is right, so check every card.",
    "ask": "Which cards are equal to 3/4?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Change both sides to out of 100.",
    "ask": "Is 1/5 equal to 0.15?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Make it out of 100 first.",
    "ask": "Is Tiny right that 1/4 = 0.4?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Change both to percentages, then compare.",
    "ask": "Which is larger, 3/10 or 25%?",
    "look_for": {

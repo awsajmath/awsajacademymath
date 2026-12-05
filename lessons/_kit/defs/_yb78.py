@@ -175,7 +175,10 @@ def nline(lo, hi, step, label=None, at=None, box=None, w=520, fs=30, ticks_lab=F
 def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
     """two rows of a digit chart: a on top and b_ under it (b_ None = write-in boxes for every digit of the answer;
     a string uses '?' for boxes). places: how many columns the digits move (left, or right when down=True).
-    Arrows go from each top digit to its new place. lab: text right of the arrows (e.g. '× 100')."""
+    The move is shown with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b; defs/_yb21._shift_hops): the leading
+    digit (ringed) hops one place at a time above the chart, the move named above it (lab, e.g. '× 100'; a '?' in lab
+    hides the move) and the caption under the chart says every digit moves. Never straight arrows."""
+    from defs._yb21 import _shift_hops
     k = len(cols)
     top = digs(a, cols)
     num_a = int(str(a).replace(",", ""))
@@ -184,13 +187,17 @@ def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
     if b_ is None:
         bot = ["?" if c else "" for c in bot]
     lx, y = 4, 4
+    hp = _shift_hops(list(cols), [dict(zip(cols, top)), {}], (places, "right" if down else "left"), lab, cw)
     b = ""
     for c, key in enumerate(cols):
         b += (f'<rect x="{lx + c * cw}" y="{y}" width="{cw}" height="34" fill="{HEAD[key]}" stroke="{INK}" stroke-width="2" '
               f'data-cell="0"/>' + T(lx + c * cw + cw / 2, y + 25, key, 22 if len(key) < 3 else 19))
-    y += 34
+        if c:                                  # the columns carry on through the hop band
+            b += (f'<line x1="{lx + c * cw}" y1="{y + 34}" x2="{lx + c * cw}" y2="{y + 34 + hp["band"]:.1f}" stroke="#c9d3dc" '
+                  f'stroke-width="1.5" stroke-dasharray="5 5"/>')
+    y += 34 + hp["band"]
     rh = fs * 1.6
-    gap = 62
+    gap = 14
     wr = False
     for ri, row in enumerate((top, bot)):
         yy = y + ri * (rh + gap)
@@ -206,19 +213,9 @@ def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
                 b += BX(x + 7, yy + 6, cw - 14, rh - 12, 1.8)
             elif v:
                 b += T(x + cw / 2, yy + rh / 2 + fs * 0.36, v, fs, w="400")
-    # arrows from each digit of a
-    ytop, ybot = y + rh + 4, y + rh + gap - 4
-    sh = -places if not down else places
-    for c in range(k):
-        if top[c] and 0 <= c + sh < k:
-            x1, x2 = lx + c * cw + cw / 2, lx + (c + sh) * cw + cw / 2
-            b += (f'<line x1="{x1:.1f}" y1="{ytop:.1f}" x2="{x2:.1f}" y2="{ybot - 10:.1f}" stroke="{BLU}" stroke-width="3"/>'
-                  f'<polygon points="{x2:.1f},{ybot:.1f} {x2 - 7:.1f},{ybot - 13:.1f} {x2 + 7:.1f},{ybot - 13:.1f}" fill="{BLU}"/>')
-    wtot = lx * 2 + k * cw
-    if lab:
-        b += T(wtot + 10, ytop + gap / 2 + 8, lab, 30, fill=BLU, anchor="start")
-        wtot += 20 + len(lab) * 17
-    s = svg._svg(round(wtot), round(y + 2 * rh + gap + 6), b)
+    b += hp["draw"](y, rh, y + 2 * rh + gap)
+    wtot = max(lx * 2 + k * cw, hp["w"])
+    s = svg._svg(round(wtot), round(y + 2 * rh + gap + 6 + hp["cap_h"]), b)
     return W(s) if wr else nc(s)
 
 

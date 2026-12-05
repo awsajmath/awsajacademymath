@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What number is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "right": "0.253",
     "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
@@ -123,21 +123,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What number is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "right": "0.507",
     "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 6 tenths and 3 thousandths?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What number is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.603 · 2: 0.04 + 0.008; 0.018",
-    "mistake": "Writes 0.63: leaves out the 0 hundredths."
+    "right": "0.005. 0.02.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What number is on the chart in problem 1?",
+   "look_for": {
+    "right": "7.420. 0.247.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What number is on the chart in problem 1?",
+   "look_for": {
+    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 6 tenths and 3 thousandths?",
+   "look_for": {
+    "right": "1: 0.603 · 2: 0.04 + 0.008. 0.018.",
+    "mistake": "Writes 0.63: leaves out the 0 hundredths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Look at which column each digit is in.",
    "ask": "How many counters go in each column?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Put one digit in each column, even a 0.",
    "ask": "What digit goes in each column?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find the column of each 4.",
    "ask": "Which numbers have 4 thousandths?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Find the column, then say what the 6 is worth.",
    "ask": "What is the 6 worth in each number?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Look at which column the 4 is in.",
    "ask": "Which sentence is true?",
    "look_for": {

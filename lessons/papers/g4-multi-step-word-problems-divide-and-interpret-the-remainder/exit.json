@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multi-step word problems: divide and interpret the remainder",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Divide_and_interpret_the_remainder-exit-1",
+   "n": 1,
+   "prompt": "51 people come to a party. A table seats 6. How many tables are needed?",
+   "kind": "text",
+   "answer_line": "51 ÷ 6 = ___\nAnswer: ___ tables",
+   "read_aloud": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Multi-step word problems: divide and interpret the remainder",
+    "url": "lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+    "problem": "Exit 1"
+   },
+   "answer": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
+   "answer_full": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
+   "work": "<p class=\"frame\">51 ÷ 6 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><p class=\"frame\">Answer: <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span> tables</p>",
+   "teacher": {
+    "introduce": "In this problem we find how many tables are needed.",
+    "ell": "Read the question aloud. Point to “needed”.",
+    "tier2": "Counters and a times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Divide_and_interpret_the_remainder-exit-2",
+   "n": 2,
+   "prompt": "There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?",
+   "kind": "text",
+   "answer_line": "4 × 12 = n, n = ___\nn ÷ 5 = ___\nAnswer: ___ full plates",
+   "read_aloud": "Say: \"There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Multi-step word problems: divide and interpret the remainder",
+    "url": "lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+    "problem": "Exit 2"
+   },
+   "answer": "48 ÷ 5 = 9 r 3. Drop it: 9 full plates.",
+   "answer_full": "48 ÷ 5 = 9 r 3. Drop it: 9 full plates.",
+   "work": "<p class=\"frame\">4 × 12 = n,  n = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><p class=\"frame\">n ÷ 5 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><p class=\"frame\">Answer: <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span> full plates</p>",
+   "teacher": {
+    "introduce": "In this problem we find how many full plates.",
+    "ell": "Read the question aloud. Point to “full”.",
+    "tier2": "Read aloud and allow the times table square. Accept the steps written on the frame."
+   }
+  }
+ ]
+}

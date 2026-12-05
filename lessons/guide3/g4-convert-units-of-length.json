@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: True, False, True · 6: 150 cm, 1,800 mm, 2 m · 7: 200 cm; 155 cm",
+    "right": "90 mm",
     "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: True, False, True · 6: 150 cm, 1,800 mm, 2 m · 7: 200 cm; 155 cm",
+    "right": "700 cm",
     "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "6 cm = 60 mm",
+    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "350 cm",
+    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "200 cm; 155 cm",
+    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: 200 cm; 155 cm",
+    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 16.5 m in cm?",
    "look_for": {
@@ -146,7 +182,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "True, False, True",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "150 cm, 1,800 mm, 2 m",
+    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+   }
+  },
+  {
+   "n": 23,
    "say": "Find the fact for these 2 units.",
    "ask": "How many mm are in 1 m?",
    "look_for": {

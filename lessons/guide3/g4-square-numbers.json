@@ -102,10 +102,10 @@
   },
   {
    "n": 12,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
+    "right": "25; 25",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -114,12 +114,66 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 30 is between 25 and 36. · 7: 81; 31 tiles",
+    "right": "4; 49",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
   {
    "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "25; 25",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "b) 64",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "True, False (100), True",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "No. 25 and 36: 30 is between them.",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "81; 31 tiles",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 25 and 36: 30 is between them. · 7: 81; 31 tiles",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "Is 25 a square number?",
    "look_for": {
@@ -128,7 +182,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 21,
    "say": "A square number uses the same number twice.",
    "ask": "Why is 16 a square number?",
    "look_for": {

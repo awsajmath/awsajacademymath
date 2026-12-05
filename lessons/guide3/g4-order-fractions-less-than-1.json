@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3/8, 5/8, 7/8 · 2: 2/7, 2/5, 2/3 · 3: 1/9, 2/9, 4/9, 7/9 · 4: 4/5, 4/7, 4/9, 4/11 · 5: 10/15, 11/15, 12/15, 13/15",
+    "right": "3/8, 5/8, 7/8",
     "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3/8, 5/8, 7/8 · 2: 2/7, 2/5, 2/3 · 3: 1/9, 2/9, 4/9, 7/9 · 4: 4/5, 4/7, 4/9, 4/11 · 5: 10/15, 11/15, 12/15, 13/15",
+    "right": "2/7, 2/5, 2/3",
     "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1/9, 2/9, 4/9, 7/9",
+    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4/5, 4/7, 4/9, 4/11",
+    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "10/15, 11/15, 12/15, 13/15",
+    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3/8 , 5/8 , 7/8 · 2: 2/7 , 2/5 , 2/3 · 3: 1/9 , 2/9 , 4/9 , 7/9 · 4: 4/5 , 4/7 , 4/9 , 4/11 · 5: 10/15 , 11/15 , 12/15 , 13/15 ( 3/5 = 9/15 . In thirtieths: 9/10 = 27/30 , 13/15 = 26/30 , 14/15 = 28/30 .)",
+    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the order from smallest?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Do the same to the top and the bottom.",
    "ask": "What is the order from smallest?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Same top number: a smaller bottom number means a bigger fraction.",
    "ask": "What could the missing denominator be?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Change all the fractions to twenty-fourths.",
    "ask": "What is the order from greatest?",
    "look_for": {

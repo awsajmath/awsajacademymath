@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is (2, 3) moved 3 squares right?",
    "look_for": {
-    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "right": "(5, 3)",
     "mistake": "Writes (2, 6): changes y, not x."
    }
   },
@@ -132,12 +132,75 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is (2, 3) moved 3 squares right?",
    "look_for": {
-    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "right": "(6, 5)",
     "mistake": "Writes (2, 6): changes y, not x."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "Image vertices (5, 2), (7, 2), (5, 5).",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "b) (2, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "(25, 15)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "4 right and 2 up",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "(5, 5), (9, 5), (9, 8), (5, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "x; (8, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is (2, 3) moved 3 squares right?",
+   "look_for": {
+    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "mistake": "Writes (2, 6): changes y, not x."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is (5, 3) moved 2 right and 4 up?",
    "look_for": {

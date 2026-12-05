@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize equivalent fractions",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Recognise_equivalent_fractions-exit-1",
+   "n": 1,
+   "prompt": "Write the missing numbers. Is 3/4 equivalent to 12/16? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the missing numbers. Is 3/4 equivalent to 12/16? Circle Yes or No.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Recognize equivalent fractions",
+    "url": "lessons/g4-recognise-equivalent-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "Yes. Both are × 4.",
+   "answer_full": "Yes. Both are × 4.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 238\" width=\"430\" height=\"238\"><path d=\"M 80 62 Q 165.0 -8 246 62\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"248,64 230,56 242,44\" fill=\"#E08A1E\"/><path d=\"M 80 178 Q 165.0 248 246 178\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"248,176 230,184 242,196\" fill=\"#E08A1E\"/><rect x=\"121.0\" y=\"3\" width=\"88\" height=\"48\" fill=\"white\"/><text x=\"143.0\" y=\"37\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#E08A1E\">×</text><rect x=\"159.0\" y=\"6\" width=\"46\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"121.0\" y=\"189\" width=\"88\" height=\"48\" fill=\"white\"/><text x=\"143.0\" y=\"223\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#E08A1E\">×</text><rect x=\"159.0\" y=\"192\" width=\"46\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"61.8\" y1=\"118\" x2=\"98.2\" y2=\"118\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"80\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"80\" y=\"161.12\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"218.6\" y1=\"118\" x2=\"281.4\" y2=\"118\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"250\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">12</text><text x=\"250\" y=\"161.12\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">16</text><text x=\"165.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"336\" y=\"60\" width=\"86\" height=\"50\" rx=\"10\" fill=\"white\" stroke=\"#7a8794\" stroke-width=\"2\"/><text x=\"379\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">Yes</text><rect x=\"336\" y=\"126\" width=\"86\" height=\"50\" rx=\"10\" fill=\"white\" stroke=\"#7a8794\" stroke-width=\"2\"/><text x=\"379\" y=\"160\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">No</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we check if 3/4 and 12/16 are equivalent.",
+    "ell": "Read the question aloud. Point to “show how” = write the arrows.",
+    "tier2": "Times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Recognise_equivalent_fractions-exit-2",
+   "n": 2,
+   "prompt": "Circle the fractions equivalent to 5/7.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the fractions equivalent to 5/7.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Recognize equivalent fractions",
+    "url": "lessons/g4-recognise-equivalent-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "10/14 and 50/70",
+   "answer_full": "10/14 and 50/70",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" width=\"320\" height=\"112\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"104\" rx=\"10\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"27.0\" y1=\"56.0\" x2=\"73.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"48.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"50.0\" y=\"85.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">14</text><rect x=\"114\" y=\"4\" width=\"92\" height=\"104\" rx=\"10\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"146.0\" y1=\"56.0\" x2=\"174.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"160.0\" y=\"48.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"160.0\" y=\"85.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"224\" y=\"4\" width=\"92\" height=\"104\" rx=\"10\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"247.0\" y1=\"56.0\" x2=\"293.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"270.0\" y=\"48.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">50</text><text x=\"270.0\" y=\"85.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">70</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find fractions equal to 5/7.",
+    "ell": "Read the question aloud. Point to “equal to” = equivalent.",
+    "tier2": "Read each card aloud. Times table square allowed."
+   }
+  }
+ ]
+}

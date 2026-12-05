@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Inverse operations (addition and subtraction)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Inverse_operations_add_sub-exit-1",
+   "n": 1,
+   "prompt": "1,346 + 2,518 = 3,864. Write a subtraction that checks it.",
+   "kind": "text",
+   "answer_line": "3,864 − ___ = ___",
+   "read_aloud": "Say: \"1,346 + 2,518 = 3,864. Write a subtraction that checks it.\"",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Inverse operations (addition and subtraction)",
+    "url": "lessons/g4-inverse-operations-addition-and-subtraction/",
+    "problem": "Exit 1"
+   },
+   "answer": "3,864 − 2,518 = 1,346 (or 3,864 − 1,346 = 2,518)",
+   "answer_full": "3,864 − 2,518 = 1,346 (or 3,864 − 1,346 = 2,518)",
+   "work": "<p class=\"frame\">3,864 − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a subtraction that checks an addition.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Bar strip allowed; no adult prompting."
+   }
+  },
+  {
+   "id": "G4_Inverse_operations_add_sub-exit-2",
+   "n": 2,
+   "prompt": "Find the missing part.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the missing part.\" Point to the picture.",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Inverse operations (addition and subtraction)",
+    "url": "lessons/g4-inverse-operations-addition-and-subtraction/",
+    "problem": "Exit 2"
+   },
+   "answer": "10,735",
+   "answer_full": "10,735",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 126\" width=\"492\" height=\"126\"><rect x=\"6\" y=\"4\" width=\"480\" height=\"56\" fill=\"#f4f4f4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"246.0\" y=\"42.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">15,000</text><rect x=\"6.0\" y=\"64\" width=\"136.5\" height=\"56\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"74.2\" y=\"102.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4,265</text><rect x=\"142.5\" y=\"64\" width=\"343.5\" height=\"56\" fill=\"#f6c17a\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"263.8\" y=\"68.2\" width=\"100.8\" height=\"47.6\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the missing part.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Grid paper allowed; no adult prompting."
+   }
+  }
+ ]
+}

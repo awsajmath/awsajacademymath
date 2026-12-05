@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is the perimeter in problem 1?",
    "look_for": {
-    "right": "1: 18 cm · 2: a = 3 cm, b = 4 cm; 34 cm · 3: Area 27 square cm; perimeter 24 cm",
+    "right": "18 cm",
     "mistake": "Misses a 1 cm side."
    }
   },
@@ -132,21 +132,12 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the perimeter in problem 1?",
    "look_for": {
-    "right": "1: 18 cm · 2: a = 3 cm, b = 4 cm; 34 cm · 3: Area 27 square cm; perimeter 24 cm",
+    "right": "a = 3 cm, b = 4 cm; 34 cm",
     "mistake": "Misses a 1 cm side."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "30 cm",
-    "mistake": "Writes 27: misses a side."
-   }
-  },
-  {
-   "n": 17,
    "say": "Add each side once and check the unit.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -155,7 +146,34 @@
    }
   },
   {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 18 cm · 2: a = 3 cm, b = 4 cm; 34 cm · 3: Area 27 square cm; perimeter 24 cm",
+    "mistake": "Misses a 1 cm side."
+   }
+  },
+  {
    "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "30 cm",
+    "mistake": "Writes 27: misses a side."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add each side once and check the unit.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "24 m",
+    "mistake": "Writes 24 cm: uses the wrong unit."
+   }
+  },
+  {
+   "n": 20,
    "say": "Side a is part of the 7 cm side.",
    "ask": "What is a?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Take both 3 m sides away from 10 m.",
    "ask": "What is a, and what is the perimeter?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The right sum uses every side once.",
    "ask": "Which sum gives the perimeter?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find both perimeters, then compare.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "The 2 short sides together make 10 cm.",
    "ask": "What is a?",
    "look_for": {

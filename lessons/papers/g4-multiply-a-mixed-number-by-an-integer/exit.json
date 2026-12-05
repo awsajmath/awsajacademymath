@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a mixed number by an integer",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_a_mixed_number_by_an_integer-exit-1",
+   "n": 1,
+   "prompt": "Multiply 1 1/7 × 3. Partition first.",
+   "kind": "text",
+   "answer_line": "1 1/7 × 3 = ___ ___ / ___",
+   "read_aloud": "Say: \"Multiply 1 1/7 × 3. Partition first.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Multiply a mixed number by an integer",
+    "url": "lessons/g4-multiply-a-mixed-number-by-an-integer/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 3/7",
+   "answer_full": "3 3/7",
+   "work": "<p class=\"frame\">1 1/7 × 3 = <span class=\"box\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition and multiply.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a part-whole tree."
+   }
+  },
+  {
+   "id": "G4_Multiply_a_mixed_number_by_an_integer-exit-2",
+   "n": 2,
+   "prompt": "Multiply 3 × 2 2/5. Write a mixed number.",
+   "kind": "text",
+   "answer_line": "3 × 2 2/5 = ___ ___ / ___",
+   "read_aloud": "Say: \"Multiply 3 × 2 2/5. Write a mixed number.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Multiply a mixed number by an integer",
+    "url": "lessons/g4-multiply-a-mixed-number-by-an-integer/",
+    "problem": "Exit 2"
+   },
+   "answer": "7 1/5 (6 + 6/5 = 6 + 1 1/5)",
+   "answer_full": "7 1/5 (6 + 6/5 = 6 + 1 1/5)",
+   "work": "<p class=\"frame\">3 × 2 2/5 = <span class=\"box\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem the fraction part is more than 1.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow the mixed numbers tool."
+   }
+  }
+ ]
+}

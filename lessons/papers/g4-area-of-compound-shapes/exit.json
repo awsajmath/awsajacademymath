@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Area of compound shapes",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Area_of_compound_shapes-exit-1",
+   "n": 1,
+   "prompt": "Find the area. Split it into rectangles.",
+   "kind": "number",
+   "answer_line": "___ cm²",
+   "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture.",
+   "ccss": "4.MD.A.3",
+   "source_lesson": {
+    "title": "Area of compound shapes",
+    "url": "lessons/g4-area-of-compound-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "46 cm²",
+   "answer_full": "46 cm²",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 353\" width=\"464\" height=\"353\"><polygon points=\"112.2,56.4 172.2,56.4 172.2,146.4 352.2,146.4 352.2,296.4 112.2,296.4\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><text x=\"142.2\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"233.4\" y=\"112.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"329.4\" y=\"133.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text><text x=\"413.4\" y=\"232.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"232.2\" y=\"331.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cm</text><text x=\"51.1\" y=\"187.9\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cm</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> cm²</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we split and add.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Area_of_compound_shapes-exit-2",
+   "n": 2,
+   "prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
+   "kind": "number",
+   "answer_line": "___ m²",
+   "read_aloud": "Say: \"A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.\"",
+   "ccss": "4.MD.A.3",
+   "source_lesson": {
+    "title": "Area of compound shapes",
+    "url": "lessons/g4-area-of-compound-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "36 m²",
+   "answer_full": "36 m²",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> m²</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we subtract a cut-out.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

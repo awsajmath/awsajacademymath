@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is box A × or ÷?",
    "look_for": {
-    "right": "A: × (4 × 6 = 24 candies) · B: 21 · C: 6 r 2",
+    "right": "5: × (4 × 6 = 24 candies) · 6: 21 · 7: 6 r 2",
     "mistake": "Circles ÷ in box A because there are bags."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is box A × or ÷?",
    "look_for": {
-    "right": "A: × (4 × 6 = 24 candies) · B: 21 · C: 6 r 2",
+    "right": "5: × (4 × 6 = 24 candies) · 6: 21 · 7: 6 r 2",
     "mistake": "Circles ÷ in box A because there are bags."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "How many eggs are in 7 boxes of 24?",
    "look_for": {
-    "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
+    "right": "168 eggs",
     "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many eggs are in 7 boxes of 24?",
    "look_for": {
-    "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
+    "right": "24 stickers",
     "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "8 cars",
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "15 cards each: 4 people share, not 3.",
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "1: 24 × 7 = 168 eggs · 2: 96 ÷ 4 = 24 stickers · 3: 30 ÷ 4 = 7 r 2, so 8 cars · 4: 4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20.",
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many tables are needed?",
    "look_for": {
@@ -146,16 +173,16 @@
    }
   },
   {
-   "n": 17,
-   "say": "Find the bottles in one box first.",
-   "ask": "How many bottles are there?",
+   "n": 20,
+   "say": "Find the crayons first, then share them into pots.",
+   "ask": "How many pots does Mrs Rose need?",
    "look_for": {
-    "right": "432 bottles",
-    "mistake": "Writes 144: multiplies 6 × 24 and forgets the 3 packs."
+    "right": "9 pots",
+    "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Only full bags count.",
    "ask": "How many full bags?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Find the total pens first, then subtract.",
    "ask": "How many pens are left?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "The last 3 notebooks need a pack too.",
    "ask": "How many packs are needed?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find the boxes first, then the cost.",
    "ask": "How much does Sara pay?",
    "look_for": {
@@ -191,21 +218,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Find the total stickers first, then share.",
    "ask": "How many stickers does each person get?",
    "look_for": {
     "right": "48 stickers each",
     "mistake": "Stops at 144, or finds 24 ÷ 3."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Find the crayons first, then share them into pots.",
-   "ask": "How many pots does Mrs Rose need?",
-   "look_for": {
-    "right": "9 pots",
-    "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
    }
   }
  ]

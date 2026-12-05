@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract from a mixed number - breaking the whole",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole-exit-1",
+   "n": 1,
+   "prompt": "Find 3 1/5 − 4/5.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 3 1/5 − 4/5.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Subtract from a mixed number - breaking the whole",
+    "url": "lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 1/5 = 2 6/5; 6/5 − 4/5 = 2/5; 2 2/5",
+   "answer_full": "3 1/5 = 2 6/5; 6/5 − 4/5 = 2/5; 2 2/5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 373 222\" width=\"373\" height=\"222\"><svg x=\"66.0\" y=\"0\" width=\"241.0\" height=\"109.0\" viewBox=\"0 0 241 109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"50.910000000000004\" y1=\"53.4\" x2=\"83.71000000000001\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"67.31\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"67.31\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"118.51\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"157.74\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"177.52\" y1=\"53.4\" x2=\"233.12000000000003\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"181.57000000000002\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"205.32000000000002\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg><svg x=\"0.0\" y=\"113.0\" width=\"373.0\" height=\"109.0\" viewBox=\"0 0 373 109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"41.56\" y1=\"53.4\" x2=\"97.16\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"45.61\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"69.36\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"122.61\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"157.41\" y1=\"53.4\" x2=\"190.21\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"173.81\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"173.81\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"225.01\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"252.46\" y=\"21.1\" width=\"49.199999999999996\" height=\"64.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><line x1=\"309.66\" y1=\"53.4\" x2=\"365.26000000000005\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"313.71000000000004\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"337.46000000000004\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></svg>",
+   "teacher": {
+    "introduce": "We find 3 1/5 − 4/5.",
+    "ell": "Frame: “Not enough fifths to subtract, so I break 1 whole into 5 parts.”",
+    "tier2": "Bars cut in 5: cross out the 1 shaded parts, then 3 more from the next whole. Count what is left."
+   }
+  },
+  {
+   "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole-exit-2",
+   "n": 2,
+   "prompt": "Aisha has 3 1/4 bags of sugar. Aisha uses 7/8 of a bag. Find how much is left.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Aisha has 3 1/4 bags of sugar. Aisha uses 7/8 of a bag. Find how much is left.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Subtract from a mixed number - breaking the whole",
+    "url": "lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "1/4 = 2/8; 3 2/8 = 2 10/8; 10/8 − 7/8 = 3/8; 2 3/8",
+   "answer_full": "1/4 = 2/8; 3 2/8 = 2 10/8; 10/8 − 7/8 = 3/8; 2 3/8",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 381 222\" width=\"381\" height=\"222\"><svg x=\"0.0\" y=\"0\" width=\"381.0\" height=\"109.0\" viewBox=\"0 0 381 109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"50.910000000000004\" y1=\"53.4\" x2=\"83.71000000000001\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"67.31\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"67.31\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"118.51\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"157.74\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"177.52\" y1=\"53.4\" x2=\"233.12000000000003\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"181.57000000000002\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"205.32000000000002\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"258.57\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"297.79999999999995\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"317.58\" y1=\"53.4\" x2=\"373.18\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"321.63\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"345.38\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg><svg x=\"4.0\" y=\"113.0\" width=\"373.0\" height=\"109.0\" viewBox=\"0 0 373 109\"><text x=\"21.78\" y=\"70.5\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"41.56\" y1=\"53.4\" x2=\"97.16\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"45.61\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"69.36\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"122.61\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"157.41\" y1=\"53.4\" x2=\"190.21\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"173.81\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"173.81\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"225.01\" y=\"66.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"252.46\" y=\"21.1\" width=\"49.199999999999996\" height=\"64.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><line x1=\"309.66\" y1=\"53.4\" x2=\"365.26000000000005\" y2=\"53.4\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"313.71000000000004\" y=\"8.5\" width=\"47.5\" height=\"39.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><text x=\"337.46000000000004\" y=\"90.64\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg></svg>",
+   "teacher": {
+    "introduce": "We find how much sugar Aisha has left.",
+    "ell": "Frame: “Not enough eighths to subtract, so I break 1 whole into 8 parts.”",
+    "tier2": "Bars cut in 8: cross out the 2 shaded parts, then 5 more from the next whole. Count what is left."
+   }
+  }
+ ]
+}

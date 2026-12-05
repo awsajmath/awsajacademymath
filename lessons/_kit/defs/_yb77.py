@@ -89,7 +89,8 @@ def pvcount(n, cols=COLS6, r=15, gap=5, cw=None, rh=None, hot=None, add=None, ta
         k = int(ds[c]) if ds[c] else 0
         extra = 1 if add == name else 0
         lab = VAL[name]
-        fsz = r * (0.95 if len(lab) <= 2 else 0.62 if len(lab) <= 3 else 0.44 if len(lab) <= 5 else 0.34)
+        # picture fixes (G4): the value fills the counter ("1,000" was too small to read); it still fits inside
+        fsz = r * min(0.95, 1.62 / (0.55 * len(lab)))
         for i in range(k + extra):
             rr, cc = divmod(i, per)
             cx = x + 8 + r + cc * d + (cw - 16 - per * d) / 2 + gap / 2
@@ -98,6 +99,11 @@ def pvcount(n, cols=COLS6, r=15, gap=5, cw=None, rh=None, hot=None, add=None, ta
             sw = 4 if i >= k else 2.2
             b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{CC[name]}" stroke="{ring}" stroke-width="{sw}" data-cell="0"/>'
                   + _t(cx, cy + fsz * 0.36, lab, fsz))
+            if i >= k:      # picture fixes (G4): the added counter carries a green "+" badge, so the chart shows n + 1 counter
+                bx, by_, br = cx + r * 0.78, cy - r * 0.78, max(9, r * 0.42)
+                b += (f'<circle cx="{bx:.1f}" cy="{by_:.1f}" r="{br:.1f}" fill="{GRN}" stroke="white" stroke-width="2"/>'
+                      f'<path d="M{bx - br * 0.55:.1f},{by_:.1f} H{bx + br * 0.55:.1f} M{bx:.1f},{by_ - br * 0.55:.1f} V{by_ + br * 0.55:.1f}" '
+                      f'stroke="white" stroke-width="{max(2.5, br * 0.28):.1f}" stroke-linecap="round"/>')
             if take == name and i == k - 1:
                 b += (f'<line x1="{cx - r}" y1="{cy - r}" x2="{cx + r}" y2="{cy + r}" stroke="{RED}" stroke-width="4"/>'
                       f'<line x1="{cx - r}" y1="{cy + r}" x2="{cx + r}" y2="{cy - r}" stroke="{RED}" stroke-width="4"/>')

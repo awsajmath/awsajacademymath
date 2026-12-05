@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Form ordered pairs from corresponding terms",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Form_ordered_pairs-exit-1",
+   "n": 1,
+   "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture.",
+   "ccss": "5.OA.B.3",
+   "source_lesson": {
+    "title": "Form ordered pairs from corresponding terms",
+    "url": "lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+    "problem": "Exit 1"
+   },
+   "answer": "(0, 0), (2, 6), (4, 12), (6, 18)",
+   "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
+   "svg": "<i class=\"gspace\" style=\"float:left;flex:none;width:0;min-height:26mm\"></i><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318.0 120.0\" width=\"318.0\" height=\"120.0\"><g transform=\"translate(0,0)\"><g transform=\"translate(0,0.0)\"><text x=\"8.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"20.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.4\"/><text x=\"73.0\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"33.6\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"84.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.4\"/><text x=\"138.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></g><g transform=\"translate(168.0,0.0)\"><text x=\"8.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"20.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.4\"/><text x=\"73.0\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"33.6\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"84.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.4\"/><text x=\"138.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></g></g><g transform=\"translate(0,66.0)\"><g transform=\"translate(0,0.0)\"><text x=\"8.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"20.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.4\"/><text x=\"73.0\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"33.6\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"84.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.4\"/><text x=\"138.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></g><g transform=\"translate(168.0,0.0)\"><text x=\"8.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">(</text><rect x=\"20.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.4\"/><text x=\"73.0\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"33.6\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"84.0\" y=\"4\" width=\"44\" height=\"44\" rx=\"4\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.4\"/><text x=\"138.0\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"35.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">)</text></g></g></svg>",
+   "teacher": {
+    "introduce": "In this problem we write the ordered pairs.",
+    "ell": "Point to the x list and the y list before starting.",
+    "tier2": "Allow two cards to cover columns."
+   }
+  },
+  {
+   "id": "G5_Form_ordered_pairs-exit-2",
+   "n": 2,
+   "prompt": "Look at the pairs. Complete the sentence.",
+   "kind": "number",
+   "answer_line": "Each y is ___ times x.",
+   "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture.",
+   "ccss": "5.OA.B.3",
+   "source_lesson": {
+    "title": "Form ordered pairs from corresponding terms",
+    "url": "lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 times",
+   "answer_full": "3 times",
+   "svg": "<i class=\"gspace\" style=\"float:left;flex:none;width:0;min-height:14mm\"></i><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 406.00000000000006 46\" width=\"406.00000000000006\" height=\"46\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"start\">(1, 3)   (2, 6)   (3, 9)</text></svg>",
+   "work": "<p class=\"frame\">Each y is <span class=\"box sm\"></span> times x.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find how y and x are linked.",
+    "ell": "Frame: “Each y is ___ times x.”",
+    "tier2": "Allow the times chart."
+   }
+  }
+ ]
+}

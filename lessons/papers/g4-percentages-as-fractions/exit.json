@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Write 24% as a fraction.",
    "kind": "text",
-   "answer_line": "24% = ___ ___",
+   "answer_line": "24% = ___ / ___",
    "read_aloud": "Say: \"Write 24% as a fraction.\"",
    "ccss": "4.NF.C.6, 6.RP.A.3",
    "source_lesson": {

@@ -105,7 +105,7 @@
    "say": "Let's check Tiny's sum in hundredths.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "0.55 · False: 0.4 is 40 hundredths.",
+    "right": "0.55",
     "mistake": "Circles True: adds the 4 to the hundredths."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 0.5 + 0.3?",
    "look_for": {
-    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 0.4 L",
+    "right": "8; 0.8",
     "mistake": "Writes 0.08: makes tenths into hundredths."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 0.5 + 0.3?",
    "look_for": {
-    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 0.4 L",
+    "right": "0.64",
     "mistake": "Writes 0.08: makes tenths into hundredths."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 0.5 + 0.3?",
+   "look_for": {
+    "right": "0.42",
+    "mistake": "Writes 0.08: makes tenths into hundredths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 0.5 + 0.3?",
+   "look_for": {
+    "right": "0.4 L",
+    "mistake": "Writes 0.08: makes tenths into hundredths."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 0.5 + 0.3?",
+   "look_for": {
+    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 0.4 L (0.75 take away 0.2 is 0.55; 0.55 take away 0.15 is 0.4)",
+    "mistake": "Writes 0.08: makes tenths into hundredths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 0.56 + 0.12?",
    "look_for": {
@@ -146,16 +173,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "10 hundredths make 1 tenth.",
-   "ask": "What is 0.14 + 0.36?",
-   "look_for": {
-    "right": "0.5",
-    "mistake": "Writes 0.410: does not exchange."
-   }
-  },
-  {
-   "n": 18,
+   "n": 20,
    "say": "Hundredths stay hundredths.",
    "ask": "What is 0.09 − 0.04?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "The 3 goes in the tenths column.",
    "ask": "What is 0.45 + 0.3?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Check the place of every digit.",
    "ask": "Which sums equal 0.6?",
    "look_for": {
@@ -182,16 +200,16 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check what 0.1 is worth before you subtract.",
    "ask": "Is Ron right?",
    "look_for": {
-    "right": "0.53 · False: 0.1 is 1 tenth.",
+    "right": "0.53",
     "mistake": "Circles True: takes 1 from the hundredths."
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Add tenths with tenths.",
    "ask": "What is 0.5 + 0.12?",
    "look_for": {

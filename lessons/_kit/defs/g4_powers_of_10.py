@@ -51,7 +51,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete.", work=frs("There are {B} tens in 200.", "There are {B} tens in 1,000."), a="20; 100"),
-        dict(prompt="Complete.", svg=shift(43, C5, 1, lab="× 10", b_=430), work=fr("430 is {B} times the size of 43."), a="10"),
+        dict(prompt="Complete.", svg=shift(43, C5, 1, lab="× ?", b_=430), work=fr("430 is {B} times the size of 43."), a="10"),
         dict(prompt="What is one-tenth the size of 430?", svg=gat(GT, hl=[(100, 4), (10, 3)], ds=range(2, 6), fs=28), work=fr("one-tenth of 430 = {B}"), a="43"),
         dict(prompt="Hamad says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("6 × 10 × 10 = {B}"),
              a="False. 6 × 10 × 10 = 600 = 6 × 100. × 10 twice is × 100."),

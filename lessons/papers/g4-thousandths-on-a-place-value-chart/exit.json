@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Thousandths on a place value chart",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Thousandths_on_a_place_value_chart-exit-1",
+   "n": 1,
+   "prompt": "Write the number: 6 tenths and 3 thousandths.",
+   "kind": "text",
+   "answer_line": "The number is ___",
+   "read_aloud": "Say: \"Write the number: 6 tenths and 3 thousandths.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Thousandths on a place value chart",
+    "url": "lessons/g4-thousandths-on-a-place-value-chart/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.603",
+   "answer_full": "0.603",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a number from words.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G4_Thousandths_on_a_place_value_chart-exit-2",
+   "n": 2,
+   "prompt": "Partition 0.348 in 2 ways. Complete.",
+   "kind": "text",
+   "answer_line": "0.348 = 0.3 + ___ + ___\n0.348 = 0.3 + 0.03 + ___",
+   "read_aloud": "Say: \"Partition 0.348 in 2 ways. Complete.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Thousandths on a place value chart",
+    "url": "lessons/g4-thousandths-on-a-place-value-chart/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.04 + 0.008. 0.018.",
+   "answer_full": "0.04 + 0.008. 0.018.",
+   "work": "<p class=\"frame\">0.348 = 0.3 + <span class=\"box\"></span> + <span class=\"box\"></span></p><p class=\"frame\">0.348 = 0.3 + 0.03 + <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition 0.348 in 2 ways.",
+    "ell": "Read it aloud. Point to the boxes.",
+    "tier2": "Allow counters."
+   }
+  }
+ ]
+}

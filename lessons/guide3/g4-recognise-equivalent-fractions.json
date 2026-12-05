@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number makes 1/2 = 3/6?",
    "look_for": {
-    "right": "A: 3 · B: 1, 2, 4 · C: Yes. 1/2 = 2/4",
+    "right": "5: 3 · 6: 1, 2, 4 · 7: Yes. 1/2 = 2/4",
     "mistake": "Writes 5 in box A: adds 4 like 2 + 4 = 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What number makes 1/2 = 3/6?",
    "look_for": {
-    "right": "A: 3 · B: 1, 2, 4 · C: Yes. 1/2 = 2/4",
+    "right": "5: 3 · 6: 1, 2, 4 · 7: Yes. 1/2 = 2/4",
     "mistake": "Writes 5 in box A: adds 4 like 2 + 4 = 6."
    }
   },
@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What are the equivalent fractions in problem 1?",
    "look_for": {
-    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32, 100/800, 5/40 · 7: Both are equivalent to 4/5. · 8: 18/24, 81/108, 3/4",
+    "right": "1/2 = 2/4 = 4/8",
     "mistake": "Counts the whole row, not the shaded part."
    }
   },
@@ -132,12 +132,75 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the equivalent fractions in problem 1?",
    "look_for": {
-    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32, 100/800, 5/40 · 7: Both are equivalent to 4/5. · 8: 18/24, 81/108, 3/4",
+    "right": "Yes. 1/3 = 2/6",
     "mistake": "Counts the whole row, not the shaded part."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "× 5 and × 5. Yes.",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "× 2 and × 3. No.",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "÷ 3 and ÷ 3. Yes.",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "4/32 , 100/800 , 5/40",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "Both are equivalent to 4/5 : 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5 . So they are equivalent.",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "18/24 , 81/108 , 3/4",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32 , 100/800 , 5/40 · 7: Both are equivalent to 4/5 : 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5 . So they are equivalent. · 8: 18/24 , 81/108 , 3/4",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "Is 3/4 equivalent to 12/16?",
    "look_for": {
@@ -146,7 +209,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 24,
    "say": "Check both arrows for each fraction.",
    "ask": "Which fractions are equivalent to 5/7?",
    "look_for": {

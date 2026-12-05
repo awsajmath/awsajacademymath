@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use fractions as operators",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Use_fractions_as_operators-exit-1",
+   "n": 1,
+   "prompt": "Find 3/5 of 10 and 10 × 3/5. Same or different?",
+   "kind": "text",
+   "answer_line": "3/5 of 10 = ___\n10 × 3/5 = ___\nsame different",
+   "read_aloud": "Say: \"Find 3/5 of 10 and 10 × 3/5. Same or different?\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Use fractions as operators",
+    "url": "lessons/g4-use-fractions-as-operators/",
+    "problem": "Exit 1"
+   },
+   "answer": "6. 6. Same.",
+   "answer_full": "6. 6. Same.",
+   "work": "<p class=\"frame\">3/5 of 10 = <span class=\"box\"></span></p><p class=\"frame\">10 × 3/5 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">same</span> <span class=\"pick\">different</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 3 fifths of 10 and 10 × 3 fifths.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a fraction bar."
+   }
+  },
+  {
+   "id": "G4_Use_fractions_as_operators-exit-2",
+   "n": 2,
+   "prompt": "Find 4/5 of 25.",
+   "kind": "number",
+   "answer_line": "4/5 of 25 = ___",
+   "read_aloud": "Say: \"Find 4/5 of 25.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Use fractions as operators",
+    "url": "lessons/g4-use-fractions-as-operators/",
+    "problem": "Exit 2"
+   },
+   "answer": "20 (25 ÷ 5 × 4)",
+   "answer_full": "20 (25 ÷ 5 × 4)",
+   "work": "<p class=\"frame\">4/5 of 25 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find 4 fifths of 25.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a fraction bar."
+   }
+  }
+ ]
+}

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
+    "right": "2,314",
     "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 1,869 · 5: 237 boxes on each truck",
+    "right": "1,232",
     "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2",
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "237 boxes on each truck",
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2 · 3 · 1 · 4 · 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45 ÷ 5 = 9. 9,345 ÷ 5 = 1,869 · 5: 8,532 ÷ 9 = 948 boxes. 948 ÷ 4 = 237 boxes on each truck",
+    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 6,115 ÷ 5?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "There are no 7s in 4 thousands, so start with 49 hundreds.",
    "ask": "What is 4,914 ÷ 7?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Equal parts means divide.",
    "ask": "What is one part of 7,365?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Undo the division with multiplication.",
    "ask": "What was Amir's number?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Divide one place at a time, from the thousands.",
    "ask": "What is 9,306 ÷ 3?",
    "look_for": {

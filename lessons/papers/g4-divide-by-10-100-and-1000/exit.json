@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 10, 100 and 1,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Divide_by_10_100_and_1000-exit-1",
+   "n": 1,
+   "prompt": "Find 4,700 ÷ 100.",
+   "kind": "number",
+   "answer_line": "4,700 ÷ 100 = ___",
+   "read_aloud": "Say: \"Find 4,700 ÷ 100.\" Point to the picture.",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "Divide by 10, 100 and 1,000",
+    "url": "lessons/g4-divide-by-10-100-and-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "47",
+   "answer_full": "47",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 438 332\" width=\"438\" height=\"332\"><rect x=\"4\" y=\"2\" width=\"86\" height=\"46\" fill=\"#e8d9f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"47.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"22.099999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"90\" y=\"2\" width=\"86\" height=\"46\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"133.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><line x1=\"90\" y1=\"48\" x2=\"90\" y2=\"158.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"176\" y=\"2\" width=\"86\" height=\"46\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"219.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><line x1=\"176\" y1=\"48\" x2=\"176\" y2=\"158.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"262\" y=\"2\" width=\"86\" height=\"46\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"305.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><line x1=\"262\" y1=\"48\" x2=\"262\" y2=\"158.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"348\" y=\"2\" width=\"86\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"391.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><line x1=\"348\" y1=\"48\" x2=\"348\" y2=\"158.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"4\" y=\"158.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"158.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"133.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"176\" y=\"158.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"219.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"262\" y=\"158.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"305.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"348\" y=\"158.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"391.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"4\" y=\"234.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"234.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"176\" y=\"234.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262\" y=\"234.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"272\" y=\"242.0\" width=\"66\" height=\"42\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"348\" y=\"234.0\" width=\"86\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"358\" y=\"242.0\" width=\"66\" height=\"42\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path data-hop=\"1\" d=\"M 140.00 154.00 A 36.00 36.00 0 0 1 210.67 144.32\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon data-hophead=\"1\" points=\"212.00,154.00 202.28,142.57 217.03,139.86\" fill=\"#E08A1E\"/><text x=\"176.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">÷ 10</text><path data-hop=\"1\" d=\"M 226.00 154.00 A 36.00 36.00 0 0 1 296.67 144.32\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon data-hophead=\"1\" points=\"298.00,154.00 288.28,142.57 303.03,139.86\" fill=\"#E08A1E\"/><text x=\"262.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">÷ 10</text><text x=\"6.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"start\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">÷ 100: 2 places right</text><circle cx=\"133.0\" cy=\"189.0\" r=\"25.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"2.5\"/><text x=\"219.0\" y=\"318.4\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#333\" text-anchor=\"middle\">Every digit moves 2 places right.</text></svg>",
+   "work": "<p class=\"frame\">4,700 ÷ 100 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find 4,700 ÷ 100.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Divide_by_10_100_and_1000-exit-2",
+   "n": 2,
+   "prompt": "Complete. Then explain why there is a 0 in the ones.",
+   "kind": "number",
+   "answer_line": "4,500 ÷ 10 = ___",
+   "read_aloud": "Say: \"Complete. Then explain why there is a 0 in the ones.\"",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "Divide by 10, 100 and 1,000",
+    "url": "lessons/g4-divide-by-10-100-and-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "450: every digit moves 1 place right; the 0 in the tens moves to the ones and holds the empty place",
+   "answer_full": "450: every digit moves 1 place right; the 0 in the tens moves to the ones and holds the empty place",
+   "work": "<p class=\"frame\">4,500 ÷ 10 = <span class=\"box\"></span></p><div class=\"wline\"></div>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find 4,500 ÷ 10 and explain.",
+    "ell": "Frame: “There is a 0 in the ones because ___.”",
+    "tier2": "Accept the frame and one short reason."
+   }
+  }
+ ]
+}

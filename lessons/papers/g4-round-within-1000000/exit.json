@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round within 1,000,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Round_within_1000000-exit-1",
+   "n": 1,
+   "prompt": "Round 362,815 to the nearest hundred thousand and ten thousand.",
+   "kind": "text",
+   "answer_line": "Nearest 100,000: ___\nNearest 10,000: ___",
+   "read_aloud": "Say: \"Round 362,815 to the nearest hundred thousand and ten thousand.\"",
+   "ccss": "4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round within 1,000,000",
+    "url": "lessons/g4-round-within-1000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "400,000; 360,000",
+   "answer_full": "400,000; 360,000",
+   "work": "<p class=\"frame\">Nearest 100,000: <span class=\"box\"></span></p><p class=\"frame\">Nearest 10,000: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round to 2 places.",
+    "say": "“Read it yourself. Which column decides each time?”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the digit to the right. Put the number on a place value chart, cover the columns after the place and look at the next digit."
+   }
+  },
+  {
+   "id": "G4_Round_within_1000000-exit-2",
+   "n": 2,
+   "prompt": "Round 765,210 to the nearest 1,000.",
+   "kind": "number",
+   "answer_line": "765,210 rounds to ___ .",
+   "read_aloud": "Say: \"Round 765,210 to the nearest 1,000.\"",
+   "ccss": "4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round within 1,000,000",
+    "url": "lessons/g4-round-within-1000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "765,000",
+   "answer_full": "765,000",
+   "work": "<p class=\"frame\">765,210 rounds to <span class=\"box\"></span>.</p>",
+   "boxes": 6,
+   "teacher": {
+    "introduce": "In this problem we round to 1,000.",
+    "say": "“Read it yourself. Look at the hundreds digit.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the digit to the right. Put the number on a place value chart, cover the columns after the place and look at the next digit."
+   }
+  }
+ ]
+}

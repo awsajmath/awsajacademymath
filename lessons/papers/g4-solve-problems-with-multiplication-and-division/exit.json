@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with multiplication and division",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Solve_problems_mult_and_div-exit-1",
+   "n": 1,
+   "prompt": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?",
+   "kind": "text",
+   "answer_line": "259 ÷ 8 = ___\nTables: ___ Empty seats: ___",
+   "read_aloud": "Say: \"259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?\"",
+   "ccss": "4.OA.A.2, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with multiplication and division",
+    "url": "lessons/g4-solve-problems-with-multiplication-and-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "259 ÷ 8 = 32 r 3, so 33 tables. 8 − 3 = 5 empty seats.",
+   "answer_full": "259 ÷ 8 = 32 r 3, so 33 tables. 8 − 3 = 5 empty seats.",
+   "work": "<p class=\"frame\">259 ÷ 8 = <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p><p class=\"frame\">Tables: <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span>    Empty seats: <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find tables and empty seats.",
+    "ell": "Read both questions aloud. Point to “needed” and “empty seats”.",
+    "tier2": "Times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Solve_problems_mult_and_div-exit-2",
+   "n": 2,
+   "prompt": "6 packs of 24 stickers are shared between 3 people. How many stickers does each person get?",
+   "kind": "text",
+   "answer_line": "6 × 24 = n, n = ___\nn ÷ 3 = ___ stickers",
+   "read_aloud": "Say: \"6 packs of 24 stickers are shared between 3 people. How many stickers does each person get?\"",
+   "ccss": "4.OA.A.2, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with multiplication and division",
+    "url": "lessons/g4-solve-problems-with-multiplication-and-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 × 24 = 144, 144 ÷ 3 = 48 stickers each",
+   "answer_full": "6 × 24 = 144, 144 ÷ 3 = 48 stickers each",
+   "work": "<p class=\"frame\">6 × 24 = n,  n = <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p><p class=\"frame\">n ÷ 3 = <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span> stickers</p>",
+   "teacher": {
+    "introduce": "In this problem we share stickers in 2 steps.",
+    "ell": "Read aloud. Point to “shared between” = divide.",
+    "tier2": "Read aloud. Allow the times table square and place value counters."
+   }
+  }
+ ]
+}

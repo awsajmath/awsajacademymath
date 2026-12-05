@@ -1,0 +1,64 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Common factors",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Common_factors-exit-1",
+   "n": 1,
+   "prompt": "Find the common factors of 20 and 32.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the common factors of 20 and 32.\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common factors",
+    "url": "lessons/g4-common-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "1, 2 and 4",
+   "answer_full": "1, 2 and 4",
+   "teacher": {
+    "introduce": "In this problem we find the common factors of 20 and 32.",
+    "ell": "Read the prompt aloud. Frame: “The common factors are ___.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G4_Common_factors-exit-2",
+   "n": 2,
+   "prompt": "What is the greatest common factor of 28 and 42?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"What is the greatest common factor of 28 and 42?\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common factors",
+    "url": "lessons/g4-common-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "14 (common factors 1, 2, 7, 14)",
+   "answer_full": "14 (common factors 1, 2, 7, 14)",
+   "teacher": {
+    "introduce": "In this problem we find the greatest common factor of 28 and 42.",
+    "ell": "Frame: “The greatest common factor is ___.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  }
+ ]
+}

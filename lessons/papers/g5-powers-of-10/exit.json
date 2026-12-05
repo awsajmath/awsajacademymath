@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Powers of 10",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Powers_of_10-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "5,241 × 100 = ___\n___ is one-tenth the size of 52,410.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Powers of 10",
+    "url": "lessons/g5-powers-of-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "524,100; 5,241",
+   "answer_full": "524,100; 5,241",
+   "work": "<p class=\"frame\">5,241 × 100 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> is one-tenth the size of 52,410.</p>",
+   "teacher": {
+    "introduce": "In this problem we use × 100 and one-tenth.",
+    "say": "“Read it yourself. How many places? Which way?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: × 10 moves every digit 1 place left. Show 34 × 10 = 340 with digit cards on a chart."
+   }
+  },
+  {
+   "id": "G5_Powers_of_10-exit-2",
+   "n": 2,
+   "prompt": "Is 46 × 10 × 10 the same as 46 × 20? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No\n46 × 10 × 10 = ___\n46 × 20 = ___",
+   "read_aloud": "Say: \"Is 46 × 10 × 10 the same as 46 × 20? Circle Yes or No.\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Powers of 10",
+    "url": "lessons/g5-powers-of-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 4,600 and 920. × 10 twice is × 100.",
+   "answer_full": "No. 4,600 and 920. × 10 twice is × 100.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">46 × 10 × 10 = <span class=\"box\"></span></p><p class=\"frame\">46 × 20 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare × 10 × 10 and × 20.",
+    "say": "“Read it yourself. Work out both.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: × 10 moves every digit 1 place left. Show 34 × 10 = 340 with digit cards on a chart."
+   }
+  }
+ ]
+}

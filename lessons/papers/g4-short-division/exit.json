@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Short division",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Short_division-exit-1",
+   "n": 1,
+   "prompt": "Ali has 236 marbles. He shares them equally with himself and his 3 friends. How many marbles does each person get?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Ali has 236 marbles. He shares them equally with himself and his 3 friends. How many marbles does each person get?\"",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Short division",
+    "url": "lessons/g4-short-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "Ali and 3 friends = 4 people. 236 ÷ 4 = 59 marbles each",
+   "answer_full": "Ali and 3 friends = 4 people. 236 ÷ 4 = 59 marbles each",
+   "teacher": {
+    "introduce": "In this problem we find how many marbles each person gets.",
+    "ell": "Read the question aloud once. Point to “himself and his 3 friends”.",
+    "tier2": "Allow a multiplication chart. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Short_division-exit-2",
+   "n": 2,
+   "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
+   "kind": "text",
+   "answer_line": "In the hundreds place I write ___\n552 ÷ 6 = ___",
+   "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture.",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Short division",
+    "url": "lessons/g4-short-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
+   "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 142\" width=\"218\" height=\"142\"><rect x=\"4.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"4.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"56.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"56.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"108.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"108.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"160.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"160.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><text x=\"82.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">H</text><text x=\"134.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">T</text><text x=\"186.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">O</text><path d=\"M 56 132 L 56 84 L 212 84\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"30.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"86.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"138.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"190.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+   "work": "<p class=\"frame\">In the hundreds place I write <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p><p class=\"frame\">552 ÷ 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 552 by 6.",
+    "ell": "Frame: “There are no sixes in 5, so I write ___.”",
+    "tier2": "Allow counters."
+   }
+  }
+ ]
+}

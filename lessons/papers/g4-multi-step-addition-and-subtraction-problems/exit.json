@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multi-step addition and subtraction problems",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multi_step_addition_and_subtraction_problems-exit-1",
+   "n": 1,
+   "prompt": "Huda runs 45 laps on Monday. On Tuesday Huda runs 8 laps more. Find the laps altogether.",
+   "kind": "text",
+   "answer_line": "Tuesday = ___\nAltogether = ___ laps",
+   "read_aloud": "Say: \"Huda runs 45 laps on Monday. On Tuesday Huda runs 8 laps more. Find the laps altogether.\"",
+   "ccss": "4.NBT.B.4, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Multi-step addition and subtraction problems",
+    "url": "lessons/g4-multi-step-addition-and-subtraction-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "Tuesday 45 + 8 = 53. Altogether 45 + 53 = 98 laps.",
+   "answer_full": "Tuesday 45 + 8 = 53. Altogether 45 + 53 = 98 laps.",
+   "work": "<p class=\"frame\">Tuesday = <span class=\"box\"></span></p><p class=\"frame\">Altogether = <span class=\"box\"></span> laps</p>",
+   "teacher": {
+    "introduce": "In this problem we find Huda's laps altogether.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow a bar sketch."
+   }
+  },
+  {
+   "id": "G4_Multi_step_addition_and_subtraction_problems-exit-2",
+   "n": 2,
+   "prompt": "Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers.",
+   "kind": "text",
+   "answer_line": "Other number = ___\nDifference = ___",
+   "read_aloud": "Say: \"Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers.\"",
+   "ccss": "4.NBT.B.4, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Multi-step addition and subtraction problems",
+    "url": "lessons/g4-multi-step-addition-and-subtraction-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "The other number is 2,600. Difference 2,600 − 900 = 1,700.",
+   "answer_full": "The other number is 2,600. Difference 2,600 − 900 = 1,700.",
+   "work": "<p class=\"frame\">Other number = <span class=\"box\"></span></p><p class=\"frame\">Difference = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the difference between two numbers.",
+    "ell": "Point to “difference”.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

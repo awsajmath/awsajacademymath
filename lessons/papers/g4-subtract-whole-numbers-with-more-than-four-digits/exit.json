@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract whole numbers with more than four digits",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Subtract_whole_numbers_more_than_four_digits-exit-1",
+   "n": 1,
+   "prompt": "Subtract. Use the columns.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture.",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Subtract whole numbers with more than four digits",
+    "url": "lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+    "problem": "Exit 1"
+   },
+   "answer": "34,148",
+   "answer_full": "34,148",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 258\" width=\"344\" height=\"258\"><rect data-cell=\"0\" x=\"54\" y=\"4\" width=\"56\" height=\"34\" fill=\"#e6dcf3\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"82.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect data-cell=\"0\" x=\"110\" y=\"4\" width=\"56\" height=\"34\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"138.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect data-cell=\"0\" x=\"166\" y=\"4\" width=\"56\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"194.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect data-cell=\"0\" x=\"222\" y=\"4\" width=\"56\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect data-cell=\"0\" x=\"278\" y=\"4\" width=\"56\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect data-cell=\"0\" x=\"54\" y=\"38\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"110\" y=\"38\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"166\" y=\"38\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"222\" y=\"38\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"278\" y=\"38\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><text x=\"82.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"138.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"194.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"250.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"306.0\" y=\"84.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect data-cell=\"0\" x=\"54\" y=\"102\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"110\" y=\"102\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"166\" y=\"102\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"222\" y=\"102\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"278\" y=\"102\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><text x=\"27.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−</text><text x=\"82.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"138.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"194.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"250.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"306.0\" y=\"148.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"44\" y1=\"166\" x2=\"338\" y2=\"166\" stroke=\"#222\" stroke-width=\"3.6\"/><rect data-cell=\"0\" x=\"54\" y=\"166\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"110\" y=\"166\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"166\" y=\"166\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"222\" y=\"166\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"278\" y=\"166\" width=\"56\" height=\"64\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.1\"/><rect data-cell=\"0\" x=\"60.0\" y=\"172.0\" width=\"44.0\" height=\"52.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"116.0\" y=\"172.0\" width=\"44.0\" height=\"52.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"172.0\" y=\"172.0\" width=\"44.0\" height=\"52.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"228.0\" y=\"172.0\" width=\"44.0\" height=\"52.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"284.0\" y=\"172.0\" width=\"44.0\" height=\"52.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"44\" y1=\"230\" x2=\"338\" y2=\"230\" stroke=\"#222\" stroke-width=\"3.6\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we subtract 18,265 from 52,413.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Subtract_whole_numbers_more_than_four_digits-exit-2",
+   "n": 2,
+   "prompt": "Subtract. Use the column method.",
+   "kind": "text",
+   "answer_line": "10,000 − 3,456 =",
+   "read_aloud": "Say: \"Subtract. Use the column method.\"",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Subtract whole numbers with more than four digits",
+    "url": "lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+    "problem": "Exit 2"
+   },
+   "answer": "6,544",
+   "answer_full": "6,544",
+   "work": "<p class=\"big\">10,000 − 3,456 =</p>",
+   "teacher": {
+    "introduce": "In this problem we subtract from 10,000.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

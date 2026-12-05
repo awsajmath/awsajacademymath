@@ -98,22 +98,26 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
     minx, miny = min(bx) - pad, min(by) - pad
     Wd, Hd = max(bx) + pad - minx, max(by) + pad - miny
     b = ""
-    P0 = [(x - minx, y - miny) for x, y in P]
-    if grid and fill != "none":   # picture fixes G3: the fill goes under the grid, so the squares inside can be counted
-        b += f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P0)}" fill="{fill}" stroke="none"/>'
-        fill = "none"
+    gl = ""
     if grid:
-        gx = minx - (minx % scale)
-        while gx <= minx + Wd:
-            b += f'<line x1="{gx - minx:.1f}" y1="0" x2="{gx - minx:.1f}" y2="{Hd:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
+        # picture fixes (G4): an even grid of whole squares (no ragged ends), drawn again over the fill so every
+        # square inside the shape can be counted.
+        gx0, gx1 = math.ceil(minx / scale) * scale, math.floor((minx + Wd) / scale) * scale
+        gy0, gy1 = math.ceil(miny / scale) * scale, math.floor((miny + Hd) / scale) * scale
+        gx = gx0
+        while gx <= gx1 + 1e-6:
+            gl += f'<line x1="{gx - minx:.1f}" y1="{gy0 - miny:.1f}" x2="{gx - minx:.1f}" y2="{gy1 - miny:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
             gx += scale
-        gy = miny - (miny % scale)
-        while gy <= miny + Hd:
-            b += f'<line x1="0" y1="{gy - miny:.1f}" x2="{Wd:.1f}" y2="{gy - miny:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
+        gy = gy0
+        while gy <= gy1 + 1e-6:
+            gl += f'<line x1="{gx0 - minx:.1f}" y1="{gy - miny:.1f}" x2="{gx1 - minx:.1f}" y2="{gy - miny:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
             gy += scale
+        b += gl
     P = [(x - minx, y - miny) for x, y in P]
     pp = " ".join(f"{x:.1f},{y:.1f}" for x, y in P)
     b += f'<polygon points="{pp}" fill="{fill}" stroke="{INK}" stroke-width="4" stroke-linejoin="round" data-cell="0"/>'
+    if grid:
+        b += gl + f'<polygon points="{pp}" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
     if right:
         q = min(16, scale * 0.35)
         for i in range(n):
@@ -360,6 +364,7 @@ def clock_turn(h_from, h_to, r=110, fs=26):
         a = math.radians(hh * 30)
         b += (f'<line x1="{c}" y1="{c}" x2="{c + r * .7 * math.sin(a):.1f}" y2="{c - r * .7 * math.cos(a):.1f}" stroke="{col}" '
               f'stroke-width="8" stroke-linecap="round"/>')
+    b = svg.lift_numbers(b)       # picture fixes (G4, Tim's clock rule): the hands never hide a number
     b += f'<circle cx="{c}" cy="{c}" r="7" fill="{INK}" data-cell="0"/>'
     return svgw(2 * c, 2 * c, b)
 

@@ -60,7 +60,7 @@
    "say": "9,251 is the whole.",
    "ask": "What are the other facts?",
    "look_for": {
-    "right": "9,251 · 2,417 · 6,834",
+    "right": "9,251",
     "mistake": "Writes 2,417 − 9,251: puts the part first."
    }
   },
@@ -78,7 +78,7 @@
    "say": "Whole minus part equals the other parts.",
    "ask": "What are the missing numbers?",
    "look_for": {
-    "right": "5,273 · 5,273 − 3,188 = 2,085",
+    "right": "5,273",
     "mistake": "Adds 8,050 + 2,777 instead of subtracting."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1,740 + 2,356 · 2: 3,000 · 1,800 · 3: 4,835 (check: 4,835 − 763 = 4,072) · 4: 2,910",
+    "right": "1,740 + 2,356",
     "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1,740 + 2,356 · 2: 3,000 · 1,800 · 3: 4,835 (check: 4,835 − 763 = 4,072) · 4: 2,910",
+    "right": "4,835 (check: 4,835 − 763 = 4,072)",
     "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2,910",
+    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1,740 + 2,356 · 2: 4,835 (check: 4,835 − 763 = 4,072) · 3: 2,910",
+    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What subtraction checks 1,346 + 2,518 = 3,864?",
    "look_for": {
@@ -146,16 +164,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "Do the subtraction, then compare the answer with 2,350.",
-   "ask": "What is the correct total?",
-   "look_for": {
-    "right": "1,350, not 2,350. Correct total: 4,253.",
-    "mistake": "Says Tommy is right: does not do the check."
-   }
-  },
-  {
-   "n": 18,
+   "n": 19,
    "say": "Draw the bar and decide if the whole or a part is missing.",
    "ask": "What is Dora's number?",
    "look_for": {
@@ -164,7 +173,16 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "3,000",
+    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+   }
+  },
+  {
+   "n": 21,
    "say": "Subtract the part from the whole.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The answer goes first and the whole goes last.",
    "ask": "What addition checks it?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "The first number in a subtraction is the whole.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Find the whole, then take away the parts.",
    "ask": "What is the missing part?",
    "look_for": {

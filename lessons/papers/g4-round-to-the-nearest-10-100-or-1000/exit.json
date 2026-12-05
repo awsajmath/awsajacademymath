@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest 10, 100 or 1,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Round_to_nearest_10_100_or_1000-exit-1",
+   "n": 1,
+   "prompt": "Round 4,368.",
+   "kind": "text",
+   "answer_line": "to the nearest 10: ___\nto the nearest 100: ___\nto the nearest 1,000: ___",
+   "read_aloud": "Say: \"Round 4,368.\"",
+   "ccss": "4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 10, 100 or 1,000",
+    "url": "lessons/g4-round-to-the-nearest-10-100-or-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "4,370; 4,400; 4,000",
+   "answer_full": "4,370; 4,400; 4,000",
+   "work": "<p class=\"frame\">to the nearest 10: <span class=\"box\"></span></p><p class=\"frame\">to the nearest 100: <span class=\"box\"></span></p><p class=\"frame\">to the nearest 1,000: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 1 number 3 ways.",
+    "say": "“Read it yourself. Find the 2 multiples each time.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the 2 multiples. Count in 10s, 100s or 1,000s on a number line and say the one before and the one after."
+   }
+  },
+  {
+   "id": "G4_Round_to_nearest_10_100_or_1000-exit-2",
+   "n": 2,
+   "prompt": "Round 8,500 to the nearest 1,000. Circle the answer.",
+   "kind": "text",
+   "answer_line": "a) 8,000 b) 8,500 c) 9,000",
+   "read_aloud": "Say: \"Round 8,500 to the nearest 1,000. Circle the answer.\"",
+   "ccss": "4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 10, 100 or 1,000",
+    "url": "lessons/g4-round-to-the-nearest-10-100-or-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "c) 9,000",
+   "answer_full": "c) 9,000",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 8,000</span><span class=\"ch\">b) 8,500</span><span class=\"ch\">c) 9,000</span></p>",
+   "teacher": {
+    "introduce": "In this problem we round from halfway.",
+    "say": "“Read it yourself. Exactly halfway goes to the next multiple.”",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: halfway. Fold a strip between the 2 multiples in half: the fold is halfway."
+   }
+  }
+ ]
+}

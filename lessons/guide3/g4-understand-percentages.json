@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What percent is shaded in problem 1?",
    "look_for": {
-    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 85 seats",
+    "right": "28 parts. 28%.",
     "mistake": "Writes 72: counts the unshaded squares."
    }
   },
@@ -123,21 +123,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What percent is shaded in problem 1?",
    "look_for": {
-    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 85 seats",
+    "right": "4 columns and 5 squares.",
     "mistake": "Writes 72: counts the unshaded squares."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What percent is 24 squares?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What percent is shaded in problem 1?",
    "look_for": {
-    "right": "1: 24% · 2: 30%",
-    "mistake": "Writes 76%: counts the unshaded part."
+    "right": "85 seats",
+    "mistake": "Writes 72: counts the unshaded squares."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What percent is shaded in problem 1?",
+   "look_for": {
+    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 100 − 15 = 85 seats (85%).",
+    "mistake": "Writes 72: counts the unshaded squares."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What percent is 24 squares?",
+   "look_for": {
+    "right": "1: 24% · 2: 30% (not 3%)",
+    "mistake": "Writes 76%: counts the unshaded part."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check every bar to see if half is shaded.",
    "ask": "Which bars show 50%?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Each column is 10%.",
    "ask": "What percent is shaded?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Each part is worth 10%.",
    "ask": "What percent is shaded?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check each line with the bar.",
    "ask": "Which lines are true?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Check every picture.",
    "ask": "Which pictures show 25%?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check if the whole is 10 or 100.",
    "ask": "Is Huan right?",
    "look_for": {

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 11/4 · 2: 19/8 · 3: Shade 3 full bars and 2 fifths. 3 2/5 = 17/5 · 4: 3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3 · 5: No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "right": "11/4",
     "mistake": "Multiplies the wholes but forgets to add the numerator."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 11/4 · 2: 19/8 · 3: Shade 3 full bars and 2 fifths. 3 2/5 = 17/5 · 4: 3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3 · 5: No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "right": "19/8",
     "mistake": "Multiplies the wholes but forgets to add the numerator."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Shade 3 full bars and 2 fifths. 3 2/5 = 17/5",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 11/4 · 2: 19/8 · 3: Shade 3 full bars and 2 fifths. 3 2/5 = 17/5 · 4: 3 × 3 = 9, 9 + 1 = 10, so 3 1/3 = 10/3 · 5: No. 5 × 8 = 40, then add 3: 43/8 . Whitney forgot to add the numerator. 40/8 is exactly 5.",
+    "mistake": "Multiplies the wholes but forgets to add the numerator."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 2 1/4 as an improper fraction?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Look for what changes each time.",
    "ask": "What are the missing fractions?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Count the full pizzas in 5s, then add the slices left.",
    "ask": "How many fifths are there?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "The last one goes backwards: take away 3, then divide by 5.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Multiply 5 by 6, then add 1.",
    "ask": "What is 5 1/6 as an improper fraction?",
    "look_for": {

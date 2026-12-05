@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and interpret tables",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Read_and_interpret_tables-exit-1",
+   "n": 1,
+   "prompt": "Find how many more children chose blue than red.",
+   "kind": "number",
+   "answer_line": "___ more children",
+   "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture.",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Read and interpret tables",
+    "url": "lessons/g4-read-and-interpret-tables/",
+    "problem": "Exit 1"
+   },
+   "answer": "14 (17 − 3)",
+   "answer_full": "14 (17 − 3)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 361 232\" width=\"361\" height=\"232\"><rect x=\"4\" y=\"4\" width=\"170\" height=\"56\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"89.0\" y=\"43.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Color</text><rect x=\"174\" y=\"4\" width=\"175.6\" height=\"56\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"261.8\" y=\"43.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Children</text><rect x=\"4\" y=\"60\" width=\"170\" height=\"56\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"89.0\" y=\"99.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">blue</text><rect x=\"174\" y=\"60\" width=\"175.6\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"261.8\" y=\"99.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">17</text><rect x=\"4\" y=\"116\" width=\"170\" height=\"56\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"89.0\" y=\"155.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">red</text><rect x=\"174\" y=\"116\" width=\"175.6\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"261.8\" y=\"155.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"4\" y=\"172\" width=\"170\" height=\"56\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"89.0\" y=\"211.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">green</text><rect x=\"174\" y=\"172\" width=\"175.6\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"261.8\" y=\"211.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> more children</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find how many more.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Read_and_interpret_tables-exit-2",
+   "n": 2,
+   "prompt": "Circle the winner of the 50 m run.",
+   "kind": "text",
+   "answer_line": "Amir Dana Rami Omar",
+   "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture.",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Read and interpret tables",
+    "url": "lessons/g4-read-and-interpret-tables/",
+    "problem": "Exit 2"
+   },
+   "answer": "Rami (8 seconds: the smallest time)",
+   "answer_full": "Rami (8 seconds: the smallest time)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 474 278\" width=\"474\" height=\"278\"><rect x=\"4\" y=\"4\" width=\"150\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"79.0\" y=\"43.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Name</text><rect x=\"154\" y=\"4\" width=\"307.59999999999997\" height=\"54\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"307.8\" y=\"43.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Time (seconds)</text><rect x=\"4\" y=\"58\" width=\"150\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"79.0\" y=\"97.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Amir</text><rect x=\"154\" y=\"58\" width=\"307.59999999999997\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"307.8\" y=\"97.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"4\" y=\"112\" width=\"150\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"79.0\" y=\"151.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Dana</text><rect x=\"154\" y=\"112\" width=\"307.59999999999997\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"307.8\" y=\"151.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"4\" y=\"166\" width=\"150\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"79.0\" y=\"205.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Rami</text><rect x=\"154\" y=\"166\" width=\"307.59999999999997\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"307.8\" y=\"205.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"4\" y=\"220\" width=\"150\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"79.0\" y=\"259.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Omar</text><rect x=\"154\" y=\"220\" width=\"307.59999999999997\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"307.8\" y=\"259.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">12</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Amir</span><span class=\"ch\">Dana</span><span class=\"ch\">Rami</span><span class=\"ch\">Omar</span></p>",
+   "teacher": {
+    "introduce": "In this problem we read the units.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

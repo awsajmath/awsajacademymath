@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 130 · 2: 105 · 3: 65 · 4: 4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
+    "right": "130",
     "mistake": "Uses 360° instead of 180°."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 130 · 2: 105 · 3: 65 · 4: 4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
+    "right": "105",
     "mistake": "Uses 360° instead of 180°."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "65",
+    "mistake": "Uses 360° instead of 180°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
+    "mistake": "Uses 360° instead of 180°."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 130 · 2: 105 · 3: 65 · 4: 4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
+    "mistake": "Uses 360° instead of 180°."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is angle a in problem 1?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "First check if angle a is bigger than 90°.",
    "ask": "What is the size of angle a?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Add all the known angles first.",
    "ask": "What is angle a?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Count the angles first: 5 equal angles share 180°.",
    "ask": "What is angle a?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Count all the angles on the line.",
    "ask": "Why is Mo wrong?",
    "look_for": {

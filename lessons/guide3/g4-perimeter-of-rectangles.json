@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is the perimeter in problem 1?",
    "look_for": {
-    "right": "1: 18 cm · 2: 9 + 3 + 9 + 3 = 24 cm · 3: 100 ÷ 4 = 25 mm",
+    "right": "18 cm",
     "mistake": "Adds only 2 sides: writes 9 in problem 1."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the perimeter in problem 1?",
-   "look_for": {
-    "right": "1: 18 cm · 2: 9 + 3 + 9 + 3 = 24 cm · 3: 100 ÷ 4 = 25 mm",
-    "mistake": "Adds only 2 sides: writes 9 in problem 1."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the perimeter of the 7 cm by 4 cm rectangle?",
-   "look_for": {
-    "right": "1: 22 cm · 2: 9 cm",
-    "mistake": "Writes 11 or 28: adds 2 sides or finds the area."
-   }
-  },
-  {
-   "n": 17,
    "say": "A square has 4 equal sides.",
    "ask": "What is the perimeter of the square?",
    "look_for": {
@@ -155,7 +137,43 @@
    }
   },
   {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "9 + 3 + 9 + 3 = 24 cm",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "100 ÷ 4 = 25 mm",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 18 cm · 2: 20 cm · 3: 9 + 3 + 9 + 3 = 24 cm · 4: 100 ÷ 4 = 25 mm",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the perimeter of the 7 cm by 4 cm rectangle?",
+   "look_for": {
+    "right": "1: 7 + 4 + 7 + 4 = 22 cm · 2: 36 ÷ 4 = 9 cm",
+    "mistake": "Writes 11 or 28: adds 2 sides or finds the area."
+   }
+  },
+  {
+   "n": 20,
    "say": "Add all 4 sides of the rectangle.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Label the 2 missing sides first.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Find each perimeter before you circle.",
    "ask": "Which rectangles have a perimeter of 20 cm?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "The length and the width must add to 9 cm.",
    "ask": "What 2 rectangles did you draw?",
    "look_for": {
