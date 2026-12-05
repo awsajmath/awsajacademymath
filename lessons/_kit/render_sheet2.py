@@ -341,7 +341,8 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
 .cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
 .cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
-.cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
+.cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .csub { min-width: 0; } .cell.calcA .csub > .cband { padding-left: 1.5mm; padding-right: 1.5mm; }   /* a column has no number or tag: calc_cell sizes its type for 6 mm of padding (k-add-or-subtract-1-or-2 card 2 ran past the margin) */
+.cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
 .cell.calcA .chead .cpr { margin-top: 0.5mm; }
 .cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
 /* a stacked fraction in a calculation band: digits have no descenders, so its two lines sit closer (same type size) */
@@ -1547,6 +1548,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             ans_u = re.findall(r'data-an="([^"]*)"', u)
             multi = (len(ans_u) >= 2 and all(is_strip(x) for x in ans_u)
                      and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', txt)))
+            if multi and avail >= 150 and (1.12 * _em(txt) * FD + sum(an_mm(x, grade) for x in ans_u) + nb * .3 * FD) * DMIN > avail * .9:
+                # even a whole-width card at the smallest shrink cannot hold it on one line ("31 × 12 = [300] + [10] +
+                # [60] + [2] = [372]" ran past the page, leftovers-1, 5 Dec): it wraps, only between boxes, never
+                # splitting a number (SPED_ELL_DECISIONS, long number sentences)
+                multi, long_ = False, True
             if multi:
                 anf = sum(an_mm(x, grade) for x in ans_u) / nb               # every box at its own width (average)
             if not multi and (len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_):

@@ -6,6 +6,8 @@ axis numbers bold and at least the answer digits' size (never so big that neighb
 "( [ ] , [ ] )" boxes blue and red with "x across" and "y up" under them.
 
 A grid: 2 long dark axes and 6 or more light grid lines. Not charts or graphs (no false hits on place value charts).
+Four-quadrant grids (G5: grid lines #b9c6d3, the axes in the middle, negative numbers with a "−" sign) are found too:
+their axis numbers are told apart by the row (x) and the column (y) they sit on, not by their side of the axes.
 
 Hook for render_html.py (the owner adds it; 2 places), in the problem slides' body:
     import grid_slides as GS
@@ -47,11 +49,21 @@ def grid_svg(sv):
     hx = [t for t in dark if abs(_xy(t)[1] - _xy(t)[3]) < .5 and abs(_xy(t)[2] - _xy(t)[0]) > 60]
     vy = [t for t in dark if abs(_xy(t)[0] - _xy(t)[2]) < .5 and abs(_xy(t)[3] - _xy(t)[1]) > 60]
     light = [t for t in lines if re.search(r'stroke="(#c9d3de|#ccc|#ddd|#d0d7e1)"', t, re.I)]
+    if len(light) < 6:                          # #b9c6d3 is also the bar charts' and line graphs' grid colour: a grid in
+        lb = [t for t in lines if re.search(r'stroke="#b9c6d3"', t, re.I) and None not in _xy(t)]   # it counts only with
+        nv = sum(abs(_xy(t)[0] - _xy(t)[2]) < .5 for t in lb)        # lines both ways and no word labels ("Time (hours)")
+        if nv >= 3 and len(lb) - nv >= 3 and not re.search(r"<text\b[^>]*>[^<]*[A-Za-z]{2}", sv):
+            light = lb
     if not hx or not vy or len(light) < 6:
         return None
+    ln = lambda t: abs(_xy(t)[2] - _xy(t)[0]) + abs(_xy(t)[3] - _xy(t)[1])
+    hx = [t for t in hx if ln(t) >= .9 * max(map(ln, hx))]     # the axes are the longest dark lines (not a shape's edge)
+    vy = [t for t in vy if ln(t) >= .9 * max(map(ln, vy))]
     X = max(hx, key=lambda t: _xy(t)[1])        # the lowest long horizontal line
     Y = min(vy, key=lambda t: _xy(t)[0])        # the leftmost long vertical line
     ax, ay = _xy(X)[1], _xy(Y)[0]
+    hx0, hx1 = sorted((_xy(X)[0], _xy(X)[2])); vy0, vy1 = sorted((_xy(Y)[1], _xy(Y)[3]))
+    mid = hx0 + .2 * (hx1 - hx0) < ay < hx1 - .2 * (hx1 - hx0) and vy0 + .2 * (vy1 - vy0) < ax < vy1 - .2 * (vy1 - vy0)
     xR, yT = max(_xy(X)[0], _xy(X)[2]), min(_xy(Y)[1], _xy(Y)[3])
     out = sv.replace(X, _set(_set(X, "stroke", GX), "stroke-width", max(3.5, (_a(X, "stroke-width") or 2) * 1.4)), 1)
     out = out.replace(Y, _set(_set(Y, "stroke", GY), "stroke-width", max(3.5, (_a(Y, "stroke-width") or 2) * 1.4)), 1)
@@ -71,9 +83,19 @@ def grid_svg(sv):
 
     TX = r"(<text\b[^>]*>)([^<]*)</text>"
     texts = list(re.finditer(TX, out))
-    isnum = lambda w: bool(re.fullmatch(r"-?[\d.,]+", w))
-    xl = {m.start() for m in texts if isnum(m.group(2).strip()) and (_a(m.group(1), "y") or 0) > ax + 2 and (_a(m.group(1), "x") or 0) >= ay - 2}
-    yl = {m.start() for m in texts if isnum(m.group(2).strip()) and m.start() not in xl and (_a(m.group(1), "x") or 0) < ay - 2}
+    isnum = lambda w: bool(re.fullmatch(r"[-\u2212]?[\d.,]+", w))
+    if mid:                                     # four quadrants: the x numbers share one row under the x axis, the y
+        nums = [m for m in texts if isnum(m.group(2).strip()) and m.group(2).strip() != "0"]   # numbers one column
+        rows, cols = {}, {}                     # left of the y axis; the 0 at the corner stays as it is
+        for m in nums:
+            rows.setdefault(round(_a(m.group(1), "y") or 0), []).append(m.start())
+            cols.setdefault(round(_a(m.group(1), "x") or 0), []).append(m.start())
+        ry = max((k for k in rows if k > ax), key=lambda k: len(rows[k]), default=None)
+        cx = max((k for k in cols if k < ay), key=lambda k: len(cols[k]), default=None)
+        xl = set(rows.get(ry, [])); yl = set(cols.get(cx, [])) - xl
+    else:
+        xl = {m.start() for m in texts if isnum(m.group(2).strip()) and (_a(m.group(1), "y") or 0) > ax + 2 and (_a(m.group(1), "x") or 0) >= ay - 2}
+        yl = {m.start() for m in texts if isnum(m.group(2).strip()) and m.start() not in xl and (_a(m.group(1), "x") or 0) < ay - 2}
 
     def gap(starts, k):
         v = sorted(_a(m.group(1), k) or 0 for m in texts if m.start() in starts)
@@ -83,15 +105,26 @@ def grid_svg(sv):
     wx = max([len(m.group(2).strip()) for m in texts if m.start() in xl] or [1])
     fx = min(want, .85 * gap(xl, "x") / max(1, wx * .6))
     fy = min(want, .85 * gap(yl, "y"))
+    if mid:                                     # four quadrants: the numbers sit in the cells next to the origin, so
+        fx = fy = min(fx, fy, .6 * min(gap(xl, "x"), gap(yl, "y")))   # one size, small enough that x "−1" never
+        hl = sorted(_a(t, "y1") for t in light if abs(_xy(t)[1] - _xy(t)[3]) < .5)   # touches y "−1" or the 0
     boxes = []                                  # the labels' ink, for the new viewBox
 
     def lab(m):
         t, w = m.group(1), m.group(2).strip()
         x, y, f0 = _a(t, "x") or 0, _a(t, "y") or 0, _a(t, "font-size") or 16
         if m.start() in xl or w == "x":
-            c, f = GX, max(f0, fx)
+            c, f = GX, (fx if mid else max(f0, fx))
+            if mid and w != "x": y = ax + 2 + .75 * f                  # the x row just under the x axis
         elif m.start() in yl or w == "y":
-            c, f = GY, max(f0, fy)
+            c, f = GY, (fy if mid else max(f0, fy))
+            if mid and w != "y" and hl:                               # centred on its grid line, left of the y axis
+                y = min(hl, key=lambda v: abs(v - (y - .35 * f0))) + .36 * f
+                x = ay - 6; t = _set(t, "text-anchor", "end")
+        elif mid and w == "0":                  # the origin's 0: in the corner under the x axis, left of the y axis
+            x, y = ay - 6, ax + 2 + .75 * fx
+            t = _set(_set(_set(_set(_set(t, "text-anchor", "end"), "font-size", round(.8 * fx, 1)), "x", round(x, 1)), "y", round(y, 1)), "font-weight", "700")
+            return t + m.group(2) + "</text>"
         else:
             return m.group(0)
         if w == "x":                            # the axis letters at the axes' ends, clear of the bigger numbers
@@ -132,6 +165,8 @@ CSS = ("<style>.gside{display:grid;grid-template-columns:minmax(0,40%) minmax(0,
        "align-items:center;width:100%}.gside .gq{display:flex;flex-direction:column;justify-content:center;gap:50px}"
        ".gside .prompt{text-align:left;margin:0;min-height:0;font-size:52px}"
        ".gside .frame{text-align:left;margin:0;font-size:56px;white-space:nowrap;line-height:1.3}"
+       ".gside .frame:has(.gpair+.gpair),.gside .frame:has(.gpair~.gpair){white-space:normal;font-size:44px;line-height:1.1}"
+       ".gpair{display:inline-block;white-space:nowrap;margin:0 .5em .25em 0}"
        ".gside .gfig{height:" + str(GRID_H) + "px;align-self:stretch;display:flex;align-items:center;justify-content:center;min-width:0}"
        ".gside .gfig svg{height:" + str(GRID_H) + "px;width:100%;max-width:none;max-height:none}"
        ".gside .gfig .gspace{display:none}"
@@ -146,8 +181,9 @@ _BOX = (r"(⟦[^⟧]*⟧|_{3,}"                  # box markers, ___, or a box al
 def grid_xy(html):
     """( [ ] , [ ] ): the first box blue with "x across" under it, the second red with "y up" (box markers or ___)"""
     return re.sub(r"\(\s*" + _BOX + r"\s*,\s*" + _BOX + r"\s*\)",
-                  lambda m: f'( <span class="gxy gx"> {m.group(1)} <small>x across</small></span> , '
-                            f'<span class="gxy gy"> {m.group(2)} <small>y up</small></span> )', html)
+                  lambda m: f'<span class="gpair">( <span class="gxy gx"> {m.group(1)} <small>x across</small></span> , '
+                            f'<span class="gxy gy"> {m.group(2)} <small>y up</small></span> )</span>', html)
+    # (each pair stays whole; a frame with 2 or more pairs wraps between them, so it never runs into the grid)
 
 
 def side(prompt_div, body):
