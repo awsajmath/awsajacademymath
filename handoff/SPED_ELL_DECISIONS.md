@@ -423,3 +423,4 @@ Also: "buttons are out of place" (the feedback speech bubbles sit on the box bor
 
 ## Warm-ups: per problem AND whole set (Tim, 5 Dec, night)
 Both. Each warm-up problem keeps its own Steps and Regenerate (Easier / Same / Harder) for teaching one problem. Plus a whole-set Easier / Same / Harder bar at the top of the warm-up that makes a new fluency set at one level (each problem moves one level on its own ladder). Tim: "if it's the whole set then it should change on the actual PDF so that it can also print": the whole-set change redraws the warm-up page itself (the paper / PDF view), with a fresh answer key, so Print prints exactly the set on screen, labelled with its level. Per-problem regenerations also show on the printed page.
+Also (same page): it runs onto two pages and has large blank areas. Every homework and warm-up paper fits on one page with rows packed (no large blank cells beside short items); items unchanged.
