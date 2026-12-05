@@ -66,8 +66,8 @@ L = dict(
              work=fr(bx("504,521")), a="504,521"),
         dict(stars=3, prompt="True or False? In 578,620 the 8 has a greater value than the 7.", work=TF + frs(f"8 is worth {bx(5)}", f"7 is worth {bx(6)}"),
              a="False. The 8 is worth 8,000. The 7 is worth 70,000."),
-        dict(stars=3, prompt="Explain why every 6-digit number is greater than 99,999.", work=fr("A 6-digit number has at least 1 {B}.") + lines(1),
-             a="hundred thousand. 100,000 is 1 more than 99,999, so a number with hundred thousands is greater."),
+        dict(stars=3, prompt="Explain why every 6-digit number is greater than 99,999.", work=fr("The smallest 6-digit number is {B}.") + lines(1),
+             a="100,000. It is 1 more than 99,999, so every 6-digit number is greater than 99,999."),
     ],
     exit=[
         dict(wide=True, prompt="What is the value of the 4 in 245,812?", svg=pvc(245812, C6, mode="digits"), work=fr(bx("40,000")), a="40,000"),
@@ -169,7 +169,7 @@ attach(L, {
           "Chart with values under it.", "Circling True because 8 &gt; 7. Response: “Look at the places.”", tell="“Compare values, not digits.”",
           reveals="Value comes from place, not the digit. Skip if overloaded.", tools=[PVT(578620, C6)]),
         N("In this problem we explain.", "The smallest 6-digit number is 100,000, 1 more than 99,999. Every 6-digit number has a hundred thousands digit.",
-          ["Find the smallest 6-digit number.", "Compare with 99,999.", "Write the reason."], "Frame: “A 6-digit number has at least 1 ___.”",
+          ["Find the smallest 6-digit number.", "Compare with 99,999.", "Write the reason."], "Frame: “The smallest 6-digit number is ___.”",
           "Count on from 99,999 on a chart.", "Writing “more digits is bigger” only. Response: “Why? Which place?”", tell="“Use a place word.”"),
     ],
     "exit": [

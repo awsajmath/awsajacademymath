@@ -222,7 +222,7 @@
    "say": "Use a place word.",
    "ask": "Why is every 6-digit number greater than 99,999?",
    "look_for": {
-    "right": "hundred thousand. 100,000 is 1 more than 99,999, so a number with hundred thousands is greater.",
+    "right": "100,000. It is 1 more than 99,999, so every 6-digit number is greater than 99,999.",
     "mistake": "Says more digits is bigger, with no place word."
    }
   }
