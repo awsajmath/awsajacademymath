@@ -476,3 +476,7 @@ The Steps run for "Count the tally marks" must show the problem's own tally mark
 ## Steps visuals match the problem (Tim, 5 Dec)
 
 Every Steps run uses the problem's own picture: the same objects, count, arrangement and kind of picture. The audit flags any mismatch in type, count or layout and fixes it.
+
+## Steps for "same amount" fractions (Tim, 5 Dec)
+
+When a problem asks whether two shaded parts are the same amount, Steps shows the problem's own pictures large in the centre. One set of identical unit pieces is placed, one per Next, into each shaded area. The pieces fit both exactly, with no remainder. That proves both shaded parts are fourths (or whatever the fraction is), and the run ends with a big = and the answer circled. If the parts are not equal, the pieces leave a gap or overflow, and the run ends with a big ≠. No unrelated bars.
