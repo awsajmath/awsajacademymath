@@ -1,20 +1,9 @@
-# G5 homework papers over one page at commit d8cc93106: 19 of 270 (homework-core 8, homework-support 11). Every paper is in pagecount-g5-homework-all.txt.
-g5-negative-numbers/homework-support 2 37
-g5-read-and-write-numbers-to-10000000/homework-support 2 21
+# G5 homework papers over one page at commit 2399e1c1a: 8 of 270 (homework-core 8). Every paper is in pagecount-g5-homework-all.txt.
 g5-read-and-plot-points-in-four-quadrants/homework-core 2 20
 g5-dual-bar-charts/homework-core 2 13
 g5-read-and-interpret-pie-charts/homework-core 2 11
-g5-numbers-to-1000000/homework-support 2 9
-g5-reflections/homework-support 2 9
-g5-read-and-plot-points-in-four-quadrants/homework-support 2 8
-g5-common-multiples/homework-support 2 7
 g5-pie-charts-with-percentages/homework-core 2 7
 g5-the-first-quadrant/homework-core 2 7
 g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/homework-core 2 6
-g5-solve-problems-with-multiplication/homework-support 2 6
-g5-common-factors/homework-support 2 3
-g5-metric-measures/homework-support 2 2
-g5-multiply-and-divide-decimals-in-context/homework-support 2 2
-g5-compare-and-order-any-integers/homework-support 2 1
 g5-measure-and-classify-angles/homework-core 2 1
 g5-volume-of-a-cuboid/homework-core 2 1

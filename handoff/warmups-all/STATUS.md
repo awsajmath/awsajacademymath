@@ -15,11 +15,11 @@ pagecount-<grade>-homework-all.txt.
 | G2 | 60 of 298 | 14 (Core 12, Support 2) | g2-show-measurement-data-on-a-line-plot Core, 21 mm |
 | G3 | 25 of 288 | 4 (all Core) | g3-interpret-charts Core, 15 mm |
 | G4 | 48 of 300 | 8 (all Core) | g4-translation Core, 12 mm |
-| G5 | 47 of 270 | 19 (Core 8, Support 11) | g5-negative-numbers Support, 37 mm |
+| G5 | 47 of 270 | 8 (all Core) at 2399e1c1a (19 at d8cc93106, Core 8, Support 11) | g5-read-and-plot-points-in-four-quadrants Core, 20 mm |
 
-All 77 left are over by 37 mm or less. Most are tall charts and grids (pictograms, block diagrams, coordinate grids,
-pie charts, bar charts). Most of the G5 Support ones carry double ten frames on their facts; they would fit without
-them, which is a content question for Tim. paper_player_test, menus_test, lessonlist_test and check_pages.js NOT RUN
+All 66 left are over by 29 mm or less. Most are tall charts and grids (pictograms, block diagrams, coordinate grids,
+pie charts, bar charts). Tim's decision (5 Dec): G5 Support facts carry no double ten frames (fluency.year_plan), so every
+G5 Support homework now fits on one page (2399e1c1a; G5 re-rendered and re-landed, verify G5 0 failures). paper_player_test, menus_test, lessonlist_test and check_pages.js NOT RUN
 (no Chromium for Playwright in the cloud session).
 
 ## G1 to G5 homework: more papers on one page (5 Dec, cloud session)
