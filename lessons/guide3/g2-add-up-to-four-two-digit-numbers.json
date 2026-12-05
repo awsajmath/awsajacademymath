@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 40 + 30 + 20?",
    "look_for": {
-    "right": "A: 3 · B: 90 · C: 2 tens 3 ones",
+    "right": "5: 3 · 6: 90 · 7: 2 tens 3 ones",
     "mistake": "Writes 9: adds 4 + 3 + 2 and forgets they are tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many tens and ones are there?",
    "look_for": {
-    "right": "A: 3 · B: 90 · C: 2 tens 3 ones",
+    "right": "5: 3 · 6: 90 · 7: 2 tens 3 ones",
     "mistake": "Writing 3 tens 2 ones: swapping them."
    }
   },

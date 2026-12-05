@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 44 + 10?",
    "look_for": {
-    "right": "A: 54 · B: 23 · C: 38",
+    "right": "5: 54 · 6: 23 · 7: 38",
     "mistake": "Writing 45 for 44 + 10: adding 1."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 20 + 3?",
    "look_for": {
-    "right": "A: 54 · B: 23 · C: 38",
-    "mistake": "B: writes 203: puts 20 and 3 side by side."
+    "right": "5: 54 · 6: 23 · 7: 38",
+    "mistake": "6: writes 203: puts 20 and 3 side by side."
    }
   },
   {

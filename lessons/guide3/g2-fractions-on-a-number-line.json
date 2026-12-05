@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many equal parts are in the bar?",
    "look_for": {
-    "right": "A: 5 · B: 35 · C: 5/8",
+    "right": "5: 5 · 6: 35 · 7: 5/8",
     "mistake": "Writing 6: counting the lines."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is half of 70?",
    "look_for": {
-    "right": "A: 5 · B: 35 · C: 5/8",
-    "mistake": "Writes 30 for B: halves 6 tens and forgets the last ten."
+    "right": "5: 5 · 6: 35 · 7: 5/8",
+    "mistake": "Writes 30 for problem 6: halves 6 tens and forgets the last ten."
    }
   },
   {

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 60 when we count in 10s?",
    "look_for": {
-    "right": "A: 70 · B: 10 · C: 4",
+    "right": "5: 70 · 6: 10 · 7: 4",
     "mistake": "Writing 61: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many intervals are from 0 to 20?",
    "look_for": {
-    "right": "A: 70 · B: 10 · C: 4",
+    "right": "5: 70 · 6: 10 · 7: 4",
     "mistake": "Counting 5 marks instead of 4 spaces."
    }
   },

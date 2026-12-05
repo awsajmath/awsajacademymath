@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many days are in 1 week?",
    "look_for": {
-    "right": "A: 7 · B: 12 · C: 48",
+    "right": "5: 7 · 6: 12 · 7: 48",
     "mistake": "Writing 5: only the school days."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 24 + 24?",
    "look_for": {
-    "right": "A: 7 · B: 12 · C: 48",
-    "mistake": "Says 24 for B: mixes up hours in a day with numbers on the clock."
+    "right": "5: 7 · 6: 12 · 7: 48",
+    "mistake": "Says 24 for problem 6: mixes up hours in a day with numbers on the clock."
    }
   },
   {

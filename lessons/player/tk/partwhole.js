@@ -12,12 +12,36 @@
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const { isQ, num, fin, fmtU } = W1;
-  const W = 820;
+  // the model laid out for its room (Tim, 4 Dec: the picture fills the tool area): the circles keep their size and the
+  // spread of the parts (sp) and the drop to them (dy) stretch to the room's shape; the facts go under the model or beside
+  // it, whichever draws the whole picture bigger (kept on s._fit, not saved)
+  const M = 8, FW = 400;
   function solved(s) { return W1.solvePW(s.whole, s.parts, s.st); }
-  function geo(s) {
-    const n = s.parts.length, cx = W / 2, sp = n <= 2 ? 330 : n === 3 ? 250 : 190, pr = n > 3 ? 72 : 82, wr = 94;
-    const xs = s.parts.map((_, i) => cx + (i - (n - 1) / 2) * sp), fy = 470, nf = facts(s).length, fh = nf ? Math.ceil(nf / 2) * 78 + 20 : 0;
-    return { n, cx, wy: 112, py: 346, pr, wr, xs, fy, H: (nf ? fy + fh : 452) };
+  function geo(s, f) {
+    f = f || s._fit || {};
+    const n = s.parts.length, pr = n > 3 ? 72 : 82, wr = 94, sp0 = 2 * pr + 40, dy0 = wr + pr + 50;
+    const sp = Math.max(sp0, f.sp || (n <= 2 ? 330 : n === 3 ? 250 : 190)), dy = Math.max(dy0, f.dy || 234);
+    const mw = Math.max(2 * wr, (n - 1) * sp + 2 * pr) + 2 * M, mh = 2 * wr + dy - wr + pr + 2 * M;
+    const nf = facts(s).length, beside = nf > 0 && !!f.beside, fc = nf > 4 ? 2 : 1;
+    const VW = !nf ? mw : beside ? mw + 20 + fc * (FW + 12) : Math.max(mw, 720), VH = !nf ? mh : beside ? Math.max(mh, Math.ceil(nf / fc) * 78) : mh + 16 + Math.ceil(nf / 2) * 78;
+    const cx = beside ? mw / 2 : VW / 2, wy = M + wr + (beside ? (VH - mh) / 2 : 0), py = wy + dy;
+    const xs = s.parts.map((_, i) => cx + (i - (n - 1) / 2) * sp);
+    return { n, cx, wy, py, pr, wr, xs, sp, dy, sp0, dy0, mw, mh, nf, fc, beside, fy: M + mh + 8, VW, VH, H: VH };
+  }
+  function fitRoom(ctx) {
+    const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+    const set = f => Object.defineProperty(s, '_fit', { value: f, writable: true, configurable: true, enumerable: false });
+    if (!(rm.w > 40 && rm.h > 40)) return set({});
+    const k = f => { const G = geo(s, f); return Math.min(rm.w / G.VW, rm.h / G.VH); };
+    let best = null, bk = 0;
+    [false, true].forEach(beside => {
+      const G0 = geo(s, { beside, sp: 1, dy: 1 }), f = { beside, sp: G0.sp0, dy: G0.dy0 }, k0 = k(f);
+      // then the spare width spreads the parts, the spare height drops them lower (the circles stay as big)
+      for (let i = 0; i < 60 && k(Object.assign({}, f, { sp: f.sp + 10 })) >= k0 * 0.995; i++) f.sp += 10;
+      for (let i = 0; i < 40 && k(Object.assign({}, f, { dy: f.dy + 10 })) >= k0 * 0.995; i++) f.dy += 10;
+      if (k0 > bk * 1.05) { bk = k0; best = f; }
+    });
+    set(best);
   }
   const txt = (s, v) => typeof v === 'number' ? fmtU(v, s.unit) : String(v == null ? '' : v);
   function facts(s) {
@@ -69,20 +93,31 @@
     shows(ctx) { const s = ctx.s, out = []; KEYS(s).forEach(k => { if (!this.hidden(ctx, k)) out.push(txt(s, this.val(s, k))); }); facts(s).forEach((f, i) => { if (ctx.shown('f' + i)) out.push(f); }); return out; },
     // a number that is the problem's answer (not one it gives) becomes a "?" (worked out from the others)
     hideAnswer(cfg, A) { const q = v => v != null && !isQ(v) && A.hit(num(v)); if (q(cfg.whole)) cfg.whole = '?'; if (Array.isArray(cfg.parts)) cfg.parts = cfg.parts.map(v => q(v) ? '?' : v); return cfg; },
-    // Show steps: how each "?" is worked out from the others
+    // Show steps (Tim, 4 Dec): one circle a step, lit, with its number and the running result; the last step is the answer
     steps(ctx) {
-      const s = ctx.s, S = solved(s), ps = S.parts.map(p => txt(s, p.v)), w = txt(s, S.whole.v);
-      return KEYS(s).filter(k => this.isQk(s, k)).map(k => ({ say: k === 'w' ? `${ps.join(' + ')} = ${w}` : `${w} − ${ps.filter((_, i) => 'p' + i !== k).join(' − ')} = ${txt(s, this.val(s, k))}`, run: X => { X.rev[k] = true; } }));
+      const s = ctx.s, S = solved(s), T = v => txt(s, v), N = k => num(this.val(s, k)), C = k => `[data-c="${k}"] > circle.pw-c`, out = [];
+      const ps = KEYS(s).slice(1), all = X => { KEYS(s).forEach(k => { X.rev[k] = true; }); };
+      if (this.isQk(s, 'w')) {
+        let tot = 0;
+        ps.forEach((k, i) => { const was = tot; tot += N(k); out.push({ say: i ? `${T(N(k))}. ${T(was)} + ${T(N(k))} = ${T(tot)}.` : `${T(N(k))}.`, hi: C(k), run: X => { X.rev[k] = true; } }); });
+        out.push({ say: `The whole is ${T(S.whole.v)}.`, hi: C('w'), run: all });
+      } else {
+        let left = N('w');
+        out.push({ say: `The whole is ${T(S.whole.v)}.`, hi: C('w'), run: X => { X.rev.w = true; } });
+        ps.filter(k => !this.isQk(s, k)).forEach(k => { const was = left; left -= N(k); out.push({ say: `${T(N(k))}. ${T(was)} − ${T(N(k))} = ${T(left)} left.`, hi: C(k), run: X => { X.rev[k] = true; } }); });
+        const qs = ps.filter(k => this.isQk(s, k));
+        out.push({ say: qs.length === 1 ? `The missing part is ${T(this.val(s, qs[0]))}.` : `The missing parts are ${qs.map(k => T(this.val(s, k))).join(' and ')}.`, hi: qs.map(C), run: all });
+      }
+      return out;
     },
     summary: ctx => { const s = ctx.s, S = solved(s); return { whole: S.whole.v, parts: S.parts.map(p => p.v), facts: s.facts, counters: s.ctr, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     hidden(ctx, k) { return (this.isQk(ctx.s, k) || ctx.s.hid[k]) && !ctx.shown(k); },
     draw(ctx) {
       // the facts go under the model or beside it, whichever lets the whole picture show bigger in its room (tool_read):
       // the model is never shrunk to make room for the facts; text grows with A− / A+ (tz)
+      fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), S = solved(s), sel = ctx.sel || {}, tz = ctx.z || 1, FS = facts(s), nf = FS.length;
-      const fc = nf > 4 ? 2 : 1, FW = 400, side = { W: W + 20 + fc * (FW + 12), H: Math.max(452, 40 + Math.ceil(nf / fc) * 78) }, below = { W, H: G.H }, rm = ctx.room();
-      const sc = L => Math.min(rm.w / L.W, (rm.h > 40 ? rm.h : 1e9) / L.H);
-      const beside = nf > 0 && rm.w > 60 && sc(side) > sc(below) * 1.05, VW = beside ? side.W : W, VH = beside ? side.H : G.H;
+      const { fc, beside, VW, VH } = G;
       let g = '';
       const edge = (x1, y1, r1, x2, y2, r2) => { const d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d; return `<line class="pw-link" x1="${x1 + ux * r1}" y1="${y1 + uy * r1}" x2="${x2 - ux * r2}" y2="${y2 - uy * r2}"/>`; };
       G.xs.forEach(x => { g += edge(G.cx, G.wy, G.wr, x, G.py, G.pr); });
@@ -101,8 +136,8 @@
       S.parts.forEach((p, i) => { g += circ('p' + i, G.xs[i], G.py, G.pr, p); });
       const ff = Math.min(46, 32 * tz);
       FS.forEach((f, i) => {
-        const rows = Math.ceil(nf / fc), x = beside ? W + 20 + Math.floor(i / rows) * (FW + 12) : i % 2 ? W / 2 + 12 : 40,
-          y = beside ? Math.max(20, (VH - rows * 78) / 2) + (i % rows) * 78 : G.fy + Math.floor(i / 2) * 78, w = beside ? FW : W / 2 - 52, on = ctx.shown('f' + i);
+        const rows = Math.ceil(nf / fc), x = beside ? G.mw + 20 + Math.floor(i / rows) * (FW + 12) : i % 2 ? VW / 2 + 6 : M,
+          y = beside ? (VH - rows * 78 + 14) / 2 + (i % rows) * 78 : G.fy + Math.floor(i / 2) * 78, w = beside ? FW : VW / 2 - 6 - M, on = ctx.shown('f' + i);
         g += `<g data-fact="${i}"><rect class="pw-fact${on ? '' : ' q'}" x="${x}" y="${y}" width="${w}" height="64" rx="14"/>` + W1.textSVG(x + w / 2, y + 32, on ? f : '?', on ? W1.fitSize(f, w, ff) : 36 * Math.min(tz, 1.3), on ? 't-ink' : 'qtxt') + '</g>';
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${VH}" xmlns="${NS}" role="img" aria-label="Part-whole model">${g}</svg>`;

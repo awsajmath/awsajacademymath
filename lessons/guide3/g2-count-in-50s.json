@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 20 when we count in 5s?",
    "look_for": {
-    "right": "A: 25 · B: 100 · C: 500",
+    "right": "5: 25 · 6: 100 · 7: 500",
     "mistake": "Writing 21: adding 1."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 50 + 50?",
    "look_for": {
-    "right": "A: 25 · B: 100 · C: 500",
-    "mistake": "Writes 55 for B: adds 5, not 50."
+    "right": "5: 25 · 6: 100 · 7: 500",
+    "mistake": "Writes 55 for problem 6: adds 5, not 50."
    }
   },
   {

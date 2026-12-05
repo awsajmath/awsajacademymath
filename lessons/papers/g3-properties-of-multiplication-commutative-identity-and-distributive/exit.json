@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Properties of multiplication: commutative, identity and distributive",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Properties_of_multiplication-exit-1",
+   "n": 1,
+   "prompt": "Split 7 rows of 4. Find 7 × 4.",
+   "kind": "text",
+   "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
+   "read_aloud": "Say: \"Split 7 rows of 4. Find 7 × 4.\" Point to the picture.",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Properties of multiplication: commutative, identity and distributive",
+    "url": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+    "problem": "Exit 1"
+   },
+   "answer": "(5 × 4) + (2 × 4) = 20 + 8 = 28",
+   "answer_full": "(5 × 4) + (2 × 4) = 20 + 8 = 28",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 284\" width=\"164\" height=\"284\"><circle cx=\"22\" cy=\"22\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"22\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"22\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"22\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"62\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"62\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"62\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"62\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"102\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"102\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"102\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"102\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"142\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"142\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"142\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"142\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"182\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"182\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"182\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"182\" r=\"16\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"222\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"222\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"222\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"222\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"262\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"62\" cy=\"262\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"102\" cy=\"262\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"142\" cy=\"262\" r=\"16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"0\" y1=\"202.0\" x2=\"164\" y2=\"202.0\" stroke=\"#d12f2f\" stroke-width=\"2.6\" stroke-dasharray=\"7 5\"/></svg>",
+   "work": "<p class=\"frame\">7 × 4 = (5 × 4) + (2 × 4) = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "Split 7 rows of 4.",
+    "ell": "Read aloud. Frame: “5 rows of 4 and 2 rows of 4.”",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G3_Properties_of_multiplication-exit-2",
+   "n": 2,
+   "prompt": "4 × (7 + 5) = 48. Do not work it out. Complete.",
+   "kind": "number",
+   "answer_line": "(4 × 7) + (4 × 5) = ___",
+   "read_aloud": "Say: \"4 × (7 + 5) = 48. Do not work it out. Complete.\"",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Properties of multiplication: commutative, identity and distributive",
+    "url": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+    "problem": "Exit 2"
+   },
+   "answer": "48",
+   "answer_full": "48",
+   "work": "<p class=\"big\">(4 × 7) + (4 × 5) = <span class=\"box sm\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we use the distributive property without working it out.",
+    "ell": "Read the brackets aloud: “4 times 7 plus 5.”",
+    "tier2": "Read aloud; give a 4 by 12 grid to split."
+   }
+  }
+ ]
+}

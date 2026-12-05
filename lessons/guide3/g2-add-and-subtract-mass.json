@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 + 900?",
    "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
+    "right": "5: 1,000 · 6: 300 · 7: 1,000 g",
     "mistake": "Writing 1,100 or 910 for 100 + 900."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the difference between 400 and 700?",
    "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
+    "right": "5: 1,000 · 6: 300 · 7: 1,000 g",
     "mistake": "Adding to get 1,100 for the difference."
    }
   },

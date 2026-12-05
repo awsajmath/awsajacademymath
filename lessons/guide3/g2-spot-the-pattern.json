@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 800 − 300?",
    "look_for": {
-    "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writes 5 for B: does 8 − 3 and forgets the hundreds."
+    "right": "5: 60 · 6: 500 · 7: 70",
+    "mistake": "Writes 5 for problem 6: does 8 − 3 and forgets the hundreds."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 20 more than 50?",
    "look_for": {
-    "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writes 52 for C: adds 2 ones, not 2 tens."
+    "right": "5: 60 · 6: 500 · 7: 70",
+    "mistake": "Writes 52 for problem 7: adds 2 ones, not 2 tens."
    }
   },
   {

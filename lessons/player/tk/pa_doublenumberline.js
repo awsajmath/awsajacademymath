@@ -162,13 +162,18 @@
       def.putPair(s, p, 0, to, true);
     },
     // Show steps: the rule, then each "?" worked out with it
+    // Show steps: a link we know, lit, gives the rule; then each link with a "?", lit, worked out with the rule
     steps(ctx) {
       const s = ctx.s, r = rule(s), qs = s.pairs.filter(p => p.tq || p.bq); if (!qs.length) return [];
-      const T = s.top, B = s.bot, out = [{ say: `The rule: ${T.lab || 'top'} ${r} = ${B.lab || 'bottom'}`, run: S => { S.rev.rule = true; } }];
+      const T = s.top, B = s.bot, ok = /^[×÷+−-]/.test(r), link = p => [`[data-pair="${p.id}"]`, `[data-pv="${p.id}_0"]`, `[data-pv="${p.id}_1"]`];
+      const known = s.pairs.find(p => !p.tq && !p.bq && !(Math.abs(p.t - T.a) < 1e-9 && Math.abs(p.b - B.a) < 1e-9)) || s.pairs.find(p => !p.tq && !p.bq);
+      const kt = known ? `${txt(T, pv(s, known, 0))} ${T.lab} = ${txt(B, pv(s, known, 1))} ${B.lab}`.replace(/\s+/g, ' ').trim() : '';
+      const out = [known ? { say: ok ? `${kt}. ${txt(T, pv(s, known, 0))} ${r} = ${txt(B, pv(s, known, 1))}: the rule is ${r}` : `${kt}: the rule is ${T.lab || 'top'} ${r} = ${B.lab || 'bottom'}`, hi: link(known), run: S => { S.rev.rule = true; } }
+        : { say: `The rule: ${T.lab || 'top'} ${r} = ${B.lab || 'bottom'}`, hi: '[data-line]', run: S => { S.rev.rule = true; } }];
       qs.slice(0, 9).forEach(p => {
-        const a = txt(T, pv(s, p, 0)), b = txt(B, pv(s, p, 1)), k = qk(p, p.bq ? 1 : 0), ok = /^[×÷+−-]/.test(r);
+        const a = txt(T, pv(s, p, 0)), b = txt(B, pv(s, p, 1)), k = qk(p, p.bq ? 1 : 0);
         const say = !ok ? `${a} ${T.lab} = ${b} ${B.lab}` : p.bq ? `${a} ${r} = ${b}, so ${a} ${T.lab} = ${b} ${B.lab}` : `${b} ${inv(r)} = ${a}, so ${b} ${B.lab} = ${a} ${T.lab}`;
-        out.push({ say: say.replace(/\s+/g, ' ').trim(), run: S => { S.rev[k] = true; } });
+        out.push({ say: say.replace(/\s+/g, ' ').trim(), hi: link(p), run: S => { S.rev[k] = true; } });
       });
       return out;
     },

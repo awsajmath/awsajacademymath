@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 50 dh + 30 dh?",
    "look_for": {
-    "right": "A: 85 dh · B: 80 dh · C: QR 7",
+    "right": "5: 85 dh · 6: 80 dh · 7: QR 7",
     "mistake": "Writing 3 for the coins: counting them, not their value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is QR 4 + QR 3?",
    "look_for": {
-    "right": "A: 85 dh · B: 80 dh · C: QR 7",
+    "right": "5: 85 dh · 6: 80 dh · 7: QR 7",
     "mistake": "Writes QR 43: puts the 4 and the 3 side by side."
    }
   },

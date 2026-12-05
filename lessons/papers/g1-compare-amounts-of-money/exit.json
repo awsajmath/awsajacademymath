@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare amounts of money",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Compare_amounts_of_money-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "QR 4 and 15 dh ___ QR 7 and 15 dh\nQR 8 and 30 dh ___ QR 8 and 3 dh",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Compare amounts of money",
+    "url": "lessons/g1-compare-amounts-of-money/",
+    "problem": "Exit 1"
+   },
+   "answer": "<; >",
+   "answer_full": "<; >",
+   "work": "<p class=\"big\">QR 4 and 15 dh <span class=\"box sm\"></span> QR 7 and 15 dh</p><p class=\"big\">QR 8 and 30 dh <span class=\"box sm\"></span> QR 8 and 3 dh</p>",
+   "teacher": {
+    "introduce": "In this problem we compare riyals and dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Compare_amounts_of_money-exit-2",
+   "n": 2,
+   "prompt": "Sara has 30 dh. Ali has QR 3. Circle who has more.",
+   "kind": "text",
+   "answer_line": "Sara Ali",
+   "read_aloud": "Say: \"Sara has 30 dh. Ali has QR 3. Circle who has more.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Compare amounts of money",
+    "url": "lessons/g1-compare-amounts-of-money/",
+    "problem": "Exit 2"
+   },
+   "answer": "Ali (a riyal is worth more than a dirham)",
+   "answer_full": "Ali (a riyal is worth more than a dirham)",
+   "work": "<p class=\"choices\"><span class=\"ch\">Sara</span><span class=\"ch\">Ali</span></p>",
+   "teacher": {
+    "introduce": "In this problem we look at the units.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

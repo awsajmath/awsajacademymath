@@ -148,17 +148,19 @@ def mbar(total, parts, w=620, h=64, fs=26, cols=(BLUE, YEL, GRN, PNK)):
         b += f'<rect x="{w / 2 - 50:.1f}" y="2" width="100" height="40" rx="5" fill="white" stroke="#555" stroke-width="2"/>'
     else:
         b += T(w / 2, y0 - 28, total, fs)
-    x = x0
+    x, below = x0, False
     for i, (sh, lab) in enumerate(parts):
         pw = (w - 2 * x0) * sh / tot
         b += f'<rect x="{x:.1f}" y="{y0}" width="{pw:.1f}" height="{h}" fill="{cols[i % len(cols)]}" stroke="{INK}" stroke-width="2.4"/>'
         if lab == "?":
             bw = min(pw - 14, 100)
             b += f'<rect x="{x + (pw - bw) / 2:.1f}" y="{y0 + 10}" width="{bw:.1f}" height="{h - 20}" rx="4" fill="white" stroke="#555" stroke-width="2"/>'
+        elif len(str(lab)) * fs * 0.56 > pw - 8:      # too wide for its part ("200 mL" in 1 tenth): write it under the bar
+            b += T(x + pw / 2, y0 + h + fs + 4, lab, fs); below = True
         else:
             b += T(x + pw / 2, y0 + h / 2 + fs * 0.36, lab, fs)
         x += pw
-    s = svg._svg(w, y0 + h + 8, b)
+    s = svg._svg(w, y0 + h + 8 + (fs + 8 if below else 0), b)
     return W(s) if (total == "?" or any(l == "?" for _, l in parts)) else s
 
 

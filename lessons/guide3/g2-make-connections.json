@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 8 − 3?",
    "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
+    "right": "5: 5 · 6: 10 tens · 7: 20",
     "mistake": "Writing 11 for 8 − 3: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the missing number in 120 = 100 + ___?",
    "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
-    "mistake": "C: writes 2: forgets that the 2 in 120 means 2 tens."
+    "right": "5: 5 · 6: 10 tens · 7: 20",
+    "mistake": "7: writes 2: forgets that the 2 in 120 means 2 tens."
    }
   },
   {

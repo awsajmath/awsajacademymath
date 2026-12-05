@@ -7,7 +7,7 @@
    across the parts to shade them (from a shaded part it unshades). Under the picture: the mixed number and the improper
    fraction (a "?" when it is the question: tap it to show it), Parts in a whole − / +, Wholes − / + (hold to go faster).
    Behind the gear: Squares | Circles, Fill every whole, Clear. The wholes sit in as many rows as draw them biggest in the
-   room (fluid). Show steps: count the full wholes and the parts left over (or all the parts), then the answer. */
+   room (fluid). Show steps: one whole lit a step with the parts so far, then the parts left over and the answer. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W3 = window.AwsajW3; if (!TK || !W1 || !W3) return;
@@ -66,17 +66,26 @@
       else if (cfg.whole == null && n > d && A.hit(Math.floor(n / d))) cfg.show = 'improper';
       return cfg;
     },
-    // Show steps: the full wholes and the parts left over (or all the parts), then the reading that is the question
+    // Show steps (Tim, 4 Dec): one whole lit a step with the parts (or wholes) so far ("4 + 4 = 8 parts"), then the parts left
+    // over, with the answer. Circles with one reading: each shaded part lit in turn (1/4, 2/4, 3/4)
     steps(ctx) {
       const s = ctx.s, c = cnt(s), d = s.d, w = Math.floor(c / d), r = c % d;
-      if (s.reading) return [{ say: `${pl(d, 'part')} make 1 whole`, run: () => { } }, { say: `${c} of ${d} parts are shaded: ${c}/${d}`, run: S => { S.rev.fr = true; } }];
-      const one = { say: `${pl(d, 'part')} make 1 whole`, run: () => { } };
-      if (!ctx.shown('mx') || ctx.shown('im')) return [one,
-        { say: `${c} parts shaded: ${w} full whole${w === 1 ? '' : 's'}${r ? ` and ${r} part${r === 1 ? '' : 's'} left over` : ''}`, run: () => { } },
-        { say: `${c}/${d} = ${mxT(c, d)}`, run: S => { S.rev.mx = true; S.rev.im = true; } }];
-      return [one,
-        { say: `${w} whole${w === 1 ? '' : 's'} = ${w} × ${d} = ${w * d} parts`, run: () => { } },
-        { say: `${w * d} + ${r} = ${c} parts: ${mxT(c, d)} = ${c}/${d}`, run: S => { S.rev.im = true; } }];
+      const parts = (a, b) => { const l = []; for (let i = a; i < b; i++) l.push(`[data-part="${i}"] > *`); return l; };
+      if (s.reading) {
+        const on = s.on.map((x, i) => x ? i : -1).filter(i => i >= 0), k = Math.max(1, Math.ceil(on.length / 9)), out = [];
+        for (let i = 0; i < on.length; i += k) { const n = Math.min(on.length, i + k), last = n === on.length;
+          out.push({ say: `${n - i === 1 ? '1 part' : `${n - i} parts`}: ${n}/${d}${last ? `. ${c} of ${d} parts are shaded` : ''}`, run: S => { if (last) S.rev.fr = true; }, hi: on.slice(i, n).map(j => `[data-part="${j}"] > *`) }); }
+        return out.length ? out : [{ say: `0 of ${d} parts are shaded: 0/${d}`, run: S => { S.rev.fr = true; } }];
+      }
+      const toMx = !ctx.shown('mx') && ctx.shown('im'), fin = toMx ? `${c}/${d} = ${mxT(c, d)}` : `${mxT(c, d)} = ${c}/${d}`, out = [];
+      const rev = S => { S.rev.mx = true; S.rev.im = true; };
+      for (let k = 0; k < w; k++) {
+        const last = k === w - 1 && !r;
+        out.push({ say: `Whole ${k + 1}: ${pl(d, 'part')}${toMx ? `. ${pl(k + 1, 'whole')}` : k ? `. ${k * d} + ${d} = ${(k + 1) * d} parts` : ''}${last ? `. ${fin}` : ''}`,
+          run: S => { if (last) rev(S); }, hi: `.mf-edge[data-whole="${k}"]` });
+      }
+      if (r) out.push({ say: `${pl(r, 'part')} left over. ${toMx ? `${pl(w, 'whole')} and ${r}/${d}` : w ? `${w * d} + ${r} = ${c} parts` : pl(r, 'part')}. ${fin}`, run: rev, hi: parts(w * d, c) });
+      return out.length ? out : [{ say: fin, run: rev }];
     },
     reshape(s, d, nW) { const c = Math.min(cnt(s), nW * d); s.d = d; s.nW = nW; s.on = Array.from({ length: nW * d }, (_, i) => i < c); s.col = {}; },
     summary: ctx => { const s = ctx.s, c = cnt(s); return { den: s.d, wholes: s.nW, shaded: c, whole: Math.floor(c / s.d), num: c % s.d, shape: s.shape, reading: s.reading, on: s.on.map(x => x ? 1 : 0).join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -108,7 +117,7 @@
       }
       for (let k = 0; k < s.nW; k++) {
         const [x, y] = G.at(k), full = s.on.slice(k * s.d, k * s.d + s.d).every(Boolean);
-        g += s.shape === 'square' ? `<rect class="mf-edge${full ? ' whole' : ''}" x="${x}" y="${y}" width="${G.S}" height="${G.S}"/>` : `<circle class="mf-edge${full ? ' whole' : ''}" cx="${x + G.S / 2}" cy="${y + G.S / 2}" r="${G.S / 2 - 2}"/>`;
+        g += s.shape === 'square' ? `<rect class="mf-edge${full ? ' whole' : ''}" data-whole="${k}" x="${x}" y="${y}" width="${G.S}" height="${G.S}"/>` : `<circle class="mf-edge${full ? ' whole' : ''}" data-whole="${k}" cx="${x + G.S / 2}" cy="${y + G.S / 2}" r="${G.S / 2 - 2}"/>`;
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction pieces, ${cnt(s)} parts shaded">${g}</svg>`;
       size(ctx, G.W, G.H);

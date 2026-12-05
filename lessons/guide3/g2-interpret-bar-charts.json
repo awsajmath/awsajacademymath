@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 30 when we count in 10s?",
    "look_for": {
-    "right": "A: 40 · B: 20 · C: 7",
+    "right": "5: 40 · 6: 20 · 7: 7",
     "mistake": "Writing 31: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 50 − 30?",
    "look_for": {
-    "right": "A: 40 · B: 20 · C: 7",
+    "right": "5: 40 · 6: 20 · 7: 7",
     "mistake": "Writing 80: adding."
    }
   },

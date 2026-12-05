@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 18 when we count in 3s?",
    "look_for": {
-    "right": "A: 21 · B: 15 · C: 4",
+    "right": "5: 21 · 6: 15 · 7: 4",
     "mistake": "Writes 19: adds 1, not 3."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 5 × 3?",
    "look_for": {
-    "right": "A: 21 · B: 15 · C: 4",
+    "right": "5: 21 · 6: 15 · 7: 4",
     "mistake": "Writes 8 for 5 × 3: adds."
    }
   },

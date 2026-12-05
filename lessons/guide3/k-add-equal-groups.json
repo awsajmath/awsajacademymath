@@ -11,7 +11,7 @@
   {"n": 9, "say": "Each rod is 10 cubes.", "ask": "What is 10 + 10 + 10?", "look_for": {"right": "30", "mistake": "Writes 3: counts the rods, not the cubes."}},
   {"n": 10, "say": "Let's match a number sentence to a picture.", "ask": "Which one is the picture for 3 + 3?", "look_for": {"right": "B", "mistake": "Circles A: 3 plates of 2 also make 6."}},
   {"n": 11, "say": "Let's add 5 groups of 2.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "10", "mistake": "Writes 8 (misses a plate)."}},
-  {"n": 12, "say": "Let's check Jack's sentence.", "ask": "Is Jack right?", "look_for": {"right": "False. The groups are not equal. 2 + 3 + 2 + 2 = 9.", "mistake": "Circles True: does not see the plate with 3."}},
+  {"n": 12, "say": "Let's finish this one together.", "ask": "What is the answer?", "look_for": {"right": "False. The groups are not equal. 2 + 3 + 2 +", "mistake": "Guesses without looking at the picture."}},
   {"n": 13, "say": "Count in 2s.", "ask": "What is 2 + 2 + 2 + 2?", "look_for": {"right": "8", "mistake": "Writes 4: counts the groups, not in 2s."}},
   {"n": 14, "say": "Count in 5s.", "ask": "What is 5 + 5?", "look_for": {"right": "10", "mistake": "Writes 55: puts the two 5s side by side."}},
   {"n": 15, "say": "Count in 10s.", "ask": "What is 10, 20, 30, then?", "look_for": {"right": "40", "mistake": "Writes 4: counts the groups, not in 10s."}},
@@ -23,6 +23,6 @@
   {"n": 21, "say": "Let's compare 2 number sentences.", "ask": "Is Tiny right?", "look_for": {"right": "True. Both make 20.", "mistake": "Circles False: thinks more groups make more."}},
   {"n": 22, "say": "Let's count 7 groups of 5 in 5s.", "ask": "How many in all?", "look_for": {"right": "35", "mistake": "Writes 12: adds 7 and 5."}},
   {"n": 23, "say": "Let's count the fingers in 5s.", "ask": "How many fingers in all?", "look_for": {"right": "20", "mistake": "Writes 4: counts the hands, not the fingers."}},
-  {"n": 24, "say": "Let's check Jack's sentence.", "ask": "Is Jack right?", "look_for": {"right": "False. The groups are not equal. 2 + 3 + 2 + 2 = 9.", "mistake": "Circles True: does not see the plate with 3."}},
+  {"n": 24, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "False. The groups are not equal. 2 + 3 + 2 +", "mistake": "Guesses without looking at the picture."}},
   {"n": 25, "say": "Let's add 5 groups of 2.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "10", "mistake": "Writes 8 (misses a plate)."}}
  ]}

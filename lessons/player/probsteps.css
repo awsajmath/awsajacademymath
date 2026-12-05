@@ -1,0 +1,90 @@
+/* probsteps (probsteps.js): step by step on the problem. Color key: lessons/player/PROBSTEPS.md.
+   In place the layer covers its problem (a slide: below the title bar); --psu = one screen px in the layer's own px, so
+   the buttons are at least 46 px on screen; --psf = the words' size (follows the problem's size). */
+.ps-btn{color:#7A4A00}
+.ps-btn.ps-wait{opacity:.55;cursor:progress}
+/* our own corner (problems with steps but no Regenerate buttons): the same look and place as regenbtns.css */
+.psb{--rgu:1;position:absolute;z-index:3;display:flex;gap:calc(6px * var(--rgu));font-family:Lexend,Andika,sans-serif;line-height:1}
+.psb.psb-slide{right:calc(12px * var(--rgu));flex-direction:column}
+.psb.psb-cell{top:calc(8px * var(--rgu));right:calc(8px * var(--rgu));flex-direction:column}
+.psb.psb-row{position:relative;flex:none;margin-left:auto;align-self:center}
+.ps-host-cell{position:relative}
+body:not(.fill) .ps-host-cell{padding-right:calc(var(--psw, 0px) + 10px)}
+body.fill .fillcell.ps-host-cell>.fillarea{right:calc(var(--psw, 0px) + 10px)}
+/* More > Problem buttons off hides every corner button, Steps too (the same switch) */
+html.rg-off .psb{display:none!important}
+@media print{.psb,.ps-btn,.ps-layer,#pspop{display:none!important}}
+
+/* the steps view */
+.ps-layer{--psu:1;--psf:30px;--now:#C98A00;--nowfill:#FFE08A;--nowtext:#6E4300;--res:#2E7D32;--given:#1565C0;--carry:#D32F2F;--done:#5F6B7A;
+  box-sizing:border-box;display:flex;flex-direction:column;background:#fff;color:#111;font:400 var(--psf)/1.3 Andika,Lexend,sans-serif;text-align:left}
+.ps-layer.ps-inplace{position:absolute;inset:0;z-index:5;border:calc(4px * var(--psu)) solid var(--now);border-radius:12px;box-shadow:0 0 0 calc(3px * var(--psu)) rgba(201,138,0,.25)}
+section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-radius:0}
+.ps-playing>.rgb,.ps-playing>.psb{visibility:hidden}
+.ps-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(6px * var(--psu)) calc(14px * var(--psu));background:#FFF6D6;border-bottom:2px solid #F0D58A;
+  font:700 calc(var(--psf) * .8) Lexend,Andika,sans-serif;color:#5A3A00}
+.ps-head small{font-weight:400;color:#5F4A20;margin-left:.5em}
+/* part tabs: done ✓ light, the current part filled in its color, then Check */
+.ps-tabs{flex:none;display:flex;flex-wrap:wrap;gap:calc(8px * var(--psu));padding:calc(8px * var(--psu)) calc(14px * var(--psu)) 0}
+.ps-tab{display:inline-flex;align-items:center;gap:.3em;font:700 calc(var(--psf) * .72) Lexend,Andika,sans-serif;padding:.3em .8em;border-radius:.5em;background:#EEF1F5;color:#4A5563;border:2px solid transparent}
+.ps-tab .ps-tick{display:none}
+.ps-tab.ps-done{background:#E8EEF8;color:var(--pc,#1565C0);border-color:currentColor}
+.ps-tab.ps-done .ps-tick{display:inline}
+.ps-tab.ps-on{background:var(--pc,#555);color:#fff;border-color:var(--pc,#555)}
+.ps-tab.ps-tab-check.ps-on{background:#2E7D32;border-color:#2E7D32}
+.ps-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:calc(8px * var(--psu)) calc(18px * var(--psu)) calc(12px * var(--psu));scroll-behavior:smooth}
+.ps-q{display:flex;align-items:center;gap:1em;font-size:calc(var(--psf) * 1.08);margin:0 0 .3em}
+.ps-q .ps-qt{flex:1}
+.ps-q .ps-qpic{flex:none;max-height:calc(var(--psf) * 4);max-width:30%;width:auto;height:auto}
+.ps-r-given{color:var(--given);text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.15em}
+.ps-r-res{color:var(--res);border:.08em solid var(--res);border-radius:.25em;padding:0 .2em}
+.ps-r-carry{color:var(--carry);border-bottom:.1em dotted var(--carry)}
+.ps-parts{display:flex;flex-direction:column;gap:.1em}
+.ps-part{position:relative;border-left:.25em solid var(--pc,#1565C0);padding-left:.5em;margin:.1em 0}
+.ps-part.ps-was{opacity:.62}
+.ps-part.ps-was .ps-pt{color:var(--done)}
+.ps-pt{font:700 calc(var(--psf) * .78) Lexend,Andika,sans-serif;color:var(--pc,#1565C0)}
+.ps-vis{display:block}
+.ps-svg{display:block;width:100%;height:auto;max-height:calc(var(--psf) * 10);margin:0 auto}
+.ps-multi .ps-svg{max-height:calc(var(--psf) * 4)}
+.ps-multi .ps-part.ps-was .ps-svg{max-height:calc(var(--psf) * 2.8)}
+.ps-svg text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.ps-svg rect+text{stroke-width:0}
+.ps-carry{font:700 calc(var(--psf) * .7)/1.1 Lexend,Andika,sans-serif;color:var(--res);border-left:.15em dashed var(--res);margin:-.4em 0 0 50%;padding:0 .4em}
+.ps-check{border-left-color:var(--res)}
+.ps-check .ps-pt{color:var(--res)}
+/* the notes: earlier ones muted, the one shown now marked (gold bar, number badge filled) */
+.ps-notes{list-style:none;margin:.3em 0 0;padding:0;display:flex;flex-direction:column;gap:.2em}
+.ps-note{display:flex;align-items:baseline;gap:.5em;padding:.25em .5em;border-radius:.3em;color:var(--done);font-size:calc(var(--psf) * .85)}
+.ps-note .ps-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:1.5em;height:1.5em;border-radius:50%;border:2px solid currentColor;font:700 .8em Lexend,sans-serif}
+.ps-note .ps-w{flex:1}
+.ps-note .ps-c{flex:none;font-weight:700;color:inherit;white-space:nowrap}
+.ps-note.ps-was .ps-r-given,.ps-note.ps-was .ps-r-carry{color:inherit;text-decoration:none;border:0}
+.ps-note.ps-now{color:#111;font-size:var(--psf);background:#FFF6D6;border-left:.25em solid var(--now);animation:psIn .35s ease-out}
+.ps-note.ps-now .ps-n{background:var(--now);border-color:var(--now);color:#fff}
+.ps-note.ps-now .ps-c{color:var(--nowtext)}
+.ps-note.ps-last.ps-now{border-left-color:var(--res);background:#EAF5EA}
+.ps-note.ps-last.ps-now .ps-n{background:var(--res);border-color:var(--res)}
+@keyframes psIn{from{opacity:0;transform:translateY(.3em)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ps-note.ps-now{animation:none}.ps-scroll{scroll-behavior:auto}}
+.ps-svg .ps-now{animation:psDraw .5s ease-out}
+@keyframes psDraw{from{opacity:.2}to{opacity:1}}
+/* Back / Step N of M / Next / Start over / Close */
+.ps-ctl{flex:none;display:flex;align-items:center;justify-content:center;gap:calc(10px * var(--psu));padding:calc(8px * var(--psu));border-top:2px solid #E6E9EF;background:#FAFBFC;flex-wrap:wrap}
+.ps-ctl button,.ps-head .ps-x{display:inline-flex;align-items:center;gap:calc(6px * var(--psu));min-height:calc(48px * var(--psu));min-width:calc(48px * var(--psu));padding:0 calc(16px * var(--psu));
+  font:700 calc(20px * var(--psu)) Lexend,Andika,sans-serif;border-radius:calc(12px * var(--psu));border:calc(2px * var(--psu)) solid #1565C0;background:#fff;color:#1565C0;cursor:pointer;touch-action:manipulation}
+.ps-ctl button .lu,.ps-head .ps-x .lu{width:calc(22px * var(--psu));height:calc(22px * var(--psu));flex:none}
+.ps-ctl .ps-next{background:#1565C0;color:#fff}
+.ps-ctl button:disabled{opacity:.4;cursor:default}
+.ps-ctl button:hover:not(:disabled){filter:brightness(1.08)}
+.ps-ctl button:focus-visible,.ps-head .ps-x:focus-visible{outline:calc(3px * var(--psu)) solid #FFC400;outline-offset:2px}
+.ps-ctl .ps-over,.ps-ctl .ps-x,.ps-head .ps-x{border-color:#5F6B7A;color:#3A4350}
+.ps-of{font:700 calc(20px * var(--psu)) Lexend,Andika,sans-serif;color:#222;min-width:calc(130px * var(--psu));text-align:center}
+/* the full-screen pop-up (a small problem): the big view's look */
+#pspop{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.45);display:flex;align-items:stretch;justify-content:center;padding:12px}
+#pspop .ps-layer{--psf:30px;width:100%;max-width:1340px;border:6px solid #FFC400;border-radius:18px;box-shadow:0 0 30px rgba(255,196,0,.6);overflow:hidden}
+#pspop .ps-head{font-size:24px;min-height:56px;background:#C0392B;color:#fff;border-bottom:0}
+#pspop .ps-head small{color:#FDE7E4}
+#pspop .ps-head .ps-x{background:#fff;color:#C0392B;border-color:#fff}
+#pspop .ps-svg{max-height:calc(100vh - 360px);min-height:120px}
+#pspop .ps-multi .ps-svg,#pspop .ps-layer.ps-multi .ps-svg{max-height:calc((100vh - 400px) / 2)}

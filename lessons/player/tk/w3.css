@@ -149,3 +149,4 @@ html[data-tk-theme="dark"] .wy {
 .wyt .s3-cell { fill: transparent; stroke: none; cursor: grab; } .wyt .s3-cell.act { stroke: var(--line); stroke-width: 2; } .wyt .s3-cell.hi { stroke: var(--accent); stroke-width: 3; }
 .wyt .s3-box { fill: var(--w3-soft); stroke: var(--line); stroke-width: 2; pointer-events: none; }
 .wyt .s3-poly { fill-opacity: .8; stroke: var(--w3-edge); stroke-width: 2.5; stroke-linejoin: round; pointer-events: none; }
+.wyt .gm-num { paint-order: stroke; stroke: var(--win); stroke-width: 6px; stroke-linejoin: round; }   /* the axis numbers over the character (Tim, 4 Dec) */

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many tens does 769 have?",
    "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
+    "right": "5: 6 tens · 6: 4 · 7: 55",
     "mistake": "Says 9 tens: reads the digits from the right."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 79 − 24?",
    "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
+    "right": "5: 6 tens · 6: 4 · 7: 55",
     "mistake": "Writes 103 for 79 − 24: adds."
    }
   },

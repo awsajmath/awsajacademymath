@@ -54,6 +54,7 @@ html.aplus .ap-tab[data-id="support"],html.aplus .ap-mm[data-cmd="go:support"]{d
 html.aplus #guide details.gsplit:not(.g3x){display:block!important}       /* its supports show in More help instead */
 #guide .g3sup{margin:0 0 8px;padding-top:6px;border-top:2px solid #d7dfea;font-family:Andika,sans-serif}
 #guide .g3sh{font:700 12px Lexend,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#4a5a70;margin:0 0 6px}
+html.aplus[data-theme=dark] #guide .g3sh{color:#B8C6DA}
 #guide .g3np{display:flex;align-items:center;gap:10px;border:2px solid #E0A800;border-radius:12px;background:#fff8e1;padding:6px 10px;margin:0 0 8px}
 #guide .g3np-i{font-size:26px;flex:none}
 #guide .g3np-t{flex:1 1 auto;min-width:0}#guide .g3np-t b{display:block;font:700 17px Lexend,sans-serif;color:#14243a}

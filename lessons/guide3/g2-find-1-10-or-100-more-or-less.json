@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 1 more than 49?",
    "look_for": {
-    "right": "A: 50 · B: 60 · C: 241",
-    "mistake": "Writes 410 for A: writes 4 tens and 10 ones without exchanging."
+    "right": "5: 50 · 6: 60 · 7: 241",
+    "mistake": "Writes 410 for problem 5: writes 4 tens and 10 ones without exchanging."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 10 less than 70?",
    "look_for": {
-    "right": "A: 50 · B: 60 · C: 241",
+    "right": "5: 50 · 6: 60 · 7: 241",
     "mistake": "Writing 69: taking 1, not 10."
    }
   },

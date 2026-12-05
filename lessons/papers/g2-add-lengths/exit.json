@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add lengths",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_lengths-exit-1",
+   "n": 1,
+   "prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+   "kind": "text",
+   "answer_line": "54 cm + 72 cm = ___ cm\n___ cm = ___ m and ___ cm",
+   "read_aloud": "Say: \"A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.\"",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Add lengths",
+    "url": "lessons/g2-add-lengths/",
+    "problem": "Exit 1"
+   },
+   "answer": "126 cm = 1 m and 26 cm",
+   "answer_full": "126 cm = 1 m and 26 cm",
+   "work": "<p class=\"frame\">54&nbsp;cm + 72&nbsp;cm = <span class=\"box\"></span> cm</p><p class=\"frame\"><span class=\"box\"></span> cm = <span class=\"box\"></span> m and <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we add and write m and cm.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a ruler and base 10."
+   }
+  },
+  {
+   "id": "G2_Add_lengths-exit-2",
+   "n": 2,
+   "prompt": "Find the total. Convert first.",
+   "kind": "number",
+   "answer_line": "50 mm + 8 cm = ___ cm",
+   "read_aloud": "Say: \"Find the total. Convert first.\"",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Add lengths",
+    "url": "lessons/g2-add-lengths/",
+    "problem": "Exit 2"
+   },
+   "answer": "13 cm (50 mm = 5 cm)",
+   "answer_full": "13 cm (50 mm = 5 cm)",
+   "work": "<p class=\"frame\">50&nbsp;mm + 8&nbsp;cm = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert, then add.",
+    "ell": "Read it aloud. Point to mm.",
+    "tier2": "Allow a ruler."
+   }
+  }
+ ]
+}

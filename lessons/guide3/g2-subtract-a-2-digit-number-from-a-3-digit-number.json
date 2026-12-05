@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 150, 140, 130?",
    "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
+    "right": "5: 8 tens · 6: 120 · 7: 227",
     "mistake": "Writing 129: counting back 1."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 372 − 145?",
    "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
+    "right": "5: 8 tens · 6: 120 · 7: 227",
     "mistake": "Writing 233: doing 5 − 2."
    }
   },

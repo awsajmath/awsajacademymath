@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7 tenths as a decimal?",
    "look_for": {
-    "right": "A: 3/10 · B: 1 · C: 0.7",
+    "right": "5: 3/10 · 6: 1 · 7: 0.7",
     "mistake": "Writes 0.07: puts the 7 in the hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 7 tenths as a decimal?",
    "look_for": {
-    "right": "A: 3/10 · B: 1 · C: 0.7",
+    "right": "5: 3/10 · 6: 1 · 7: 0.7",
     "mistake": "Writes 0.07: puts the 7 in the hundredths."
    }
   },

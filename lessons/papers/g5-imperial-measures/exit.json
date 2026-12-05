@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Imperial measures",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Imperial_measures-exit-1",
+   "n": 1,
+   "prompt": "1 foot = 12 inches. Convert 7 feet to inches.",
+   "kind": "number",
+   "answer_line": "7 feet = ___ inches",
+   "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Imperial measures",
+    "url": "lessons/g5-imperial-measures/",
+    "problem": "Exit 1"
+   },
+   "answer": "84",
+   "answer_full": "84",
+   "work": "<p class=\"frame\">7 feet = <span class=\"box\"></span> inches</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert feet to inches.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Imperial_measures-exit-2",
+   "n": 2,
+   "prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds.",
+   "kind": "number",
+   "answer_line": "160 ounces = ___ pounds",
+   "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Imperial measures",
+    "url": "lessons/g5-imperial-measures/",
+    "problem": "Exit 2"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "work": "<p class=\"frame\">160 ounces = <span class=\"box\"></span> pounds</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert ounces to pounds.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

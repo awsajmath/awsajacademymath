@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many sides does a square have?",
    "look_for": {
-    "right": "A: 4 sides · B: 44 · C: 0",
-    "mistake": "Writes 2 for A: counts only the sides it can see at the top and side."
+    "right": "5: 4 sides · 6: 44 · 7: 0",
+    "mistake": "Writes 2 for problem 5: counts only the top and side."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Where do you start measuring on a ruler?",
    "look_for": {
-    "right": "A: 4 sides · B: 44 · C: 0",
-    "mistake": "Says 1 for C: starts at the first number printed on the ruler."
+    "right": "5: 4 sides · 6: 44 · 7: 0",
+    "mistake": "Says 1 for problem 7: starts at the first number printed on the ruler."
    }
   },
   {

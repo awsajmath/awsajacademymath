@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 1,000 − 600?",
    "look_for": {
-    "right": "A: 400 · B: 500 · C: 1,000",
+    "right": "5: 400 · 6: 500 · 7: 1,000",
     "mistake": "Writing 4, not 400."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is half of 1,000?",
    "look_for": {
-    "right": "A: 400 · B: 500 · C: 1,000",
+    "right": "5: 400 · 6: 500 · 7: 1,000",
     "mistake": "Writing 50 for half of 1,000."
    }
   },

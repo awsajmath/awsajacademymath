@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-numbers-with-the-same-number-of-tens",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/exit.json"
+   }
+  }
+ ]
+}

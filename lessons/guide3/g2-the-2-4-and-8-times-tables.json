@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 6 + 6?",
    "look_for": {
-    "right": "A: 10 · B: 12 · C: 12",
+    "right": "5: 10 · 6: 12 · 7: 12",
     "mistake": "Writes 7 for 5 × 2: adds."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 3 × 4?",
    "look_for": {
-    "right": "A: 10 · B: 12 · C: 12",
+    "right": "5: 10 · 6: 12 · 7: 12",
     "mistake": "Writes 7 for 3 × 4: adds."
    }
   },

@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many cm are in 1 m?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 1 m",
-    "mistake": "Writes 10 for B: mixes up 1 m = 100 cm with 1 cm = 10 mm."
+    "right": "5: 10 mm · 6: 100 cm · 7: 1 m",
+    "mistake": "Writes 10 for problem 6: mixes up 1 m = 100 cm with 1 cm = 10 mm."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Which is longer, 1 m or 1 mm?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 1 m",
+    "right": "5: 10 mm · 6: 100 cm · 7: 1 m",
     "mistake": "Circles 1 mm: sees the same number 1 and guesses."
    }
   },

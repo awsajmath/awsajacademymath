@@ -327,7 +327,7 @@
       // grid slides: each problem grows in its own box; one exit problem gets the full width
       const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
       cells.forEach(c => {
-        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script'); if (!a) return;
+        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
         const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
         if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
           av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
@@ -343,7 +343,7 @@
       });
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge');
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .ps-layer');   // .rgb, .psb: the Regenerate and Steps buttons (regenbtns.js, probsteps.js) stay in their corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -405,7 +405,7 @@
     pop = Math.max(0, Math.min(ts.length - 1, n));
     const body = popEl.querySelector('.ypi');
     const it = ts[pop];
-    popEl.classList.remove('yppic'); popHead.classList.remove('yppic');
+    popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen'); popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (it.tagName === 'TEMPLATE') { popEl.classList.remove('ypcell'); body.replaceChildren(it.content.cloneNode(true)); }
     else {
       // a copy of the box inside a copy of its grid (the slide's styles are written for "grid > box"), at its own size
@@ -437,7 +437,7 @@
     if (mode !== 'slides') return false;
     const list = picList(), i = list.indexOf(el); if (i < 0) return false;
     pop = PIC_BASE + i;
-    popEl.classList.remove('ypcell'); popEl.classList.add('yppic');
+    popEl.classList.remove('ypcell', 'ypgen'); popEl.classList.add('yppic'); popHead.classList.remove('ypgen'); popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     const body = popEl.querySelector('.ypi'), c = el.cloneNode(true);
     const r = el.getBoundingClientRect(), k0 = scale || 1;
     c.removeAttribute('id'); c.style.cssText = `width:${r.width / k0}px;height:${r.height / k0}px;display:block`;
@@ -448,9 +448,27 @@
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); redraw(); return true;
   }
+  // a generated problem (regenbtns.js: Easier, Same, Harder on a lesson problem): its card big in the same view, with its
+  // own ink (cleared for each new problem: a new problem starts clean). node: the card; title: the title bar's words;
+  // tools: an element put in the title bar before Close (the card's own buttons). Back / Next are hidden (one problem).
+  const GEN_BASE = 2000;
+  function openGen(node, title, tools) {
+    if (mode !== 'slides') return false;
+    pop = GEN_BASE;
+    popEl.classList.remove('ypcell', 'yppic'); popEl.classList.add('ypgen');
+    popHead.classList.remove('yppic'); popHead.classList.add('ypgen');
+    popEl.querySelector('.ypi').replaceChildren(node);
+    popHead.querySelector('.ypt').textContent = title || 'New problem';
+    popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
+    if (tools) { tools.classList.add('ypgtools'); popHead.querySelector('.ypn').prepend(tools); }
+    delete strokes[inkKey()]; store('ink', strokes);
+    popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    fitPop(); redraw(); return true;
+  }
   function closePop(quiet) {
     if (pop < 0) return false;
-    pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic'); popHead.classList.remove('yppic');
+    pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
+    popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (!quiet) redraw();
     return true;
   }
@@ -460,6 +478,12 @@
     if (popEl.classList.contains('yppic')) {    // a picture: as big as the view allows (up to 6x), centered
       const g = body.firstElementChild; if (!g) return;
       const k = Math.min(6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
+      body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      return;
+    }
+    if (popEl.classList.contains('ypgen')) {    // a generated problem's card: as big as the view allows (up to 2.4x), centered
+      const g = body.firstElementChild; if (!g) return;
+      const k = Math.min(2.4, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
       body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
       return;
     }
@@ -669,16 +693,21 @@
     if (e.target.closest('#sbar, #sbMore, #bar, #apbar, #aphdr, #coachRow, #navbar, #apdeck, #guide, .ap-pop, #fbm, #coachPop, #coachPlan, .navpop, #apSet, #apLessonMenu')) return;
     closePop();
   }, true);
+  // a click that ends a drag (moving the page) is not a tap: it opens nothing big
+  let downAt = null;
+  window.addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY]; }, true);
+  const dragged = e => !!downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 8;
   // a tap on a picture: the picture big (before the problem's own tap, which would show the whole problem big)
   stage.addEventListener('click', e => {
-    if (tool !== 'point' || mode !== 'slides' || pop >= 0 || /\bmg-(color|answer)\b/.test(document.body.className)) return;
+    if (tool !== 'point' || mode !== 'slides' || pop >= 0 || dragged(e) || /\bmg-(color|answer)\b/.test(document.body.className)) return;
     let pic = e.target.closest('img, svg'); while (pic && pic.parentElement && pic.parentElement.closest('svg')) pic = pic.parentElement.closest('svg');
     if (!pic || !slides[cur].contains(pic) || !isPic(pic)) return;
     const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
     if (openPicture(pic)) e.stopPropagation();
   }, true);
-  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
+  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', e => {
     if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
+    if (dragged(e)) return;
     setPick(k); openPop(k);          // Tim, 5 Dec: a tap on any problem shows it big (You Do, warm-up, check, exit, answers)
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
@@ -2209,7 +2238,7 @@
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
   // A+ (aplus.js) drives the same functions from its own bar, deck and camera
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
-    openPop, closePop, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    openPop, closePop, openGen, fitPop: () => fitPop(), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     inkApi: { bind: bindInk, size: sizeCanvas, paint }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
@@ -2230,6 +2259,12 @@
   // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
   if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
+  // Regenerate buttons in each matched problem's corner: Easier, Same, Harder, Practice page, Feedback (regenbtns.js)
+  if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
+  // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
+  if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

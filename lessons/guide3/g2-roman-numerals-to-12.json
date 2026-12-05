@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What time does the clock show?",
    "look_for": {
-    "right": "A: 4 o’clock · B: half past 2 · C: 9",
-    "mistake": "Says 12 o'clock for A: reads the minute hand as the hour."
+    "right": "5: 4 o’clock · 6: half past 2 · 7: 9",
+    "mistake": "Says 12 o'clock for problem 5: reads the minute hand as the hour."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 1 less than 10?",
    "look_for": {
-    "right": "A: 4 o’clock · B: half past 2 · C: 9",
-    "mistake": "Writes 11 for C: counts on 1, not back."
+    "right": "5: 4 o’clock · 6: half past 2 · 7: 9",
+    "mistake": "Writes 11 for problem 7: counts on 1, not back."
    }
   },
   {

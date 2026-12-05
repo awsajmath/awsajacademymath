@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many equal parts are there?",
    "look_for": {
-    "right": "A: 4 · B: 2/3 · C: 3",
+    "right": "5: 4 · 6: 2/3 · 7: 3",
     "mistake": "Writing 3: counting the lines."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is the arrow pointing to?",
    "look_for": {
-    "right": "A: 4 · B: 2/3 · C: 3",
-    "mistake": "Says 4 for C: counts the 0 mark as 1."
+    "right": "5: 4 · 6: 2/3 · 7: 3",
+    "mistake": "Says 4 for problem 7: counts the 0 mark as 1."
    }
   },
   {

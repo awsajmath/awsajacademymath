@@ -102,15 +102,18 @@
     // the number itself is the answer (not one the problem gives): it starts as a "?"
     hideAnswer(cfg, A) { if (cfg.n != null && A.hit(num(cfg.n))) cfg.hideN = true; return cfg; },
     // Show steps: rounding = the neighbors, halfway, which way; a hidden number = the step of the zoomed line, then the number
+    // (Tim, 4 Dec) each step lights its part: the part between the two neighbors, the halfway mark, then the number's marker
     steps(ctx) {
       const s = ctx.s, R = rounding(s), n = fin(s.n) ? nfmt(s.n) : '';
+      // the part of a line that runs from a to a + st (the line with that step)
+      const ivOf = (S, a, st) => { const k = S.lines.findIndex(L => Math.abs(L.st - st) < 1e-9 && a >= L.a - 1e-9 && a < L.b - 1e-9); return k < 0 ? [] : [`[data-iv="${k}_${partOf(S.lines[k], a + st / 2)}"]`]; };
       if (R) return [
-        { say: `${n} is between ${nfmt(R.lo)} and ${nfmt(R.hi)}`, run: X => { openTo(X, MAXL); } },
-        { say: `Halfway is ${nfmt(R.mid)}`, run: X => { X.rev.half = true; } },
-        { say: R.half ? `${n} is halfway: it rounds up to ${nfmt(R.hi)}` : `${n} is ${R.to === R.hi ? 'after' : 'before'} halfway: it rounds to ${nfmt(R.to)}`, run: X => { X.rev.ans = true; X.rev.nmark = true; } }];
+        { say: `${n} is between ${nfmt(R.lo)} and ${nfmt(R.hi)}.`, run: X => { openTo(X, MAXL); }, hi: c => ivOf(c.s, R.lo, R.r).concat('.pa-nbox') },
+        { say: `Halfway between them is ${nfmt(R.mid)}.`, run: X => { X.rev.half = true; }, hi: '.pa-half' },
+        { say: R.half ? `${n} is halfway, so it rounds up to ${nfmt(R.hi)}.` : `${n} is ${R.to === R.hi ? 'more' : 'less'} than ${nfmt(R.mid)}, so it rounds ${R.to === R.hi ? 'up' : 'down'} to ${nfmt(R.to)}.`, run: X => { X.rev.ans = true; X.rev.nmark = true; }, hi: '[data-pin] .pa-pin' }];
       if (s.hideN && fin(s.n)) { const L = this.deep(s); return [
-        { say: `Each step on this line is ${nfmt(L.st)}`, run: X => { void X; } },
-        { say: `Count on from ${nfmt(L.a)}: the number is ${n}`, run: X => { X.rev.nmark = true; } }]; }
+        { say: `Each step on this line is ${nfmt(L.st)}.`, run: X => { void X; }, hi: c => { const k = c.s.lines.indexOf(this.deep(c.s)); return [`[data-iv="${k}_0"]`]; } },
+        { say: `Count on from ${nfmt(L.a)}: the number is ${n}.`, run: X => { X.rev.nmark = true; }, hi: '[data-pin] .pa-pin' }]; }
       return [];
     },
     // a new number: keep the first line if it holds n, else make a line around it; then keep the open zooms on n

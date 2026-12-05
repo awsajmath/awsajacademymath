@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What fraction is shaded in A?",
    "look_for": {
-    "right": "A: 1/4 · B: 6 · C: No",
-    "mistake": "Writes 1/3 for A: counts only the white parts."
+    "right": "5: 1/4 · 6: 6 · 7: No",
+    "mistake": "Writes 1/3 for problem 5: counts only the white parts."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many equal parts are in the bar?",
    "look_for": {
-    "right": "A: 1/4 · B: 6 · C: No",
-    "mistake": "Writes 7 for B: counts the lines."
+    "right": "5: 1/4 · 6: 6 · 7: No",
+    "mistake": "Writes 7 for problem 6: counts the lines."
    }
   },
   {

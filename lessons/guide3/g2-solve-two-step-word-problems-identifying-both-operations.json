@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is the whole if the parts are 40 and 25?",
    "look_for": {
-    "right": "A: 65 · B: subtract · C: 30",
+    "right": "5: 65 · 6: subtract · 7: 30",
     "mistake": "Writing 15: subtracting."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 70 − what = 40?",
    "look_for": {
-    "right": "A: 65 · B: subtract · C: 30",
-    "mistake": "Writes 3 for C: counts 3 tens but writes 3."
+    "right": "5: 65 · 6: subtract · 7: 30",
+    "mistake": "Writes 3 for problem 7: counts 3 tens but writes 3."
    }
   },
   {

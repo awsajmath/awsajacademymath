@@ -13,16 +13,16 @@
   {"n": 11, "say": "Let's compare without a picture.", "ask": "Which sign: <, > or =?", "look_for": {"right": "75 < 86 · 75 > 68", "mistake": "Writes 75 < 68 (8 > 5)."}},
   {"n": 12, "say": "Let's check what Tiny says.", "ask": "Is Tiny right?", "look_for": {"right": "False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.", "mistake": "Thinks 19 > 41 because 9 > 1."}},
   {"n": 13, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "b) 51 > 24", "mistake": "Circles a): reads < as greater than."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "Which sign: <, > or =?", "look_for": {"right": "30 < 60", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Let's compare bundles.", "ask": "Which sign: <, > or =?", "look_for": {"right": "37 < 52", "mistake": "Writes > because 7 > 2."}},
-  {"n": 16, "say": "Let's circle the greater number.", "ask": "Which one is the greater number?", "look_for": {"right": "62", "mistake": "Circles 26: looks at the 6 ones."}},
-  {"n": 17, "say": "Now try this one on your own.", "ask": "Which sign: <, > or =?", "look_for": {"right": "48 < 84 · 90 > 89", "mistake": "Guesses without looking at the picture."}},
-  {"n": 18, "say": "Let's write 2 signs.", "ask": "Which sign: <, > or =?", "look_for": {"right": "100 > 99 · 43 > 34", "mistake": "Writes 100 < 99: thinks 9s are big."}},
+  {"n": 14, "say": "Turn to page 4 and start at the star.", "ask": "Which sign: <, > or =?", "look_for": {"right": "30 < 60", "mistake": "2: writes 48 > 84: looks at the ones first."}},
+  {"n": 15, "say": "Bundles are tens.", "ask": "What is your answer?", "look_for": {"right": "37 < 52", "mistake": "Writing &gt; because 7 &gt; 2."}},
+  {"n": 16, "say": "Look at the tens.", "ask": "What is your answer?", "look_for": {"right": "62", "mistake": "Answers without counting or checking."}},
+  {"n": 17, "say": "Do not look at the ones first.", "ask": "What is your answer?", "look_for": {"right": "48 < 84 · 90 > 89", "mistake": "Writing 90 &lt; 89 (0 &lt; 9)."}},
+  {"n": 18, "say": "Say the tens out loud.", "ask": "What is your answer?", "look_for": {"right": "100 > 99 · 43 > 34", "mistake": "Writing 100 &lt; 99."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 30 < 60 · 2: 37 < 52 · 3: 62 · 4: 48 < 84 · 90 > 89 · 5: 100 > 99 · 43 > 34", "mistake": "2: writes 48 > 84: looks at the ones first."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "Which sign: <, > or =?", "look_for": {"right": "9 tens > 2 tens · 70 < 80", "mistake": "Writes 70 > 80: turns the sign the wrong way."}},
   {"n": 21, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "b) 51 > 24", "mistake": "Circles a): reads < as greater than."}},
   {"n": 22, "say": "Let's circle the numbers greater than 45.", "ask": "Which numbers are greater than 45?", "look_for": {"right": "54 and 47", "mistake": "Circles only 54: misses 47."}},
   {"n": 23, "say": "Let's make a number with the cards 2 and 6.", "ask": "What goes in the box?", "look_for": {"right": "62", "mistake": "Writes 26: does not check it is greater than 50."}},
   {"n": 24, "say": "Let's find a number between 48 and 61.", "ask": "What goes in the box?", "look_for": {"right": "Any number from 49 to 60", "mistake": "Writes 61: forgets it must be less than 61."}},
-  {"n": 25, "say": "Let's compare 61 and 59.", "ask": "Which sign: <, > or =?", "look_for": {"right": "61 > 59", "mistake": "Writes <: looks at the ones, 9 > 1."}}
+  {"n": 25, "say": "Let's write 2 signs.", "ask": "Which sign: <, > or =?", "look_for": {"right": "61 > 59", "mistake": "Writes 100 < 99: thinks 9s are big."}}
  ]}

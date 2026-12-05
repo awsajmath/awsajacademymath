@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Is this a right angle?",
    "look_for": {
-    "right": "A: Yes · B: > · C: 43",
+    "right": "5: Yes · 6: > · 7: 43",
     "mistake": "Saying no because it is turned."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which is greater, 34 or 43?",
    "look_for": {
-    "right": "A: Yes · B: > · C: 43",
-    "mistake": "Circles 34 for C: compares the ones, 4 and 3, not the tens."
+    "right": "5: Yes · 6: > · 7: 43",
+    "mistake": "Circles 34 for problem 7: compares the ones, 4 and 3, not the tens."
    }
   },
   {

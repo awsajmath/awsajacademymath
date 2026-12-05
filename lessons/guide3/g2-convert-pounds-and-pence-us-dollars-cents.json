@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 50 + ___ = 100?",
    "look_for": {
-    "right": "A: 50 · B: 85 dh · C: 55",
+    "right": "5: 50 · 6: 85 dh · 7: 55",
     "mistake": "Writes 5: knows 5 tens are missing but writes 5 ones."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How much money is 50 dh, 25 dh and 10 dh?",
    "look_for": {
-    "right": "A: 50 · B: 85 dh · C: 55",
+    "right": "5: 50 · 6: 85 dh · 7: 55",
     "mistake": "Writing 3: counting the coins."
    }
   },

@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
-    "right": "A: 60 · B: 30 · C: 25",
-    "mistake": "Writes 100 for A: thinks there are 100 minutes in an hour."
+    "right": "5: 60 · 6: 30 · 7: 25",
+    "mistake": "Writes 100 for problem 5: thinks there are 100 minutes in an hour."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 60 − 35?",
    "look_for": {
-    "right": "A: 60 · B: 30 · C: 25",
-    "mistake": "C: writes 35: takes 0 from 5 in the ones."
+    "right": "5: 60 · 6: 30 · 7: 25",
+    "mistake": "7: writes 35: takes 0 from 5 in the ones."
    }
   },
   {

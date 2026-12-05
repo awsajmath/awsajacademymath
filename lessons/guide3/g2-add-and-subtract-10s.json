@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many tens are in 40?",
    "look_for": {
-    "right": "A: 4 · B: 65 · C: 4",
+    "right": "5: 4 · 6: 65 · 7: 4",
     "mistake": "Writes 47 for 45 + 20: adds 2 ones, not 2 tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many tens does 342 have?",
    "look_for": {
-    "right": "A: 4 · B: 65 · C: 4",
+    "right": "5: 4 · 6: 65 · 7: 4",
     "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."
    }
   },
