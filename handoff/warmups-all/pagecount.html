@@ -1,12 +1,14 @@
 <!doctype html><meta charset="utf-8"><title>Page count</title>
 <!-- Counts the printed pages of every paper in a list, in the browser, with the paper player's own print layout.
-     Open handoff/warmups-all/pagecount.html?list=pagecount-g3.txt (one slug per line). Lists every paper over one page. -->
+     Open handoff/warmups-all/pagecount.html?list=pagecount-g3.txt (one slug per line). Lists every paper over one page.
+     &papers=homework counts only homework (or warmup). -->
 <body style="font:14px sans-serif"><p id="st">starting</p><pre id="out"></pre>
 <script>
 (async function () {
   const Q = new URLSearchParams(location.search), list = Q.get('list') || 'pagecount-g3.txt', N = +(Q.get('n') || 6);
   const slugs = (await (await fetch(list)).text()).split('\n').map(s => s.trim()).filter(Boolean);
-  const jobs = []; slugs.forEach(s => ['warmup', 'homework'].forEach(p => ['core', 'support'].forEach(l => jobs.push(`${s}/${p}-${l}`))));
+  const jobs = []; const PP = (Q.get('papers') || 'warmup,homework').split(',');
+  slugs.forEach(s => PP.forEach(p => ['core', 'support'].forEach(l => jobs.push(`${s}/${p}-${l}`))));
   const over = [], fail = [], all = []; let done = 0;
   const st = document.getElementById('st'), out = document.getElementById('out');
   function one(job) { return new Promise(res => {
