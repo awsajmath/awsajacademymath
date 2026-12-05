@@ -86,7 +86,6 @@
 @media (max-width:760px){.pwl .ll-lb{grid-template-columns:repeat(4,1fr)}.pwl .pw-rh .pwl-h{font-size:24px}}
 /* the paperclip pop-up and the Parts pop-up: anchored to the button (the site can sit in a Google Site frame) */
 .pwl-pop{position:absolute;z-index:1000;width:min(420px,calc(100vw - 16px));max-height:min(78vh,640px);overflow:auto;background:var(--paper,#fff);color:var(--ink,#1A1614);border:1px solid var(--line,#E0D8CC);border-top:6px solid #E8452C;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.22);font:15px/1.35 "Segoe UI",system-ui,sans-serif}
-.pwl-pop.parts{border-top-color:var(--ink,#1A1614)}
 .pwl-ph{position:sticky;top:0;z-index:1;display:flex;gap:8px;align-items:flex-start;padding:10px 12px 8px;background:var(--paper,#fff);border-bottom:1px solid var(--line,#E0D8CC)}
 .pwl-ph div{flex:1;min-width:0}
 .pwl-ph small{display:block;font:700 11px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:var(--ink-2,#4F473F);text-transform:uppercase}
@@ -107,12 +106,15 @@
 .pwl-ws a.w small{margin-left:6px;font:600 11px "JetBrains Mono",ui-monospace,monospace;color:var(--ink-2,#4F473F)}
 .pwl-ws .pwl-c{min-height:32px}
 .pwl-pn{margin:12px 0 0;font-size:13px;color:var(--ink-2,#4F473F)}
-.pwl-prow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line,#E0D8CC)}
-.pwl-prow:first-child{border-top:0}
-.pwl-prow span{flex:1 1 150px;min-width:0}.pwl-prow span b{display:block}.pwl-prow span small{color:var(--ink-2,#4F473F);font-size:13px}
-.pwl-prow a,.pwl-prow i{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2,#D6CDBD);color:var(--ink,#1A1614);text-decoration:none;font-weight:600;font-style:normal}
-.pwl-prow a.pri{background:var(--ink,#1A1614);color:var(--paper,#fff);border-color:var(--ink,#1A1614)}
-.pwl-prow i{color:var(--ink-2,#4F473F);border-style:dashed;font-weight:400}
+/* the agent's picks (lessons not in the Weekly Pacing): a small "check" tag on the clip and in the pop-up */
+.pwl-check{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;font:700 11px/1.4 ui-monospace,monospace;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:#7A4B00;background:#FFE7A8;border:1px solid #E0B040;vertical-align:middle}
+.pwl .ll-b.pwl-clip .pwl-check{margin-left:2px;font-size:10px}
+.pwl-pick{background:#FFF8E1;border:1px solid #F0D58A;border-radius:8px;padding:8px 10px;color:#4F473F}
+.pwl-pick details{margin-top:6px}
+.pwl-pick summary{cursor:pointer;font-weight:600}
+.pwl-pick ul{margin:6px 0 0;padding-left:18px}
+.pwl-pick li{margin:2px 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pwl-pick{background:#3A3018;border-color:#6E5A22;color:#EDE3C8}}
 @media print{.pwl-pop,.pwl-ctl,.pwl .ll-lb,.pwl-fold{display:none !important}.pwl .pw-rung .pw-body{display:grid !important}}
 /* when to give the assessments (lessons/tests/assess.js), at the top of the ladder */
 .pwl .pw-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:12px 14px;margin:0 0 12px}

@@ -5,8 +5,10 @@
 //  - a grade marker on the left of each grade; every lesson row has the grade's colour as its side bar and a tinted card
 //  - every lesson row: Sheet (when the lesson has one), Slides, Print, Group, HW, Parts and the paperclip, on the row
 //  - every button is clicked: every link it opens resolves (local files exist on disk and answer 200 from the server;
-//    outside links are well-formed https URLs); Parts and every paperclip open their pop-up, and every link in them is
-//    checked the same way; the paperclips hold no presentation / student sheet / print / extra practice and no Tools
+//    outside links are well-formed https URLs); every paperclip opens its pop-up, and every link in them is
+//    checked the same way; the paperclips hold no presentation / student sheet / print / extra practice and no Tools;
+//    the agent's picks (lessons not in the Weekly Pacing) carry a "check" tag; Parts links to the home app's Parts
+//    dialog for the lesson (index.html#parts=...), and the link is opened for 3 lessons per strand
 //  - a real click on Slides opens the lesson in a new tab; Critical path hides the non-critical steps; Close all folds
 //  - wording: no em dash, "instructional assistant" (never "TA"), "assessment" (never "test")
 // In the home app (index.html), the same ladder in the Intervention pathway, and its Parts button opens the home Parts dialog.
@@ -81,7 +83,7 @@ async function linkOk(href) {
     const badRows = built.filter(r => !want(r.btns));
     ok(!badRows.length, `${L}: every row has Sheet, Slides, Print, Group, HW, Parts and the paperclip, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     // click every link button: a capturing listener records where it goes (and stops the new tab), then the link is checked
-    await p.evaluate(() => { window.__went = []; document.addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.closest('.pw-ladder')) { window.__went.push(a.href); e.preventDefault(); } }, true); });
+    await p.evaluate(() => { window.__went = []; window.__goCap = e => { const a = e.target.closest('a'); if (a && a.closest('.pw-ladder')) { window.__went.push(a.href); e.preventDefault(); } }; document.addEventListener('click', window.__goCap, true); });
     const nA = await p.evaluate(() => { const as = [...document.querySelectorAll('.pw-ladder a')]; as.forEach(a => a.click()); return as.length; });
     const went = await p.evaluate(() => window.__went);
     ok(went.length === nA && nA > built.length * 4, `${L}: every link on the ladder clicked (${went.length} of ${nA})`);
@@ -103,19 +105,44 @@ async function linkOk(href) {
     }
     ok(clips.length > 0 && opened === clips.length, `${L}: every paperclip opens (${opened} of ${clips.length})`);
     ok(!clipBad.length, `${L}: every paperclip link is well-formed and opens (${clipLinks} links; ${clipBad.slice(0, 3).join('; ')})`);
+    // the agent's picks (lessons not in the Weekly Pacing, Tim round 2): a "check" tag on the clip and in its pop-up
+    const CJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/clips.json'), 'utf8')).clips;
+    const pk = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-clip]')].map(c => ({ k: c.dataset.clip, pick: c.dataset.clipPick === '1', tag: !!c.querySelector('.pwl-check') })));
+    const pkBad = pk.filter(x => !!(CJ[x.k] && CJ[x.k].pick) !== x.pick || x.pick !== x.tag);
+    ok(!pkBad.length, `${L}: every picked paperclip (and only those) has a "check" tag (${pk.filter(x => x.pick).length} picked; ${pkBad.slice(0, 3).map(x => x.k).join(', ')})`);
+    const pk1 = pk.find(x => x.pick);
+    if (pk1) { await p.click(`.pw-body [data-clip="${pk1.k}"]`);
+      const R = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { tag: !!P.querySelector('[data-pick-check]'), txt: P.innerText, why: P.querySelectorAll('.pwl-pick li').length } : null; });
+      ok(R && R.tag && /Picked by agent, check/.test(R.txt) && R.why >= 3, `${L}: a picked paperclip says "Picked by agent, check" and why (${pk1.k})`);
+      await p.keyboard.press('Escape'); }
+    ok(!(await p.evaluate(() => document.querySelectorAll('.pw-body [data-clip-none]').length)), `${L}: every lesson has a paperclip`);
     ok(!clipForbidden.length, `${L}: no presentation, student sheet, print, extra practice or Tools in the paperclips; no em dash, no "TA" (${clipForbidden.slice(0, 3).join('; ')})`);
-    // Parts: every Parts button opens its pop-up; its links resolve
-    const parts = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-parts]')].map(x => x.dataset.parts));
-    const partBad = []; let partOpen = 0;
-    for (const pp of parts) {
-      await p.click(`.pw-body [data-parts="${pp}"]`); await p.waitForSelector('.pwl-pop [data-part-row]', { timeout: 5000 }).catch(() => { });
-      const ls = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { rows: P.querySelectorAll('[data-part-row]').length, links: [...P.querySelectorAll('a')].map(a => a.href) } : null; });
-      if (ls && ls.rows === 5) partOpen++;
-      if (ls) for (const h of ls.links) { const e = await linkOk(h); if (e) partBad.push(pp + ' ' + e); }
-      await p.keyboard.press('Escape');
+    // Parts (Tim, round 2): a link to the home app's full Parts dialog for the lesson, index.html#parts=<lesson folder>, in a new tab
+    const parts = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-parts]')].map(x => ({ tag: x.tagName, path: x.dataset.parts, href: x.href, raw: x.getAttribute('href'), tgt: x.target })));
+    const partBad = parts.filter(x => x.tag !== 'A' || x.tgt !== '_blank' || x.href !== B + 'index.html#parts=' + x.path || !/^lessons\/[a-z0-9-]+\/$/.test(x.path) || !fs.existsSync(path.join(ROOT, x.path, 'index.html')));
+    ok(parts.length === built.length && !partBad.length, `${L}: every Parts button links to the home Parts dialog for its lesson (${parts.length - partBad.length} of ${parts.length}; ${partBad.slice(0, 2).map(x => x.path + ' ' + x.raw).join('; ')})`);
+    // open the deep links (the first, a middle and the last lesson of the strand): the home app opens Parts for that lesson
+    let partOpen = 0; const partMiss = [];
+    await p.evaluate(() => document.removeEventListener('click', window.__goCap, true));   // real clicks from here
+    const sample = [...new Set([0, parts.length >> 1, parts.length - 1])].map(i => parts[i]);
+    if (S === 'operations-algebra') sample.push({ path: 'lessons/g3-find-the-rule-in-an-input-output-table/', href: B + 'index.html#parts=lessons/g3-find-the-rule-in-an-input-output-table/' });
+    for (const x of sample) {
+      const [np] = await Promise.all([ctx.waitForEvent('page'), p.evaluate(h => { const a = document.querySelector(`.pw-body [data-parts="${h}"]`); if (a) { a.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true })); } else window.open(location.origin + '/index.html#parts=' + h, '_blank'); }, x.path)]).catch(() => [null]);
+      if (!np) { partMiss.push(x.path + ' no tab'); continue; }
+      await np.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+      await np.waitForSelector('#maParts [data-part-row=lesson]', { timeout: 30000 }).catch(() => { });
+      const R = await np.evaluate(() => { const P = document.querySelector('#maParts'); return P ? { t: (P.querySelector('.hm-pt small') || {}).textContent || '', rows: [...P.querySelectorAll('[data-part-row]')].map(r => r.dataset.partRow) } : null; });
+      const ix = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/index.json'), 'utf8')).lessons.find(l => l.path === x.path) || {};
+      if (R && ['warmup', 'lesson', 'exit', 'homework', 'practice'].every(k => R.rows.includes(k)) && R.t && ix.title && R.t.replace(/\s+/g, ' ').includes(ix.title.replace(/\s*\((US|UK)[^)]*\)/g, '').replace(/\s+/g, ' ').slice(0, 12))) partOpen++;
+      else partMiss.push(x.path + ' ' + JSON.stringify(R));
+      // the extra practice: a link only when its PDF is there (a few lessons are listed with one that is not built)
+      await np.waitForTimeout(400);
+      const pr = await np.evaluate(() => { const r = document.querySelector('#maParts [data-part-row=practice]'); return r ? { coming: !!r.querySelector('[data-coming]'), btn: !!r.querySelector('[data-part-act]') } : null; });
+      const hasPdf = !!ix.extra && fs.existsSync(path.join(ROOT, ix.extra));
+      if (!pr || (hasPdf ? !pr.btn : !pr.coming)) partMiss.push(x.path + ' practice ' + JSON.stringify(pr) + ' pdf ' + hasPdf);
+      await np.close();
     }
-    ok(parts.length === built.length && partOpen === parts.length, `${L}: every Parts button opens Warm-up, Lesson, Exit ticket, Homework, Practice (${partOpen} of ${parts.length})`);
-    ok(!partBad.length, `${L}: every Parts link opens (${partBad.slice(0, 3).join('; ')})`);
+    ok(partOpen === sample.length && !partMiss.length, `${L}: the Parts link opens the home app's Parts dialog for that lesson, with Practice only when its PDF is there (${partOpen} of ${sample.length}; ${partMiss.slice(0, 2).join('; ')})`);
     // the Checklist chip of each grade, and More assessments
     const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b');
       return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b')]); });
