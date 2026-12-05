@@ -185,7 +185,7 @@ async function mainFlow(browser, slug, W, H, theme) {
     const yd = await p.evaluate(() => AwsajPlayer.slides.findIndex(s => s.querySelector('.ylist:not(.ans) > li') && s.querySelector('template.ypop')));
     if (yd >= 0) {
       await p.evaluate(i => AwsajPlayer.nav.go(i), yd); await settle(p);
-      const li = await p.evaluate(() => { const r = document.querySelector('#stage section.on .ylist > li').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+      const li = await p.evaluate(() => { const r = document.querySelector('#stage section.on .ylist > li').getBoundingClientRect(); return [r.left + 12, r.top + r.height / 2]; });   // its left edge: a tap on its picture shows the picture big instead (Tim, 5 Dec)
       await p.mouse.click(li[0], li[1]); await settle(p);
       const pop = await p.evaluate(() => ({ open: AwsajPlayer.popOpen(), btn: [...document.querySelectorAll('#ydhead button')].map(b => Math.round(b.getBoundingClientRect().height)) }));
       ok(pop.open && pop.btn.every(h => h >= 44), `${label}: You Do pop-up open, buttons ${pop.btn}`);
@@ -263,7 +263,7 @@ async function mainFlow(browser, slug, W, H, theme) {
       await p.reload(); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(900);
       const after = await st(p);
       ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: theme remembered`);
-      ok(after.tabs.join() === before.tabs.join() && Math.abs(after.deckW - before.deckW) < 2, `${label}: tabs and width remembered ${before.tabs} -> ${after.tabs}`);
+      ok(after.tabs.join() === before.tabs.join() && Math.abs(after.deckW - before.deckW) < 2, `${label}: tabs and width remembered ${before.tabs} -> ${after.tabs} (${Math.round(before.deckW)} -> ${Math.round(after.deckW)})`);
       await V('after reload');
     }
   } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split("\n").slice(0, 3).join(" ")}`); }
@@ -528,9 +528,9 @@ async function features(browser, slug, W, H, theme) {
     await p.click('#apLesson', { timeout: 6000 }); await settle(p);
     const lm = await p.evaluate(() => {
       const m = document.querySelector('#apLessonMenu.on'); if (!m) return null;
-      const rows = [...m.querySelectorAll('[data-cmd]')];
+      const rows = [...m.querySelectorAll('[data-cmd]')].filter(b => b.getClientRects().length);   // rows on view (the Guide's option C hides Additional supports)
       return { groups: [...m.querySelectorAll('h6')].map(h => h.textContent), contents: rows.filter(b => /Contents/.test(b.textContent)).length,
-        noIcon: rows.filter(b => !b.querySelector('svg.ap-ic') || !/[A-Za-z]/.test(b.textContent)).length, small: rows.filter(b => { const r = b.getBoundingClientRect(); return r.height < 56 - 0.5; }).length,
+        noIcon: rows.filter(b => !b.querySelector('svg.ap-ic') || !/[A-Za-z]/.test(b.textContent)).length, small: rows.filter(b => { const r = b.getBoundingClientRect(); return r.height < 56 - 0.5; }).length, smallRows: rows.filter(b => b.getBoundingClientRect().height < 56 - 0.5).map(b => b.dataset.cmd + ' ' + Math.round(b.getBoundingClientRect().height)),
         old: document.querySelectorAll('#apMenu, #apDrawer, #apMore, #apMoreMenu, #apTwo').length, onScreen: (r => r.bottom <= innerHeight && r.right <= innerWidth && r.left >= 0)(m.getBoundingClientRect()),
         hdr: [...document.querySelectorAll('#aphdr button')].filter(b => !b.hidden).map(b => b.textContent.trim()) };
     });
