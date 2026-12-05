@@ -112,3 +112,23 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 body.inking .ps-ink{pointer-events:auto;cursor:crosshair;touch-action:none}
 /* in place: the slide's own ink waits under the steps (it is back when they close) */
 body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
+/* the problem line's answer box (job 1c, Tim 5 Dec, night): the slide's joined box, empty until the step that fills
+   it (green); the given number the step uses lights up */
+.ps-q .ps-abox{--js:1.25em;margin:0 .12em;vertical-align:middle}
+.ps-q .ps-abox .kd{visibility:visible;color:var(--res);font-weight:700}
+.ps-q .ps-abox.ps-filled{border-color:var(--res);background:#EAF5EA}
+.ps-q .ps-abox.ps-fill-now{box-shadow:0 0 0 .14em var(--nowfill),0 0 0 .22em var(--now)}
+.ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:var(--js);padding:0 .3em;box-sizing:border-box}
+.ps-q .ps-abox>.jd.ps-wide>.kd{position:static;height:var(--js);white-space:nowrap}
+.ps-q .ps-r-given.ps-lit{background:var(--nowfill);box-shadow:0 0 0 .12em var(--now);border-radius:.15em}
+/* a wide steps view: the picture left, as big as the room; the notes in a column on the right (job 1c) */
+.ps-layer.ps-side .ps-scroll{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(240px,31%,560px));grid-template-rows:auto minmax(0,1fr);column-gap:1em;overflow:hidden}
+.ps-layer.ps-side .ps-q{grid-column:1 / -1;grid-row:1}
+.ps-layer.ps-side .ps-parts{grid-column:1;grid-row:2;min-height:0;overflow:hidden}
+.ps-layer.ps-side .ps-notes{grid-column:2;grid-row:2;min-height:0;overflow-y:auto;margin:0;align-self:stretch;scroll-behavior:smooth}
+.ps-layer.ps-side .ps-part{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.ps-layer.ps-side .ps-part.ps-was{flex:0 0 auto}
+.ps-layer.ps-side .ps-vis{flex:1;min-height:0;position:relative}
+.ps-layer.ps-side .ps-part.ps-cur .ps-vis>.ps-svg,.ps-layer.ps-side .ps-part:only-child .ps-vis>.ps-svg{position:absolute;inset:0;width:100%;height:100%;max-height:none}
+.ps-layer.ps-side .ps-part.ps-was .ps-svg{max-height:calc(var(--psf) * 3)}
+.ps-layer.ps-side .ps-note.ps-now{font-size:var(--psf)}
