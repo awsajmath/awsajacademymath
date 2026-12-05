@@ -396,8 +396,8 @@
     const el = document.createElement('div'); el.className = 'g3sup';
     let html = '<div class="g3sh">Supports</div>';
     // the switch is "Always show": on = it shows with every problem; off = it waits under More help
-    if (npShow) html += `<div class="g3np${npIs ? '' : ' g3np-off'}"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>Students point or use answer cards. Always show: ${npIs ? 'on' : 'off (under More help)'}</small></span>` +
-      `<button type="button" class="g3sw" role="switch" aria-checked="${npIs}" aria-label="No writing access, always show: ${npIs ? 'on. Tap to put it under More help' : 'off. Tap to always show it'}" title="Always show"><span class="g3sw-k" aria-hidden="true"></span></button></div>`;
+    if (npShow) html += `<div class="g3np${npIs ? '' : ' g3np-off'}"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>Students point or use answer cards. ${npIs ? 'Pinned: shows with every problem' : 'Under More help. Pin it to show it with every problem'}</small></span>` +
+      `<button type="button" class="g3sw" role="switch" aria-checked="${npIs}" aria-label="No writing access, pin: ${npIs ? 'pinned. Tap to put it under More help' : 'not pinned. Tap to show it with every problem'}" title="${npIs ? 'Pinned: shows with every problem. Tap to unpin' : 'Pin: show with every problem'}"><span class="g3pin" aria-hidden="true">📌</span><span class="g3pin-t">${npIs ? 'Pinned' : 'Pin'}</span></button></div>`;
     else if (npNote) html += '<p class="g3npnote" role="status">No writing access is off. It is still under More help; Settings brings it back.</p>';
     if (cvNote) html += '<p class="g3npnote" role="status">Concrete/visual access is closed. It is still under More help; Settings brings it back.</p>';
     const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);

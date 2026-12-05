@@ -152,3 +152,8 @@ html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;bord
 #guide .g3np-off{background:#f4f4f2;border-color:#d0d0cc}
 #guide .g3sw[aria-checked="false"] .g3sw-k{background:#9a9a96}
 #guide .g3sw[aria-checked="false"] .g3sw-k::after{right:auto;left:3px}
+/* No writing access pin (Tim, 5 Dec night): a small square pin button; pinned = filled */
+#guide .g3np .g3sw{gap:4px;min-width:44px;min-height:36px;padding:2px 8px;border:2px solid #c9a227;border-radius:8px;background:#fff;color:#7a5b00;text-transform:none;font:700 12px Lexend,sans-serif}
+#guide .g3np .g3sw[aria-checked="true"]{background:#f6c344;border-color:#a67c00;color:#3d2c00}
+#guide .g3np .g3sw[aria-checked="false"] .g3pin{opacity:.55;filter:grayscale(1)}
+#guide .g3pin{font-size:15px;line-height:1}
