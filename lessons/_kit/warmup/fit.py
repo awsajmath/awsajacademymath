@@ -106,6 +106,7 @@ CAL = dict(
     fill1=1,                                    # G1 to G5: a Fill in the box fact's sentence beside the words when it fits (0: under them, as before 5 Dec)
     bside=1,                                    # G1 to G5: a card's one drawing beside its one answer line when both fit (0: above it, as before 5 Dec)
     cell_border=0,                              # a digit box's dashed cell lines outside the cells' width (1: as before 5 Dec)
+    chart=1, column=1,                          # main (5 Dec): a chart or grid beside the question (.pp-side), long sums as columns (.pp-column)
     fside=1,                                    # PK4 to G2: a quick fact's picture beside its answer box when both fit (0: above it, as before 5 Dec)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
@@ -297,6 +298,29 @@ def fig_of(sv, replace_clock=True):
     f['clock'] = is_clock(sv); return f
 
 
+_LINE = re.compile(r'<line\b[^>]*>')
+_COL = re.compile(r'^\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*([+\-\u2212\u2013])\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*=\s*\??\s*$')
+
+
+def is_chart(sv, prompt):
+    """paper.js chartSvg(): a chart or a grid drawn beside the question (.pp-side): two long dark axes and bars, light grid
+    lines or a prompt about a graph or chart; or, with no axes, a table chart (tally, pictogram) the prompt is about."""
+    if not CAL['chart'] or not re.match(r'^\s*<svg[\s>]', sv or '', re.I) or is_clock(sv): return False
+    def num(t, k):
+        m = re.search(rf'\b{k}="(-?[\d.]+)', t); return float(m.group(1)) if m else float('nan')
+    def stroke(t):
+        m = re.search(r'\bstroke="([^"]*)"', t); return m.group(1) if m else ''
+    ls = _LINE.findall(sv)
+    dark = [t for t in ls if re.match(r'^#(222|000|111|333)', stroke(t), re.I) and num(t, 'stroke-width') >= 1.8]
+    hx = [t for t in dark if abs(num(t, 'y1') - num(t, 'y2')) < .5 and abs(num(t, 'x2') - num(t, 'x1')) > 60]
+    vy = [t for t in dark if abs(num(t, 'x1') - num(t, 'x2')) < .5 and abs(num(t, 'y2') - num(t, 'y1')) > 60]
+    light = sum(1 for t in ls if re.search(r'#c9d3de|#ccc|#ddd|#d0d7e1', stroke(t), re.I))
+    bars = len(re.findall(r'<rect\b', sv))
+    about = bool(re.search(r'graph|chart|chose|pictogram|tally|table', prompt or '', re.I)) and not re.search(r'place.value', prompt or '', re.I)
+    if not hx or not vy: return about and bars >= 2
+    return light >= 6 or bars >= 2 or about
+
+
 def fig_min(f, cw):
     """(minimum height, full height, too narrow) of a drawing in a card cw mm wide (its clientWidth): paper.js want()."""
     ar = f['ar'] or 1
@@ -337,8 +361,10 @@ def _text_item(s, font='andika-400', pt=17):
 class Card:
     """A question card as paper.js card() draws it, ready to be measured at any width."""
 
-    def __init__(self, it, grade):
+    def __init__(self, it, grade, sec=''):
         self.g = grade
+        self.chart = False        # a chart or grid beside the question (paper.js .pp-side): the full row
+        self.col = 0              # a column addition or subtraction (paper.js .pp-column): its digit columns
         self.dw = DIGIT_MM.get(grade, 12)
         young = grade in ('PK', 'K') and CAL['young_font']   # paper.js --pf and --lf: 17 and 19 pt for PK4 and K, else 15 and 17
         self.pf, self.lf = (17, 19) if young else (15, 17)
@@ -368,10 +394,22 @@ class Card:
                 except (TypeError, ValueError): self.span = 1
             elif svg:
                 f = fig_of(svg)
-                if f: self.figs.append(f)
-            self._answer(it)
+                if f: self.figs.append(f); self.chart = is_chart(svg, self.prompt)
+            ch = it.get('choices') if isinstance(it.get('choices'), list) else []
+            m = _COL.match(self.prompt) if CAL['column'] and grade in ('G2', 'G3', 'G4', 'G5') and not svg and not it.get('image') \
+                and not ch and not re.search('fact', sec or '', re.I) and not it.get('fluency') else None
+            a_, b_ = (m.group(1).replace(',', ''), m.group(3).replace(',', '')) if m else ('', '')
+            if m and len(a_) >= 3 and len(b_) >= 3:
+                # paper.js columnOf(): "Add." or "Subtract.", the numbers in place value columns, the answer row under a line
+                try: nb = int(float(it.get('boxes') or 0)) if not isinstance(it.get('boxes'), list) else 0
+                except (TypeError, ValueError): nb = 0
+                self.col = max(len(a_), len(b_), nb)
+                self.prompt = self.head_text = 'Add.' if '+' in m.group(2) else 'Subtract.'; self.head = [self.prompt]
+                self.ans.append(('col', self.col))
+            else:
+                self._answer(it)
             self.order = ['fig'] * len(self.figs) + [a[0] for a in self.ans]
-        self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs', 'cpic') for a in self.ans)
+        self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs', 'cpic', 'col') for a in self.ans)
         fill = self.head_text in ('Fill in the box.', 'Write <, > or =.')
         # paper.js data-fact: a quick fact's answer line up to 24 (a 6-digit box; 5 Dec), PK4 and K up to 18 (2 digits)
         lmax = 18 if grade in ('PK', 'K') else 24
@@ -387,6 +425,7 @@ class Card:
             elif a[0] == 'cpic':                      # paper.js minw: the pictures side by side, 1 mm padding each, 2 mm apart
                 pw = [max([PIC_MM * v for k, v in f if k == 'pic'] or [0]) + 2 for f in a[1]]
                 w = max(w, min(sum(pw) + (len(pw) - 1) * 2, 186))
+        if self.chart: w = max(w, 150)                # paper.js: question left, drawing right, the full row
         self.minw = math.ceil(w + 6) if w else 0
 
     # the answer of an item with no paper HTML (card(), not o.parts)
@@ -645,6 +684,10 @@ class Card:
             return CAL['pcx_rest'], [(25 / ar, max(min(per, 45) / ar, 25 / ar))]
         if k == 'wl':
             return 10 + .4, []
+        if k == 'col':
+            # .pp-column (font .72 --dw, rows line-height 1.15, 1 mm margins): the 9 pt place value heads (line-height 1.6),
+            # two number rows, the .6 mm rule with .8 mm margins, the answer row's joined box
+            return 2 + 9 * 1.6 * PT + 2 * .72 * dw * 1.15 + .6 + 1.6 + self.box(a[1], dw, gf)[1], []
         return 0, []
 
     def height(self, W, gf=False, young=False):
@@ -657,6 +700,17 @@ class Card:
             return self._fact1(inner, dw, False, 3, 1.2) + 5 + CAL['fact1_add'], [], False
         L = self._head_lines(inner - 10.5)
         ch = self._head_h(L)
+        if self.chart and self.figs:
+            # paper.js .pp-side: the question and its answer in the left 40% (4 mm gap), the drawing on the right as tall as
+            # the card, at least 55 mm (or its full height), at most 110 mm and 58% of the card wide; the card is the taller
+            # of its words and the drawing (+6 mm): f[2] = rest - 6, so the drawing adds what it is taller than that
+            lw = (cw - 6) * .4
+            L = self._head_lines(lw - 10.5); rest = 5 + self._head_h(L) + CAL['card_add']
+            for a in self.ans: rest += 1.2 + self.ans_h(a, lw, dw, cw=lw + 6)[0]
+            f = self.figs[0]; ar = f['ar'] or 1
+            w = min(cw * .58 / ar, 110); m = min(55, w); lab = f['lab'] * 3.5     # its labels at 3.5 mm at least
+            m, w = max(m, lab), max(w, lab)
+            return rest, [(m + CAL['fig_add'], w + CAL['fig_add'], rest - 6)], False
         sd = self.beside(W)
         if sd:
             # the drawing beside its answer line (paper.js .pbside): the question line, then the drawing and the answer line
@@ -695,7 +749,7 @@ class Card:
         answer line (a box, a sum with a box, a fraction's boxes), lettered choices in words or words to circle, and nothing
         else, and the drawing at its smallest (15 mm, a clock 45 mm, its labels at 3.5 mm) fits beside the answer kept on
         one line (each choice on one line). Else None."""
-        if not CAL['bside'] or self.g in ('PK', 'K') or self.fpic or len(self.figs) != 1 or len(self.ans) != 1: return None
+        if not CAL['bside'] or self.chart or self.g in ('PK', 'K') or self.fpic or len(self.figs) != 1 or len(self.ans) != 1: return None
         k = self.ans[0][0]
         if k not in ('aline', 'frac', 'ol', 'circle', 'chs') or self.order != ['fig', k]: return None
         if k == 'ol' and any(is_svg(c) or fr_face(c) for c in self.ans[0][1]): return None
@@ -982,7 +1036,7 @@ def paper_fit(P):
     room = CAL['room'] - CAL['small_line'] * nlines(small, BODY_W, 'lexend-400', 9)
     blocks, grids, gfs = [], [], []
     for s in secs:
-        cards = [Card(it, g) for it in s.get('items') or []]
+        cards = [Card(it, g, s.get('title') or '') for it in s.get('items') or []]
         if s.get('title'): blocks.append(CAL['sbar'])
         gf = len(cards) >= 3 and all(c.fact for c in cards)
         if gf: blocks.append(None); gfs.append((len(blocks) - 1, cards))
