@@ -453,3 +453,4 @@ On "4 + 4 + 4" Steps drew 8 + 4 as +2 to 10 then +2. Tim: "normally you would ju
 
 ## Steps for equal / unequal parts (Tim, 5 Dec, night)
 On "Are the parts the same size?" the picture sat in the corner with a "?" box in the middle. The picture goes in the centre, big. Each step shows what it says: "One is thin" highlights the thin part; next step "One is wide" highlights the wide part; next step shows they are not equal (side by side or overlaid, with a big ≠ sign), then the answer. Equal parts: matching overlay, a big =, "Yes".
+Also: Pen, Eraser and Magic color work inside every pop-up (Steps view, Picture zoom, Regenerate / Practice view); today Magic color does not work on Steps.
