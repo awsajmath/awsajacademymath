@@ -1012,23 +1012,24 @@
     ['cup', 'cups', 'straw', 'straws'], ['row', 'rows', 'chair', 'chairs'], ['plate', 'plates', 'samosa', 'samosas'],
     ['carton', 'cartons', 'egg', 'eggs'], ['case', 'cases', 'bottle', 'bottles'], ['tin', 'tins', 'crayon', 'crayons'], ['bag', 'bags', 'marble', 'marbles']];
   var PLACE_AT = ['at the souq', 'at school', 'at the park', 'at the Corniche', 'at Katara', 'at the desert camp', 'at the market', 'at the club'];
+  function inn(s) { return ['shelf', 'plate', 'tray'].indexOf(s[0]) >= 0 ? 'on' : 'in'; }   // on each shelf, in each box
   // every story starts with the name (the strand checker's rule); 2 frames per kind
   var FRAMES = {
     mul: [
       function (s, n, a, b) { return n + ' has ' + a + ' ' + s[1] + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[3] + ' does ' + n + ' have in all?'; },
       function (s, n, a, b, at) { return n + ' sees ' + a + ' ' + s[1] + ' ' + at + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[3] + ' are there in all?'; }],
     share: [
-      function (s, n, a, b) { return n + ' shares ' + a + ' ' + s[3] + ' equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are in each ' + s[0] + '?'; },
-      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts them equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are in each ' + s[0] + '?'; }],
+      function (s, n, a, b) { return n + ' shares ' + a + ' ' + s[3] + ' equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are ' + inn(s) + ' each ' + s[0] + '?'; },
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts them equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are ' + inn(s) + ' each ' + s[0] + '?'; }],
     group: [
-      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' fill?'; },
+      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. ' + n + ' puts ' + b + ' ' + s[3] + ' ' + inn(s) + ' each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' fill?'; },
       function (s, n, a, b, at) { return n + ' sees ' + a + ' ' + s[3] + ' ' + at + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[1] + ' are there?'; }],
     needed: [
       function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. Each ' + s[0] + ' holds ' + b + ' ' + s[3] + '. How many ' + s[1] + ' are needed for all the ' + s[3] + '?'; },
-      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' need for all the ' + s[3] + '?'; }],
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' ' + inn(s) + ' each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' need for all the ' + s[3] + '?'; }],
     full: [
       function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. Each ' + s[0] + ' holds ' + b + ' ' + s[3] + '. How many full ' + s[1] + ' can ' + n + ' make?'; },
-      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' are full?'; }]
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' ' + inn(s) + ' each ' + s[0] + '. How many ' + s[1] + ' are full?'; }]
   };
   // tiers: q is the number of groups (or the share), b the group size; f = tables 2, 5 and 10 only
   var STORY_TIERS = [

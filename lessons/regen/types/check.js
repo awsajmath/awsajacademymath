@@ -435,7 +435,7 @@
       var f = v.a + '/' + v.d, truth = v.shown === v.C;
       if (v.k === 'whole') {
         var s = 'If ' + f + ' is ' + fmt(v.p) + ', the whole is ' + fmt(v.shown) + '.';
-        return finish(P, v, s, 'the whole is ' + fmt(v.C), truth, 'Find 1/' + v.d + '. Then ' + v.d + ' parts.', v.why, {});
+        return finish(P, v, s, 'The whole is ' + fmt(v.C), truth, 'Find 1/' + v.d + '. Then ' + v.d + ' parts.', v.why, {});
       }
       var e = f + ' of ' + fmt(v.n);
       return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(v.C), truth, 'Divide by ' + v.d + '. Multiply by ' + v.a + '.', v.why, {});

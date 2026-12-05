@@ -105,7 +105,7 @@ const raw = {
     const [x, y] = ns;
     let ans, q, b;
     if (/in all\?$/.test(p.prompt)) { ans = x * y; q = x; b = y; }
-    else if (/are in each \w+\?$/.test(p.prompt) || /does \w+ fill\?$|How many \w+ are there\?$/.test(p.prompt)) {
+    else if (/are (?:in|on) each \w+\?$/.test(p.prompt) || /does \w+ fill\?$|How many \w+ are there\?$/.test(p.prompt)) {
       check(x % y === 0, 'multdiv_story: equal groups, no remainder'); ans = x / y; q = ans; b = y;
     } else if (/needed for all|need for all/.test(p.prompt)) {
       check(x % y !== 0, 'multdiv_story: a remainder, so one more is needed'); q = Math.floor(x / y); ans = q + 1; b = y;
