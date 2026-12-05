@@ -324,4 +324,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Stations timing (Tim, 5 Dec)
 - The whole station rotation fits about 45 minutes (3 groups x 15 minutes, or 2 groups x about 22 minutes).
-- The independent station task is quite simple: one familiar task students can do alone (for example the warm-up card with its answer card, or one fluency minute), not a menu of several papers.
+- The independent station's FLOW is quite simple (Tim corrected: not the task itself): few steps, always in the same order, so students run it alone without an adult. The work can still be real practice.
