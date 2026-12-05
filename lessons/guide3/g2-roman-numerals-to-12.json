@@ -19,9 +19,10 @@
   {"n": 17, "say": "4 is 1 before 5, so it is IV.", "ask": "Is IIII the right way to write 4?", "look_for": {"right": "False · 4 = IV", "mistake": "Circles True: thinks 4 is 4 Is, like 3 is III."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is IIII the right way to write 4?", "look_for": {"right": "1: 2, 5, 10 · 2: 8 · 3: IV, VI, XI · 4: False · 4 = IV", "mistake": "Circles True for 4: thinks 4 is 4 Is, like 3 is III."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is IX?", "look_for": {"right": "9 · 11", "mistake": "Writes 11 for IX: adds the I instead of taking it away."}},
-  {"n": 20, "say": "Look at where the hour hand points.", "ask": "What time does the clock show?", "look_for": {"right": "9 o’clock", "mistake": "Writes 12 o'clock: reads the minute hand as the hour."}},
-  {"n": 21, "say": "Count along the number line, then write each numeral.", "ask": "What are the missing Roman numerals?", "look_for": {"right": "IV and VI", "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."}},
-  {"n": 22, "say": "Look at the minute hand first, then the hour hand.", "ask": "What time does the clock show?", "look_for": {"right": "half past 11", "mistake": "Circles half past 12: reads the hour the hand is going to."}},
-  {"n": 23, "say": "Draw the minute hand first, then the hour hand.", "ask": "Where does the hour hand go?", "look_for": {"right": "Minute hand to VI. Hour hand halfway between IV and V.", "mistake": "Putting the hour hand exactly on IV."}},
-  {"n": 24, "say": "Think about which numbers are 1 before and 1 after V.", "ask": "What is 4 in Roman numerals?", "look_for": {"right": "IV · VI", "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."}}
+  {"n": 20, "say": "Look at the minute hand first, then the hour hand.", "ask": "What time does the clock show?", "look_for": {"right": "half past 7", "mistake": "Circles 7 o'clock: looks only at the hour hand."}},
+  {"n": 21, "say": "Look at where the hour hand points.", "ask": "What time does the clock show?", "look_for": {"right": "9 o’clock", "mistake": "Writes 12 o'clock: reads the minute hand as the hour."}},
+  {"n": 22, "say": "Count along the number line, then write each numeral.", "ask": "What are the missing Roman numerals?", "look_for": {"right": "IV and VI", "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."}},
+  {"n": 23, "say": "Look at the minute hand first, then the hour hand.", "ask": "What time does the clock show?", "look_for": {"right": "half past 11", "mistake": "Circles half past 12: reads the hour the hand is going to."}},
+  {"n": 24, "say": "Draw the minute hand first, then the hour hand.", "ask": "Where does the hour hand go?", "look_for": {"right": "Minute hand to VI. Hour hand halfway between IV and V.", "mistake": "Putting the hour hand exactly on IV."}},
+  {"n": 25, "say": "Think about which numbers are 1 before and 1 after V.", "ask": "What is 4 in Roman numerals?", "look_for": {"right": "IV · VI", "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."}}
  ]}

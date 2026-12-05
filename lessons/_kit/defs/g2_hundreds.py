@@ -500,3 +500,7 @@ fill_teacher(L, {
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ problems that count hundreds
 for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits
+
+# g2-sheet-pictures (5 Dec): the A and B rods print large enough to count on paper (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 45, 160, which=[('wedo', 1)])

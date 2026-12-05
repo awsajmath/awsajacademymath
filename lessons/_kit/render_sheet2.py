@@ -982,6 +982,33 @@ def _cap_minh(html, maxw=80):
     return re.sub(r'<svg\b[^>]*min-height:[^>]*>', one, html)
 
 
+def _paper_minh(html):
+    """data-paper-minh="mm" (defs/_pic_size, g2-sheet-pictures 5 Dec): a minimum height for the student sheet only,
+    so the slides, cards and group views that use the same picture keep their own sizes."""
+    if 'data-paper-minh' not in html: return html
+    def one(m):
+        tag = re.sub(r'\sdata-paper-minh="[0-9.]+"', '', m.group(0), count=1); mh = f'min-height:{m.group(1)}mm;'
+        if re.search(r'\sstyle="', tag): return re.sub(r'\sstyle="', f' style="{mh}', tag, count=1)
+        return tag.replace('<svg', f'<svg style="{mh}"', 1)
+    return re.sub(r'<svg\b[^>]*?data-paper-minh="([0-9.]+)"[^>]*>', one, html)
+
+
+def _cap_minh_cells(html):
+    """_cap_minh, but a picture marked data-fullw (defs/_pic_size.focus_on_paper, g2-sheet-pictures 5 Dec) in a
+    full-width cell keeps its min-height up to 170 mm wide, so a ruler, line plot or pair of jugs the def asks to print
+    large is not cut back to a half cell's width. Every other picture is capped as before."""
+    if 'data-fullw' not in html: return _cap_minh(html)
+    cuts = [m.start() for m in re.finditer(r'<div (?:data-q="[^"]*" )?class="(?:[a-z]+ )*cell\b', html)]
+    if not cuts: return _cap_minh(html)
+    out = [_cap_minh(html[:cuts[0]])]
+    for a, b in zip(cuts, cuts[1:] + [len(html)]):
+        c = html[a:b]
+        if not re.match(r'<div[^>]*class="[^"]*\bfull\b', c): out.append(_cap_minh(c)); continue
+        parts = re.split(r'(<svg\b[^>]*>)', c)                # marked pictures 170 mm, the rest 80 mm
+        out.append(''.join(_cap_minh(s, 170 if s.startswith('<svg') and 'data-fullw' in s else 80) for s in parts))
+    return ''.join(out)
+
+
 def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False, mstep_compact=False):
     """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
     extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
@@ -1004,7 +1031,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         inner = lettered_choices(inner)                                       # Tim, 4 Dec: lettered choices (A, B, C)
         inner = left_boxes(inner, L.get('grade'))                             # no number answer left in one wide box
         inner = _AB.given_points(inner)                                       # given decimals: a bold point
-        inner = _cap_minh(inner)
+        inner = _cap_minh_cells(_paper_minh(inner))
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):

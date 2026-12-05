@@ -490,3 +490,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is 85 mm the same length as 8 cm and 5 mm?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm.', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0, 'end': 8.5, 'object': 'pencil'}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 40, 150, which=[('ido', 0), ('ido', 1)], wide=True)

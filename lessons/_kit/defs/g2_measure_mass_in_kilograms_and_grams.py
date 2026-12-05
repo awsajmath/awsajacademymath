@@ -298,3 +298,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 1 kg; 1,000', tool={'k': 'compare', 'a': 900, 'b': 1000}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 45, 160, which=[('ido', 0), ('youdo', 0)]); _focus(L, 40, 160, which=[('youdo', 7)])

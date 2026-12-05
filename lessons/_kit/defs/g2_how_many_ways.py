@@ -403,3 +403,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ali correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. For every fruit there are 3 drinks: 5 × 3 = 15.', tool={'k': 'array', 'rows': 5, 'cols': 3, 'showTotal': True}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the hats, scarves and table print large on paper (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 75, 120, which=[('ido', 0)])

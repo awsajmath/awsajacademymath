@@ -18,11 +18,11 @@
   {"n": 16, "say": "Past and to minutes add to 60.", "ask": "Is 35 minutes past 10 the same as 25 minutes to 11?", "look_for": {"right": "True. 35 + 25 = 60", "mistake": "Circles False: thinks a past time and a to time never match."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is problem 3 true or false?", "look_for": {"right": "1: 12 minutes past 2 · 2: 4 minutes to 9 · 3: True. 35 + 25 = 60", "mistake": "Says 4 minutes to 8 for 2: names the hour just gone."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What time is it?", "look_for": {"right": "18 minutes past 6", "mistake": "Writes 15 or 20: rounds to a 5s number."}},
-  {"n": 19, "say": "Read the time on the card, then draw the minute hand first.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 8; hour hand between 10 and 11", "mistake": "Puts the minute hand on 4: reads the 40 as 4."}},
-  {"n": 20, "say": "Count in 5s, then count on the small marks.", "ask": "What time is it?", "look_for": {"right": "3 minutes past 7", "mistake": "Says 15 minutes past 7: reads the 3 as 15."}},
-  {"n": 21, "say": "Count in 5s to the 5, then count on the marks.", "ask": "Which time does the clock show?", "look_for": {"right": "a) 28 minutes past 5", "mistake": "Circles b): mixes up past and to."}},
-  {"n": 22, "say": "Count the marks from the hand on to the 12.", "ask": "What time is it?", "look_for": {"right": "22 minutes to 4", "mistake": "Says 38 minutes to 4: counts from the 12 instead."}},
-  {"n": 23, "say": "Count in 5s, then in 1s, to place the minute hand.", "ask": "Where does the minute hand go?", "look_for": {"right": "Minute hand 2 marks past 3; hour hand just past 2", "mistake": "Puts the minute hand on 1 for 17 minutes."}},
-  {"n": 24, "say": "The hour hand is going to the next hour.", "ask": "Which hour is the hour hand going to?", "look_for": {"right": "3; 3", "mistake": "Writes 2: names the hour just gone."}},
-  {"n": 25, "say": "Count the marks from the hand on to the 12.", "ask": "What time is it?", "look_for": {"right": "6 minutes to 1", "mistake": "Says 6 minutes to 12: names the hour just gone."}}
+  {"n": 19, "say": "Count in 5s, then count on the small marks.", "ask": "What time is it?", "look_for": {"right": "3 minutes past 7", "mistake": "Says 15 minutes past 7: reads the 3 as 15."}},
+  {"n": 20, "say": "Count in 5s to the 5, then count on the marks.", "ask": "Which time does the clock show?", "look_for": {"right": "a) 28 minutes past 5", "mistake": "Circles b): mixes up past and to."}},
+  {"n": 21, "say": "Count the marks from the hand on to the 12.", "ask": "What time is it?", "look_for": {"right": "22 minutes to 4", "mistake": "Says 38 minutes to 4: counts from the 12 instead."}},
+  {"n": 22, "say": "Count in 5s, then in 1s, to place the minute hand.", "ask": "Where does the minute hand go?", "look_for": {"right": "Minute hand 2 marks past 3; hour hand just past 2", "mistake": "Puts the minute hand on 1 for 17 minutes."}},
+  {"n": 23, "say": "The hour hand is going to the next hour.", "ask": "Which hour is the hour hand going to?", "look_for": {"right": "3; 3", "mistake": "Writes 2: names the hour just gone."}},
+  {"n": 24, "say": "Count the marks from the hand on to the 12.", "ask": "What time is it?", "look_for": {"right": "6 minutes to 1", "mistake": "Says 6 minutes to 12: names the hour just gone."}},
+  {"n": 25, "say": "Read the time on the card, then draw the minute hand first.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 8; hour hand between 10 and 11", "mistake": "Puts the minute hand on 4: reads the 40 as 4."}}
  ]}

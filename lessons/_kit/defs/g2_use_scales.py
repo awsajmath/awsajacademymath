@@ -293,3 +293,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[80, 120, 160], answer=120, correct_when='Points to or taps 120: 120', tool={'k': 'numberline', 'from': 0, 'to': 200, 'step': 40, 'labels': [0, 200], 'marks': [120]}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 45, 165, which=[('ido', 0)], wide=True)

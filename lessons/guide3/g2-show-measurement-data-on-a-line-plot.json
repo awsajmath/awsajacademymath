@@ -19,9 +19,10 @@
   {"n": 17, "say": "Count the 7s, then count the 5s.", "ask": "How many more pencils are 7 inches than 5 inches?", "look_for": {"right": "2 more (3 − 1)", "mistake": "Writes 3: gives the 7s, not how many more."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many more pencils are 7 inches than 5 inches?", "look_for": {"right": "1: 3 crayons · 2: 1 X at 2, 2 Xs at 3, 1 X at 4 · 3: 2 Xs at 6, 1 X at 7, 3 Xs at 8 · 4: 2 more (3 − 1)", "mistake": "Writes 3 for 4: gives the 7s, not how many more."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many Xs go above 5?", "look_for": {"right": "1: 3: 1 X · 4: 1 X · 5: 3 Xs · 2: 2 spoons", "mistake": "Draws one X for all the 5s."}},
-  {"n": 20, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 6?", "look_for": {"right": "6: 2 Xs · 8: 1 X", "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."}},
-  {"n": 21, "say": "Find 6 on the line, then count the Xs.", "ask": "How many sticks are 6 inches long?", "look_for": {"right": "2 sticks", "mistake": "Writes 6: gives the length, not the number of sticks."}},
-  {"n": 22, "say": "Find the tallest column of Xs.", "ask": "Which length has the most Xs?", "look_for": {"right": "4 inches", "mistake": "Writes the number of Xs, not the length."}},
-  {"n": 23, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 5?", "look_for": {"right": "5: 2 Xs · 6: 1 X · 7: 1 X", "mistake": "Skipping Fatima."}},
-  {"n": 24, "say": "Longer than 5 means 6 or more.", "ask": "How many objects are longer than 5 inches?", "look_for": {"right": "4 objects (6, 7, 7, 8)", "mistake": "Counting the 5s too."}}
+  {"n": 20, "say": "Count every X on the plot.", "ask": "How many leaves are there?", "look_for": {"right": "7 leaves", "mistake": "Writing 4: the stacks."}},
+  {"n": 21, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 6?", "look_for": {"right": "6: 2 Xs · 8: 1 X", "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."}},
+  {"n": 22, "say": "Find 6 on the line, then count the Xs.", "ask": "How many sticks are 6 inches long?", "look_for": {"right": "2 sticks", "mistake": "Writes 6: gives the length, not the number of sticks."}},
+  {"n": 23, "say": "Find the tallest column of Xs.", "ask": "Which length has the most Xs?", "look_for": {"right": "4 inches", "mistake": "Writes the number of Xs, not the length."}},
+  {"n": 24, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 5?", "look_for": {"right": "5: 2 Xs · 6: 1 X · 7: 1 X", "mistake": "Skipping Fatima."}},
+  {"n": 25, "say": "Longer than 5 means 6 or more.", "ask": "How many objects are longer than 5 inches?", "look_for": {"right": "4 objects (6, 7, 7, 8)", "mistake": "Counting the 5s too."}}
  ]}

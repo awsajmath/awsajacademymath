@@ -455,3 +455,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[375, 376, 377], answer=376, correct_when='Points to or taps 376: 2 exchanges · 376', tool={'k': 'base10', 'a': 621, 'b': 245, 'op': '-'}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the sort table prints large on paper (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 50, 165, which=[('wedo', 1)], wide=True)

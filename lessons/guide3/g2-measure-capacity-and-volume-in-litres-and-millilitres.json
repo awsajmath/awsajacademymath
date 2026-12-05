@@ -18,10 +18,12 @@
   {"n": 16, "say": "The water is halfway between 200 and 400.", "ask": "What number is halfway between 200 and 400?", "look_for": {"right": "300 mL (halfway between 200 and 400)", "mistake": "Writes 200 or 400: reads a mark, not halfway."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the volume in problem 3?", "look_for": {"right": "1: 300 mL · 2: 500 mL · 3: 300 mL (halfway between 200 and 400)", "mistake": "Writing 200 or 400 for halfway."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "250 mL; 750 mL", "mistake": "Writes 300 mL: counts each interval as 100 mL."}},
-  {"n": 19, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "600 mL", "mistake": "Writes 6: counts the marks, not the mL."}},
-  {"n": 20, "say": "Share 1,000 mL into 4 equal parts.", "ask": "What is each interval worth?", "look_for": {"right": "250 mL", "mistake": "Writes 4: gives the number of intervals, not the mL."}},
-  {"n": 21, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 800 mL", "mistake": "Writes 1 L 400 mL: counts each interval as 100 mL."}},
-  {"n": 22, "say": "Read the marks on the jug and find 750 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 3rd mark (750 mL).", "mistake": "Shading to the top."}},
-  {"n": 23, "say": "Read both jugs in the same units, then compare.", "ask": "Which jug has more water?", "look_for": {"right": "700 mL; 1 L 200 mL; B", "mistake": "Circling A because the water looks higher."}},
-  {"n": 24, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 200 mL", "mistake": "Writes 1 L 100 mL: counts each interval as 100 mL."}}
+  {"n": 19, "say": "Read the marks on the jug and find 600 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 600 mL mark (the 3rd mark).", "mistake": "Shading to the 6th mark."}},
+  {"n": 20, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "600 mL", "mistake": "Writes 6: counts the marks, not the mL."}},
+  {"n": 21, "say": "Share 1,000 mL into 4 equal parts.", "ask": "What is each interval worth?", "look_for": {"right": "250 mL", "mistake": "Writes 4: gives the number of intervals, not the mL."}},
+  {"n": 22, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 800 mL", "mistake": "Writes 1 L 400 mL: counts each interval as 100 mL."}},
+  {"n": 23, "say": "Read the marks on the jug and find 750 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 3rd mark (750 mL).", "mistake": "Shading to the top."}},
+  {"n": 24, "say": "Read both jugs in the same units, then compare.", "ask": "Which jug has more water?", "look_for": {"right": "700 mL; 1 L 200 mL; B", "mistake": "Circling A because the water looks higher."}},
+  {"n": 25, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 200 mL", "mistake": "Writes 1 L 100 mL: counts each interval as 100 mL."}},
+  {"n": 26, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Tiny right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}}
  ]}

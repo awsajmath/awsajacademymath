@@ -414,3 +414,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the tool to measure the bookcase.', correct_when='Points to meter stick (the ruler is too short)', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 15, 'object': 'ribbon'}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the bookcase and meter stick print large on paper (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 75, 160, which=[('ido', 2)])

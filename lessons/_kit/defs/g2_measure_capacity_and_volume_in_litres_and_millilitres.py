@@ -282,3 +282,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ L ... mL.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 L ___ mL.', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}], correct_when='Says 1 L 200 mL (or holds up 1 and 200): 1 L 200 mL'),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 45, 130, which=[('ido', 0), ('youdo', 7)])

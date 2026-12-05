@@ -290,3 +290,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='It is ___.', correct_when='Says it (or points while the adult says it): IV · VI', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): every clock face at least 4.5 cm across on paper, also in a picture of 2 or 4 clocks (defs/_pic_size.py).
+from defs._pic_size import clock_faces_on_paper as _faces  # noqa: E402
+_faces(L, 45)

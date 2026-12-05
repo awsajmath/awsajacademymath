@@ -316,3 +316,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['7 to 1', '6 to 1', '5 to 1'], answer='6 to 1', correct_when='Points to or taps 6 to 1: 6 minutes to 1', tool={'k': 'clock', 'time': '12:54', 'digital': False, 'hands': True}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): every clock face at least 4.5 cm across on paper, also in a picture of 2 or 4 clocks (defs/_pic_size.py).
+from defs._pic_size import clock_faces_on_paper as _faces  # noqa: E402
+_faces(L, 45, which=[('ido', 2), ('youdo', 4)])

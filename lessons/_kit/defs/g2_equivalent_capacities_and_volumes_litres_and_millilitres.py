@@ -290,3 +290,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to all that make 1 L.', choices=['300 mL + 700 mL', '550 mL + 550 mL', '100 mL + 900 mL'], answers=['300 mL + 700 mL', '100 mL + 900 mL'], correct_when='Points to a) and c)', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 60, 160, which=[('wedo', 0)])

@@ -371,3 +371,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the clock to show the time.', correct_when='Builds it: minute hand on 8; hour hand between 10 and 11', tool={'k': 'clock', 'time': '10:40', 'digital': True, 'hands': True}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): every clock face at least 4.5 cm across on paper, also in a picture of 2 or 4 clocks (defs/_pic_size.py).
+from defs._pic_size import clock_faces_on_paper as _faces  # noqa: E402
+_faces(L, 45, which=[('youdo', 6)])

@@ -400,3 +400,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 spoons (fingers or the 2 card): 2 spoons', tool={'k': 'lineplot', 'from': 5, 'to': 9, 'den': 1, 'data': [6, 7, 7, 8]}),
     ],
 })
+
+# g2-sheet-pictures (5 Dec): the picture the child reads prints large on paper, as on the slide (defs/_pic_size.py).
+from defs._pic_size import focus_on_paper as _focus  # noqa: E402
+_focus(L, 55, 165, which=[('ido', 0)], wide=True); _focus(L, 50, 165, which=[('youdo', 2)], wide=True)

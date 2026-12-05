@@ -23,5 +23,6 @@
   {"n": 21, "say": "Look at each column to sort the calculations.", "ask": "Which calculation needs both exchanges?", "look_for": {"right": "No: 672 − 301 · A 10: 452 − 124 · A 100: 835 − 261 · Both: 532 − 247", "mistake": "Puts 532 − 247 in Exchange a 10: misses the exchange in the tens."}},
   {"n": 22, "say": "Subtract the morning sales, then the afternoon sales.", "ask": "How many dates are left?", "look_for": {"right": "852 − 167 = 685 · 685 − 245 = 440 dates left", "mistake": "Stops at 685 and forgets the afternoon."}},
   {"n": 23, "say": "Check the ones and the tens before you subtract.", "ask": "How many exchanges does 621 − 245 need?", "look_for": {"right": "2 exchanges · 376", "mistake": "Says 1 exchange: misses the tens."}},
-  {"n": 24, "say": "Find 315 − 221, then compare it to 100.", "ask": "Is Dana right?", "look_for": {"right": "No. 315 − 221 = 94", "mistake": "Says yes: writes 194 and does not reduce the hundreds."}}
+  {"n": 24, "say": "Hamad has more, so take away 163 to find Ali's stickers.", "ask": "How many stickers does Ali have?", "look_for": {"right": "Ali has 365 stickers", "mistake": "Adds 528 + 163 = 691."}},
+  {"n": 25, "say": "Find 315 − 221, then compare it to 100.", "ask": "Is Dana right?", "look_for": {"right": "No. 315 − 221 = 94", "mistake": "Says yes: writes 194 and does not reduce the hundreds."}}
  ]}

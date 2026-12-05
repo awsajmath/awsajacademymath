@@ -95,3 +95,104 @@ def clocks_on_paper(L, mm=45, maxw=170):
                     n += 1
             p[key] = v
     return n
+
+
+# ---------------------------------------------------------------- g2-sheet-pictures (5 Dec)
+# The picture a child reads (jug, dial, ruler, line plot, sort table, clock) is the largest thing on its card
+# (DESIGN_RULES 3b). These give chosen problem pictures a minimum printed height with paper(); for a wide picture
+# (wide=True) the problem also gets a full-width cell, where the sheet keeps the size up to that width
+# (render_sheet2._cap_minh_cells, only pictures marked data-fullw). The sheet planner then gives the picture its room: a problem may move to
+# Extra Practice (and the slides follow), so each lesson's guide3 file is realigned after a re-render.
+
+_PARTS = ('ido', 'wedo', 'youdo', 'exit')
+
+
+def _problems(L, parts, which=None):
+    if which:
+        return [L[part][k] for part, k in which]
+    return [p for part in parts for p in (L.get(part) or []) if isinstance(p, dict)]
+
+
+def focus_on_paper(L, mm=60, maxw=160, parts=_PARTS, which=None, test=None, wide=False):
+    """The first picture of every problem in parts (or only the problems in which [(part, index), ...]; test(svg)
+    -> bool skips others) prints at least mm tall and at most maxw mm wide (paper()). wide=True: a picture more than
+    1.6 times as wide as tall also gets a full-width cell on the sheet."""
+    n = 0
+    for p in _problems(L, parts, which):
+        for key in ('svg', 'q', 'work'):
+            v = p.get(key)
+            if isinstance(v, str) and '<svg' in v:
+                a, b = _outer_svgs(v)[0]
+                if test is None or test(v[a:b]):
+                    p[key] = v[:a] + _fullw(paper(v[a:b], mm, maxw)) + v[b:]
+                    if wide and _aspect(v[a:b]) > 1.6:
+                        p['wide'] = True
+                    n += 1
+                break
+    return n
+
+
+def _fullw(s):
+    """paper()'s min-height as data-paper-minh="mm" instead of a style: only the student sheet applies it
+    (render_sheet2._paper_minh), so slides, cards and group views keep their own sizes. The picture is also marked
+    data-fullw: in a full-width cell it keeps the size up to 170 mm wide (render_sheet2._cap_minh_cells)."""
+    m = re.match(r'(<svg\b[^>]*?)\s*style="min-height:([0-9.]+)mm;?"', s)
+    if m:
+        s = f'{m.group(1)} data-paper-minh="{m.group(2)}"' + s[m.end():]
+    elif 'style="min-height:' in s[:s.find('>')]:
+        s = re.sub(r'min-height:([0-9.]+)mm;', r'', s, count=1).replace('<svg', '<svg data-paper-minh="%s"' % re.search(r'min-height:([0-9.]+)mm', s).group(1), 1)
+    return s.replace('<svg', '<svg data-fullw="1"', 1)
+
+
+def _aspect(svg):
+    vb = re.search(r'viewBox="[-0-9.]+[ ,]+[-0-9.]+[ ,]+([0-9.]+)[ ,]+([0-9.]+)"', svg[:svg.find('>') + 1])
+    return float(vb.group(1)) / float(vb.group(2)) if vb and float(vb.group(2)) else 1.0
+
+
+def _any_clock(svg):
+    """a clock face with the numbers 12, 3, 6, 9 or the Roman numerals XII, III, VI, IX."""
+    return _is_clock(svg) or ('<circle' in svg and all(re.search(r'>\s*' + n + r'\s*</text>', svg) for n in ('XII', 'III', 'VI', 'IX')))
+
+
+def _face_part(svg):
+    """the largest clock face (its biggest outlined circle; clock.py: r=94 in a 200 box) in an svg, as a share of the
+    svg's height; nested <svg width viewBox> scales are followed."""
+    if not _any_clock(svg):
+        return None
+    scales, best, H = [], 0, None
+    for m in re.finditer(r'<svg\b[^>]*>|</svg>|<circle\b[^>]*\br="([0-9.]+)"[^>]*stroke=[^>]*>|<g\b[^>]*scale\(', svg):
+        tag = m.group(0)
+        if tag.startswith('<svg'):
+            vb = re.search(r'viewBox="[-0-9.]+[ ,]+[-0-9.]+[ ,]+([0-9.]+)[ ,]+([0-9.]+)"', tag)
+            w = re.search(r'\swidth="([0-9.]+)"', tag)
+            if H is None:
+                H = float(vb.group(2)) if vb else None
+                scales.append(1.0)
+            else:
+                scales.append(scales[-1] * (float(w.group(1)) / float(vb.group(1)) if vb and w else 1.0))
+        elif tag == '</svg>':
+            if scales:
+                scales.pop()
+        elif tag.startswith('<g'):
+            return None                                   # a scaled group: size it by hand
+        elif scales:
+            best = max(best, 2 * float(m.group(1)) * scales[-1])
+    return best / H if best and H else None
+
+
+def clock_faces_on_paper(L, mm=45, maxw=170, parts=_PARTS, which=None):
+    """Tim, 4 Dec: every analog clock face at least 4.5 cm across on paper. Unlike clocks_on_paper (the whole picture
+    at least mm tall), a picture of 2 or 4 clocks gets the height that makes each face mm across (at most maxw wide)."""
+    n = 0
+    for p in _problems(L, parts, which):
+        for key in ('svg', 'q', 'work'):
+            v = p.get(key)
+            if not isinstance(v, str) or '<svg' not in v or not _any_clock(v):
+                continue
+            for a, b in reversed(_outer_svgs(v)):
+                f = _face_part(v[a:b])
+                if f:
+                    v = v[:a] + _fullw(paper(v[a:b], mm / f, maxw)) + v[b:]
+                    n += 1
+            p[key] = v
+    return n
