@@ -1,4 +1,6 @@
-# Coordinator progress (4 Dec, end of session)
+# Coordinator progress (5 Dec)
+
+Repo moved: awsajmath/awsajacademymath (site https://awsajmath.github.io/awsajacademymath/). Main was e600d3a9b at the start of 5 Dec.
 
 Main is the source of truth. Merge rule: merge a branch only after its tests pass on the merge (menus, lessonlist, paper_player, papers_land, home, guide_tabs, check_guide3 = 0, escape_scan, publish.py --check). Decisions are in `handoff/SPED_ELL_DECISIONS.md`.
 
@@ -29,9 +31,10 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 3. Calc grid fix on lesson sheets: done on lesson-errors-4 (whole equal squares, no line on the divider, calc_grid_test, 1,027 pages re-printed).
 4. Restore the OLD domain page look (Tim prefers it; simplify-home).
 5. Stations / group rotation view for every lesson (pick a mockup first).
+5b. Full-screen link (Tim, 5 Dec): a small icon-only link on every page and in the lesson player. It opens the exact current page in a new tab (same lesson, same slide or PDF page, same view). The player session already has it in the player; every other page still needs it.
 5. Help pages for each tool and page (later, when things are final).
 6. Printed steps key: not decided.
-7. Tim: enable GitHub Pages (Settings > Pages > main, root) -> https://timjmills.github.io/awsajacademymath/ ; review the ops-algebra items PDF; Record Sheet changes (SHEET_CHANGES.md); Forms; PD "7 strands" wording; G4 Multiplication and Division post-assessment item 3 runs off the page; Drive upload at the end; Cloudflare deploy needs a token (Tim declined for now).
+7. Tim: enable GitHub Pages (Settings > Pages > main, root) -> https://awsajmath.github.io/awsajacademymath/ ; review the ops-algebra items PDF; Record Sheet changes (SHEET_CHANGES.md); Forms; PD "7 strands" wording; G4 Multiplication and Division post-assessment item 3 runs off the page; Drive upload at the end; Cloudflare deploy needs a token (Tim declined for now).
 8. render_site should call write_parts after writing exit.json (or run `land_papers.py --parts-only`).
 
 ## How to start the next coordinator
