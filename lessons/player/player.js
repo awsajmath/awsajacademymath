@@ -581,7 +581,7 @@
       if (e.pointerType === 'pen') penAt = performance.now();
       if (e.pointerType === 'touch' && fingers.has(e.pointerId)) {
         const f = fingers.get(e.pointerId), dx = e.clientX - f.x, dy = e.clientY - f.y; f.x = e.clientX; f.y = e.clientY;
-        if (fingers.size >= 2) { const sc = cv.closest('#sheet'); if (sc) { sc.scrollTop -= dy / fingers.size; sc.scrollLeft -= dx / fingers.size; } return; }
+        if (fingers.size >= 2) { const sc = cv.closest('#sheet, .ps-scroll'); if (sc) { sc.scrollTop -= dy / fingers.size; sc.scrollLeft -= dx / fingers.size; } return; }
       }
       if (!drawing || !act || e.pointerId !== act.id) return;
       e.preventDefault();
@@ -669,11 +669,17 @@
   pal.addEventListener('pointerdown', e => e.stopPropagation());
   window.addEventListener('pointerdown', e => { if (e.pointerType === 'touch' && !pal.classList.contains('show')) syncPal(); }, true);
   syncPal();
+  // another view's own ink (probsteps.js: the steps view keeps its ink per step): Undo and Clear act on it while it is set
+  let inkOv = null;
+  const ovUndo = () => { const l = inkOv.get() || []; l.pop(); inkOv.set(l); inkOv.redraw(); inkOv.save(); };
+  const ovClear = () => { inkOv.set([]); inkOv.redraw(); inkOv.save(); };
   $('undo').onclick = () => {
+    if (inkOv) return ovUndo();
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
     else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
   };
   $('clear').onclick = () => {
+    if (inkOv) return ovClear();
     if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
     if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
@@ -2240,7 +2246,7 @@
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
     openPop, closePop, openGen, fitPop: () => fitPop(), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
-    inkApi: { bind: bindInk, size: sizeCanvas, paint }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },

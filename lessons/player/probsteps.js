@@ -15,7 +15,9 @@
    boxes, You Do list rows, small screens) a full-screen pop-up with Back / Step N of M / Next and Close; either one scrolls when the steps are taller than the room, and each Next / Back scrolls the
    current step into view.
    Hooks for later parts: window event 'probsteps:step' {problem, part, step, total} on every step change, and
-   window.AwsajSteps = {open, next, back, startOver, close, state, has}. */
+   window.AwsajSteps = {open, next, back, startOver, close, state, has, list, sheet}.
+   Part 2: the PDF (sheet) view's Steps buttons (the matching slide problem in the pop-up) and the pen on the steps (ink
+   per step, kept for the session); see the sections below and lessons/player/PROBSTEPS.md. */
 (function () {
   'use strict';
   if (window.AwsajSteps) return;
@@ -774,21 +776,29 @@
   const SMALL_W = 400, SMALL_H = 300;
   async function open(q, opts) {
     opts = opts || {};
-    const it = S.byQ[q]; if (!it) return false;
+    // the PDF (sheet) view: the problem's matching slide problem (the same key as the sheet's data-q), else one built
+    // from the sheet problem's own data; always in the pop-up, over the sheet (which stays as it is under it)
+    const sheet = P.nav.mode() === 'sheet';
+    const it = S.byQ[q] || (sheet ? sheetItem(q) : null); if (!it) return false;
     if (S.open) close(true);
     // show the problem's slide first (the API may open a problem on another slide)
-    if (it.el.closest('section') && P.nav.mode() === 'slides') { const si = P.slides.indexOf(it.el.closest('section')); if (si >= 0 && si !== P.nav.cur()) { P.nav.go(si); await new Promise(r => setTimeout(r, 300)); } }
-    if (it.btn) it.btn.classList.add('ps-wait');
+    if (!sheet && it.el.closest('section') && P.nav.mode() === 'slides') { const si = P.slides.indexOf(it.el.closest('section')); if (si >= 0 && si !== P.nav.cur()) { P.nav.go(si); await new Promise(r => setTimeout(r, 300)); } }
+    const wb = sheet ? opts.btn || null : it.btn;
+    if (wb) wb.classList.add('ps-wait');
     const data = await resolve(it).catch(e => { console.warn('probsteps', e); return null; });
-    if (it.btn) it.btn.classList.remove('ps-wait');
+    if (wb) wb.classList.remove('ps-wait');
     if (!data) { try { P.nav.toast('No steps for this problem yet.'); } catch (e) { } return false; }
+    if (S.open) close(true);
     const r = it.el.getBoundingClientRect();
     const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
-    const mode = opts.mode || (data.src.example || small ? 'popup' : 'inplace');
-    const st = S.open = { it, data, k: 0, mode };
+    const mode = sheet ? 'popup' : opts.mode || (data.src.example || small ? 'popup' : 'inplace');
+    const sb = document.getElementById('sheet');
+    const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
+      sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
     build(st);
     show(st, opts.step != null ? opts.step : 0);
     document.body.classList.add('ps-open');
+    document.body.classList.toggle('ps-inplace', mode === 'inplace');
     return true;
   }
   function build(st) {
@@ -812,16 +822,72 @@
     const given = nums(data.src.prompt);
     const qline = box.querySelector('.ps-q');
     qline.innerHTML = `<span class="ps-qt">${noteHTML(data.src.prompt.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)}</span>`;
-    if (!data.src.example) { const pic = it.el.querySelector('.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+    if (!data.src.example) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       if (pic) { const c = pic.cloneNode(true); c.removeAttribute('id'); c.classList.add('ps-qpic'); qline.appendChild(c); } }
     st.box = box; st.given = given;
+    // Back / Step N of M / Next / Start over (/ Close) in the title bar: the pen menus that float above the toolbar (the
+    // A+ pen menu, Magic color's colors) never cover them
+    const head = box.querySelector('.ps-head'); head.insertBefore(box.querySelector('.ps-ctl'), head.querySelector('.ps-x'));
     if (st.mode === 'popup') {
       const pop = document.createElement('div'); pop.id = 'pspop'; pop.appendChild(box);
-      document.body.appendChild(pop); st.pop = pop;
+      if (st.from === 'sheet') pop.classList.add('ps-from-sheet');
+      document.body.appendChild(pop); st.pop = pop; placePop(st);
     } else {
       it.el.appendChild(box); it.el.classList.add('ps-playing');
       sizeLayer(st);
     }
+    bindStepInk(st);
+  }
+  // the pop-up leaves the toolbar at the bottom free (the pens, Magic color, Clear work over the steps), and the classic
+  // top bar (it sits above the pop-up)
+  function placePop(st) {
+    if (!st || !st.pop) return;
+    let bot = 0, top = 0;
+    ['#apbar', '#sbar', '#bar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+      const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
+      if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
+      else if (r.bottom >= innerHeight - 2 && r.top > innerHeight / 2) bot = Math.max(bot, innerHeight - r.top); });
+    const b = Math.round(bot) + 'px', t = Math.round(top) + 'px';
+    if (st.pop.style.bottom !== b) st.pop.style.bottom = b;
+    if (st.pop.style.top !== t) st.pop.style.top = t;
+  }
+
+  /* ---------------------------------------------------------------- pen ink on the steps (PROBSTEPS_SPEC "Pen on the steps")
+     A canvas over the steps' picture and notes (inside the scrolling part, so the marks scroll with them), above the
+     animation. Each step keeps its own ink: Next / Back show that step's marks; the toolbar's Clear and Undo act on the
+     step shown now (player.js inkApi.override). The marks stay for the problem for this session (sessionStorage).
+     Magic color (magic.js) colors the step's picture; those colors are kept per step too (in memory). */
+  const INK_K = 'awsajSteps:ink:' + (L.id || location.pathname);
+  const INK = (() => { try { return JSON.parse(sessionStorage.getItem(INK_K) || '{}') || {}; } catch (e) { return {}; } })();
+  const saveInk = () => { try { sessionStorage.setItem(INK_K, JSON.stringify(INK)); } catch (e) { } };
+  const MGC = {};                                   // Magic color: the step's picture with its colors, per problem and step
+  const inkOf = st => (INK[st.it.q] = INK[st.it.q] || {});
+  const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
+  function bindStepInk(st) {
+    const api = P.inkApi; if (!api || !api.bind) return;
+    const sc = st.box.querySelector('.ps-scroll'), cv = document.createElement('canvas');
+    cv.className = 'ps-ink'; cv.setAttribute('aria-hidden', 'true'); cv._lw = LW; cv._lh = LW;
+    sc.appendChild(cv); st.cv = cv;
+    const get = () => inkOf(st)[st.k] || [], set = l => { inkOf(st)[st.k] = l; }, redraw = () => paintInk(st);
+    try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
+    if (api.override) api.override({ get, set, redraw, save: saveInk });
+  }
+  function sizeInk(st) {
+    const cv = st && st.cv; if (!cv || !cv.isConnected) return;
+    const sc = cv.parentElement;
+    cv.style.height = '0px';
+    const w = sc.clientWidth, h = Math.max(sc.scrollHeight, sc.clientHeight);
+    cv.style.width = w + 'px'; cv.style.height = h + 'px';
+    cv._lw = LW; cv._lh = Math.max(1, Math.round(LW * h / Math.max(1, w)));
+    try { P.inkApi.size(cv); } catch (e) { }
+    paintInk(st);
+  }
+  function paintInk(st) { if (st && st.cv) { try { P.inkApi.paint(st.cv, inkOf(st)[st.k] || []); } catch (e) { } } }
+  // the step being left: its Magic colors are kept (the picture is drawn again for each step)
+  function keepColors(st) {
+    if (st.shown == null || !st.box) return;
+    const wrap = st.box.querySelector('.ps-parts'), mg = (MGC[st.it.q] = MGC[st.it.q] || {});
+    if (wrap.querySelector('[data-mg-c], [data-mg="cell"]')) mg[st.shown] = wrap.innerHTML; else delete mg[st.shown];
   }
   // in place: the layer covers the problem (a one-problem slide: below its title bar); buttons 46 px on screen
   function sizeLayer(st) {
@@ -850,7 +916,9 @@
     if (pl.model.check && part >= pl.parts.length) {
       const c = pl.model.check; h += `<div class="ps-part ps-cur ps-check" data-p="${pl.parts.length}"><div class="ps-pt">Check</div><div class="ps-vis" data-vis="compare">${drawChips({ list: [c.a, c.b], ans: `${fmt(c.a)} ${c.sign} ${fmt(c.b)}` }, { now: [0, 1], done: [], lit: [], final: k === M - 1 })}</div></div>`;
     }
-    wrap.innerHTML = h;
+    keepColors(st);
+    const mg = MGC[st.it.q] || {};
+    wrap.innerHTML = mg[k] || h; st.shown = k;
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
     box.querySelector('.ps-notes').innerHTML = data.src.steps.slice(0, k + 1).map((s, i) => {
       const last = i === M - 1;
@@ -861,7 +929,8 @@
     box.querySelector('.ps-back').disabled = k === 0;
     box.querySelector('.ps-next').disabled = k === M - 1;
     box.dataset.step = String(k + 1);
-    requestAnimationFrame(() => into(st));
+    sizeInk(st);
+    requestAnimationFrame(() => { sizeInk(st); into(st); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: part + 1, step: k + 1, total: M } }));
   }
   // the current step's picture and note in view (smoothly)
@@ -883,10 +952,17 @@
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null;
+    keepColors(st); saveInk();
+    try { if (P.inkApi && P.inkApi.override) P.inkApi.override(null); } catch (e) { }
     st.box.remove(); if (st.pop) st.pop.remove();
     st.it.el.classList.remove('ps-playing');
-    document.body.classList.remove('ps-open');
-    if (!quiet && st.it.btn && st.it.btn.offsetParent) { try { st.it.btn.focus({ preventScroll: true }); } catch (e) { } }
+    document.body.classList.remove('ps-open', 'ps-inplace');
+    if (st.from === 'sheet') {
+      // back to the sheet at the same page and scroll (its pen marks were never touched)
+      const sb = document.getElementById('sheet');
+      if (sb && st.sheetPos && (sb.scrollTop !== st.sheetPos[0] || sb.scrollLeft !== st.sheetPos[1])) { sb.scrollTop = st.sheetPos[0]; sb.scrollLeft = st.sheetPos[1]; }
+      if (!quiet && st.sheetBtn && st.sheetBtn.offsetParent) { try { st.sheetBtn.focus({ preventScroll: true }); } catch (e) { } }
+    } else if (!quiet && st.it.btn && st.it.btn.offsetParent) { try { st.it.btn.focus({ preventScroll: true }); } catch (e) { } }
     window.dispatchEvent(new CustomEvent('probsteps:close', { detail: { problem: st.it.q } }));
     return true;
   }
@@ -902,16 +978,154 @@
     else if (e.key === 'ArrowRight' || e.key === 'PageDown') { next(); e.stopPropagation(); e.preventDefault(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { back(); e.stopPropagation(); e.preventDefault(); }
   }, true);
+  // the toolbar's Back / Next step the steps while they are open (the pop-up leaves the toolbar free; the sheet under it
+  // does not move)
+  window.addEventListener('click', e => {
+    if (!S.open || !e.target || !e.target.closest) return;
+    const n = e.target.closest('#next, #apNext, #sbar [data-sb="next"]'), b = !n && e.target.closest('#prev, #apPrev, #sbar [data-sb="prev"], #sbar [data-sb="back"]');
+    if (!n && !b) return;
+    e.stopPropagation(); e.preventDefault();
+    if (n) next(); else back();
+  }, true);
   // a new slide or the sheet view: the steps close
   function watch() {
     if (!S.open) return;
+    if (S.open.from === 'sheet') { if (P.nav.mode() !== 'sheet') close(true); return; }
     const sec = S.open.it.el.closest('section');
     if (P.nav.mode() !== 'slides' || (sec && !sec.classList.contains('on'))) close(true);
   }
 
+  /* ---------------------------------------------------------------- the PDF (sheet) view (PROBSTEPS_SPEC "Where it plays")
+     A Steps button on each sheet problem with steps, the same look and place as the Regenerate buttons there (inside
+     their cluster where the problem has one, first; else a corner of its own at the problem's top right, or beside the
+     page at the problem's top where it would touch the problem). It never draws on the sheet: it opens the matching slide
+     problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in the pop-up; a sheet problem
+     with no slide problem is built from its own data (the lesson's paper item, its guide steps, its Regenerate match). */
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit)-\d+$/;
+  const SH = { items: {}, own: {} };
+  const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
+  function sheetHost(q) {
+    if (SH.doc) return SH.doc.querySelector(`[data-q="${q}"]`);       // a count from sheet.html itself (_sheetCount)
+    for (const f of frames()) { const d = f.contentDocument; if (!d || !d.body) continue; const h = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === q); if (h) return h; }
+    return null;
+  }
+  // the sheet problem's own words and picture, in this page (no number badge, no tag, no answers)
+  function sheetClone(host) {
+    const c = document.importNode(host, true);
+    c.querySelectorAll('.num, .dtag, .stars, .cgrid, .gapfill, .wline, .sqfb').forEach(x => x.remove());
+    const ans = [...c.querySelectorAll('[data-an]')].map(b => b.getAttribute('data-an')).filter(Boolean);
+    c.querySelectorAll('[data-an]').forEach(b => b.removeAttribute('data-an'));
+    c.querySelectorAll('.box').forEach(b => b.replaceWith(document.createTextNode(' □ ')));
+    c.querySelectorAll('svg, img').forEach(x => x.removeAttribute('style'));
+    c.removeAttribute('style');
+    return { el: c, ans: ans.join(' ') };
+  }
+  // the steps item for a sheet problem: the slide problem's, else one from the sheet problem's data; null: none;
+  // undefined: the sheet's pages are not there yet
+  function sheetItem(q) {
+    if (S.byQ[q]) return S.byQ[q];
+    if (q in SH.items) return SH.items[q];
+    if (!SQ.test(q) || !P) return null;
+    let el, ans = '';
+    const host = sheetHost(q);
+    if (host) ({ el, ans } = sheetClone(host));
+    else if (frames().length || !(P.sheetPages && P.sheetPages().length)) return undefined;
+    else { el = document.createElement('div'); el.innerHTML = String((GP[q] || {}).intro || ''); }      // a PDF page: the guide's words
+    const R2 = window.AwsajRegen || { list: [] }, m = (R2.list || []).find(x => x.q === q) || null;
+    const paper = S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null, guide = guideSteps(q);
+    return (SH.items[q] = m || paper || guide ? { q, el, kind: 'sheet', ans, tpl: null, m, guide, paper, sheet: true } : null);
+  }
+  function sheetList(qs0) {
+    const qs = [...new Set((qs0 || ((P && P.sheetMap) || []).map(e => e.q)).filter(q => SQ.test(q)))], out = { with: [], without: [], waiting: [] };
+    qs.forEach(q => { const it = sheetItem(q); (it === undefined ? out.waiting : it ? out.with : out.without).push(q); });
+    out.slide = out.with.filter(q => !!S.byQ[q]); out.own = out.with.filter(q => !S.byQ[q]);
+    out.buttons = document.querySelectorAll('#sheet .ps-sbtn').length;
+    return out;
+  }
+  function sheetBtn(q) {
+    const b = btn(); b.classList.add('ps-sbtn'); b.dataset.q = q;
+    const lb = String((GP[q] || {}).label || '').replace(/\s*★+$/, '');
+    if (lb) { b.title = `Steps: show how to solve ${lb}, one step at a time`; b.setAttribute('aria-label', b.title); }
+    b.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); open(q, { btn: b }); });
+    return b;
+  }
+  const CONTENT = 'img, svg, canvas, .box, .sbox, .jbox, .kd, td, th, .sfrac, input';
+  function sheetContent(pg, e) {
+    const f = pg.querySelector('iframe.hframe'), d = f && f.contentDocument; if (!d) return null;
+    const host = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === e.q); if (!host) return null;
+    const fr = f.getBoundingClientRect(), k = fr.width / (f.offsetWidth || fr.width), out = [];
+    const add = r => { if (r.width > 1 && r.height > 1) out.push({ left: fr.left + r.left * k, right: fr.left + r.right * k, top: fr.top + r.top * k, bottom: fr.top + r.bottom * k }); };
+    const tw = d.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) { if (!n.nodeValue.trim() || !n.parentElement || n.parentElement.closest('svg, style, script')) continue;
+      const rg = d.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add); }
+    host.querySelectorAll(CONTENT).forEach(x => { if (x.tagName.toLowerCase() === 'svg' && x.parentElement.closest('svg')) return; add(x.getBoundingClientRect()); });
+    return out;
+  }
+  const touches = (a, list) => list.some(r => a.left < r.right + 2 && a.right > r.left - 2 && a.top < r.bottom + 2 && a.bottom > r.top - 2);
+  function sizeSheetBtn(c) {
+    const b = c.querySelector('.rgb-b'), r = b && b.getBoundingClientRect(); if (!r || !r.width) return;
+    const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
+    if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
+  }
+  // our own corner on the sheet: the problem's top right; beside the page where it would touch the problem (there,
+  // like the Regenerate buttons beside the page, the button is named for its problem: "Check 6")
+  const shortLabel = q => String((GP[q] || {}).label || '').replace(/\s*★+$/, '').replace(/^Extra Practice/, 'Extra').replace(/^Warm-up/, 'Warm') || 'Steps';
+  function nameOwn(c, out) { const w = c.querySelector('.rgb-c'), t = out ? shortLabel(c.dataset.q) : 'Steps'; if (w && w.textContent !== t) w.textContent = t; }
+  function placeOwnSheet(c, pg, e) {
+    const top = e.t * pg.offsetHeight + 4;
+    if (c.parentElement !== pg) pg.appendChild(c);
+    nameOwn(c, false);
+    c.classList.remove('psb-out'); c.style.left = ''; c.style.top = top + 'px'; c.style.right = `calc(${((1 - e.r) * 100).toFixed(3)}% + 4px)`;
+    sizeSheetBtn(c);
+    const list = sheetContent(pg, e);
+    if (!list || !touches(c.getBoundingClientRect(), list)) return 'in';
+    const box = document.getElementById('sheet').getBoundingClientRect(), pr = pg.getBoundingClientRect(), u = +c.style.getPropertyValue('--rgu') || 1;
+    if (box.right - pr.right >= TOUCH + 16 && pr.right > box.left) {
+      if (c.parentElement !== pg.parentElement) pg.parentElement.appendChild(c);
+      c.classList.add('psb-out'); nameOwn(c, true); c.style.right = ''; c.style.left = (pg.offsetLeft + pg.offsetWidth + 8 * u) + 'px'; c._top = pg.offsetTop + top;
+      return 'out';
+    }
+    return 'in';
+  }
+  function placeSheet() {
+    if (!P || !P.nav || P.nav.mode() !== 'sheet' || !P.sheetPages) return;
+    if (document.documentElement.classList.contains('rg-off')) return;          // More > Problem buttons: off
+    const pages = P.sheetPages(), map = P.sheetMap || [], R2 = window.AwsajRegen || { list: [] }, seen = new Set(), outs = [];
+    map.forEach(e => {
+      if (!SQ.test(e.q) || seen.has(e.q) || !pages[e.p] || !pages[e.p].el) return;
+      const it = sheetItem(e.q); if (!it) return;
+      seen.add(e.q);
+      const m = (R2.list || []).find(x => x.q === e.q && x.sc);
+      if (m) {                                       // in the Regenerate cluster, first (always shown, even when folded)
+        if (!m.sc.querySelector('.ps-sbtn')) { m.sc.insertBefore(sheetBtn(e.q), m.sc.firstChild); m.sc.classList.add('ps-in'); }
+        if (SH.own[e.q]) { SH.own[e.q].remove(); delete SH.own[e.q]; }
+        return;
+      }
+      let c = SH.own[e.q];
+      if (!c) {
+        c = SH.own[e.q] = document.createElement('div'); c.className = 'psb psb-sheet'; c.dataset.q = e.q;
+        ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => c.addEventListener(t, ev => ev.stopPropagation(), { passive: t !== 'click' }));
+        c.appendChild(sheetBtn(e.q));
+      }
+      if (placeOwnSheet(c, pages[e.p].el, e) === 'out') outs.push(c);
+    });
+    // beside the page: in the order of their problems, never on each other or on the Regenerate buttons there
+    outs.sort((a, b) => a._top - b._top);
+    let y = -1e9;
+    outs.forEach(c => {
+      const taken = [...c.parentElement.querySelectorAll(':scope > .rgb.rgb-out')].map(x => [x.offsetTop, x.offsetTop + x.offsetHeight]);
+      let t = Math.max(c._top, y), moved = true;
+      for (let g = 0; moved && g < 20; g++) { moved = false; for (const [a, b] of taken) if (t < b + 6 && t + c.offsetHeight + 6 > a) { t = b + 6; moved = true; } }
+      c.style.top = t + 'px'; y = t + c.offsetHeight + 6;
+    });
+  }
+
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state,
-    has: q => !!S.byQ[q], list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
+    has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
+    // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
+    _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
+    list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), colors: C, ready: false
   };
 
@@ -939,11 +1153,13 @@
       const mo = new MutationObserver(() => setTimeout(() => { watch(); sizeOwn(); }, 30));
       P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
       mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-      window.addEventListener('resize', () => setTimeout(() => { sizeOwn(); if (S.open) into(S.open); }, 120));
-      setInterval(sizeOwn, 800);
+      window.addEventListener('resize', () => setTimeout(() => { sizeOwn(); placeSheet(); if (S.open) { placePop(S.open); sizeInk(S.open); into(S.open); } }, 120));
+      setInterval(() => { sizeOwn(); placeSheet(); if (S.open) placePop(S.open); }, 700);
+      new MutationObserver(() => setTimeout(placeSheet, 60)).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     };
     // the papers: an item whose words are this problem's words
     loadPapers().then(map => {
+      S.paperMap = map;
       if (map.size) S.list.forEach(it => { const k = normP(textOf(it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el)); const hit = map.get(k); if (hit) it.paper = hit; });
       finish();
     }, finish);
