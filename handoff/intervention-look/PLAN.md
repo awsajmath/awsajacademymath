@@ -46,7 +46,7 @@ At a glance, a teacher sees the order, where each group starts and ends, and wha
 ## 3. Buttons on every lesson row
 
 - Sheet, Slides, Print, Group and HW, all right on the row. Nothing behind a Teach click or a menu.
-- Plus the **paperclips**. Tim (5 Dec): "I mean the paper clips attached to every lesson in the weekly pacing." Every intervention lesson row gets the same paperclip attachments that each lesson has in the grade level weekly pacing view. Find how the weekly pacing builds them, and reuse that code and look. Keep the intervention's own Parts button as well.
+- Plus the **paperclips**. Tim (5 Dec): "I mean the paper clips attached to every lesson in the weekly pacing." Every intervention lesson row gets the same paperclip attachments that each lesson has in the grade level weekly pacing view. Find how the weekly pacing builds them, and reuse that code and look. Keep the intervention's own Parts button as well. One paperclip for EACH lesson, holding that lesson's outside resources (Tim, 5 Dec): the WR4K sheets, the Twinkl link, the IXL link, and the original lesson from WRM (White Rose Maths). Use the same links the weekly pacing already has for that lesson; where an intervention lesson has none in the pacing, list it as missing in STATUS.md (do not invent links).
 - Same order and look as the grade level rows.
 
 ## 4. Checks before merging
