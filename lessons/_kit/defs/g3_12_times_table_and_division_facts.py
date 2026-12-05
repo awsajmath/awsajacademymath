@@ -297,7 +297,7 @@ _NOTES = {
         N("In this problem we circle groups of 12.", "Each 12 is 1 ten and 2 ones. 4 tens and 8 ones make 4 groups: 48 ÷ 12 = 4.",
           ["Circle 1 ten and 2 ones.", "Again until none are left.", "Count the groups: 4."], "Frame: “There are ___ 12s in 48.”",
           "Real counters: move each group.", "Circling 10 + 1. Response: “12 is 10 and 2.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 48}]),
-        N("In this problem we test Tiny's work.", "7 rows of 10, 1, 1: 7 tens and 7 twos. 70 + 14 = 84. Tiny added only 2.",
+        N("In this problem we check Tiny's work.", "7 rows of 10, 1, 1: 7 tens and 7 twos. 70 + 14 = 84. Tiny added only 2.",
           ["7 × 10 = 70.", "7 × 2 = 14.", "Write 70 + 14 = 84.", "84 is not 72, so False."], "Frame: “Tiny is wrong because ___.”",
           "Build 7 rows of counters.", "Circling True. Response: “How many ones are there in 7 rows?”", tools=[ARR(7, 12)]),
     ],

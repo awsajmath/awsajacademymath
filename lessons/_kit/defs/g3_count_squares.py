@@ -201,7 +201,7 @@ attach(L, {
           "Frame: “2 halves make 1 square.”", "Cut and join paper halves.", "Saying 8. Response: “Is a half a whole square?”", tell="“Pair the halves.”", tools=[GR(7, 4)]),
         N("In this problem we circle all that fit.", "Count each shape: A 8, B 8, C 7. Circle A and B.", ["Count A.", "Count B.", "Count C.", "Circle every 8."],
           "Read: “circle ALL”.", "Dot each square.", "Circling only A. Response: “Check every shape.”", tell="“There can be more than 1 answer.”", tools=[GR(4, 4)]),
-        N("In this problem we test Mo's idea.", "B's squares are bigger, so B covers more space, even with 6 squares each.", ["Both have 6 squares.", "B's squares are bigger.", "No: B has more area."],
+        N("In this problem we check Mo's idea.", "B's squares are bigger, so B covers more space, even with 6 squares each.", ["Both have 6 squares.", "B's squares are bigger.", "No: B has more area."],
           "Frame: “No, because the squares in B are bigger.”", "Lay A on top of B.", "Saying yes (both 6). Response: “Are the squares the same size?”",
           tell="“Look at the size of the squares.”", reveals="Area needs equal squares. Skip if overloaded.", tools=[GR(6, 4)]),
         N("In this problem we draw shapes.", "Any 6 squares joined edge to edge make an area of 6 squares.", ["Shade 6 joined squares.", "Count: 6.", "Draw a different 6."],
