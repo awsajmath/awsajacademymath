@@ -38,7 +38,8 @@
     "introduce": "In this problem we add and make a whole.",
     "ell": "Read the problem aloud once. Students may say “Start on 1 and 4 fifths” in their head.",
     "tier2": "Allow a number line or fraction strips. Do not prompt the partition."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Add_fractions_and_mixed_numbers-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we add a fraction to a mixed number.",
     "ell": "Read the problem aloud once. Point to “add”.",
     "tier2": "Fraction strips stay on the table; no adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

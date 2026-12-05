@@ -38,7 +38,8 @@
     "introduce": "In this problem we draw a circle and split it into fourths.",
     "ell": "Read the task aloud once. Show 4 fingers: fourths.",
     "tier2": "No prompting. A round lid to draw round is fine."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Understand_the_denominators_of_unit_fractions-exit-2",

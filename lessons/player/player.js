@@ -2350,6 +2350,8 @@
   // Regenerate buttons in each matched problem's corner: Easier, Same, Harder, Practice page, Feedback (regenbtns.js)
   if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
+  // Warm-up answers one problem at a time, in each box (warmans.js, Tim 5 Dec)
+  if (PLAYER_DIR && !window.AwsajWarmAns) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'warmans.js'; document.body.appendChild(sc); }
   // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
   if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }

@@ -38,7 +38,8 @@
     "introduce": "In this problem we check if 3/4 and 12/16 are equivalent.",
     "ell": "Read the question aloud. Point to “show how” = write the arrows.",
     "tier2": "Times table square allowed. No other help: this is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Recognise_equivalent_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we find fractions equal to 5/7.",
     "ell": "Read the question aloud. Point to “equal to” = equivalent.",
     "tier2": "Read each card aloud. Times table square allowed."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

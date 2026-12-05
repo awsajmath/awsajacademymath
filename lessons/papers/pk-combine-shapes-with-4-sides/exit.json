@@ -38,7 +38,8 @@
     "introduce": "Fold the square. Which shape do you make?",
     "ell": "Frame: “I can fold this shape to make a ___.”",
     "tier2": "Let the child fold real paper."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

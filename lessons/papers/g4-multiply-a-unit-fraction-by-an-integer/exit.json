@@ -38,7 +38,8 @@
     "introduce": "Find 5 × 1 third two ways.",
     "ell": "Read the task aloud once.",
     "tier2": "Fraction strips allowed; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Multiply_a_unit_fraction_by_an_integer-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find 3 × 3 quarters.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

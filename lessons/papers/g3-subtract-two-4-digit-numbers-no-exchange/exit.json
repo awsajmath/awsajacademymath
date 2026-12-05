@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract 5,624 − 2,301.",
     "ell": "Read the problem aloud once.",
     "tier2": "Allow counters; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Subtract_two_4_digit_numbers_no_exchange-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we subtract 7,405 − 404.",
     "ell": "Point to “line up”.",
     "tier2": "Allow a Th H T O label."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

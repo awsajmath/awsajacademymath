@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract in columns.",
     "ell": "Read it aloud.",
     "tier2": "Allow counters."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places-exit-2",

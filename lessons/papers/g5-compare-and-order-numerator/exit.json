@@ -38,7 +38,8 @@
     "introduce": "We compare two pairs.",
     "ell": "Frame: “___ has smaller parts.”",
     "tier2": "Allow fraction strips."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Compare_and_order_numerator-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We order 3/8, 3/11 and 3/5.",
     "ell": "Frame: “The smallest is ___.”",
     "tier2": "Allow fraction strips."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

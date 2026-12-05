@@ -38,7 +38,8 @@
     "introduce": "In this problem we use the column method.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Subtract_decimals_with_different_numbers_of_decimal_places-exit-2",

@@ -40,7 +40,8 @@
     "ell": "Read the numbers aloud.",
     "tier2": "Read aloud; allow the grid.",
     "if_stuck": "Reteach the prerequisite: a new ten. Build 29 with rods and cubes, add 1 cube: 10 cubes make a rod, 30."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_from_20_to_50-exit-2",

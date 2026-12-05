@@ -310,6 +310,64 @@ const shown = p => p.evaluate(() => document.body.innerText);
       ok(!q.errs.length, `${L}: no console errors ${JSON.stringify(q.errs.slice(0, 5))}`); await q.context().close(); }
   }
 
+  { // fraction answers (Tim, 5 Dec, night, papers-fix): G3 "Understand the whole" homework Core, item 9 "5/8 + [ ] = 1"
+    // is a fraction slot IN the sum (top box, bar, bottom box, its bar on 5/8's bar) and no second answer box; item 10
+    // (a fraction answer box) is vertical on the slide and on paper; the key writes 3/8 into the slot
+    const H = 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json';
+    const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g3-understand-the-whole/homework-core.json'), 'utf8'));
+    const it9 = d.sections.flatMap(s => s.items).find(x => x.n === 9);
+    ok(it9 && it9.inline_answer && /data-qf="1"/.test(it9.svg) && !/<rect\b[^>]*\bdata-q="/.test(it9.svg), 'homework item 9: a fraction slot in the picture (data-qf), no single box, inline_answer');
+    for (const key of [false, true]) {
+      const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), p = await ctx.newPage();
+      await p.goto(BASE + H + (key ? '&view=key' : '') + '&print=sheet.html'); await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
+      const r = await p.evaluate(() => {
+        const c = document.querySelector('[data-q="q-9"]'), c10 = document.querySelector('[data-q="q-10"]');
+        const g = c && c.querySelector('g[data-qf]'), n = g && g.querySelector('[data-qp="n"]'), dd = g && g.querySelector('[data-qp="d"]'), bar = g && g.querySelector('[data-qb]');
+        const fr = c && c.querySelector('g[data-fr] line'), R = e => e.getBoundingClientRect();
+        const fb = c10 && c10.querySelector('.pp-fbox'), bx = fb ? [...fb.querySelectorAll('.pp-box')].map(R) : [];
+        return { ansBoxes: c ? c.querySelectorAll('.pp-aline, .pp-box').length : -1, slot: !!(n && dd && bar), stacked: n && dd ? R(n).bottom <= R(bar).top + 1 && R(dd).top >= R(bar).bottom - 1 : false,
+          level: fr && bar ? Math.abs((R(fr).top + R(fr).bottom) / 2 - (R(bar).top + R(bar).bottom) / 2) : 99, boxH: n ? R(n).height * 25.4 / 96 : 0,
+          key: c ? [...c.querySelectorAll('text.pp-kd')].map(t => t.textContent + ':' + getComputedStyle(t).visibility) : [],
+          vert10: bx.length === 2 && bx[1].top >= bx[0].bottom, pages: document.querySelectorAll('.page').length };
+      });
+      const L = `homework item 9, ${key ? 'key' : 'paper'}`;
+      ok(r.ansBoxes === 0 && r.slot && r.stacked, `${L}: the fraction slot in the sum, no separate answer box ${JSON.stringify(r)}`);
+      ok(r.level < 3, `${L}: the slot's bar lines up with 5/8's bar (${r.level} px)`);
+      ok(r.boxH >= 7, `${L}: the slot's boxes are big enough to write in (${r.boxH.toFixed(1)} mm)`);
+      ok(key ? r.key.join() === '3:visible,8:visible' : !r.key.length, `${L}: ${key ? 'the key writes 3 over 8 in the slot' : 'no answer in the student paper'} ${JSON.stringify(r.key)}`);
+      ok(r.vert10, `${L.replace('item 9', 'item 10')}: the fraction answer box is vertical (top box over bottom box)`);
+      ok(r.pages === 1, `${L}: one page (${r.pages})`);
+      await ctx.close();
+    }
+    const p = await open(b, H + '&layout=aplus');
+    const s = await p.evaluate(() => { const S = document.querySelectorAll('#stage section[data-sec="Question"]'), s9 = S[8], s10 = S[9];
+      const bx = [...s10.querySelectorAll('.pp-fbox .pp-box')].map(e => e.getBoundingClientRect());
+      return { n9: s9.querySelectorAll('.pp-aline').length, slot: !!s9.querySelector('.pp-fig g[data-qf]'), v10: bx.length === 2 && bx[1].top >= bx[0].bottom - 1 }; });
+    ok(s.n9 === 0 && s.slot, `homework slides: item 9 shows the slot in its picture and no second answer box ${JSON.stringify(s)}`);
+    ok(s.v10, 'homework slides: item 10\'s fraction answer box is vertical');
+    ok(!p.errs.length, `homework slides: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
+    await p.context().close();
+    // the quick facts fill their rows: no row of the Facts grid ends short of the grid's right edge
+    const q = await (await b.newContext({ viewport: { width: 1000, height: 1200 } })).newPage();
+    await q.goto(BASE + H + '&print=sheet.html'); await q.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
+    const holes = await q.evaluate(() => { const g = document.querySelector('.grid.gf'); if (!g) return -1; const gr = g.getBoundingClientRect(), rows = {};
+      [...g.children].forEach(c => { const r = c.getBoundingClientRect(); (rows[Math.round(r.top)] = rows[Math.round(r.top)] || []).push(r.right); });
+      return Object.values(rows).filter(rw => gr.right - Math.max(...rw) > 15).length; });
+    ok(holes === 0, `homework print: the Facts rows are full (rows with an empty cell: ${holes})`);
+    await q.context().close();
+  }
+  { // a warm-up paper: Show answer on each question's slide shows that question's answer (student view too)
+    const p = await open(b, 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/warmup-core.json&layout=aplus');
+    const r = await p.evaluate(async () => { const S = [...document.querySelectorAll('#stage section[data-sec="Question"]')];
+      return { n: S.length, withAns: S.filter(s => s.querySelector('.answer.pp-wans')).length, hidden: S.every(s => !s.querySelector('.answer') || s.querySelector('.answer').hidden) }; });
+    ok(r.n > 0 && r.withAns === r.n && r.hidden, `warm-up paper: every question slide has its own answer, hidden until Show answer ${JSON.stringify(r)}`);
+    await p.keyboard.press('ArrowRight'); await p.waitForTimeout(300); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(400);
+    const shown = await p.evaluate(() => { const b = document.getElementById('ansBtn'); if (!b || getComputedStyle(b).display === 'none') return 'no button'; b.click();
+      const s = document.querySelector('#stage section.on'), a = s && s.querySelector('.answer'); return a && !a.hidden ? a.textContent.replace(/\s+/g, ' ').trim() : 'hidden'; });
+    ok(/^Answer/.test(shown), `warm-up paper: Show answer on question 1 shows its answer on that slide (${shown})`);
+    await p.context().close();
+  }
+
   await b.close();
   console.log(`paper_player_test: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

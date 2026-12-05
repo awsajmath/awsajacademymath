@@ -38,7 +38,8 @@
     "introduce": "Find the shapes with 4 sides.",
     "ell": "Frame: “This shape is a ___. It has 4 sides.”",
     "tier2": "Let the child hold real tiles."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

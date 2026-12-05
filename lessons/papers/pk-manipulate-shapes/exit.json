@@ -38,7 +38,8 @@
     "introduce": "Here is a space. Choose a shape and make it fit.",
     "ell": "Frame: “I ___ it.”",
     "tier2": "Allow a real piece."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

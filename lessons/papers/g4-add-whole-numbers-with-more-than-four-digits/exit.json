@@ -38,7 +38,8 @@
     "introduce": "In this problem we add 32,461 and 4,352.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Add_whole_numbers_more_than_four_digits-exit-2",

@@ -65,7 +65,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
     "if_stuck": "Reteach the prerequisite: find the whole first. Point to the circle with the whole, then to the 2 parts."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

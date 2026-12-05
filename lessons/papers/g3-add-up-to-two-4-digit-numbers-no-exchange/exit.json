@@ -38,7 +38,8 @@
     "introduce": "In this problem we add 4,135 + 2,614.",
     "ell": "Read the problem aloud once.",
     "tier2": "Allow counters; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we add 6,214 + 573.",
     "ell": "Point to “line up”.",
     "tier2": "Allow a Th H T O label."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

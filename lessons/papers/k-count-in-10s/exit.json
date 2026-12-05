@@ -38,7 +38,8 @@
     "introduce": "In this problem we count back in 10s.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; allow ten frames."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_in_10s-exit-2",

@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract 634 − 275.",
     "ell": "Read the problem aloud once.",
     "tier2": "Allow counters; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we subtract 702 − 128.",
     "ell": "Point to the 0 in the tens.",
     "tier2": "Allow a H T O label."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }
