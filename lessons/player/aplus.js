@@ -191,6 +191,7 @@
     let view = 'slides', quiet = 0, penOff = 0, released = false, restoring = false;
     const saved = LS.get(KEY, null);
     if (saved) Object.assign(S, { collapsed: !!saved.collapsed, width: saved.width || null, active: saved.active || 'guide', two: saved.two || null, width2: saved.width2 || null });
+    let bootQuiet = 0;
     function save() {
       if (quiet || restoring) return;
       LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked } : null; }).filter(Boolean),
@@ -598,6 +599,7 @@
       S.active = id;
       if (isTool(id)) { const w = W[kOf(id)]; if (w) { w.upd = false; w.used = Date.now(); } }
       if (folded() && o.expand !== false) { unfold(); schedule(); }
+      else schedule();                         // a wide tool's tab widens the deck; another tab gives the width back (tools-frame)
       render(); save();
       if (id === 'support') renderSupport(); if (id === 'contents') renderContents();
       if (isTool(id)) setTimeout(fitHosted, 30);
@@ -871,8 +873,11 @@
       chromeBtns(w);
       if (fresh) capTools(id);
       // opened again with a problem's numbers while it was tucked in its tab: back out to its place
-      if (!fresh && !restoring && !quiet && w.where === 'tab' && w.tucked) { sendOut(id); schedule(); save(); return; }
-      if (!quiet && !restoring) {
+      // a tool restored after a reload mounts a moment later (its panel is adopted after restore ends): it keeps its tab
+      // without taking the active one, so the tab that was open comes back (tools-frame: every tool opens as a tab)
+      const boot = performance.now() < bootQuiet;
+      if (!fresh && !restoring && !boot && !quiet && w.where === 'tab' && w.tucked) { sendOut(id); schedule(); save(); return; }
+      if (!quiet && !restoring && !boot) {
         if (w.where === 'tab') activate('tool:' + id);
         else { if (S.active === 'tool:' + id) S.active = 'guide'; render(); el.classList.remove('ap-pulse'); void el.offsetWidth; el.classList.add('ap-pulse'); }
       } else render();
@@ -1510,7 +1515,7 @@
         try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
         const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
       });
-      restoring = false;
+      restoring = false; bootQuiet = performance.now() + 2500;
       S.active = saved.active || 'guide';
       if (saved.two && tab(saved.two)) S.two = saved.two;
     }
