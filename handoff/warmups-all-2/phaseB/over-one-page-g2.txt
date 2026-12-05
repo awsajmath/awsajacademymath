@@ -1,0 +1,7 @@
+g2-add-and-subtract-100s/homework-core pages 2 over_mm 25
+g2-subtract-two-numbers-across-a-100/homework-core pages 2 over_mm 24
+g2-show-measurement-data-on-a-line-plot/homework-core pages 2 over_mm 21
+g2-add-two-numbers-across-a-100/homework-core pages 2 over_mm 20
+g2-record-the-measurement-data-in-a-table/homework-core pages 2 over_mm 14
+g2-collect-and-represent-data/homework-support pages 2 over_mm 4
+g2-measure-in-centimetres-and-millimetres/homework-core pages 2 over_mm -2
