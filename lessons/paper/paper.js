@@ -643,6 +643,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}body:not(.pyoung) .gf .pp-card[data-fact="2"] .pp-aline{flex:0 1 auto}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
+/* the footer stays one line (a long lesson title is cut with an ellipsis): "Page 1 of 1" is filled in after the layout, and a
+   footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
+.pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}

@@ -1,8 +1,104 @@
-# warmups-all-2: warm-ups and homework merged with main (5 Dec)
+# warmups-all-2: warm-ups and homework merged with main, then onto one page (5 Dec)
 
 Branch `warmups-all-2`, from origin/warmups-all (warmups-all itself not pushed to). Nothing pushed to main.
 
-## Phase A: the merge (ready to merge)
+## Phase B: homework and warm-ups on one page (5 Dec)
+
+Measured in Chromium with handoff/warmups-all/pagecount.html (the paper player's own print view). Lists:
+phaseB/over-one-page-<grade>.txt (sorted by mm over), every paper in phaseB/pagecount-<grade>-all.txt.
+
+### What changed (at the source)
+- **fit.py models main's two new player layouts:** a long sum in a grade that has learned the column method
+  (G2 to G5, "4,527 + 1,386 =" with both numbers 3 digits or more, not in Facts) prints as a column problem
+  ("Add." with place value heads, the answer row under a line, at the grade's digit size), and a chart or grid prints
+  beside the question on the full row (`is_chart`, a port of paper.js chartSvg). Before, the generator measured these
+  as a one-line fact and a small drawing, so its swaps stopped too early.
+- **paper.js (one CSS rule):** a chart or grid beside the question (`.pp-side`) is drawn at the height the print
+  layout gives it (`--fh`: at least 55 mm, then as tall as the room allows), so a tall chart no longer holds its card at
+  the column's full width (a pictogram was 94 mm tall at minimum and pushed papers onto page 2). The chart still grows
+  to fill the card when there is room (see G2-homework-after.png).
+- **fitloop.py, print_pages.js, fit_overrides.json** (from warmups-fitloop-2's idea, ported to the current scheduler:
+  its scheduler.py diff was written against a 95-commit-older scheduler and does not apply): fitloop opens each paper
+  in the paper player, and for a paper over one page adds the mm it is over (+3) to that paper's entry in
+  fit_overrides.json; the scheduler (`extra_mm`, `_Fit.measure`) then keeps swapping until the paper has that much more
+  room; re-render, land, measure again (3 rounds). Only the swaps the scheduler already had are used (other review
+  cards, other draws of the same lesson question, the Check's other questions, the facts' order, shorter mental facts):
+  no question removed, no drawing smaller, nothing assessed changed. 39 papers have an entry; papers with no entry are
+  exactly what the scheduler gave before. Run: `python3 -m http.server 8806` (repo root), then
+  `cd lessons/_kit && WARMUP_OUT=<scratch> python3 -m warmup.fitloop <list of papers> --port 8806 --rounds 3`.
+- Not merged: warmups-fitloop-2 itself (only its loop idea and probe, rewritten here). Its fit_overrides.json was G3
+  lean levels for the old scheduler; G3 now has 0 papers over without them.
+
+### Over one page, before and after
+warmups-all (its STATUS, homework only) had 77 homework papers over. On the merge with main (Phase A) the count rose
+(main's column problems and full-row charts). After Phase B:
+
+| Grade | Phase A (warm-ups + homework) | After Phase B | Homework Core | Homework Support | Warm-up | Homework on warmups-all |
+|---|---|---|---|---|---|---|
+| PK4 | 4 of 440 | 4 | 4 | 0 | 0 | 12 |
+| K | 5 of 476 | 5 | 3 | 1 | 1 (k-part-whole-model Core) | 9 |
+| G1 | 19 of 512 | 6 | 4 | 2 | 0 | 11 |
+| G2 | 55 of 596 | 7 | 6 | 1 | 0 | 14 |
+| G3 | 31 of 576 | 0 | 0 | 0 | 0 | 4 |
+| G4 | 90 of 600 | 5 | 2 | 3 | 0 | 8 |
+| G5 | 56 of 540 | 5 | 0 | 5 | 0 | 19 |
+| All | 260 of 3,740 | 32 | 19 | 12 | 1 | 77 |
+
+Warm-ups: 1,869 of 1,870 print on one page (k-part-whole-model warm-up Core, 13 mm over). Content past its card or
+past the page body, every warm-up and homework paper in the print view: see the check line below.
+
+### Still over (32), by cause
+- **PK4 and K picture facts and tall lesson pictures (9):** pk-create-own-maps-from-familiar-places 23 mm,
+  pk-give-instructions-to-build 20, pk-copy-and-continue-simple-patterns 9, pk-explore-height 6 (homework Core);
+  k-part-whole-model homework Core 19, Support 14, warm-up Core 13; k-count-objects and
+  k-count-objects-from-a-larger-group homework Core 7. Same as on warmups-all: 9 questions at the young print size.
+- **G2 column problems and near misses (5):** g2-add-and-subtract-100s 25 mm, g2-subtract-two-numbers-across-a-100 24,
+  g2-add-two-numbers-across-a-100 20, homework Core (today's and the recent lesson are both column problems at the
+  G2 1.5 cm digit size, about 69 mm each); g2-measure-in-centimetres-and-millimetres homework Core (the text step
+  leaves it 2 mm short); g2-collect-and-represent-data Support 4.
+- **Charts and grids that are the lesson's own question (11):** g2-show-measurement-data-on-a-line-plot 21,
+  g2-record-the-measurement-data-in-a-table 14, g1-make-tally-charts 12, g1-block-diagrams 12,
+  g1-interpret-pictograms-2-5-and-10 11, g1-temperature 10 (homework Core); g1-interpret-pictograms-1-1 6,
+  g1-quarter-past-and-quarter-to 7 (clock choices), homework Support; g4-measure-angles-up-to-180 Core 16 and Support 15,
+  g4-draw-lines-and-angles-accurately Support 18 (protractors).
+- **G4 decimals and long sums (2):** g4-add-tenths-and-hundredths-rename-tenths-as-hundredths Support 29,
+  g4-add-whole-numbers-with-more-than-four-digits Core 16.
+- **G5 Support with double ten frames on facts (5), kept as they are:** g5-negative-numbers 37 mm,
+  g5-read-and-write-numbers-to-10000000 21, g5-reflections 14, g5-common-multiples 7,
+  g5-solve-problems-with-multiplication 6 (homework Support; 1 or 2 of their 6 facts are bridging facts like
+  7 + 5 with a double ten frame).
+
+### Questions for Tim
+1. G5 Support homework: 5 papers spill only because of the double ten frames on their bridging facts (7 + 5, 9 + 3).
+   Keep them (2 pages), or drop the ten frame on G5 Support facts? Recommendation: drop it at G5 (the facts stay).
+2. G2 homework where today's and the recent lesson are both column sums (3 papers, about 69 mm each at 1.5 cm digits):
+   allow 2 pages, or the column digits at 1.2 cm on G2 paper? Recommendation: 1.2 cm columns on G2 paper only.
+3. Charts that are the lesson's question on G1 and G2 homework Core (about 10 papers, 10 to 21 mm over): allow a
+   second page, or 2 Before cards instead of 3 on those lessons? Recommendation: 2 Before cards on chart lessons.
+
+### Tests at the head (after merging origin/main a073f307d)
+Merged origin/main a073f307d (regen-practice-3, leftovers-1) at 3a6504b8f: no conflicts, parts.json unchanged by
+--parts-only, `land_papers.py --landed` 935 lessons, 3,740 papers, 0 problems.
+
+| Test | Result |
+|---|---|
+| verify (all 7 grades) | FAILURES 0 |
+| menus / lessonlist / paper_player / papers_land | 110/0, 3057/0, 134/0, 7880/0 |
+| home / guide_tabs / probsteps | 167/0, 660/0, 206/0 |
+| fullscreen_link / station_timer / regen_buttons | 77/0, 87/0, 110/0 |
+| check_guide3.py | 935 lessons, 20,867 slides: 0 failures |
+| escape_scan_test.py | 4,228 pages, 0 failed |
+| publish.py --check | OK (0.873 of 1 GB) |
+| Content past its card or the page body (print view, every warm-up and homework, 3,740 papers) | 1 found, fixed: a long lesson title wrapped the footer after the layout (g5-write-and-interpret-numerical-expressions-...); paper.js now keeps the footer on one line (ellipsis); paper_player 134/0 and papers_land 7880/0 re-run after it |
+
+The full browser list ran before the footer rule; the footer rule changes only papers whose footer would wrap.
+
+Screenshots after Phase B: `<GRADE>-warmup-slide-after.png`, `<GRADE>-homework-after.png` (same lessons as Phase A;
+every one of those homework papers now prints on 1 page, G2 and G5 were 2).
+Not touched: lessons/player/probsteps.js, lessons/_kit/defs/g3_*.py, G3 lesson output, lessons/pd/*,
+lessons/_kit/grid_slides.py.
+
+## Phase A: the merge (merged to main as 0cdc98a13)
 - `git merge origin/main` (652 commits). Conflicts: lessons/paper/paper.js (source, merged by hand, both sides kept) and
   193 parts.json (generated: ours taken, then rebuilt with `land_papers.py --parts-only`).
 - paper.js keeps main's chart or grid beside the question (`.pp-side`), column addition and subtraction (`.pp-column`),
