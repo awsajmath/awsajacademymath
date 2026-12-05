@@ -18,12 +18,12 @@ GUIDES = [
                             'Each strand is a ladder from PK4 to Grade 5. Every small step has a chain of earlier steps it builds on.']),
         ('Grade level stream', ['Most students. The class learns the grade\'s unit.',
                                 'You may use a lower grade lesson for a group or a student when needed. The student stays on the Grade level stream.',
-                                'Tests are always at grade level. Report cards are marked as normal.']),
+                                'Assessments are always at grade level. Report cards are marked as normal.']),
         ('Intervention stream', ['For students far behind in the strand: generally 3 or more grades behind, or in the lower grades, students who cannot access the grade\'s work at all.',
-                                 'They learn lower grade steps in the same strand, starting where the strand test places them.',
+                                 'They learn lower grade steps in the same strand, starting where the strand assessment places them.',
                                  'The intervention unit is the same length as the grade level unit. Core steps come first.',
                                  'Intervention work is not marked on the report card. The comment says what they are learning.']),
-        ('Who decides', ['The strand pre-test recommends a stream. The teacher decides, per unit, at the start of the unit.',
+        ('Who decides', ['The strand pre-assessment recommends a stream. The teacher decides, per unit, at the start of the unit.',
                          'Talk to your grade band teacher leaders when you are not sure.',
                          'On the site: each unit shows "Intervention stream for this unit", and the Intervention pathway shows every strand ladder.']),
     ]),
@@ -36,7 +36,7 @@ GUIDES = [
                              'The days a pacing does not use for new steps become support blocks: extend a step, an instructional assistant pre-teach, or review.']),
         ('Moving between them', ['Move a class up towards Standard when they are secure.',
                                  'Move down to Priority or Essential when they are struggling, in any week.',
-                                 'The unit test comes in a version for each pacing. Each covers only the lessons that pacing taught.']),
+                                 'The unit assessment comes in a version for each pacing. Each covers only the lessons that pacing taught.']),
     ]),
     ('lessons', 'How lessons work', 'One lesson, 45 minutes, for the whole class or for groups.', [
         ('The parts', ['Warm-up, then the model (I do), together (we do), on your own (you do), and an exit ticket.',
@@ -50,19 +50,19 @@ GUIDES = [
         ('Instructional assistants', ['Instructional assistants can lead any group with the Group view.',
                                       'Teacher and instructional assistant swap groups when it helps the students.']),
     ]),
-    ('assessments', 'The assessments', 'Two kinds of test, each before and after the unit.', [
-        ('Strand test', ['Placement in a strand. It starts at PK4 for every student and stops after a grade with 0 or 1 right.',
-                         'Pre-test at the start of the unit recommends a stream and a starting rung. Post-test at the end.']),
-        ('Lesson test', ['The unit\'s steps, about 8 minutes. Pre and post.',
+    ('assessments', 'The assessments', 'Two kinds of assessment, each before and after the unit.', [
+        ('Strand assessment', ['Placement in a strand. It starts at PK4 for every student and stops after a grade with 0 or 1 right.',
+                         'Pre-assessment at the start of the unit recommends a stream and a starting rung. Post-assessment at the end.']),
+        ('Lesson assessment', ['The unit\'s steps, about 8 minutes. Pre and post.',
                          'Grade level stream: always at grade level. Intervention stream: at the level taught.']),
-        ('Three ways to take a test', ['Student online: the student fills in the Google Form.',
+        ('Three ways to take an assessment', ['Student online: the student fills in the Google Form.',
                                        'Paper: the student writes on paper; you enter the answers in the same Form as "Teacher entered paper copy".',
                                        'Read aloud: read each question from the script on the key, and enter the answers in the Form.',
-                                       'Every paper test is also entered in the Form. The Forms are in the school Drive.']),
+                                       'Every paper assessment is also entered in the Form. The Forms are in the school Drive.']),
     ]),
     ('record', 'Using the record', 'The school\'s record Sheet in the school Drive.', [
         ('Where it lives', ['One record per school per year, with a tab for each grade, in the school Drive.',
-                            'The website holds lessons, blank tests and keys. It never holds student results.']),
+                            'The website holds lessons, blank assessments and keys. It never holds student results.']),
         ('What you do', ['Form results arrive in the record by themselves.',
                          'Read the recommendation for each student, then type your decision: the stream, the group and who teaches it.',
                          'The record suggests groups from the strand scores. You can change them.']),
@@ -102,7 +102,7 @@ def page(title, body, up=''):
     return (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>{html.escape(title)}</title>\n<link rel="stylesheet" href="{up}pd.css">\n</head>\n<body>\n{NOTE}\n<main>\n'
             f'<nav><a class="b" href="{up}../../index.html">Awsaj Math</a>{"" if not up and title.startswith("Professional") else f"<a class=b href=index.html>All PD guides</a>"}<a class="b" href="{up}../../pd-mode.html" title="The PD slides and the site, each keeping its place">PD mode: slides + site</a></nav>\n'
-            f'{body}\n</main>\n</body>\n</html>\n')
+            f'{body}\n</main>\n<script src="../player/fullscreen-link.js"></script>\n</body>\n</html>\n')
 
 
 FLOW = '''<!doctype html>
@@ -133,6 +133,7 @@ table{border-collapse:collapse;width:100%;font-size:17px;margin:6px 0 0} td,th{b
 <div class="row"><div class="min">4 min</div><div><h2>Exit ticket</h2><ul><li>Two short questions from the lesson.</li><li>Sort the tickets: secure, nearly, not yet.</li></ul></div></div>
 <div class="row"><div class="min">Board</div><div><h2>Promethean keys</h2><ul><li>F full screen · arrows move · A shows the answer · N shows the notes.</li><li>Lesson menu: tools, Group view, the sheet.</li></ul></div></div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
 </body>
 </html>
 '''
