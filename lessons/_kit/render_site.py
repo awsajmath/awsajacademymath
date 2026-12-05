@@ -15,6 +15,7 @@ B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_html as R
 import nopencil_cards
+import land_papers
 from lessons import LESSONS, FRESH
 
 SITE = os.path.abspath(os.path.join(B, '..'))          # the repo's lessons/ folder
@@ -127,6 +128,7 @@ def render(L):
     # the Exit ticket as a paper for the player's part bar (awsaj-paper/1; coordinator, 4 Dec)
     pdir = os.path.join(SITE, 'papers', slug(L).rstrip('/').split('/')[-1]); os.makedirs(pdir, exist_ok=True)
     json.dump(R.exit_paper(L, slug(L).rstrip('/').split('/')[-1]), open(os.path.join(pdir, 'exit.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    land_papers.write_parts(slug(L).rstrip('/').split('/')[-1])   # parts.json follows exit.json, so it never goes stale
     # student sheet (built above): planned A4 pages, always full, printed by the built-in builder (render_sheet_weasy.py)
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
         t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../player/fonts/')
