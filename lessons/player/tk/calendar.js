@@ -1,9 +1,12 @@
 /* Kit tool: calendar (a month, or the months of the year). Key and set-up keys as before:
    { k: 'calendar', month: 'March' | 3, year, start: 'Tuesday' | 0-6 (the 1st's weekday), days: 28-31, highlight: [dates],
-     from, to (two dates: the days between), mode: 'year', weekStart: 'Monday', hide: true }.
-   Gestures: tap a date -> bubble (count from / to here, 1 week later, highlight, colour); drag from one date to another = count the
-   days between; tap the month's name -> bubble (next / last month, the months of the year, week starts Monday / Sunday);
-   in the year, tap a month to open it. */
+     from, to (two dates: the days between, a "?" until shown), mode: 'year', weekStart: 'Monday', hide: true }.
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a date = count from here (tap another date = count to
+   there; a third tap starts again); drag from one date to another = the same; tap the "?" under the picture to see the
+   days between; in the year, tap a month to open it. Under the picture: Month − / + (the next or last month) and
+   1 week later (from the picked date). Behind the gear: Month | Year, Week starts Sunday | Monday, The 1st is a − / +,
+   Days in the month − / +, Highlight the picked date. Readings: Days between (a "?"), and in the
+   year, Days in the year (a "?"). Show steps: count on a week at a time from the first date, then the days left. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
@@ -13,8 +16,10 @@
   const mLen = (m, y) => new Date(y, m + 1, 0).getDate();
   const monthIdx = v => { if (v == null || v === '') return -1; const n = +v; if (Number.isInteger(n) && n >= 1 && n <= 12) return n - 1; const s = String(v).toLowerCase().slice(0, 3); return MONTHS.findIndex(m => m.toLowerCase().startsWith(s)); };
   const dayIdx = v => { if (v == null || v === '') return -1; const n = +v; if (Number.isInteger(n) && n >= 0 && n <= 6) return n; const s = String(v).toLowerCase().slice(0, 3); return WD.findIndex(d => d.toLowerCase().startsWith(s)); };
-  const CW = 110, CH = 84, X0 = 16, TT = 70, DH = 44;
-  const geo = s => { const lead = (s.first - s.ws + 7) % 7, rows = Math.ceil((lead + s.len) / 7); return { lead, rows, W: 7 * CW + 2 * X0, H: TT + DH + rows * CH + 16, at: d => { const k = lead + d - 1; return [X0 + (k % 7) * CW, TT + DH + Math.floor(k / 7) * CH]; } }; };
+  const CW = 110, CH = 88, X0 = 6, TT = 64, DH = 40;
+  const geo = s => { const lead = (s.first - s.ws + 7) % 7, rows = Math.ceil((lead + s.len) / 7); return { lead, rows, W: 7 * CW + 2 * X0, H: TT + DH + rows * CH + 6, at: d => { const k = lead + d - 1; return [X0 + (k % 7) * CW, TT + DH + Math.floor(k / 7) * CH]; } }; };
+  const span = s => [Math.min(...s.pick), Math.max(...s.pick)];
+  const yearDays = s => mLen(1, s.y) === 29 ? '366' : '365';
   const between = s => s.pick.length === 2 ? Math.abs(s.pick[1] - s.pick[0]) : null;
   const daysTxt = n => { const w = Math.floor(n / 7), r = n % 7; return W2.plural(n, 'day') + (w ? ` = ${W2.plural(w, 'week')}${r ? ' and ' + W2.plural(r, 'day') : ''}` : ''); };
   const def = {
@@ -27,30 +32,55 @@
       const len = Number.isFinite(num(cfg.days, NaN)) ? clamp(int(cfg.days, 30), 28, 31) : mLen(m, y);
       const hl = {}; W2.list(cfg.highlight).map(x => int(x, NaN)).filter(d => d >= 1 && d <= len).forEach(d => { hl[d] = 1; });
       const pick = [num(cfg.from, NaN), num(cfg.to, NaN)].filter(Number.isFinite).map(Math.round).filter(d => d >= 1 && d <= len);
-      return { m, y, first, len, ws: /mon/i.test(String(cfg.weekStart || '')) ? 1 : 0, hl, pick, view: cfg.mode === 'year' ? 'year' : 'month', title: cfg.title || null, rev: { len: true, wd: true, m: true, a: true, z: true } };
+      return { m, y, first, len, ws: /mon/i.test(String(cfg.weekStart || '')) ? 1 : 0, hl, pick, view: cfg.mode === 'year' ? 'year' : 'month', title: cfg.title || null, rev: {} };
     },
     fix(ctx) { const s = ctx.s; s.hl = s.hl || {}; s.pick = s.pick || []; },
     read(ctx) {
       const s = ctx.s;
-      if (s.view === 'year') return [{ k: 'm', label: 'Months', val: '12' }, { k: 'yd', label: 'Days in the year', val: mLen(1, s.y) === 29 ? '366' : '365', big: true }];
-      if (s.pick.length === 2) { const [a, z] = [Math.min(...s.pick), Math.max(...s.pick)]; return [{ k: 'a', label: 'From', val: String(a), small: true }, { k: 'z', label: 'To', val: String(z), small: true }, { k: 'n', label: 'Days between', val: daysTxt(z - a), big: true }]; }
-      return [{ k: 'len', label: 'Days in ' + MONTHS[s.m], val: String(s.len) }, { k: 'wd', label: 'The 1st is a', val: WD[s.first] }];
+      if (s.view === 'year') return [{ k: 'yd', label: 'Days in the year', val: yearDays(s), big: true }];
+      if (s.pick.length === 2) { const [a, z] = span(s); return [{ k: 'n', label: 'Days between', val: daysTxt(z - a), html: W2.plural(z - a, 'day'), big: true }]; }
+      return [];
     },
-    settings: {
-      mo: ctx => ({ title: 'Which month?', value: String(ctx.s.m), choice: MONTHS.map((x, i) => [String(i), x.slice(0, 3)]), ok: v => def.go(ctx.s, +v - ctx.s.m) }),
-      st: ctx => ({ title: 'The 1st of the month is a', value: String(ctx.s.first), choice: WD.map((d, i) => [String(i), d.slice(0, 3)]), ok: v => { ctx.s.first = +v; ctx.s.pick = []; } }),
+    controls(ctx) {
+      const s = ctx.s, yr = s.view === 'year', d = s.pick.length === 1 ? s.pick[0] : s.pick.length === 2 ? Math.max(...s.pick) : null;
+      const ws = d != null && d + 7 <= s.len;
+      return [
+        { t: 'step', k: 'mo', label: 'Month', val: s.m + 1, html: MONTHS[s.m].slice(0, 3), inc: () => { this.go(s, 1); }, dec: () => { this.go(s, -1); } },
+        yr ? null : { t: 'btn', k: 'wk', label: '1 week later', ic: 'jump', pri: ws, dis: !ws, why: d == null ? 'Tap a date first' : 'That date is not in this month', run: () => { s.pick = [d, d + 7]; s.rev.n = false; ctx.sel = null; } },
+        { t: 'seg', k: 'view', label: 'Show', val: s.view, opt: true, opts: [['month', 'Month'], ['year', 'Year']], pick: v => { s.view = v; } },
+        yr ? null : { t: 'seg', k: 'ws', label: 'Week starts on', val: s.ws, opt: true, opts: [[0, 'Sunday'], [1, 'Monday']], pick: v => { s.ws = +v; } },
+        yr ? null : { t: 'step', k: 'st', label: 'The 1st is a', val: s.first, html: WD[s.first].slice(0, 3), opt: true, inc: () => { s.first = (s.first + 1) % 7; }, dec: () => { s.first = (s.first + 6) % 7; } },
+        yr ? null : { t: 'step', k: 'len', label: 'Days in the month', val: s.len, min: 28, max: 31, opt: true, inc: () => { s.len++; }, dec: () => { if (s.pick.some(x => x >= s.len) || s.hl[s.len]) { ctx.toast('That date is in use'); return false; } s.len--; } },
+        yr ? null : { t: 'btn', k: 'hl', label: d != null && s.hl[d] ? 'Take the highlight off' : 'Highlight the picked date', ic: 'fill', opt: true, dis: d == null, why: 'Tap a date first', run: () => { if (s.hl[d]) delete s.hl[d]; else s.hl[d] = 1; } },
+      ];
     },
-    extras(ctx) {
-      const s = ctx.s;
-      return `<div class="wy-seg" role="group" aria-label="Show">` + [['month', 'Month'], ['year', 'Year']].map(([vv, l]) => `<button type="button" data-view="${vv}" aria-pressed="${s.view === vv}" title="${l}" aria-label="${l}">${l}</button>`).join('') + '</div>' +
-        (s.view === 'month' ? `<span class="wy-set small">Month <button type="button" data-f="mo" aria-label="Month: ${MONTHS[s.m]}">${MONTHS[s.m].slice(0, 3)}</button> 1st <button type="button" data-f="st" aria-label="The 1st is a ${WD[s.first]}">${WD[s.first].slice(0, 3)}</button></span>` : '');
+    // what the model shows (tools_touch_test): the month and year, its last date, the highlighted and picked dates, the
+    // days between on show (each date of the month is the calendar itself)
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      if (s.view === 'year') { out.push(String(s.y), '12'); if (ctx.shown('yd')) out.push(yearDays(s)); return out; }
+      out.push(MONTHS[s.m] + ' ' + s.y, String(s.len)); Object.keys(s.hl).forEach(d => out.push(String(d))); s.pick.forEach(d => out.push(String(d)));
+      if (s.pick.length === 2 && ctx.shown('n')) out.push(daysTxt(between(s)));
+      return out;
     },
-    headClick(ctx, b) { if (b.dataset.view) ctx.act(() => { if (ctx.s.view === b.dataset.view) return false; ctx.s.view = b.dataset.view; }); },
-    go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.col = {}; },
-    note(ctx) { const s = ctx.s; if (s.view !== 'month' || !s.pick.length) return ''; const d = s.pick[s.pick.length - 1]; return `<span>${WD[(s.first + d - 1) % 7]} ${d} ${MONTHS[s.m]}</span>`; },
+    // Show steps: the first date lit, then a week at a time (the date it lands on lit, the days so far), then the days
+    // left (lit), then the days between; the year: its months, then its days
+    steps(ctx) {
+      const s = ctx.s, d0 = x => `[data-d="${x}"]`;
+      if (s.view === 'year') return [{ say: 'A year has 12 months', hi: '[data-month]', run: () => { } }, { say: `Add the days of the 12 months: ${yearDays(s)} days`, hi: '[data-month]', run: S => { S.rev.yd = true; } }];
+      if (s.pick.length !== 2) return [];
+      const [a, z] = span(s), out = [{ say: `Start on ${WD[(s.first + a - 1) % 7]} ${a}`, hi: d0(a), run: S => { S.upto = a; } }];
+      let d = a, w = 0;
+      while (d + 7 <= z && out.length < 8) { d += 7; w++; const dd = d, ww = w; out.push({ say: `${W2.plural(ww, 'week')} later: ${dd}. ${ww > 1 ? `${(ww - 1) * 7} + 7 = ` : ''}${ww * 7} days`, hi: d0(dd), run: S => { S.upto = dd; } }); }
+      if (d < z) { const r = z - d, from = d, left = []; for (let x = from + 1; x <= z; x++) left.push(d0(x));
+        out.push({ say: `${W2.plural(r, 'more day')} to ${z}${from > a ? `. ${from - a} + ${r} = ${z - a} days` : ''}`, hi: left, run: S => { S.upto = z; } }); }
+      out.push({ say: `From ${a} to ${z}: ${daysTxt(z - a)}`, hi: [d0(a), d0(z)], run: S => { S.upto = null; S.rev.n = true; } });
+      return out;
+    },
+    go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.col = {}; s.title = null; },
     summary: ctx => { const s = ctx.s; return { view: s.view, month: MONTHS[s.m], first: s.first, len: s.len, ws: s.ws, pick: s.pick.slice(), between: between(s), hl: Object.keys(s.hl).map(Number), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {};
+      const { s, v } = ctx;
       let g = '', W, H;
       if (s.view === 'year') {
         W = 4 * 200 + 32; H = 3 * 130 + 32;
@@ -59,46 +89,30 @@
             `<text class="cl-dn" x="${x + 100}" y="${y + 90}" font-size="20" text-anchor="middle" dominant-baseline="middle">${mLen(i, s.y)} days</text></g>`; });
       } else {
         const G = geo(s); W = G.W; H = G.H;
-        const [a, z] = s.pick.length === 2 ? [Math.min(...s.pick), Math.max(...s.pick)] : [0, 0];
-        g += `<g data-title="1"><rect class="w2-tray${sel.title ? ' hi' : ''}" x="${X0}" y="8" width="${7 * CW}" height="${TT - 16}" rx="12"/><text class="cl-t" x="${X0 + 3.5 * CW}" y="${TT / 2}" font-size="28" text-anchor="middle" dominant-baseline="middle">${TK.util.esc(s.title || MONTHS[s.m] + ' ' + s.y)}</text></g>`;
-        for (let k = 0; k < 7; k++) { const d = (k + s.ws) % 7; g += `<text class="cl-dn" x="${X0 + k * CW + CW / 2}" y="${TT + DH / 2}" font-size="20" text-anchor="middle" dominant-baseline="middle">${WD[d].slice(0, 3)}</text>`; }
+        const [a, z0] = s.pick.length === 2 ? span(s) : [0, 0], z = s.upto != null && a && ctx.stp ? Math.min(z0, s.upto) : z0;   // Show steps: the count so far
+        g += `<g><rect class="w2-tray" x="${X0}" y="6" width="${7 * CW}" height="${TT - 12}" rx="12"/><text class="cl-t" x="${X0 + 3.5 * CW}" y="${TT / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle">${TK.util.esc(s.title || MONTHS[s.m] + ' ' + s.y)}</text></g>`;
+        for (let k = 0; k < 7; k++) { const d = (k + s.ws) % 7; g += `<text class="cl-dn" x="${X0 + k * CW + CW / 2}" y="${TT + DH / 2}" font-size="22" text-anchor="middle" dominant-baseline="middle">${WD[d].slice(0, 3)}</text>`; }
         for (let d = 1; d <= s.len; d++) {
           const [x, y] = G.at(d), wd = (s.first + d - 1) % 7, h = s.hl[d], c = s.col[d];
-          const cls = 'cl-d' + (wd === 0 || wd === 6 ? ' we' : '') + (h ? ' hl' : '') + (a && d > a && d < z ? ' rg' : '') + (s.pick.includes(d) ? ' pk' : '') + (sel.d === d ? ' hi' : '');
-          g += `<g data-d="${d}"><rect class="${cls}" x="${x + 2}" y="${y + 2}" width="${CW - 4}" height="${CH - 4}" rx="10"${c ? ` style="fill:${c}"` : ''}/><text class="cl-t" x="${x + CW / 2}" y="${y + CH / 2 + 1}" font-size="30" text-anchor="middle" dominant-baseline="middle">${d}</text></g>`;
+          const cls = 'cl-d' + (wd === 0 || wd === 6 ? ' we' : '') + (h ? ' hl' : '') + (a && d > a && d < z ? ' rg' : '') + ((s.pick.length === 2 ? d === a || d === z : s.pick.includes(d)) ? ' pk' : '');
+          g += `<g data-d="${d}"><rect class="${cls}" x="${x + 2}" y="${y + 2}" width="${CW - 4}" height="${CH - 4}" rx="10"${c ? ` style="fill:${c}"` : ''}/><text class="cl-t" x="${x + CW / 2}" y="${y + CH / 2 + 1}" font-size="36" text-anchor="middle" dominant-baseline="middle">${d}</text></g>`;
         }
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Calendar">${g}</svg>`;
       size(ctx, W, H);
     },
     pickD(s, d) { if (s.pick.length >= 2) s.pick = [d]; else if (s.pick[0] === d) s.pick = []; else s.pick.push(d); },
-    parts: '[data-d], [data-month], [data-title]',
-    partLabel: (ctx, el) => el.dataset.d ? `${WD[(ctx.s.first + +el.dataset.d - 1) % 7]} ${el.dataset.d}` : el.dataset.month ? MONTHS[+el.dataset.month] : 'The month',
+    parts: '[data-d], [data-month]',
+    partLabel: (ctx, el) => el.dataset.d ? `${WD[(ctx.s.first + +el.dataset.d - 1) % 7]} ${el.dataset.d}` : MONTHS[+el.dataset.month],
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-d]'); return c ? 'd' + c.dataset.d : null; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const d = +id.slice(1); if (!(d >= 1 && d <= ctx.s.len)) return; if (c) ctx.s.col[d] = c; else delete ctx.s.col[d]; },
-    dayActs(ctx, d) {
-      const s = ctx.s; ctx.sel = { d }; const one = s.pick.length === 1 && s.pick[0] !== d;
-      return { title: `${WD[(s.first + d - 1) % 7]} ${d} ${MONTHS[s.m]}`, acts: [
-        { id: 'pick', ic: 'jump', label: one ? 'Count to here' : 'Count from here', hint: one ? `The days from ${s.pick[0]} to ${d}` : 'Then tap another date. Or drag to it', pri: true, run: () => { if (one) s.pick.push(d); else s.pick = [d]; } },
-        { id: 'week', ic: 'next', label: '1 week later', hint: d + 7 <= s.len ? `${d} to ${d + 7}: 7 days` : 'Not in this month', dis: d + 7 > s.len, why: 'That date is not in this month', run: () => { s.pick = [d, d + 7]; } },
-        { id: 'hl', ic: 'fill', label: s.hl[d] ? 'Take the highlight off' : 'Highlight it', hint: 'Mark a special day', run: () => { if (s.hl[d]) delete s.hl[d]; else s.hl[d] = 1; } },
-        W2.colAct(() => s.col[d] || null, c => this.setCol(ctx, 'd' + d, c), 'Color this date')] };
-    },
-    titleActs(ctx) {
-      const s = ctx.s; ctx.sel = { title: true };
-      return { title: MONTHS[s.m] + ' ' + s.y, acts: [
-        { id: 'next', ic: 'next', label: 'Next month', hint: MONTHS[(s.m + 1) % 12], pri: true, run: () => this.go(s, 1) },
-        { id: 'prev', ic: 'back', label: 'Last month', hint: MONTHS[(s.m + 11) % 12], run: () => this.go(s, -1) },
-        { id: 'year', ic: 'split', label: 'The months of the year', hint: 'Or tap Year at the top', close: true, run: () => { s.view = 'year'; } },
-        { id: 'ws', ic: 'reset', label: s.ws ? 'Week starts on Sunday' : 'Week starts on Monday', hint: 'Moves the days of the week', run: () => { s.ws = 1 - s.ws; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a date counts from (then to) here; in the year, a month opens
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
-      const d = el.closest && el.closest('[data-d]'), mo = el.closest && el.closest('[data-month]'), t = el.closest && el.closest('[data-title]');
-      if (mo) return ctx.act(() => { const i = +mo.dataset.month; s.view = 'month'; this.go(s, i - s.m); });      // open a month (nothing is lost)
-      if (d) { const k = +d.dataset.d; ctx.sel = { d: k }; ctx.draw(); return ctx.bubble(at, () => this.dayActs(ctx, k)); }
-      if (t) { ctx.sel = { title: true }; ctx.draw(); return ctx.bubble(at, () => this.titleActs(ctx)); }
+      const d = el.closest && el.closest('[data-d]'), mo = el.closest && el.closest('[data-month]');
+      if (mo) return ctx.act(() => { const i = +mo.dataset.month; s.view = 'month'; this.go(s, i - s.m); });
+      if (d) { const k = +d.dataset.d; return ctx.act(() => { this.pickD(s, k); s.rev.n = false; ctx.sel = null; }); }
     },
     dayAt(ctx, p) { const s = ctx.s, G = geo(s); for (let d = 1; d <= s.len; d++) { const [x, y] = G.at(d); if (p[0] >= x && p[0] < x + CW && p[1] >= y && p[1] < y + CH) return d; } return null; },
     mount(ctx) {
@@ -106,24 +120,24 @@
       W1.gestures(ctx, {
         grab: el => { const d = ctx.s.view === 'month' && el.closest && el.closest('[data-d]'); return d ? { d: +d.dataset.d } : null; },
         over: (ref, p) => { const d = this.dayAt(ctx, p); v.box.querySelectorAll('.cl-d').forEach(r => r.classList.toggle('hi', +r.parentNode.dataset.d === d)); return d && d !== ref.d ? { text: `From ${ref.d} to ${d}: ${W2.plural(Math.abs(d - ref.d), 'day')}`, go: true } : null; },
-        drop: (ref, p) => { const d = this.dayAt(ctx, p); if (!d || d === ref.d) return ctx.draw(); ctx.act(() => { ctx.s.pick = [ref.d, d]; }); },
+        drop: (ref, p) => { const d = this.dayAt(ctx, p); if (!d || d === ref.d) return ctx.draw(); ctx.act(() => { ctx.s.pick = [ref.d, d]; ctx.s.rev.n = false; }); },
         noRing: () => true,
       });
     },
     dayC(ctx, d) { const G = geo(ctx.s), [x, y] = G.at(clamp(d, 1, ctx.s.len)); return P2S(ctx, x + CW / 2, y + CH / 2); },
     help: [
-      { demo: 'tap', say: 'Tap a date, then Count from here. Tap another date to count the days.', show: ctx => ctx.s.view === 'month' ? { tap: true, pts: [def.dayC(ctx, 3)] } : null },
+      { demo: 'tap', say: 'Tap a date to count from it. Tap another date to count to it.', show: ctx => ctx.s.view === 'month' ? { tap: true, pts: [def.dayC(ctx, 3), def.dayC(ctx, 10)] } : null },
       { demo: 'drag', say: 'Fast way: drag from one date to another.', show: ctx => ctx.s.view === 'month' ? { pts: [def.dayC(ctx, 3), def.dayC(ctx, 10)] } : null },
-      { demo: 'tap', say: 'Tap the month name for the next month or the months of the year.', show: ctx => ctx.s.view === 'month' ? { tap: true, pts: [P2S(ctx, X0 + 3.5 * CW, TT / 2)] } : null },
+      { demo: 'step', say: 'Use Month − and + for the last or next month.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="mo"][data-cd="1"]')] }) },
       { demo: 'field', say: 'Tap the ? to see how many days.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['Ask "What day is the 1st? What day is the 8th?" and use 1 week later: the same day, 7 days on.',
-      'Count the days between two dates (drag from one to the other); keep the answer ? until students count.',
-      'Highlight special days (school days, the weekend) and ask how many.',
-      'Year shows the 12 months and their days; tap a month to open it.'],
+      'Count the days between two dates (tap one, then the other); keep the answer ? until students count.',
+      'The gear can highlight a special day, change the 1st of the month, or show the 12 months of the year.',
+      'In the year, tap a month to open it.'],
     coach: [
-      { at: ctx => { if (ctx.s.view !== 'month') return null; const G = geo(ctx.s), [x, y] = G.at(3); return R2S(ctx, x, y, CW, CH); }, say: 'Tap a date to see what you can do.', side: 'right' },
-      { at: ctx => ctx.s.view === 'month' ? R2S(ctx, X0, 8, 7 * CW, TT - 16) : null, say: 'Tap the month name for the next month.', side: 'below' },
+      { at: ctx => { if (ctx.s.view !== 'month') return null; const G = geo(ctx.s), [x, y] = G.at(3); return R2S(ctx, x, y, CW, CH); }, say: 'Tap a date to count from it, then tap another date.', side: 'right' },
+      { at: ctx => { const b = ctx.root.querySelector('[data-ck="mo"]'); return b ? b.getBoundingClientRect() : null; }, say: 'Month − and + change the month.', side: 'above' },
       HELPBTN],
     MONTHS, WD, geo,
   };

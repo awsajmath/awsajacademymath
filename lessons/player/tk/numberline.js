@@ -39,7 +39,7 @@
   const diffTxt = (s, d) => (d >= 0 ? '+' : '−') + fmtV(s, Math.abs(d)).replace('−', '');
   const ansTxt = (s, j) => j.t === '?' ? (j.ans != null ? String(j.ans) : diffTxt(s, j.b - j.a)) : (j.t || diffTxt(s, j.b - j.a));
 
-  function geom(s, W = W0) {
+  function geom(s, W = W0, ak = 1) {
     const a = s.a, z = s.z, st = stepOf(s), frac = !!s.D, open = !!s.open;
     const n = clamp(Math.round((z - a) / st), 1, 400);
     const N0 = frac ? Math.round(a * s.D) : 0, aligned = !frac && Math.abs(a / st - Math.round(a / st)) < 1e-6;
@@ -71,9 +71,13 @@
       thin = p => on(p) || (p.i === 0 && (firstOn < 0 || firstOn >= gap)) || (p.i === n && (lastOn < 0 || n - lastOn >= gap));
     }
     const arcs = s.jumps.map((j, idx) => ({ j, idx, xa: X(j.a), xb: X(j.b) })).filter(r => inR(r.j.a) && inR(r.j.b));
-    arcs.forEach(r => { r.h = clamp(Math.abs(r.xb - r.xa) * 0.5, 36, 130); });
+    arcs.forEach(r => { r.h = clamp(Math.abs(r.xb - r.xa) * 0.5, 36, 130) * ak; });
+    // the jumps about as tall as the tallest (each at most 0.9 times as tall as it is wide): the next jump fills the room kept for them
+    const mh0 = arcs.length ? Math.max(...arcs.map(r => r.h)) : 0;
+    arcs.forEach(r => { r.h = Math.max(r.h, Math.min(mh0, Math.abs(r.xb - r.xa) * 0.9)); });
+    // the room over the line is for every jump the model has (shown or not): revealing one draws it in place, the line never moves
     const jfs = Math.max(30, fs), top = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40;
-    const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 26;
+    const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14;
     return { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W };
   }
   // a number's label: plain, or stacked fraction (whole number bigger), in a text class
@@ -181,11 +185,22 @@
         { t: 'seg', k: 'lab', label: 'Numbers on the line', val: s.lmode, opt: true, opts: (s.setVals ? [['set', 'Some']] : []).concat([['all', 'All'], ['ends', 'Ends'], ['none', 'None']]), pick: v => { s.lmode = v; s.flip = {}; } },
       ];
     },
-    // Show steps: the problem's jumps one at a time (else its "?" marks)
+    // Show steps (Tim, 4 Dec): the start lit, then each jump lit in turn with its size and where it lands ("2 + 3 = 5");
+    // more than 9 jumps: the rest in one last step. No jumps: each "?" mark lit in turn
     steps(ctx) {
-      const s = ctx.s;
-      if (s.jumps.length) return s.jumps.map((j, i) => ({ say: `${i ? 'Then jump' : `Start at ${fmtV(s, j.a)}. Jump`} ${ansTxt(s, j)} to ${fmtV(s, j.b)}`, run: S => { S.shown = i + 1; S.rev['j' + i] = true; } }));
-      return s.marks.map((m, i) => m.q ? { say: `The mark is at ${m.ans != null ? m.ans : fmtV(s, m.v)}`, run: S => { S.rev['m' + i] = true; } } : null).filter(Boolean);
+      const s = ctx.s, J = s.jumps;
+      const tick = v => c => { const e = c.v.box.querySelector(`.nl-num[data-tick="${key(v)}"] .nl-tick`); return e ? [e] : ['.nl-line']; };
+      const arc = i => [`.nl-jump[data-jump="${i}"] .nl-arc`, `.nl-jump[data-jump="${i}"] .nl-head`];
+      if (J.length) {
+        const out = [{ say: `Start at ${fmtV(s, J[0].a)}`, run: S => { S.shown = 0; }, hi: tick(J[0].a) }], n = Math.min(J.length, 9);
+        for (let i = 0; i < n; i++) {
+          const j = J[i], d = j.b - j.a, sz = fmtV(s, Math.abs(d)).replace('−', ''), rest = i === n - 1 && J.length > n;
+          out.push(rest ? { say: `Then ${J.length - i} more jumps: land on ${fmtV(s, J[J.length - 1].b)}`, run: S => { S.shown = J.length; J.forEach((_, k) => { S.rev['j' + k] = true; }); }, hi: J.slice(i).map((_, k) => arc(i + k)).flat() }
+            : { say: `Jump ${d < 0 ? '−' : '+'}${sz}. ${fmtV(s, j.a)} ${d < 0 ? '−' : '+'} ${sz} = ${fmtV(s, j.b)}`, run: S => { S.shown = i + 1; S.rev['j' + i] = true; }, hi: arc(i) });
+        }
+        return out;
+      }
+      return s.marks.map((m, i) => m.q ? { say: `The mark is at ${m.ans != null ? m.ans : fmtV(s, m.v)}`, run: S => { S.rev['m' + i] = true; }, hi: `.nl-mk[data-mark="${i}"] .nl-mark` } : null).filter(Boolean).slice(0, 10);
     },
     range(s, o) {
       const a = o.a != null ? o.a : s.a, z = o.z != null ? o.z : s.z, st = o.step != null ? o.step : s.step, D = o.D != null ? o.D : s.D;
@@ -199,8 +214,20 @@
       // laid out for its room: the numbers show at the kit's readable size (ctx.txtPx: 14-18 px, times A− / A+)
       const { s, v } = ctx, G0 = geom(s), rm = ctx.room(), ref = G0.frac ? G0.f2 : G0.fs;
       const T0 = ctx.txtPx(), G1 = rm.w > 60 ? geom(s, clamp(rm.w * ref / T0, 420, 4000)) : G0;
-      // bigger numbers (up to 1.5 x) when its panel is taller than the line needs
-      const G = rm.w > 60 && rm.h > G1.H * T0 / ref * 1.1 ? geom(s, clamp(rm.w * ref / clamp(rm.h * ref / G1.H, T0, T0 * 1.5), 420, 4000)) : G1, X = G.X, W = G.W, sel = ctx.sel || {};
+      // bigger numbers (up to 2 x) when its panel is taller than the line needs (Tim, 4 Dec: the picture fills the tool
+      // area): a narrower drawing draws bigger, and its jumps come out lower, so it is fitted again (3 tries)
+      let G = G1;
+      for (let k = 0; k < 4 && rm.w > 60 && rm.h > 40; k++) {
+        const wn = clamp(G.H * rm.w / rm.h, Math.min(G1.W, Math.max(420, rm.w * ref / (2 * T0))), G1.W);
+        if (Math.abs(wn - G.W) < 4) break;
+        // never so narrow that the line writes fewer of its numbers
+        const nOn = X => X.pts.filter(p => X.thin(p)).length, n1 = nOn(G1); let Gn = geom(s, wn);
+        if (nOn(Gn) < n1) { let lo = wn, hi = G.W; for (let b = 0; b < 6; b++) { const m = (lo + hi) / 2; if (nOn(geom(s, m)) < n1) lo = m; else hi = m; } Gn = geom(s, hi); if (hi >= G.W - 4) break; }
+        G = Gn;
+      }
+      // still height to spare: the jumps grow taller (up to 2 x) into it
+      if (G.arcs.length && rm.w > 60 && rm.h > 40) { const sp = G.W * rm.h / rm.w - G.H, mh = Math.max(1, ...G.arcs.map(r => r.h)); if (sp > 8) G = geom(s, G.W, Math.min(2, 1 + sp / mh)); }
+      const X = G.X, W = G.W, sel = ctx.sel || {};
       ctx.G = G;
       let g = ''; const SH = ctx._shows = [];
       if (s.shown < s.jumps.length) g += `<rect data-nj="1" class="nl-next" x="0" y="0" width="${W}" height="${G.lineY - 24}" fill="transparent"/>`;

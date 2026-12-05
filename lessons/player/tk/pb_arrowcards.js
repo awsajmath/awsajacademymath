@@ -117,7 +117,7 @@
   const curP = (ctx) => { const s = ctx.s, sp = ctx.sel && ctx.sel.p; if (sp != null && sp <= s.hi && sp >= -s.dp) return sp; return s.ask != null ? s.ask : 0; };
   const askHid = (ctx, p) => ctx.s.ask === p && !ctx.shown('a');
   const def = {
-    key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, winId: 'p-arrowcards',
+    key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, fluid: 'both', winId: 'p-arrowcards',
     winW: (ctx, AW) => Math.min(AW * 0.6, 1000),
     init(cfg) {
       let v = cfg.n != null ? cfg.n : cfg.target != null ? 0 : 347, q = false, note = '';
@@ -180,21 +180,28 @@
       if (p != null) cfg.ask = String(p >= 0 ? 10 ** p : valStr(p, 1));
       return cfg;
     },
-    // Show steps: pull the cards apart, each card's value, then the expanded form and the number
+    // Show steps (Tim, 4 Dec): one card a step (pulled apart), lit, with its value and the running total; then the
+    // expanded form and the number
     steps(ctx) {
       const s = ctx.s, out = [];
+      const sofar = (di, ps) => numStr(Object.assign({}, s, { di: Object.fromEntries(ps.map(p => [p, di[p]])) }));
+      const cardHi = g => g.map(p => `[data-card="${p}"] .pb-cardb`);
       if (s.target != null) {
         const w = parse(s.target); if (!w || w.big) return [];
-        const ps = Object.keys(w.di).map(Number).filter(p => w.di[p]).sort((a, b) => b - a);
-        (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `${w.di[p]} ${name(p, w.di[p])}: ${valStr(p, w.di[p])}`).join(', '), run: S => { g.forEach(p => { S.di[p] = w.di[p]; S.out[p] = true; }); } }));
-        out.push({ say: `Push them together: ${s.target}`, run: S => { places(S).forEach(p => { S.out[p] = false; }); S.rev.x = true; } });
+        const ps = Object.keys(w.di).map(Number).filter(p => w.di[p]).sort((a, b) => b - a), gs = ps.length > 8 ? [ps] : ps.map(p => [p]);
+        gs.forEach((g, i) => { const done = gs.slice(0, i + 1).flat(), was = gs.slice(0, i).flat();
+          out.push({ say: g.map(p => `${valStr(p, w.di[p])}: ${w.di[p]} ${name(p, w.di[p])}`).join(', ') + '. ' + (i ? `${sofar(w.di, was)} + ${g.map(p => valStr(p, w.di[p])).join(' + ')} = ${sofar(w.di, done)}.` : `So far: ${sofar(w.di, done)}.`),
+            run: S => { g.forEach(p => { S.di[p] = w.di[p]; S.out[p] = true; }); }, hi: cardHi(g) }); });
+        out.push({ say: `Push them together: ${s.target}.`, run: S => { places(S).forEach(p => { S.out[p] = false; }); S.rev.x = true; }, hi: '[data-q="x"] rect' });
         return out;
       }
       const ps = places(s).filter(p => D(s, p));
       if (!ps.length) return [];
-      out.push({ say: 'Pull the cards apart', run: S => { ps.forEach(p => { S.out[p] = true; }); } });
-      (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `The ${D(s, p)} is worth ${valStr(p, D(s, p))}: ${D(s, p)} ${name(p, D(s, p))}`).join('. '), run: S => { if (g.includes(S.ask)) S.rev.a = true; } }));
-      out.push({ say: `${expanded(s)} = ${numStr(s)}`, run: S => { S.rev.x = true; S.rev.n = true; S.rev.a = true; } });
+      const gs = ps.length > 8 ? [ps] : ps.map(p => [p]);
+      gs.forEach((g, i) => { const done = gs.slice(0, i + 1).flat(), was = gs.slice(0, i).flat();
+        out.push({ say: g.map(p => `The ${D(s, p)} is worth ${valStr(p, D(s, p))}: ${D(s, p)} ${name(p, D(s, p))}`).join('. ') + '. ' + (i ? `${sofar(s.di, was)} + ${g.map(p => valStr(p, D(s, p))).join(' + ')} = ${sofar(s.di, done)}.` : `So far: ${sofar(s.di, done)}.`),
+          run: S => { ps.forEach(p => { S.out[p] = true; }); if (g.includes(S.ask)) S.rev.a = true; }, hi: cardHi(g) }); });
+      out.push({ say: `${expanded(s)} = ${numStr(s)}.`, run: S => { S.rev.x = true; S.rev.n = true; S.rev.a = true; }, hi: '[data-q="x"] rect' });
       return out.slice(0, 10);
     },
     note: ctx => { const s = ctx.s; return s.note ? `<span>${esc(s.note)}</span>` : s.target != null ? `<span class="w2-big">Make ${esc(s.target)}</span>` : ''; },
@@ -206,16 +213,25 @@
     summary: ctx => { const s = ctx.s; return { n: numStr(s), digits: places(s).map(p => D(s, p)), out: places(s).filter(p => D(s, p) && s.out[p]), stacked: places(s).filter(p => D(s, p) && !s.out[p]), expanded: expanded(s), words: s.words ? wordsOf(s) : null, blocks: blocksOn(s), target: s.target, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the drawing's width: wide enough for the stack, and for the pulled-apart cards in one row when that draws them
     // bigger in the tool's room (else they wrap into rows)
+    // In a wide room the expanded form stands beside the pulled-apart cards (not under them), so the cards draw bigger
+    // (Tim, 4 Dec: the picture fills the tool area)
     geo(ctx) {
       const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
       const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
-      const hOf = W => apartLayout(s, G, W).bottom + 4 + 110 + (s.words ? 90 : 0) + 10;
-      let W = hi;
-      if (rm.w > 60 && rm.h > 60) { let best = 0; for (let w = hi; w >= lo; w -= 20) { const k = Math.min(rm.w / w, rm.h / hOf(w)); if (k > best * 1.02) { best = k; W = w; } } }
-      const sx = (W - G.w) / 2, A = apartLayout(s, G, W); return { s, G, W, sx, A };
+      const ex = expanded(s), exW = clamp(ex.length * 46 * 0.6 + 80, 260, 480);
+      const lay = (W, exB) => { const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
+        return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + 110 }; };
+      const hOf = (W, exB) => lay(W, exB).bottom + (s.words ? 90 : 0) + 10;
+      let W = hi, exB = false;
+      if (rm.w > 60 && rm.h > 60) {
+        let best = 0;
+        const loB = Math.max(G.w + 2 * PAD + 2 * TAB + 60, Math.max(...ps.map(p => cardW(s, G, p))) + 80 + exW);
+        [false, true].forEach(b => { for (let w = (b ? hi + exW : hi); w >= (b ? loB : lo); w -= 10) { const k = Math.min(rm.w / w, rm.h / hOf(w, b)); if (k > best * 1.02) { best = k; W = w; exB = b; } } });
+      }
+      const sx = (W - G.w) / 2, L = lay(W, exB); return { s, G, W, sx, A: L.A, exB, exW, bot: L.bottom };
     },
     draw(ctx) {
-      const { s, G, W, sx, A } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
+      const { s, G, W, sx, A, exB, exW, bot } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
       let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
@@ -236,10 +252,18 @@
       });
       if (A.cards.every(c => D(s, c.p) && !s.out[c.p]) && A.cards.length) g += `<text class="w2-lab" x="${W / 2}" y="${A.cards[0].y + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
       // the expanded form and the words, written from the cards ("?" until tapped)
-      const ex = expanded(s), exS = W1.fitSize(ex, W - 120, 46);
-      g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;
-      g += W2.qbox(W / 2, y + 56, Math.min(W - 60, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
-      y += 110;
+      const ex = expanded(s);
+      if (exB) {      // beside the cards: its label over it
+        const cx = W - exW / 2, cy = (A.cards.length ? A.cards[0].y : STY + CH + 52) + CH / 2 + 14, exS = W1.fitSize(ex, exW - 50, 46);
+        g += `<text class="w2-lab" x="${cx}" y="${cy - 50}" font-size="22" text-anchor="middle">Expanded form</text>`;
+        g += W2.qbox(cx, cy, Math.min(exW - 20, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
+        y = bot;
+      } else {
+        const exS = W1.fitSize(ex, W - 120, 46);
+        g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;
+        g += W2.qbox(W / 2, y + 56, Math.min(W - 60, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
+        y += 110;
+      }
       if (s.words) { const w = wordsOf(s), wS = W1.fitSize(w, W - 120, 36); g += W2.qbox(W / 2, y + 40, Math.min(W - 60, Math.max(140, w.length * wS * 0.6 + 40)), 64, 'w', ctx.shown('w'), w, wS); y += 90; }
       const H = y + 10;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Arrow cards">${g}</svg>`;

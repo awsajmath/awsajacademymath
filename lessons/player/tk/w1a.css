@@ -114,3 +114,7 @@ html[data-tk-theme="dark"] .wy {
 .wyt .wy-tb.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .wyt.narrow .wy-set.small { display: none; }
 .wyt.narrow .wy-head .w1-colh span { display: inline; font-size: 20px; }
+/* pvchart: the − / + band lies over the chart's heading boxes (it takes no height of its own), the steppers either side of the place letter */
+.wyt[data-tool="pvchart"] .wy-head { position: absolute; left: 0; top: 0; width: 100%; height: 100% !important; pointer-events: none; z-index: 2; }
+.wyt[data-tool="pvchart"] .wy-colh { justify-content: space-between; padding: 0 6px; box-sizing: border-box; }
+.wyt[data-tool="pvchart"] .wy-colh .wy-step { pointer-events: auto; }

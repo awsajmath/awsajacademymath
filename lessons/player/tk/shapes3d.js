@@ -6,8 +6,8 @@
    (a number on it: count them one at a time; tap it again = unmark it); tap a shape's name = show or hide the names.
    Under the picture: the picked shape's Faces · Edges · Vertices (each a "?" to show). Behind the gear: Faces, Edges,
    Vertices (count them all: a number on each, and the count shows; again = take the numbers away), Open it out
-   (No | 2D faces | Net), Hide the names / Show the names, Turn it back, Clear the marks. Show steps: count the faces (or
-   the edges, the vertices) half at a time, turning the shape round for the back, then how many. */
+   (No | 2D faces | Net), Hide the names / Show the names, Turn it back, Clear the marks. Show steps: one face (or edge,
+   or vertex) marked and lit a step with the count so far, turning the shape right round for the back, then how many. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -22,8 +22,22 @@
   const KIND = { f: ['fm', 'nF', 'faces', 'Faces'], e: ['em', 'nE', 'edges', 'Edges'], v: ['vm', 'nV', 'vertices', 'Vertices'] };
   const ASK = { faces: 'f', face: 'f', f: 'f', edges: 'e', edge: 'e', e: 'e', vertices: 'v', vertex: 'v', corners: 'v', v: 'v' };
   const namesOf = cfg => (cfg.shape && !cfg.shapes ? [cfg.shape] : Array.isArray(cfg.shapes) ? cfg.shapes : cfg.shapes ? String(cfg.shapes).split(/\s*,\s*/) : []).map(x => x && typeof x === 'object' ? (x.name || x.shape) : x).filter(n => mesh(n));
+  /* how big a shape draws in a w x h box (cell units per model unit): as big as it is wide all the way round (turning it
+     left or right never changes its size) and as tall as it stands at the start, so it fills its cell; the sphere and
+     solids that would turn past the cell keep to their whole radius */
+  const fitR = {};
+  function scaleIn(m, w, h) {
+    if (!(m.key in fitR)) {
+      let rx = 0, ry = 0; const cp = Math.cos(PITCH), sp = Math.sin(PITCH);
+      (m.sphere ? [] : m.V).forEach(p => { rx = Math.max(rx, Math.hypot(p[0], p[2])); for (let a = 0; a < 24; a++) { const t = a * Math.PI / 12, z1 = -p[0] * Math.sin(t) + p[2] * Math.cos(t); ry = Math.max(ry, Math.abs(p[1] * cp - z1 * sp)); } });
+      fitR[m.key] = m.sphere ? [m.maxR, m.maxR] : [Math.max(rx, m.maxR * 0.75), Math.max(ry, m.maxR * 0.75)];
+    }
+    const [rx, ry] = fitR[m.key]; return Math.min((w / 2 - 6) / rx, (h / 2 - 6) / ry);
+  }
   const def = {
-    key: 'shapes3d', title: '3D shapes', icon: '🧊', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-shapes3d',
+    key: 'shapes3d', title: '3D shapes', icon: '🧊', place: 'tab', kit: 'Shapes', headH: 0, fluid: 'both',
+    // one shape on its own stands tall (the controls beside it); several in a row or a net: the controls under them
+    ctrlAt: ctx => ctx.s.sols.length === 1 && !ctx.s.ex ? 'side' : 'under', winId: 'p-shapes3d',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) {
       let names = namesOf(cfg); if (!cfg.shape && !cfg.shapes) names = ['cube', 'square pyramid', 'cylinder'].filter(n => mesh(n));
@@ -75,29 +89,48 @@
       const words = Object.keys(cnt).map(k => W3.plural(cnt[k], k)); if (/curved/.test(m.counts.f)) words.push('1 curved surface');
       return 'Faces: ' + (words.join(', ') || 'none');
     },
-    // Show steps (the picked shape): count the faces (edges, vertices) half at a time, turning it round for the back half,
-    // then how many; only what is asked (or every count that is a "?")
+    // Show steps (Tim, 4 Dec): one face (edge, vertex) marked and lit a step with the count so far ("Face 3: 3 faces so
+    // far"); the faces at the front first, then the shape turned right round (from the back and below) for the others; more
+    // than 9: two or more a step. Only what is asked (or every count that is a "?"), then the name when it is hidden
     steps(ctx) {
       const s = ctx.s, i = s.act, so = s.sols[i], m = mesh(so.name), L = [];
       const ks = s.ask ? [s.ask] : ['f', 'e', 'v'].filter(k => !ctx.shown(k + i));
+      const cell = `[data-sol="${i}"]`;
+      // the faces drawn at the front now (the picture on screen is this state)
+      const front = new Set([...ctx.v.box.querySelectorAll(`${cell} polygon[data-f], ${cell} circle[data-f]`)].map(e => +e.dataset.f));
+      const turn = S => { const x = S.sols[i]; x.yaw = so.yaw + Math.PI; x.pitch = -so.pitch; };
+      const unturn = S => { const x = S.sols[i]; x.yaw = so.yaw; x.pitch = so.pitch; };
+      // an edge's hit line is see-through: a copy of it, drawn, is what lights
+      const edgeHi = ids => c => ids.map(id => { const e = c.v.box.querySelector(`${cell} line[data-e="${id}"]`); if (!e) return null;
+        const q = e.cloneNode(); ['data-e', 'stroke-opacity', 'pointer-events'].forEach(a => q.removeAttribute(a)); q.setAttribute('stroke-width', '7'); q.setAttribute('pointer-events', 'none'); e.parentNode.appendChild(q); return q; }).filter(Boolean);
       ks.forEach(k => {
-        const [mk, nk, word, Word] = KIND[k], n = m[nk], c = String(m.counts[k]), done = { say: /^\d+$/.test(c) ? `It has ${c} ${n === 1 ? word.replace(/ices$/, 'ex').replace(/s$/, '') : word}` : `${Word}: ${c}`, run: S => { S.sols[i][mk] = all(n); S.rev[k + i] = true; } };
+        const [mk, nk, word] = KIND[k], n = m[nk], one = word.replace(/ices$/, 'ex').replace(/s$/, ''), c = String(m.counts[k]);
+        const done = /^\d+$/.test(c) ? `It has ${c} ${n === 1 ? one : word}` : `${KIND[k][3]}: ${c}`;
         if (!n) { L.push({ say: `It has no ${word}`, run: S => { S.rev[k + i] = true; } }); return; }
-        if (n <= 3) { L.push({ say: `Count the ${word}: ${all(n).map(x => x + 1).join(', ')}`, run: S => { S.sols[i][mk] = all(n); } }, done); return; }
-        const h = Math.ceil(n / 2);
-        L.push({ say: `Count the ${word}: 1 to ${h}`, run: S => { S.sols[i][mk] = all(h); } });
-        L.push({ say: `Turn it round and count on: ${h + 1} to ${n}`, run: S => { S.sols[i].yaw += Math.PI; S.sols[i][mk] = all(n); } });
-        L.push(done);
+        let ids = all(n);
+        if (k === 'f') ids = ids.filter(x => front.has(x)).concat(ids.filter(x => !front.has(x)));
+        const per = Math.ceil(n / Math.max(3, Math.floor(9 / ks.length))), nf = k === 'f' ? ids.filter(x => front.has(x)).length : n;
+        const cuts = []; [[0, nf], [nf, n]].forEach(([p0, p1]) => { for (let a = p0; a < p1; a += per) cuts.push([a, Math.min(p1, a + per)]); });
+        cuts.forEach(([a, b]) => {
+          const grp = ids.slice(a, b), last = b === n, back = k === 'f' && a >= nf && nf > 0;
+          const O1 = one[0].toUpperCase() + one.slice(1), Ws = word[0].toUpperCase() + word.slice(1);
+          const what = b - a === 1 ? `${O1} ${b}` : `${Ws} ${a + 1} to ${b}`;
+          L.push({ say: `${back && a === nf ? 'Turn it round. ' : ''}${what}: ${b} ${b === 1 ? one : word}${last ? `. ${done}` : ' so far'}`,
+            run: S => { S.sols[i][mk] = ids.slice(0, b); if (back) turn(S); else unturn(S); if (last) S.rev[k + i] = true; },
+            hi: k === 'e' ? edgeHi(grp) : grp.map(x => `${cell} [data-${k}="${x}"]`) });
+        });
       });
-      if (!ctx.shown('n')) L.push({ say: `It is a ${US(m.key)}`, run: S => { S.rev.n = true; } });
+      if (!ctx.shown('n')) L.push({ say: `It is a ${US(m.key)}`, run: S => { S.rev.n = true; }, hi: `[data-name="${i}"] text` });
       return L.slice(-10);
     },
     summary: ctx => { const s = ctx.s; return { shapes: s.sols.map(so => so.name), act: s.act, ex: s.ex, marked: s.sols.map(so => [so.fm.length, so.em.length, so.vm.length]), turned: s.sols.map(so => Math.round((so.yaw - YAW) * 100) / 100), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // a cell per shape, about as wide as it is tall (no wide empty margins); the 2D faces or the net beside one shape, or
     // under several
-    cells(s) {
+    // (one shape on its own: its cell the room's shape, so it draws as big as the room allows)
+    cells(s, rm) {
       const n = s.sols.length, ex = !!s.ex;
       if (ex && n === 1) return { cells: [[0, 0, 400, 400]], exBox: [400, 0, 500, 400], W: 900, H: 400 };
+      if (n === 1 && rm && rm.w > 40 && rm.h > 40) { const ra = rm.w / rm.h, W = ra >= 1 ? Math.round(370 * ra) : 340, H = ra >= 1 ? 370 : Math.round(Math.min(340 / ra, 640)); return { cells: [[0, 0, W, H]], exBox: null, W, H }; }
       const per = Math.min(n, 4), rows = Math.ceil(n / per), cw = n > 4 ? 260 : n > 1 ? 300 : 340, ch = n > 4 ? 300 : n > 1 ? 340 : 370, H = rows * ch, W = Math.max(per * cw, ex ? 600 : 0), x0 = (W - per * cw) / 2;
       return { cells: s.sols.map((x, i) => [x0 + (i % per) * cw, Math.floor(i / per) * ch, cw, ch]), exBox: ex ? [0, H, W, 340] : null, W, H: H + (ex ? 340 : 0) };
     },
@@ -120,10 +153,11 @@
       return g;
     },
     draw(ctx) {
-      const { s, v } = ctx, L = this.cells(s), sel = ctx.sel || {};
+      const { s, v } = ctx, L = this.cells(s, ctx.room ? ctx.room() : null), sel = ctx.sel || {};
+      Object.defineProperty(s, '_L', { value: L, writable: true, configurable: true, enumerable: false });
       let g = '';
       s.sols.forEach((so, i) => {
-        const [x, y, w, h] = L.cells[i], m = mesh(so.name), cx = x + w / 2, cy = y + (h - 46) / 2 + 4, sc = (Math.min(w, h - 56) / 2 - 10) / m.maxR, c0 = m.color;
+        const [x, y, w, h] = L.cells[i], m = mesh(so.name), cx = x + w / 2, cy = y + (h - 46) / 2 + 4, sc = scaleIn(m, w - 8, h - 54), c0 = m.color;
         m.color = s.col['s' + i] || c0;
         g += `<g data-sol="${i}"><rect class="s3-cell${i === s.act && s.sols.length > 1 ? ' act' : ''}${sel.sol === i ? ' hi' : ''}" x="${x + 4}" y="${y + 4}" width="${w - 8}" height="${h - 8}" rx="14"/>${T3().render3(m, so, cx, cy, sc)}</g>`;
         m.color = c0;
@@ -157,7 +191,7 @@
         move: (ref, p) => { const so = ctx.s.sols[ref.i]; so.yaw = ref.yaw + (p[0] - ref.p[0]) * 0.011; so.pitch = clamp(ref.pitch + (p[1] - ref.p[1]) * 0.011, -1.45, 1.45); ctx.s.act = ref.i; },
       });
     },
-    solC(ctx, i, dx = 0) { const L = this.cells(ctx.s), c = L.cells[i]; return P2S(ctx, c[0] + c[2] / 2 + dx, c[1] + (c[3] - 46) / 2); },
+    solC(ctx, i, dx = 0) { const L = ctx.s._L || this.cells(ctx.s), c = L.cells[i]; return P2S(ctx, c[0] + c[2] / 2 + dx, c[1] + (c[3] - 46) / 2); },
     help: [
       { demo: 'drag', say: 'Drag a shape to turn it and see every side.', show: ctx => ({ pts: [def.solC(ctx, 0, -60), def.solC(ctx, 0, 60)] }) },
       { demo: 'tap', say: 'Tap a face, edge or corner to mark it with a number. Count them one at a time.', show: ctx => ({ tap: true, pts: [def.solC(ctx, 0)] }) },

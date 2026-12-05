@@ -36,12 +36,21 @@
   const dp = n => n === 10 ? 1 : n === 100 ? 2 : 3;
   const dec = (k, n) => { const v = k / n; return Number.isInteger(v) ? String(v) : v.toFixed(dp(n)); };
   const words = (k, n) => `${k} ${UNIT[n]}${k === 1 ? '' : 's'}`;
-  function layout(s) {     // one grid per whole (up to 3), side by side in a 900-wide drawing
-    const G = s.G, S = G > 1 ? Math.min(460, (860 - (G - 1) * 40) / G) : 460;
-    return { S, x0: gi => (900 - (G * S + (G - 1) * 40)) / 2 + gi * (S + 40), y0: 24, W: 900, H: S + 48 };
+  // one grid per whole (up to 3), side by side; the drawing is just as wide as its grids (Tim, 4 Dec: the picture fills
+  // the tool area), with a margin for the "1 whole" ring and its tag
+  const MX = 14, MT = 28;
+  // in a room taller than the grids (controls beside them), each whole grows taller, up to 1.25 times its width (s._a)
+  function layout(s) {
+    const G = s.G, S = 460, SY = Math.round(S * (s._a || 1));
+    return { S, SY, x0: gi => gi * (S + 40), y0: 0, W: G * S + (G - 1) * 40, H: SY };
+  }
+  function fitRoom(ctx) {
+    const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, L = layout(Object.assign({}, s, { _a: 1 }));
+    const a = rm.w > 40 && rm.h > 40 ? clamp(((L.W + 2 * MX) * rm.h / rm.w - MT - MX) / L.S, 1, 1.25) : 1;
+    Object.defineProperty(s, '_a', { value: Math.round(a * 50) / 50, writable: true, configurable: true, enumerable: false });
   }
   function cellRect(s, L, i) {
-    const n = s.n, gi = Math.floor(i / n), j = i % n, x0 = L.x0(gi), y0 = L.y0, S = L.S, w = S / 10;
+    const n = s.n, gi = Math.floor(i / n), j = i % n, x0 = L.x0(gi), y0 = L.y0, S = L.SY, w = L.S / 10;
     if (n === 10) return [x0 + j * w, y0, w, S];
     if (n === 100) return [x0 + Math.floor(j / 10) * w, y0 + (j % 10) * S / 10, w, S / 10];
     return [x0 + Math.floor(j / 100) * w + (j % 10) * w / 10, y0 + (Math.floor(j / 10) % 10) * S / 10, w / 10, S / 10];
@@ -143,13 +152,20 @@
       if (t && ns.some(n => A.hit(t / n) || A.hit(t))) cfg.show = 'hidden';
       return cfg;
     },
-    // Show steps: count the shaded parts, then the decimal
+    // Show steps: the shaded parts a column at a time (a tenths grid: a strip at a time; many wholes: a whole at a time),
+    // each lit, with the decimal so far; the last step is the decimal
     steps(ctx) {
-      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), u = UNIT[n]; if (!t) return [];
-      const out = [];
-      if (a && b) out.push({ say: `Blue: ${words(a, n)} = ${dec(a, n)}. Orange: ${words(b, n)} = ${dec(b, n)}`, run: () => { } });
-      out.push({ say: `Count the shaded ${u}s: ${t}`, run: () => { } });
-      out.push({ say: `${words(t, n)} = ${t}/${n} = ${dec(t, n)}`, run: S => { S.rev.d = true; } });
+      const s = ctx.s, n = s.n, t = count(s); if (!t) return [];
+      const a = cells(s), on = a.map((x, i) => x ? i : -1).filter(i => i >= 0);
+      let c = n / 10; if (new Set(on.map(i => Math.floor(i / c))).size > 10) c = n;
+      const grp = []; on.forEach(i => { const k = Math.floor(i / c), L = grp[grp.length - 1]; if (L && L.k === k) L.ids.push(i); else grp.push({ k, ids: [i] }); });
+      let at = 0;
+      const out = grp.map((g, j) => {
+        const m = g.ids.length, t0 = at; at += m;
+        let say = `${words(m, n)} = ${dec(m, n)}` + (t0 ? `. ${dec(t0, n)} + ${dec(m, n)} = ${dec(at, n)}` : '');
+        if (j === grp.length - 1) say += `. ${t}/${n} = ${dec(t, n)}`;
+        return { say, hi: g.ids.map(i => `[data-u="${i}"]`), run: j === grp.length - 1 ? S => { S.rev.d = true; } : null };
+      });
       return out;
     },
     note(ctx) {
@@ -161,6 +177,7 @@
     },
     summary: ctx => { const s = ctx.s; return { grid: s.n, wholes: s.G, shaded: count(s, 1), shaded2: count(s, 2), decimal: dec(count(s), s.n), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      fitRoom(ctx); ctx._ra = ctx.s._a;
       const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n;
       let g = '';
       a.forEach((x, i) => {
@@ -168,18 +185,18 @@
         g += `<rect class="g-u" data-u="${i}" x="${cx.toFixed(2)}" y="${cy.toFixed(2)}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" stroke-width="${n === 1000 ? 0.5 : 1.5}"${fill ? ` style="fill:${esc(fill)}"` : ''}/>`;
       });
       for (let gi = 0; gi < s.G; gi++) {
-        const x0 = L.x0(gi), y0 = L.y0, S = L.S;
-        if (n === 1000) for (let k = 1; k < 10; k++) g += `<line class="g-line" x1="${x0}" y1="${y0 + k * S / 10}" x2="${x0 + S}" y2="${y0 + k * S / 10}" stroke-width="1.5"/>`;
-        for (let k = 1; k < 10; k++) g += `<line class="g-line" x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke-width="${n === 10 ? 3 : 2.5}"/>`;
-        g += `<rect class="g-edge" x="${x0}" y="${y0}" width="${S}" height="${S}"/>`;
+        const x0 = L.x0(gi), y0 = L.y0, S = L.S, SY = L.SY;
+        if (n === 1000) for (let k = 1; k < 10; k++) g += `<line class="g-line" x1="${x0}" y1="${y0 + k * SY / 10}" x2="${x0 + S}" y2="${y0 + k * SY / 10}" stroke-width="1.5"/>`;
+        for (let k = 1; k < 10; k++) g += `<line class="g-line" x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + SY}" stroke-width="${n === 10 ? 3 : 2.5}"/>`;
+        g += `<rect class="g-edge" x="${x0}" y="${y0}" width="${S}" height="${SY}"/>`;
         if (a.slice(gi * n, gi * n + n).every(Boolean)) {
           const cx = x0 + S / 2, ty = y0 - 12;
-          g += `<rect class="g-whole" x="${x0 - 12}" y="${y0 - 12}" width="${S + 24}" height="${S + 24}" rx="18"/><g class="g-wtag" pointer-events="none"><rect x="${cx - 52}" y="${ty - 14}" width="104" height="28" rx="14"/>` +
+          g += `<rect class="g-whole" x="${x0 - 12}" y="${y0 - 12}" width="${S + 24}" height="${SY + 24}" rx="18"/><g class="g-wtag" pointer-events="none"><rect x="${cx - 52}" y="${ty - 14}" width="104" height="28" rx="14"/>` +
             `<text x="${cx}" y="${ty + 1}" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">1 whole</text></g>`;
         }
       }
-      v.box.innerHTML = `<svg viewBox="-14 -14 ${L.W + 28} ${L.H + 28}" xmlns="${NS}" role="img" aria-label="Decimal grid">${g}</svg>`;
-      size(ctx, L.W + 28, L.H + 28);
+      v.box.innerHTML = `<svg viewBox="${-MX} ${-MT} ${L.W + 2 * MX} ${L.H + MT + MX}" xmlns="${NS}" role="img" aria-label="Decimal grid">${g}</svg>`;
+      size(ctx, L.W + 2 * MX, L.H + MT + MX);
       this.remember(ctx);
     },
     parts: '[data-u]', partLabel: (ctx, el) => `${UNIT[ctx.s.n][0].toUpperCase() + UNIT[ctx.s.n].slice(1)} ${+el.dataset.u % ctx.s.n + 1}${ctx.s.G > 1 ? ' of whole ' + (Math.floor(+el.dataset.u / ctx.s.n) + 1) : ''}`,
@@ -202,6 +219,8 @@
     },
     mount(ctx) {
       const { v } = ctx; let g = null;
+      // the room changes shape (the controls go beside the grid, or back under it): the grid is drawn again for it
+      if (window.ResizeObserver) new ResizeObserver(() => { if (!ctx.root.isConnected || !ctx.s) return; const a = ctx.s._a; fitRoom(ctx); const b = ctx.s._a; ctx.s._a = a; if (b !== ctx._ra && !ctx._raq) ctx._raq = requestAnimationFrame(() => { ctx._raq = 0; if (ctx.root.isConnected) ctx.draw(); }); }).observe(v.host);
       v.box.addEventListener('pointerdown', e => { const u = e.target.closest('[data-u]'); if (!u || e.button) return; g = { i: +u.dataset.u, moved: false, el: u, seen: new Set([+u.dataset.u]) }; v.box.setPointerCapture(e.pointerId); });
       v.box.addEventListener('pointermove', e => {
         if (!g) return; const u = TK.util.hitAt(e.clientX, e.clientY, '.wyt [data-u]'); if (!u || !v.box.contains(u)) return;
@@ -216,7 +235,7 @@
     },
     cellC(ctx, i) { const s = ctx.s, L = layout(s), [x, y, w, h] = cellRect(s, L, Math.min(i, s.c.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
     help: [
-      { demo: 'paint', say: 'Drag across the grid to shade it.', show: ctx => { const L = layout(ctx.s); return { pts: [P2S(ctx, L.x0(0) + 20, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.35, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.65, L.y0 + L.S / 2)] }; } },
+      { demo: 'paint', say: 'Drag across the grid to shade it.', show: ctx => { const L = layout(ctx.s); return { pts: [P2S(ctx, L.x0(0) + 20, L.y0 + L.SY / 2), P2S(ctx, L.x0(0) + L.S * 0.35, L.y0 + L.SY / 2), P2S(ctx, L.x0(0) + L.S * 0.65, L.y0 + L.SY / 2)] }; } },
       { demo: 'tap', say: 'Tap a part to shade it. Tap it again to unshade it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.35))] }) },
       { demo: 'step', say: 'Use − and + under the grid to shade one more or one less.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="n"][data-cd="1"]')] }) },
       { demo: 'step', say: 'Switch to Hundredths: the shading stays, so 0.7 is the same as 0.70.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="g"][data-cv="100"]')] }) },
@@ -227,7 +246,7 @@
       'The gear has A tap shades: Up to it, so one tap on the 7th strip shows 0.7.',
       'Hide the decimal (tap it, or set show: "hidden") and ask students to read the shading first.'],
     coach: [
-      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0), L.y0, L.S * 0.3, L.S); }, say: 'Tap or drag across the grid to shade it.', side: 'right' },
+      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0), L.y0, L.S * 0.3, L.SY); }, say: 'Tap or drag across the grid to shade it.', side: 'right' },
       { at: ctx => { const b = ctx.root.querySelector('[data-ck="g"]'); return b && b.getBoundingClientRect(); }, say: 'Cut the whole into tenths or hundredths. The shading stays.', side: 'above' },
       HELPBTN],
     regrid, setTotal, count,

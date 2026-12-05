@@ -57,14 +57,19 @@
     },
     // how many dots on 1 die is the problem's answer: dots, not a number, until shown
     hideAnswer(cfg, A) { const vs = W4.list(cfg.values).map(x => int(x, NaN)), v = cfg.value != null ? int(cfg.value, NaN) : vs[0]; if (int(cfg.n, 2) === 1 && A.hit(v)) cfg.numerals = false; return cfg; },
-    // Show steps: count the dots (1 die); the first die, count on, the total (2 dice)
+    // Show steps (Tim, 4 Dec): 1 die with dots: one dot a step, lit, counted; else the die. 2 dice: the bigger die, then
+    // the other one counted on, with the total
     steps(ctx) {
-      const s = ctx.s, seq = (a, b) => Array.from({ length: Math.max(0, b - a + 1) }, (_, i) => a + i).join(', ');
-      if (s.n === 1) return [{ say: s.v[0] ? `Count the dots: ${seq(1, s.v[0])}` : 'No dots: 0', run: S => { S.rev.d0 = true; } }];
-      const [a, b] = s.v, big = Math.max(a, b), sm = Math.min(a, b);
-      return [{ say: `Start with the bigger number: ${big}`, run: () => {} },
-        { say: sm ? `Count on ${sm}: ${seq(big + 1, big + sm)}` : 'Add 0: it stays the same', run: () => {} },
-        { say: `${a} + ${b} = ${a + b}${a === b ? ': a double!' : ''}`, run: S => { S.rev.t = true; } }];
+      const s = ctx.s, P = PIPS(), seq = (a, b) => Array.from({ length: Math.max(0, b - a + 1) }, (_, i) => a + i).join(', ');
+      const die = i => `[data-die="${i}"] .w4-die`;
+      if (s.n === 1) {
+        const v = s.v[0];
+        if (!s.numer && P[v] && v > 0 && v <= 10) return P[v].map((_, k) => ({ say: k === v - 1 ? `${k + 1}. There ${v === 1 ? 'is 1 dot' : `are ${v} dots`}.` : `${k + 1}.`, run: k === v - 1 ? S => { S.rev.d0 = true; } : () => { }, hi: `[data-die="0"] [data-pip="${k}"]` }));
+        return [{ say: v ? `Count the dots: ${seq(1, v)}.` : 'No dots: 0.', run: S => { S.rev.d0 = true; }, hi: die(0) }];
+      }
+      const [a, b] = s.v, bi = a >= b ? 0 : 1, big = s.v[bi], sm = s.v[1 - bi];
+      return [{ say: `Start with the bigger number: ${big}. So far: ${big}.`, run: () => { }, hi: die(bi) },
+        { say: (sm ? `Count on ${sm}: ${seq(big + 1, big + sm)}.` : 'Add 0: it stays the same.') + ` ${a} + ${b} = ${a + b}.${a === b ? ' A double!' : ''}`, run: S => { S.rev.t = true; }, hi: die(1 - bi) }];
     },
     note(ctx) { const s = ctx.s; return s.n === 2 && s.v[0] === s.v[1] && ctx.shown('t') ? '<span class="w2-big">Double!</span>' : ''; },
     summary: ctx => { const s = ctx.s; return { n: s.n, sides: s.sides, v: s.v.slice(0, s.n), total: total(s), dbl: s.dbl, numer: s.numer, rolls: s.rolls, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -76,7 +81,7 @@
         const x = x0(s) + i * (S + GAP), val = s.v[i], c = s.col['d' + i], cx = x + S / 2, cy = Y + S / 2;
         g += `<g data-die="${i}" class="w4-dieg${roll.includes(i) ? ' w4-roll' : ''}" style="transform-origin:${cx}px ${cy}px"><rect class="w4-die${sel.die === i ? ' hi' : ''}" x="${x}" y="${Y}" width="${S}" height="${S}" rx="${S * 0.16}"${c ? ` style="fill:${c}"` : ''}/>`;
         if (s.numer || !P[val]) g += `<text class="w4-pipn" x="${cx}" y="${cy + 4}" font-size="${S * 0.55}" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${val}</text>`;
-        else P[val].forEach(([cc, rr]) => { g += `<circle class="w4-pip" cx="${x + S * (0.24 + cc * 0.26)}" cy="${Y + S * (0.24 + rr * 0.26)}" r="${S * 0.095}"/>`; });
+        else P[val].forEach(([cc, rr], k) => { g += `<circle class="w4-pip" data-pip="${k}" cx="${x + S * (0.24 + cc * 0.26)}" cy="${Y + S * (0.24 + rr * 0.26)}" r="${S * 0.095}"/>`; });
         g += '</g>';
       }
       if (s.n === 2) g += `<text class="w4-t" x="${W / 2}" y="${Y + S / 2 + 4}" font-size="72" text-anchor="middle" dominant-baseline="middle" pointer-events="none">+</text>`;

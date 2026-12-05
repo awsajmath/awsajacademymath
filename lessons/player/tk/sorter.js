@@ -9,10 +9,13 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
   const { num, NS, P2S, elC, HELPBTN, size } = TK.util;
-  const W = 900, CH = 64, PAD = 14, NAMEH = 58;
+  const W = 900, CH0 = 64, PAD = 14, NAMEH = 58;
+  // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): the cards K times bigger while they fit
+  // the height the room has over the 900-wide drawing (HT), the boxes as tall as that height (set in draw)
+  let K = 1, CH = CH0, HT = 0;
   const RULES = { ones: [['Ones digit 0', 'Ones digit 5', 'Other ones digit'], v => { const d = Math.abs(Math.round(num(v, 0))) % 10; return d === 0 ? 0 : d === 5 ? 1 : 2; }],
     even: [['Even', 'Odd'], v => Math.abs(Math.round(num(v, 0))) % 2] };
-  const cw = t => Math.max(96, Math.min(250, String(t).length * 16 + 44));
+  const cw = t => Math.round(K * Math.max(96, Math.min(250, String(t).length * 16 + 44)));
   const right = (s, i) => Array.isArray(s.answers) && s.answers[i] != null ? Math.round(num(s.answers[i], -1)) : s.rule ? RULES[s.rule][1](s.items[i]) : -1;
   const can = s => !!s.rule || Array.isArray(s.answers);
   // flow cards into a width: [{i, x, y}], height
@@ -25,11 +28,19 @@
     const pool = s.items.map((_, i) => i).filter(i => s.where[i] === -1), pf = flow(s, pool, PAD + 12, PAD + 12, W - 2 * PAD - 24);
     const ph = Math.max(CH + 24, pf.h + 24), by = PAD + ph + 18, ng = s.groups.length, bw = (W - 2 * PAD - (ng - 1) * 14) / ng;
     const boxes = s.groups.map((_, k) => { const x = PAD + k * (bw + 14), list = s.items.map((_, i) => i).filter(i => s.where[i] === k); const f = flow(s, list, x + 10, by + NAMEH + 8, bw - 20); return { x, w: bw, f }; });
-    const bh = Math.max(220, ...boxes.map(b => NAMEH + 16 + b.f.h + 52));
-    return { pf, ph, by, bw, bh, boxes, H: by + bh + PAD };
+    const need = Math.max(220, ...boxes.map(b => NAMEH + 16 + b.f.h + 52)), bh = Math.max(need, HT - by - PAD);
+    return { pf, ph, by, bw, bh, boxes, H: by + bh + PAD, need: by + need + PAD };
   }
   const def = {
-    key: 'sorter', title: 'Sorter', icon: '🗂', place: 'split', kit: 'Cards', headH: 0, winId: 'p-sorter',
+    key: 'sorter', title: 'Sorter', icon: '🗂', place: 'split', kit: 'Cards', headH: 0, winId: 'p-sorter', fluid: 'both',
+    // the cards as big as the room's height allows: the biggest K (1 to 1.6) whose cards (all in the pile, sorted the
+    // right way, or as sorted now) still fit; HT is that height
+    fitRoom(ctx) {
+      const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, set = k => { K = k; CH = Math.round(CH0 * k); };
+      HT = 0; set(1); if (!(rm.w > 40 && rm.h > 40)) return;
+      const ht = W * rm.h / rm.w, all = { where: s.items.map(() => -1) }, ok = can(s) ? { where: s.items.map((_, i) => right(s, i)) } : all, fits = k => { set(k); return geo(Object.assign({}, s, all)).need <= ht && geo(Object.assign({}, s, ok)).need <= ht && geo(s).need <= ht; };
+      set([1.6, 1.5, 1.4, 1.3, 1.2, 1.1].find(fits) || 1); HT = ht;
+    },
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg) {
       const rule = RULES[cfg.sort] ? cfg.sort : (!Array.isArray(cfg.groups) || !cfg.groups.length ? 'ones' : null);
@@ -58,25 +69,31 @@
       if (can(s) && ctx.shown('ok')) out.push(this.read(ctx)[0].val);
       return out;
     },
-    // Show steps: fill one box at a time with its cards, then check them
+    // Show steps: up to 9 cards, one card at a time (lit, into its box, how many are in that box now); more, one box at a
+    // time; then how many are in each box
     steps(ctx) {
       const s = ctx.s; if (!can(s)) return [];
-      const out = s.groups.map((g, k) => { const ids = s.items.map((_, i) => i).filter(i => right(s, i) === k); return ids.length ? { say: `${g}: ${ids.map(i => s.items[i]).join(', ')}`, run: S => { ids.forEach(i => { S.where[i] = k; }); } } : null; }).filter(Boolean);
-      return out.slice(0, 9).concat([{ say: 'Check each card', run: S => { S.rev.ok = true; } }]);
+      const ids = s.items.map((_, i) => i).filter(i => right(s, i) >= 0 && right(s, i) < s.groups.length), out = [], cnt = s.groups.map(() => 0);
+      if (ids.length <= 9) ids.forEach(i => { const k = right(s, i); cnt[k]++; const c = cnt[k];
+        out.push({ say: `${s.items[i]} goes in ${s.groups[k]}: ${c} in ${s.groups[k]}`, hi: `[data-card="${i}"]`, run: S => { S.where[i] = k; } }); });
+      else { let tot = 0; s.groups.forEach((g, k) => { const box = ids.filter(i => right(s, i) === k); if (!box.length) return; const prev = tot; tot += box.length; cnt[k] = box.length;
+        out.push({ say: `${g}: ${box.map(i => s.items[i]).join(', ')}. ${prev ? `${prev} + ${box.length} = ${tot}` : box.length} sorted`, hi: [`[data-box="${k}"] .w4-sbox`].concat(box.map(i => `[data-card="${i}"]`)), run: S => { box.forEach(i => { S.where[i] = k; }); } }); }); }
+      return out.slice(0, 9).concat([{ say: s.groups.map((g, k) => `${g}: ${cnt[k]}`).join('. '), hi: s.groups.map((_, k) => `[data-box="${k}"] .w4-sbox`), run: S => { S.rev.ok = true; } }]);
     },
     answer(ctx, on) { const s = ctx.s; if (!can(s)) return; if (on) { s.whereBefore = s.where.slice(); s.where = s.items.map((_, i) => right(s, i)); } else if (s.whereBefore) { s.where = s.whereBefore; delete s.whereBefore; } },
     summary: ctx => { const s = ctx.s; return { items: s.items.slice(), groups: s.groups.slice(), where: s.where.slice(), right: s.items.map((_, i) => right(s, i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      this.fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), sel = ctx.sel || {}, chk = can(s) && ctx.shown('ok');
       const card = c => { const i = c.i, col = s.col['i' + i], st = chk && s.where[i] >= 0 && right(s, i) >= 0 ? (right(s, i) === s.where[i] ? ' ok' : ' no') : '';
         return `<g data-card="${i}"><rect class="w4-scard${sel.card === i ? ' hi' : ''}${st}" x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"${col ? ` style="fill:${col}"` : ''}/>` +
-          W4.txt(c.x + c.w / 2, c.y + CH / 2 + 1, s.items[i], W4.fitSize(s.items[i], c.w, 28, 18)) + (st ? `<text class="w4-mark${st}" x="${c.x + c.w - 14}" y="${c.y + 16}" font-size="20" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${st === ' ok' ? '✓' : '✗'}</text>` : '') + '</g>'; };
+          W4.txt(c.x + c.w / 2, c.y + CH / 2 + 1, s.items[i], W4.fitSize(s.items[i], c.w, Math.round(28 * K), 18)) + (st ? `<text class="w4-mark${st}" x="${c.x + c.w - 14}" y="${c.y + 16}" font-size="20" text-anchor="middle" dominant-baseline="middle" pointer-events="none">${st === ' ok' ? '✓' : '✗'}</text>` : '') + '</g>'; };
       let g = `<g data-box="-1"><rect class="w2-tray${sel.box === -1 ? ' hi' : ''}" x="${PAD}" y="${PAD}" width="${W - 2 * PAD}" height="${G.ph}" rx="16"/></g>`;
       if (!G.pf.out.length) g += W4.txt(W / 2, PAD + G.ph / 2, 'Every card is sorted', 24, 'w4-lab');
       s.groups.forEach((name, k) => { const b = G.boxes[k], col = s.col['b' + k];
         g += `<g data-box="${k}"><rect class="w4-sbox${sel.box === k ? ' hi' : ''}" x="${b.x}" y="${G.by}" width="${b.w}" height="${G.bh}" rx="16"${col ? ` style="stroke:${col}"` : ''}/>` +
-          `<g data-bname="${k}"><rect class="w4-sname" x="${b.x + 6}" y="${G.by + 6}" width="${b.w - 12}" height="${NAMEH - 6}" rx="12"${col ? ` style="fill:${col}"` : ''}/>${W4.txt(b.x + b.w / 2, G.by + NAMEH / 2 + 3, name, W4.fitSize(name, b.w - 16, 26, 16))}</g>` +
-          W4.txt(b.x + b.w - 18, G.by + G.bh - 22, String(s.where.filter(x => x === k).length), 30, 'w4-t', 'end') + '</g>'; });
+          `<g data-bname="${k}"><rect class="w4-sname" x="${b.x + 6}" y="${G.by + 6}" width="${b.w - 12}" height="${NAMEH - 6}" rx="12"${col ? ` style="fill:${col}"` : ''}/>${W4.txt(b.x + b.w / 2, G.by + NAMEH / 2 + 3, name, W4.fitSize(name, b.w - 16, Math.round(26 * Math.min(K, 1.3)), 16))}</g>` +
+          W4.txt(b.x + b.w - 18, G.by + G.bh - 22, String(s.where.filter(x => x === k).length), Math.round(30 * K), 'w4-t', 'end') + '</g>'; });
       G.pf.out.forEach(c => { g += card(c); }); G.boxes.forEach(b => b.f.out.forEach(c => { g += card(c); }));
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Sorter">${g}</svg>`;
       size(ctx, W, G.H);

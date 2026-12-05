@@ -112,17 +112,27 @@
       cfg[kA] = a2; if (kB) cfg[kB] = b2; cfg.answers = ans; return cfg;
     },
     // Show steps: read the scale, then each "?" bar (or the two picked bars), then the total
+    // Show steps (Tim, 4 Dec): one bar (or picture row) a step, lit, with its value and the running total (the scale or
+    // the key read with the first); a ? bar shows its value on its step; then the difference of 2 picked bars
     steps(ctx) {
       const s = ctx.s, out = [], pic = s.mode === 'pic', ser = dual(s) ? [0, 1] : [0];
-      out.push({ say: pic ? `Each picture is ${s.key}${s.unit ? ' ' + s.unit : ''}` : `Each line on the scale is ${s.step}`, run: S => { S.rev.key = true; } });
-      s.cats.forEach((_, i) => ser.forEach(k => { if (isQb(s, k, i) && out.length < 8) out.push({ say: `${bname(s, k, i)} is ${val(s, k, i)}`, run: S => { S.rev[`v${k}_${i}`] = true; } }); }));
+      const bar = (k, i) => [`[data-b="${k}_${i}"] .w4-bar`, `[data-b="${k}_${i}"] .w4-qbar`, `[data-b="${k}_${i}"] .w4-prow`];
+      const lead = pic ? `Each picture is ${s.key}${s.unit ? ' ' + s.unit : ''}. ` : `Each line on the scale is ${s.step}. `;
+      const its = []; s.cats.forEach((_, i) => ser.forEach(k => { if (fin(val(s, k, i))) its.push([k, i]); }));
+      const g = Math.max(1, Math.ceil(its.length / 8)), nice = v => +v.toFixed(3);
+      let run = 0;
+      for (let j = 0; j < its.length; j += g) {
+        const grp = its.slice(j, j + g), add = grp.reduce((t, [k, i]) => t + val(s, k, i), 0), was = run; run = nice(run + add);
+        const one = grp.map(([k, i]) => `${bname(s, k, i)}: ${val(s, k, i)}`).join(', ');
+        out.push({ say: (j ? '' : lead) + `${one}. ` + (j ? `${nice(was)} + ${nice(add)} = ${run}.` : `So far: ${run}.`),
+          run: S => { S.rev.key = true; grp.forEach(([k, i]) => { if (isQb(s, k, i)) S.rev[`v${k}_${i}`] = true; }); }, hi: grp.map(([k, i]) => bar(k, i)).flat() });
+      }
       if (s.sel.length === 2) {
         const [p, q] = s.sel, a = val(s, p[0], p[1]), b = val(s, q[0], q[1]);
-        if (fin(a) && fin(b)) out.push({ say: `${Math.max(a, b)} − ${Math.min(a, b)} = ${+Math.abs(a - b).toFixed(3)}`, run: S => { S.rev.diff = true; } });
+        if (fin(a) && fin(b)) out.push({ say: `${Math.max(a, b)} − ${Math.min(a, b)} = ${nice(Math.abs(a - b))}.`, run: S => { S.rev.diff = true; }, hi: bar(...p).concat(bar(...q)) });
       }
-      const vs = []; s.cats.forEach((_, i) => ser.forEach(k => { const v = val(s, k, i); if (fin(v)) vs.push(v); }));
-      if (vs.length) out.push({ say: vs.length <= 8 ? `${vs.join(' + ')} = ${+total(s).toFixed(3)}` : `The total is ${+total(s).toFixed(3)}`, run: S => { S.rev.tot = true; } });
-      return out.slice(0, 10);
+      if (out.length) { const L = out[out.length - 1], r0 = L.run; out[out.length - 1] = Object.assign({}, L, { say: L.say + (s.sel.length === 2 ? '' : ` The total is ${nice(total(s))}.`), run: S => { r0(S); S.rev.tot = true; } }); }
+      return out;
     },
     note(ctx) {
       const s = ctx.s;
