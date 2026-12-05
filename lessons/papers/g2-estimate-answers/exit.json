@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate answers",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Estimate_answers-exit-1",
+   "n": 1,
+   "prompt": "Estimate 806 − 291.",
+   "kind": "text",
+   "answer_line": "Estimate: ___ − ___ = ___",
+   "read_aloud": "Say: \"Estimate 806 − 291.\"",
+   "ccss": "2.NBT.B.7, 3.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate answers",
+    "url": "lessons/g2-estimate-answers/",
+    "problem": "Exit 1"
+   },
+   "answer": "800 − 300 = 500",
+   "answer_full": "800 − 300 = 500",
+   "work": "<p class=\"frame\">Estimate: <span class=\"box sm\"></span> − <span class=\"box sm\"></span> = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate 806 − 291.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Number lines on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Estimate_answers-exit-2",
+   "n": 2,
+   "prompt": "Estimate 492 + 39. Then work it out exactly.",
+   "kind": "text",
+   "answer_line": "Estimate: ___ + ___ = ___",
+   "read_aloud": "Say: \"Estimate 492 + 39. Then work it out exactly.\"",
+   "ccss": "2.NBT.B.7, 3.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate answers",
+    "url": "lessons/g2-estimate-answers/",
+    "problem": "Exit 2"
+   },
+   "answer": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
+   "answer_full": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
+   "work": "<p class=\"frame\">Estimate: <span class=\"box sm\"></span> + <span class=\"box sm\"></span> = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate, then work out 492 + 39.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

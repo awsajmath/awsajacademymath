@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract capacity and volume",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_capacity_and_volume-exit-1",
+   "n": 1,
+   "prompt": "Add 2 L 600 mL and 1 L 300 mL.",
+   "kind": "text",
+   "answer_line": "___ L ___ mL",
+   "read_aloud": "Say: \"Add 2 L 600 mL and 1 L 300 mL.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Add and subtract capacity and volume",
+    "url": "lessons/g2-add-and-subtract-capacity-and-volume/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 L 900 mL",
+   "answer_full": "3 L 900 mL",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> L <span class=\"box\"></span> mL</p>",
+   "teacher": {
+    "introduce": "In this problem we add mixed units.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_capacity_and_volume-exit-2",
+   "n": 2,
+   "prompt": "Find 1 L − 450 mL.",
+   "kind": "number",
+   "answer_line": "___ mL",
+   "read_aloud": "Say: \"Find 1 L − 450 mL.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Add and subtract capacity and volume",
+    "url": "lessons/g2-add-and-subtract-capacity-and-volume/",
+    "problem": "Exit 2"
+   },
+   "answer": "550 mL",
+   "answer_full": "550 mL",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> mL</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we subtract from 1 liter.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

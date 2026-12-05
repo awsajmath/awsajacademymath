@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Apply number bonds within 10",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Apply_number_bonds_within_10-exit-1",
+   "n": 1,
+   "prompt": "Use 7 + 2 = 9.",
+   "kind": "number",
+   "answer_line": "700 + 200 = ___",
+   "read_aloud": "Say: \"Use 7 + 2 = 9.\"",
+   "ccss": "2.OA.B.2",
+   "source_lesson": {
+    "title": "Apply number bonds within 10",
+    "url": "lessons/g2-apply-number-bonds-within-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "900",
+   "answer_full": "900",
+   "work": "<p class=\"frame\">700 + 200 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we use 7 + 2 = 9 for tens and hundreds.",
+    "ell": "Read aloud. Frame: “I know 7 + 2 = 9, so ___.”",
+    "tier2": "Allow tens and hundreds counters."
+   }
+  },
+  {
+   "id": "G2_Apply_number_bonds_within_10-exit-2",
+   "n": 2,
+   "prompt": "Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.",
+   "kind": "text",
+   "answer_line": "Yes No\n30 + ___ = 80",
+   "read_aloud": "Say: \"Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.\"",
+   "ccss": "2.OA.B.2",
+   "source_lesson": {
+    "title": "Apply number bonds within 10",
+    "url": "lessons/g2-apply-number-bonds-within-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 3 + 5 = 8, so 30 + 50 = 80",
+   "answer_full": "No. 3 + 5 = 8, so 30 + 50 = 80",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">30 + <span class=\"box\"></span> = 80</p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny's work and fix it.",
+    "ell": "Frame: “Tiny is wrong because ___.”",
+    "tier2": "Build 30 and 5 with counters: is it 80?"
+   }
+  }
+ ]
+}

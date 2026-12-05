@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent numbers to 100",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Represent_numbers_to_100-exit-1",
+   "n": 1,
+   "prompt": "Draw 52 with lines and dots.",
+   "kind": "text",
+   "answer_line": "___ tens and ___ ones",
+   "read_aloud": "Say: \"Draw 52 with lines and dots.\" Point to the picture.",
+   "ccss": "2.NBT.A.1",
+   "source_lesson": {
+    "title": "Represent numbers to 100",
+    "url": "lessons/g2-represent-numbers-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 lines, 2 dots. 5 tens and 2 ones.",
+   "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 240\" width=\"800\" height=\"240\"><rect x=\"4\" y=\"4\" width=\"792\" height=\"232\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> tens and <span class=\"box\"></span> ones</p>",
+   "teacher": {
+    "introduce": "In this problem we draw 52.",
+    "say": "“Read it yourself. Draw the tens as lines and the ones as dots.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: a line is a ten, a dot is a one. Build 52 first, then draw it."
+   }
+  },
+  {
+   "id": "G2_Represent_numbers_to_100-exit-2",
+   "n": 2,
+   "prompt": "A bead string has 6 tens and 7 ones. Write the number.",
+   "kind": "number",
+   "answer_line": "The number is ___ .",
+   "read_aloud": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\"",
+   "ccss": "2.NBT.A.1",
+   "source_lesson": {
+    "title": "Represent numbers to 100",
+    "url": "lessons/g2-represent-numbers-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "67",
+   "answer_full": "67",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we read 6 tens and 7 ones.",
+    "say": "“Read it yourself. Write the number.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the tens digit comes first. Build 6 tens and 7 ones and say the number."
+   }
+  }
+ ]
+}

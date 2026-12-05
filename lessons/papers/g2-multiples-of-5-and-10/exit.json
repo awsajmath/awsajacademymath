@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiples of 5 and 10",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Multiples_of_5_and_10-exit-1",
+   "n": 1,
+   "prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
+   "kind": "text",
+   "answer_line": "Multiple of 5?\nYes No\nMultiple of 10?\nYes No\nThe ones digit is ___ .",
+   "read_aloud": "Say: \"Is 90 a multiple of 5? Is it a multiple of 10? How do you know?\"",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "Multiples of 5 and 10",
+    "url": "lessons/g2-multiples-of-5-and-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "Yes and yes. The ones digit is 0.",
+   "answer_full": "Yes and yes. The ones digit is 0.",
+   "work": "<p>Multiple of 5?</p><p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p>Multiple of 10?</p><p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">The ones digit is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we decide if 90 is a multiple of 5 and of 10.",
+    "ell": "Read the questions aloud. Students say the stem: “The ones digit is ___.”",
+    "tier2": "Allow the 5s and 10s tracks."
+   }
+  },
+  {
+   "id": "G2_Multiples_of_5_and_10-exit-2",
+   "n": 2,
+   "prompt": "Circle the multiples of 5: 45, 52, 70, 63.",
+   "kind": "text",
+   "answer_line": "___ and ___",
+   "read_aloud": "Say: \"Circle the multiples of 5: 45, 52, 70, 63.\" Point to the picture.",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "Multiples of 5 and 10",
+    "url": "lessons/g2-multiples-of-5-and-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "45 and 70",
+   "answer_full": "45 and 70",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 114\" width=\"150\" height=\"114\"><rect x=\"3\" y=\"3\" width=\"66\" height=\"48\" rx=\"6\" fill=\"#dbeafb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"35.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">45</text><rect x=\"81\" y=\"3\" width=\"66\" height=\"48\" rx=\"6\" fill=\"#dbeafb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"114.0\" y=\"35.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">52</text><rect x=\"3\" y=\"63\" width=\"66\" height=\"48\" rx=\"6\" fill=\"#dbeafb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">70</text><rect x=\"81\" y=\"63\" width=\"66\" height=\"48\" rx=\"6\" fill=\"#dbeafb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"114.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">63</text></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\"><span class=\"box\"></span> and <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we circle the multiples of 5.",
+    "ell": "Point to the ones digit on each card.",
+    "tier2": "Allow them to cover the tens digits."
+   }
+  }
+ ]
+}

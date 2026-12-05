@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract two numbers (across a 100)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_two_numbers_across_a_100-exit-1",
+   "n": 1,
+   "prompt": "Find 418 − 153. Show the exchange.",
+   "kind": "number",
+   "answer_line": "418 − 153 = ___",
+   "read_aloud": "Say: \"Find 418 − 153. Show the exchange.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (across a 100)",
+    "url": "lessons/g2-subtract-two-numbers-across-a-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265",
+   "answer_full": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265",
+   "work": "<p class=\"frame\">418 − 153 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we show the exchange.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Subtract_two_numbers_across_a_100-exit-2",
+   "n": 2,
+   "prompt": "Circle how many exchanges 621 − 245 needs. Then find the answer.",
+   "kind": "text",
+   "answer_line": "0 1 2\n621 − 245 = ___",
+   "read_aloud": "Say: \"Circle how many exchanges 621 − 245 needs. Then find the answer.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (across a 100)",
+    "url": "lessons/g2-subtract-two-numbers-across-a-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 exchanges · 376",
+   "answer_full": "2 exchanges · 376",
+   "work": "<p class=\"choices\"><span class=\"ch\">0</span><span class=\"ch\">1</span><span class=\"ch\">2</span></p><p class=\"frame\">621 − 245 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count the exchanges.",
+    "ell": "Read the question aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

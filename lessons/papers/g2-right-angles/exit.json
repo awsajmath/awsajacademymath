@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Right angles",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Right_angles-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "A quarter turn is ___ right angle.\nA full turn is ___ right angles.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Right angles",
+    "url": "lessons/g2-right-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "1. 4.",
+   "answer_full": "1. 4.",
+   "work": "<p class=\"frame\">A quarter turn is <span class=\"box\"></span> right angle.</p><p class=\"frame\">A full turn is <span class=\"box\"></span> right angles.</p>",
+   "teacher": {
+    "introduce": "In this problem we link turns and right angles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Right_angles-exit-2",
+   "n": 2,
+   "prompt": "Is this a right angle? How do you know?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture.",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Right angles",
+    "url": "lessons/g2-right-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. The checker fits. It is a quarter turn.",
+   "answer_full": "Yes. The checker fits. It is a quarter turn.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-22.5 0.0 270.6 160.583302491977\" width=\"270.6\" height=\"160.583302491977\"><line x1=\"136.6\" y1=\"136.6\" x2=\"201.6\" y2=\"24.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"136.6\" y1=\"136.6\" x2=\"24.0\" y2=\"71.6\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"136.6\" cy=\"136.6\" r=\"5\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we test a turned angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

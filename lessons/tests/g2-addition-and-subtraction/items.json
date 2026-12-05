@@ -399,7 +399,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -438,7 +438,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -481,7 +481,7 @@
        "answer_line": "90 − 70 = ___ 90 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -523,7 +523,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -565,7 +565,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_across_a_100",
         "title": "Add two numbers (across a 100)",
@@ -607,7 +607,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -650,7 +650,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -688,7 +688,7 @@
        "answer_line": "50 + 40 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -743,7 +743,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -782,7 +782,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -825,7 +825,7 @@
        "answer_line": "80 − 60 = ___ 80 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -867,7 +867,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -909,7 +909,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_across_a_100",
         "title": "Add two numbers (across a 100)",
@@ -951,7 +951,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -993,7 +993,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -1031,7 +1031,7 @@
        "answer_line": "60 + 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -1369,7 +1369,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -1408,7 +1408,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -1451,7 +1451,7 @@
        "answer_line": "90 − 70 = ___ 90 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -1493,7 +1493,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -1535,7 +1535,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -1577,7 +1577,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -1620,7 +1620,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -1658,7 +1658,7 @@
        "answer_line": "50 + 40 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -1713,7 +1713,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -1752,7 +1752,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -1795,7 +1795,7 @@
        "answer_line": "80 − 60 = ___ 80 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -1837,7 +1837,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -1879,7 +1879,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -1920,7 +1920,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -1962,7 +1962,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2000,7 +2000,7 @@
        "answer_line": "60 + 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -2258,7 +2258,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -2301,7 +2301,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -2339,7 +2339,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -2381,7 +2381,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_no_exchange",
         "title": "Subtract two numbers (no exchange)",
@@ -2423,7 +2423,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -2467,7 +2467,7 @@
        "answer_line": "I need to add / subtract 75 ___ 22 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -2510,7 +2510,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2548,7 +2548,7 @@
        "answer_line": "50 + 40 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -2602,7 +2602,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -2645,7 +2645,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -2683,7 +2683,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_no_exchange",
         "title": "Add two numbers (no exchange)",
@@ -2725,7 +2725,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_no_exchange",
         "title": "Subtract two numbers (no exchange)",
@@ -2767,7 +2767,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -2810,7 +2810,7 @@
        "answer_line": "I need to add / subtract 55 ___ 42 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -2852,7 +2852,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2890,7 +2890,7 @@
        "answer_line": "60 + 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-8.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",

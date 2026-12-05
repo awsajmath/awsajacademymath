@@ -64,7 +64,7 @@ L = dict(
         dict(prompt="Draw an array for 2 × 6.", svg=WR(draw_box(300, 170)),
              work=frame(f'2 × 6 = {BOX}'), a="2 rows of 6. 2 × 6 = 12",
              notes="SAY: '2 × 6: 2 rows of 6.' Draw the first row of 6 dots together, then the second row lined up under it. ASK: 'Is every row the same? Are the columns straight?'"),
-        dict(wide=True, prompt="Tiny says 5 × 5 = 24. What mistake has Tiny made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
+        dict(prompt="Tiny says 5 × 5 = 24. What mistake has Tiny made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
              work=choices(["The rows are not equal.", "Tiny counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
              notes="ASK: 'Count each row.' (5, 5, 5, 5, 4.) SAY: 'The last row has 4. The rows are not equal, so it is not an array, and it is not 5 × 5.' ASK: 'What is 5 × 5?' (25.)"),
     ],

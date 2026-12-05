@@ -394,6 +394,9 @@ def track(items, fs=26, ch=86, minw=96, gap=10, jump=None):
 # ---------------------------------------------------------------- time
 def clock(h, m, r=84):
     """An analog clock showing h:m (numbers 1 to 12, minute ticks)."""
+    from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
+    s = clock_svg(h, m, size=max(200, 2 * r + 16)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1)
+    return s
     cx = cy = r + 8
     body = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="#222" stroke-width="4"/>'
     for k in range(60):

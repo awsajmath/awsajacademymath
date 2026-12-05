@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a 2-digit number by a 1-digit number - with remainders",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Divide_2digit_by_1digit_with_remainders-exit-1",
+   "n": 1,
+   "prompt": "Find 26 ÷ 4.",
+   "kind": "text",
+   "answer_line": "26 ÷ 4 = ___ r ___",
+   "read_aloud": "Say: \"Find 26 ÷ 4.\"",
+   "ccss": "3.OA.A.2, 4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+    "url": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 r 2",
+   "answer_full": "6 r 2",
+   "work": "<p class=\"frame\">26 ÷ 4 = <span class=\"box\"></span> r <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide with a remainder.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Divide_2digit_by_1digit_with_remainders-exit-2",
+   "n": 2,
+   "prompt": "1. Can 23 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 23 ÷ 5.",
+   "kind": "text",
+   "answer_line": "Yes No\n23 ÷ 5 = ___ r ___",
+   "read_aloud": "Say: \"1. Can 23 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 23 ÷ 5.\"",
+   "ccss": "3.OA.A.2, 4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+    "url": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3.",
+   "answer_full": "No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">23 ÷ 5 = <span class=\"box\"></span> r <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a remainder.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

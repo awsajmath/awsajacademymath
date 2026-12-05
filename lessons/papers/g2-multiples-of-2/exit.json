@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiples of 2",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Multiples_of_2-exit-1",
+   "n": 1,
+   "prompt": "Write the next multiple of 2 after 30, and the one before 30.",
+   "kind": "text",
+   "answer_line": "Next: ___\nBefore: ___",
+   "read_aloud": "Say: \"Write the next multiple of 2 after 30, and the one before 30.\"",
+   "ccss": "2.OA.C.3, 2.OA.C.4",
+   "source_lesson": {
+    "title": "Multiples of 2",
+    "url": "lessons/g2-multiples-of-2/",
+    "problem": "Exit 1"
+   },
+   "answer": "32 · 28",
+   "answer_full": "32 · 28",
+   "work": "<p class=\"frame\">Next: <span class=\"box\"></span></p><p class=\"frame\">Before: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the multiples of 2 next to 30.",
+    "ell": "Point to “next” and “before” in the frames.",
+    "tier2": "Allow a number line in 2s."
+   }
+  },
+  {
+   "id": "G2_Multiples_of_2-exit-2",
+   "n": 2,
+   "prompt": "Is 354 a multiple of 2? How do you know?",
+   "kind": "text",
+   "answer_line": "The ones digit is ___ .\nYes No",
+   "read_aloud": "Say: \"Is 354 a multiple of 2? How do you know?\" Point to the picture.",
+   "ccss": "2.OA.C.3, 2.OA.C.4",
+   "source_lesson": {
+    "title": "Multiples of 2",
+    "url": "lessons/g2-multiples-of-2/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. The ones digit is 4, so it is even",
+   "answer_full": "Yes. The ones digit is 4, so it is even",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 126 76\" width=\"126\" height=\"76\"><rect x=\"3\" y=\"3\" width=\"120\" height=\"70\" rx=\"6\" fill=\"#dbeafb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"63.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">354</text></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\">The ones digit is <span class=\"box\"></span>.</p><p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we explain if 354 is a multiple of 2.",
+    "ell": "Students say the stem: “The ones digit is ___, so ___.”",
+    "tier2": "Allow them to cover the 3 and 5."
+   }
+  }
+ ]
+}

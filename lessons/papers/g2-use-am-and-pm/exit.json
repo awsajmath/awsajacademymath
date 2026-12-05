@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use am and pm",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Use_am_and_pm-exit-1",
+   "n": 1,
+   "prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
+   "kind": "text",
+   "answer_line": "8:00\na.m. p.m.",
+   "read_aloud": "Say: \"You eat breakfast at 8:00. Circle a.m. or p.m.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Use am and pm",
+    "url": "lessons/g2-use-am-and-pm/",
+    "problem": "Exit 1"
+   },
+   "answer": "a.m.",
+   "answer_full": "a.m.",
+   "work": "<p class=\"big\">8:00</p><p class=\"choices\"><span class=\"ch\">a.m.</span><span class=\"ch\">p.m.</span></p>",
+   "teacher": {
+    "introduce": "In this problem the clue is breakfast.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Use_am_and_pm-exit-2",
+   "n": 2,
+   "prompt": "Circle the earlier time.",
+   "kind": "text",
+   "answer_line": "10:00 a.m. 2:00 p.m.",
+   "read_aloud": "Say: \"Circle the earlier time.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Use am and pm",
+    "url": "lessons/g2-use-am-and-pm/",
+    "problem": "Exit 2"
+   },
+   "answer": "10:00 a.m.",
+   "answer_full": "10:00 a.m.",
+   "work": "<p class=\"choices\"><span class=\"ch\">10:00 a.m.</span><span class=\"ch\">2:00 p.m.</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 times.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

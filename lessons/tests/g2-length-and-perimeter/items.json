@@ -315,7 +315,7 @@
        "answer_line": "43 + 25 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -353,7 +353,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -398,7 +398,7 @@
        "answer_line": "mm cm m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Metres_centimetres_and_millimetres",
         "title": "Meters, centimeters and millimeters",
@@ -436,7 +436,7 @@
        "answer_line": "170 cm ___ 2 m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -475,7 +475,7 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -519,7 +519,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -557,7 +557,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -595,7 +595,7 @@
        "answer_line": "60 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -647,7 +647,7 @@
        "answer_line": "86 − 34 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -685,7 +685,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -730,7 +730,7 @@
        "answer_line": "mm cm m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Metres_centimetres_and_millimetres",
         "title": "Meters, centimeters and millimeters",
@@ -768,7 +768,7 @@
        "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -807,7 +807,7 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -851,7 +851,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -889,7 +889,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -927,7 +927,7 @@
        "answer_line": "50 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -1221,7 +1221,7 @@
        "answer_line": "43 + 25 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -1259,7 +1259,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -1302,7 +1302,7 @@
        "answer_line": "___ cm and ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -1340,7 +1340,7 @@
        "answer_line": "170 cm ___ 2 m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -1379,7 +1379,7 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -1423,7 +1423,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -1461,7 +1461,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -1499,7 +1499,7 @@
        "answer_line": "60 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -1551,7 +1551,7 @@
        "answer_line": "86 − 34 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -1589,7 +1589,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -1632,7 +1632,7 @@
        "answer_line": "___ cm and ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -1670,7 +1670,7 @@
        "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -1709,7 +1709,7 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -1753,7 +1753,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -1791,7 +1791,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -1829,7 +1829,7 @@
        "answer_line": "50 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -2123,7 +2123,7 @@
        "answer_line": "43 + 25 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -2161,7 +2161,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -2204,7 +2204,7 @@
        "answer_line": "___ cm and ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -2242,7 +2242,7 @@
        "answer_line": "170 cm ___ 2 m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -2281,7 +2281,7 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -2325,7 +2325,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -2363,7 +2363,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -2401,7 +2401,7 @@
        "answer_line": "60 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -2453,7 +2453,7 @@
        "answer_line": "86 − 34 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -2491,7 +2491,7 @@
        "answer_line": "___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -2534,7 +2534,7 @@
        "answer_line": "___ cm and ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -2572,7 +2572,7 @@
        "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -2611,7 +2611,7 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -2655,7 +2655,7 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
@@ -2693,7 +2693,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -2731,7 +2731,7 @@
        "answer_line": "50 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-8.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/paper/G2_MD_1-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",

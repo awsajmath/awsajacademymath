@@ -50,17 +50,17 @@ L = dict(
         stem="There are ___ intervals. Each interval is ___ mL. The volume is ___ L and ___ mL.",
     ),
     ido=[
-        dict(wide=True, prompt="Find the volume.", svg=J(800, n=5), work=fr("Each interval is {B} mL.") + fr("The volume is {B} mL."), a="200 mL; 800 mL",
+        dict(prompt="Find the volume.", svg=J(800, n=5), work=fr("Each interval is {B} mL.") + fr("The volume is {B} mL."), a="200 mL; 800 mL",
              notes="5 intervals share 1,000 mL: 200 mL each. The water is at the 4th mark: 200, 400, 600, 800 mL."),
-        dict(wide=True, prompt="Write the volume.", svg=J(750, n=4), work=fr("{B} mL"), a="750 mL",
+        dict(prompt="Write the volume.", svg=J(750, n=4), work=fr("{B} mL"), a="750 mL",
              notes="4 intervals: 1,000 ÷ 4 = 250 mL each. The water is at the 3rd mark: 250, 500, 750 mL."),
-        dict(wide=True, prompt="Write the volume.", svg=J(1400, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 400 mL",
+        dict(prompt="Write the volume.", svg=J(1400, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 400 mL",
              notes="Each liter has 5 intervals: 200 mL each. The water is 2 marks past 1 L: 1 L and 400 mL."),
     ],
     wedo=[
-        dict(wide=True, prompt="Write the volume.", svg=J(400), work=fr("{B} mL"), a="400 mL"),
-        dict(wide=True, prompt="Write the volume.", svg=J(1600, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 600 mL"),
-        dict(wide=True, prompt="Shade the jug to show 600 mL.", svg=J(None, n=5, labels="all", write=True), work="", a="Shade up to the 600 mL mark (the 3rd mark)."),
+        dict(prompt="Write the volume.", svg=J(400), work=fr("{B} mL"), a="400 mL"),
+        dict(prompt="Write the volume.", svg=J(1600, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 600 mL"),
+        dict(prompt="Shade the jug to show 600 mL.", svg=J(None, n=5, labels="all", write=True), work="", a="Shade up to the 600 mL mark (the 3rd mark)."),
         dict(prompt="Tiny says: “300 mL is more than 3 L.” Circle True or False.", svg=None, work=TF + fr("3 L = {B} mL"), a="False; 3,000"),
     ],
     youdo=[

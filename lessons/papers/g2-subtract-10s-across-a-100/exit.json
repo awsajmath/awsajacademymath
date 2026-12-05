@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract 10s across a 100",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_10s_across_a_100-exit-1",
+   "n": 1,
+   "prompt": "Work out 436 − 70. Fill in the jumps and the numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work out 436 − 70. Fill in the jumps and the numbers.\" Point to the picture.",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract 10s across a 100",
+    "url": "lessons/g2-subtract-10s-across-a-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "−30 to 406 · −40 to 366 · 366",
+   "answer_full": "−30 to 406 · −40 to 366 · 366",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 156\" width=\"600\" height=\"156\"><line x1=\"18\" y1=\"98\" x2=\"582\" y2=\"98\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"40.0\" y1=\"86\" x2=\"40.0\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"13.0\" y=\"116\" width=\"54\" height=\"34\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"337.1\" y1=\"86\" x2=\"337.1\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"310.1\" y=\"116\" width=\"54\" height=\"34\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"560.0\" y1=\"86\" x2=\"560.0\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"560.0\" y=\"140\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">436</text><path d=\"M560.0,93 Q448.6,-11.0 337.1,93\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3\"/><polygon points=\"337.1,93.0 341.9,79.0 351.4,89.2\" fill=\"#d12f2f\" stroke=\"#d12f2f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"422.6\" y=\"9.0\" width=\"52\" height=\"30\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><path d=\"M337.1,93 Q188.6,-11.0 40.0,93\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3\"/><polygon points=\"40.0,93.0 46.6,79.8 54.7,91.3\" fill=\"#d12f2f\" stroke=\"#d12f2f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"162.6\" y=\"9.0\" width=\"52\" height=\"30\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we work out 436 − 70.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Number line only. This is the check."
+   }
+  },
+  {
+   "id": "G2_Subtract_10s_across_a_100-exit-2",
+   "n": 2,
+   "prompt": "1. Complete. 2. Circle the digits that changed.",
+   "kind": "text",
+   "answer_line": "260 − 90 = ___\nonly the tens the tens and the hundreds",
+   "read_aloud": "Say: \"1. Complete. 2. Circle the digits that changed.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract 10s across a 100",
+    "url": "lessons/g2-subtract-10s-across-a-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "170 · the tens and the hundreds",
+   "answer_full": "170 · the tens and the hundreds",
+   "work": "<p class=\"frame\">260 − 90 = <span class=\"box\"></span></p><p class=\"choices\"><span class=\"ch\">only the tens</span><span class=\"ch\">the tens and the hundreds</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 260 − 90 and say which digits changed.",
+    "ell": "Frame: “The ___ changed.”",
+    "tier2": "Accept a number line drawing."
+   }
+  }
+ ]
+}

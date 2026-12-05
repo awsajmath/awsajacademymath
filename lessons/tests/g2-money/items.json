@@ -195,7 +195,7 @@
        "answer_line": "___ riyals and ___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -234,7 +234,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -273,7 +273,7 @@
        "answer_line": "___ dh QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -311,7 +311,7 @@
        "answer_line": "QR 3 and 52 dh = ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -350,7 +350,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -395,7 +395,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -434,7 +434,7 @@
        "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -480,7 +480,7 @@
        "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -527,7 +527,7 @@
        "answer_line": "___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -569,7 +569,7 @@
        "answer_line": "50 dh QR 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -608,7 +608,7 @@
        "answer_line": "718 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -647,7 +647,7 @@
        "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -686,7 +686,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -731,7 +731,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -770,7 +770,7 @@
        "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -814,7 +814,7 @@
        "answer_line": "___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1001,7 +1001,7 @@
        "answer_line": "___ riyals and ___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1040,7 +1040,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1079,7 +1079,7 @@
        "answer_line": "___ dh QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1117,7 +1117,7 @@
        "answer_line": "QR 3 and 52 dh = ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1156,7 +1156,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -1201,7 +1201,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -1240,7 +1240,7 @@
        "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1286,7 +1286,7 @@
        "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1333,7 +1333,7 @@
        "answer_line": "___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1375,7 +1375,7 @@
        "answer_line": "50 dh QR 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1414,7 +1414,7 @@
        "answer_line": "718 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1453,7 +1453,7 @@
        "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1492,7 +1492,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -1537,7 +1537,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -1576,7 +1576,7 @@
        "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1620,7 +1620,7 @@
        "answer_line": "___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1807,7 +1807,7 @@
        "answer_line": "___ riyals and ___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1846,7 +1846,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1885,7 +1885,7 @@
        "answer_line": "___ dh QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1923,7 +1923,7 @@
        "answer_line": "QR 3 and 52 dh = ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1962,7 +1962,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -2007,7 +2007,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -2046,7 +2046,7 @@
        "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -2092,7 +2092,7 @@
        "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -2139,7 +2139,7 @@
        "answer_line": "___ dirhams",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-1.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -2181,7 +2181,7 @@
        "answer_line": "50 dh QR 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-2.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -2220,7 +2220,7 @@
        "answer_line": "718 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-3.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -2259,7 +2259,7 @@
        "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-4.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -2298,7 +2298,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-5.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -2343,7 +2343,7 @@
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-6.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
@@ -2382,7 +2382,7 @@
        "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-7.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -2426,7 +2426,7 @@
        "answer_line": "___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-8.png",
+       "image": "/lessons/tests/g2-money/paper/G2_MD_3-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",

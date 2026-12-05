@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Doubling and halving",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Doubling_and_halving-exit-1",
+   "n": 1,
+   "prompt": "Double 8.",
+   "kind": "text",
+   "answer_line": "8 + 8 = ___\n8 × 2 = ___\nDouble 8 = ___",
+   "read_aloud": "Say: \"Double 8.\" Point to the picture.",
+   "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Doubling and halving",
+    "url": "lessons/g2-doubling-and-halving/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16",
+   "answer_full": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 166.0 280.0\" width=\"166.0\" height=\"280.0\"><svg x=\"0\" y=\"0\" width=\"166.0\" height=\"70.0\" viewBox=\"0 0 166.0 70.0\"><svg x=\"0.0\" y=\"0\" width=\"166.0\" height=\"70.0\" viewBox=\"0 0 166 70\"><rect x=\"3\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"19.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"35\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"51.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"67\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"83.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"99\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"115.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"147.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"3\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"19.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"35\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"51.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"67\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"83.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"99\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"131\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg><svg x=\"0\" y=\"74.0\" width=\"166.0\" height=\"52.0\" viewBox=\"0 0 166.0 52\"><line x1=\"83.0\" y1=\"4\" x2=\"83.0\" y2=\"38\" stroke=\"#1f8a8a\" stroke-width=\"4\"/><polygon points=\"74.0,36 92.0,36 83.0,50\" fill=\"#1f8a8a\"/><text x=\"97.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1f8a8a\">double</text></svg><svg x=\"0\" y=\"130.0\" width=\"166.0\" height=\"150.0\" viewBox=\"0 0 166.0 150.0\"><svg x=\"0.0\" y=\"0\" width=\"166.0\" height=\"150.0\" viewBox=\"0 0 166.0 150.0\"><svg x=\"0\" y=\"0\" width=\"166.0\" height=\"70.0\" viewBox=\"0 0 166 70\"><rect x=\"3\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"35\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"67\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"99\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"131\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"3\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"35\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"67\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"99\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"131\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg><svg x=\"0\" y=\"80.0\" width=\"166.0\" height=\"70.0\" viewBox=\"0 0 166 70\"><rect x=\"3\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"35\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"67\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"99\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"131\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"3\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"35\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"67\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"99\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"131\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg></svg></svg>",
+   "work": "<div class=\"pw\"><div class=\"vis\" style=\"flex:1 1 0\"></div><div class=\"pwork\" style=\"flex:1.25 1 0\"><p class=\"frame\">8 + 8 = <span class=\"box\"></span></p><p class=\"frame\">8 × 2 = <span class=\"box\"></span></p><p class=\"frame\">Double 8 = <span class=\"box\"></span></p></div></div>",
+   "teacher": {
+    "introduce": "In this problem we double 8.",
+    "ell": "Students say the stem: “Double 8 is ___.”",
+    "tier2": "Allow counters on the two ten frames."
+   }
+  },
+  {
+   "id": "G2_Doubling_and_halving-exit-2",
+   "n": 2,
+   "prompt": "Half of 10.",
+   "kind": "text",
+   "answer_line": "10 ÷ 2 = ___\nHalve 10 = ___",
+   "read_aloud": "Say: \"Half of 10.\" Point to the picture.",
+   "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Doubling and halving",
+    "url": "lessons/g2-doubling-and-halving/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 ÷ 2 = 5, half of 10 = 5",
+   "answer_full": "10 ÷ 2 = 5, half of 10 = 5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 172.0 232.0\" width=\"172.0\" height=\"232.0\"><svg x=\"0\" y=\"0\" width=\"172.0\" height=\"70.0\" viewBox=\"0 0 172.0 70.0\"><svg x=\"3.0\" y=\"0\" width=\"166.0\" height=\"70.0\" viewBox=\"0 0 166 70\"><rect x=\"3\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"19.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"35\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"51.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"67\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"83.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"99\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"115.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"3\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"147.0\" cy=\"19.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"3\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"19.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"35\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"51.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"67\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"83.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"99\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"115.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"131\" y=\"35\" width=\"32\" height=\"32\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"147.0\" cy=\"51.0\" r=\"11.52\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/></svg></svg><svg x=\"0\" y=\"74.0\" width=\"172.0\" height=\"52.0\" viewBox=\"0 0 172.0 52\"><line x1=\"86.0\" y1=\"4\" x2=\"86.0\" y2=\"38\" stroke=\"#1f8a8a\" stroke-width=\"4\"/><polygon points=\"77.0,36 95.0,36 86.0,50\" fill=\"#1f8a8a\"/><text x=\"100.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1f8a8a\">halve</text></svg><svg x=\"0\" y=\"130.0\" width=\"172.0\" height=\"102.0\" viewBox=\"0 0 172.0 102.0\"><svg x=\"0.0\" y=\"0\" width=\"172.0\" height=\"102.0\" viewBox=\"0 0 172 102\"><rect x=\"3\" y=\"3\" width=\"166\" height=\"42\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"3\" y=\"57\" width=\"166\" height=\"42\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg></svg>",
+   "work": "<div class=\"pw\"><div class=\"vis\" style=\"flex:1 1 0\"></div><div class=\"pwork\" style=\"flex:1.25 1 0\"><p class=\"frame\">10 ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\">Halve 10 = <span class=\"box\"></span></p></div></div>",
+   "teacher": {
+    "introduce": "In this problem we halve 10.",
+    "ell": "Students say the stem: “Half of 10 is ___.”",
+    "tier2": "Allow counters to deal into the 2 boxes."
+   }
+  }
+ ]
+}

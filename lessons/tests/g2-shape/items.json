@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.G.2",
  "name": "Shape",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -62,7 +62,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1"
      ],
@@ -71,7 +71,7 @@
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
@@ -83,7 +83,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -93,7 +93,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -180,7 +180,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
      "pages": 3,
@@ -212,12 +212,12 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -252,12 +252,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -291,12 +291,12 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -335,12 +335,12 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -374,12 +374,12 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -413,12 +413,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-6.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -451,12 +451,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-7.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -466,7 +466,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/standard-post.pdf",
      "key": "g2-shape/standard-post-key.pdf",
      "pages": 3,
@@ -498,12 +498,12 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -539,12 +539,12 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -577,12 +577,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -621,12 +621,12 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -660,12 +660,12 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "skeleton"
        },
@@ -699,12 +699,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-6.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -737,12 +737,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -756,12 +756,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -771,7 +771,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -781,7 +781,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -790,7 +790,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -800,7 +800,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -875,7 +875,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
      "pages": 3,
@@ -907,12 +907,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -946,12 +946,12 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -990,12 +990,12 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1029,12 +1029,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1067,12 +1067,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -1082,7 +1082,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
      "pages": 3,
@@ -1115,12 +1115,12 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -1153,12 +1153,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -1197,12 +1197,12 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1236,12 +1236,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1274,12 +1274,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -1293,12 +1293,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -1308,7 +1308,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -1318,7 +1318,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -1327,7 +1327,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -1337,7 +1337,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -1412,7 +1412,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
      "pages": 3,
@@ -1444,12 +1444,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -1483,12 +1483,12 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -1527,12 +1527,12 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1566,12 +1566,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1604,12 +1604,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -1619,7 +1619,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
      "pages": 3,
@@ -1652,12 +1652,12 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -1690,12 +1690,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -1734,12 +1734,12 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1773,12 +1773,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-4.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1811,12 +1811,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
+       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },

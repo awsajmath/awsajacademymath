@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw pictograms",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Draw_pictograms-exit-1",
+   "n": 1,
+   "prompt": "Complete the pictogram. 1 circle = 2 pets.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the pictogram. 1 circle = 2 pets.\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw pictograms",
+    "url": "lessons/g2-draw-pictograms/",
+    "problem": "Exit 1"
+   },
+   "answer": "cats 2, dogs 5, fish 3 and a half circles",
+   "answer_full": "cats 2, dogs 5, fish 3 and a half circles",
+   "svg": "<svg data-write=\"1\" data-track=\"0\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 521.0 329.0\" width=\"521\" height=\"312\"><g transform=\"translate(278.0,0)\"><text x=\"6.0\" y=\"39.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Key:</text><circle cx=\"88.4\" cy=\"30.0\" r=\"18.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"120.4\" y=\"39.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 2 pets</text></g><rect x=\"2\" y=\"68\" width=\"130\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Pet</text><rect x=\"132\" y=\"68\" width=\"117\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"190.5\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Number</text><rect x=\"249\" y=\"68\" width=\"268\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"383.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Pictogram</text><rect x=\"2\" y=\"128\" width=\"130\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"167.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">cats</text><rect x=\"132\" y=\"128\" width=\"117\" height=\"60\" fill=\"#f7f7f7\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"190.5\" y=\"167.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">4</text><rect x=\"253\" y=\"129\" width=\"117\" height=\"78\" fill=\"white\" fill-opacity=\"0\" stroke=\"none\" data-cell=\"1\"/><rect x=\"249\" y=\"128\" width=\"268\" height=\"60\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"2\" y=\"188\" width=\"130\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">dogs</text><rect x=\"132\" y=\"188\" width=\"117\" height=\"60\" fill=\"#f7f7f7\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"190.5\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">10</text><rect x=\"253\" y=\"189\" width=\"117\" height=\"78\" fill=\"white\" fill-opacity=\"0\" stroke=\"none\" data-cell=\"1\"/><rect x=\"249\" y=\"188\" width=\"268\" height=\"60\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"2\" y=\"248\" width=\"130\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"287.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">fish</text><rect x=\"132\" y=\"248\" width=\"117\" height=\"60\" fill=\"#f7f7f7\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"190.5\" y=\"287.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">7</text><rect x=\"253\" y=\"249\" width=\"117\" height=\"78\" fill=\"white\" fill-opacity=\"0\" stroke=\"none\" data-cell=\"1\"/><rect x=\"249\" y=\"248\" width=\"268\" height=\"60\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem the key is 2.",
+    "ell": "Read the key aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Draw_pictograms-exit-2",
+   "n": 2,
+   "prompt": "5 squares show 50 children. Write the key.",
+   "kind": "number",
+   "answer_line": "1 square = ___ children",
+   "read_aloud": "Say: \"5 squares show 50 children. Write the key.\"",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw pictograms",
+    "url": "lessons/g2-draw-pictograms/",
+    "problem": "Exit 2"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "work": "<p class=\"frame\">1 square = <span class=\"box sm\"></span> children</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the key.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

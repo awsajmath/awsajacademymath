@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract two numbers (no exchange)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_two_numbers_no_exchange-exit-1",
+   "n": 1,
+   "prompt": "Work out 678 − 345 in columns.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work out 678 − 345 in columns.\" Point to the picture.",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (no exchange)",
+    "url": "lessons/g2-subtract-two-numbers-no-exchange/",
+    "problem": "Exit 1"
+   },
+   "answer": "333",
+   "answer_full": "333",
+   "svg": "<svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 229\" width=\"240\" height=\"229\"><rect x=\"40\" y=\"3\" width=\"54\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"67.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"94\" y=\"3\" width=\"54\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"148\" y=\"3\" width=\"54\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"175.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"40\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"33\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"117\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"171\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"121.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"175.0\" y=\"103.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><text x=\"67.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"121.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"175.0\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><text x=\"22.0\" y=\"156.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"34\" y1=\"171\" x2=\"206\" y2=\"171\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"48\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"102\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"156\" y=\"178\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"225\" x2=\"206\" y2=\"225\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we subtract 345 from 678.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Counters allowed. This is the check."
+   }
+  },
+  {
+   "id": "G2_Subtract_two_numbers_no_exchange-exit-2",
+   "n": 2,
+   "prompt": "Explain why 579 − 236 needs no exchange.",
+   "kind": "number",
+   "answer_line": "579 − 236 = ___",
+   "read_aloud": "Say: \"Explain why 579 − 236 needs no exchange.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (no exchange)",
+    "url": "lessons/g2-subtract-two-numbers-no-exchange/",
+    "problem": "Exit 2"
+   },
+   "answer": "343. Each top digit is bigger than the digit under it: 9 > 6, 7 > 3, 5 > 2.",
+   "answer_full": "343. Each top digit is bigger than the digit under it: 9 > 6, 7 > 3, 5 > 2.",
+   "work": "<p class=\"frame\">579 − 236 = <span class=\"box\"></span></p><div class=\"wline\"></div>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we explain why 579 − 236 needs no exchange.",
+    "ell": "Frame: “No exchange because ___.”",
+    "tier2": "Accept one short reason."
+   }
+  }
+ ]
+}

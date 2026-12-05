@@ -114,7 +114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -152,7 +152,7 @@
        "answer_line": "6 × 10 = ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -190,7 +190,7 @@
        "answer_line": "2 × 4 ___ 4 × 2",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -231,7 +231,7 @@
        "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -273,7 +273,7 @@
        "answer_line": "30 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -318,7 +318,7 @@
        "answer_line": "A bowl B plate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -372,7 +372,7 @@
        "answer_line": "I know ___ is a multiple of 10 because ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -411,7 +411,7 @@
        "answer_line": "24 × 10 = ___ 24 tens is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -449,7 +449,7 @@
        "answer_line": "4 × 8 ___ 8 × 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -490,7 +490,7 @@
        "answer_line": "20 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -532,7 +532,7 @@
        "answer_line": "20 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -577,7 +577,7 @@
        "answer_line": "A bowl B plate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -690,7 +690,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -728,7 +728,7 @@
        "answer_line": "6 × 10 = ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -766,7 +766,7 @@
        "answer_line": "2 × 4 ___ 4 × 2",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -807,7 +807,7 @@
        "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -849,7 +849,7 @@
        "answer_line": "30 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -894,7 +894,7 @@
        "answer_line": "A bowl B plate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -948,7 +948,7 @@
        "answer_line": "I know ___ is a multiple of 10 because ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -987,7 +987,7 @@
        "answer_line": "24 × 10 = ___ 24 tens is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1025,7 +1025,7 @@
        "answer_line": "4 × 8 ___ 8 × 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -1066,7 +1066,7 @@
        "answer_line": "20 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -1108,7 +1108,7 @@
        "answer_line": "20 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -1153,7 +1153,7 @@
        "answer_line": "A bowl B plate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -1268,7 +1268,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1306,7 +1306,7 @@
        "answer_line": "6 × 10 = ___ dh",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1344,7 +1344,7 @@
        "answer_line": "I know ___ is a multiple of 10 because ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1392,7 +1392,7 @@
        "answer_line": "24 × 10 = ___ 24 tens is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1430,7 +1430,7 @@
        "answer_line": "I know ___ is a multiple of 10 because ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -1469,7 +1469,7 @@
        "answer_line": "10 × 10 = ___ 10 × 10 = ___ 7 × 10 = ___ 27 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",

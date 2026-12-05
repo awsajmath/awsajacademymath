@@ -29,6 +29,9 @@ def _box(cx, cy, w=64, h=46):
 # ---------------------------------------------------------------- time
 def clock(h=None, m=0, r=110, write=False):
     """a big analog clock: numbers 1 to 12, minute marks; h None = no hands (draw the hands)."""
+    from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
+    s = clock_svg(h if h is not None else 12, m, size=max(200, 2 * r + 16), hands=h is not None).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1)
+    return W(s) if write else nc(s)
     c = r + 8
     b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="{INK}" stroke-width="5" data-cell="0"/>'
     for i in range(60):

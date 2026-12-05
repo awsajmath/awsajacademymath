@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract a 2-digit number from a 3-digit number",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_2digit_from_3digit-exit-1",
+   "n": 1,
+   "prompt": "Work out 463 − 38. Line up the digits.",
+   "kind": "number",
+   "answer_line": "463 − 38 = ___",
+   "read_aloud": "Say: \"Work out 463 − 38. Line up the digits.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract a 2-digit number from a 3-digit number",
+    "url": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "13 − 8 = 5 · 5 − 3 = 2 · 4 · 425",
+   "answer_full": "13 − 8 = 5 · 5 − 3 = 2 · 4 · 425",
+   "work": "<p class=\"frame\">463 − 38 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we work out 463 − 38.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Subtract_2digit_from_3digit-exit-2",
+   "n": 2,
+   "prompt": "302 has no tens. Work out 302 − 45.",
+   "kind": "text",
+   "answer_line": "302 − 45 = ___",
+   "read_aloud": "Say: \"302 has no tens. Work out 302 − 45.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract a 2-digit number from a 3-digit number",
+    "url": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "Exchange a hundred, then a ten: 2 hundreds, 9 tens, 12 ones · 12 − 5 = 7 · 9 − 4 = 5 · 2 · 257",
+   "answer_full": "Exchange a hundred, then a ten: 2 hundreds, 9 tens, 12 ones · 12 − 5 = 7 · 9 − 4 = 5 · 2 · 257",
+   "work": "<p class=\"frame\">302 − 45 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem 302 has no tens.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

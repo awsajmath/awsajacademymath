@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare capacity and volume",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Compare_capacity_and_volume-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "number",
+   "answer_line": "5 L ___ 200 mL",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare capacity and volume",
+    "url": "lessons/g2-compare-capacity-and-volume/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 L > 200 mL",
+   "answer_full": "5 L > 200 mL",
+   "work": "<p class=\"big\">5&nbsp;L <span class=\"box sm\"></span> 200&nbsp;mL</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem the units are different.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Compare_capacity_and_volume-exit-2",
+   "n": 2,
+   "prompt": "Which is more: half a liter or 400 mL? Explain why.",
+   "kind": "text",
+   "answer_line": "half a liter 400 mL\nHalf a liter is ___ mL.",
+   "read_aloud": "Say: \"Which is more: half a liter or 400 mL? Explain why.\"",
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare capacity and volume",
+    "url": "lessons/g2-compare-capacity-and-volume/",
+    "problem": "Exit 2"
+   },
+   "answer": "half a liter, because half a liter is 500 mL",
+   "answer_full": "half a liter, because half a liter is 500 mL",
+   "work": "<p class=\"choices\"><span class=\"ch\">half a liter</span><span class=\"ch\">400 mL</span></p><p class=\"frame\">Half a liter is <span class=\"box\"></span> mL.</p>",
+   "teacher": {
+    "introduce": "In this problem we compare half a liter.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -172,7 +172,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -210,7 +210,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -251,7 +251,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -289,7 +289,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -328,7 +328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
@@ -369,7 +369,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -416,7 +416,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -454,7 +454,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -496,7 +496,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -534,7 +534,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -573,7 +573,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
@@ -614,7 +614,7 @@
        "answer_line": "___ girls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -796,7 +796,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -834,7 +834,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -872,7 +872,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -913,7 +913,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -951,7 +951,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -990,7 +990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1028,7 +1028,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-7.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1066,7 +1066,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-8.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1119,7 +1119,7 @@
        "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1162,7 +1162,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1200,7 +1200,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -1241,7 +1241,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -1279,7 +1279,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1323,7 +1323,7 @@
        "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1361,7 +1361,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-7.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1399,7 +1399,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-8.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1560,7 +1560,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1598,7 +1598,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1636,7 +1636,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1675,7 +1675,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1713,7 +1713,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1751,7 +1751,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1804,7 +1804,7 @@
        "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-1.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1847,7 +1847,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-2.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1885,7 +1885,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-3.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1929,7 +1929,7 @@
        "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-4.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1967,7 +1967,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-5.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -2005,7 +2005,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-6.png",
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",

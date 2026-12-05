@@ -14,6 +14,8 @@ def _svg(body): return f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/200
 
 
 def clock(h, m):
+    from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
+    return clock_svg(h, m, size=100).replace('width="100px" height="100px"', '')
     b = '<circle cx="50" cy="50" r="45" fill="white" stroke="#111" stroke-width="4"/>'
     for i in range(12):
         a = math.radians(i * 30); r1 = 38 if i % 3 else 33

@@ -44,16 +44,16 @@ L = dict(
         stem="The ___ is ___ cm long.",
     ),
     ido=[
-        dict(wide=True, prompt="Find the length of the green line.", svg=on_ruler(7, color="green", n=10), work=CM(), a="7 cm"),
+        dict(prompt="Find the length of the green line.", svg=on_ruler(7, color="green", n=10), work=CM(), a="7 cm"),
         dict(prompt="Find the length of the blue line.", wide=True, svg=on_ruler(13, color="blue", n=15), work=CM(), a="13 cm"),
-        dict(wide=True, prompt="Find the height of the bookcase.", svg=tall(160, "bookcase"), work=MCM(), a="1 m and 60 cm"),
+        dict(prompt="Find the height of the bookcase.", svg=tall(160, "bookcase"), work=MCM(), a="1 m and 60 cm"),
     ],
     wedo=[
         dict(prompt="Find the length of the paintbrush.", wide=True, svg=on_ruler(12, kind="brush", n=15), work=CM(), a="12 cm"),
         dict(wide=True, prompt="Draw a line 9 cm long. Start at the dot.", svg=draw_on(10), work="", a="a line from 0 to 9 cm"),
         dict(wide=True, prompt="Tiny says, “The eraser is 6 cm long.” Is Tiny right? Circle.", svg=on_ruler(5, kind="eraser", start=1, n=8),
              work=choices(["Yes", "No"]) + frame(f'The eraser is {BOX} cm long.'), a="No. It starts at 1, not 0. It is 5 cm long."),
-        dict(wide=True, prompt="Find the height of the plant.", svg=tall(130, "plant"), work=MCM(), a="1 m and 30 cm"),
+        dict(prompt="Find the height of the plant.", svg=tall(130, "plant"), work=MCM(), a="1 m and 30 cm"),
     ],
     youdo=[
         dict(wide=True, stars=1, prompt="Find the length of the red line.", svg=on_ruler(5, color="red", n=8), work=CM(), a="5 cm"),

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition numbers to 100",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Partition_numbers_to_100-exit-1",
+   "n": 1,
+   "prompt": "Partition 67.",
+   "kind": "text",
+   "answer_line": "67 has ___ tens and ___ ones.\n67 = ___ + ___",
+   "read_aloud": "Say: \"Partition 67.\"",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Partition numbers to 100",
+    "url": "lessons/g2-partition-numbers-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 tens 7 ones; 60 + 7",
+   "answer_full": "6 tens 7 ones; 60 + 7",
+   "work": "<p class=\"frame\">67 has <span class=\"box\"></span> tens and <span class=\"box\"></span> ones.</p><p class=\"frame\">67 = <span class=\"box\"></span> + <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition 67.",
+    "say": "“Read it yourself. Tens first, then ones.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the value of the tens digit. Count rods in 10s and say what they are worth."
+   }
+  },
+  {
+   "id": "G2_Partition_numbers_to_100-exit-2",
+   "n": 2,
+   "prompt": "Partition 67 a different way.",
+   "kind": "number",
+   "answer_line": "67 = 50 + ___",
+   "read_aloud": "Say: \"Partition 67 a different way.\"",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Partition numbers to 100",
+    "url": "lessons/g2-partition-numbers-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "17",
+   "answer_full": "17",
+   "work": "<p class=\"frame\">67 = 50 + <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we partition 67 a different way.",
+    "say": "“Read it yourself. Break 1 ten.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count the ones."
+   }
+  }
+ ]
+}

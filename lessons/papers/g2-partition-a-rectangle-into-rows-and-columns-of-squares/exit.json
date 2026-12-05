@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition a rectangle into rows and columns of squares",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Partition_rectangle_rows_columns_squares-exit-1",
+   "n": 1,
+   "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
+   "kind": "number",
+   "answer_line": "___ squares",
+   "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture.",
+   "ccss": "2.G.A.2",
+   "source_lesson": {
+    "title": "Partition a rectangle into rows and columns of squares",
+    "url": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 squares",
+   "answer_full": "8 squares",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 112\" width=\"212\" height=\"112\"><rect x=\"6\" y=\"6\" width=\"200\" height=\"100\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"56\" y1=\"6\" x2=\"56\" y2=\"15\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"56\" y1=\"97\" x2=\"56\" y2=\"106\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"106\" y1=\"6\" x2=\"106\" y2=\"15\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"106\" y1=\"97\" x2=\"106\" y2=\"106\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"156\" y1=\"6\" x2=\"156\" y2=\"15\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"156\" y1=\"97\" x2=\"156\" y2=\"106\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"6\" y1=\"56\" x2=\"15\" y2=\"56\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"197\" y1=\"56\" x2=\"206\" y2=\"56\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\"><span class=\"box\"></span> squares</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "Draw 2 rows and 4 columns.",
+    "ell": "Read aloud. Gesture across and down.",
+    "tier2": "Allow tiles."
+   }
+  },
+  {
+   "id": "G2_Partition_rectangle_rows_columns_squares-exit-2",
+   "n": 2,
+   "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+   "kind": "text",
+   "answer_line": "___ rows\n___ in each row\n___ squares",
+   "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture.",
+   "ccss": "2.G.A.2",
+   "source_lesson": {
+    "title": "Partition a rectangle into rows and columns of squares",
+    "url": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+    "problem": "Exit 2"
+   },
+   "answer": "4 rows of 3 · 12 squares",
+   "answer_full": "4 rows of 3 · 12 squares",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 132 172\" width=\"132\" height=\"172\"><rect x=\"6\" y=\"6\" width=\"120\" height=\"160\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"6\" y1=\"46\" x2=\"126\" y2=\"46\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"6\" y1=\"86\" x2=\"126\" y2=\"86\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"6\" y1=\"126\" x2=\"126\" y2=\"126\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"46\" y1=\"6\" x2=\"46\" y2=\"166\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"86\" y1=\"6\" x2=\"86\" y2=\"166\" stroke=\"#222\" stroke-width=\"1.8\"/></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\"><span class=\"box sm\"></span> rows</p><p class=\"frame\"><span class=\"box sm\"></span> in each row</p><p class=\"frame\"><span class=\"box\"></span> squares</p>",
+   "teacher": {
+    "introduce": "Count the rows and the squares.",
+    "ell": "Frame: “There are ___ rows of ___.”",
+    "tier2": "Cover all but one row."
+   }
+  }
+ ]
+}

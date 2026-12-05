@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract 100s",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_100s-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "462 + 300 = ___\n845 − 800 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.NBT.B.7, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Add and subtract 100s",
+    "url": "lessons/g2-add-and-subtract-100s/",
+    "problem": "Exit 1"
+   },
+   "answer": "762 · 45",
+   "answer_full": "762 · 45",
+   "work": "<p class=\"frame\">462 + 300 = <span class=\"box\"></span></p><p class=\"frame\">845 − 800 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add 300 and subtract 800.",
+    "ell": "Read both aloud. Frame: “___ hundreds plus ___ hundreds.”",
+    "tier2": "Allow base 10 or the place value chart."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_100s-exit-2",
+   "n": 2,
+   "prompt": "I know 9 − 5 = 4. 1. Complete. 2. Circle the place that changed.",
+   "kind": "text",
+   "answer_line": "963 − 500 = ___\nhundreds tens ones",
+   "read_aloud": "Say: \"I know 9 − 5 = 4. 1. Complete. 2. Circle the place that changed.\"",
+   "ccss": "2.NBT.B.7, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Add and subtract 100s",
+    "url": "lessons/g2-add-and-subtract-100s/",
+    "problem": "Exit 2"
+   },
+   "answer": "463 · hundreds",
+   "answer_full": "463 · hundreds",
+   "work": "<p class=\"frame\">963 − 500 = <span class=\"box\"></span></p><p class=\"choices\"><span class=\"ch\">hundreds</span><span class=\"ch\">tens</span><span class=\"ch\">ones</span></p>",
+   "teacher": {
+    "introduce": "In this problem we use 9 − 5 = 4 to find 963 − 500.",
+    "ell": "Point to each place and say its name.",
+    "tier2": "Allow flats."
+   }
+  }
+ ]
+}

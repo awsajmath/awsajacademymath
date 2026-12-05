@@ -45,7 +45,7 @@ L = dict(
         dict(prompt="Use place value counters. Find 444 − 262.", svg=side(pvc([(4, 4, 4)], write=True), colm("444", "262", "−")),
              work=eqn("444 − 262 = {B}"), a="4 − 2 = 2 · 4 − 6: exchange, 14 − 6 = 8 · 3 − 2 = 1 · 182",
              notes="Partners: A says 'enough' or 'not enough' for each column, B moves the counters. Exchange 1 hundred for 10 tens: 3 hundreds 14 tens. 14 − 6 = 8, 3 − 2 = 1: 182. Both say the stem."),
-        dict(wide=True, prompt="Sort the calculations by the exchanges they need.",
+        dict(prompt="Sort the calculations by the exchanges they need.",
              svg=sorter(["563 − 213", "480 − 112", "628 − 377", "752 − 168"], heads=("No exchange", "Exchange a 10", "Exchange a 100", "Both"), tw=520, lw=200),
              work="", a="No exchange: 563 − 213 · Exchange a 10: 480 − 112 · Exchange a 100: 628 − 377 · Both: 752 − 168",
              notes="SAY: 'Check the ones, then the tens.' 480 − 112: 0 − 2, ten. 628 − 377: 2 − 7 in the tens, hundred. 752 − 168: 2 − 8 and then 4 − 6: both. ASK: 'After the ones exchange in 752 − 168, how many tens are left?' (4)."),

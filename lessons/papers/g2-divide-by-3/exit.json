@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 3",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Divide_by_3-exit-1",
+   "n": 1,
+   "prompt": "Esther shares 21 balloons into 3 bags. How many in each bag?",
+   "kind": "number",
+   "answer_line": "21 ÷ 3 = ___",
+   "read_aloud": "Say: \"Esther shares 21 balloons into 3 bags. How many in each bag?\"",
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Divide by 3",
+    "url": "lessons/g2-divide-by-3/",
+    "problem": "Exit 1"
+   },
+   "answer": "7",
+   "answer_full": "7",
+   "work": "<p class=\"frame\">21 ÷ 3 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we share 21 balloons.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Divide_by_3-exit-2",
+   "n": 2,
+   "prompt": "How many groups of 3 can be made from 30?",
+   "kind": "number",
+   "answer_line": "30 ÷ 3 = ___",
+   "read_aloud": "Say: \"How many groups of 3 can be made from 30?\"",
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Divide by 3",
+    "url": "lessons/g2-divide-by-3/",
+    "problem": "Exit 2"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "work": "<p class=\"frame\">30 ÷ 3 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find groups of 3.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

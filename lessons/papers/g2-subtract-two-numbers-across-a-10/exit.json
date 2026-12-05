@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract two numbers (across a 10)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_two_numbers_across_a_10-exit-1",
+   "n": 1,
+   "prompt": "Work out 62 − 18. Show the exchange.",
+   "kind": "number",
+   "answer_line": "62 − 18 = ___",
+   "read_aloud": "Say: \"Work out 62 − 18. Show the exchange.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (across a 10)",
+    "url": "lessons/g2-subtract-two-numbers-across-a-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
+   "answer_full": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44",
+   "work": "<p class=\"frame\">62 − 18 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we work out 62 − 18 on our own.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Subtract_two_numbers_across_a_10-exit-2",
+   "n": 2,
+   "prompt": "Does 325 − 119 need an exchange? Work it out.",
+   "kind": "text",
+   "answer_line": "Exchange? Yes / No\n325 − 119 = ___",
+   "read_aloud": "Say: \"Does 325 − 119 need an exchange? Work it out.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract two numbers (across a 10)",
+    "url": "lessons/g2-subtract-two-numbers-across-a-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes (5 − 9: not enough) · 206",
+   "answer_full": "Yes (5 − 9: not enough) · 206",
+   "work": "<p class=\"frame\">Exchange? <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">Yes</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">No</span></p><p class=\"frame\">325 − 119 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide if 325 − 119 needs an exchange. Then we work it out.",
+    "ell": "Read the question aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

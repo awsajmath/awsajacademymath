@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw bar charts",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Draw_bar_charts-exit-1",
+   "n": 1,
+   "prompt": "Draw the bar for Pear. 5 children chose pear.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw the bar for Pear. 5 children chose pear.\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw bar charts",
+    "url": "lessons/g2-draw-bar-charts/",
+    "problem": "Exit 1"
+   },
+   "answer": "a bar up to 5",
+   "answer_full": "a bar up to 5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 284\" width=\"394\" height=\"284\"><line x1=\"70\" y1=\"238.0\" x2=\"386\" y2=\"238.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"247.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"201.3\" x2=\"386\" y2=\"201.3\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"210.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"70\" y1=\"164.7\" x2=\"386\" y2=\"164.7\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"174.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"70\" y1=\"128.0\" x2=\"386\" y2=\"128.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"137.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"70\" y1=\"91.3\" x2=\"386\" y2=\"91.3\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"100.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"70\" y1=\"54.7\" x2=\"386\" y2=\"54.7\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"64.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"70\" y1=\"18.0\" x2=\"386\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"27.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><rect x=\"106\" y=\"128.0\" width=\"104\" height=\"110.0\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"158.0\" y=\"274.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apple</text><text x=\"298.0\" y=\"274.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pear</text><line x1=\"70\" y1=\"12\" x2=\"70\" y2=\"238.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"70\" y1=\"238.0\" x2=\"386\" y2=\"238.0\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw one bar.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Draw_bar_charts-exit-2",
+   "n": 2,
+   "prompt": "How many more chose Red than Blue?",
+   "kind": "number",
+   "answer_line": "___ more",
+   "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw bar charts",
+    "url": "lessons/g2-draw-bar-charts/",
+    "problem": "Exit 2"
+   },
+   "answer": "3",
+   "answer_full": "3",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 264\" width=\"394\" height=\"264\"><line x1=\"70\" y1=\"218.0\" x2=\"386\" y2=\"218.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"193.0\" x2=\"386\" y2=\"193.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"202.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"70\" y1=\"168.0\" x2=\"386\" y2=\"168.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"177.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"70\" y1=\"143.0\" x2=\"386\" y2=\"143.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"152.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"70\" y1=\"118.0\" x2=\"386\" y2=\"118.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"127.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"70\" y1=\"93.0\" x2=\"386\" y2=\"93.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"102.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"70\" y1=\"68.0\" x2=\"386\" y2=\"68.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"77.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"70\" y1=\"43.0\" x2=\"386\" y2=\"43.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"52.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">7</text><line x1=\"70\" y1=\"18.0\" x2=\"386\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"27.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"106\" y=\"43.0\" width=\"104\" height=\"175.0\" fill=\"#e8574f\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"158.0\" y=\"254.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Red</text><rect x=\"246\" y=\"118.0\" width=\"104\" height=\"100.0\" fill=\"#5aa9e6\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"298.0\" y=\"254.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Blue</text><line x1=\"70\" y1=\"12\" x2=\"70\" y2=\"218.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"70\" y1=\"218.0\" x2=\"386\" y2=\"218.0\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> more</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we compare 2 bars.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

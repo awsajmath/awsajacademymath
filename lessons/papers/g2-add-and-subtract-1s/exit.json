@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract 1s",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_1s-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "632 + 4 = ___\n857 − 5 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Add and subtract 1s",
+    "url": "lessons/g2-add-and-subtract-1s/",
+    "problem": "Exit 1"
+   },
+   "answer": "636 · 852",
+   "answer_full": "636 · 852",
+   "work": "<p class=\"frame\">632 + 4 = <span class=\"box\"></span></p><p class=\"frame\">857 − 5 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add and subtract 1s.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_1s-exit-2",
+   "n": 2,
+   "prompt": "What is 461 − 1? Circle the answer.",
+   "kind": "text",
+   "answer_line": "a) 46 b) 460 c) 406",
+   "read_aloud": "Say: \"What is 461 − 1? Circle the answer.\"",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Add and subtract 1s",
+    "url": "lessons/g2-add-and-subtract-1s/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) 460",
+   "answer_full": "b) 460",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 46</span><span class=\"ch\">b) 460</span><span class=\"ch\">c) 406</span></p>",
+   "teacher": {
+    "introduce": "In this problem we keep the 0.",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

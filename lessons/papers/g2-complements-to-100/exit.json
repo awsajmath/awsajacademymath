@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Complements to 100",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Complements_to_100-exit-1",
+   "n": 1,
+   "prompt": "Find the complement to 100.",
+   "kind": "number",
+   "answer_line": "46 + ___ = 100",
+   "read_aloud": "Say: \"Find the complement to 100.\"",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Complements to 100",
+    "url": "lessons/g2-complements-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "54",
+   "answer_full": "54",
+   "work": "<p class=\"frame\">46 + <span class=\"box\"></span> = 100</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the complement of 46.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Hundred square on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Complements_to_100-exit-2",
+   "n": 2,
+   "prompt": "Are 18 and 92 complements to 100?",
+   "kind": "text",
+   "answer_line": "Yes / No\n18 + ___ = 100",
+   "read_aloud": "Say: \"Are 18 and 92 complements to 100?\"",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Complements to 100",
+    "url": "lessons/g2-complements-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "No (18 + 92 = 110) · 18 + 82 = 100",
+   "answer_full": "No (18 + 92 = 110) · 18 + 82 = 100",
+   "work": "<p class=\"frame\"><span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">Yes</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">No</span></p><p class=\"frame\">18 + <span class=\"box\"></span> = 100</p>",
+   "teacher": {
+    "introduce": "In this problem we check 18 and 92.",
+    "ell": "Read the question aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

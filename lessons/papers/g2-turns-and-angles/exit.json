@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Turns and angles",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Turns_and_angles-exit-1",
+   "n": 1,
+   "prompt": "Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.",
+   "kind": "text",
+   "answer_line": "N E S W",
+   "read_aloud": "Say: \"Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.\"",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Turns and angles",
+    "url": "lessons/g2-turns-and-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "E",
+   "answer_full": "E",
+   "work": "<p class=\"choices\"><span class=\"ch\">N</span><span class=\"ch\">E</span><span class=\"ch\">S</span><span class=\"ch\">W</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find where Aisha faces.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Turns_and_angles-exit-2",
+   "n": 2,
+   "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+   "kind": "text",
+   "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
+   "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture.",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Turns and angles",
+    "url": "lessons/g2-turns-and-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "c) three-quarter turn clockwise",
+   "answer_full": "c) three-quarter turn clockwise",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-28.5 0.0 265.0 208.0\" width=\"265.0\" height=\"208\"><circle cx=\"104\" cy=\"104\" r=\"90\" fill=\"white\" stroke=\"#222\" stroke-width=\"4\"/><text x=\"138.0\" y=\"53.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"162.9\" y=\"77.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"172.0\" y=\"111.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"162.9\" y=\"145.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"138.0\" y=\"170.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"104.0\" y=\"179.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"70.0\" y=\"170.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"45.1\" y=\"145.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"36.0\" y=\"111.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"45.1\" y=\"77.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><text x=\"70.0\" y=\"53.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11</text><text x=\"104.0\" y=\"43.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">12</text><line x1=\"104\" y1=\"104\" x2=\"104.0\" y2=\"46.0\" stroke=\"#8fb3e6\" stroke-width=\"6\" stroke-dasharray=\"7 6\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"104\" x2=\"46.0\" y2=\"104.0\" stroke=\"#2f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M104.0,7.0 A97,97 0 1 1 8.2,119.2\" fill=\"none\" stroke=\"#e07b1a\" stroke-width=\"4\"/><polygon points=\"7.0,100.0 -1.0,116.0 15.0,116.0\" fill=\"#e07b1a\"/><circle cx=\"104\" cy=\"104\" r=\"6\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) quarter turn clockwise</span><span class=\"ch\">b) half turn clockwise</span><span class=\"ch\">c) three-quarter turn clockwise</span></p>",
+   "teacher": {
+    "introduce": "In this problem the minute hand turns from 12 to 9.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}
