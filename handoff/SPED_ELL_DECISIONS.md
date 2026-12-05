@@ -416,3 +416,7 @@ Tim: "for the easier and harder practice make sure for each problem there is a f
 2. Numbering stays the same as the grade level (1 Before the unit, 2 First day, 3 Last day · STOP).
 3. White Rose sign in stays in the paperclip; White Rose digital tools go only to TOOLS.csv.
 4. Parts on the static strand pages opens the home app's full Parts dialog for that lesson (same everywhere), not the links-only pop-up.
+
+## Homework and warm-up papers: fraction answers, buttons (Tim, 5 Dec, night)
+On G3 homework "Understand the whole" (Core): item 9 "What fraction makes 1 whole? 5/8 + [ ] = 1" shows a single dotted box in the sum plus a separate big fraction answer box on the right. Tim: "this fraction bar is in the wrong place and there should not be the single answer box." Fix: the missing part is a fraction answer box IN the number sentence (numerator box, bar, denominator box, lined up with 5/8), and no separate answer box. Audit every paper (homework, warm-up, sheets, extra, exit) for an inline box plus a separate answer box for the same answer, and for fraction answers drawn as a single box.
+Also: "buttons are out of place" (the feedback speech bubbles sit on the box borders, over the text of item 8, and in empty grid cells) and "we need the regeneration and practice page buttons included for the PDF, as well as step by step". Every problem on papers and their PDF view gets its own buttons inside its problem box: Steps, Regenerate (Easier / Same / Harder) and Practice, plus Feedback, all in a tidy row in the box corner, never on a border or over words.
