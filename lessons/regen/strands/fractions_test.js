@@ -393,6 +393,24 @@ const solve = {
     const D = 10 ** dp, cross = Math.floor(full[0] / D) !== Math.floor(full[full.length - 1] / D) ? 1 : 0;
     return { answer: blanks.map((i) => dtrim(dfmt(full[i], dp))), score: [dp, mid, blanks.length, step < 0 ? 1 : 0, cross] };
   },
+  fractions_dec_rule(p, H) {
+    // read the terms from the boxes in the picture, the sign from the rule hop; the boxes sit on the rule hop and where it lands
+    const pic = p.picture, term = (i) => H.part(pic, 'term' + i).replace(/<[^>]+>/g, '').trim();
+    const items = [0, 1, 2].map(term), known = items.map(dparse), dp = Math.max(...known.map((x) => x[1]));
+    const val = known.map((x) => x[0] * 10 ** (dp - x[1])), step = val[1] - val[0];
+    H.ok(step !== 0 && val[2] - val[1] === step, 'fractions_dec_rule: the terms follow one rule');
+    const sign = H.part(pic, 'sign').replace(/<[^>]+>/g, '').trim();
+    H.ok(sign === (step < 0 ? '−' : '+'), 'fractions_dec_rule: the rule hop shows the sign of the rule');
+    const hop = (name) => { const g = /data-from="([\d.]+)" data-to="([\d.]+)"/.exec(H.part(pic, name)); return [+g[1], +g[2]]; };
+    const slots = [...pic.matchAll(/<foreignObject data-slot="(\d)" x="([\d.]+)" y="[\d.]+" width="([\d.]+)"/g)].map((x) => +x[2] + +x[3] / 2);
+    const hr = hop('hoprule'), h0 = hop('hop0'), h1 = hop('hop1');
+    H.ok(slots.length === 2 && Math.abs(slots[0] - (hr[0] + hr[1]) / 2) < 1 && Math.abs(slots[1] - hr[1]) < 1, 'fractions_dec_rule: the rule box sits on the last hop, the term box where it lands');
+    H.ok(h0[1] === h1[0] && h1[1] === hr[0] && Math.abs((h0[1] - h0[0]) - (hr[1] - hr[0])) < 1, 'fractions_dec_rule: the hops join term to term, the same length');
+    H.ok(/stroke="#C62828"/.test(H.part(pic, 'hoprule')) === step < 0 && /stroke="#2E7D32"/.test(H.part(pic, 'hoprule')) === step > 0, 'fractions_dec_rule: minus hop red, plus hop green');
+    H.ok(p.meta.slots === 2 && p.frame === '' && p.prompt === 'Find the rule. Find the next term.', 'fractions_dec_rule: the boxes are in the picture');
+    const S = Math.abs(step), D = 10 ** dp, next = val[2] + step, cross = Math.floor(val[0] / D) !== Math.floor(next / D) ? 1 : 0;
+    return { answer: [dtrim(dfmt(S, dp)), dtrim(dfmt(next, dp))], score: [dp, S >= 10 ? 1 : 0, step < 0 ? 1 : 0, S >= 2 ? 1 : 0, cross] };
+  },
   fractions_decompose(p, H) {
     let m = /^(\d+) (\d+)\/(\d+) = \[\]\/(\d+) \+ (\d+)\/(\d+)$/.exec(p.frame);
     if (m) { H.ok(m[2] === m[5] && m[3] === m[4] && m[4] === m[6], 'fractions_decompose: the same fraction part'); return { answer: [String(+m[1] * +m[3])], score: [1, 2, 1] }; }

@@ -1350,6 +1350,73 @@
     }
   });
 
+  // ================================================================ 32b. two-part: find the rule AND the next term (one picture)
+  // Tim, 4 Dec (Practice engine 3, "the same idea for other two-part problems"): one card, one picture. The terms sit in
+  // boxes in a row with a hop between each; the last hop (to the next term) carries the rule box ("+ []" or "− []"), and
+  // the next term's box is where that hop lands. Both boxes are in the picture (<foreignObject data-slot="i">, meta.slots).
+  var RULE_ADD = '#2E7D32', RULE_SUB = '#C62828';
+  function ruleLine(terms, sub) {
+    var n = terms.length + 1, long = Math.max.apply(null, terms.map(function (s) { return String(s).length; }));
+    var cw = Math.max(100, long * 20 + 28), nw = cw + 44, g = 48, x0 = 8, top = 124, ch = 72, H = top + ch + 8;
+    var cx = function (i) { return x0 + i * (cw + g) + cw / 2; }, s = '', W = cx(n - 1) + nw / 2 + x0; // the next term's box is wider, centered on its place
+    var hop = function (i, c, w, name) {
+      var a = cx(i) + 14, b = cx(i + 1) - 14, y = top - 2;
+      return '<g data-part="' + name + '" data-from="' + f2(cx(i)) + '" data-to="' + f2(cx(i + 1)) + '"><path d="M' + f2(a) + ',' + y + ' Q' + f2((a + b) / 2) + ',' + (y - 62) + ' ' + f2(b) + ',' + (y - 4) + '" fill="none" stroke="' + c + '" stroke-width="' + w + '"/>' +
+        '<polygon points="' + f2(b) + ',' + y + ' ' + f2(b - 12) + ',' + (y - 16) + ' ' + f2(b + 2) + ',' + (y - 20) + '" fill="' + c + '"/></g>';
+    };
+    terms.forEach(function (t, i) {
+      s += '<g data-part="term' + i + '"><rect x="' + f2(cx(i) - cw / 2) + '" y="' + top + '" width="' + cw + '" height="' + ch + '" rx="8" fill="#fff" stroke="' + INK + '" stroke-width="3"/>' +
+        decTxt(cx(i), top + ch / 2 + 12, t, 34) + '</g>';
+      if (i < terms.length - 1) s += hop(i, '#777', 3, 'hop' + i);
+    });
+    var c = sub ? RULE_SUB : RULE_ADD, last = terms.length - 1, mid = (cx(last) + cx(last + 1)) / 2;
+    s += hop(last, c, 4.5, 'hoprule');
+    s += '<g data-part="sign">' + txt(mid - 86, 62, sub ? '−' : '+', 40, ' fill="' + c + '"') + '</g>';
+    s += '<foreignObject data-slot="0" x="' + f2(mid - 66) + '" y="18" width="132" height="62"></foreignObject>';
+    s += '<rect data-part="nextcell" x="' + f2(cx(last + 1) - nw / 2) + '" y="' + top + '" width="' + nw + '" height="' + ch + '" rx="8" fill="#fff" stroke="' + INK + '" stroke-width="2" stroke-dasharray="7 6"/>';
+    s += '<foreignObject data-slot="1" x="' + f2(cx(last + 1) - nw / 2 + 2) + '" y="' + (top + 2) + '" width="' + (nw - 4) + '" height="' + (ch - 4) + '"></foreignObject>';
+    return svgWrap(W, H, s, 'sequence with the rule hop');
+  }
+  reg('fractions_dec_rule', {
+    label: 'Find the rule and the next term (one picture)', grades: ['G3', 'G4', 'G5'], defaults: { G3: 0, G4: 1, G5: 3 },
+    tiers: function () {
+      return [{ dp: 1, s: [1, 1], sub: 0, cross: 0 }, { dp: 1, s: [2, 5], sub: 0, cross: 1 }, { dp: 1, s: [1, 9], sub: 1 },
+        { dp: 2, s: [1, 9], sub: 2 }, { dp: 2, s: [11, 19], sub: 2 }];
+    },
+    pick: function (r, t) {
+      var D = Math.pow(10, t.dp);
+      for (var tries = 0; tries < 3000; tries++) {
+        var S = ri(r, t.s[0], t.s[1]), sub = t.sub === 2 ? r() < 0.5 : !!t.sub, U0 = ri(r, 1, 20 * D), list = [];
+        for (var i = 0; i < 4; i++) list.push(U0 + (sub ? -S : S) * i);
+        if (list.some(function (u) { return u <= 0 || u % D === 0 || (t.dp > 1 && u % 10 === 0); })) continue;
+        var crosses = Math.floor(list[0] / D) !== Math.floor(list[3] / D);
+        if (t.cross === 0 && crosses) continue;
+        if (t.cross === 1 && Math.floor(list[2] / D) === Math.floor(list[3] / D)) continue;
+        var st = trim0(dstr(S, t.dp));
+        if (list.some(function (u) { return trim0(dstr(u, t.dp)) === st; })) continue; // the rule is never one of the terms
+        return { list: list, dp: t.dp, S: S, sub: sub };
+      }
+      throw new Error('dec_rule');
+    },
+    build: function (v) {
+      var str = function (u) { return trim0(dstr(u, v.dp)); }, st = str(v.S), sign = v.sub ? '−' : '+', word = v.sub ? 'subtract ' : 'add ';
+      var L = v.list, shown = L.slice(0, 3).map(str), next = str(L[3]);
+      var D = Math.pow(10, v.dp), f = L[2] % D + v.S, wrong;
+      if (!v.sub && f >= D) wrong = Math.floor(L[2] / D) + '.' + f + ' = did not exchange to the next place.';
+      else wrong = str(v.sub ? L[2] + v.S : L[2] - v.S) + ' = used the rule the wrong way.';
+      return {
+        prompt: 'Find the rule. Find the next term.', frame: '', picture: ruleLine(shown, v.sub),
+        ans: [st, next], join: '; ',
+        steps: [
+          { text: 'Find the step from one term to the next.', change: shown[0] + ' ' + sign + ' ' + st + ' = ' + shown[1], say: 'What changes each time? We ' + word + st + '.' },
+          { text: 'Check the rule works every time.', change: shown[1] + ' ' + sign + ' ' + st + ' = ' + shown[2], say: 'The rule is ' + word + st + '.' },
+          { text: 'Use the rule on the last term.', change: shown[2] + ' ' + sign + ' ' + st + ' = ' + next, say: shown[2] + (v.sub ? ' minus ' : ' plus ') + st + ' is ' + next + '.' }],
+        mistake: wrong,
+        meta: { format: 'number', slots: 2, answerText: word + st + '; ' + next }
+      };
+    }
+  });
+
   // ================================================================ 33. decompose a fraction (a sum)
   reg('fractions_decompose', {
     label: 'Decompose a fraction', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 2 },
@@ -1628,6 +1695,8 @@
     { label: 'G4, ? ÷ 100 = 0.594', params: { grade: 'G4', tier: 4 }, values: { form: 'startdiv', p: 2, a: '0.594', b: '59.4' }, src: 'G4 Multiply and divide decimals: missing values · We Do 3 (exact)' }]);
   demo('fractions_dec_sequence', [{ label: 'G4, 2.7, 2.9, 3.1', params: { grade: 'G4', tier: 1 }, values: { list: [27, 29, 31, 33], dp: 1, S: 2, sub: false, blanks: [3] }, src: 'G4 Decimal sequences · I Do 1 (exact numbers)' },
     { label: 'G4, 7.9, 7.6, 7.3', params: { grade: 'G4', tier: 3 }, values: { list: [79, 76, 73, 70, 67], dp: 1, S: 3, sub: true, blanks: [3, 4] }, src: 'G4 Decimal sequences · You Do (exact)' }]);
+  demo('fractions_dec_rule', [{ label: 'G4, 2.7, 2.9, 3.1', params: { grade: 'G4', tier: 1 }, values: { list: [27, 29, 31, 33], dp: 1, S: 2, sub: false }, src: 'G4 Decimal sequences · I Do 1: "Find the rule. Find the next term." (exact)' },
+    { label: 'G4, 13.74, 13.72, 13.70', params: { grade: 'G4', tier: 3 }, values: { list: [1385, 1383, 1381, 1379], dp: 2, S: 2, sub: true }, src: 'G4 Decimal sequences · I Do 3 (like: 13.74, 13.72, 13.70)' }]);
   demo('fractions_decompose', [{ label: 'G4, 5/6 as a sum', params: { grade: 'G4', tier: 0 }, values: { d: 6, N: 5, parts: [2, 3], miss: 1, pic: 1, mix: 0 }, src: 'G4 Decompose a fraction · I Do 2 (like)' },
     { label: 'G4, 2 1/8 in wholes and eighths', params: { grade: 'G4', tier: 3 }, values: { d: 8, W: 2, n: 1, mix: 1 }, src: 'G4 Decompose a fraction · I Do 3 (like)' }]);
   demo('fractions_make_whole', [{ label: 'G2, 3 quarters and ? more', params: { grade: 'G2', tier: 1 }, values: { kind: 'words', d: 4, k: 3 }, src: 'G2 Understand the whole · You Do 4 (like)' },

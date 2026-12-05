@@ -50,7 +50,7 @@
   const btnHTML = (k, extra) => `<button type="button" class="rgb-b rgb-${k}" data-rg="${k}" title="${esc(BTN[k].tip)}" aria-label="${esc(BTN[k].tip)}"${extra || ''}>${icon(BTN[k].ic)}<span class="rgb-c">${BTN[k].word}</span></button>`;
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
-  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js'];
+  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js'];
   const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js'];
   const loadScript = src => new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
   let engineP = null;
@@ -357,7 +357,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 <div class="rg-pages" id="pages">${V.pageHTML(pg, meta, false)}${V.pageHTML(pg, meta, true)}</div>
 <script src="regenview.js"><\/script><script>
 function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);document.getElementById('pages').style.setProperty('--s',s.toFixed(3));AwsajRegenView.fit(document);}
-fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);
+fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
     if (w) { w.document.open(); w.document.write(html); w.document.close(); return; }
     toast('Allow pop-ups for this site to open the practice page.');

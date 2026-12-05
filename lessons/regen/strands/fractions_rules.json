@@ -1,7 +1,18 @@
 {
  "strand": "fractions-decimals-percentages",
- "not_yet": "True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|(?<!shaded )area|What is the same|different|Split each|two ways|(?<!\\d in )2 ways|in two|Decompose(?! \\d+ \\d+/\\d+ into)|Find 2 ways|Use each card|Complete the table|family|wall|Estimate|pattern|another way|(?<!\\d )in \\d+ ways|Then check",
+ "not_yet": "^(?!(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))|(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|÷ (?!10\\b|100\\b|1,000\\b)\\d))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|(?<!shaded )area|What is the same|different|Split each|two ways|(?<!\\d in )2 ways|in two|Decompose(?! \\d+ \\d+/\\d+ into)|Find 2 ways|Use each card|Complete the table|family|wall|Estimate|pattern|another way|(?<!\\d )in \\d+ ways|Then check)",
+ "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged.",
  "rules": [
+  {
+   "type": "check_fraction",
+   "grades": "G4 G5",
+   "pattern": "^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$)"
+  },
+  {
+   "type": "check_decimal",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|÷ (?!10\\b|100\\b|1,000\\b)\\d))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$)"
+  },
   {
    "type": "fractions_dec_digit",
    "grades": "G3 G4 G5",
@@ -36,6 +47,11 @@
    "type": "fractions_dec_partwhole",
    "grades": "G3",
    "pattern": "^Find the missing numbers?\\. \\|\\s*$"
+  },
+  {
+   "type": "fractions_dec_rule",
+   "grades": "G3 G4 G5",
+   "pattern": "^Find the rule\\. Find the next term\\."
   },
   {
    "type": "fractions_dec_sequence",
