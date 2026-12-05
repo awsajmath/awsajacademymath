@@ -1,7 +1,7 @@
 | Grade | × facts reached (of 78: 1×1 to 12×12) | min / median times seen | ÷ facts reached (of 144) | mental skills: times seen (longest gap in weeks) |
 |---|---|---|---|---|
-| PK | 0 | 0 / 0 | 0 | bond5 273 (1), double 312 (1), more1 273 (1), subit 312 (1) |
-| K | 0 | 0 / 0 | 0 | addsub10 200 (2), bond10 200 (2), countgap 190 (2), double 200 (2), more1 190 (2), teen 190 (2) |
+| PK | 0 | 0 / 0 | 0 | bond5 234 (1), double 273 (1), more1 195 (1), subit 273 (1) |
+| K | 0 | 0 / 0 | 0 | addsub10 160 (2), bond10 180 (2), countgap 152 (2), double 160 (2), more1 171 (2), teen 152 (2) |
 | G1 | 24 (missing 1×1, 1×2, 1×3, 1×4, 1×5, 1×6, 1×7, 1×8, 1×9, 1×10, 1×11, 1×12 …) | 14 / 19 | 0 | bond20 240 (2), countgap 240 (2), dblhalf 220 (2), more10 228 (2), tens 209 (2), tensones 228 (2) |
 | G2 | 39 (missing 1×1, 1×2, 1×3, 1×4, 1×5, 1×6, 1×7, 1×8, 1×9, 1×10, 1×11, 1×12 …) | 12 / 15 | 0 | add1s10s100s 171 (2), bond100 240 (2), compare 220 (2), countgap 171 (2), more100 152 (2), partition 240 (2), words 171 (2) |
 | G3 | 78 | 1 / 7 | 144 | countgap 240 (2), fracof 228 (2), mentalx 220 (2), more1000 228 (2), round 240 (2), x10 209 (2) |

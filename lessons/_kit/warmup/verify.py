@@ -21,6 +21,7 @@ from . import catalog as C
 from . import checkcard as K
 from . import scheduler as S
 from . import fit as FIT
+from . import fluency as F
 from . import render as R
 
 UK = re.compile(r'\b(colour|centre|metre|litre|grey|favourite|recognise|organise|realise|practise|neighbour|behaviour|'
@@ -161,10 +162,13 @@ def run(slugs):
                 n_want = (3 if lv == 'Support' else 3) if kind == 'warm' else None
                 if kind == 'warm' and len(items) < 3: fails.append(f'{s} warm {lv}: {len(items)} review cards (want 3 or 4)')
                 if kind == 'home':
-                    want_f = (4 if lv == 'Support' else 6) if P['grade'] in ('PK', 'K') else (6 if lv == 'Support' else 8)
+                    # Facts, This year, Before: Core 8 + 3 + 3, Support 6 + 3 + 2; PK4 and K Core 5 + 3 + 1 = 9, Support 2 + 3 + 2 = 7
+                    want_f, want_b = F.paper_n(P['grade'], 'home', lv == 'Support'), S.n_before(P['grade'], lv == 'Support')
                     if len(P['facts']) != want_f: fails.append(f'{s} home {lv}: {len(P["facts"])} facts (want {want_f})')
-                    if len(H['before']) != (2 if lv == 'Support' else 3): fails.append(f'{s} home {lv}: {len(H["before"])} Before (want {2 if lv == "Support" else 3})')
+                    if len(H['before']) != want_b: fails.append(f'{s} home {lv}: {len(H["before"])} Before (want {want_b})')
                     if len(H['this_year']) != 3: fails.append(f'{s} home {lv}: {len(H["this_year"])} This year (want 3)')
+                    if P['grade'] in ('PK', 'K') and len(P['facts']) + len(H['this_year']) + len(H['before']) != (7 if lv == 'Support' else 9):
+                        fails.append(f'{s} home {lv}: {len(P["facts"]) + len(H["this_year"]) + len(H["before"])} questions (PK4 and K want 9 Core, 7 Support)')
                 for j, it in enumerate(items):
                     cnt['items'] += 1
                     check_item(it, f'{s} {kind} {lv} card {j + 1}', cnt, fails)

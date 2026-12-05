@@ -2,6 +2,40 @@
 
 Nothing merged to main. No pull request, no Cloudflare deploy.
 
+## PK4 and K homework cut to 9 and 7 questions (5 Dec, cloud session)
+Tim's decision: PK4 and K homework must fit ONE printed page, 9 questions on Core and 7 on Support (it was 6 Facts +
+3 This year + 3 Before = 12 Core, 4 + 3 + 2 = 9 Support). The split, chosen by trying every option against the page-fit
+model on all 229 PK4 and K lessons:
+- **Core: 5 Facts + 3 This year + 1 Before = 9.** Core facts are compact (3 to a row), so a Before card costs more room
+  than a fact. Model over one page: 5 + 3 + 1 PK4 56 of 110 and K 21 of 119 (worst 42 and 36 mm); 4 + 3 + 2 PK4 62 and
+  K 27 (worst 47 and 41 mm); 3 + 3 + 3 PK4 53 and K 28 (worst 56 and 57 mm).
+- **Support: 2 Facts + 3 This year + 2 Before = 7.** Support facts carry pictures (ten frames, part-whole) that often
+  span 2 columns, so there a fact costs more room than a Before card. Model over: 2 + 3 + 2 PK4 3 and K 10; 3 + 3 + 1
+  PK4 10 and K 39.
+- The 3 This year cards (today's lesson, a recent lesson, the Check) stay on both. Fluency stays mixed: every week has
+  fluency facts and mental skills on homework, every fluency step still comes up, and Core keeps a spaced-review fact.
+  Warm-ups are unchanged (same papers), and so is every G1 to G5 paper (G1 rendered before and after: identical).
+- PK4 and K homework now keep swapping cards until 15 mm to spare (`scheduler.HOME_LEAN_SMALL`; G1 to G5 keep
+  `fit.LEAN`, 5 mm), for real slack where the model reads young papers short.
+- Code: `fluency.HOME_SMALL` (facts), `scheduler.n_before` (Before cards); verify checks 9 and 7.
+
+Fit model (fit.tightness) on the landed PK4 and K homework, before, then after:
+
+| Paper | Over one page | 15 mm or more to spare | Median | Worst |
+|---|---|---|---|---|
+| PK4 homework Core | 110 of 110, then 56 | 0, then 16 | +65 mm, then +0.5 | +112 mm, then +42 |
+| PK4 homework Support | 74 of 110, then 3 | 6, then 95 | +13 mm, then -24 | +66 mm, then +14 |
+| K homework Core | 111 of 119, then 21 | 0, then 66 | +42 mm, then -17 | +100 mm, then +36 |
+| K homework Support | 78 of 119, then 10 | 2, then 77 | +13 mm, then -19 | +77 mm, then +36 |
+
+Still open: PK4 homework Core is about one page at 9 questions (half the papers still over in the model, by up to
+42 mm). A real-browser page count is NOT RUN (no browser in the cloud session); Tim measures it with pagecount.html.
+If PK4 Core still spills, the next options are fewer questions on PK4 Core, or smaller PK4 pictures.
+
+Checks after the re-land: verify PK4 0 failures (440 papers), K 0 failures (476 papers), "facts in number order" on
+every paper; land_papers 0 problems (PK4 110 lessons, K 119), --landed 0 problems (935 lessons, 3,740 papers);
+check_choice_agree --papers 5,071 choice items, 0 failures; publish --check OK.
+
 ## Latest: all grades re-landed at 3bd3bcda4 (5 Dec, cloud session)
 Fit round 3 (merged at efad732d0) gives quick facts compact pictures (18 mm, 20 mm count dots for PK4 and K) that stay
 in the facts grid, lets the scheduler try every fact order and keep the best one, and makes fit.py model the picture
@@ -27,8 +61,8 @@ One page, measured in a real browser (raw.githack.com, paper player print view) 
 
 Lists: over-one-page-<grade>.txt (sorted by mm over), every paper in pagecount-<grade>-all.txt. From G1 up, every
 warm-up fits on one page except one G3 warm-up Core. What is left is homework. For PK4 and K homework Core it is structural: 12 questions at the
-large young print size, plus 6 facts 3 to a row in 20 mm boxes, do not fit one page. Open question for Tim: cut PK4
-and K homework to fewer questions (for example 9 Core, 7 Support), or keep them and print on 2 pages. Many of the
+large young print size, plus 6 facts 3 to a row in 20 mm boxes, do not fit one page. Tim decided (5 Dec): cut PK4
+and K homework to 9 questions Core and 7 Support (done, see "PK4 and K homework cut to 9 and 7" above). Many of the
 other homework Support papers that spill have 3 of their 4 facts spanning 2 columns.
 
 The grade rows below are the round 2 record; their page counts are superseded by the table above.

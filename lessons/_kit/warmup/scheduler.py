@@ -11,8 +11,9 @@ Warm-up (per level, Core and Support):
                               review card on last year's content instead.
   Card 3  earlier years and other domains: a review card from another bank on an earlier grade's content (rotating).
   Card 4  today's prerequisite: the lesson's own Check (decision 4; checkcard.py), else a question on the prereq.json step.
-Homework: Facts (Core 8, Support 6; PK and K 6 and 4) + This year 3 (today, recent, the Check) + Before (Core 3, Support 2)
-from 3 or 2 different domains, none the warm-up's.
+Homework: Facts (Core 8, Support 6) + This year 3 (today, recent, the Check) + Before (Core 3, Support 2) from 3 or 2
+different domains, none the warm-up's. PK4 and K (Tim, 5 Dec: one printed page): Core 5 Facts + 3 + 1 Before = 9,
+Support 2 + 3 + 2 = 7 (fluency.HOME_SMALL, n_before).
 Everything is seeded by the lesson slug, so the same lesson always gives the same paper.
 """
 import random
@@ -162,11 +163,12 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     return W
 
 
-def _fit_loop(fr, steps, rounds=16):
+def _fit_loop(fr, steps, rounds=16, lean=None):
     """Run the swaps in order, starting again from the first after each kept swap, while the paper has under
-    FIT.LEAN mm to spare."""
+    lean (default FIT.LEAN) mm to spare."""
+    lean = FIT.LEAN if lean is None else lean
     for _ in range(rounds):
-        if fr.t <= -FIT.LEAN: return
+        if fr.t <= -lean: return
         if not any(s() for s in steps): return
 
 
@@ -272,6 +274,16 @@ def _order_before(H, fr):
     return False
 
 
+HOME_LEAN_SMALL = 15                     # PK4 and K homework: keep swapping until 15 mm to spare (G1 to G5: FIT.LEAN)
+
+
+def n_before(g, sup):
+    """Before cards on homework: Core 3, Support 2. PK4 and K (Tim, 5 Dec: one printed page, 9 questions Core and 7
+    Support): Core 1, Support 2 (Facts 5 and 2, fluency.HOME_SMALL; This year 3)."""
+    if g in ('PK', 'K'): return 2 if sup else 1
+    return 2 if sup else 3
+
+
 def homework(slug, level, week=None):
     r = C.row(slug); g = r['grade']
     week = week or r['week'] or 1
@@ -297,9 +309,10 @@ def homework(slug, level, week=None):
     this_year = [x for x in this_year if x][:3]
     warm = warmup(slug, level, week)
     avoid = {c.get('bank') for c in warm['cards'] if c['part'] == 'before'} | {c.get('domain') for c in warm['cards'] if c.get('domain')}
-    before = review_items(slug, g, level, 2 if sup else 3, rng('before'), avoid=avoid)
-    if len(before) < (2 if sup else 3):
-        before += review_items(slug, g, level, (2 if sup else 3) - len(before), rng('before2'), avoid={c.get('domain') for c in before})
+    nb = n_before(g, sup)
+    before = review_items(slug, g, level, nb, rng('before'), avoid=avoid)
+    if len(before) < nb:
+        before += review_items(slug, g, level, nb - len(before), rng('before2'), avoid={c.get('domain') for c in before})
     H = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
     return fit_home(H, rng("fit"))
 
@@ -356,7 +369,8 @@ def _finish(X, fr, rows):
 
 def fit_home(H, rng):
     """One page (Tim, 4 Dec): while the paper (fit.paper_fit, the paper player's print layout) has under FIT.LEAN mm to
-    spare, swap a Before card for a smaller review card, the recent-lesson card for another earlier lesson, today's
+    spare (PK4 and K: HOME_LEAN_SMALL, as fit.py reads young papers short), swap a Before card for a smaller review
+    card, the recent-lesson card for another earlier lesson, today's
     question for another variant, the Check question for another, or a mental fact for a shorter one, or put the facts
     or the Before cards in another order. A swap is kept only when the whole paper needs less. H['over_mm'] records what is still over
     (0 = fits)."""
@@ -372,7 +386,7 @@ def fit_home(H, rng):
     _order_facts(H, fr)
     _fit_loop(fr, [lambda: _order_facts(H, fr), review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
                    lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
-                   lambda: _swap_mental(H, fr)], rounds=20)
+                   lambda: _swap_mental(H, fr)], **(dict(rounds=40, lean=HOME_LEAN_SMALL) if g in ('PK', 'K') else dict(rounds=20)))
     _finish(H, fr, FIT.home_rows)
     return H
 

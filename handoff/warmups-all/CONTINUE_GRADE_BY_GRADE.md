@@ -21,6 +21,7 @@ For each grade:
 
 ## Rules
 - Fluency is interleaved and spaced, never blocked; about half facts, half rotating mental skills (Plenty in 20 forms). G2 starts the 2s, 5s and 10s; G3 the times tables with division within 100; G4 and G5 all 12x12; G5 all division facts written three ways.
+- Homework sizes: Core 8 Facts + 3 This year + 3 Before, Support 6 + 3 + 2. PK4 and K (Tim, 5 Dec, so the paper fits ONE printed page): Core 5 + 3 + 1 = 9 questions, Support 2 + 3 + 2 = 7 (`fluency.HOME_SMALL`, `scheduler.n_before`; verify checks the counts).
 - Clocks: the shared clock only, at least 4.5 cm on paper, hour hand blue and short, minute hand red and long; a key only on PK4 to G2 Support papers.
 - Wording: "assessment" never "test"; "instructional assistant" never "TA"; US spelling; no em dashes; "Grade N Intervention", never "rung".
 - Stage files by explicit path, never `git add -A`. Never commit `lessons/index.json`. Do not commit files that only changed line endings (CRLF).
