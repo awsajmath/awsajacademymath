@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fraction families",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Equivalent_fraction_families-exit-1",
+   "n": 1,
+   "prompt": "Split each third into 3 equal parts. Complete.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture.",
+   "ccss": "3.NF.A.3.B, 4.NF.A.1",
+   "source_lesson": {
+    "title": "Equivalent fraction families",
+    "url": "lessons/g3-equivalent-fraction-families/",
+    "problem": "Exit 1"
+   },
+   "answer": "2/3 = 6/9",
+   "answer_full": "2/3 = 6/9",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 412 124\" width=\"412\" height=\"124\"><svg x=\"0\" y=\"3.0\" width=\"192.0\" height=\"118.0\" viewBox=\"0 0 192 118\"><rect x=\"6.0\" y=\"6\" width=\"60.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"66.0\" y=\"6\" width=\"60.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"126.0\" y=\"6\" width=\"60.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"6.0\" y=\"66\" width=\"60.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"26.0\" y1=\"66\" x2=\"26.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"46.0\" y1=\"66\" x2=\"46.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"66.0\" y=\"66\" width=\"60.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"86.0\" y1=\"66\" x2=\"86.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"106.0\" y1=\"66\" x2=\"106.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"126.0\" y=\"66\" width=\"60.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"146.0\" y1=\"66\" x2=\"146.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"166.0\" y1=\"66\" x2=\"166.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/></svg><svg x=\"216.0\" y=\"0.0\" width=\"196.0\" height=\"124.0\" viewBox=\"0 0 196 124\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"96.1\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"125.19999999999999\" y1=\"61.2\" x2=\"188.0\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"129.1\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"156.6\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">9</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we split each third into 3 equal parts.",
+    "ell": "Read the prompt aloud. Frame: “2/3 is equivalent to ___.”",
+    "tier2": "Allow a paper strip."
+   }
+  },
+  {
+   "id": "G3_Equivalent_fraction_families-exit-2",
+   "n": 2,
+   "prompt": "Write one fraction equal to 4/6.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture.",
+   "ccss": "3.NF.A.3.B, 4.NF.A.1",
+   "source_lesson": {
+    "title": "Equivalent fraction families",
+    "url": "lessons/g3-equivalent-fraction-families/",
+    "problem": "Exit 2"
+   },
+   "answer": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+   "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 124\" width=\"196\" height=\"124\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"96.1\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"125.19999999999999\" y1=\"61.2\" x2=\"188.0\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"129.1\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"129.1\" y=\"66.2\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we write one fraction equal to 4/6.",
+    "ell": "Frame: “4/6 is equivalent to ___.”",
+    "tier2": "Allow the fraction wall."
+   }
+  }
+ ]
+}

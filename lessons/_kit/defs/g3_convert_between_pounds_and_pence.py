@@ -17,7 +17,7 @@ C = lambda bills=(), coins=(): {"k": "coins", "bills": list(bills), "coins": lis
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication", "fluency"),
-    Wm(wq("What time is it?", clk(7, 45, r=80), "{B}"), "7:45", "What time is it? (clock shows 7:45)", "Time", "last week"),
+    Wm(wq("What time is it?", clk(7, 45, r=80), "{B}"), "7:45", "What time is it?", "Time", "last week"),
     Wm(big("Round 68 to the nearest 10.") + big("{B}"), "70", "Round 68 to the nearest 10.", "Rounding", "last month"),
     calc("435 + 287 =", "722", "Addition", "last term"),
 ]
@@ -339,3 +339,7 @@ set_support_tools(L, {
         ({"k": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}, {"k": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate answers",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Estimate_answers-exit-1",
+   "n": 1,
+   "prompt": "Estimate 607 + 395. Round to the nearest 100.",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___",
+   "read_aloud": "Say: \"Estimate 607 + 395. Round to the nearest 100.\"",
+   "ccss": "3.NBT.A.1, 3.NBT.A.2",
+   "source_lesson": {
+    "title": "Estimate answers",
+    "url": "lessons/g3-estimate-answers/",
+    "problem": "Exit 1"
+   },
+   "answer": "600 + 400 = 1,000",
+   "answer_full": "600 + 400 = 1,000",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate a sum.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G3_Estimate_answers-exit-2",
+   "n": 2,
+   "prompt": "The exact answer is 1,002. Is your estimate sensible? Explain.",
+   "kind": "text",
+   "answer_line": "Yes No\n1,002 is close to ___ .",
+   "read_aloud": "Say: \"The exact answer is 1,002. Is your estimate sensible? Explain.\"",
+   "ccss": "3.NBT.A.1, 3.NBT.A.2",
+   "source_lesson": {
+    "title": "Estimate answers",
+    "url": "lessons/g3-estimate-answers/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 1,002 is close to 1,000.",
+   "answer_full": "Yes. 1,002 is close to 1,000.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">1,002 is close to <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we judge if an estimate is sensible.",
+    "ell": "Read the frame aloud.",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}

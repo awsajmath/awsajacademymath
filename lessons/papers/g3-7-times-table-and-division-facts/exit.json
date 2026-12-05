@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "7 times-table and division facts",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_7_times_table_and_division_facts-exit-1",
+   "n": 1,
+   "prompt": "Write the fact family.",
+   "kind": "text",
+   "answer_line": "6 × 7 = ___    7 × 6 = ___\n42 ÷ 7 = ___    42 ÷ 6 = ___",
+   "read_aloud": "Say: \"Write the fact family.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "7 times-table and division facts",
+    "url": "lessons/g3-7-times-table-and-division-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "42; 42; 6; 7",
+   "answer_full": "42; 42; 6; 7",
+   "work": "<p class=\"frame\">6 × 7 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;7 × 6 = <span class=\"box\"></span></p><p class=\"frame\">42 ÷ 7 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;42 ÷ 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a fact family.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_7_times_table_and_division_facts-exit-2",
+   "n": 2,
+   "prompt": "Fill in each blank.",
+   "kind": "text",
+   "answer_line": "7 × ___ = 77\n24 ÷ ___ = 8",
+   "read_aloud": "Say: \"Fill in each blank.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "7 times-table and division facts",
+    "url": "lessons/g3-7-times-table-and-division-facts/",
+    "problem": "Exit 2"
+   },
+   "answer": "11; 3",
+   "answer_full": "11; 3",
+   "work": "<p class=\"frame\">7 × <span class=\"box\"></span> = 77</p><p class=\"frame\">24 ÷ <span class=\"box\"></span> = 8</p>",
+   "teacher": {
+    "introduce": "In this problem we find unknown factors.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

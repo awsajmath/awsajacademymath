@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find the rule in an input-output table",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Find_the_rule_in_an_input_output_table-exit-1",
+   "n": 1,
+   "prompt": "Find the rule. Write the missing output.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture.",
+   "ccss": "3.OA.D.9",
+   "source_lesson": {
+    "title": "Find the rule in an input-output table",
+    "url": "lessons/g3-find-the-rule-in-an-input-output-table/",
+    "problem": "Exit 1"
+   },
+   "answer": "add 7. 14",
+   "answer_full": "add 7. 14",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 406 214\" width=\"406\" height=\"214\"><rect x=\"4.0\" y=\"4.0\" width=\"86.0\" height=\"62.0\" fill=\"#dbe8f5\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"47.0\" y=\"43.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">In</text><rect x=\"90.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"129.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"168.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"207.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"246.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"285.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"324.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"363.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"4.0\" y=\"66.0\" width=\"86.0\" height=\"62.0\" fill=\"#fde3c6\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"47.0\" y=\"105.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Out</text><rect x=\"90.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"129.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"168.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"207.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"246.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"285.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"324.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fff3b0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"53.0\" y=\"146\" width=\"300\" height=\"62\" rx=\"12\" fill=\"#eef7e8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"73.0\" y=\"185.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Rule:</text></svg>",
+   "teacher": {
+    "introduce": "We find the rule and the missing output.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G3_Find_the_rule_in_an_input_output_table-exit-2",
+   "n": 2,
+   "prompt": "Find the rule. Write the missing output.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture.",
+   "ccss": "3.OA.D.9",
+   "source_lesson": {
+    "title": "Find the rule in an input-output table",
+    "url": "lessons/g3-find-the-rule-in-an-input-output-table/",
+    "problem": "Exit 2"
+   },
+   "answer": "multiply by 10. 40",
+   "answer_full": "multiply by 10. 40",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 406 214\" width=\"406\" height=\"214\"><rect x=\"4.0\" y=\"4.0\" width=\"86.0\" height=\"62.0\" fill=\"#dbe8f5\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"47.0\" y=\"43.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">In</text><rect x=\"90.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"129.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"168.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"207.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"246.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"285.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"324.0\" y=\"4.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"363.0\" y=\"44.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"4.0\" y=\"66.0\" width=\"86.0\" height=\"62.0\" fill=\"#fde3c6\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"47.0\" y=\"105.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Out</text><rect x=\"90.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"129.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"168.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"207.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><rect x=\"246.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"285.0\" y=\"106.9\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text><rect x=\"324.0\" y=\"66.0\" width=\"78.0\" height=\"62.0\" fill=\"#fff3b0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"53.0\" y=\"146\" width=\"300\" height=\"62\" rx=\"12\" fill=\"#eef7e8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"73.0\" y=\"185.7\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Rule:</text></svg>",
+   "teacher": {
+    "introduce": "We find the rule and the missing output.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert from the 24 hour clock",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Convert_from_the_24_hour_clock-exit-1",
+   "n": 1,
+   "prompt": "Write 22:35 as a 12-hour time.",
+   "kind": "text",
+   "answer_line": "___ p.m.",
+   "read_aloud": "Say: \"Write 22:35 as a 12-hour time.\"",
+   "ccss": "3.MD.A.1",
+   "source_lesson": {
+    "title": "Convert from the 24 hour clock",
+    "url": "lessons/g3-convert-from-the-24-hour-clock/",
+    "problem": "Exit 1"
+   },
+   "answer": "10:35 p.m.",
+   "answer_full": "10:35 p.m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> p.m.</p>",
+   "teacher": {
+    "introduce": "In this problem the hour is 22.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Convert_from_the_24_hour_clock-exit-2",
+   "n": 2,
+   "prompt": "Write 00:20 as a 12-hour time.",
+   "kind": "text",
+   "answer_line": "___ a.m.",
+   "read_aloud": "Say: \"Write 00:20 as a 12-hour time.\"",
+   "ccss": "3.MD.A.1",
+   "source_lesson": {
+    "title": "Convert from the 24 hour clock",
+    "url": "lessons/g3-convert-from-the-24-hour-clock/",
+    "problem": "Exit 2"
+   },
+   "answer": "12:20 a.m.",
+   "answer_full": "12:20 a.m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> a.m.</p>",
+   "teacher": {
+    "introduce": "In this problem the hour is 00.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

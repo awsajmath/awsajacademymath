@@ -72,7 +72,7 @@ L = dict(
     warm4=[
         calc("63 + 25 =", "88", "Add and subtract", "fluency"),
         Wm(f'Circle the greater fraction.{choices(["3/8", "5/8"])}', "5/8", "Circle the greater fraction: 3 eighths or 5 eighths", "Fractions", "last week"),
-        Wm(f'What time is it?{vis(svg.clock(4, 30, r=70))}{fr("{B}")}', "4:30", "What time is it? (clock: 4:30)", "Time", "last month"),
+        Wm(f'What time is it?{vis(svg.clock(4, 30, r=70))}{fr("{B}")}', "4:30", "What time is it?", "Time", "last month"),
         Wm(f'Count the money.{vis(coins_svg([100, 25, 10]))}{fr("QR {B} and {B} dh")}', "QR 1 and 35 dh",
            "Count the money: a QR 1 note, a 25 dh coin and a 10 dh coin. QR ___ and ___ dh", "Money", "last term"),
     ],
@@ -433,3 +433,7 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 1, "each": 5, "total": 5}, {"k": "barmodel", "mode": "group", "total": 5, "groups": 1, "each": 5}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

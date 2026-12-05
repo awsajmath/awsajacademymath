@@ -48,13 +48,20 @@ def track(vals, cell=70, h=60, fs=30):
 
 
 def prism(s=1.0):
-    """a triangular prism drawn in outline (hidden edges dashed)."""
+    """a triangular prism drawn in outline: the front triangle, the back triangle up and to the right, joined by 3
+    edges; the 3 edges at the hidden back corner are dashed (9 edges in all, each one can be counted).
+    Picture fixes G3: the old drawing had the back triangle on the same base line, so it looked flat."""
     p = lambda x, y: f"{x * s:.1f},{y * s:.1f}"
-    b = (f'<polygon points="{p(20, 150)} {p(80, 30)} {p(140, 150)}" fill="#fdf0c8" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
-         f'<polygon points="{p(80, 30)} {p(260, 30)} {p(320, 150)} {p(140, 150)}" fill="#f4e2a8" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
-         f'<line x1="{20 * s}" y1="{150 * s}" x2="{200 * s}" y2="{150 * s}" stroke="{INK}" stroke-width="3" stroke-dasharray="9 7"/>'
-         f'<line x1="{200 * s}" y1="{150 * s}" x2="{260 * s}" y2="{30 * s}" stroke="{INK}" stroke-width="3" stroke-dasharray="9 7"/>')
-    return nc(svg._svg(round(340 * s), round(170 * s), b))
+    A, B, C = (20, 190), (90, 70), (160, 190)            # front triangle
+    A2, B2, C2 = (170, 140), (240, 20), (310, 140)       # back triangle
+    line = lambda P, Q, dash=False: (f'<line x1="{P[0] * s:.1f}" y1="{P[1] * s:.1f}" x2="{Q[0] * s:.1f}" y2="{Q[1] * s:.1f}" '
+                                     f'stroke="{INK}" stroke-width="{3 if dash else 4}" stroke-linecap="round"'
+                                     + (' stroke-dasharray="9 7"' if dash else '') + '/>')
+    b = (f'<polygon points="{p(*B)} {p(*B2)} {p(*C2)} {p(*C)}" fill="#f4e2a8" stroke="none"/>'
+         f'<polygon points="{p(*A)} {p(*B)} {p(*C)}" fill="#fdf0c8" stroke="none"/>'
+         + line(A2, A, True) + line(A2, B2, True) + line(A2, C2, True)
+         + line(A, B) + line(B, C) + line(C, A) + line(B, B2) + line(C, C2) + line(B2, C2))
+    return nc(svg._svg(round(330 * s), round(210 * s), b))
 
 
 def ffam():

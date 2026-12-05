@@ -77,7 +77,7 @@ L = dict(
              notes="THINK ALOUD: 'Wholes first: 3, 5, 1, 3. The smallest whole is 1, so 1 1/6 is first. The greatest whole is 5, so 5 2/6 is last.' Two have 3 wholes: 'Same wholes, so compare the fractions: 3/6 before 4/6.'"),
     ],
     wedo=[
-        dict(prompt="Write &lt; or &gt;.", svg=col(nc(mbars([(3, 2), (2, 4)], 5, 3, unit=62, h=58, fs=28)), CMPI(M(3, 2, 5), M(2, 4, 5), fs=46), gap=8),
+        dict(prompt="Write &lt; or &gt;.", svg=col(nc(mbars([(3, 2), (2, 4)], 5, 4, unit=56, h=58, fs=28)), CMPI(M(3, 2, 5), M(2, 4, 5), fs=46), gap=8),
              a="3 2/5 > 2 4/5",
              notes="Partner A says the wholes: '3 and 2.' Partner B decides: '3 is greater.' Both say: 'First I compare the wholes. 3 2/5 is greater than 2 4/5.' Check on the bars."),
         dict(prompt="The wholes are the same. Write &lt; or &gt;.", svg=col(cmp(M(4, 3, 8), M(4, 5, 8), fs=48), cmp(M(6, 7, 9), M(6, 2, 9), fs=48), gap=16),
@@ -412,3 +412,7 @@ for _w in L["warm4"]: _w["guide"] = fwords(_w["guide"])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Mixed numbers are Grade 4 (4.NF.B.3c)."
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

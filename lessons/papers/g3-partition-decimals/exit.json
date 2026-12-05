@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Partition_decimals-exit-1",
+   "n": 1,
+   "prompt": "Partition 3.45 into ones, tenths and hundredths.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Partition 3.45 into ones, tenths and hundredths.\" Point to the picture.",
+   "ccss": "4.NF.C.6, 5.NBT.A.3.A",
+   "source_lesson": {
+    "title": "Partition decimals",
+    "url": "lessons/g3-partition-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "3.45 = 3 + 0.4 + 0.05",
+   "answer_full": "3.45 = 3 + 0.4 + 0.05",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 451 304\" width=\"451\" height=\"304\"><svg x=\"43.5\" y=\"0\" width=\"364.0\" height=\"236.0\" viewBox=\"0 0 364 236\"><line x1=\"182.0\" y1=\"95.2\" x2=\"52\" y2=\"138.4\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"182.0\" y1=\"95.2\" x2=\"182\" y2=\"138.4\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"182.0\" y1=\"95.2\" x2=\"312\" y2=\"138.4\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"182.0\" cy=\"52\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"182.0\" y=\"64.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3.45</text><circle cx=\"52\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"182\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"312\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg><svg x=\"0.0\" y=\"246.0\" width=\"451.0\" height=\"58.0\" viewBox=\"0 0 451 58\"><text x=\"67.1\" y=\"41.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >3.45 =</text><rect x=\"132.1\" y=\"6.0\" width=\"74.8\" height=\"45.9\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"226.9\" y=\"41.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"246.9\" y=\"6.0\" width=\"74.8\" height=\"45.9\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"341.8\" y=\"41.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"361.8\" y=\"6.0\" width=\"74.8\" height=\"45.9\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Partition 3.45.",
+    "ell": "Read aloud. Frame: “3.45 = ___ + ___ + ___.”",
+    "tier2": "Allow a place value chart."
+   }
+  },
+  {
+   "id": "G3_Partition_decimals-exit-2",
+   "n": 2,
+   "prompt": "Write the number: 3 ones, 0 tenths, 4 hundredths.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the number: 3 ones, 0 tenths, 4 hundredths.\" Point to the picture.",
+   "ccss": "4.NF.C.6, 5.NBT.A.3.A",
+   "source_lesson": {
+    "title": "Partition decimals",
+    "url": "lessons/g3-partition-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "3.04",
+   "answer_full": "3.04",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 402 66\" width=\"402\" height=\"66\"><text x=\"150.8\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >The number is</text><rect x=\"299.6\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "teacher": {
+    "introduce": "Write the number.",
+    "ell": "Read the parts aloud.",
+    "tier2": "Allow a place value chart and counters."
+   }
+  }
+ ]
+}

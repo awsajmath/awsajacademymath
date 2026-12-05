@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g2-represent-numbers-to-1000/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 15,

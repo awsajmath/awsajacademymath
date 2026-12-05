@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a 1- or 2-digit number by 100",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_a_1_or_2digit_number_by_100-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "45 ÷ 100 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NF.C.6, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide a 1- or 2-digit number by 100",
+    "url": "lessons/g3-divide-a-1-or-2-digit-number-by-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.45",
+   "answer_full": "0.45",
+   "work": "<p class=\"frame\">45 ÷ 100 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 45 ÷ 100.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G3_Divide_a_1_or_2digit_number_by_100-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "___ ÷ 100 = 0.5",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NF.C.6, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide a 1- or 2-digit number by 100",
+    "url": "lessons/g3-divide-a-1-or-2-digit-number-by-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "50",
+   "answer_full": "50",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ 100 = 0.5</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the missing number.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Chart allowed."
+   }
+  }
+ ]
+}

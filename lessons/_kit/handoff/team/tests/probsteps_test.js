@@ -4,6 +4,8 @@
 // - Next / Back / Start over / arrow keys move the steps; Esc closes; the 'probsteps:step' event fires on every change;
 // - the three play modes: fits (in place on the problem), small (the pop-up; Close returns to the same slide and button),
 //   too tall (the steps scroll and the current step's note is in view after each Next);
+// - coordinates (Tim, 5 Dec): the plane, start at 0, unit hops across (blue x, labeled), then up / down (red y, labeled),
+//   the point lights, then the pair is written (x blue, y red); never plain number boxes;
 // - both layouts (aplus, classic); a G2 and a G3 lesson with Regenerate matches, a lesson with paper steps; multi-part tabs.
 //   node lessons/_kit/handoff/team/tests/probsteps_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
@@ -152,6 +154,51 @@ const VIEW = () => {
       ok(v.tabs >= 2 && v.tabOn === 1 && v.st.parts >= 2, `${tag}: a multi-part problem has part tabs, the current one marked (${multi}: ${v.tabs} tabs)`);
       if (SHOTS && !multiShot && lay === 'classic' && g === 'g2-multi') { multiShot = true; await p.screenshot({ path: path.join(SHOTS, '8-steps-multipart.png') }); }
       await p.evaluate(() => window.AwsajSteps.close());
+    }
+    ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    await ctx.close();
+  }
+  // coordinates: the plane, start at 0, hop across (blue), hop up (red), the point lights, then the pair
+  const PLANE = () => { const box = document.querySelector('.ps-layer'), svg = box && box.querySelector('.ps-part.ps-cur .ps-vis svg, .ps-part:last-child .ps-vis svg');
+    if (!svg) return null; const q = c => [...svg.querySelectorAll(c)];
+    return { plane: svg.classList.contains('ps-plane'), startNow: q('.ps-start.ps-now').length, hx: q('.ps-hop-x').length, hy: q('.ps-hop-y').length,
+      hxNow: q('.ps-hop-x.ps-now').length, hyNow: q('.ps-hop-y.ps-now').length, hxCol: [...new Set(q('.ps-hop-x').map(e => e.getAttribute('stroke')))], hyCol: [...new Set(q('.ps-hop-y').map(e => e.getAttribute('stroke')))],
+      lit: q('.ps-pt-lit').length, pair: (q('.ps-pair').length ? (svg.querySelector('.ps-pair').nextElementSibling || {}).textContent : '') || '',
+      txt: q('text').map(e => e.textContent).join('|'), chips: !!svg.closest('.ps-layer').querySelector('.ps-chips'), st: window.AwsajSteps.state() }; };
+  for (const [slug, q, X, Y, pairTxt, lay] of [['g5-equivalent-fractions-and-simplifying', 'warm-1', 3, 2, '(3, 2)', 'aplus'], ['g5-equivalent-fractions-and-simplifying', 'warm-1', 3, 2, '(3, 2)', 'classic'], ['g5-read-and-plot-points-in-four-quadrants', 'ido-2', -2, -3, '(−2, −3)', 'aplus']]) {
+    const tag = `coordinates ${slug} ${q} ${lay}`;
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`);
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
+    ok(await p.evaluate(q => window.AwsajSteps.open(q), q), `${tag}: the steps open`); await wait(400);
+    const views = []; let v = await p.evaluate(PLANE); const M = v ? v.st.total : 0;
+    for (let k = 1; k <= M; k++) { views.push(v); if (k < M) { await p.evaluate(() => window.AwsajSteps.next()); await wait(80); v = await p.evaluate(PLANE); } }
+    ok(M >= 3 && views.every(x => x && x.plane && x.st.visual === 'plane' && !x.chips), `${tag}: every step draws the plane, never plain boxes (${views.map(x => x && x.st.visual)})`);
+    const first = views[0] || {}, fin = views[views.length - 1] || {};
+    // step 1 starts at 0; when its words name the start ("Start at 0.") nothing has moved yet, else it is also the first move
+    const named = /start|origin|\b0\b/i.test((first.st || { steps: [''] }).steps[0]);
+    ok(first.startNow === 1 && first.hy === 0 && first.lit === 0 && (!named || first.hx === 0), `${tag}: step 1 starts at 0 (${JSON.stringify([first.startNow, first.hx, first.hy, named])})`);
+    const ax = views.findIndex(x => x.hxNow > 0), up = views.findIndex(x => x.hyNow > 0);
+    ok(ax >= 0 && views[ax].hx === Math.abs(X) && views[ax].hy === 0, `${tag}: a step hops across, one hop per unit (${ax >= 0 ? views[ax].hx : 'none'} of ${Math.abs(X)})`);
+    ok(ax >= 0 && views[ax].hxCol.length === 1 && /#1565C0/i.test(views[ax].hxCol[0]) && new RegExp((X < 0 ? 'left ' : 'across ') + Math.abs(X)).test(views[ax].txt), `${tag}: the across hops are blue and labeled (${ax >= 0 ? views[ax].hxCol : ''})`);
+    ok(up > ax && views[up].hy === Math.abs(Y) && views[up].hx === Math.abs(X), `${tag}: the next move hops ${Y < 0 ? 'down' : 'up'}, after across (${up}, ${up >= 0 ? views[up].hy : 'none'} of ${Math.abs(Y)})`);
+    ok(up >= 0 && views[up].hyCol.length === 1 && /#D32F2F/i.test(views[up].hyCol[0]) && new RegExp((Y < 0 ? 'down ' : 'up ') + Math.abs(Y)).test(views[up].txt), `${tag}: the up / down hops are red and labeled (${up >= 0 ? views[up].hyCol : ''})`);
+    ok(views.slice(0, up + 1).every(x => !x.pair), `${tag}: the pair is not written before the point is reached`);
+    ok(fin.lit === 1 && fin.pair.includes(pairTxt), `${tag}: the last step lights the point and writes the pair (${fin.lit} lit, "${fin.pair}")`);
+    const pc = await p.evaluate(() => { const t = document.querySelector('.ps-layer .ps-pair + text'); return t ? [...t.querySelectorAll('tspan')].map(x => x.getAttribute('fill')) : []; });
+    ok(pc.length === 2 && /#1565C0/i.test(pc[0]) && /#D32F2F/i.test(pc[1]), `${tag}: in the pair, x is blue and y is red (${pc})`);
+    if (SHOTS && lay === 'aplus') { await p.evaluate(() => window.AwsajSteps.startOver()); for (let k = 1; k <= M; k++) { await wait(650); await p.screenshot({ path: path.join(SHOTS, `8-steps-coordinates-${q}-step${k}.png`) }); await p.evaluate(() => window.AwsajSteps.next()); } }
+    await p.evaluate(() => window.AwsajSteps.close());
+    // the model on its own: a plot problem, a pair from the steps' moves, a problem with no pair stays off the plane
+    if (lay === 'aplus' && q === 'warm-1') {
+      const m = await p.evaluate(() => { const A = window.AwsajSteps; const st = t => t.map(x => ({ text: x, change: '' }));
+        return [A._model({ prompt: 'Plot (−4, 2).', answer: '(−4, 2)', steps: st(['Start at 0.', 'Left 4.', 'Up 2.', 'Mark it.']) }),
+          A._model({ prompt: 'Go across 7 and up 2. Which letter?', answer: 'B', steps: st(['Go across 7.', 'Go up 2.', 'Write the letter.']) }),
+          A._model({ prompt: '36 + 47 =', answer: '83', steps: st(['36 + 40 = 76.', '76 + 7 = 83.']) })]; });
+      ok(m[0].kind === 'plane' && m[0].x === -4 && m[0].y === 2 && m[0].xr[0] < -4, `coordinates: a plot problem in another quadrant is a plane (${JSON.stringify(m[0])})`);
+      ok(m[1].kind === 'plane' && m[1].x === 7 && m[1].y === 2, `coordinates: the steps' moves give the point when no pair is written (${JSON.stringify(m[1])})`);
+      ok(m[2].kind !== 'plane', `coordinates: an addition problem is not a plane (${m[2].kind})`);
     }
     ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     await ctx.close();

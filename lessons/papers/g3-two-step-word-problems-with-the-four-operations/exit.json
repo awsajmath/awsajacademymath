@@ -1,0 +1,64 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Two-step word problems with the four operations",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Two_step_word_problems_with_the_four_operations-exit-1",
+   "n": 1,
+   "prompt": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.\"",
+   "ccss": "3.OA.D.8",
+   "source_lesson": {
+    "title": "Two-step word problems with the four operations",
+    "url": "lessons/g3-two-step-word-problems-with-the-four-operations/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 × 7 = 21. 21 − 4 = 17 dates.",
+   "answer_full": "3 × 7 = 21. 21 − 4 = 17 dates.",
+   "teacher": {
+    "introduce": "3 plates of 7 dates. 4 are eaten.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Counters allowed."
+   }
+  },
+  {
+   "id": "G3_Two_step_word_problems_with_the_four_operations-exit-2",
+   "n": 2,
+   "prompt": "Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.\"",
+   "ccss": "3.OA.D.8",
+   "source_lesson": {
+    "title": "Two-step word problems with the four operations",
+    "url": "lessons/g3-two-step-word-problems-with-the-four-operations/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 × 7 = 14. 30 − 14 = 16. QR 16.",
+   "answer_full": "2 × 7 = 14. 30 − 14 = 16. QR 16.",
+   "teacher": {
+    "introduce": "Huda has QR 30. 2 pens cost QR 7 each.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Counters allowed."
+   }
+  }
+ ]
+}

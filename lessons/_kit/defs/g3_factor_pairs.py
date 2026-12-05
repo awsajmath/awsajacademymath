@@ -64,7 +64,7 @@ L = dict(
         calc("90 − 36 =", "54", "Add and subtract", "fluency"),
         Wm(f'Circle the fraction that is shaded.{vis(frac_rect(5, 2, w=260, h=60))}{choices(["2/5", "3/5", "2/3"])}', "2/5",
            "What fraction is shaded? 2 fifths, 3 fifths or 2 thirds", "Fractions", "last week"),
-        Wm(f'What time is it?{vis(svg.clock(9, 15, r=70))}{fr("{B}")}', "9:15", "What time is it? (clock: 9:15)", "Time", "last month"),
+        Wm(f'What time is it?{vis(svg.clock(9, 15, r=70))}{fr("{B}")}', "9:15", "What time is it?", "Time", "last month"),
         Wm(f'Write the number.<br>3 hundreds, 0 tens, 6 ones.{fr("{B}")}', "306",
            "3 hundreds, 0 tens, 6 ones = ___", "Place value", "last term"),   # off-grade audit 27 Nov: was 3,046 (4-digit place value is 4.NBT.A.2)
     ],
@@ -419,3 +419,7 @@ set_support_tools(L, {
         ({"k": "counters", "n": 20, "color": "red"}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

@@ -355,3 +355,7 @@ set_support_tools(L, {
         ({"k": "ruletable", "rule": "× 10", "inputs": [1, 2, 3, 4], "outputs": [10, 20, 30, "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 10"], "output": "?"}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

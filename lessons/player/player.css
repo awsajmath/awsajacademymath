@@ -510,6 +510,11 @@ body.fill .fillcell .fillin .wtxt{margin:0}
 body.fill .fillin > *{margin-left:0!important;margin-right:0!important}
 body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}
 body.fill .fillin > *{box-sizing:border-box}
+/* a box with one picture: the words left, the picture right, as big as fits (player.js fillSide) */
+body.fill .fillin.fillside{display:grid;grid-template-columns:auto auto;column-gap:28px;align-items:center;justify-content:center;align-content:center}
+body.fill .fillin.fillside > *{grid-column:1;justify-self:center}
+body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis){grid-column:2;grid-row:1 / span 9;align-self:center;margin:0!important}
+body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis) :is(svg, img){max-width:none;max-height:none}
 body.fill section.filllist .fillarea{justify-content:flex-start}
 body.fill .filllist .fillin{display:flex;flex-direction:column}
 body.fill .filllist .fillin .lead{flex:none;font-size:46px;margin:0 0 10px}

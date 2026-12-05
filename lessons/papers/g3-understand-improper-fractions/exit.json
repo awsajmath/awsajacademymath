@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand improper fractions",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Understand_improper_fractions-exit-1",
+   "n": 1,
+   "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
+   "kind": "number",
+   "answer_line": "___ quarters",
+   "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C",
+   "source_lesson": {
+    "title": "Understand improper fractions",
+    "url": "lessons/g3-understand-improper-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "12 quarters: 12/4",
+   "answer_full": "12 quarters: 12/4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486 87\" width=\"486\" height=\"87\"><rect x=\"70.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"102.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"135.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"167.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"70.0\" y=\"15.5\" width=\"130\" height=\"56\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"210.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"242.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"275.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"307.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"210.0\" y=\"15.5\" width=\"130\" height=\"56\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"350.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"382.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"415.0\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"447.5\" y=\"15.5\" width=\"32.5\" height=\"56\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"350.0\" y=\"15.5\" width=\"130\" height=\"56\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> quarters</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count the quarters in 3 wholes.",
+    "ell": "Read the stem aloud. Frame: “There are ___ quarters.”",
+    "tier2": "Allow counting the parts in the picture."
+   }
+  },
+  {
+   "id": "G3_Understand_improper_fractions-exit-2",
+   "n": 2,
+   "prompt": "Circle the improper fractions.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C",
+   "source_lesson": {
+    "title": "Understand improper fractions",
+    "url": "lessons/g3-understand-improper-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "5/5 and 7/4",
+   "answer_full": "5/5 and 7/4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 112\" width=\"378\" height=\"112\"><rect x=\"4\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"27.700000000000003\" y1=\"56.0\" x2=\"59.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"43.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"43.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"101.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"124.7\" y1=\"56.0\" x2=\"156.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"140.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"140.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"198.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"221.7\" y1=\"56.0\" x2=\"253.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"237.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"237.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"295.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"318.7\" y1=\"56.0\" x2=\"350.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"334.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"334.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">9</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the improper fractions.",
+    "ell": "Frame: “It is improper because ___.”",
+    "tier2": "Forced choice per card."
+   }
+  }
+ ]
+}

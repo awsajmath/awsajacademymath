@@ -13,12 +13,14 @@
   {"n": 11, "say": "The counters are all gray, so read the column headings.", "ask": "How many counters are in each column?", "look_for": {"right": "5,740", "mistake": "Writes 574: forgets the 0 ones."}},
   {"n": 12, "say": "Let's count each column, left to right.", "ask": "What goes in the tens place?", "look_for": {"right": "2,304", "mistake": "Writes 234: leaves out the 0 tens."}},
   {"n": 13, "say": "Let's write each digit in its place.", "ask": "What is 4 thousands, 2 hundreds, 7 tens, 1 one?", "look_for": {"right": "4,271 · 6,952", "mistake": "Writes 4,000,271: writes the thousands in full."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "How many thousands in number 1?", "look_for": {"right": "1: 1,652 · 2: 5,016 · 3: 3,642", "mistake": "Writes 516 for 2: leaves out the 0 hundreds."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How did you read the Gattegno chart?", "look_for": {"right": "1: 1,652 · 2: 5,016 · 3: 3,642", "mistake": "Writes 3,624: mixes up the tens and the ones."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is the 6 in 4,672 worth?", "look_for": {"right": "1: 3,042 · 2: 600", "mistake": "Writes 342 for 1: leaves out the 0 hundreds."}},
-  {"n": 17, "say": "Count the counters in each column.", "ask": "How many tens are there?", "look_for": {"right": "2,365", "mistake": "Writes 5,632: reads right to left."}},
-  {"n": 18, "say": "Show 3,142 with counters.", "ask": "How many counters go in the tens?", "look_for": {"right": "3 thousands, 1 hundred, 4 tens, 2 ones", "mistake": "Puts 4 counters in the ones: mixes up tens and ones."}},
-  {"n": 19, "say": "Mo wants to make 3,250.", "ask": "Is Mo correct?", "look_for": {"right": "No: Mo made 3,205; the 5 goes in the tens.", "mistake": "Says yes: does not check the tens and ones."}},
-  {"n": 20, "say": "Write a 0 for any empty place.", "ask": "What is 9 thousands and 5 tens?", "look_for": {"right": "6,037 · 9,050", "mistake": "Writes 95 for 9 thousands, 5 tens: leaves out the 0s."}},
-  {"n": 21, "say": "Use all 4 cards to make 2 different numbers.", "ask": "Can 0 go first?", "look_for": {"right": "For example 2,053 and 5,320 (0 cannot go first).", "mistake": "Writes 0,235: puts 0 in the thousands place."}}
+  {"n": 14, "say": "In this problem we read base 10 on a chart.", "ask": "What number is shown?", "look_for": {"right": "1,652", "mistake": "Writes 14 (counting all the pieces)."}},
+  {"n": 15, "say": "In this problem the hundreds place is empty.", "ask": "What number is shown?", "look_for": {"right": "5,016", "mistake": "Writes 516."}},
+  {"n": 16, "say": "In this problem we read a Gattegno chart.", "ask": "What number is shown on the Gattegno chart?", "look_for": {"right": "3,642", "mistake": "Writes 3000600402."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "How did you read the Gattegno chart?", "look_for": {"right": "1: 1,652 · 2: 5,016 · 3: 3,642", "mistake": "Writes 3,624: mixes up the tens and the ones."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is the 6 in 4,672 worth?", "look_for": {"right": "1: 3,042 · 2: 600", "mistake": "Writes 342 for 1: leaves out the 0 hundreds."}},
+  {"n": 19, "say": "Count the counters in each column.", "ask": "How many tens are there?", "look_for": {"right": "2,365", "mistake": "Writes 5,632: reads right to left."}},
+  {"n": 20, "say": "Show 3,142 with counters.", "ask": "How many counters go in the tens?", "look_for": {"right": "3 thousands, 1 hundred, 4 tens, 2 ones", "mistake": "Puts 4 counters in the ones: mixes up tens and ones."}},
+  {"n": 21, "say": "Mo wants to make 3,250.", "ask": "Is Mo correct?", "look_for": {"right": "No: Mo made 3,205; the 5 goes in the tens.", "mistake": "Says yes: does not check the tens and ones."}},
+  {"n": 22, "say": "Write a 0 for any empty place.", "ask": "What is 9 thousands and 5 tens?", "look_for": {"right": "6,037 · 9,050", "mistake": "Writes 95 for 9 thousands, 5 tens: leaves out the 0s."}},
+  {"n": 23, "say": "Use all 4 cards to make 2 different numbers.", "ask": "Can 0 go first?", "look_for": {"right": "For example 2,053 and 5,320 (0 cannot go first).", "mistake": "Writes 0,235: puts 0 in the thousands place."}}
  ]}

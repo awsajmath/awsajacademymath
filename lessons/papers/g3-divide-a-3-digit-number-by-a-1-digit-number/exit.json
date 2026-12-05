@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a 3-digit number by a 1-digit number",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number-exit-1",
+   "n": 1,
+   "prompt": "Find 636 ÷ 6. Partition.",
+   "kind": "text",
+   "answer_line": "600 ÷ 6 = ___    36 ÷ 6 = ___    636 ÷ 6 = ___",
+   "read_aloud": "Say: \"Find 636 ÷ 6. Partition.\"",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide a 3-digit number by a 1-digit number",
+    "url": "lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "100; 6; 106",
+   "answer_full": "100; 6; 106",
+   "work": "<p class=\"frame\">600 ÷ 6 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;36 ÷ 6 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;636 ÷ 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 636 by 6.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number-exit-2",
+   "n": 2,
+   "prompt": "A string is 848 cm long. It is cut into 4 equal pieces. How long is 1 piece?",
+   "kind": "number",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"A string is 848 cm long. It is cut into 4 equal pieces. How long is 1 piece?\"",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide a 3-digit number by a 1-digit number",
+    "url": "lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "212 cm",
+   "answer_full": "212 cm",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem a string is cut.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -13,12 +13,14 @@
   {"n": 11, "say": "Let's add 2/5 + 4/5.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "6/5 = 1 1/5", "mistake": "Writes 6/10: adds the denominators."}},
   {"n": 12, "say": "Start at 4/9 and count on 8 ninths.", "ask": "Where do we land after 8 hops?", "look_for": {"right": "12/9 (= 1 3/9)", "mistake": "Says 11/9: counts the start mark as the first hop."}},
   {"n": 13, "say": "Tiny says 4/10 + 5/10 = 9/20.", "ask": "Did the parts get smaller?", "look_for": {"right": "No. 4/10 + 5/10 = 9/10.", "mistake": "Agrees with Tiny because 10 + 10 = 20."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 1/5 + 2/5?", "look_for": {"right": "1: 3/5 · 2: 14/11 = 1 3/11 · 3: 15/8 km = 1 7/8 km", "mistake": "Writes 3/10 for 1/5 + 2/5: adds the denominators."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many walks do we add?", "look_for": {"right": "1: 3/5 · 2: 14/11 = 1 3/11 · 3: 15/8 km = 1 7/8 km", "mistake": "Adds only 2 of the 3 fractions."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 3 fifths + 4 fifths?", "look_for": {"right": "1: 4 eighths · 2: 7 fifths = 1 and 2 fifths", "mistake": "Writes 1 and 7 fifths: adds 1 whole but keeps all 7 fifths."}},
-  {"n": 17, "say": "Shade 3 eighths and 3 more eighths.", "ask": "How many eighths are shaded in all?", "look_for": {"right": "6/8", "mistake": "Writes 6/16: adds the denominators."}},
-  {"n": 18, "say": "The 2 parts are 2/7 and 2/7.", "ask": "What is the whole?", "look_for": {"right": "4/7", "mistake": "Writes 4/14: adds the denominators."}},
-  {"n": 19, "say": "Find 2 numerators that add to 9.", "ask": "Which 2 numbers make 9?", "look_for": {"right": "Any two numbers that add to 9, like 4/4 + 5/4 or 1/4 + 8/4", "mistake": "Changes the denominator, like 4 eighths + 5 eighths."}},
-  {"n": 20, "say": "Omar says 3/4 + 3/4 = 6/8.", "ask": "Are the parts fourths or eighths?", "look_for": {"right": "No. 3/4 + 3/4 = 6/4.", "mistake": "Agrees with Omar: adds the denominators."}},
-  {"n": 21, "say": "The total is 2 wholes, or 14 sevenths.", "ask": "How many sevenths make 2?", "look_for": {"right": "4/7", "mistake": "Writes 2/7: treats the 2 wholes as a numerator."}}
+  {"n": 14, "say": "Add 1 fifth + 2 fifths.", "ask": "What is 5 + 2?", "look_for": {"right": "3/5", "mistake": "Writes 3 tenths."}},
+  {"n": 15, "say": "Add 3 fractions.", "ask": "Then check: is the top bigger than the bottom?", "look_for": {"right": "14/11 = 1 3/11", "mistake": "Adds only two numerators (8 elevenths)."}},
+  {"n": 16, "say": "Add 3 walks.", "ask": "How far do they walk altogether?", "look_for": {"right": "15/8 km = 1 7/8 km", "mistake": "Adds only two walks, or writing 15 twenty-fourths."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "How many walks do we add?", "look_for": {"right": "1: 3/5 · 2: 14/11 = 1 3/11 · 3: 15/8 km = 1 7/8 km", "mistake": "Adds only 2 of the 3 fractions."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is 3 fifths + 4 fifths?", "look_for": {"right": "1: 4 eighths · 2: 7 fifths = 1 and 2 fifths", "mistake": "Writes 1 and 7 fifths: adds 1 whole but keeps all 7 fifths."}},
+  {"n": 19, "say": "Shade 3 eighths and 3 more eighths.", "ask": "How many eighths are shaded in all?", "look_for": {"right": "6/8", "mistake": "Writes 6/16: adds the denominators."}},
+  {"n": 20, "say": "The 2 parts are 2/7 and 2/7.", "ask": "What is the whole?", "look_for": {"right": "4/7", "mistake": "Writes 4/14: adds the denominators."}},
+  {"n": 21, "say": "Find 2 numerators that add to 9.", "ask": "Which 2 numbers make 9?", "look_for": {"right": "Any two numbers that add to 9, like 4/4 + 5/4 or 1/4 + 8/4", "mistake": "Changes the denominator, like 4 eighths + 5 eighths."}},
+  {"n": 22, "say": "Omar says 3/4 + 3/4 = 6/8.", "ask": "Are the parts fourths or eighths?", "look_for": {"right": "No. 3/4 + 3/4 = 6/4.", "mistake": "Agrees with Omar: adds the denominators."}},
+  {"n": 23, "say": "The total is 2 wholes, or 14 sevenths.", "ask": "How many sevenths make 2?", "look_for": {"right": "4/7", "mistake": "Writes 2/7: treats the 2 wholes as a numerator."}}
  ]}

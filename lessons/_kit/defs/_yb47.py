@@ -472,7 +472,9 @@ def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=230, **k
     """an L shape (top right corner cut out) from its lengths: W_ wide, H_ tall, top side a, cut c deep.
     Sides: 0 top (a), 1 drop (c), 2 step (W_ - a), 3 right (H_ - c), 4 bottom (W_), 5 left (H_).
     show = side indexes to label (default all); hide = sides shown as a red ?; letters = {side: 'a'}.
-    The cut is drawn at least 40% of the width and height (labeled lengths, not to scale) so labels never collide."""
+    Drawn to scale (picture fixes G3, audit row 508: a 2 cm side must not look longer than a 4 cm side): one scale for
+    every side, big enough that the cut is at least 100 px wide and deep (labels never collide); only when that would
+    make the shape wider or taller than 400 px are the short sides stretched to their minimum."""
     lens = [a, c, W_ - a, H_ - c, W_, H_]
     show = range(6) if show is None else show
     labs = []
@@ -481,10 +483,11 @@ def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=230, **k
         elif i in hide: labs.append("?")
         elif i in show: labs.append(v)
         else: labs.append(None)
-    sc = size / max(W_, H_)
-    wd, ht = max(W_ * sc, 210), max(H_ * sc, 190)
-    ad = min(max(a * sc, .3 * wd), .6 * wd, wd - 112)
-    cd = min(max(c * sc, .45 * ht, 112), .7 * ht)
+    sc = max(size / max(W_, H_), 100 / (W_ - a), 100 / c, 80 / a, 70 / (H_ - c))
+    sc = min(sc, 400 / max(W_, H_))
+    wd, ht = W_ * sc, H_ * sc
+    ad = min(max(a * sc, 80), wd - 100)
+    cd = min(max(c * sc, 100), ht - 70)
     pts = [(0, 0), (ad, 0), (ad, cd), (wd, cd), (wd, ht), (0, ht)]
     return rshape(pts, labs, s=1, unit=unit, at={1: .25, 2: .66}, **k)
 

@@ -13,7 +13,14 @@
   {"n": 11, "say": "Check add, then check multiply.", "ask": "What is 6 × 3?", "look_for": {"right": "multiply by 3; 18", "mistake": "Writes 15: adds 3 along the output row."}},
   {"n": 12, "say": "Tiny says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
   {"n": 13, "say": "Each table has 4 chairs.", "ask": "How many chairs do 3 tables have?", "look_for": {"right": "12, 16 (multiply by 4)", "mistake": "Writes 9, 10: adds 1 each time."}},
-  {"n": 14, "say": "Now find and use rules on page 4.", "ask": "What changes 1 into 3?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Writes add 1 for box 1: reads along the output row."}},
-  {"n": 15, "say": "Let's check your rules.", "ask": "Why is Amal's add 6 wrong?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}}
+  {"n": 14, "say": "We find an add rule.", "ask": "What do you do first?", "look_for": {"right": "add 2. 6", "mistake": "Writes add 1 (reads the Out row)."}},
+  {"n": 15, "say": "We use the rule add 5.", "ask": "What do you do first?", "look_for": {"right": "11, 13", "mistake": "Writes 11, 13 in the wrong cells."}},
+  {"n": 16, "say": "We find a subtract rule.", "ask": "What do you do first?", "look_for": {"right": "subtract 2. 5", "mistake": "Writes add 2."}},
+  {"n": 17, "say": "We find a multiply rule.", "ask": "What do you do first?", "look_for": {"right": "multiply by 5. 25", "mistake": "Writes 25 from counting on 5 in the Out row: right answer, wrong reason."}},
+  {"n": 18, "say": "We find a divide rule.", "ask": "Is it half?", "look_for": {"right": "divide by 2. 6", "mistake": "Writes subtract 3 (works for 6 only)."}},
+  {"n": 19, "say": "We use the rule backward to find inputs.", "ask": "What number + 6 makes 13?", "look_for": {"right": "7, 14", "mistake": "Writes 19 (adds 6 to 13)."}},
+  {"n": 20, "say": "Amal says the rule is add 6.", "ask": "What is 4 + 6?", "look_for": {"right": "No. 4 + 6 = 10, not 16. The rule is multiply by 4.", "mistake": "Circles Yes after one pair."}},
+  {"n": 21, "say": "1 book costs QR 3.", "ask": "What do you do first?", "look_for": {"right": "QR 12, QR 15. The rule is multiply by 3.", "mistake": "Writes QR 9, QR 12 (counts on QR 3 from QR 6 and misses that 3 is skipped)."}},
+  {"n": 22, "say": "Let's check your rules.", "ask": "Why is Amal's add 6 wrong?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."}},
+  {"n": 23, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}}
  ]}

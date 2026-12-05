@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Factor pairs",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Factor_pairs-exit-1",
+   "n": 1,
+   "prompt": "Find the missing numbers.",
+   "kind": "text",
+   "answer_line": "5 × ___ = 35\n___ ÷ 4 = 8",
+   "read_aloud": "Say: \"Find the missing numbers.\"",
+   "ccss": "3.OA.A.4, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Factor pairs",
+    "url": "lessons/g3-factor-pairs/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 · 32",
+   "answer_full": "7 · 32",
+   "work": "<p class=\"frame\">5 × <span class=\"box sm\"></span> = 35</p><p class=\"frame\"><span class=\"box sm\"></span> ÷ 4 = 8</p>",
+   "teacher": {
+    "introduce": "In this problem we find the missing numbers.",
+    "ell": "Frame: “5 × ___ = 35.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G3_Factor_pairs-exit-2",
+   "n": 2,
+   "prompt": "Complete the factor rainbow for 20.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the factor rainbow for 20.\" Point to the picture.",
+   "ccss": "3.OA.A.4, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Factor pairs",
+    "url": "lessons/g3-factor-pairs/",
+    "problem": "Exit 2"
+   },
+   "answer": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+   "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 180\" width=\"308\" height=\"180\"><text x=\"154.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Factors of 20</text><path d=\"M29.0,124 C29.0,22.599999999999994 279.0,22.599999999999994 279.0,124\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3.2\"/><path d=\"M79.0,124 C79.0,51.2 229.0,51.2 229.0,124\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><path d=\"M129.0,124 C129.0,79.8 179.0,79.8 179.0,124\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"3.2\"/><text x=\"29.0\" y=\"162\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">1</text><rect x=\"59.0\" y=\"128\" width=\"40\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.2\"/><rect x=\"109.0\" y=\"128\" width=\"40\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.2\"/><rect x=\"159.0\" y=\"128\" width=\"40\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.2\"/><rect x=\"209.0\" y=\"128\" width=\"40\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#333\" stroke-width=\"2.2\"/><text x=\"279.0\" y=\"162\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">20</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we complete the factor rainbow for 20.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow counters; no adult prompting."
+   }
+  }
+ ]
+}

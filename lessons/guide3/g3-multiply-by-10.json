@@ -13,12 +13,14 @@
   {"n": 11, "say": "Let's move every counter 1 column to the left.", "ask": "What is 35 × 10?", "look_for": {"right": "350", "mistake": "Draws 3 tens and 5 ones again: does not move the counters."}},
   {"n": 12, "say": "7 × 6 = 42, so 7 tens × 6 = 42 tens.", "ask": "What are 42 tens worth?", "look_for": {"right": "420 (42 tens)", "mistake": "Writes 42: forgets the answer is tens."}},
   {"n": 13, "say": "Tiny says 45 × 10 = 4,500.", "ask": "Is Tiny right?", "look_for": {"right": "No: 45 × 10 = 450.", "mistake": "Says yes: moves the digits 2 places, which is × 100."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 4 × 10?", "look_for": {"right": "1: 40, 60, 90 · 2: 300 · 3: 180 m", "mistake": "Writes 36 m for Sara: does 30 + 6, not 6 groups of 30."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How far does Sara run?", "look_for": {"right": "1: 40, 60, 90 · 2: 300 · 3: 180 m", "mistake": "Writes 14 for 4 × 10: adds 4 + 10."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 5 tens × 4?", "look_for": {"right": "1: 260 · 2: 200", "mistake": "Writes 20 for 50 × 4: forgets the answer is 20 tens."}},
-  {"n": 17, "say": "Use 8 × 2 and 3 × 9 to help.", "ask": "What are 16 tens worth?", "look_for": {"right": "160, 270", "mistake": "Writes 16 for 80 × 2: forgets the answer is tens."}},
-  {"n": 18, "say": "Omar reads 7 books of 40 pages.", "ask": "What is 7 × 40?", "look_for": {"right": "280 pages", "mistake": "Writes 47: adds 7 + 40."}},
-  {"n": 19, "say": "Move each digit of 31 one place to the left.", "ask": "What does the 1 one become?", "look_for": {"right": "310", "mistake": "Writes 301: puts the 0 in the wrong place."}},
-  {"n": 20, "say": "Find the number that × 10 makes 140.", "ask": "What times 10 makes 670?", "look_for": {"right": "14, 67", "mistake": "Writes 1,400: multiplies instead of finding the missing factor."}},
-  {"n": 21, "say": "Ben walks 10 times as far as Eva's 60 m.", "ask": "How much farther does Ben walk?", "look_for": {"right": "600 − 60 = 540 m", "mistake": "Stops at 600 m: gives Ben's distance, not how much farther."}}
+  {"n": 14, "say": "Multiply by 10.", "ask": "What is 10 × 6?", "look_for": {"right": "40, 60, 90", "mistake": "Writes 14."}},
+  {"n": 15, "say": "Multiply in a column.", "ask": "What do you do first?", "look_for": {"right": "300", "mistake": "Writes 30."}},
+  {"n": 16, "say": "Solve the word problem.", "ask": "How many meters does she run?", "look_for": {"right": "180 m", "mistake": "Writes 36."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "How far does Sara run?", "look_for": {"right": "1: 40, 60, 90 · 2: 300 · 3: 180 m", "mistake": "Writes 14 for 4 × 10: adds 4 + 10."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is 5 tens × 4?", "look_for": {"right": "1: 260 · 2: 200", "mistake": "Writes 20 for 50 × 4: forgets the answer is 20 tens."}},
+  {"n": 19, "say": "Use 8 × 2 and 3 × 9 to help.", "ask": "What are 16 tens worth?", "look_for": {"right": "160, 270", "mistake": "Writes 16 for 80 × 2: forgets the answer is tens."}},
+  {"n": 20, "say": "Omar reads 7 books of 40 pages.", "ask": "What is 7 × 40?", "look_for": {"right": "280 pages", "mistake": "Writes 47: adds 7 + 40."}},
+  {"n": 21, "say": "Move each digit of 31 one place to the left.", "ask": "What does the 1 one become?", "look_for": {"right": "310", "mistake": "Writes 301: puts the 0 in the wrong place."}},
+  {"n": 22, "say": "Find the number that × 10 makes 140.", "ask": "What times 10 makes 670?", "look_for": {"right": "14, 67", "mistake": "Writes 1,400: multiplies instead of finding the missing factor."}},
+  {"n": 23, "say": "Ben walks 10 times as far as Eva's 60 m.", "ask": "How much farther does Ben walk?", "look_for": {"right": "600 − 60 = 540 m", "mistake": "Stops at 600 m: gives Ben's distance, not how much farther."}}
  ]}

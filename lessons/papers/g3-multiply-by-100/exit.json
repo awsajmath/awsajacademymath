@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply by 100",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_by_100-exit-1",
+   "n": 1,
+   "prompt": "Work out 27 × 100.",
+   "kind": "number",
+   "answer_line": "27 × 100 = ___",
+   "read_aloud": "Say: \"Work out 27 × 100.\"",
+   "ccss": "3.NBT.A.3",
+   "source_lesson": {
+    "title": "Multiply by 100",
+    "url": "lessons/g3-multiply-by-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "2,700",
+   "answer_full": "2,700",
+   "work": "<p class=\"big\">27 × 100 = <span class=\"box\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we multiply by 100.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart allowed."
+   }
+  },
+  {
+   "id": "G3_Multiply_by_100-exit-2",
+   "n": 2,
+   "prompt": "Compare. Write the sign in the circle.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Compare. Write the sign in the circle.\" Point to the picture.",
+   "ccss": "3.NBT.A.3",
+   "source_lesson": {
+    "title": "Multiply by 100",
+    "url": "lessons/g3-multiply-by-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "= (6,000 = 6,000)",
+   "answer_full": "= (6,000 = 6,000)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 98\" width=\"404\" height=\"98\"><text x=\"85.80000000000001\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">60 × 100</text><circle cx=\"202.0\" cy=\"48.2\" r=\"23.1\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"318.1\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">600 × 10</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we compare.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

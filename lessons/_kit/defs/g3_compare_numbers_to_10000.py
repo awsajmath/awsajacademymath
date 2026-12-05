@@ -7,6 +7,7 @@ import svg
 from lessons import BOX, SBOX, choices, coins_svg
 from defs._yb04 import finish, N, guide, warm_guide, gd, W, vis, fr, big
 from defs._yb21 import pvc_cmp, cmp_chart, says, row, tf
+from defs._pic_size import paper   # picture fixes G3: counter charts big enough to count on paper
 
 PV = lambda n: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": n}
 NL = lambda a, b, *m: {"k": "numberline", "from": a, "to": b, "step": (b - a) // 10, "labels": "ends", "marks": list(m)}
@@ -42,7 +43,7 @@ L = dict(
         stem="___ is greater than ___ because ___ is greater than ___.",
     ),
     ido=[
-        dict(prompt="Compare 2,500 and 3,400. Which is greater?", svg=pvc_cmp([2500, 3400], cw=130, r=16),
+        dict(prompt="Compare 2,500 and 3,400. Which is greater?", svg=paper(pvc_cmp([2500, 3400]), 46, 150),
              work=fr(f'{BOX} is greater.'), a="3,400: 3 thousands is greater than 2 thousands",
              notes="SAY: 'Start with the thousands.' Point: 2 thousands and 3 thousands. '3 thousands is greater, so 3,400 is greater. We can stop.' Write 3,400 &gt; 2,500."),
         dict(prompt="Compare 4,751 and 4,758.", svg=cmp_chart(4751, 4758, ring=3),
@@ -54,7 +55,7 @@ L = dict(
              notes="ASK: 'Line the numbers up. How many thousands does 902 have?' (0.) 'And 1,650?' (1.) SAY: 'Tiny compared the first digits, not the same places.' 902 &lt; 1,650."),
     ],
     wedo=[
-        dict(prompt="Write &lt;, &gt; or =.", svg=pvc_cmp([5718, 5518]), work=big(f'5,718 {SBOX} 5,518'), a=f"{GT}: 7 hundreds {GT} 5 hundreds",
+        dict(prompt="Write &lt;, &gt; or =.", svg=paper(pvc_cmp([5718, 5518]), 46, 150), work=big(f'5,718 {SBOX} 5,518'), a=f"{GT}: 7 hundreds {GT} 5 hundreds",
              notes="Partners: A says the thousands (5 and 5, the same), B says the hundreds (7 and 5). Both say: '5,718 is greater than 5,518.'"),
         dict(prompt="Circle all the numbers that are greater than 4,500.", work=choices(["7,000", "3,960", "4,499", "985", "4,526"]),
              a="7,000 and 4,526",
@@ -68,7 +69,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=cmp_chart(3195, 3591, ring=1), work=big(f'3,195 {SBOX} 3,591'), a=LT),
-        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=pvc_cmp([1490, 2075]), work=big(f'1,490 {SBOX} 2,075'), a=LT),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=paper(pvc_cmp([1490, 2075]), 46, 150), work=big(f'1,490 {SBOX} 2,075'), a=LT),
         dict(stars=1, prompt="Circle the greater number.", work=choices(["6,201", "6,235"]), a="6,235"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big(f'5,100 {SBOX} 800'), a=f"{GT} (800 has 0 thousands)"),
         dict(stars=2, prompt="True or false?", work=big("4,512 &gt; 4,521") + tf(), a="False: 1 ten is less than 2 tens, so 4,512 < 4,521"),

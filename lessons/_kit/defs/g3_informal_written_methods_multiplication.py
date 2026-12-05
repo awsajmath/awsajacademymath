@@ -35,7 +35,7 @@ L = dict(
     warm4=[
         W(big("56 + 37 ="), "93", "56 + 37 = ___", "Add and subtract", "fluency", calc=True),
         W(f'Circle the greater fraction.{choices(["3/8", "5/8"])}', "5/8", "Circle the greater fraction: 3/8 or 5/8.", "Fractions", "last week"),
-        W(f'Write the time.{vis(svg.clock(9, 20, r=70))}{fr(f"{BOX} : {BOX}")}', "9:20", "What time is it? (9:20)", "Time", "last month"),
+        W(f'Write the time.{vis(svg.clock(9, 20, r=70))}{fr(f"{BOX} : {BOX}")}', "9:20", "What time is it?", "Time", "last month"),
         W(f'Write the total.{vis(money_svg([], [50, 25, 10], grade="Grade 3"))}{fr(f"{BOX} dh")}', "85 dh",
           "A 50 dh coin, a 25 dh coin and a 10 dh coin. Total = ___ dh", "Money", "last term"),
     ],
@@ -298,3 +298,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: 2-digit x 1-digit written methods (34 x 6) are Grade 4 (4.NBT.B.5)."
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

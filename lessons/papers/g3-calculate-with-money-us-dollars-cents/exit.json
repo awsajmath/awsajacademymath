@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate with money (US: dollars & cents)",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Calculate_with_money-exit-1",
+   "n": 1,
+   "prompt": "Add. QR 2 and 36 dh + QR 1 and 42 dh",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\"",
+   "ccss": "3.OA.D.8, 4.MD.A.2",
+   "source_lesson": {
+    "title": "Calculate with money (US: dollars & cents)",
+    "url": "lessons/g3-calculate-with-money-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 3 and 78 dh",
+   "answer_full": "QR 3 and 78 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we add.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud. Notes and coins on the table."
+   }
+  },
+  {
+   "id": "G3_Calculate_with_money-exit-2",
+   "n": 2,
+   "prompt": "Subtract. QR 6 − QR 3 and 45 dh",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\"",
+   "ccss": "3.OA.D.8, 4.MD.A.2",
+   "source_lesson": {
+    "title": "Calculate with money (US: dollars & cents)",
+    "url": "lessons/g3-calculate-with-money-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 2 and 55 dh",
+   "answer_full": "QR 2 and 55 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we subtract from a whole.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -11,6 +11,8 @@
 .ps-host-cell{position:relative}
 body:not(.fill) .ps-host-cell{padding-right:calc(var(--psw, 0px) + 10px)}
 body.fill .fillcell.ps-host-cell>.fillarea{right:calc(var(--psw, 0px) + 10px)}
+/* the topic label ("Multiply", "Coordinates") sits left of the Steps button, never under it */
+.ps-host-cell.ps-host-cell>.wtag{right:calc(var(--psw, 0px) + 6px)}
 /* More > Problem buttons off hides every corner button, Steps too (the same switch) */
 html.rg-off .psb{display:none!important}
 @media print{.psb,.ps-btn,.ps-layer,#pspop{display:none!important}}

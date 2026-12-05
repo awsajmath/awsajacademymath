@@ -259,7 +259,7 @@
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
       const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
     }
-    root.querySelectorAll('img, svg, canvas, .sbox, td, th').forEach(e => {
+    root.querySelectorAll('img, svg, canvas, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
     return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
   }
@@ -282,7 +282,7 @@
   function fillBlocks(area, hShare) {
     const inn = area.querySelector(':scope > .fillin');
     const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
-    inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
     const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
     if (!W || !H || !kids.length) return;
     inn.style.width = W + 'px';                              // the blocks line up on the area, never wider than it
@@ -296,6 +296,10 @@
       return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
     set(1, 1); if (over() <= 1.005) return;
     set(0, 1);
+    // a sentence kept on one line (an answer box in it) that is wider than the box even at its own size: it may wrap
+    // (between words; the box stays whole) rather than shrink to a size nobody can read
+    if (over() > 1.005) { let w = false; kids.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap' && e.scrollWidth > e.clientWidth + 2) { e.style.whiteSpace = 'normal'; w = true; glue(e); } });
+      if (w) { set(1, 1); if (over() <= 1.005) return; set(0, 1); } }
     if (over() <= 1.005) {
       let lo = 0, hi = 1;
       for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
@@ -303,6 +307,57 @@
     }
     let f = 1;
     for (let n = 0; n < 8 && f > FILL_MIN; n++) { const o = over(); if (o <= 1.005) break; f = Math.max(FILL_MIN, f * Math.min(0.97, 1 / o)); set(0, f); }
+  }
+  // a problem box with one picture (a grid, a chart, a clock, a ten frame ...): the words on the left, the picture on the
+  // right as big as the box allows (Tim, 4 Dec "Small grids, graphs and charts on cards": question left, picture the full
+  // height on the right). Returns the picture's size, or 0 when the side layout does not fit.
+  function fillSide(area) {
+    const inn = area.querySelector(':scope > .fillin');
+    const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    const pics = kids.filter(e => e.matches(FILL_PIC)), words = kids.filter(e => !e.matches(FILL_PIC));
+    if (pics.length !== 1 || !words.length) return 0;
+    const pic = pics[0];
+    inn.classList.add('fillside'); inn.style.zoom = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    const A = slideRect(area), W = A.w, H = A.h, GAP = 28;
+    inn.style.width = W + 'px';
+    const pb = inkBox(pic); if (!pb || !pb.w || !pb.h) { unSide(area); return 0; }
+    // the picture: the full height, at most 60% of the width (the words keep at least 40%)
+    let kp = Math.min(FILL_MAX, H / pb.h, (W * 0.6) / pb.w);
+    // the words: as big as fits their column (never past it), never below 0.35x
+    const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * 0.3) return 0;
+      pic.style.zoom = kp; pic.style.width = (wp / kp + 2) + 'px';
+      let lo = FILL_MIN, hi = FILL_TEXT, ok = 0;
+      const set = k => words.forEach(e => { e.style.zoom = k; e.style.width = (Wt / k) + 'px'; });
+      const good = () => { const i = inkBox(inn), r = slideRect(inn); if (!i) return true;
+        const hh = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y);
+        return hh <= H + 1 && i.w <= W + 1 && !words.some(e => e.scrollWidth > e.clientWidth + 2); };
+      for (let n = 0; n < 8; n++) { const m = (lo + hi) / 2; set(m); if (good()) { ok = m; lo = m; } else hi = m; }
+      if (!ok) { set(FILL_MIN); if (!good()) return 0; ok = FILL_MIN; }
+      set(ok); return ok; };
+    let kt = fit(kp);
+    for (let n = 0; n < 6 && kt < 0.9 && kp > 0.5; n++) { kp *= 0.85; kt = fit(kp); }   // the words too small: give them room
+    if (!kt || kt < 0.75) { unSide(area); return 0; }
+    const r = inkBox(pic); return r ? r.w * r.h : 0;
+  }
+  function unSide(area) {
+    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside');
+    [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+  }
+  // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
+  function fillCellBox(area) {
+    unSide(area); fillBlocks(area);
+    const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
+    if (pic.length !== 1 || inn.children.length < 2) return;
+    const r0 = inkBox(pic[0]), stacked = r0 ? r0.w * r0.h : 0;
+    const side = fillSide(area);
+    if (!side || side < stacked * 1.25) { unSide(area); fillBlocks(area); }
+  }
+  // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
+  function glue(e) {
+    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue')) return;
+      const m = /^[.,;:?!)]+/.exec(n.nodeValue); if (!m) return;
+      const g = document.createElement('span'); g.className = 'fillglue'; g.style.whiteSpace = 'nowrap';
+      j.before(g); g.appendChild(j); g.appendChild(document.createTextNode(m[0])); n.nodeValue = n.nodeValue.slice(m[0].length); });
   }
   // the You Do list (and its answers): the rows share the full height, text about 50 px; shrink only if it cannot fit
   function fillList(area) {
@@ -334,11 +389,11 @@
           if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
         }
         a.style.top = a.style.bottom = '';
-        fillBlocks(a);                                       // centered in the whole box, like the warm-up
+        fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
         if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
           const i = inkBox(a), r = slideRect(av);
           if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
-            a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillBlocks(a); }
+            a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
         }
       });
       return;

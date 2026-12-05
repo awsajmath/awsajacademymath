@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Efficient subtraction",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Efficient_subtraction-exit-1",
+   "n": 1,
+   "prompt": "Find 2,907 − 1,999. Use a quick way.",
+   "kind": "number",
+   "answer_line": "2,907 − 1,999 = ___",
+   "read_aloud": "Say: \"Find 2,907 − 1,999. Use a quick way.\"",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4",
+   "source_lesson": {
+    "title": "Efficient subtraction",
+    "url": "lessons/g3-efficient-subtraction/",
+    "problem": "Exit 1"
+   },
+   "answer": "908",
+   "answer_full": "908",
+   "work": "<p class=\"big\">2,907 − 1,999 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we work out 2,907 − 1,999.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow a blank number line."
+   }
+  },
+  {
+   "id": "G3_Efficient_subtraction-exit-2",
+   "n": 2,
+   "prompt": "True or false? To work out 5,000 − 3,724, I can work out 4,999 − 3,723.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"True or false? To work out 5,000 − 3,724, I can work out 4,999 − 3,723.\"",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4",
+   "source_lesson": {
+    "title": "Efficient subtraction",
+    "url": "lessons/g3-efficient-subtraction/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. Both numbers are 1 less, so the difference is the same (1,276).",
+   "answer_full": "True. Both numbers are 1 less, so the difference is the same (1,276).",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide true or false.",
+    "ell": "Point to “true” and “false”.",
+    "tier2": "Allow cubes."
+   }
+  }
+ ]
+}

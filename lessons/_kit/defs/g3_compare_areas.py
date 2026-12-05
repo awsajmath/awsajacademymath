@@ -370,3 +370,7 @@ set_support_tools(L, {
         ({"k": "areatiles", "cols": 11, "rows": 3}, {"k": "grid", "cols": 11, "rows": 3}),
     ],
 })
+
+# Picture fixes G3 (pattern 7, also the assessment items made from these problems): print large on paper.
+from defs._pic_size import enlarge as _enlarge2  # noqa: E402
+_enlarge2(L, [('youdo', 0), ('youdo', 1)], 46, 150)

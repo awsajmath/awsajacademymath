@@ -323,3 +323,7 @@ set_support_tools(L, {
         ({"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

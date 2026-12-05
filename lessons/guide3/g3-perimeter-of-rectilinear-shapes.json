@@ -13,12 +13,14 @@
   {"n": 11, "say": "Let's start at a corner and add every side.", "ask": "What is 8 + 3 + 5 + 3 + 3 + 6?", "look_for": {"right": "28 m", "mistake": "Writes 25 m: misses a 3 m side."}},
   {"n": 12, "say": "Tiny adds 5 sides and says the perimeter is 16 cm.", "ask": "Is Tiny right?", "look_for": {"right": "False: Tiny missed a 2 cm side, so it is 18 cm.", "mistake": "Says true: does not count the sides."}},
   {"n": 13, "say": "Let's add every side, then pick the answer.", "ask": "Which is the perimeter?", "look_for": {"right": "c) 18 cm", "mistake": "Picks b) 16 cm: misses a 2 cm side."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 7 + 3 + 4 + 4 + 2 + 6?", "look_for": {"right": "1: 14 cm · 2: 26 m · 3: 3 cm side; 24 cm", "mistake": "Writes 20 m for 2: skips the 6 m side."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Which side did Tiny miss?", "look_for": {"right": "1: 14 cm · 2: 26 m · 3: 3 cm side; 24 cm", "mistake": "Says Tiny missed a 2 cm side: does not tick the sides."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 24 cm · 2: False, add all 6 sides", "mistake": "Says true: adds only 5 of the 6 sides."}},
-  {"n": 17, "say": "Add all 6 sides once.", "ask": "What is 5 + 3 + 2 + 2 + 2 + 4?", "look_for": {"right": "18 cm", "mistake": "Writes 16 cm: misses a 2 cm side."}},
-  {"n": 18, "say": "Touch each side as you count.", "ask": "How many sides does the shape have?", "look_for": {"right": "8 sides", "mistake": "Says 4 or 6: misses the step sides."}},
-  {"n": 19, "say": "Check for straight sides and only right angles.", "ask": "Which shapes are rectilinear?", "look_for": {"right": "A and B", "mistake": "Circles a shape with a slanted side or a curve."}},
-  {"n": 20, "say": "Add the 6 sides of the rug.", "ask": "What is 4 + 2 + 2 + 3 + 2 + 5?", "look_for": {"right": "18 m", "mistake": "Writes 6 m: counts the sides, not the lengths."}},
-  {"n": 21, "say": "Find the perimeter of A and B, then compare.", "ask": "Which perimeter is greater?", "look_for": {"right": "A: 16 cm, B: 14 cm; A is greater.", "mistake": "Picks B because it looks bigger."}}
+  {"n": 14, "say": "In this problem we count on a grid.", "ask": "What do you do first?", "look_for": {"right": "14 cm", "mistake": "Misses a 1 cm side."}},
+  {"n": 15, "say": "In this problem the unit is meters.", "ask": "What do you do first?", "look_for": {"right": "26 m", "mistake": "Writes cm."}},
+  {"n": 16, "say": "In this problem we find Tiny's mistake.", "ask": "What do you do first?", "look_for": {"right": "Tiny missed a 3 cm side; 24 cm", "mistake": "Writes 21."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "Which side did Tiny miss?", "look_for": {"right": "1: 14 cm · 2: 26 m · 3: 3 cm side; 24 cm", "mistake": "Says Tiny missed a 2 cm side: does not tick the sides."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 24 cm · 2: False, add all 6 sides", "mistake": "Says true: adds only 5 of the 6 sides."}},
+  {"n": 19, "say": "Add all 6 sides once.", "ask": "What is 5 + 3 + 2 + 2 + 2 + 4?", "look_for": {"right": "18 cm", "mistake": "Writes 16 cm: misses a 2 cm side."}},
+  {"n": 20, "say": "Touch each side as you count.", "ask": "How many sides does the shape have?", "look_for": {"right": "8 sides", "mistake": "Says 4 or 6: misses the step sides."}},
+  {"n": 21, "say": "Check for straight sides and only right angles.", "ask": "Which shapes are rectilinear?", "look_for": {"right": "A and B", "mistake": "Circles a shape with a slanted side or a curve."}},
+  {"n": 22, "say": "Add the 6 sides of the rug.", "ask": "What is 4 + 2 + 2 + 3 + 2 + 5?", "look_for": {"right": "18 m", "mistake": "Writes 6 m: counts the sides, not the lengths."}},
+  {"n": 23, "say": "Find the perimeter of A and B, then compare.", "ask": "Which perimeter is greater?", "look_for": {"right": "A: 16 cm, B: 14 cm; A is greater.", "mistake": "Picks B because it looks bigger."}}
  ]}

@@ -13,9 +13,14 @@
   {"n": 11, "say": "Let's find the inch mark before the end of the pencil.", "ask": "How many quarters past 3?", "look_for": {"right": "3 1/4 inches", "mistake": "Says 3 1/2: thinks 1 small space is a half."}},
   {"n": 12, "say": "Tiny says the pencil is 4 inches long.", "ask": "Where does the pencil start?", "look_for": {"right": "No: it starts at 1 and ends at 4, so it is 3 inches long.", "mistake": "Says yes: reads the end and forgets it does not start at 0."}},
   {"n": 13, "say": "Let's find the inch mark before the arrow.", "ask": "How many quarters past 2?", "look_for": {"right": "2 3/4 inches", "mistake": "Says 3 1/4: counts from the inch after the arrow."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Which inch mark comes before the end?", "look_for": {"right": "1: 4 1/2 · 2: 2 1/2 · 3: 1 1/2 · 4: 3 3/4 · 5: 5 1/4 · 6: 2 1/2 inches long", "mistake": "Writes 3 1/2 for the crayon in 6: reads the end, not from 1."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How did you find the crayon that starts at 1?", "look_for": {"right": "1: 4 1/2 · 2: 2 1/2 · 3: 1 1/2 · 4: 3 3/4 · 5: 5 1/4 · 6: 2 1/2 inches long", "mistake": "Writes 2 1/4 for box 2: counts 1 small space past 2, not 2."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which inch mark comes before the end?", "look_for": {"right": "1: 5 1/2 inches · 2: 1 3/4 inches", "mistake": "Writes 6 for the pencil: rounds up to the next inch."}},
-  {"n": 17, "say": "Find the inch mark before the arrow.", "ask": "How many quarters past 3?", "look_for": {"right": "3 1/4 inches", "mistake": "Says 3 1/2: reads the first small mark after 3 as a half."}},
-  {"n": 18, "say": "Measure both, then find the gap.", "ask": "How much longer is the pencil?", "look_for": {"right": "4 1/2 in and 2 1/2 in, so 2 inches longer.", "mistake": "Writes 7: adds the lengths instead of finding the difference."}}
+  {"n": 14, "say": "We measure to the half inch.", "ask": "What do you do first?", "look_for": {"right": "4 1/2 inches", "mistake": "Writes 5."}},
+  {"n": 15, "say": "We measure to the quarter inch.", "ask": "What do you do first?", "look_for": {"right": "2 1/2 inches (2 2/4 )", "mistake": "Writes 2 2."}},
+  {"n": 16, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "1 1/2 inches", "mistake": "Writes 2 1 2 ."}},
+  {"n": 17, "say": "We measure the crayon.", "ask": "What do you do first?", "look_for": {"right": "3 3/4 inches", "mistake": "Writes 4 3 4 ."}},
+  {"n": 18, "say": "We measure the pencil.", "ask": "What do you do first?", "look_for": {"right": "5 1/4 inches", "mistake": "Writes 5 1 2 ."}},
+  {"n": 19, "say": "The crayon starts at 1.", "ask": "What do you do first?", "look_for": {"right": "It starts at 1 and ends at 3 1/2 . It is 2 1/2 inches long.", "mistake": "Writes 3 1 2 (reads the end)."}},
+  {"n": 20, "say": "Let's check your answers.", "ask": "How did you find the crayon that starts at 1?", "look_for": {"right": "1: 4 1/2 · 2: 2 1/2 · 3: 1 1/2 · 4: 3 3/4 · 5: 5 1/4 · 6: 2 1/2 inches long", "mistake": "Writes 2 1/4 for box 2: counts 1 small space past 2, not 2."}},
+  {"n": 21, "say": "Do the exit ticket on your own.", "ask": "Which inch mark comes before the end?", "look_for": {"right": "1: 5 1/2 inches · 2: 1 3/4 inches", "mistake": "Writes 6 for the pencil: rounds up to the next inch."}},
+  {"n": 22, "say": "Find the inch mark before the arrow.", "ask": "How many quarters past 3?", "look_for": {"right": "3 1/4 inches", "mistake": "Says 3 1/2: reads the first small mark after 3 as a half."}},
+  {"n": 23, "say": "Measure both, then find the gap.", "ask": "How much longer is the pencil?", "look_for": {"right": "4 1/2 in and 2 1/2 in, so 2 inches longer.", "mistake": "Writes 7: adds the lengths instead of finding the difference."}}
  ]}

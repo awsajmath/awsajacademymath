@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate on a number line to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Estimate_on_a_number_line_to_10000-exit-1",
+   "n": 1,
+   "prompt": "What is the midpoint? Draw an arrow to about 7,500.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"What is the midpoint? Draw an arrow to about 7,500.\" Point to the picture.",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 10,000",
+    "url": "lessons/g3-estimate-on-a-number-line-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "Midpoint 5,000. 7,500 is halfway between 5,000 and 10,000.",
+   "answer_full": "Midpoint 5,000. 7,500 is halfway between 5,000 and 10,000.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 140\" width=\"440\" height=\"140\"><line x1=\"36\" y1=\"40\" x2=\"404\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"54.0\" y1=\"23\" x2=\"54.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"386.0\" y1=\"23\" x2=\"386.0\" y2=\"57\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"16\" x2=\"220.0\" y2=\"64\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"54.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"88\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">10,000</text><rect x=\"150.0\" y=\"68\" width=\"140.0\" height=\"38\" rx=\"6\" fill=\"white\" stroke=\"#c0392b\" stroke-width=\"2.6\"/><text x=\"178.0\" y=\"108\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#111\" text-anchor=\"middle\">,</text><line x1=\"178.0\" y1=\"72\" x2=\"178.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"206.0\" y1=\"72\" x2=\"206.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"234.0\" y1=\"72\" x2=\"234.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"262.0\" y=\"108\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#111\" text-anchor=\"middle\">,</text><line x1=\"262.0\" y1=\"72\" x2=\"262.0\" y2=\"102\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"220.0\" y=\"130\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the midpoint and draw an arrow to about 7,500.",
+    "ell": "Read the question aloud.",
+    "tier2": "Allow a strip to fold."
+   }
+  },
+  {
+   "id": "G3_Estimate_on_a_number_line_to_10000-exit-2",
+   "n": 2,
+   "prompt": "Is the arrow closer to 5,000 or 10,000? Estimate the number.",
+   "kind": "text",
+   "answer_line": "It is about ___",
+   "read_aloud": "Say: \"Is the arrow closer to 5,000 or 10,000? Estimate the number.\" Point to the picture.",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 10,000",
+    "url": "lessons/g3-estimate-on-a-number-line-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "Closer to 5,000. About 6,000.",
+   "answer_full": "Closer to 5,000. About 6,000.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 124\" width=\"380\" height=\"124\"><line x1=\"26\" y1=\"76\" x2=\"354\" y2=\"76\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"40.0\" y1=\"64\" x2=\"40.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"190.0\" y1=\"64\" x2=\"190.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"340.0\" y1=\"64\" x2=\"340.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"40.0\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">0</text><text x=\"190.0\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">5,000</text><text x=\"340.0\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">10,000</text><line x1=\"220.0\" y1=\"10\" x2=\"220.0\" y2=\"62\" stroke=\"#e07b00\" stroke-width=\"3\"/><polygon points=\"213.0,56 227.0,56 220.0,68\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">It is about <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate the arrow.",
+    "ell": "Frame: “It is closer to ___. It is about ___.”",
+    "tier2": "Forced choice first: 5,000 or 10,000."
+   }
+  }
+ ]
+}
