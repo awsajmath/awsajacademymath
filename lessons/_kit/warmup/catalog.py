@@ -24,7 +24,9 @@ ROOT = os.path.dirname(os.path.dirname(KIT))
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '_cache')
 BANKS = ['cpv', 'addsub', 'muldiv', 'fdp', 'measure', 'geometry', 'stats', 'algebra']
 STRAND_BANK = {'Counting and Place Value': 'cpv', 'Addition and Subtraction': 'addsub',
-               'Multiplication, Division, Operations': 'muldiv', 'Fractions, Decimals and Percentages': 'fdp',
+               'Multiplication, Division, Operations': 'muldiv', 'Multiplication and Division': 'muldiv',
+               'Operations and Algebra': 'muldiv',      # main split the strand in two (Dec); the bank stays muldiv (algebra titles: ALGEBRA)
+               'Fractions, Decimals and Percentages': 'fdp',
                'Measurement': 'measure', 'Geometry': 'geometry', 'Statistics and Data': 'stats'}
 BANK_NAME = {'cpv': 'Counting and Place Value', 'addsub': 'Addition and Subtraction', 'muldiv': 'Multiplication and Division',
              'fdp': 'Fractions, Decimals and Percentages', 'measure': 'Measurement', 'geometry': 'Geometry',
