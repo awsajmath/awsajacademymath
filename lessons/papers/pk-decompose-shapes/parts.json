@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-decompose-shapes",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-decompose-shapes/exit.json"
+   }
+  }
+ ]
+}

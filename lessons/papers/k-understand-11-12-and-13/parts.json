@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-understand-11-12-and-13/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 11,

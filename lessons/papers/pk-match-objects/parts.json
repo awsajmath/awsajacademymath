@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-match-objects/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 9,

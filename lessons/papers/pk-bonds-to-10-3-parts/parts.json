@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-bonds-to-10-3-parts/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 11,

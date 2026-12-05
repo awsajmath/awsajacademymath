@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-20-30-40-and-50/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 11,
