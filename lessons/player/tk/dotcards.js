@@ -57,13 +57,18 @@
       if (pa.some(x => Number.isFinite(x) && A.hit(x))) cfg.hideP = true;
       return cfg;
     },
-    // Show steps: two colours: count the red, count on the blue, then how many; one colour: count the dots
+    // Show steps (Tim, 4 Dec): one dot a step (2 a step when there are many), lit, with the count so far; two colors count
+    // the red, then count on the blue; the last step lights How many? with the answer
     steps(ctx) {
       const s = ctx.s, n = s.n, [a, b] = parts(s); if (!n) return [];
-      const list = (x, y) => { const l = []; for (let v = x + 1; v <= y; v++) l.push(v); return l.join(', '); };
-      if (s.two && a && b) return [{ say: `Count the red: ${list(0, a)}`, run: () => { } }, { say: `Count on the blue: ${list(a, n)}`, run: S => { S.rev.p = true; } },
-        { say: `${a} and ${b} make ${n}`, run: S => { S.rev.n = true; } }];
-      return [{ say: `Count the dots: ${list(0, n)}`, run: () => { } }, { say: `There ${n === 1 ? 'is 1 dot' : `are ${n} dots`}`, run: S => { S.rev.n = true; } }];
+      const two = s.two && a && b, red = [], blue = [], out = [], D = is => is.map(i => `[data-dot="${i}"] .dc-d`);
+      for (let i = 0; i < n; i++) (two && s.p[i] ? blue : red).push(i);
+      const per = n + 1 > 10 ? 2 : 1;
+      let c = 0;
+      for (let j = 0; j < red.length; j += per) { const g = red.slice(j, j + per); c += g.length; out.push({ say: two ? `${c} red.` : `${c}.`, hi: D(g), run: null }); }
+      for (let j = 0; j < blue.length; j += per) { const g = blue.slice(j, j + per); c += g.length; out.push({ say: `${c - a} blue. ${a} + ${c - a} = ${c}.`, hi: D(g), run: S => { if (c === n) S.rev.p = true; } }); }
+      out.push({ say: two ? `${a} and ${b} make ${n}.` : `There ${n === 1 ? 'is 1 dot' : `are ${n} dots`}.`, hi: '[data-q="n"] rect', run: S => { S.rev.n = true; S.rev.p = true; } });
+      return out;
     },
     summary: ctx => { const s = ctx.s; return { n: s.n, layout: s.lay, two: s.two, parts: parts(s), covered: !!ctx.cov, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {

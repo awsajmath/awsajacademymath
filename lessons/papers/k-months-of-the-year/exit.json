@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Months of the year",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Months_of_the_year-exit-1",
+   "n": 1,
+   "prompt": "Circle the month after May.",
+   "kind": "text",
+   "answer_line": "June March",
+   "read_aloud": "Say: \"Circle the month after May.\" Point to the picture.",
+   "ccss": "K.CC.A.1 (readiness)",
+   "source_lesson": {
+    "title": "Months of the year",
+    "url": "lessons/k-months-of-the-year/",
+    "problem": "Exit 1"
+   },
+   "answer": "June",
+   "answer_full": "June",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 546 74\" width=\"546\" height=\"74\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"89.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">April</text><rect data-cell=\"0\" x=\"188\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"273.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">May</text><rect data-cell=\"0\" x=\"372\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"457.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">June</span><span class=\"ch\">March</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the month after.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Months_of_the_year-exit-2",
+   "n": 2,
+   "prompt": "Circle the missing month.",
+   "kind": "text",
+   "answer_line": "November September",
+   "read_aloud": "Say: \"Circle the missing month.\" Point to the picture.",
+   "ccss": "K.CC.A.1 (readiness)",
+   "source_lesson": {
+    "title": "Months of the year",
+    "url": "lessons/k-months-of-the-year/",
+    "problem": "Exit 2"
+   },
+   "answer": "November",
+   "answer_full": "November",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 546 74\" width=\"546\" height=\"74\"><rect x=\"4\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"89.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">October</text><rect x=\"188\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"372\" y=\"4\" width=\"170\" height=\"66\" rx=\"10\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"457.0\" y=\"47.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">December</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">November</span><span class=\"ch\">September</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find a missing month.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

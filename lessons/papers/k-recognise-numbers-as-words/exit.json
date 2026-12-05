@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize numbers as words",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Recognise_numbers_as_words-exit-1",
+   "n": 1,
+   "prompt": "Write the numeral for each word.",
+   "kind": "text",
+   "answer_line": "eight ___\nthree ___",
+   "read_aloud": "Say: \"Write the numeral for each word.\"",
+   "ccss": "K.CC.A.3, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Recognize numbers as words",
+    "url": "lessons/k-recognise-numbers-as-words/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 · 3",
+   "answer_full": "8 · 3",
+   "work": "<p class=\"frame\">eight <span class=\"box\"></span></p><p class=\"frame\">three <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write numerals.",
+    "say": "“Read it yourself. Write the numeral.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the grid. Find the word in the grid and read the numeral above it."
+   }
+  },
+  {
+   "id": "K_Recognise_numbers_as_words-exit-2",
+   "n": 2,
+   "prompt": "Circle the word for 5.",
+   "kind": "text",
+   "answer_line": "four five nine",
+   "read_aloud": "Say: \"Circle the word for 5.\"",
+   "ccss": "K.CC.A.3, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Recognize numbers as words",
+    "url": "lessons/k-recognise-numbers-as-words/",
+    "problem": "Exit 2"
+   },
+   "answer": "five",
+   "answer_full": "five",
+   "work": "<p class=\"choices\"><span class=\"ch\">four</span><span class=\"ch\">five</span><span class=\"ch\">nine</span></p>",
+   "teacher": {
+    "introduce": "In this problem we circle the word for 5.",
+    "say": "“Read it yourself. Circle the word.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the grid. Find the word in the grid and read the numeral above it."
+   }
+  }
+ ]
+}

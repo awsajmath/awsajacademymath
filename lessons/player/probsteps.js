@@ -1,0 +1,1252 @@
+/* probsteps: step by step on the problem (Tim, 4-5 Dec; handoff/player-requests/PROBSTEPS_SPEC.md, part 1).
+   A "Steps" button on each lesson problem that has steps. Each press of Next shows the next step: one small idea, a
+   visual change on the problem (hops on a number line, a highlighted place, a column step, a filled bar, circled
+   groups, a clock hand, coins added up) and the step's note under it. Earlier steps stay, muted; the last step states
+   the answer. Multi-part problems: one number line per part, the result carried down, part tabs across the top
+   (handoff/mockups/multistep/B-with-A-tabs.png). Color key: lessons/player/PROBSTEPS.md.
+   Where the steps come from, best first:
+     1. the Regenerate engine's own steps for THIS problem (regen_matches.json gives the type; the slide's numbers are
+        put into the engine's values and the problem it builds is checked against the slide: same numbers, same signs);
+     2. the lesson's warm-up / homework papers (lessons/papers/<slug>/*.json steps_detail), when an item is this problem;
+     3. the lesson guide's "How to do it" list for this problem (its own numbers);
+     4. a worked example of the same kind from the engine (Regen.example), shown in the pop-up and labeled as an example.
+   Where it plays: in place over the problem when the problem is big enough on screen for the picture, a note and the
+   buttons (400 x 300 px or more: a one-problem slide, a Check or Exit box on most screens); else (fast facts, warm-up
+   boxes, You Do list rows, small screens) a full-screen pop-up with Back / Step N of M / Next and Close; either one scrolls when the steps are taller than the room, and each Next / Back scrolls the
+   current step into view.
+   Hooks for later parts: window event 'probsteps:step' {problem, part, step, total} on every step change, and
+   window.AwsajSteps = {open, next, back, startOver, close, state, has, list, sheet}.
+   Part 3: the Guide panel follows the steps (each step's SAY / ASK / LOOK FOR; guide3.js draws them): stepGuide(),
+   AwsajSteps.guide(q), current(), go(k).
+   Part 2: the PDF (sheet) view's Steps buttons (the matching slide problem in the pop-up) and the pen on the steps (ink
+   per step, kept for the session); see the sections below and lessons/player/PROBSTEPS.md. */
+(function () {
+  'use strict';
+  if (window.AwsajSteps) return;
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
+  const L = window.LESSON || {};
+  const TOUCH = 46;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const icon = n => { const I = window.AwsajIcons; return I && I.has && I.has(n) ? I.svg(n, { cls: 'lu' }) : ''; };
+
+  /* ---------------------------------------------------------------- colors: one per role (PROBSTEPS.md) */
+  const C = {
+    given: '#1565C0',          // the numbers given in the problem (grid blue x): + underline
+    now: '#C98A00', nowFill: '#FFE08A', nowText: '#6E4300',   // the step shown now: gold, thick, "now" marker
+    res: '#2E7D32',            // the running result and the answer: green, bold, boxed
+    carry: '#D32F2F',          // carried / exchanged amounts (grid red y): small circled digit, "exchange" label
+    done: '#5F6B7A',           // earlier steps: gray, thinner (text stays AA)
+    line: '#222', soft: '#E9EDF3',
+    part: ['#6A1B9A', '#00737D', '#8E3B00']   // Part 1, 2, 3 (tabs filled, part lines)
+  };
+  const PLACE = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands'];
+  const PLACE_SHORT = ['O', 'T', 'H', 'Th', 'TTh', 'HTh'];
+
+  /* ---------------------------------------------------------------- text helpers */
+  const NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?';
+  const NUM_RE = new RegExp(NUM, 'g');
+  const nums = s => (String(s || '').match(NUM_RE) || []).map(x => +x.replace(/,/g, ''));
+  const fmt = n => { if (n == null || isNaN(n)) return ''; const r = Math.round(n * 1000) / 1000, s = String(Math.abs(r)), [w, d] = s.split('.');
+    return (r < 0 ? '−' : '') + w.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (d ? '.' + d : ''); };
+  const normOps = s => String(s || '').replace(/[−–]/g, '-').replace(/×/g, '*').replace(/÷/g, '/').replace(/(\d)\s*[xX]\s*(\d)/g, '$1 * $2');
+  const clean = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, ' ').trim();
+  const words = s => new Set(String(s || '').toLowerCase().match(/[a-z']+/g) || []);
+  const OPW = { '+': 'add', '-': 'take away', '*': 'multiply', '/': 'divide' };
+  const OPS = { '+': '+', '-': '−', '*': '×', '/': '÷' };
+  const calc = (a, op, b) => op === '+' ? a + b : op === '-' ? a - b : op === '*' ? a * b : b ? a / b : NaN;
+  const near = (a, b) => Math.abs(a - b) < 1e-9;
+
+  // equations "a op b (op c) = r" (any operand may be the blank □), in reading order
+  const EQ_RE = new RegExp(`(${NUM}|□)\\s*([-+*/])\\s*(${NUM}|□)(?:\\s*([-+*/])\\s*(${NUM}|□))?\\s*=\\s*(${NUM}|□)`, 'g');
+  const EX_RE = new RegExp(`(?:^|[^\\d.,])(${NUM})\\s+([-+*/])\\s+(${NUM})(?:\\s+([-+*/])\\s+(${NUM}))?(?![\\d])`, 'g');
+  const nv = x => x === '□' || x == null ? null : +String(x).replace(/,/g, '');
+  function equations(s) {
+    const t = normOps(s), out = []; let m; EQ_RE.lastIndex = 0;
+    while ((m = EQ_RE.exec(t))) out.push({ a: nv(m[1]), op: m[2], b: nv(m[3]), op2: m[4] || null, c: nv(m[5]), r: nv(m[6]) });
+    return out;
+  }
+  function expressions(s) {
+    const t = normOps(s), out = []; let m; EX_RE.lastIndex = 0;
+    while ((m = EX_RE.exec(t))) out.push({ a: nv(m[1]), op: m[2], b: nv(m[3]), op2: m[4] || null, c: nv(m[5]), r: null });
+    return out;
+  }
+  // solve one equation (fill the blank or the result); null if it does not add up
+  function solve(e) {
+    const q = Object.assign({}, e);
+    if (q.op2) {
+      if ([q.a, q.b, q.c].some(x => x == null)) return null;
+      const r1 = calc(q.a, q.op, q.b), r = calc(r1, q.op2, q.c);
+      if (q.r != null && !near(q.r, r)) return null; q.r = r; q.r1 = r1; return q;
+    }
+    const miss = [q.a, q.b, q.r].filter(x => x == null).length; if (miss > 1) return null;
+    if (q.r == null) q.r = calc(q.a, q.op, q.b);
+    else if (q.a == null) { q.a = q.op === '+' ? q.r - q.b : q.op === '-' ? q.r + q.b : q.op === '*' ? q.r / q.b : q.r * q.b; q.blank = 'a'; }
+    else if (q.b == null) { q.b = q.op === '+' ? q.r - q.a : q.op === '-' ? q.a - q.r : q.op === '*' ? q.r / q.a : q.a / q.r; q.blank = 'b'; }
+    if (!isFinite(q.r) || !isFinite(q.a) || !isFinite(q.b)) return null;
+    if (!near(calc(q.a, q.op, q.b), q.r)) return null;
+    return q;
+  }
+
+  // the answer itself, without its working: "277 · 277 − 40 = 237 dirhams (...)" -> "237 dirhams"
+  function ansCore(a) {
+    let t = clean(a).replace(/^answer:\s*/i, '').split(/\s*[(;]/)[0].trim();
+    const seg = t.split(/\s*·\s*/); t = seg[seg.length - 1];
+    if (/=/.test(t) && !/^[^=]*[<>]/.test(t)) t = t.slice(t.lastIndexOf('=') + 1).trim();
+    return t;
+  }
+  /* ---------------------------------------------------------------- the model: what the visual shows */
+  // src: { prompt (text, blanks as □), answer (text), steps: [{text, change}], kind (paper item kind), type (engine type) }
+  function buildModel(src) {
+    const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
+    const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
+    const allLow = all.toLowerCase();
+    const type = src.type || '';
+    // clock
+    const tm = /(\d{1,2}):(\d{2})/.exec(A) || /(\d{1,2}):(\d{2})/.exec(S);
+    if (src.kind === 'time' || (tm && /clock|time|o'clock|half past|quarter/.test(allLow)) || /o'clock|half past|quarter (past|to)/.test(low)) {
+      let h = null, mi = null;
+      if (tm) { h = +tm[1]; mi = +tm[2]; }
+      else { const w = /(\d{1,2})\s*o'clock/.exec(allLow), hp = /half past (\d{1,2})/.exec(allLow), qp = /quarter past (\d{1,2})/.exec(allLow), qt = /quarter to (\d{1,2})/.exec(allLow);
+        if (w) { h = +w[1]; mi = 0; } else if (hp) { h = +hp[1]; mi = 30; } else if (qp) { h = +qp[1]; mi = 15; } else if (qt) { h = (+qt[1] + 11) % 12 || 12; mi = 45; } }
+      if (h != null) return { kind: 'clock', h: h % 12 || 12, m: mi };
+    }
+    // coins: several amounts with a money unit
+    const cm = [...P.matchAll(/(\d+)\s*(?:dh|dirhams?|fils|¢|cents?|p\b)/gi)].map(x => +x[1]);
+    if ((src.kind === 'money' || /\bcoins?\b|count the money|how much money|notes and coins/.test(low)) && cm.length >= 2 && !/spend|spends|spent|gets|change/.test(low)) return { kind: 'coins', coins: cm, unit: (/(dh|dirham|fils|¢|cent|p\b)/i.exec(P) || ['', ''])[1] };
+    // fractions
+    const fr = /(\d+)\s*\/\s*(\d+)/.exec(P) || /(\d+)\s*\/\s*(\d+)/.exec(A);
+    const ofm = /(?:of|×)\s*(\d+)/.exec(P);
+    const fword = /\b(half|halves|third|quarter|fourth|fifth|sixth|eighth|tenth)s?\b/.exec(low);
+    if (/^fractions_(of_amount|whole)$/.test(type) || (fr && +fr[2] <= 12 && +fr[2] > 0 && !/\d\s*\/\s*\d+\s*=\s*\d/.test(normOps(P).replace(/\s/g, ' ')) && /fraction|shade|of|part|whole|\/|equal/.test(low)) || (fword && /shade|part|whole|of \d/.test(low))) {
+      let n = fr ? +fr[1] : 1, d = fr ? +fr[2] : ({ half: 2, halves: 2, third: 3, quarter: 4, fourth: 4, fifth: 5, sixth: 6, eighth: 8, tenth: 10 })[fword && fword[1]] || 2;
+      const fr2 = fr ? new RegExp('(\\d+)\\s*\\/\\s*' + d + '\\D[^]*?(\\d+)\\s*\\/\\s*' + d).exec(P) : null;
+      if (d <= 12 && n <= d * 3) {
+        const of = ofm && /\bof\b/.test(low) ? +ofm[1] : null;
+        return { kind: 'bar', n, d, of: of && of % d === 0 ? of : null, add: fr2 && /\+/.test(P) ? +fr2[2] : null, ans: nums(A)[0] };
+      }
+    }
+    // equations: from the problem, then the steps, then the answer
+    const fromP = equations(P).map(solve).filter(Boolean), fromS = equations(S).map(solve).filter(Boolean), fromA = equations(A).map(solve).filter(Boolean);
+    const exP = expressions(P).map(solve).filter(Boolean);
+    // steps that work column by column ("Ones: 5 + 7 = 12") are not the whole problem
+    const colSteps = src.steps.some(s => /^(ones|tens|hundreds|thousands)\b|column/i.test(s.text));
+    const fromSw = colSteps ? [] : fromS;
+    let eqs = fromP.length ? fromP : exP.length ? exP : fromA.length ? fromA : fromSw;
+    // two independent sides then a sign: Part 1 the left, Part 2 the right, then Check
+    const signAns = /[<>=]/.exec(A + ' ' + (src.steps.length ? src.steps[src.steps.length - 1].text + ' ' + src.steps[src.steps.length - 1].change : ''));
+    if (/write <, > or =|<, > or =|compare/i.test(P) && fromS.length >= 2 && !fromP.length) {
+      const [l, r] = fromS; return { kind: 'parts', parts: [partOf(l, type, colSteps), partOf(r, type, colSteps)], check: { a: l.r, b: r.r, sign: l.r > r.r ? '>' : l.r < r.r ? '<' : '=' } };
+    }
+    // a chain: a op b op c, or two equations where the second starts from the first's result
+    const three = eqs.find(e => e.op2) || fromSw.find(e => e.op2);
+    if (three && three.op === three.op2 && (three.op === '+' || three.op === '-') && [three.a, three.b, three.c].every(Number.isInteger) && !nums(S).some(x => near(x, three.r1))) {
+      // one line, two jumps (300 + 90 + 2: +90 then +2) when the steps never stop at the middle result
+      const p1 = hopsPart({ a: three.a, op: three.op, b: three.b, r: three.r1 }), p2 = hopsPart({ a: three.r1, op: three.op2, b: three.c, r: three.r });
+      return { kind: 'parts', parts: [{ vis: 'hops', start: three.a, hops: p1.hops.concat(p2.hops), ans: three.r, end: three.r, op: three.op, eq: three }] };
+    }
+    if (three) return { kind: 'parts', parts: [partOf({ a: three.a, op: three.op, b: three.b, r: three.r1 }, type, colSteps), partOf({ a: three.r1, op: three.op2, b: three.c, r: three.r }, type, colSteps)] };
+    // the steps split the problem's own jump (25 + 7: 25 + 5 = 30, 30 + 2 = 32): one line with the steps' jumps
+    if (eqs[0] && !eqs[0].op2 && (eqs[0].op === '+' || eqs[0].op === '-') && fromSw.length >= 2 && eqs !== fromSw) {
+      const e = eqs[0], ch = []; let x = e.blank === 'a' ? null : e.a;
+      for (const f of fromSw) { if (x != null && near(f.a, x) && f.op === e.op) { ch.push({ from: x, to: f.r, size: f.b }); x = f.r; } }
+      if (ch.length >= 2 && near(x, e.r) && Number.isInteger(e.a) && Number.isInteger(e.r) && Math.max(e.a, e.r) < 1000)
+        return { kind: 'parts', parts: [{ vis: 'hops', start: e.a, hops: ch, ans: e.r, end: e.r, op: e.op, eq: e }] };
+    }
+    if (fromSw.length >= 2 && ((!fromP.length && !exP.length) || (fromP.length === 1 && near(fromSw[0].a, fromP[0].a) && near(fromSw[0].b, fromP[0].b) && fromSw[0].op === fromP[0].op))) { const e1 = fromSw[0], e2 = fromSw.find((e, i) => i > 0 && (near(e.a, e1.r) || near(e.b, e1.r)) && !near(e.r, e1.r) && !near(e.r, e1.a) && !near(e.r, e1.b));   // not the inverse check (335 + 185 = 520)
+      if (e2) return { kind: 'parts', parts: [partOf(e1, type, colSteps), partOf(near(e2.a, e1.r) ? e2 : { a: e1.r, op: e2.op, b: e2.a, r: e2.r }, type, colSteps)] }; }
+    if (eqs.length) { const e = eqs[0]; const p = partOf(e, type, colSteps); if (p) return { kind: 'parts', parts: [p] }; }
+    // more / less than
+    const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
+    if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
+    // rounding
+    const rd = /round(?:ed)?\s+(\d[\d,]*)\s+to\s+the\s+nearest\s+(10|100|1,?000|ten|hundred|thousand)/i.exec(P) || /(\d[\d,]*)\s+to\s+the\s+nearest\s+(10|100|1,?000|ten|hundred|thousand)/i.exec(S);
+    if (rd) { const n = nv(rd[1]), p = ({ ten: 10, hundred: 100, thousand: 1000 })[rd[2].toLowerCase()] || nv(rd[2]); const lo = Math.floor(n / p) * p;
+      return { kind: 'round', n, p, lo, hi: lo + p, ans: n - lo >= p / 2 ? lo + p : lo }; }
+    const pn = nums(P), an = nums(A);
+    // a counting sequence: equal jumps between the numbers shown
+    if (pn.length >= 3) { const d = pn[1] - pn[0]; if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
+      return { kind: 'parts', parts: [{ vis: 'hops', start: pn[0], hops: pn.slice(1).map((x, i) => ({ from: pn[i], to: x, size: d })), ans: pn[pn.length - 1] + d, seq: true, op: d > 0 ? '+' : '-' }] }; }
+    // compare / order: the numbers in a place-value chart
+    const ints = arr => [...new Set(arr.filter(x => Number.isInteger(x) && x < 1e6))];
+    let cmpNums = ints(pn).filter(x => x >= 10); if (cmpNums.length < 2) cmpNums = ints(nums(A + ' ' + S)).filter(x => x >= 10).slice(0, 4);
+    if (/compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
+      return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
+    // place value: one number (tens and ones, partition, digit value, write the number)
+    if (/tens|ones|hundreds|thousands|digit|value|partition|write the number|place/.test(allLow)) {
+      const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
+      if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000 };
+    }
+    // counting objects
+    const last = src.steps.length ? nums(src.steps[src.steps.length - 1].text + ' ' + src.steps[src.steps.length - 1].change) : [];
+    const cnt = an[0] != null ? an[0] : last[last.length - 1];
+    if (/how many|count/.test(low) && cnt != null && Number.isInteger(cnt) && cnt > 0 && cnt <= 40) return { kind: 'count', n: cnt };
+    // otherwise: the problem's numbers as boxes, each lit when its step uses it
+    const chips = ints(pn.length ? pn : nums(S)).slice(0, 8);
+    return { kind: 'chips', list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
+  }
+  // one part (one equation): which picture fits it
+  function partOf(e, type, colSteps) {
+    if (!e || e.a == null || e.b == null || e.r == null) return null;
+    const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
+    if ((op === '+' || op === '-') && int) {
+      const col = colSteps || /column/.test(type || '') || (a >= 100 && b >= 100) || Math.max(a, b) >= 1000;
+      if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
+      return hopsPart(e);
+    }
+    if (op === '*' && int) {
+      if ([10, 100, 1000].includes(b) || [10, 100, 1000].includes(a)) return { vis: 'shift', a: [10, 100, 1000].includes(b) ? a : b, k: [10, 100, 1000].includes(b) ? b : a, r, op };
+      if (r <= 60 && Math.min(a, b) <= 12) return { vis: 'groups', g: a, each: b, r, op, blank: e.blank };
+      if (a <= 12 && b <= 12 * 10 && r <= 1000) return { vis: 'hops', start: 0, hops: Array.from({ length: a }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, a, b };
+      return { vis: 'column', a, op, b, r };
+    }
+    if (op === '/' && int) {
+      if (a <= 60 && b <= 12) return { vis: 'groups', g: r, each: b, r, op, total: a, blank: e.blank };
+      if (r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, a, b, div: true };
+    }
+    return { vis: 'eq', a, op, b, r };
+  }
+  // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
+  function hopsPart(e) {
+    let { a, op, b, r, blank } = e;
+    let start = a, sign = op === '+' ? 1 : -1, amount = b;
+    if (blank === 'b') { amount = Math.abs(r - a); sign = r >= a ? 1 : -1; }
+    if (blank === 'a') { start = op === '+' ? b : r; amount = op === '+' ? r - b : a - r; sign = op === '+' ? 1 : 1; if (op === '-') { start = r; } }
+    const chunks = []; let rest = Math.abs(amount), p = Math.pow(10, Math.max(0, String(Math.floor(rest)).length - 1));
+    if (rest <= 10) chunks.push(rest);
+    else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
+    // bridge through a ten (68 + 6: +2 then +4) when a one-digit jump crosses a ten
+    if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
+      if (d > 0 && d < chunks[0] && start % 10 !== 0) { chunks.splice(0, 1, d, chunks[0] - d); } }
+    const hops = []; let x = start;
+    chunks.forEach(c => { hops.push({ from: x, to: x + sign * c, size: c }); x += sign * c; });
+    return { vis: 'hops', start, hops, ans: blank ? (blank === 'a' ? a : b) : r, end: x, op: sign > 0 ? '+' : '-', blank, eq: e };
+  }
+
+  /* ---------------------------------------------------------------- which step shows which change */
+  // each picture has an ordered list of events (one change each) with the numbers or words that name it; a step that
+  // names an event shows it; events no step names are spread between their neighbors; the answer is always last
+  function mentions(st) {
+    const t = (st.text || '') + ' ' + (st.change || '');
+    return { n: nums(t), w: words(t), t: t.toLowerCase() };
+  }
+  function assign(events, M, ms) {
+    let cur = 0;
+    const hit = (e, k) => e.keys.some(x => typeof x === 'number' ? ms[k].n.some(y => near(y, x)) : ms[k].t.includes(x));
+    events.forEach(e => { e.step = null; if (e.final) return;
+      for (let k = cur; k < M; k++) { if (k === M - 1 && M > 1 && !e.lastOk && !e.optional) break; if (hit(e, k)) { e.step = k; cur = k; break; } }
+      // a place no step names is not lit at all (a chart: only the places the steps talk about)
+      if (e.step == null && e.optional) { e.step = Infinity; e.named = false; } });
+    // spread the unnamed ones between the named ones
+    let i = 0;
+    while (i < events.length) {
+      if (events[i].step != null || events[i].final) { i++; continue; }
+      let j = i; while (j < events.length && events[j].step == null && !events[j].final) j++;
+      const prev = i > 0 && events[i - 1].step != null, lo = prev ? events[i - 1].step : 0;
+      const hi = Math.max(lo, j < events.length && events[j].step != null && !events[j].final ? events[j].step : M - 1), n = j - i;
+      // after a named event: strictly between it and the next; from the start: from step 1 on
+      for (let q = 0; q < n; q++) events[i + q].step = Math.min(M - 1, Math.round(prev ? lo + (hi - lo) * (q + 1) / (n + 1) : lo + (hi - lo) * q / Math.max(1, n)));
+      i = j;
+    }
+    events.forEach(e => { if (e.final) e.step = M - 1; });
+    // never back in time
+    let m = 0; events.forEach(e => { if (e.optional && e.named === false) return; if (e.step < m) e.step = m; m = e.step; });
+    return events;
+  }
+
+  /* ---------------------------------------------------------------- the plan: model + steps -> per-step views */
+  function plan(model, steps) {
+    const M = steps.length, ms = steps.map(mentions), evs = [];
+    const add = (part, what, keys, extra) => evs.push(Object.assign({ part, what, keys: keys.filter(x => x != null && x !== '') }, extra || {}));
+    const parts = model.kind === 'parts' ? model.parts : [model];
+    parts.forEach((p, pi) => {
+      const v = p.vis || p.kind;
+      if (v === 'hops') {
+        add(pi, 'start', [p.start, 'start', 'find ' + p.start], { lastOk: false });
+        p.hops.forEach((h, hi) => add(pi, 'hop', [h.to, h.size !== 1 || p.hops.length === 1 ? h.size : null], { hop: hi, lastOk: pi < parts.length - 1 || model.check }));
+        if (pi < parts.length - 1 || model.check) add(pi, 'result', [p.hops.length ? p.hops[p.hops.length - 1].to : p.start], { lastOk: true });
+      } else if (v === 'column') {
+        const D = String(Math.max(p.a, p.b, p.r)).length;
+        add(pi, 'setup', ['line up', 'columns', 'column', 'under']);
+        for (let j = 0; j < D; j++) add(pi, 'col', [PLACE[j], j === 0 ? 'ones' : null], { col: j });
+      } else if (v === 'groups') {
+        const G = p.g;
+        for (let g = 0; g < G; g++) add(pi, 'group', [(g + 1) * p.each, g === 0 ? 'group' : null], { g });
+      } else if (v === 'shift') {
+        add(pi, 'digits', [p.a, 'digit']); add(pi, 'move', ['move', 'place', 'left', 'zero', '0']);
+      } else if (v === 'eq') {
+        add(pi, 'a', [p.a]); add(pi, 'b', [p.b]);
+      } else if (v === 'pv') {
+        const D = String(Math.max(...p.list)).length;
+        for (let j = D - 1; j >= 0; j--) add(pi, 'place', [PLACE[j]], { col: j, optional: true });
+      } else if (v === 'bar') {
+        add(pi, 'split', [p.d, 'equal', 'split', 'parts']); add(pi, 'shade', [p.n, 'shade', 'one part', p.of ? p.of / p.d : null]);
+        if (p.add) add(pi, 'shade2', [p.add, '+']);
+      } else if (v === 'round') {
+        add(pi, 'ends', [p.lo, p.hi, 'between']); add(pi, 'mark', [p.n]); add(pi, 'half', [p.lo + p.p / 2, 'halfway', 'half']);
+      } else if (v === 'count') {
+        const T = Math.ceil(p.n / 10); for (let t = 0; t < T; t++) add(pi, 'ten', [Math.min(p.n, (t + 1) * 10)], { t });
+      } else if (v === 'clock') {
+        add(pi, 'hour', ['hour', 'short', p.h]); add(pi, 'minute', ['minute', 'long', p.m || 'o\'clock']);
+      } else if (v === 'coins') {
+        let run = 0; p.coins.forEach((c, i) => { run += c; add(pi, 'coin', [run, i === 0 ? c : null], { i, run }); });
+      } else if (v === 'chips') {
+        p.list.forEach((x, i) => add(pi, 'chip', [x], { i }));
+      }
+    });
+    add(parts.length - 1 + (model.check ? 1 : 0), 'answer', [], { final: true });
+    assign(evs, M, ms);
+    return { model, parts, evs, ms, M };
+  }
+
+  /* ---------------------------------------------------------------- drawing (SVG, viewBox 1000 wide) */
+  const T = (x, y, s, o) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${o || ''}>${esc(s)}</text>`;
+  const roleTxt = (role) => role === 'now' ? ` fill="${C.nowText}" font-weight="700"` : role === 'res' ? ` fill="${C.res}" font-weight="700"` : role === 'given' ? ` fill="${C.given}" font-weight="700" text-decoration="underline"` : role === 'carry' ? ` fill="${C.carry}" font-weight="700"` : ` fill="${C.done}"`;
+  // a label in a rounded box (the current step: gold fill; the answer: green outline)
+  function tag(x, y, s, role, size) {
+    size = size || 30; const w = Math.max(size * 1.1, String(s).length * size * 0.6 + size * 0.7), h = size * 1.35;
+    const box = role === 'now' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="${C.nowFill}" stroke="${C.now}" stroke-width="3"/>`
+      : role === 'res' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="#fff" stroke="${C.res}" stroke-width="3.5"/>` : '';
+    return box + T(x, y, s, ` text-anchor="middle" font-size="${size}"` + roleTxt(role));
+  }
+  const svgOpen = (h, cls, label) => `<svg class="ps-svg ${cls || ''}" viewBox="0 0 1000 ${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(label || '')}" font-family="Lexend, Andika, sans-serif">`;
+
+  // a number line with hops; st: { done: [hop indexes], now: [hop indexes], showStart, startRole, endRole, lit: [numbers] }
+  function drawHops(p, st, color) {
+    const H = 230, vals = [p.start].concat(p.hops.map(h => h.to)), lo0 = Math.min(...vals), hi0 = Math.max(...vals);
+    let lo = lo0, hi = hi0; if (hi - lo < 4) { hi = lo + 4; }
+    const L0 = 50, R0 = 950, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
+    let s = svgOpen(H, 'ps-hops', 'number line');
+    s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
+    if (hi - lo <= 30 && Number.isInteger(lo)) for (let v = Math.ceil(lo); v <= hi; v++) s += `<line x1="${X(v)}" y1="${Y - 8}" x2="${X(v)}" y2="${Y + 8}" stroke="${C.line}" stroke-width="2"/>`;
+    const shown = new Set([p.start]);
+    p.hops.forEach((h, i) => {
+      const isNow = st.now.includes(i), isDone = st.done.includes(i); if (!isNow && !isDone) return;
+      shown.add(h.to);
+      const x1 = X(h.from), x2 = X(h.to), mx = (x1 + x2) / 2, w = Math.abs(x2 - x1), hgt = Math.min(110, 30 + w * 0.35);
+      const col = isNow ? C.now : color, sw = isNow ? 7 : 4;
+      s += `<path d="M${x1},${Y} Q${mx},${Y - hgt * 2} ${x2},${Y}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"${isNow ? '' : ' opacity=".75"'} class="ps-hop${isNow ? ' ps-now' : ''}"/>`;
+      // arrow head
+      const dir = x2 >= x1 ? 1 : -1;
+      s += `<path d="M${x2},${Y} l${-dir * 14},-12 M${x2},${Y} l${-dir * 2},-18" stroke="${col}" stroke-width="${sw - 1}" stroke-linecap="round" fill="none"/>`;
+      const lab = (p.op === '-' ? '−' : '+') + fmt(h.size);
+      s += isNow ? tag(mx, Y - hgt - 8, lab, 'now', 30) : T(mx, Y - hgt - 6, lab, ` text-anchor="middle" font-size="28" fill="${color}" font-weight="700"`);
+    });
+    // tick labels: the start (given), landings, the answer
+    const lastTo = p.hops.length ? p.hops[p.hops.length - 1].to : p.start;
+    const minGap = 70; let placed = [];
+    [...shown].sort((a, b) => a - b).forEach(v => {
+      const x = X(v);
+      let role = v === p.start && st.showStart ? (st.startRole || 'given') : 'done';
+      if (st.lit.some(y => near(y, v))) role = 'now';
+      if (st.final && near(v, lastTo)) role = 'res';
+      const dy = placed.some(px => Math.abs(px - x) < minGap) ? 44 : 0; placed.push(x);
+      s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
+      s += tag(x, Y + 52 + dy, fmt(v), role, 30);
+    });
+    return s + '</svg>';
+  }
+  // column method: digits in place columns, the current column lit, carries / exchanges in red
+  function drawColumn(p, st) {
+    const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
+    const H = 380; let s = svgOpen(H, 'ps-col', 'column method');
+    const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
+    const X = j => x0 + (D - 1 - j) * cw + cw / 2;
+    // place headers
+    for (let j = 0; j < D; j++) { const lit = st.now.includes(j);
+      if (lit) s += `<rect x="${X(j) - cw / 2 + 4}" y="20" width="${cw - 8}" height="${H - 40}" rx="12" fill="${C.nowFill}" stroke="${C.now}" stroke-width="4"/>`;
+      else if (st.done.includes(j)) s += `<rect x="${X(j) - cw / 2 + 4}" y="20" width="${cw - 8}" height="${H - 40}" rx="12" fill="${C.soft}"/>`;
+      s += T(X(j), 58, PLACE_SHORT[j], ` text-anchor="middle" font-size="28"` + roleTxt(lit ? 'now' : 'done')); }
+    // carries / exchanges for the columns done so far
+    let carry = 0; const top = String(p.a).split('').map(Number), A = [], out = [];
+    for (let j = 0; j < D; j++) A[j] = dig(p.a, j) || 0;
+    const ex = {};   // subtraction: exchanged columns
+    if (p.op === '-') { const a = A.slice(); for (let j = 0; j < D; j++) { const bj = dig(p.b, j) || 0; if (a[j] < bj) { let k = j + 1; while (k < D && a[k] === 0) k++; if (k < D) { a[k]--; for (let q = k - 1; q > j; q--) a[q] = 9 + (q === j ? 1 : 0); a[j] += 10; ex[j] = { from: k, a: a.slice() }; } } } }
+    for (let j = 0; j < D; j++) {
+      const shown = st.done.includes(j) || st.now.includes(j);
+      const aj = dig(p.a, j), bj = dig(p.b, j);
+      let res = null, c = 0;
+      if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
+      else { res = dig(p.r, j); }
+      if (shown) {
+        if (p.op === '+' && c && j + 1 < D) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '-' && ex[j]) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && (st.done.includes(+k) || st.now.includes(+k))))) {
+          s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) + 28, 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        }
+        if (res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
+      }
+      carry = c;
+    }
+    for (let j = 0; j < D; j++) { const aj = dig(p.a, j), bj = dig(p.b, j);
+      if (aj != null) s += T(X(j), 160, aj, ` text-anchor="middle" font-size="48"` + roleTxt('given'));
+      if (bj != null) s += T(X(j), 236, bj, ` text-anchor="middle" font-size="48"` + roleTxt('given')); }
+    s += T(x0 - cw / 2, 236, OPS[p.op], ` text-anchor="middle" font-size="48" fill="${C.line}"`);
+    s += `<line x1="${x0 - cw}" y1="262" x2="${x0 + D * cw}" y2="262" stroke="${C.line}" stroke-width="4"/>`;
+    out.forEach(([j, d]) => { const now = st.now.includes(j); s += T(X(j) - (String(d).length > 1 ? 20 : 0), 326, d, ` text-anchor="middle" font-size="48"` + roleTxt(st.final ? 'res' : now ? 'now' : 'res')); });
+    if (st.final) s += `<rect x="${x0 - 8}" y="280" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
+    return s + '</svg>';
+  }
+  // equal groups: dots in circles; each group circled at its step, the running count under it
+  function drawGroups(p, st) {
+    const G = p.g, E = p.each, per = Math.min(G, 6), rows = Math.ceil(G / per), gw = 1000 / per, H = rows * 170 + 70;
+    let s = svgOpen(H, 'ps-groups', 'equal groups');
+    for (let g = 0; g < G; g++) {
+      const cx = gw * (g % per) + gw / 2, cy = 90 + Math.floor(g / per) * 170, now = st.now.includes(g), done = st.done.includes(g);
+      const cols = Math.ceil(Math.sqrt(E)), r = Math.min(13, (gw - 50) / (cols * 3));
+      for (let i = 0; i < E; i++) { const dx = (i % cols - (cols - 1) / 2) * r * 2.6, dy = (Math.floor(i / cols) - (Math.ceil(E / cols) - 1) / 2) * r * 2.6;
+        s += `<circle cx="${(cx + dx).toFixed(1)}" cy="${(cy + dy).toFixed(1)}" r="${r.toFixed(1)}" fill="${now ? C.now : done ? C.given : '#B8C2CF'}"/>`; }
+      if (now || done) s += `<ellipse cx="${cx}" cy="${cy}" rx="${gw / 2 - 12}" ry="66" fill="none" stroke="${now ? C.now : C.done}" stroke-width="${now ? 6 : 3}"${now ? '' : ' stroke-dasharray="10 6"'}/>`;
+      if (now || done) s += tag(cx, cy + 100, fmt((g + 1) * E), st.final && g === G - 1 ? 'res' : now ? 'now' : 'done', 28);
+    }
+    return s + '</svg>';
+  }
+  // × 10, 100, 1000: the digits move left in a place chart
+  function drawShift(p, st) {
+    const D = String(p.r).length, cw = 110, x0 = 500 - D * cw / 2, H = 300; let s = svgOpen(H, 'ps-shift', 'place value chart');
+    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw; s += `<rect x="${x}" y="20" width="${cw}" height="${H - 40}" fill="#fff" stroke="#9AA5B4" stroke-width="2"/>` + T(x + cw / 2, 56, PLACE_SHORT[j], ` text-anchor="middle" font-size="28" fill="${C.done}"`); }
+    const row = (n, y, role) => { const t = String(n); for (let i = 0; i < t.length; i++) { const j = t.length - 1 - i, x = x0 + (D - 1 - j) * cw + cw / 2; s += T(x, y, t[i], ` text-anchor="middle" font-size="54"` + roleTxt(t[i] === '0' && role !== 'given' && i >= String(p.a).length ? 'carry' : role)); } };
+    row(p.a, 130, st.now.includes(0) ? 'now' : 'given');
+    if (st.done.includes(1) || st.now.includes(1) || st.final) { row(p.r, 230, st.final ? 'res' : 'now');
+      s += `<path d="M${x0 + D * cw - 30},150 q-${cw * 0.5},40 -${cw},50" fill="none" stroke="${C.now}" stroke-width="5"/>` + T(x0 + D * cw + 14, 190, '× ' + fmt(p.k), ` font-size="30"` + roleTxt('now')); }
+    return s + '</svg>';
+  }
+  // place-value chart: one row per number, the place shown now lit; base-ten blocks for one number under 1,000
+  function drawPV(p, st) {
+    const D = String(Math.max(...p.list)).length, cw = Math.min(150, 700 / D), x0 = 500 - D * cw / 2 + 60, rh = 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    let s = svgOpen(H, 'ps-pv', 'place value chart');
+    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = st.now.includes(j), done = st.done.includes(j);
+      s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
+      s += T(x + cw / 2, 50, PLACE[j], ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done')); }
+    // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
+    const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
+    if (st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+    p.list.forEach((n, i) => {
+      const t = String(n), y = 64 + (i + 1) * rh - 18, win = st.final && (ansN.includes(n) && p.list.length > 1);
+      if (st.final && p.list.length === 1) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+      if (win) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>` + T(x0 + D * cw + 24, y - 8, '✓', ` font-size="40" fill="${C.res}"`);
+      for (let k = 0; k < t.length; k++) { const j = t.length - 1 - k, x = x0 + (D - 1 - j) * cw + cw / 2;
+        s += T(x, y, t[k], ` text-anchor="middle" font-size="52"` + roleTxt(st.now.includes(j) ? 'now' : 'given')); }
+    });
+    if (p.list.length === 2 && st.final && p.sign) s += tag(x0 - 70, 64 + rh * 1.5 + 6, p.sign, 'res', 48);
+    if (p.blocks) {   // hundreds as flats, tens as rods, ones as cubes, under their columns
+      const n = p.list[0], by = 80 + p.list.length * rh + 30;
+      for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = st.now.includes(j) || st.done.includes(j) || st.final;
+        const col = st.now.includes(j) ? C.now : lit ? C.given : '#B8C2CF';
+        for (let q = 0; q < d; q++) {
+          if (j === 2) s += `<rect x="${x + 8 + (q % 3) * 14}" y="${by + Math.floor(q / 3) * 14}" width="${cw * 0.55}" height="${cw * 0.55}" fill="${col}" fill-opacity=".85" stroke="#fff" stroke-width="2"/>`;
+          else if (j === 1) s += `<rect x="${x + 8 + q * (cw - 16) / 9.5}" y="${by}" width="${Math.max(6, (cw - 16) / 12)}" height="140" rx="3" fill="${col}"/>`;
+          else if (j === 0) s += `<rect x="${x + 10 + (q % 3) * 30}" y="${by + Math.floor(q / 3) * 30}" width="24" height="24" rx="3" fill="${col}"/>`;
+        } }
+    }
+    return s + '</svg>';
+  }
+  // bar model: split into equal parts, parts shaded, the answer under it
+  function drawBar(p, st) {
+    const H = 230, x0 = 60, w = 880, pw = w / p.d; let s = svgOpen(H, 'ps-bar', 'bar model');
+    const split = st.reached('split'), sh = st.reached('shade'), sh2 = st.reached('shade2');
+    for (let i = 0; i < p.d; i++) {
+      const inA = i < p.n, inB = p.add && i >= p.n && i < p.n + p.add;
+      const fill = (inA && sh) ? (st.isNow('shade') ? C.nowFill : '#BBD3F2') : (inB && sh2) ? (st.isNow('shade2') ? C.nowFill : '#E7C7EF') : '#fff';
+      s += `<rect x="${x0 + i * pw}" y="40" width="${pw}" height="100" fill="${fill}" stroke="${split ? (st.isNow('split') ? C.now : C.line) : '#B8C2CF'}" stroke-width="${st.isNow('split') ? 5 : 3}"/>`;
+      if (p.of && st.reached('shade') && i === 0) s += T(x0 + pw / 2, 100, fmt(p.of / p.d), ` text-anchor="middle" font-size="32"` + roleTxt(st.isNow('shade') ? 'now' : 'given'));
+    }
+    s += `<rect x="${x0}" y="40" width="${w}" height="100" fill="none" stroke="${C.line}" stroke-width="5"/>`;
+    if (p.of) s += `<path d="M${x0},164 v16 h${w} v-16" fill="none" stroke="${C.given}" stroke-width="3"/>` + T(x0 + w / 2, 214, fmt(p.of), ` text-anchor="middle" font-size="30"` + roleTxt('given'));
+    else s += T(x0 + w / 2, 200, (sh ? (p.n + (sh2 && p.add ? p.add : 0)) : 0) + ' of ' + p.d + ' equal parts', ` text-anchor="middle" font-size="30"` + roleTxt(st.final ? 'res' : 'done'));
+    return s + '</svg>';
+  }
+  // rounding: the two tens (hundreds) either side, the number, halfway, the arrow to the nearest
+  function drawRound(p, st) {
+    const H = 230, L0 = 80, R0 = 920, X = v => L0 + (v - p.lo) / (p.hi - p.lo) * (R0 - L0), Y = 120;
+    let s = svgOpen(H, 'ps-round', 'number line');
+    s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
+    for (let i = 0; i <= 10; i++) { const x = L0 + i * (R0 - L0) / 10; s += `<line x1="${x}" y1="${Y - (i % 5 ? 8 : 14)}" x2="${x}" y2="${Y + (i % 5 ? 8 : 14)}" stroke="${C.line}" stroke-width="${i % 5 ? 2 : 4}"/>`; }
+    if (st.reached('ends')) { s += tag(L0, Y + 56, fmt(p.lo), st.final && p.ans === p.lo ? 'res' : st.isNow('ends') ? 'now' : 'done', 30) + tag(R0, Y + 56, fmt(p.hi), st.final && p.ans === p.hi ? 'res' : st.isNow('ends') ? 'now' : 'done', 30); }
+    if (st.reached('half')) s += `<line x1="${X(p.lo + p.p / 2)}" y1="${Y - 30}" x2="${X(p.lo + p.p / 2)}" y2="${Y + 30}" stroke="${st.isNow('half') ? C.now : C.done}" stroke-width="5" stroke-dasharray="8 6"/>` + T(X(p.lo + p.p / 2), Y + 56, 'halfway ' + fmt(p.lo + p.p / 2), ` text-anchor="middle" font-size="24"` + roleTxt(st.isNow('half') ? 'now' : 'done'));
+    if (st.reached('mark')) s += `<path d="M${X(p.n)},${Y - 12} l-12,-26 h24 z" fill="${C.given}"/>` + tag(X(p.n), Y - 50, fmt(p.n), st.isNow('mark') ? 'now' : 'given', 30);
+    if (st.final) { const x1 = X(p.n), x2 = X(p.ans); s += `<path d="M${x1},${Y - 6} Q${(x1 + x2) / 2},${Y - 110} ${x2},${Y - 6}" fill="none" stroke="${C.res}" stroke-width="6"/>`; }
+    return s + '</svg>';
+  }
+  // counting: dots in rows of 10, each row counted at its step, the running count beside it
+  function drawCount(p, st) {
+    const rows = Math.ceil(p.n / 10), H = rows * 70 + 30; let s = svgOpen(H, 'ps-count', 'counters');
+    for (let i = 0; i < p.n; i++) { const t = Math.floor(i / 10), now = st.now.includes(t), done = st.done.includes(t);
+      s += `<circle cx="${110 + (i % 10) * 64 + (i % 10 >= 5 ? 20 : 0)}" cy="${50 + t * 70}" r="24" fill="${now ? C.now : done ? C.given : '#B8C2CF'}"/>`; }
+    for (let t = 0; t < rows; t++) if (st.now.includes(t) || st.done.includes(t)) s += tag(880, 60 + t * 70, fmt(Math.min(p.n, (t + 1) * 10)), st.final && t === rows - 1 ? 'res' : st.now.includes(t) ? 'now' : 'done', 30);
+    return s + '</svg>';
+  }
+  // clock: the hour hand, then the minute hand, then the time
+  function drawClock(p, st) {
+    const H = 330, cx = 500, cy = 165, R = 140; let s = svgOpen(H, 'ps-clock', 'clock');
+    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${C.line}" stroke-width="6"/>`;
+    for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; s += T(cx + Math.sin(a) * (R - 30), cy - Math.cos(a) * (R - 30) + 11, i, ` text-anchor="middle" font-size="30"` + (i === p.h && st.reached('hour') ? roleTxt('given') : ' fill="#222"')); }
+    const hand = (ang, len, col, w) => `<line x1="${cx}" y1="${cy}" x2="${(cx + Math.sin(ang) * len).toFixed(1)}" y2="${(cy - Math.cos(ang) * len).toFixed(1)}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+    const ha = ((p.h % 12) + (p.m || 0) / 60) * Math.PI / 6, ma = (p.m || 0) * Math.PI / 30;
+    s += hand(ha, R * 0.5, st.reached('hour') ? (st.isNow('hour') ? C.now : C.given) : '#B8C2CF', 12);
+    s += hand(ma, R * 0.8, st.reached('minute') ? (st.isNow('minute') ? C.now : C.given) : '#B8C2CF', 7);
+    s += `<circle cx="${cx}" cy="${cy}" r="9" fill="#222"/>`;
+    if (st.final) s += tag(cx + R + 110, cy + 10, p.h + ':' + String(p.m || 0).padStart(2, '0'), 'res', 40);
+    return s + '</svg>';
+  }
+  // coins: each coin lights as it is added; the running total hops along a number line (mockup C)
+  function drawCoins(p, st) {
+    const n = p.coins.length, cw = Math.min(170, 900 / n), H = 400; let s = svgOpen(H, 'ps-coins', 'coins');
+    const lit = p.coins.map((c, i) => st.now.includes(i) ? 'now' : st.done.includes(i) ? 'done' : 'off');
+    p.coins.forEach((c, i) => { const x = 500 - n * cw / 2 + cw * i + cw / 2, r = cw * 0.4, L = lit[i];
+      s += `<circle cx="${x}" cy="90" r="${r}" fill="${L === 'now' ? C.nowFill : L === 'done' ? '#E3EEFB' : '#EEE'}" stroke="${L === 'now' ? C.now : L === 'done' ? C.given : '#999'}" stroke-width="${L === 'now' ? 8 : 5}"/>` + T(x, 102, c + (p.unit ? ' ' + p.unit : ''), ` text-anchor="middle" font-size="${Math.min(32, r * 0.7)}" font-weight="700" fill="#111"`); });
+    let run = 0; const hops = p.coins.map(c => { const h = { from: run, to: run + c, size: c }; run += c; return h; });
+    s += drawHops({ start: 0, hops, op: '+' }, { done: hops.map((h, i) => i).filter(i => lit[i] === 'done'), now: hops.map((h, i) => i).filter(i => lit[i] === 'now'), showStart: true, startRole: 'done', lit: [], final: st.final }, C.given).replace('<svg ', '<svg y="170" height="230" width="1000" ');
+    return s + '</svg>';
+  }
+  // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
+  function drawChips(p, st) {
+    const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
+    p.list.forEach((x, i) => { const cx = 500 - n * cw / 2 + cw * i + cw / 2, now = st.now.includes(i) || st.lit.some(y => near(y, x)), done = st.done.includes(i);
+      s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="${now ? C.nowFill : '#fff'}" stroke="${now ? C.now : done ? C.done : C.given}" stroke-width="${now ? 6 : 3}"/>` + T(cx, 90, fmt(x), ` text-anchor="middle" font-size="${Math.min(44, cw / (String(x).length * 0.62 + 0.5))}"` + roleTxt(now ? 'now' : 'given')); });
+    const cx = 500 - n * cw / 2 + cw * (n - 1) + cw / 2;
+    s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="#fff" stroke="${st.final ? C.res : '#9AA5B4'}" stroke-width="${st.final ? 6 : 3}" stroke-dasharray="${st.final ? '' : '10 8'}"/>`;
+    if (st.final) s += T(cx, 90, String(p.ans).replace(/^answer:\s*/i, '').slice(0, 14), ` text-anchor="middle" font-size="${Math.min(40, (cw - 20) / Math.max(1, Math.min(14, String(p.ans).length) * 0.55))}"` + roleTxt('res'));
+    else s += T(cx, 90, '?', ` text-anchor="middle" font-size="44" fill="${C.done}"`);
+    return s + '</svg>';
+  }
+  // one equation in boxes (when no other picture fits): a, the sign, b, = and the result
+  function drawEq(p, st) {
+    return drawChips({ list: [p.a, p.b], ans: fmt(p.r) }, st).replace('ps-chips', 'ps-eq');
+  }
+
+  // the view at step k: one picture per part (earlier parts muted, the current part lit), the notes so far
+  function partState(pl, pi, k) {
+    const evs = pl.evs.filter(e => e.part === pi);
+    const done = [], now = [], key = e => e.hop != null ? e.hop : e.col != null ? e.col : e.g != null ? e.g : e.t != null ? e.t : e.i != null ? e.i : e.what;
+    // a step with no change of its own keeps the last change lit (it talks about the same thing)
+    const last = k < pl.M - 1 && !pl.evs.some(e => e.step === k && !e.final) ? evs.reduce((m, e) => e.step < k && e.step > m ? e.step : m, -1) : -2;
+    evs.forEach(e => { if (e.step === k || e.step === last) now.push(key(e)); else if (e.step < k) done.push(key(e)); });
+    const reached = w => evs.some(e => e.what === w && e.step <= k) || k === pl.M - 1, isNow = w => evs.some(e => e.what === w && e.step === k);
+    const startEv = evs.find(e => e.what === 'start');
+    return { done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n,
+      showStart: true, startRole: startEv && startEv.step === k ? 'now' : pi > 0 ? 'res' : 'given' };   // a later part starts from the result carried down
+  }
+  function partOfStep(pl, k) {
+    const at = pl.evs.filter(e => e.step === k && !e.final);
+    if (at.length) return at[0].part;
+    const before = pl.evs.filter(e => e.step < k && !e.final); if (before.length) { const e = before[before.length - 1]; return e.part; }
+    if (k === pl.M - 1) return pl.parts.length - 1 + (pl.model.check ? 1 : 0);
+    return 0;
+  }
+  function drawPart(p, st, color) {
+    const v = p.vis || p.kind;
+    if (v === 'hops') return drawHops(p, st, color);
+    if (v === 'column') return drawColumn(p, st);
+    if (v === 'groups') return drawGroups(p, st);
+    if (v === 'shift') return drawShift(p, st);
+    if (v === 'pv') return drawPV(p, st);
+    if (v === 'bar') return drawBar(p, st);
+    if (v === 'round') return drawRound(p, st);
+    if (v === 'count') return drawCount(p, st);
+    if (v === 'clock') return drawClock(p, st);
+    if (v === 'coins') return drawCoins(p, st);
+    if (v === 'eq') return drawEq(p, st);
+    return drawChips(p, st);
+  }
+  const partTitle = (p) => p && p.a != null && p.op ? `${fmt(p.a)} ${OPS[p.op]} ${fmt(p.b)}` : p && p.start != null && p.hops ? `${fmt(p.start)} ${p.op === '-' ? '−' : '+'} ${fmt(Math.abs((p.end != null ? p.end : p.ans) - p.start))}` : '';
+  const partWord = p => (p && p.op && OPW[p.op]) || (p && p.vis === 'hops' ? 'count on' : 'work it out');
+
+  // a note's numbers in their role colors (given blue + underline, the answer green on the last step)
+  function noteHTML(text, given, ansNums, last, carry) {
+    return esc(text).replace(new RegExp(NUM, 'g'), (m, at, all) => { const v = +m.replace(/,/g, '');
+      const unit = /^\s*(ones?|tens?|hundreds?|thousands?)\b/.test(all.slice(at + m.length));
+      if (last && ansNums.some(a => near(a, v))) return `<b class="ps-r-res">${m}</b>`;
+      if (carry && unit && /exchange|regroup|carry|carried|become|make/i.test(text) && !given.some(g => near(g, v))) return `<b class="ps-r-carry">${m}</b>`;
+      if (given.some(g => near(g, v))) return `<b class="ps-r-given">${m}</b>`;
+      return m; });
+  }
+
+  /* ---------------------------------------------------------------- the problems on the page (as regenbtns.js places them, plus the warm-up boxes) */
+  let P = null, GP = {};
+  const QK = { prereq: 'pre', ido: 'ido', wedo: 'wedo', youdo: 'youdo', exit: 'exit' };
+  function places() {
+    const secs = P.slides, at = {};
+    const bar = s => { const b = s.querySelector(':scope > .bar'); return b ? b.textContent.trim() : ''; };
+    const keys = p => Object.keys(GP).filter(k => k.startsWith(p + '-')).map(k => +k.split('-')[1]).sort((a, b) => a - b);
+    const num = (k, pre) => { const m = new RegExp('^' + pre + ' (\\d+)').exec((GP[k] || {}).label || ''); return m ? +m[1] - 1 : -1; };
+    const sl = (sec, extra) => secs.filter(s => s.dataset.sec === sec && (!extra || extra(s)));
+    const ansOf = (sec, sel, i) => { const a = sl(sec, s => s.querySelector('.aval'))[0]; const c = a ? a.querySelectorAll(sel)[i] : null; return c ? (c.querySelector('.aval') || {}).textContent || '' : ''; };
+    const wm = sl('Warm-up', s => s.querySelector('.wcell') && !s.querySelector('.aval'))[0];
+    const wc = wm ? [...wm.querySelectorAll('.wcell')] : [], wk = keys('warm');
+    if (wc.length && wc.length === wk.length) wk.forEach((n, i) => { at['warm-' + n] = { el: wc[i], kind: 'cell', ans: ansOf('Warm-up', '.acell', i) }; });
+    const chk = sl('Check', s => s.querySelector('.ccell') && !s.querySelector('.aval'))[0];
+    const cells = chk ? [...chk.querySelectorAll('.cgrid > .ccell')] : [], pre = keys('pre');
+    if (cells.length && cells.length === pre.length) pre.forEach((n, i) => { at['pre-' + n] = { el: cells[i], kind: 'cell', ans: ansOf('Check', '.acell, .ccell', i) }; });
+    [['ido', 'I Do'], ['wedo', 'We Do']].forEach(([part, sec]) => {
+      const ss = sl(sec, s => s.querySelector(':scope > .badge.pb')), ks = keys(part);
+      if (ss.length === ks.length) ks.forEach((n, i) => { at[part + '-' + n] = { el: ss[i], kind: 'slide' }; });
+    });
+    const yl = sl('You Do', s => s.querySelector('.ylist') && !s.querySelector('.ylist.ans'))[0];
+    const ya = sl('You Do', s => s.querySelector('.ylist.ans'))[0];
+    const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [], yas = ya ? [...ya.querySelectorAll('.ylist.ans > li')] : [];
+    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s)));
+    const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
+    yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
+      if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row', ans: yas[i] ? (yas[i].querySelector('.a') || {}).textContent || '' : '', tpl: [...yl.querySelectorAll('template.ypop')][i] };
+      else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });
+    const ex = Object.keys(GP).filter(k => k.startsWith('exit-') && /^Exit \d+/.test(GP[k].label));
+    const es = sl('Exit')[0], eb = es ? [...es.querySelectorAll('.egrid > .ecell')] : [];
+    if (eb.length === ex.length) ex.forEach(k => { at['exit-' + k.split('-')[1]] = { el: eb[num(k, 'Exit')], kind: 'cell' }; });
+    const extra = sl('You Do', s => /^Extra Practice/.test(bar(s)));
+    const xp = Object.keys(GP).filter(k => /^Extra Practice \d+/.test(GP[k].label));
+    if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
+      if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
+    return at;
+  }
+  // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
+  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
+  function textOf(el) {
+    if (!el) return '';
+    const c = el.cloneNode(true);
+    c.querySelectorAll('.sbox, .jbox, .kd').forEach(b => b.replaceWith(' □ '));
+    c.querySelectorAll(SKIP).forEach(x => x.remove());
+    return clean(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|\s)\d{1,2}\.(?=\s)/g, ' ').replace(/\s+/g, ' ').trim();   // no list numbers ("1.")
+  }
+  // the steps the lesson guide gives for this problem ("How to do it")
+  function guideSteps(q) {
+    const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
+    if (!m) return null;
+    const li = [...m[1].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => clean(x[1])).filter(Boolean);
+    return li.length ? li.map(t => ({ text: t, change: '' })) : null;
+  }
+
+  /* ---------------------------------------------------------------- the lesson's papers (warm-up, homework, exit) */
+  let papers = null;
+  const normP = s => clean(s).replace(/□/g, ' ').replace(/[−–]/g, '-').replace(/×/g, 'x').replace(/÷/g, '/').replace(/\s+/g, ' ').replace(/[ .]+$/, '').trim().toLowerCase();
+  function loadPapers() {
+    if (papers) return papers;
+    const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1];
+    papers = (async () => {
+      const out = new Map();
+      // only a lesson page has a parts.json (the paper player, lessons/paper/, does not: a 404 is a console error there)
+      if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
+      try {
+        const r = await fetch(DIR + '../papers/' + slug + '/parts.json'); if (!r.ok) return out;
+        const d = await r.json(), files = [];
+        (d.parts || []).forEach(pt => Object.values(pt.levels || {}).forEach(f => files.push(f)));
+        for (const f of [...new Set(files)]) {
+          try { const rr = await fetch(DIR + '../../' + f.replace(/^\//, '')); if (!rr.ok) continue; const pj = await rr.json();
+            const items = pj.items || [].concat(...(pj.sections || []).map(s => s.items || []));
+            items.forEach(it => { const st = paperSteps(it); if (st && it.prompt) { const k = normP(it.prompt); if (k.length >= 3 && /\d/.test(k) && !out.has(k)) out.set(k, { item: it, steps: st, file: f }); } });
+          } catch (e) { }
+        }
+      } catch (e) { }
+      return out;
+    })();
+    return papers;
+  }
+  function paperSteps(it) {
+    if (Array.isArray(it.steps_detail) && it.steps_detail.length) return it.steps_detail.map(s => stepOf(s));
+    if (Array.isArray(it.steps) && it.steps.length) return it.steps.map(s => typeof s === 'string' ? { text: s.replace(/\s*\(([^)]*)\)\s*$/, ''), change: (/\(([^)]*)\)\s*$/.exec(s) || ['', ''])[1] } : stepOf(s));
+    return null;
+  }
+
+  // one step (PAPER_ITEM_FORMAT steps: do / change / say / light; part 3 adds ask and look for the Guide panel):
+  // look is a string (what is right) or {right, mistake}
+  function stepOf(s) {
+    s = s || {};
+    const o = { text: s.text || s.do || '', change: s.change || '', say: s.say || '' };
+    if (s.ask) o.ask = String(s.ask);
+    const lk = s.look || s.look_for;
+    if (lk) o.look = typeof lk === 'string' ? { right: lk, mistake: '' } : { right: String(lk.right || ''), mistake: String(lk.mistake || '') };
+    return o;
+  }
+
+  /* ---------------------------------------------------------------- the engine: this problem's own steps */
+  // put the slide's numbers into the engine's values for this type, and keep the build that shows the same numbers and
+  // signs as the slide (so the steps are this problem's own). It runs in a worker with a time limit: some values the
+  // engine was never meant to get (two equal numbers to compare, a jump of 0) make it loop.
+  function invertIn(Rg, type, params, hostText) {
+    const NUMR = /\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g;
+    const nums = s => (String(s || '').match(NUMR) || []).map(x => +x.replace(/,/g, ''));
+    const normOps = s => String(s || '').replace(/[−–]/g, '-').replace(/×/g, '*').replace(/÷/g, '/').replace(/(\d)\s*[xX]\s*(\d)/g, '$1 * $2');
+    const clean = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+    const SKIPV = /^(ctx|seed|layout|pic|tier|form|kind|show|labels|id|wrong|why|obj|story)$/;
+    const SWAP = [['+', '−'], ['+', '-'], ['more', 'less'], ['up', 'down'], ['×', '÷'], ['greater', 'less']];
+    const target = nums(hostText.replace(/□/g, ' ')).filter(x => x < 1e7);
+    if (!target.length || target.length > 7) return null;
+    const sig = s => normOps(s).replace(/□/g, ' ').match(/[-+*/<>=]/g) || [];
+    const tsig = sig(hostText).join(''), tkey = target.slice().sort((a, b) => a - b).join(',');
+    let v0; try { v0 = Rg.generate(type, params, 'same', 'v1').values; } catch (e) { return null; }
+    if (!v0 || typeof v0 !== 'object') return null;
+    const leaves = [], strs = [];
+    Object.keys(v0).forEach(k => { if (SKIPV.test(k)) return; const v = v0[k];
+      if (typeof v === 'number' && Math.abs(v) < 1e7) leaves.push([k]);
+      else if (Array.isArray(v) && v.length <= 6 && v.every(x => typeof x === 'number')) v.forEach((x, i) => leaves.push([k, i]));
+      else if (typeof v === 'string' && SWAP.some(p => p.includes(v))) strs.push(k); });
+    if (!leaves.length || leaves.length > target.length + 1 || leaves.length > 6) return null;
+    const pool = [...new Set(target)], count = {}; target.forEach(x => { count[x] = (count[x] || 0) + 1; });
+    // assignments that use each slide number no more often than the slide shows it come first
+    const tries = []; const perm = (n, pre) => { if (tries.length > 3000) return; if (pre.length === n) { tries.push(pre); return; } for (const x of pool) perm(n, pre.concat(x)); };
+    perm(leaves.length, []);
+    const fair = t => { const c = {}; return t.every(x => (c[x] = (c[x] || 0) + 1) <= count[x]); };
+    tries.sort((a, b) => fair(b) - fair(a));
+    const strCombos = [[]]; strs.forEach(k => { const a = SWAP.find(p => p.includes(v0[k])); const n = strCombos.length; for (let i = 0; i < n; i++) a.forEach(x => strCombos.push(strCombos[i].concat(x))); });
+    for (const sc of strCombos.filter(c => c.length === strs.length)) for (const t of tries) {
+      const v = JSON.parse(JSON.stringify(v0));
+      leaves.forEach((lf, i) => { if (lf.length === 1) v[lf[0]] = t[i]; else v[lf[0]][lf[1]] = t[i]; });
+      strs.forEach((k, i) => { v[k] = sc[i]; });
+      let p; try { p = Rg.build(type, params, v); } catch (e) { continue; }
+      if (!p || !p.steps || !p.steps.length) continue;
+      const shown = clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ') + ' ' + (p.focus || ''));
+      if (nums(shown).filter(x => x < 1e7).sort((a, b) => a - b).join(',') !== tkey) continue;
+      if (sig(shown).join('') !== tsig) continue;
+      return { answer: String(p.answer == null ? '' : p.answer), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '', ask: s.ask || '', look: s.look || s.look_for || null })) };   // runs in the worker: stepOf is not there
+    }
+    return null;
+  }
+  const ENGINE_FILES = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js'];
+  let workerURL = null;
+  function ownProblem(m, hostText) {
+    return new Promise(res => {
+      let w;
+      try {
+        if (!workerURL) {
+          const base = new URL(DIR + '../regen/', location.href).href;
+          const src = `self.window = self; importScripts(${ENGINE_FILES.map(f => JSON.stringify(base + f)).join(',')});\n` +
+            `const invertIn = ${invertIn.toString()};\nonmessage = e => { let r = null; try { r = invertIn(self.Regen, e.data.type, e.data.params, e.data.text); } catch (x) { } postMessage(r); };`;
+          workerURL = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
+        }
+        w = new Worker(workerURL);
+      } catch (e) { return res(null); }
+      const done = r => { clearTimeout(t); try { w.terminate(); } catch (e) { } res(r); };
+      const t = setTimeout(() => done(null), 4000);
+      w.onmessage = e => done(e.data || null); w.onerror = () => done(null);
+      w.postMessage({ type: m.type, params: m.params, text: hostText });
+    });
+  }
+
+  /* ---------------------------------------------------------------- each problem: its steps */
+  const S = { list: [], byQ: {}, open: null };
+  async function resolve(it) {
+    if (it.data) return it.data;
+    const text = it.text = textOf(it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el);
+    const ans = it.ans || (it.el.querySelector('.answer') || {}).textContent || '';
+    let src = null;
+    if (it.m) { const p = await ownProblem(it.m, text).catch(() => null);
+      if (p) src = { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type }; }
+    if (!src && it.paper) src = { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind };
+    if (!src && it.guide) src = { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' };
+    if (!src && it.m) {
+      try { const Rg = await window.AwsajRegen.engine(); const p = Rg.example(it.m.type, it.m.params, 'v1');
+        src = { from: 'example', label: 'Worked example like this one', prompt: clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ')), answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type, example: true };
+      } catch (e) { }
+    }
+    if (!src || !src.steps || !src.steps.length) return null;
+    // one idea per step: the step's words, its number change beside them
+    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: String(s.text || s.do || '').trim(), change: String(s.change || '').trim() })).filter(s => s.text || s.change);
+    // the last step states the answer: when its words do not give it, the answer goes beside them
+    const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
+    if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
+      if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g)))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
+    const model = buildModel(src);
+    it.data = { src, model, plan: plan(model, src.steps) };
+    return it.data;
+  }
+
+  /* ---------------------------------------------------------------- the buttons */
+  function btn() {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'rgb-b ps-btn';
+    b.title = 'Steps: show how to solve this problem, one step at a time'; b.setAttribute('aria-label', b.title);
+    b.innerHTML = icon('list-ordered') + '<span class="rgb-c">Steps</span>';
+    ['pointerdown', 'mousedown', 'touchstart'].forEach(t => b.addEventListener(t, e => e.stopPropagation(), { passive: true }));
+    return b;
+  }
+  function placeButton(it) {
+    const b = btn(); it.btn = b;
+    b.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); open(it.q); });
+    const rc = it.m && it.m.cl;
+    if (rc) { rc.insertBefore(b, rc.firstChild); rc.classList.add('ps-in'); return; }
+    // no Regenerate buttons here: our own corner, the same look and place
+    const c = document.createElement('div'); c.className = 'psb psb-' + it.kind; c.dataset.q = it.q;
+    ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => c.addEventListener(t, e => e.stopPropagation(), { passive: t !== 'click' }));
+    c.appendChild(b); it.cl = c;
+    it.el.appendChild(c); it.el.classList.add('ps-host', 'ps-host-' + it.kind);
+  }
+  // own corners: 46 px on screen whatever the slide's scale; on a one-problem slide under the title bar
+  function sizeOwn() {
+    if (!P || P.nav.mode() !== 'slides') return;
+    const sec = P.slides[P.nav.cur()]; if (!sec) return;
+    sec.querySelectorAll('.psb').forEach(c => {
+      const b = c.querySelector('.rgb-b'), r = b.getBoundingClientRect(); if (!r.width) return;
+      const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
+      if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
+      if (c.classList.contains('psb-slide')) { const bar = sec.querySelector(':scope > .bar'); const t = (bar ? bar.offsetTop + bar.offsetHeight + 14 : 40) + 'px'; if (c.style.top !== t) c.style.top = t; }
+      if (c.classList.contains('psb-cell')) c.parentElement.style.setProperty('--psw', Math.round(TOUCH * u + 18 * u) + 'px');
+    });
+    if (S.open && S.open.mode === 'inplace') sizeLayer(S.open);
+  }
+
+  /* ---------------------------------------------------------------- playing the steps */
+  function stageScale(el) { const r = el.getBoundingClientRect(); return el.offsetWidth ? r.width / el.offsetWidth : 1; }
+  // in place needs room on screen for the picture, a note and the buttons; a smaller problem (fast facts, a list row) pops up
+  const SMALL_W = 400, SMALL_H = 300;
+  async function open(q, opts) {
+    opts = opts || {};
+    // the PDF (sheet) view: the problem's matching slide problem (the same key as the sheet's data-q), else one built
+    // from the sheet problem's own data; always in the pop-up, over the sheet (which stays as it is under it)
+    const sheet = P.nav.mode() === 'sheet';
+    const it = S.byQ[q] || (sheet ? sheetItem(q) : null); if (!it) return false;
+    if (S.open) close(true);
+    // show the problem's slide first (the API may open a problem on another slide)
+    if (!sheet && it.el.closest('section') && P.nav.mode() === 'slides') { const si = P.slides.indexOf(it.el.closest('section')); if (si >= 0 && si !== P.nav.cur()) { P.nav.go(si); await new Promise(r => setTimeout(r, 300)); } }
+    const wb = sheet ? opts.btn || null : it.btn;
+    if (wb) wb.classList.add('ps-wait');
+    const data = await resolve(it).catch(e => { console.warn('probsteps', e); return null; });
+    if (wb) wb.classList.remove('ps-wait');
+    if (!data) { try { P.nav.toast('No steps for this problem yet.'); } catch (e) { } return false; }
+    if (S.open) close(true);
+    const r = it.el.getBoundingClientRect();
+    const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
+    const mode = sheet ? 'popup' : opts.mode || (data.src.example || small ? 'popup' : 'inplace');
+    const sb = document.getElementById('sheet');
+    const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
+      sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
+    build(st);
+    show(st, opts.step != null ? opts.step : 0);
+    document.body.classList.add('ps-open');
+    document.body.classList.toggle('ps-inplace', mode === 'inplace');
+    return true;
+  }
+  function build(st) {
+    const { it, data } = st, multi = data.plan.parts.length > 1 || data.model.check;
+    const box = document.createElement('div');
+    box.className = 'ps-layer ps-' + st.mode + (multi ? ' ps-multi' : '');
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Steps for this problem');
+    const title = (GP[it.q] || {}).label ? String(GP[it.q].label).replace(/\s*★+$/, '') : 'This problem';
+    const tabs = multi ? `<div class="ps-tabs" role="tablist">${data.plan.parts.map((p, i) => `<span class="ps-tab" data-p="${i}" style="--pc:${C.part[i % 3]}"><span class="ps-tick" aria-hidden="true">✓</span>Part ${i + 1}: ${esc(partWord(p))}</span>`).join('')}${data.model.check ? `<span class="ps-tab ps-tab-check" data-p="${data.plan.parts.length}">Check</span>` : ''}</div>` : '';
+    box.innerHTML = `<div class="ps-head"><span class="ps-t">${esc(data.src.label)} <small>${esc(title)}</small></span>${st.mode === 'popup' ? `<button type="button" class="ps-x" title="Close (Esc)">${icon('x')}<span>Close</span></button>` : ''}</div>` +
+      tabs + `<div class="ps-scroll"><div class="ps-q"></div><div class="ps-parts"></div><ol class="ps-notes"></ol></div>` +
+      `<div class="ps-ctl"><button type="button" class="ps-back" title="Back a step (←)">${icon('chevron-left')}<span>Back</span></button><span class="ps-of" aria-live="polite"></span>` +
+      `<button type="button" class="ps-next" title="Next step (→)"><span>Next</span>${icon('chevron-right')}</button><button type="button" class="ps-over" title="Start over">${icon('rotate-ccw')}<span>Start over</span></button>` +
+      (st.mode === 'inplace' ? `<button type="button" class="ps-x" title="Close (Esc)">${icon('x')}<span>Close</span></button>` : '') + `</div>`;
+    ['pointerdown', 'mousedown', 'touchstart', 'click', 'dblclick'].forEach(t => box.addEventListener(t, e => e.stopPropagation(), { passive: t !== 'click' }));
+    box.querySelector('.ps-back').onclick = () => back();
+    box.querySelector('.ps-next').onclick = () => next();
+    box.querySelector('.ps-over').onclick = () => startOver();
+    box.querySelectorAll('.ps-x').forEach(b => { b.onclick = () => close(); });
+    // the problem line: its words with the given numbers marked; its picture small beside them
+    const given = nums(data.src.prompt);
+    const qline = box.querySelector('.ps-q');
+    qline.innerHTML = `<span class="ps-qt">${noteHTML(data.src.prompt.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)}</span>`;
+    if (!data.src.example) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+      if (pic) { const c = pic.cloneNode(true); c.removeAttribute('id'); c.classList.add('ps-qpic'); qline.appendChild(c); } }
+    st.box = box; st.given = given;
+    // Back / Step N of M / Next / Start over (/ Close) in the title bar: the pen menus that float above the toolbar (the
+    // A+ pen menu, Magic color's colors) never cover them
+    const head = box.querySelector('.ps-head'); head.insertBefore(box.querySelector('.ps-ctl'), head.querySelector('.ps-x'));
+    if (st.mode === 'popup') {
+      const pop = document.createElement('div'); pop.id = 'pspop'; pop.appendChild(box);
+      if (st.from === 'sheet') pop.classList.add('ps-from-sheet');
+      document.body.appendChild(pop); st.pop = pop; placePop(st);
+    } else {
+      it.el.appendChild(box); it.el.classList.add('ps-playing');
+      sizeLayer(st);
+    }
+    bindStepInk(st);
+  }
+  // the pop-up leaves the toolbar at the bottom free (the pens, Magic color, Clear work over the steps), and the classic
+  // top bar (it sits above the pop-up)
+  function placePop(st) {
+    if (!st || !st.pop) return;
+    let bot = 0, top = 0;
+    ['#apbar', '#sbar', '#bar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+      const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
+      if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
+      else if (r.bottom >= innerHeight - 2 && r.top > innerHeight / 2) bot = Math.max(bot, innerHeight - r.top); });
+    const b = Math.round(bot) + 'px', t = Math.round(top) + 'px';
+    if (st.pop.style.bottom !== b) st.pop.style.bottom = b;
+    if (st.pop.style.top !== t) st.pop.style.top = t;
+  }
+
+  /* ---------------------------------------------------------------- pen ink on the steps (PROBSTEPS_SPEC "Pen on the steps")
+     A canvas over the steps' picture and notes (inside the scrolling part, so the marks scroll with them), above the
+     animation. Each step keeps its own ink: Next / Back show that step's marks; the toolbar's Clear and Undo act on the
+     step shown now (player.js inkApi.override). The marks stay for the problem for this session (sessionStorage).
+     Magic color (magic.js) colors the step's picture; those colors are kept per step too (in memory). */
+  const INK_K = 'awsajSteps:ink:' + (L.id || location.pathname);
+  const INK = (() => { try { return JSON.parse(sessionStorage.getItem(INK_K) || '{}') || {}; } catch (e) { return {}; } })();
+  const saveInk = () => { try { sessionStorage.setItem(INK_K, JSON.stringify(INK)); } catch (e) { } };
+  const MGC = {};                                   // Magic color: the step's picture with its colors, per problem and step
+  const inkOf = st => (INK[st.it.q] = INK[st.it.q] || {});
+  const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
+  function bindStepInk(st) {
+    const api = P.inkApi; if (!api || !api.bind) return;
+    const sc = st.box.querySelector('.ps-scroll'), cv = document.createElement('canvas');
+    cv.className = 'ps-ink'; cv.setAttribute('aria-hidden', 'true'); cv._lw = LW; cv._lh = LW;
+    sc.appendChild(cv); st.cv = cv;
+    const get = () => inkOf(st)[st.k] || [], set = l => { inkOf(st)[st.k] = l; }, redraw = () => paintInk(st);
+    try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
+    if (api.override) api.override({ get, set, redraw, save: saveInk });
+  }
+  function sizeInk(st) {
+    const cv = st && st.cv; if (!cv || !cv.isConnected) return;
+    const sc = cv.parentElement;
+    cv.style.height = '0px';
+    const w = sc.clientWidth, h = Math.max(sc.scrollHeight, sc.clientHeight);
+    cv.style.width = w + 'px'; cv.style.height = h + 'px';
+    cv._lw = LW; cv._lh = Math.max(1, Math.round(LW * h / Math.max(1, w)));
+    try { P.inkApi.size(cv); } catch (e) { }
+    paintInk(st);
+  }
+  function paintInk(st) { if (st && st.cv) { try { P.inkApi.paint(st.cv, inkOf(st)[st.k] || []); } catch (e) { } } }
+  // the step being left: its Magic colors are kept (the picture is drawn again for each step)
+  function keepColors(st) {
+    if (st.shown == null || !st.box) return;
+    const wrap = st.box.querySelector('.ps-parts'), mg = (MGC[st.it.q] = MGC[st.it.q] || {});
+    if (wrap.querySelector('[data-mg-c], [data-mg="cell"]')) mg[st.shown] = wrap.innerHTML; else delete mg[st.shown];
+  }
+  // in place: the layer covers the problem (a one-problem slide: below its title bar); buttons 46 px on screen
+  function sizeLayer(st) {
+    const { it, box } = st, k = stageScale(it.el) || 1;
+    box.style.setProperty('--psu', (1 / k).toFixed(4));
+    if (it.kind === 'slide') { const bar = it.el.querySelector(':scope > .bar'); box.style.top = (bar ? bar.offsetTop + bar.offsetHeight : 0) + 'px'; }
+    // the words' size follows the problem's size (a box is smaller than a slide)
+    const w = it.el.offsetWidth; box.style.setProperty('--psf', Math.max(18, Math.min(34, w / 44)).toFixed(1) + 'px');
+  }
+  function show(st, k) {
+    const { data, box } = st, pl = data.plan, M = pl.M;
+    k = Math.max(0, Math.min(M - 1, k)); st.k = k;
+    const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
+    // the pictures: one per part, up to the current part (a later part shows from its first step)
+    const wrap = box.querySelector('.ps-parts'); let h = '';
+    pl.parts.forEach((p, i) => {
+      const first = pl.evs.filter(e => e.part === i && !e.final).reduce((m, e) => Math.min(m, e.step), Infinity);
+      if (i > 0 && first > k && i > part) return;
+      const stt = partState(pl, i, k), cur = i === Math.min(part, pl.parts.length - 1) && part < pl.parts.length;
+      const col = pl.parts.length > 1 ? C.part[i % 3] : C.given;
+      h += `<div class="ps-part${cur ? ' ps-cur' : ' ps-was'}" data-p="${i}" style="--pc:${col}">` +
+        (pl.parts.length > 1 ? `<div class="ps-pt">Part ${i + 1}: ${esc(partTitle(p))}</div>` : '') +
+        `<div class="ps-vis" data-vis="${esc(p.vis || p.kind)}">${drawPart(p, stt, col)}</div>` +
+        (pl.parts.length > 1 && i < pl.parts.length - 1 && stt.reached('result') && pl.evs.some(e => e.part === i && e.what === 'result' && e.step <= k) ? `<div class="ps-carry">carry ${fmt(p.ans != null ? (p.end != null ? p.end : p.ans) : p.r)} down</div>` : '') + `</div>`;
+    });
+    if (pl.model.check && part >= pl.parts.length) {
+      const c = pl.model.check; h += `<div class="ps-part ps-cur ps-check" data-p="${pl.parts.length}"><div class="ps-pt">Check</div><div class="ps-vis" data-vis="compare">${drawChips({ list: [c.a, c.b], ans: `${fmt(c.a)} ${c.sign} ${fmt(c.b)}` }, { now: [0, 1], done: [], lit: [], final: k === M - 1 })}</div></div>`;
+    }
+    keepColors(st);
+    const mg = MGC[st.it.q] || {};
+    wrap.innerHTML = mg[k] || h; st.shown = k;
+    // the notes: earlier ones muted, this one marked (its numbers in their colors)
+    box.querySelector('.ps-notes').innerHTML = data.src.steps.slice(0, k + 1).map((s, i) => {
+      const last = i === M - 1;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${noteHTML(s.text, st.given, ansNums, last, true)}</span>${s.change ? `<span class="ps-c">${noteHTML(s.change, st.given, ansNums, last, true)}</span>` : ''}</li>`;
+    }).join('');
+    box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
+    box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
+    box.querySelector('.ps-back').disabled = k === 0;
+    box.querySelector('.ps-next').disabled = k === M - 1;
+    box.dataset.step = String(k + 1);
+    sizeInk(st);
+    requestAnimationFrame(() => { sizeInk(st); into(st); });
+    const gl = stepGuide(data)[k] || {};
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
+  }
+  // the current step's picture and note in view (smoothly)
+  function into(st) {
+    const sc = st.box.querySelector('.ps-scroll'); if (!sc) return;
+    const note = sc.querySelector('.ps-note.ps-now'), vis = sc.querySelector('.ps-part.ps-cur') || sc.querySelector('.ps-part:last-child');
+    if (!note) return;
+    const k = stageScale(sc) || 1, sr = sc.getBoundingClientRect();
+    const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), bot = note.getBoundingClientRect().bottom;
+    const relTop = (top - sr.top) / k + sc.scrollTop, relBot = (bot - sr.top) / k + sc.scrollTop, h = sc.clientHeight;
+    let want = sc.scrollTop;
+    if (relBot - relTop <= h - 8) { if (relTop < sc.scrollTop) want = relTop - 4; else if (relBot > sc.scrollTop + h) want = relBot - h + 4; }
+    else want = relBot - h + 4;                     // taller than the room: the note (and as much of the picture as fits)
+    if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
+  }
+  function next() { if (S.open && S.open.k < S.open.data.plan.M - 1) show(S.open, S.open.k + 1); return state(); }
+  function back() { if (S.open && S.open.k > 0) show(S.open, S.open.k - 1); return state(); }
+  function startOver() { if (S.open) show(S.open, 0); return state(); }
+  function close(quiet) {
+    const st = S.open; if (!st) return false;
+    S.open = null;
+    keepColors(st); saveInk();
+    try { if (P.inkApi && P.inkApi.override) P.inkApi.override(null); } catch (e) { }
+    st.box.remove(); if (st.pop) st.pop.remove();
+    st.it.el.classList.remove('ps-playing');
+    document.body.classList.remove('ps-open', 'ps-inplace');
+    if (st.from === 'sheet') {
+      // back to the sheet at the same page and scroll (its pen marks were never touched)
+      const sb = document.getElementById('sheet');
+      if (sb && st.sheetPos && (sb.scrollTop !== st.sheetPos[0] || sb.scrollLeft !== st.sheetPos[1])) { sb.scrollTop = st.sheetPos[0]; sb.scrollLeft = st.sheetPos[1]; }
+      if (!quiet && st.sheetBtn && st.sheetBtn.offsetParent) { try { st.sheetBtn.focus({ preventScroll: true }); } catch (e) { } }
+    } else if (!quiet && st.it.btn && st.it.btn.offsetParent) { try { st.it.btn.focus({ preventScroll: true }); } catch (e) { } }
+    window.dispatchEvent(new CustomEvent('probsteps:close', { detail: { problem: st.it.q } }));
+    return true;
+  }
+  function state() {
+    const st = S.open; if (!st) return { open: false };
+    const pl = st.data.plan, part = partOfStep(pl, st.k);
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from,
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, steps: st.data.src.steps.map(s => s.text) };
+  }
+  document.addEventListener('keydown', e => {
+    if (!S.open) return;
+    if (e.key === 'Escape') { close(); e.stopPropagation(); e.preventDefault(); }
+    else if (e.key === 'ArrowRight' || e.key === 'PageDown') { next(); e.stopPropagation(); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { back(); e.stopPropagation(); e.preventDefault(); }
+  }, true);
+  // the toolbar's Back / Next step the steps while they are open (the pop-up leaves the toolbar free; the sheet under it
+  // does not move)
+  window.addEventListener('click', e => {
+    if (!S.open || !e.target || !e.target.closest) return;
+    const n = e.target.closest('#next, #apNext, #sbar [data-sb="next"]'), b = !n && e.target.closest('#prev, #apPrev, #sbar [data-sb="prev"], #sbar [data-sb="back"]');
+    if (!n && !b) return;
+    e.stopPropagation(); e.preventDefault();
+    if (n) next(); else back();
+  }, true);
+  // a new slide or the sheet view: the steps close
+  function watch() {
+    if (!S.open) return;
+    if (S.open.from === 'sheet') { if (P.nav.mode() !== 'sheet') close(true); return; }
+    const sec = S.open.it.el.closest('section');
+    if (P.nav.mode() !== 'slides' || (sec && !sec.classList.contains('on'))) close(true);
+  }
+
+  /* ---------------------------------------------------------------- the PDF (sheet) view (PROBSTEPS_SPEC "Where it plays")
+     A Steps button on each sheet problem with steps, the same look and place as the Regenerate buttons there (inside
+     their cluster where the problem has one, first; else a corner of its own at the problem's top right, or beside the
+     page at the problem's top where it would touch the problem). It never draws on the sheet: it opens the matching slide
+     problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in the pop-up; a sheet problem
+     with no slide problem is built from its own data (the lesson's paper item, its guide steps, its Regenerate match). */
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit)-\d+$/;
+  const SH = { items: {}, own: {} };
+  const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
+  function sheetHost(q) {
+    if (SH.doc) return SH.doc.querySelector(`[data-q="${q}"]`);       // a count from sheet.html itself (_sheetCount)
+    for (const f of frames()) { const d = f.contentDocument; if (!d || !d.body) continue; const h = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === q); if (h) return h; }
+    return null;
+  }
+  // the sheet problem's own words and picture, in this page (no number badge, no tag, no answers)
+  function sheetClone(host) {
+    const c = document.importNode(host, true);
+    c.querySelectorAll('.num, .dtag, .stars, .cgrid, .gapfill, .wline, .sqfb').forEach(x => x.remove());
+    const ans = [...c.querySelectorAll('[data-an]')].map(b => b.getAttribute('data-an')).filter(Boolean);
+    c.querySelectorAll('[data-an]').forEach(b => b.removeAttribute('data-an'));
+    c.querySelectorAll('.box').forEach(b => b.replaceWith(document.createTextNode(' □ ')));
+    c.querySelectorAll('svg, img').forEach(x => x.removeAttribute('style'));
+    c.removeAttribute('style');
+    return { el: c, ans: ans.join(' ') };
+  }
+  // the steps item for a sheet problem: the slide problem's, else one from the sheet problem's data; null: none;
+  // undefined: the sheet's pages are not there yet
+  function sheetItem(q) {
+    if (S.byQ[q]) return S.byQ[q];
+    if (q in SH.items) return SH.items[q];
+    if (!SQ.test(q) || !P) return null;
+    let el, ans = '';
+    const host = sheetHost(q);
+    if (host) ({ el, ans } = sheetClone(host));
+    else if (frames().length || !(P.sheetPages && P.sheetPages().length)) return undefined;
+    else { el = document.createElement('div'); el.innerHTML = String((GP[q] || {}).intro || ''); }      // a PDF page: the guide's words
+    const R2 = window.AwsajRegen || { list: [] }, m = (R2.list || []).find(x => x.q === q) || null;
+    const paper = S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null, guide = guideSteps(q);
+    return (SH.items[q] = m || paper || guide ? { q, el, kind: 'sheet', ans, tpl: null, m, guide, paper, sheet: true } : null);
+  }
+  function sheetList(qs0) {
+    const qs = [...new Set((qs0 || ((P && P.sheetMap) || []).map(e => e.q)).filter(q => SQ.test(q)))], out = { with: [], without: [], waiting: [] };
+    qs.forEach(q => { const it = sheetItem(q); (it === undefined ? out.waiting : it ? out.with : out.without).push(q); });
+    out.slide = out.with.filter(q => !!S.byQ[q]); out.own = out.with.filter(q => !S.byQ[q]);
+    out.buttons = document.querySelectorAll('#sheet .ps-sbtn').length;
+    return out;
+  }
+  function sheetBtn(q) {
+    const b = btn(); b.classList.add('ps-sbtn'); b.dataset.q = q;
+    const lb = String((GP[q] || {}).label || '').replace(/\s*★+$/, '');
+    if (lb) { b.title = `Steps: show how to solve ${lb}, one step at a time`; b.setAttribute('aria-label', b.title); }
+    b.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); open(q, { btn: b }); });
+    return b;
+  }
+  const CONTENT = 'img, svg, canvas, .box, .sbox, .jbox, .kd, td, th, .sfrac, input';
+  function sheetContent(pg, e) {
+    const f = pg.querySelector('iframe.hframe'), d = f && f.contentDocument; if (!d) return null;
+    const host = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === e.q); if (!host) return null;
+    const fr = f.getBoundingClientRect(), k = fr.width / (f.offsetWidth || fr.width), out = [];
+    const add = r => { if (r.width > 1 && r.height > 1) out.push({ left: fr.left + r.left * k, right: fr.left + r.right * k, top: fr.top + r.top * k, bottom: fr.top + r.bottom * k }); };
+    const tw = d.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) { if (!n.nodeValue.trim() || !n.parentElement || n.parentElement.closest('svg, style, script')) continue;
+      const rg = d.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add); }
+    host.querySelectorAll(CONTENT).forEach(x => { if (x.tagName.toLowerCase() === 'svg' && x.parentElement.closest('svg')) return; add(x.getBoundingClientRect()); });
+    return out;
+  }
+  const touches = (a, list) => list.some(r => a.left < r.right + 2 && a.right > r.left - 2 && a.top < r.bottom + 2 && a.bottom > r.top - 2);
+  function sizeSheetBtn(c) {
+    const b = c.querySelector('.rgb-b'), r = b && b.getBoundingClientRect(); if (!r || !r.width) return;
+    const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
+    if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
+  }
+  // our own corner on the sheet: the problem's top right; beside the page where it would touch the problem (there,
+  // like the Regenerate buttons beside the page, the button is named for its problem: "Check 6")
+  const shortLabel = q => String((GP[q] || {}).label || '').replace(/\s*★+$/, '').replace(/^Extra Practice/, 'Extra').replace(/^Warm-up/, 'Warm') || 'Steps';
+  function nameOwn(c, out) { const w = c.querySelector('.rgb-c'), t = out ? shortLabel(c.dataset.q) : 'Steps'; if (w && w.textContent !== t) w.textContent = t; }
+  function placeOwnSheet(c, pg, e) {
+    const top = e.t * pg.offsetHeight + 4;
+    if (c.parentElement !== pg) pg.appendChild(c);
+    nameOwn(c, false);
+    c.classList.remove('psb-out'); c.style.left = ''; c.style.top = top + 'px'; c.style.right = `calc(${((1 - e.r) * 100).toFixed(3)}% + 4px)`;
+    sizeSheetBtn(c);
+    const list = sheetContent(pg, e);
+    if (!list || !touches(c.getBoundingClientRect(), list)) return 'in';
+    const box = document.getElementById('sheet').getBoundingClientRect(), pr = pg.getBoundingClientRect(), u = +c.style.getPropertyValue('--rgu') || 1;
+    if (box.right - pr.right >= TOUCH + 16 && pr.right > box.left) {
+      if (c.parentElement !== pg.parentElement) pg.parentElement.appendChild(c);
+      c.classList.add('psb-out'); nameOwn(c, true); c.style.right = ''; c.style.left = (pg.offsetLeft + pg.offsetWidth + 8 * u) + 'px'; c._top = pg.offsetTop + top;
+      return 'out';
+    }
+    return 'in';
+  }
+  function placeSheet() {
+    if (!P || !P.nav || P.nav.mode() !== 'sheet' || !P.sheetPages) return;
+    if (document.documentElement.classList.contains('rg-off')) return;          // More > Problem buttons: off
+    const pages = P.sheetPages(), map = P.sheetMap || [], R2 = window.AwsajRegen || { list: [] }, seen = new Set(), outs = [];
+    map.forEach(e => {
+      if (!SQ.test(e.q) || seen.has(e.q) || !pages[e.p] || !pages[e.p].el) return;
+      const it = sheetItem(e.q); if (!it) return;
+      seen.add(e.q);
+      const m = (R2.list || []).find(x => x.q === e.q && x.sc);
+      if (m) {                                       // in the Regenerate cluster, first (always shown, even when folded)
+        if (!m.sc.querySelector('.ps-sbtn')) { m.sc.insertBefore(sheetBtn(e.q), m.sc.firstChild); m.sc.classList.add('ps-in'); }
+        if (SH.own[e.q]) { SH.own[e.q].remove(); delete SH.own[e.q]; }
+        return;
+      }
+      let c = SH.own[e.q];
+      if (!c) {
+        c = SH.own[e.q] = document.createElement('div'); c.className = 'psb psb-sheet'; c.dataset.q = e.q;
+        ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => c.addEventListener(t, ev => ev.stopPropagation(), { passive: t !== 'click' }));
+        c.appendChild(sheetBtn(e.q));
+      }
+      if (placeOwnSheet(c, pages[e.p].el, e) === 'out') outs.push(c);
+    });
+    // beside the page: in the order of their problems, never on each other or on the Regenerate buttons there
+    outs.sort((a, b) => a._top - b._top);
+    let y = -1e9;
+    outs.forEach(c => {
+      const taken = [...c.parentElement.querySelectorAll(':scope > .rgb.rgb-out')].map(x => [x.offsetTop, x.offsetTop + x.offsetHeight]);
+      let t = Math.max(c._top, y), moved = true;
+      for (let g = 0; moved && g < 20; g++) { moved = false; for (const [a, b] of taken) if (t < b + 6 && t + c.offsetHeight + 6 > a) { t = b + 6; moved = true; } }
+      c.style.top = t + 'px'; y = t + c.offsetHeight + 6;
+    });
+  }
+
+  /* ---------------------------------------------------------------- the Guide panel follows the steps (part 3)
+     Each step has its own SAY / ASK / LOOK FOR lines for the Guide panel (guide3.js). A step's own say / ask / look
+     (PAPER_ITEM_FORMAT steps, engine steps) come first. Else: SAY on every step (the step's note as a teacher sentence),
+     ASK at the start of each part (asked before the step is shown), LOOK FOR once per part, on its first step (the part's
+     result; a later part: stopping at the last part's result is the mistake). */
+  const unSay = s => clean(s).replace(/^say:\s*/i, '').replace(/^[“"]+|[”"]+$/g, '').trim();
+  const sentence = t => { t = String(t || '').trim(); return t && !/[.!?:]$/.test(t) ? t + '.' : t; };
+  function teacherSay(s) {
+    const t = clean(s.text).replace(/^step\s*\d+\s*[:.]\s*/i, ''), c = clean(s.change);
+    if (!c || t.replace(/\s/g, '').includes(c.replace(/\s/g, ''))) return sentence(t);
+    if (!t) return sentence(c);
+    return /[.!?]$/.test(t) ? t + ' ' + sentence(c) : t.replace(/:$/, '') + ': ' + sentence(c);
+  }
+  const partRes = p => !p ? null : (p.vis || p.kind) === 'hops' ? (p.end != null ? p.end : p.hops && p.hops.length && !p.seq ? p.hops[p.hops.length - 1].to : p.ans) : p.r != null ? p.r : p.ans;
+  const partCount = pl => pl.parts.length + (pl.model.check ? 1 : 0);
+  function stepGuide(data) {
+    if (data.guide) return data.guide;
+    const pl = data.plan, steps = data.src.steps, M = pl.M, NP = partCount(pl), ans = ansCore(data.src.answer), chk = pl.model.check;
+    const at = []; for (let k = 0; k < M; k++) at.push(Math.max(k ? at[k - 1] : 0, Math.min(NP - 1, partOfStep(pl, k))));
+    const num = x => x != null && typeof x === 'number' && !isNaN(x);
+    const right = i => {
+      if (i >= pl.parts.length) return `${fmt(chk.a)} ${chk.sign} ${fmt(chk.b)}`;
+      const p = pl.parts[i], t = partTitle(p), r = partRes(p), last = i === pl.parts.length - 1 && !chk;
+      if (t && num(r)) return `${t} = ${fmt(r)}` + (last && ans && !nums(ans).some(x => near(x, r)) ? ` (${ans})` : '');
+      return last ? ans : '';
+    };
+    const ask = i => {
+      if (i >= pl.parts.length) return `Which is greater, ${fmt(chk.a)} or ${fmt(chk.b)}? Which sign goes between them?`;
+      const p = pl.parts[i], t = partTitle(p), r = i > 0 ? partRes(pl.parts[i - 1]) : null;
+      if (i > 0 && chk) return t ? `Now the other side. What is ${t}?` : 'Now the other side. What do we do first?';
+      if (i > 0 && num(r)) return `We have ${fmt(r)}. What do we do next?` + (p.op === '+' || p.op === '-' ? ' Will we have more or less?' : '');
+      return t ? `What is ${t}? What do we do first?` : 'What do we do first?';
+    };
+    const mis = i => { if (i > 0 && i < pl.parts.length && !chk) { const r = partRes(pl.parts[i - 1]); if (num(r)) return `Stopping at ${fmt(r)}, the Part ${i} answer.`; } return ''; };
+    return (data.guide = steps.map((s, k) => {
+      const i = at[k], first = !k || at[k - 1] !== i;
+      const own = { say: unSay(s.say || ''), ask: unSay(s.ask || ''), look: s.look && (s.look.right || s.look.mistake) ? { right: clean(s.look.right), mistake: clean(s.look.mistake) } : null };
+      let look = own.look || (first ? { right: right(i), mistake: mis(i) } : null);
+      if (look && !look.right && !look.mistake) look = null;
+      return { step: k + 1, part: i + 1, first, say: own.say || teacherSay(s), ask: own.ask || (first ? ask(i) : ''), look, own: !!(own.say || own.ask || own.look) };
+    }));
+  }
+  function guideInfo(it, data) {
+    const pl = data.plan, NP = partCount(pl);
+    return { problem: it.q, label: String((GP[it.q] || {}).label || '').replace(/\s*★+$/, ''), total: pl.M, parts: NP, source: data.src.from,
+      names: Array.from({ length: NP }, (_, i) => i >= pl.parts.length ? 'Check' : 'Part ' + (i + 1)),
+      colors: Array.from({ length: NP }, (_, i) => i >= pl.parts.length ? C.done : NP > 1 ? C.part[i % 3] : C.given),
+      steps: stepGuide(data) };
+  }
+  function guideOf(q) {
+    const it = S.byQ[q] || (P && P.nav && P.nav.mode() === 'sheet' ? sheetItem(q) : null);
+    if (!it) return Promise.resolve(null);
+    return resolve(it).then(d => d ? guideInfo(it, d) : null, () => null);
+  }
+  // the problem on screen with steps (the open one, else the slide's one problem or the picked one; the sheet's problem)
+  function current() {
+    if (S.open) return S.open.it.q;
+    if (!P || !P.nav) return null;
+    let cp = null; try { cp = P.currentProblem && P.currentProblem(); } catch (e) { }
+    const key = cp && cp.key ? String(cp.key).replace(/^prereq-/, 'pre-') : '';
+    if (P.nav.mode() === 'sheet') return key && sheetItem(key) ? key : null;
+    if (P.nav.mode() !== 'slides') return null;
+    if (key) return S.byQ[key] ? key : null;
+    const sec = P.slides[P.nav.cur()]; if (!sec) return null;
+    const here = S.list.filter(it => sec.contains(it.el));
+    return (here.find(it => it.el === sec) || here.find(it => it.el.classList.contains('picked')) || (here.length === 1 ? here[0] : null) || {}).q || null;
+  }
+  function go(k) { if (S.open) show(S.open, (+k || 1) - 1); return state(); }
+
+  window.AwsajSteps = {
+    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
+    guide: q => guideOf(q), current,
+    has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
+    // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
+    _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
+    list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), colors: C, ready: false
+  };
+
+  /* ---------------------------------------------------------------- start */
+  let tries = 0;
+  (function wait() {
+    P = window.AwsajPlayer;
+    const R = window.AwsajRegen;
+    if (!(P && P.nav && P.slides && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
+    if (!P || !P.nav || !P.slides) return;
+    GP = L.guideProblems || {};
+    const at = places(), R2 = window.AwsajRegen || { list: [] };
+    Object.keys(at).forEach(key => {
+      const pl = at[key]; if (!pl || !pl.el) return;
+      const q = key.replace(/^prereq-/, 'pre-');
+      const m = (R2.list || []).find(x => x.q === q && x.cl);
+      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', tpl: pl.tpl || null, m: m || null, guide: guideSteps(q), paper: null };
+      S.byQ[q] = it; S.list.push(it);
+    });
+    const finish = () => {
+      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper) return true; delete S.byQ[it.q]; return false; });
+      S.list.forEach(placeButton);
+      window.AwsajSteps.ready = true;
+      try { window.dispatchEvent(new Event('probsteps:ready')); } catch (e) { }
+      sizeOwn();
+      const mo = new MutationObserver(() => setTimeout(() => { watch(); sizeOwn(); }, 30));
+      P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
+      mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+      window.addEventListener('resize', () => setTimeout(() => { sizeOwn(); placeSheet(); if (S.open) { placePop(S.open); sizeInk(S.open); into(S.open); } }, 120));
+      setInterval(() => { sizeOwn(); placeSheet(); if (S.open) placePop(S.open); }, 700);
+      new MutationObserver(() => setTimeout(placeSheet, 60)).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    };
+    // the papers: an item whose words are this problem's words
+    loadPapers().then(map => {
+      S.paperMap = map;
+      if (map.size) S.list.forEach(it => { const k = normP(textOf(it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el)); const hit = map.get(k); if (hit) it.paper = hit; });
+      finish();
+    }, finish);
+  })();
+})();

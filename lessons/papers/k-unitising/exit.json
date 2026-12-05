@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Unitising",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Unitising-exit-1",
+   "n": 1,
+   "prompt": "What is the total value? Count in 2s.",
+   "kind": "number",
+   "answer_line": "The total is ___ .",
+   "read_aloud": "Say: \"What is the total value? Count in 2s.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)",
+   "source_lesson": {
+    "title": "Unitising",
+    "url": "lessons/k-unitising/",
+    "problem": "Exit 1"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 536 96\" width=\"536\" height=\"96\"><circle cx=\"48\" cy=\"48\" r=\"44\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"33.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"63.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"158\" cy=\"48\" r=\"44\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"143.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"173.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"268\" cy=\"48\" r=\"44\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"253.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"283.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"378\" cy=\"48\" r=\"44\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"363.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"393.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"488\" cy=\"48\" r=\"44\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"473.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/><circle cx=\"503.0\" cy=\"48.0\" r=\"5.7\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">The total is <span class=\"box\"></span>.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem each counter is worth 2.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Unitising-exit-2",
+   "n": 2,
+   "prompt": "Circle the coin with the same value as the counter.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the coin with the same value as the counter.\" Point to the picture.",
+   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)",
+   "source_lesson": {
+    "title": "Unitising",
+    "url": "lessons/k-unitising/",
+    "problem": "Exit 2"
+   },
+   "answer": "the 1 dh coin",
+   "answer_full": "the 1 dh coin",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 398.0 120.0\" width=\"398.0\" height=\"120.0\"><svg x=\"0\" y=\"0\" width=\"120.0\" height=\"120.0\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"60\" r=\"56\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"60.0\" cy=\"60.0\" r=\"7.3\" fill=\"#222\" data-cell=\"0\"/></svg><svg x=\"190.0\" y=\"0\" width=\"208.0\" height=\"70.0\" viewBox=\"0 0 208 70\"><circle data-cell=\"0\" cx=\"33\" cy=\"35.0\" r=\"27\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"33\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text><circle data-cell=\"0\" cx=\"106\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"106\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle data-cell=\"0\" cx=\"177\" cy=\"35.0\" r=\"25\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"177\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we match a counter to a coin.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

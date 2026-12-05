@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Write as decimals.",
    "kind": "text",
-   "answer_line": "1 2 = ___    1 4 = ___    3 4 = ___",
+   "answer_line": "1/2 = ___    1/4 = ___    3/4 = ___",
    "read_aloud": "Say: \"Write as decimals.\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {

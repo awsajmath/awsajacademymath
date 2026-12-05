@@ -312,8 +312,8 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the cards that show 2.', correct_when='Points to the dice (2), the 2 chicks and the hand with 2 fingers', tool={'k': 'dotcards', 'n': 2, 'layout': 'dice'}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to the cards that show 3.', correct_when='Points to the 3 pears, the dice (3) and the hand with 3 fingers', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
-        dict(mode='point', prompt='Point to the cards that show 1.', correct_when='Points to the strawberry, the hand with 1 finger and the dice (1)', tool={'k': 'dotcards', 'n': 1, 'layout': 'dice'}),
+        dict(mode='point', prompt='Point to the cards that show 3.', correct_when='Points to the 3 pears, the dot card (3) and the hand with 3 fingers', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
+        dict(mode='point', prompt='Point to the cards that show 1.', correct_when='Points to the strawberry, the hand with 1 finger and the dot card (1)', tool={'k': 'dotcards', 'n': 1, 'layout': 'dice'}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['3 balls', '3'], ['1 cat', '1'], ['2 fish', '2']], pics=_P(('3 balls', ROWS('ball', 3, 52)), ('1 cat', one('cat', 70)), ('2 fish', ROWS('fish', 2, 60))), correct_when='Moves or points each one to its match: 3 balls to 3; 1 cat to 1; 2 fish to 2', tool={'k': 'numcards', 'from': 1, 'to': 3}),
     ],
     "youdo": [

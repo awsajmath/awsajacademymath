@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subitize 4 and 5",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Subitise_4_and_5-exit-1",
+   "n": 1,
+   "prompt": "Look at the dots. Circle how many.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Look at the dots. Circle how many.\" Point to the picture.",
+   "ccss": "K.CC.B.5",
+   "source_lesson": {
+    "title": "Subitize 4 and 5",
+    "url": "lessons/pk-subitise-4-and-5/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 (the slant plate), then 5 (the scattered plate), seen without counting. Then shown on fingers",
+   "answer_full": "4 (the slant plate), then 5 (the scattered plate), seen without counting. Then shown on fingers",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550.0 274.0\" width=\"550.0\" height=\"274.0\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(31.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><circle cx=\"89.0\" cy=\"89.0\" r=\"85.0\" fill=\"#fffdf7\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"68.0\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"53.9375\" cy=\"53.9375\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"77.3125\" cy=\"77.3125\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"100.6875\" cy=\"100.6875\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"124.0625\" cy=\"124.0625\" r=\"10.2\" fill=\"#d62828\"/></g><g transform=\"translate(0.00,194.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text></g><g transform=\"translate(86.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">4</text></g><g transform=\"translate(172.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">5</text></g></g></g><g transform=\"translate(310.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(31.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><circle cx=\"89.0\" cy=\"89.0\" r=\"85.0\" fill=\"#fffdf7\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"68.0\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"51.599999999999994\" cy=\"65.625\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"98.35\" cy=\"46.925\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"131.075\" cy=\"84.325\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"74.975\" cy=\"105.3625\" r=\"10.2\" fill=\"#d62828\"/><circle cx=\"112.375\" cy=\"126.4\" r=\"10.2\" fill=\"#d62828\"/></g><g transform=\"translate(0.00,194.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><g transform=\"translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text></g><g transform=\"translate(86.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">4</text></g><g transform=\"translate(172.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><rect x=\"4\" y=\"4\" width=\"60\" height=\"72\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"34.0\" y=\"57.28\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">5</text></g></g></g></svg>",
+   "teacher": {
+    "introduce": "Look at the plate. How many dots?",
+    "say": "“Look. How many? Show me on your fingers.”",
+    "ell": "Frame: “I can see ___.”",
+    "tier2": "Allow a second look."
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Doubles to 10 (make a double)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Doubles_to_10_make_a_double-exit-1",
+   "n": 1,
+   "prompt": "1. Show double 3 on the ten frame. 2. Count it.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"1. Show double 3 on the ten frame. 2. Count it.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Doubles to 10 (make a double)",
+    "url": "lessons/pk-doubles-to-10-make-a-double/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)",
+   "answer_full": "3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 506.0 136.0\" width=\"506.0\" height=\"136.0\"><svg x=\"0\" y=\"9.0\" width=\"118.0\" height=\"118.0\" viewBox=\"0 0 118 118\"><rect x=\"4\" y=\"4\" width=\"110\" height=\"110\" rx=\"17.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"28.199999999999996\" cy=\"28.199999999999996\" r=\"11.0\" fill=\"#222\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"11.0\" fill=\"#222\"/><circle cx=\"89.80000000000001\" cy=\"89.80000000000001\" r=\"11.0\" fill=\"#222\"/></svg><svg x=\"178.0\" y=\"0.0\" width=\"328.0\" height=\"136.0\" viewBox=\"0 0 328 136\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"4\" y=\"68\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"68\" y=\"68\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"132\" y=\"68\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"196\" y=\"68\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"260\" y=\"68\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><g data-cell=\"0\"></g></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we roll 3 and make double 3.",
+    "say": "“Show double 3 on the ten frame. Count it.”",
+    "ell": "Frame: “I have made double ___.”",
+    "tier2": "Allow real counters on a ten frame.",
+    "if_stuck": "Reteach the prerequisite: make the same: put 1 counter under each counter in the top row. Match them one to one: the same."
+   }
+  }
+ ]
+}

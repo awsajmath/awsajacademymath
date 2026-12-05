@@ -215,8 +215,8 @@
     ctx.save = () => { ctx.hist.push(snap(ctx.s)); if (ctx.hist.length > 30) ctx.hist.shift(); };
     ctx.act = fn => { leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
-    ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); persist(ctx); fit(ctx); };
+    ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); persist(ctx); fit(ctx); };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -273,6 +273,7 @@
   }
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
      "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
+  let lastPk = null;
   function problemChanged() {
     const pk = probKey(); if (pk === 'none') return;
     LIVE.forEach(ctx => {
@@ -293,6 +294,10 @@
         closePops(); ctx.draw();
       } catch (e) { }
     });
+    // a tool open in its tab: switch to this problem's first best tool, loaded (Tim, 4 Dec). Only when the teacher moves
+    // to another problem: not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
+    if (moved && window.AwsajAplus && [...LIVE].some(c => c.root.isConnected && c.root.closest && c.root.closest('.appane-tool'))) openBest(0);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -415,8 +420,13 @@
     V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
+  // the tool's own Clear (Tim, 4 Dec: "every tool needs a clear button", on the bottom bar, never behind the gear): a
+  // button marked clear: true, or one that wipes everything the class added (Clear, Empty, Rub out, Take away every ...)
+  const CLR_K = ['clear', 'clr', 'empty', 'rub', 'pins'], CLR_NOT = /\b(this|part)\b/i;
+  const clearCtl = ctx => ctlList(ctx).find(c => c.t === 'btn' && (c.clear || (CLR_K.includes(c.k) && !CLR_NOT.test(c.label || ''))));
   function ctlHTML(ctx, inGear) {
-    return ctlList(ctx).filter(c => !!c.opt === !!inGear).map(c => {
+    const clr = clearCtl(ctx);
+    return ctlList(ctx).filter(c => !!c.opt === !!inGear && c !== clr).map(c => {
       const k = esc(c.k), lab = esc(c.label || '');
       if (c.t === 'step') {
         const lo = c.min != null && +c.val <= c.min, hi = c.max != null && +c.val >= c.max;
@@ -478,7 +488,11 @@
       `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
       BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
       BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
-      BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
+      // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
+      (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +
+        BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' })
+        : BB('reset', 'eraser', 'Clear', { title: ctx.loaded ? 'Clear: back to the problem as loaded, the drawing wiped' : 'Clear: back to how it opened, the drawing wiped', ws: 'Clear' })) +
+      (window.AwsajAplus && bestList().length > 1 ? BB('nexttool', 'next', 'Next tool', { title: 'Next tool: the next best tool for this problem, loaded', ws: 'Next tool' }) : '') +
       '</div>' + `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
       BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
     // the words of the step on show, big, under the picture
@@ -494,9 +508,10 @@
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short4'); if (one()) return;
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
+    bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
     bar.classList.add('wy-short4');
   }
@@ -529,6 +544,13 @@
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
+    if (t === 'nexttool') { const L = bestList(), i = L.findIndex(x => defFor(x.k) === def); return void openBest(i < 0 ? 0 : (i + 1) % L.length); }
+    if (t === 'clear') {
+      const c = clearCtl(ctx); stopLoop(ctx); if (ctx.stp) leaveSteps(ctx, true);
+      if (c && !c.dis) ctx.act(() => { const r = c.run(); ctx.s.ink = []; return r === false && !ctx.s.ink.length ? false : undefined; });
+      else { ctx.s.ink = []; ctx.draw(); }
+      return ctx.toast('Cleared');
+    }
     if (t === 'load') return loadThis(ctx);
     if (t === 'steps') return nextStep(ctx);
     if (t === 'play') { if (!ctx.stp) return; if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
@@ -556,6 +578,22 @@
   const real = c => !!c && Object.keys(c).some(x => x !== 'k' && x !== 'label');
   function fresh(ctx, s1) { s1.rev = s1.rev || {}; s1.all = !!s1.all; s1.col = s1.col || (ctx.def.col0 ? ctx.def.col0(s1) : {}); s1.ink = []; return s1; }
   const GP = () => ((window.LESSON || {}).guideProblems) || {};
+  /* the problem's best tools (Tim, 4 Dec): a new problem switches an open tool to its FIRST best tool, loaded; Next tool
+     cycles through the rest. Only in the A+ player, where tools are Guide-panel tabs. */
+  const defFor = k => DEFS[k] || Object.values(DEFS).find(d => (d.aliases || []).includes(k));
+  const bestList = () => {
+    const A = window.AwsajAplus, rec = probRec();
+    let l = rec && Array.isArray(rec.tools) ? rec.tools : [];
+    if (!l.length && A && A.bestList) { try { l = A.bestList() || []; } catch (e) { l = []; } }
+    return l.filter(t => t && t.k && !t.planned && defFor(t.k));
+  };
+  function openBest(i) {
+    const A = window.AwsajAplus, L = bestList(), t = L[i]; if (!A || !A.openTool || !t) return false;
+    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => delete cfg[x]);
+    A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key);
+    setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
+    return true;
+  }
   function probRec() { const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
   // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
   function probEl() {
@@ -650,7 +688,9 @@
     let list = [];
     const data = ctx.ldSteps && ctx.ldSteps.length ? ctx.ldSteps : null;
     if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
-    else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } if (list.length && gs.length === list.length) list = list.map((x, i) => Object.assign({}, x, { say: gs[i] })); }
+    // the tool's own words: they name the part each step lights and its running result (Tim, 4 Dec), so the guide's
+    // "How to do it" lines no longer replace them
+    else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } }
     if (!list.length) list = [{ say: gs.length ? gs[gs.length - 1] : 'The answer', run: null }];
     return { base, list, i: 0, play: false, looped: false, t: 0 };
   }
@@ -661,6 +701,15 @@
     if (i === n) { ctx.s.revBefore = Object.assign({}, ctx.s.rev); ctx.s.all = true; if (def.answer) def.answer(ctx, true); }
     else ctx.s.all = false;
     st.i = i; ctx.sel = null; ctx.stepI = i; ctx.draw();
+  }
+  /* Show steps lights the part each step is about (Tim, 4 Dec: one part highlighted per step, its running total in the
+     step's words, written only, no sound). A step's hi: a selector, a list of selectors, or a function (ctx) -> those or
+     elements, in the tool's picture. */
+  function stepHi(ctx) {
+    const st = ctx.stp; if (!st || !(st.i > 0)) return;
+    const step = st.list[st.i - 1]; if (!step || !step.hi) return;
+    let h; try { h = typeof step.hi === 'function' ? step.hi(ctx) : step.hi; } catch (e) { return; }
+    [].concat(h || []).forEach(x => { (typeof x === 'string' ? [...ctx.v.box.querySelectorAll(x)] : x && x.classList ? [x] : []).forEach(e => e.classList.add('wy-shi')); });
   }
   function nextStep(ctx) {
     if (!ctx.stp) ctx.stp = mkSteps(ctx);

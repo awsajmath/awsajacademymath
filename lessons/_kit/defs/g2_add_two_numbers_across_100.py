@@ -73,7 +73,7 @@ L = dict(
              work=eqn("Turn 2: 277 + 114 = {B}") + eqn("Total: 277 + {B} = {B}"), a="Second turn 391 · 277 + 391 = 668 points"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 284 + 135.", work=eqn("284 + 135 = {B}"), a="13 tens: exchange · 419"),
+        dict(wide=True, prompt="Work out 284 + 135.", work=eqn("284 + 135 = {B}"), a="11 tens: exchange · 419"),
         dict(wide=True, prompt="True or false? 245 + 356 has no exchange in the tens.",
              work=frame(pick("True", "False")) + eqn("245 + 356 = {B}"),
              a="False. 11 ones: exchange. 4 + 5 + 1 = 10 tens: exchange. 601"),
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use tens only (70 + 60) to see 13 tens become 1 hundred 3 tens, then go back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a place value chart on the tables. Plain additions have grid paper: one digit in each square.</p>
 <h4>Skip if overloaded</h4><p>Protect: one addition with a tens exchange, built then written. Leave the ★★★ missing digits and the two-step problem until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>284 + 135 = 419. Shows: 13 tens exchanged, the new hundred added.</li><li>245 + 356: false. Shows: an exchange from the ones can make the tens reach 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>284 + 135 = 419. Shows: 11 tens exchanged, the new hundred added.</li><li>245 + 356: false. Shows: an exchange from the ones can make the tens reach 10.</li></ul>
 <h4>Show call</h4><p>Show 371 + 263 with counters. “Where did the exchange happen? What did we exchange?” (10 tens for 1 hundred; 634.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens + ___ tens = ___ tens.” “10 tens = 1 hundred, so I exchange.” “I add the new hundred too.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart on the tables.</p>""",
@@ -445,7 +445,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 277 + 114 with your number cards.', choices=[390, 391, 392], answer=391, correct_when='Shows 391 (number cards, arrow cards or base ten): Second turn 391 · 277 + 391 = 668 points', tool={'k': 'base10', 'a': 277, 'b': 114, 'op': '+'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show the answer to 284 + 135 with your number cards.', choices=[418, 419, 420], answer=419, correct_when='Shows 419 (number cards, arrow cards or base ten): 13 tens: exchange · 419', tool={'k': 'base10', 'a': 284, 'b': 135, 'op': '+'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 284 + 135 with your number cards.', choices=[418, 419, 420], answer=419, correct_when='Shows 419 (number cards, arrow cards or base ten): 11 tens: exchange · 419', tool={'k': 'base10', 'a': 284, 'b': 135, 'op': '+'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 11 ones: exchange. 4 + 5 + 1 = 10 tens: exchange. 601', tool={'k': 'base10', 'a': 245, 'b': 356, 'op': '+'}),
     ],
 })

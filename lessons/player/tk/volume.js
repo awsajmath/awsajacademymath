@@ -4,7 +4,7 @@
    down = take one off; drag sideways = turn it; tap a layer = count it (its cubes, said under the picture); tap an edge's "?"
    = show it (tap again: ? again). Under the picture: Layers − / + (how many layers are built), Turn it, and the volume (a
    "?" to show). Behind the gear: Length, Width, Height − / +, Units (cm³ | m³ | cubes), Build it all.
-   Show steps: one layer (length × width), the layers (height), then the volume. */
+   Show steps: one layer built and lit a step with the cubes so far, then the volume. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
@@ -16,17 +16,24 @@
   const volTxt = (s, n) => vu(s).vol === 'cubes' ? W2.plural(n, 'cube') : fmt(n) + ' ' + vu(s).vol;
   const linTxt = (s, n) => vu(s).lin ? n + ' ' + vu(s).lin : String(n);
   // the drawing's geometry for the current turn: P(x, y, z) -> drawing units; the view is tight round the prism and its
-  // edge numbers (no empty margins: the cubes draw as big as the room allows)
-  const K = 60, ML = 150, MR = 130, MT = 24, MB = 96;
-  function geo(s) {
+  // edge numbers (no empty margins: the cubes draw as big as the room allows), as wide as the room's shape (fluid: 'both')
+  // with the prism in the middle
+  const K = 60, PAD = 8;
+  function geo(s, ra) {
     const tw = s.turn % 2, L = tw ? s.d.w : s.d.l, D = tw ? s.d.l : s.d.w, Hh = s.d.h, c30 = 0.866, k = K;
-    const ox = ML + D * c30 * k, oy = MT + Hh * k, W = ML + (L + D) * c30 * k + MR, H = MT + Hh * k + (L + D) * 0.5 * k + MB;
-    return { L, D, Hh, k, W, H, kx: tw ? 'w' : 'l', kz: tw ? 'l' : 'w', P: (x, y, z) => [ox + (x - z) * c30 * k, oy + (x + z) * 0.5 * k - y * k] };
+    const P0 = (x, y, z) => [(x - z) * c30 * k, (x + z) * 0.5 * k - y * k];
+    const a = P0(0, 0, D), b = P0(L, 0, D), c = P0(L, 0, 0), t = P0(0, Hh, D);
+    const labs = [[(a[0] + b[0]) / 2 - 24, (a[1] + b[1]) / 2 + 38], [(b[0] + c[0]) / 2 + 42, (b[1] + c[1]) / 2 + 34], [a[0] - 76, (a[1] + t[1]) / 2 - 10]];
+    const xs = [a[0], c[0], ...labs.map(q => q[0] - 64), ...labs.map(q => q[0] + 64)], ys = [P0(0, Hh, 0)[1], b[1], ...labs.map(q => q[1] - 30), ...labs.map(q => q[1] + 48)];
+    const x0 = Math.min(...xs) - PAD, y0 = Math.min(...ys) - PAD, wb = Math.max(...xs) + PAD - x0, H = Math.max(...ys) + PAD - y0;
+    if (ra == null) ra = s._ra || 0;
+    const W = Math.max(wb, ra > 0 ? Math.min(H * ra, wb * 2.5) : 0), ox = -x0 + (W - wb) / 2, oy = -y0;
+    return { L, D, Hh, k, W, H, labs: labs.map(q => [q[0] + ox, q[1] + oy]), kx: tw ? 'w' : 'l', kz: tw ? 'l' : 'w', P: (x, y, z) => { const q = P0(x, y, z); return [q[0] + ox, q[1] + oy]; } };
   }
   const r1 = v => Math.round(v * 10) / 10;
   const P2 = pts => pts.map(p => r1(p[0]) + ',' + r1(p[1])).join(' ');
   const def = {
-    key: 'volume', title: 'Volume', icon: '📦', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-volume',
+    key: 'volume', title: 'Volume', icon: '📦', place: 'split', kit: 'Shapes', headH: 0, fluid: 'both', winId: 'p-volume',
     winW: (ctx, AW) => Math.min(AW * 0.5, 720),
     init(cfg) {
       const empty = cfg.l == null && cfg.w == null && cfg.h == null, st = empty ? Object.assign({ l: 4, w: 3, h: 2, layers: true }, cfg) : cfg;
@@ -73,14 +80,16 @@
       if (k && !KEYS.some(x => W4.isQ(cfg[x]))) { const v = num(cfg[k]); cfg[k] = '?'; if (cfg.answers == null) cfg.answer = v; }
       return cfg;
     },
-    // Show steps: one layer (length × width), how many layers (the height), then the volume
+    // Show steps (Tim, 4 Dec): one layer built and lit a step with the cubes so far ("Layer 2: 12 more. 12 + 12 = 24"); the
+    // last layer gives the volume
     steps(ctx) {
-      const s = ctx.s, { l, w, h } = s.d, lw = l * w, V = lw * h;
-      return [
-        { say: `One layer: ${l} × ${w} = ${lw} cubes`, run: S => { S.rev.l = true; S.rev.w = true; S.built = 1; } },
-        { say: `${h} ${h === 1 ? 'layer' : 'layers'} of ${lw} cubes`, run: S => { S.rev.h = true; S.built = S.d.h; } },
-        { say: `Volume: ${lw} × ${h} = ${volTxt(s, V)}`, run: S => { S.rev.v = true; } },
-      ];
+      const s = ctx.s, { l, w, h } = s.d, lw = l * w, V = lw * h, out = [];
+      for (let y = 1; y <= h; y++) {
+        const yy = y, last = y === h;
+        out.push({ say: y === 1 ? `Layer 1: ${l} × ${w} = ${lw} cubes${last ? `. Volume: ${volTxt(s, V)}` : ''}` : `Layer ${y}: ${lw} more. ${(y - 1) * lw} + ${lw} = ${y * lw} cubes${last ? `. ${h} layers of ${lw}: ${lw} × ${h} = ${volTxt(s, V)}` : ''}`,
+          run: S => { S.rev.l = true; S.rev.w = true; S.built = yy; if (last) { S.rev.h = true; S.rev.v = true; } }, hi: `[data-layer="${y - 1}"]` });
+      }
+      return out;
     },
     setD(ctx, k, v) {
       const s = ctx.s; if (!(v >= 1 && v <= 10 && Number.isInteger(v))) return false;
@@ -91,6 +100,8 @@
     note(ctx) { const s = ctx.s, lw = s.d.l * s.d.w; if (!s.built || !ctx.shown('l') || !ctx.shown('w') || (!ctx.shown('h') && s.built >= s.d.h)) return ''; return `<span>${W2.plural(s.built, 'layer')} of ${lw}: ${W2.plural(s.built * lw, 'cube')} so far</span>`; },
     summary: ctx => { const s = ctx.s; return { l: s.d.l, w: s.d.w, h: s.d.h, built: s.built, turn: s.turn, volume: s.d.l * s.d.w * s.d.h, unit: s.unit, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       const { s, v } = ctx, G = geo(s), { L, D, Hh, P } = G, sel = ctx.sel || {};
       const poly = (pts, fill) => `<polygon class="w4-cube" points="${P2(pts)}" style="fill:${fill}"/>`;
       const { W, H } = G;
@@ -114,8 +125,7 @@
       }
       const lab = (k, x, y) => { const on = ctx.shown(k), t = on ? linTxt(s, s.d[k]) : '?';
         return `<g data-edge="${k}"><rect class="w2-hit" x="${x - 64}" y="${y - 30}" width="128" height="78" rx="12"/>${W2.qbox(x, y, Math.max(76, t.length * 18 + 28), 50, k, on, t, 30)}${W4.txt(x, y + 40, WORD[k], 22, 'w4-lab')}</g>`; };
-      const a = P(0, 0, D), b = P(L, 0, D), c = P(L, 0, 0), t = P(0, Hh, D);
-      g += lab(G.kx, (a[0] + b[0]) / 2 - 24, (a[1] + b[1]) / 2 + 38) + lab(G.kz, (b[0] + c[0]) / 2 + 42, (b[1] + c[1]) / 2 + 34) + lab('h', a[0] - 76, (a[1] + t[1]) / 2 - 10);
+      g += lab(G.kx, ...G.labs[0]) + lab(G.kz, ...G.labs[1]) + lab('h', ...G.labs[2]);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="A rectangular prism of cubes">${g}</svg>`;
       size(ctx, W, H);
     },

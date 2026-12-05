@@ -28,7 +28,7 @@ def frac_html(n, d, whole=None):
     return f'{w}<span class="sfrac"><span class="fn">{n}</span><span class="fd">{d}</span></span>'
 
 
-_FRE = re.compile(r"(?<![\w/.:])(?:(\d+)\s+)?(\d+)/(\d+)(?![\w/])")
+_FRE = re.compile(r"(?<![\w/.:])(?:(\d+)\s+)?(\d+)/(\d{1,3}(?:,\d{3})+|\d+)(?![\w/])")
 
 
 def stack_fracs(html):

@@ -123,21 +123,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
+    "right": "0.9, 1.1",
     "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The terms get smaller.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 0.9, 1.1 · 2: add 0.05 · 3: add 0.3; 1.7, 2.3",
-    "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
+    "right": "5.2",
+    "mistake": "Finding the rule from one gap only."
    }
   },
   {
    "n": 16,
+   "say": "9 tenths + 2 tenths = 11 tenths = 1 one and 1 tenth.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "5.1",
+    "mistake": "Finding the rule from one gap only."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look at the hundredths.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "add 0.05",
+    "mistake": "Finding the rule from one gap only."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Two jumps make 0.6.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "add 0.3; 1.7, 2.3",
+    "mistake": "Finding the rule from one gap only."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.9, 1.1 · 2: 5.2 · 3: 5.1 · 4: add 0.05 · 5: add 0.3; 1.7, 2.3",
+    "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the rule for problem 1?",
    "look_for": {
@@ -146,25 +182,16 @@
    }
   },
   {
-   "n": 17,
-   "say": "The terms get smaller, so subtract.",
-   "ask": "What is the next term?",
+   "n": 21,
+   "say": "We check what Tiny says.",
+   "ask": "Is Tiny right?",
    "look_for": {
-    "right": "5.2",
-    "mistake": "Writes 5.4: adds 0.1 instead of subtracting."
+    "right": "No. 4.9 + 0.1 = 5.0 (10 tenths = 1 one).",
+    "mistake": "Agreeing because 9 + 1 = 10."
    }
   },
   {
-   "n": 18,
-   "say": "Add the step, and exchange 10 tenths for 1 one.",
-   "ask": "What is the next term?",
-   "look_for": {
-    "right": "5.1",
-    "mistake": "Writes 4.11: does not exchange."
-   }
-  },
-  {
-   "n": 19,
+   "n": 22,
    "say": "Find the rule, then use it twice.",
    "ask": "What are the next 2 terms?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Each week Sara adds QR 1.50.",
    "ask": "How much has Sara saved in week 3 and week 4?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Count the terms: the 5th box is the answer.",
    "ask": "What is the 5th term?",
    "look_for": {

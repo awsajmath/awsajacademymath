@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Conceptual subitizing to 5",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Conceptual_subitising_to_5-exit-1",
+   "n": 1,
+   "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture.",
+   "ccss": "K.CC.B.5, K.OA.A.3",
+   "source_lesson": {
+    "title": "Conceptual subitizing to 5",
+    "url": "lessons/pk-conceptual-subitising-to-5/",
+    "problem": "Exit 1"
+   },
+   "answer": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
+   "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 208\" width=\"208\" height=\"208\"><circle cx=\"104.0\" cy=\"104.0\" r=\"100.0\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"104.0\" cy=\"104.0\" r=\"84.0\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"68.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"140.0\" cy=\"68.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"104.0\" cy=\"104.0\" r=\"13.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"68.0\" cy=\"140.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"140.0\" cy=\"140.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+   "teacher": {
+    "introduce": "Show what you see.",
+    "say": "“What do you see? Say the 2 groups, then how many in all.”",
+    "ell": "Frame: “I see ___ and ___. There are ___ in all.”",
+    "tier2": "Let the child use counters.",
+    "if_stuck": "Reteach the prerequisite: see 1, 2 and 3 without counting. Flash 1, 2 or 3 counters and say how many."
+   }
+  }
+ ]
+}

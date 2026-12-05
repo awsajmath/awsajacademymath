@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Describe positions",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Describe_positions-exit-1",
+   "n": 1,
+   "prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Describe positions",
+    "url": "lessons/pk-describe-positions/",
+    "problem": "Exit 1"
+   },
+   "answer": "“The ball is in between the slide and the swing.”",
+   "answer_full": "“The ball is in between the slide and the swing.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 270\" width=\"460\" height=\"270\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"270\" fill=\"#eef7ff\"/><ellipse cx=\"230.0\" cy=\"199.8\" rx=\"226.0\" ry=\"64.8\" fill=\"#9fd67a\" stroke=\"#6fb54a\" stroke-width=\"3\"/><rect x=\"84.3455\" y=\"87.75\" width=\"15.309\" height=\"60.75\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"92.0\" cy=\"68.31\" rx=\"42.525\" ry=\"41.31\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"222.8558\" y=\"83.70000000000002\" width=\"14.2884\" height=\"56.699999999999996\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"230.0\" cy=\"65.55600000000001\" rx=\"39.69\" ry=\"38.556\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"360.3455\" y=\"87.75\" width=\"15.309\" height=\"60.75\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"368.0\" cy=\"68.31\" rx=\"42.525\" ry=\"41.31\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"34.375\" y1=\"253.79999999999998\" x2=\"34.375\" y2=\"127.57499999999999\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><line x1=\"64.075\" y1=\"253.79999999999998\" x2=\"64.075\" y2=\"127.57499999999999\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><line x1=\"34.375\" y1=\"224.09999999999997\" x2=\"64.075\" y2=\"224.09999999999997\" stroke=\"#2f6fd1\" stroke-width=\"4\"/><line x1=\"34.375\" y1=\"194.39999999999998\" x2=\"64.075\" y2=\"194.39999999999998\" stroke=\"#2f6fd1\" stroke-width=\"4\"/><line x1=\"34.375\" y1=\"164.7\" x2=\"64.075\" y2=\"164.7\" stroke=\"#2f6fd1\" stroke-width=\"4\"/><rect x=\"31.405\" y=\"123.11999999999998\" width=\"38.61\" height=\"8.91\" fill=\"#2f6fd1\"/><path d=\"M68.53,126.08999999999999 Q116.05000000000001,179.54999999999998 175.45,247.85999999999999\" fill=\"none\" stroke=\"#e8524a\" stroke-width=\"11.88\" stroke-linecap=\"round\"/><line x1=\"291.975\" y1=\"253.79999999999998\" x2=\"314.25\" y2=\"112.725\" stroke=\"#7b4bb7\" stroke-width=\"5\"/><line x1=\"425.625\" y1=\"253.79999999999998\" x2=\"403.35\" y2=\"112.725\" stroke=\"#7b4bb7\" stroke-width=\"5\"/><line x1=\"308.31\" y1=\"112.725\" x2=\"409.29\" y2=\"112.725\" stroke=\"#7b4bb7\" stroke-width=\"6\"/><line x1=\"340.98\" y1=\"112.725\" x2=\"340.98\" y2=\"206.27999999999997\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"376.62\" y1=\"112.725\" x2=\"376.62\" y2=\"206.27999999999997\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"333.555\" y=\"204.795\" width=\"50.49\" height=\"8.91\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"230.0\" cy=\"230.84999999999997\" r=\"18.360000000000003\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M211.64,230.84999999999997 Q230.0,219.37499999999997 248.36,230.84999999999997\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we say where the ball is.",
+    "ell": "Frame: “The ball is in between the ___ and the ___.”",
+    "tier2": "Allow the child to point to each thing first."
+   }
+  }
+ ]
+}

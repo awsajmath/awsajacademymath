@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Double to 8 (find a double)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Double_to_8_find_a_double-exit-1",
+   "n": 1,
+   "prompt": "Point to the double.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Point to the double.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Double to 8 (find a double)",
+    "url": "lessons/pk-double-to-8-find-a-double/",
+    "problem": "Exit 1"
+   },
+   "answer": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+   "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516.0 118.0\" width=\"516.0\" height=\"118.0\"><svg x=\"0\" y=\"0.0\" width=\"228.0\" height=\"118.0\" viewBox=\"0 0 228 118\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"110\" rx=\"15.400000000000002\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"114\" y1=\"17.2\" x2=\"114\" y2=\"100.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"30.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"9.9\" fill=\"#222\"/><circle cx=\"87.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"169.0\" cy=\"59.0\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/></svg><svg x=\"288.0\" y=\"0.0\" width=\"228.0\" height=\"118.0\" viewBox=\"0 0 228 118\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"110\" rx=\"15.400000000000002\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"114\" y1=\"17.2\" x2=\"114\" y2=\"100.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"30.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"87.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we point to the double.",
+    "say": "“Point to the double. Then show double 4 on your hands.”",
+    "ell": "Frame: “Double ___ is ___.”",
+    "tier2": "Allow counting with a finger.",
+    "if_stuck": "Reteach the prerequisite: the same or not the same: put 2 groups of counters in 2 lines and match them one to one. None left over: the same."
+   }
+  }
+ ]
+}

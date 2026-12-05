@@ -20,6 +20,8 @@
    No support pills and no "Additional supports" tab (hidden in A+; the supports section shows in More help instead).
    The sliders button on the card opens a menu where a teacher pins sections to always show under the supports
    (remembered on this device: localStorage awsajPlayer:guidePins, a JSON list of keys).
+   5. The steps on the problem (probsteps.js part 3): the card follows the step on screen, with its own ◀ ▶, dots and
+      link toggle (see "the Guide panel follows the steps" below).
    player.js calls AwsajGuide3.sched() at the end of renderGuide and in applyGuidePick; the work runs one microtask later,
    after nav.js has shaped the notes into the teacher script (.tws). */
 (function () {
@@ -178,6 +180,105 @@
     return L;
   }
 
+  /* ---------- the Guide panel follows the steps (probsteps.js part 3; PROBSTEPS_SPEC "The Guide panel follows the steps")
+     When the steps on the problem show step N, the card shows step N's SAY / ASK / LOOK FOR (AwsajSteps.guide(q): the
+     step's own lines, else the defaults made there) with "Step N of M · Part P"; a step with none keeps the slide's lines;
+     closing the steps brings the slide's own lines back. The card has its own ◀ ▶ and a row of dots, one per step, grouped
+     by part (part colors); the current dot filled and larger, done dots filled and smaller; a tap on a dot goes to that step.
+     A chain button links the panel and the steps on screen (both ways; the default, remembered on this device: localStorage
+     awsajPlayer:stepsLink = "off" when unlinked); unlinked, each moves on its own and "Back to the step on screen" brings
+     the panel back to it. With the steps closed, the panel's dots step through the problem's lines only. */
+  const LINK_K = 'awsajPlayer:stepsLink';
+  const linked = () => LS.get(LINK_K, 'on') !== 'off';
+  const SG = { q: null, info: null, k: -1, stage: -1, cache: {} };
+  const ICN = { link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+    unlink: '<path d="m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71"/><path d="m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71"/><line x1="8" x2="8" y1="2" y2="5"/><line x1="2" x2="5" y1="8" y2="8"/><line x1="16" x2="16" y1="19" y2="22"/><line x1="19" x2="22" y1="16" y2="16"/>',
+    'chevron-left': '<path d="m15 18-6-6 6-6"/>', 'chevron-right': '<path d="m9 18 6-6-6-6"/>' };
+  // Lucide (vendor/lucide.js; link and unlink are not there: their inner markup from lucide-static, ISC)
+  const ico = n => { const I = window.AwsajIcons; if (I && I.has && I.has(n)) return I.svg(n, { cls: 'lu' });
+    return `<svg class="lu" data-lu="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICN[n] || ''}</svg>`; };
+  const stepsApi = () => window.AwsajSteps || null;
+  function stepsQ() {
+    const A = stepsApi(); if (!A || !A.current) return null;
+    try { const s = A.state(); return s && s.open ? s.problem : A.current(); } catch (e) { return null; }
+  }
+  // the problem's step lines (loaded once per problem; the engine works in a worker)
+  function stepsSync() {
+    const q = stepsQ();
+    if (q !== SG.q) { SG.q = q; SG.k = -1; SG.info = null; }
+    const A = stepsApi(), s = A ? A.state() : { open: false };
+    SG.stage = s && s.open && s.problem === q ? s.step - 1 : -1;
+    if (!q) return;
+    if (q in SG.cache) { SG.info = SG.cache[q] || null; return; }
+    SG.cache[q] = null;
+    A.guide(q).then(d => { SG.cache[q] = d || false; if (SG.q === q) { SG.info = d || null; sched(); } }, () => { SG.cache[q] = false; });
+  }
+  window.addEventListener('probsteps:step', e => {
+    const d = e.detail || {};
+    if (d.problem !== SG.q) { SG.q = d.problem; SG.k = -1; SG.info = SG.cache[d.problem] || null; }
+    SG.stage = d.step - 1;
+    if (linked()) SG.k = d.step - 1;              // linked: the panel follows the steps on screen
+    if (!(d.problem in SG.cache)) stepsSync();
+    sched();
+  });
+  window.addEventListener('probsteps:close', () => { SG.stage = -1; SG.k = -1; sched(); });     // the slide's own lines again
+  window.addEventListener('probsteps:ready', () => sched());
+  // the panel's own move: linked and the steps open on this problem, the steps move too (and their event moves the panel)
+  function panelGo(k) {
+    const I = SG.info; if (!I) return;
+    k = Math.max(-1, Math.min(I.total - 1, k));
+    const A = stepsApi();
+    if (linked() && SG.stage >= 0 && A && k >= 0) { A.go(k + 1); return; }
+    SG.k = k; render();
+  }
+  function setLinked(on) {
+    LS.set(LINK_K, on ? null : 'off');
+    if (on && SG.stage >= 0) SG.k = SG.stage;      // linking again: the panel joins the step on screen
+    render();
+  }
+  function stepBar() {
+    const I = SG.info; if (!I || !I.steps || !I.steps.length) return '';
+    const k = SG.k, lk = linked(), M = I.total;
+    let dots = '', g = -1;
+    I.steps.forEach((st, i) => {
+      if (st.part - 1 !== g) { if (g >= 0) dots += '</span>'; g = st.part - 1; dots += `<span class="g3dg" data-part="${st.part}" style="--pc:${I.colors[g] || '#1565C0'}">`; }
+      const cls = i === k ? ' on' : i < k ? ' done' : '';
+      dots += `<button type="button" class="g3dot${cls}" data-k="${i}" aria-label="Step ${i + 1} of ${M}${I.parts > 1 ? ', ' + esc(I.names[g]) : ''}"${i === k ? ' aria-current="step"' : ''}><i aria-hidden="true"></i></button>`;
+    });
+    dots += '</span>';
+    const prevOff = k < 0 || (k === 0 && lk && SG.stage >= 0), nextOff = k >= M - 1;
+    let h = `<div class="g3steps${lk ? '' : ' g3unl'}" role="group" aria-label="Steps of this problem in the Guide">` +
+      `<button type="button" class="g3sb g3sprev" aria-label="Guide: back a step"${prevOff ? ' disabled' : ''}>${ico('chevron-left')}</button>` +
+      `<div class="g3dots">${dots}</div>` +
+      `<button type="button" class="g3sb g3snext" aria-label="Guide: next step"${nextOff ? ' disabled' : ''}>${ico('chevron-right')}</button>` +
+      `<span class="g3sof">${k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
+      `<button type="button" class="g3link" aria-pressed="${lk}" aria-label="${lk ? 'Linked: the Guide and the steps on screen move together. Tap to unlink' : 'Unlinked: the Guide moves on its own. Tap to link'}" title="${lk ? 'Linked: the Guide and the steps move together' : 'Unlinked: the Guide moves on its own'}">${ico(lk ? 'link' : 'unlink')}</button><!--opt--></div>`;
+    if (!lk && SG.stage >= 0 && SG.k !== SG.stage) h += `<button type="button" class="g3sync">Back to the step on screen <b>(Step ${SG.stage + 1})</b></button>`;
+    return h;
+  }
+  function wireBar(card) {
+    const bar = card.querySelector('.g3steps'); if (!bar) return;
+    bar.querySelector('.g3sprev').onclick = e => { e.stopPropagation(); panelGo(SG.k - 1); };
+    bar.querySelector('.g3snext').onclick = e => { e.stopPropagation(); panelGo(SG.k + 1); };
+    bar.querySelectorAll('.g3dot').forEach(b => b.onclick = e => { e.stopPropagation(); panelGo(+b.dataset.k); });
+    bar.querySelector('.g3link').onclick = e => { e.stopPropagation(); setLinked(!linked()); };
+    const sy = card.querySelector('.g3sync'); if (sy) sy.onclick = e => { e.stopPropagation(); SG.k = SG.stage; render(); };
+    // "Step N of M" only when it fits (the dots are the main cue); then the dots may wrap
+    const fitBar = () => { if (!bar.isConnected) return; bar.classList.remove('g3nof', 'g3wrap');
+      if (bar.scrollWidth > bar.clientWidth + 1) { bar.classList.add('g3nof'); if (bar.scrollWidth > bar.clientWidth + 1) bar.classList.add('g3wrap'); } };
+    fitBar(); requestAnimationFrame(fitBar);
+  }
+  // step k's lines over the slide's lines: SAY, ASK (start of a part), LOOK FOR (once per part); none: the slide's lines
+  function stepLines(L) {
+    const I = SG.info, st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
+    const lab = `Step ${SG.k + 1} of ${I.total}` + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    if (!st.say && !st.ask && !st.look) return Object.assign({}, L, { stepLab: lab });
+    const lk = st.look || {}, lastLook = I.steps.map(x => !!x.look).lastIndexOf(true) === SG.k;   // the slide's mistake: on the last LOOK FOR without its own
+    const R = { say: tidy(st.say), ask: tidy(st.ask), askFrom: 'step', ok: tidy(lk.right), ok2: '', okFrom: 'step', no: tidy(lk.mistake || (st.look && lastLook ? L.no : '')), stepLab: lab, step: true };
+    R.say = unq(R.say); R.ask = unq(R.ask);
+    return R;
+  }
+
   /* ---------- fold: everything but the card (and the pinned sections) is hidden ---------- */
   let moreOpen = false, menuOpen = false, lastWhere = '';     // More help: closed on each page load, then as the teacher leaves it
   function pinnedEls(gb, h, on) {
@@ -323,9 +424,11 @@
     gb.querySelectorAll(':scope > .g3, :scope > .g3sup, :scope > .g3more').forEach(x => x.remove());
     document.querySelectorAll('#guide .g3x').forEach(x => x.classList.remove('g3x'));
     gb.classList.remove('g3on', 'g3fold'); guide.classList.remove('g3act');
-    const h = target(gb), L = h && lines(h);
+    const h = target(gb), L0 = h && lines(h);
+    if (h) stepsSync(); else { SG.q = null; SG.info = null; SG.k = -1; }
+    const L = L0 && stepLines(L0), bar = L ? stepBar() : '';
     // the whole guide, the title slide, a note with nothing to show in the three lines: the guide as before
-    if (!L || !(L.say || L.ask || L.ok || L.no) || !guide.classList.contains('open')) return;
+    if (!L || !(L.say || L.ask || L.ok || L.no || bar) || !guide.classList.contains('open')) return;
     gb.classList.add('g3on'); guide.classList.add('g3act');
     const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '');
     if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
@@ -334,8 +437,11 @@
     const label = h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
     // the options button sits in the first box's corner; on a slide with several problems the picked one is named there
     const lab = label ? `<span class="g3lab">${esc(label)}</span>` : '';
-    let html = `<button type="button" class="g3opt" aria-expanded="${menuOpen}" aria-label="Guide options: choose what always shows" title="Options: choose what always shows">${SLIDERS}</button>`;
+    const opt = `<button type="button" class="g3opt" aria-expanded="${menuOpen}" aria-label="Guide options: choose what always shows" title="Options: choose what always shows">${SLIDERS}</button>`;
+    // with the steps' row on top, the options button ends that row (not over the first box)
+    let html = bar ? bar.replace('<!--opt-->', opt) : opt;
     if (menuOpen) html += menuHtml(on);
+    if (bar && L.stepLab) html += `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>`;
     let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
     if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${esc(L.say)}”</p></div>`;
     if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${esc(L.ask)}”</p></div>`;
@@ -344,6 +450,7 @@
       (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${esc(L.ok2)}</p>` : '') +
       (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${esc(L.no)}</p>` : '') + '</div>';
     card.innerHTML = html; card.dataset.askFrom = L.askFrom; card.dataset.okFrom = L.okFrom;
+    if (bar) { card.classList.add('g3hasst'); card.dataset.step = SG.k >= 0 ? String(SG.k + 1) : ''; card.dataset.stage = SG.stage >= 0 ? String(SG.stage + 1) : ''; card.classList.toggle('g3onstep', !!L.step); }
     const more = document.createElement('button'); more.type = 'button'; more.className = 'g3more'; more.setAttribute('aria-expanded', moreOpen);
     more.innerHTML = `<span class="g3mt">${moreOpen ? 'Less help' : 'More help'}<span class="g3car" aria-hidden="true">${moreOpen ? '▾' : '▸'}</span></span><small>${esc(moreLine(gb, h))}</small>`;
     const top = gb.querySelector(':scope > .gbest-top');                    // the best tool buttons stay at the very top
@@ -352,6 +459,7 @@
     if (moreOpen) last.after(more); else gb.appendChild(more);
     fold(gb, h, on); gb.classList.toggle('g3fold', !moreOpen);
     card.querySelector('.g3opt').onclick = e => { e.stopPropagation(); menuOpen = !menuOpen; render(); };
+    wireBar(card);
     card.querySelectorAll('.g3menu input').forEach(i => i.onchange = () => {
       const v = pins().filter(k => k !== i.dataset.pin); if (i.checked) v.push(i.dataset.pin);
       setPins(PINS.map(p => p[0]).filter(k => v.includes(k))); render(); });
@@ -373,6 +481,7 @@
     if (menuOpen && !e.target.closest('.g3menu, .g3opt')) { menuOpen = false; sched(); }
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
   window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone, pins, setPins, KEY, groups, setGroups, npOn, setNp, hand: () => HAND,
-    more: v => { moreOpen = v === undefined ? !moreOpen : !!v; render(); } };
+    more: v => { moreOpen = v === undefined ? !moreOpen : !!v; render(); },
+    steps: () => ({ q: SG.q, k: SG.k + 1, stage: SG.stage + 1, linked: linked(), total: SG.info ? SG.info.total : 0 }), stepGo: k => panelGo(k - 1), setLinked, LINK_K };
   sched();
 })();

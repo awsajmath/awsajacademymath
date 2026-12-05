@@ -12,20 +12,30 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
   const { clamp, int, num, NS, P2S, R2S, elC, ellipse, HELPBTN, size } = TK.util;
-  const Q = 56, GAP = 46, X0 = 24, TOP = 24, LAB = 70, MAXH = 30;
+  const Q = 56, GAP = 46, X0 = 16, TOP = 14, LAB = 58, MAXH = 30;
   const TCOL = ['#3b7dd8', '#e5484d', '#2fb36b', '#f5c518', '#f28c28', '#9b59b6', '#ec7fb0', '#9c6b3f'];
   const cnt = s => s.tw.reduce((a, t) => a + t.length, 0);
   const isQ = v => typeof v === 'string' && v.trim() === '?';
+  /* the mat takes its room's shape (Tim, 4 Dec: the picture fills the tool area): the towers (and the dashed place) spread
+     across the room's width, the cubes as tall as the room allows (no empty rows over the tallest tower) */
   function geo(s) {
-    const T = s.tw.length, hi = Math.max(4, ...s.tw.map(t => t.length)) + 1, W = X0 * 2 + (T + 1) * (Q + GAP), H = TOP + hi * Q + LAB;
-    const base = TOP + hi * Q, tx = i => X0 + i * (Q + GAP) + GAP / 2;
-    return { T, W: Math.max(W, 520), H, base, tx, at: (i, j) => [tx(i), base - (j + 1) * Q] };
+    const T = s.tw.length, hi = Math.max(3, ...s.tw.map(t => t.length)), H0 = TOP + hi * Q + LAB, F = s._fit || {};
+    let W = Math.max(X0 * 2 + (T + 1) * (Q + GAP), 520), H = H0;
+    if (F.ra > 0) { W = Math.max(X0 * 2 + (T + 1) * Q + T * 24, H0 * F.ra); H = Math.max(H0, W / F.ra); }
+    // the gap between towers: the spare width, up to 2 cubes wide (then the towers are centered)
+    const g = T ? Math.min(Q * 2, (W - X0 * 2 - (T + 1) * Q) / T) : 0, x0 = (W - (T + 1) * Q - T * g) / 2;
+    const base = (H - H0) / 2 + TOP + hi * Q, tx = i => x0 + i * (Q + g);
+    return { T, W, H, base, g, tx, at: (i, j) => [tx(i), base - (j + 1) * Q] };
   }
-  const where = (ctx, p) => { const s = ctx.s, G = geo(s); if (p[0] < 0 || p[1] < 0 || p[0] > G.W || p[1] > G.H) return -2; for (let i = 0; i <= G.T; i++) { const x = G.tx(i); if (p[0] >= x - GAP / 2 && p[0] < x + Q + GAP / 2) return i; } return -2; };
+  function fitRoom(ctx) {
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+    Object.defineProperty(ctx.s, '_fit', { value: rm.w > 40 && rm.h > 40 ? { ra: rm.w / rm.h } : {}, writable: true, configurable: true, enumerable: false });
+  }
+  const where = (ctx, p) => { const s = ctx.s, G = geo(s); if (p[0] < 0 || p[1] < 0 || p[0] > G.W || p[1] > G.H) return -2; for (let i = 0; i <= G.T; i++) { const x = G.tx(i); if (p[0] >= x - G.g / 2 - 1 && p[0] < x + Q + G.g / 2 + 1) return i; } return -2; };
   // the key of a tower's count: one tower = the "How many?" (n), else t0, t1 ...
   const tk = (s, i) => s.tw.length === 1 ? 'n' : 't' + i;
   const def = {
-    key: 'cube', aliases: ['cubes'], title: 'Cubes', icon: '🧊', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-cube',
+    key: 'cube', aliases: ['cubes'], title: 'Cubes', icon: '🧊', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-cube', fluid: 'both',
     titleFor: k => k === 'cubes' ? 'Cube towers' : 'Cubes',
     winW: (ctx, AW) => Math.min(AW * 0.55, Math.max(640, geo(ctx.s).W * 0.85 + 60)),
     init(cfg) {
@@ -62,13 +72,23 @@
       if (h.length) cfg.hide = h;
       return cfg;
     },
-    // Show steps: count each tower, then the total (and the difference of 2 towers)
+    // Show steps (Tim, 4 Dec): one tower a step (one tower: a few cubes a step), lit, with its count and the running total;
+    // 2 towers end with the difference (the taller tower's extra cubes lit)
     steps(ctx) {
-      const s = ctx.s, h = s.tw.map(t => t.length), T = h.length, out = [];
-      if (T === 1) { const l = []; for (let k = 1; k <= Math.min(h[0], 10); k++) l.push(k); return [{ say: h[0] ? `Count the cubes: ${l.join(', ')}${h[0] > 10 ? ' …' : ''}` : 'There are no cubes', run: S => { S.rev.n = true; } }]; }
-      out.push({ say: `Count each tower: ${h.slice(0, -1).join(', ')} and ${h[T - 1]}`, run: S => { S.tw.forEach((t, i) => { S.rev['t' + i] = true; }); } });
-      out.push({ say: `${h.join(' + ')} = ${cnt(s)} cubes in all`, run: S => { S.rev.n = true; } });
-      if (T === 2) { const [a, b] = h; out.push({ say: a === b ? 'The towers are the same height: the difference is 0' : `${Math.max(a, b)} − ${Math.min(a, b)} = ${Math.abs(a - b)}: tower ${a > b ? 1 : 2} has ${Math.abs(a - b)} more`, run: S => { S.rev.d = true; } }); }
+      const s = ctx.s, h = s.tw.map(t => t.length), T = h.length, out = [], cu = cs => cs.map(c => `[data-cube="${c.id}"] .cu-c`), pl = n => n === 1 ? 'cube' : 'cubes';
+      if (T === 1) {
+        const t = s.tw[0], per = Math.max(1, Math.ceil(t.length / 8));
+        if (!t.length) return [{ say: 'There are no cubes.', hi: '[data-tower="0"] rect', run: S => { S.rev.n = true; } }];
+        for (let j = 0; j < t.length; j += per) { const grp = t.slice(j, j + per), to = j + grp.length; out.push({ say: grp.length === 1 ? `${to}.` : `${grp.length} more. ${j} + ${grp.length} = ${to}.`, hi: cu(grp), run: null }); }
+        out.push({ say: `There are ${t.length} ${pl(t.length)}.`, hi: '[data-tower="0"] rect', run: S => { S.rev.n = true; } });
+        return out;
+      }
+      let tot = 0;
+      s.tw.forEach((t, i) => { const was = tot; tot += t.length; out.push({ say: i ? `Tower ${i + 1}: ${t.length}. ${was} + ${t.length} = ${tot}${i === T - 1 ? ' in all' : ''}.` : `Tower 1: ${t.length} ${pl(t.length)}.`, hi: cu(t).concat(`[data-tower="${i}"] rect`), run: S => { S.rev['t' + i] = true; if (i === T - 1) S.rev.n = true; } }); });
+      if (T === 2) {
+        const [a, b] = h, big = a >= b ? 0 : 1, d = Math.abs(a - b);
+        out.push({ say: d ? `${Math.max(a, b)} − ${Math.min(a, b)} = ${d}. Tower ${big + 1} has ${d} more.` : 'The towers are the same height. The difference is 0.', hi: d ? cu(s.tw[big].slice(Math.min(a, b))) : ['[data-tower="0"] rect', '[data-tower="1"] rect'], run: S => { S.rev.d = true; } });
+      }
       return out;
     },
     // the picked tower (ctx.sel.tower), or the only tower
@@ -92,6 +112,7 @@
     summary: ctx => { const s = ctx.s; return { towers: s.tw.map(t => t.length), total: cnt(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     colOf: (s, c) => s.col[c.id] || TCOL[c.b % TCOL.length],
     draw(ctx) {
+      fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []), ts = ctx.sel && ctx.sel.tower;
       let g = `<rect class="w2-mat" data-mat="1" x="4" y="4" width="${G.W - 8}" height="${G.H - 8}" rx="18"/>`;
       s.tw.forEach((t, i) => {
@@ -103,11 +124,11 @@
             `<rect class="cu-c" x="${cx}" y="${cy}" width="${Q}" height="${Q}" rx="5" style="fill:${this.colOf(s, c)}"/><rect class="cu-top" x="${cx + 5}" y="${cy + 5}" width="${Q - 10}" height="9" rx="3"/><rect class="cu-side" x="${cx + Q - 11}" y="${cy + 5}" width="6" height="${Q - 10}" rx="3"/></g>`;
         });
         const n = t.length, lab = ctx.shown(tk(s, i));
-        g += `<g data-tower="${i}" class="w2-q${lab ? ' on' : ''}"><rect x="${x - 6}" y="${G.base + 14}" width="${Q + 12}" height="48" rx="12"${ts === i ? ' style="stroke:var(--accent);stroke-width:5"' : ''}/>` +
-          `<text x="${x + Q / 2}" y="${G.base + 39}" font-size="28" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="${lab ? 'w2-ink' : 'hs-q'}">${lab ? n : '?'}</text></g>`;
+        g += `<g data-tower="${i}" class="w2-q${lab ? ' on' : ''}"><rect x="${x - 6}" y="${G.base + 10}" width="${Q + 12}" height="46" rx="12"${ts === i ? ' style="stroke:var(--accent);stroke-width:5"' : ''}/>` +
+          `<text x="${x + Q / 2}" y="${G.base + 34}" font-size="28" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="${lab ? 'w2-ink' : 'hs-q'}">${lab ? n : '?'}</text></g>`;
       });
       const nx = G.tx(G.T);
-      g += `<rect class="cu-slot" data-new="1" x="${nx}" y="${G.base - Q * 3}" width="${Q}" height="${Q * 3}" rx="8"/><text class="w2-lab" x="${nx + Q / 2}" y="${G.base + 39}" font-size="18" text-anchor="middle" dominant-baseline="middle">new</text>`;
+      g += `<rect class="cu-slot" data-new="1" x="${nx}" y="${G.base - Q * 3}" width="${Q}" height="${Q * 3}" rx="8"/><text class="w2-lab" x="${nx + Q / 2}" y="${G.base + 34}" font-size="18" text-anchor="middle" dominant-baseline="middle">new</text>`;
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${cnt(s)} cubes in ${s.tw.length} towers">${g}</svg>`;
       size(ctx, G.W, G.H);
     },

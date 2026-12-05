@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate with metric measures",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Calculate_with_metric_measures-exit-1",
+   "n": 1,
+   "prompt": "A parcel has a mass of 440 g. Find the mass of 3 parcels in kg.",
+   "kind": "text",
+   "answer_line": "___ kg",
+   "read_aloud": "Say: \"A parcel has a mass of 440 g. Find the mass of 3 parcels in kg.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Calculate with metric measures",
+    "url": "lessons/g5-calculate-with-metric-measures/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 × 440 = 1,320 g = 1.32 kg.",
+   "answer_full": "3 × 440 = 1,320 g = 1.32 kg.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> kg</p>",
+   "teacher": {
+    "introduce": "In this problem we find a mass in kg.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow the ladder."
+   }
+  },
+  {
+   "id": "G5_Calculate_with_metric_measures-exit-2",
+   "n": 2,
+   "prompt": "A ribbon is 296 cm long. Ali cuts off 1.75 m. How long is the piece that is left in cm?",
+   "kind": "text",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"A ribbon is 296 cm long. Ali cuts off 1.75 m. How long is the piece that is left in cm?\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Calculate with metric measures",
+    "url": "lessons/g5-calculate-with-metric-measures/",
+    "problem": "Exit 2"
+   },
+   "answer": "1.75 m = 175 cm. 296 − 175 = 121 cm.",
+   "answer_full": "1.75 m = 175 cm. 296 − 175 = 121 cm.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we find the ribbon left.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow the ladder."
+   }
+  }
+ ]
+}

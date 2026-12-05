@@ -54,6 +54,7 @@ html.aplus .ap-tab[data-id="support"],html.aplus .ap-mm[data-cmd="go:support"]{d
 html.aplus #guide details.gsplit:not(.g3x){display:block!important}       /* its supports show in More help instead */
 #guide .g3sup{margin:0 0 8px;padding-top:6px;border-top:2px solid #d7dfea;font-family:Andika,sans-serif}
 #guide .g3sh{font:700 12px Lexend,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#4a5a70;margin:0 0 6px}
+html.aplus[data-theme=dark] #guide .g3sh{color:#B8C6DA}
 #guide .g3np{display:flex;align-items:center;gap:10px;border:2px solid #E0A800;border-radius:12px;background:#fff8e1;padding:6px 10px;margin:0 0 8px}
 #guide .g3np-i{font-size:26px;flex:none}
 #guide .g3np-t{flex:1 1 auto;min-width:0}#guide .g3np-t b{display:block;font:700 17px Lexend,sans-serif;color:#14243a}
@@ -100,3 +101,37 @@ body.gpos-top #guide .gb.g3on .g3>.g3l:last-of-type,body.gpos-bottom #guide .gb.
 /* touch targets: 44 x 44 px at least (the player's rule, aplus_test "small targets") */
 #guide .g3opt, #guide .g3>.g3opt{min-height:44px;min-width:44px}
 #guide .g3chg{min-height:44px;min-width:44px;padding:6px 6px}
+/* the steps on the problem (probsteps.js part 3): the card's own Back / Next, one dot per step grouped by part (the part
+   colors of the steps' tabs), the link toggle; "Step N of M" text only when it fits. Targets 44 px (a dot is 44 x 44,
+   drawn 30 px apart: neighbors overlap a little at their edges). */
+#guide .g3steps{display:flex;align-items:center;flex-wrap:nowrap;gap:2px;margin:0 0 4px;padding:0;min-height:48px;font-family:Lexend,sans-serif}
+#guide .g3steps .g3opt{flex:none;margin-left:4px;min-height:44px;min-width:44px;padding:0;justify-content:center}
+#guide .g3hasst .g3menu{margin-top:0}
+#guide .g3sb,#guide .g3link{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1.5px solid #9fb5d3;border-radius:10px;background:#fff;color:#1F5FA8;cursor:pointer}
+#guide .g3sb .lu,#guide .g3link .lu{width:24px;height:24px}
+#guide .g3sb:disabled{opacity:.4;cursor:default}
+#guide .g3dots{flex:none;display:flex;align-items:center;flex-wrap:nowrap;padding:0 8px}
+#guide .g3dg{display:inline-flex;align-items:center;flex-wrap:nowrap}
+#guide .g3dg+.g3dg{margin-left:9px;padding-left:7px;border-left:2px solid #d5dde8}
+#guide .g3dot{flex:none;width:44px;height:44px;padding:0;margin:0 -8px;border:0;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+#guide .g3dot i{display:block;width:14px;height:14px;border-radius:50%;border:2.5px solid var(--pc,#1565C0);background:#fff;box-sizing:border-box}
+#guide .g3dot.done i{background:var(--pc,#1565C0);width:12px;height:12px}
+#guide .g3dot.on i{background:var(--pc,#1565C0);width:24px;height:24px;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--pc,#1565C0)}
+#guide .g3dot.on{z-index:1}
+#guide .g3dot:focus-visible{outline:3px solid #1F5FA8;outline-offset:-4px;border-radius:10px}
+#guide .g3sof{flex:0 1 auto;margin:0 4px 0 6px;font:600 13.5px Lexend,sans-serif;color:#38506B;white-space:nowrap}
+#guide .g3steps.g3nof .g3sof{display:none}
+#guide .g3steps.g3wrap{flex-wrap:wrap}
+#guide .g3steps.g3wrap .g3dots{order:5;flex:1 1 100%;flex-wrap:wrap;row-gap:2px}
+#guide .g3link{margin-left:auto}
+#guide .g3link[aria-pressed="true"]{background:#e6effb;border-color:#1F5FA8}
+#guide .g3steps.g3unl .g3link{border-style:dashed;color:#5F6B7A}
+#guide .g3stepl{display:inline-block;margin:0 0 6px;padding:2px 9px;border-radius:6px;background:#eef3fa;color:#1d3557;font:700 13px Lexend,sans-serif;letter-spacing:.02em}
+#guide .g3sync{display:block;width:100%;min-height:44px;margin:0 0 8px;padding:6px 10px;border:2px solid #C98A00;border-radius:10px;background:#FFF6D9;color:#6E4300;font:600 15px Lexend,sans-serif;cursor:pointer;text-align:left}
+html.aplus[data-theme=dark] #guide :is(.g3sb,.g3link){background:#1b2433;color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .g3dot i{background:#1b2433}
+html.aplus[data-theme=dark] #guide .g3dot:is(.on,.done) i{background:var(--pc,#1565C0)}
+html.aplus[data-theme=dark] #guide .g3dot.on i{box-shadow:0 0 0 3px #1b2433,0 0 0 5px var(--pc,#1565C0)}
+html.aplus[data-theme=dark] #guide .g3sof{color:#B8C6DA}
+html.aplus[data-theme=dark] #guide .g3stepl{background:#24324a;color:#E6EDF7}
+html.aplus[data-theme=dark] #guide .g3sync{background:#2c2410;color:#F2E6C4}

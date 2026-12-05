@@ -65,24 +65,29 @@
         { t: 'btn', k: 'pins', label: 'Take the pins away', ic: 'trash', opt: true, dis: !s.pins.length, why: 'There are no pins', run: () => { s.pins = []; } },
       ];
     },
-    // Show steps: where it starts (lined up with 0, or a pin), where it ends, then its length
+    // the object's length in units along the ruler, from where it starts: [from, to] (the last one may be part of a unit)
+    pieces(s) { const a = this.start(s), b = snapU(s, a + s.olen), out = []; for (let u = a; u < b - 1e-9 && out.length < 40;) { const z = Math.min(b, snapU(s, u + 1)); out.push([u, z]); u = z; } return out; },
+    // Show steps (Tim, 4 Dec): where it starts (lit), then one unit a step (a few a step on a long one), lit on the ruler,
+    // with the length so far; the last step: where it ends and its length
     steps(ctx) {
-      const s = ctx.s, a = this.start(s), b = snapU(s, a + s.olen), u = s.cm ? 'cm' : 'inches', o = s.object;
+      const s = ctx.s, a = this.start(s), b = snapU(s, a + s.olen), u = s.cm ? 'cm' : 'inches', o = s.object, PC = this.pieces(s), out = [];
       const pin = (S, v) => { if (!S.pins.some(x => Math.abs(x - v) < 1e-9) && S.pins.length < 6) S.pins.push(v); };
-      if (Math.abs(a) < 1e-9) return [
-        { say: `The ${o} starts at 0`, run: S => pin(S, 0) },
-        { say: `It ends at ${ftx(s, b)}`, run: S => pin(S, b) },
-        { say: `The ${o} is ${ftx(s, s.olen)} ${u} long`, run: S => { S.rev.l = true; } }];
-      return [
-        { say: `The ${o} starts at ${ftx(s, a)}, not 0`, run: S => pin(S, a) },
-        { say: `It ends at ${ftx(s, b)}`, run: S => pin(S, b) },
-        { say: `Count on from ${ftx(s, a)} to ${ftx(s, b)}: ${ftx(s, s.olen)} ${u}`, run: S => { S.rev.l = true; } }];
+      const uw = v => s.cm ? 'cm' : Math.abs(v - 1) < 1e-9 ? 'inch' : 'inches';
+      out.push({ say: Math.abs(a) < 1e-9 ? `The ${o} starts at 0.` : `The ${o} starts at ${ftx(s, a)}, not 0.`, hi: '[data-guide="a"]', run: S => pin(S, a) });
+      const per = Math.max(1, Math.ceil(PC.length / 7));
+      let so = 0;
+      for (let j = 0; j < PC.length; j += per) {
+        const grp = PC.slice(j, j + per), add = snapU(s, grp.reduce((t, q) => t + q[1] - q[0], 0)), was = so; so = snapU(s, so + add);
+        out.push({ say: j ? `${ftx(s, add)} more. ${ftx(s, was)} + ${ftx(s, add)} = ${ftx(s, so)} ${uw(so)}.` : `${ftx(s, add)} ${uw(add)}.`, hi: grp.map((q, k) => `[data-unit="${j + k}"]`), run: null });
+      }
+      out.push({ say: `It ends at ${ftx(s, b)}. The ${o} is ${ftx(s, s.olen)} ${u} long.`, hi: '[data-guide="b"]', run: S => { pin(S, b); S.rev.l = true; } });
+      return out;
     },
     summary: ctx => { const s = ctx.s, a = val(s, s.ox); return { unit: s.cm ? 'cm' : 'in', len: s.len, marks: D(s), length: Math.round(s.olen * 1000) / 1000, start: Math.round(a * 1000) / 1000, end: Math.round((a + s.olen) * 1000) / 1000, pins: s.pins.slice(), object: s.object, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx, sel = ctx.sel || {}, W = WOf(s), p = P(s), n = s.len * D(s), RW = s.len * p + 40, ex = s.ox + s.olen * p;
       let g = `<g data-obj="1"${sel.obj ? ' class="sel"' : ''}><rect class="w3-hit" x="${s.ox - 8}" y="${OY - 10}" width="${s.olen * p + 16}" height="${OH + 20}" rx="10"/>${objSVG(s.object, s.ox, OY, s.olen * p, OH, s.col.obj || OBJC[s.object])}</g>`;
-      g += `<line class="ru-guide" x1="${s.ox}" y1="${OY - 14}" x2="${s.ox}" y2="${RY + 54}"/><line class="ru-guide" x1="${ex}" y1="${OY - 14}" x2="${ex}" y2="${RY + 54}"/>`;
+      g += `<line class="ru-guide" data-guide="a" x1="${s.ox}" y1="${OY - 14}" x2="${s.ox}" y2="${RY + 54}"/><line class="ru-guide" data-guide="b" x1="${ex}" y1="${OY - 14}" x2="${ex}" y2="${RY + 54}"/>`;
       g += `<g data-end="1"><rect class="w3-hit" x="${ex - 26}" y="${OY - 26}" width="52" height="${OH + 52}" rx="12"/><circle class="w3-grip${sel.end ? ' hi' : ''}" cx="${ex}" cy="${OY - 30}" r="18"/></g>`;
       g += `<g data-ruler="1"><rect class="ru-body${sel.ruler != null ? ' hi' : ''}" x="${s.rx - 20}" y="${RY}" width="${RW}" height="120" rx="8"${s.col.ruler ? ` style="fill:${s.col.ruler}"` : ''}/>`;
       for (let k = 0; k <= n; k++) {
@@ -92,6 +97,8 @@
         if (whole) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
       }
       g += `<text class="ru-unit" x="${s.rx + s.len * p / 2}" y="${RY + 102}" font-size="22" text-anchor="middle" dominant-baseline="middle">${s.cm ? 'centimeters' : 'inches'}</text></g>`;
+      // each unit of the object's length on the ruler, unseen until Show steps lights it (data-unit)
+      this.pieces(s).forEach((q, j) => { g += `<rect data-unit="${j}" x="${s.rx + q[0] * p}" y="${RY + 2}" width="${(q[1] - q[0]) * p}" height="46" rx="4" fill="none" stroke="none" pointer-events="none"/>`; });
       s.pins.forEach((u, i) => {
         const x = s.rx + u * p, c = s.col['p' + i];
         g += `<g data-pin="${i}"><path class="ru-pin" d="M${x} ${RY - 4} l-12 -22 h24 z"${c ? ` style="fill:${c}"` : ''}/>` + this.lab(s, x, RY - 52, u, 'ru-pinlab') + '</g>';

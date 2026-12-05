@@ -306,6 +306,7 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
 - **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
 - **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+- **Guide follows the steps:** the teacher guide panel SAY / ASK / LOOK changes with each step (SAY every step, ASK at the start of each part, LOOK once per part); without step lines it shows the slide lines. Multi-part look (Tim picked): B, one number line per part with the result carried down, plus A's part tabs at the top showing where you are (Part 1 done, current part, Check). Mockups in `handoff/mockups/multistep/`. Guide panel: own arrows and part-grouped bubbles, linked to the stage by default with a link toggle.
 
 ## Help pages (Tim, 4 Dec, later)
 - Build a help page for each tool and for each page of the site, once things are close to final. Not started.
@@ -314,3 +315,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
 - **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
 - Next: 3 mockups of a lesson "Stations" view for Tim to pick.
+
+## Domain page look (Tim, 4 Dec, end)
+- Tim prefers the OLD domain pacing page look (header card with strand pill, Standard/Priority/Essential tabs, "This domain at a glance" week strip, week timeline, unit cards with Checklist, lesson rows with Sheet/Slides/Print/Group, red Last day post-assessment row). Restore it as it was and just add a HW (homework) button to each lesson row. The warm-up stays part of the lesson (Slides opens on it, Print includes it); no Warm-Up button. Owner: simplify-home.

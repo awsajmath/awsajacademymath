@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Double to 8 (make a double)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Double_to_8_make_a_double-exit-1",
+   "n": 1,
+   "prompt": "Make the double. Count all.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Make the double. Count all.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Double to 8 (make a double)",
+    "url": "lessons/pk-double-to-8-make-a-double/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 more in the bottom row: double 4 is 8; then makes double 3 with cubes and says “I have made double 3.”",
+   "answer_full": "4 more in the bottom row: double 4 is 8; then makes double 3 with cubes and says “I have made double 3.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 458 188\" width=\"458\" height=\"188\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"4\" y=\"94\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"94\" y=\"4\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"94\" y=\"94\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"184\" y=\"4\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"184\" y=\"94\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"274\" y=\"4\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"274\" y=\"94\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"364\" y=\"4\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"364\" y=\"94\" width=\"90\" height=\"90\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"49.0\" cy=\"49.0\" r=\"27.378000000000004\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"139.0\" cy=\"49.0\" r=\"27.378000000000004\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"229.0\" cy=\"49.0\" r=\"27.378000000000004\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"319.0\" cy=\"49.0\" r=\"27.378000000000004\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we make double 4.",
+    "say": "“Make the same on the bottom row. Count all.”",
+    "ell": "Frame: “I have made double ___.”",
+    "tier2": "Allow real counters.",
+    "if_stuck": "Reteach the prerequisite: make the same: put 2 counters, then put 1 counter under each one. Match them one to one: the same."
+   }
+  }
+ ]
+}

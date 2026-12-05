@@ -47,9 +47,11 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
         await p.mouse.move(hb2[0], hb2[1]); await p.mouse.down(); await p.mouse.move(hb2[0] - 200, hb2[1] - 100, { steps: 6 }); await p.mouse.up(); await p.waitForTimeout(200);
         const v2 = await vis(); ok(Math.abs(v2.w - v1.w) < 2 && Math.abs(v2.h - v1.h) < 2, `${tag}: drag resized the window ${v1.w}x${v1.h} -> ${v2.w}x${v2.h}`);
         // 13/14. the tool's 💬 opens feedback naming the problem and the tool
-        await p.click(PAN + ' .ph .pfb'); await p.waitForTimeout(200);
-        const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, label: document.getElementById('fbOnLabel').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t) }));
-        ok(fb.open && fb.label && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0) && fb.tag.includes('Tool problem'), `${tag}: tool feedback ${JSON.stringify(fb)}`);
+        // the tool's feedback button: in the tool's bottom bar (tools-frame, Tim 4 Dec: one set of buttons), else in its header
+        const fbSel = (await p.$(PAN + ' [data-t="fb"]')) ? PAN + ' [data-t="fb"]' : PAN + ' .ph .pfb';
+        await p.click(fbSel); await p.waitForTimeout(200);
+        const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, label: document.getElementById('fbOnLabel').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t), scope: document.getElementById('fbm').dataset.scope }));
+        ok(fb.open && fb.label && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0) && fb.scope === 'tool', `${tag}: tool feedback (the form opens on this tool) ${JSON.stringify(fb)}`);
         await p.screenshot({ path: OUT + `tool_feedback_${tag}.png` });
         await p.click('#fbCancel');
       } else console.log('note: no tool button in', tag);

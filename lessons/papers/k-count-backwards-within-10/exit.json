@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count backwards within 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_backwards_within_10-exit-1",
+   "n": 1,
+   "prompt": "Count back from 5. Write the numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count back from 5. Write the numbers.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count backwards within 10",
+    "url": "lessons/k-count-backwards-within-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "4, 3, 2, 1, 0",
+   "answer_full": "4, 3, 2, 1, 0",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428 74\" width=\"428\" height=\"74\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"49.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we count back from 5.",
+    "say": "“Read it yourself. Count back to 0.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back."
+   }
+  },
+  {
+   "id": "K_Count_backwards_within_10-exit-2",
+   "n": 2,
+   "prompt": "What comes before 8?",
+   "kind": "number",
+   "answer_line": "Before 8 is ___ .",
+   "read_aloud": "Say: \"What comes before 8?\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count backwards within 10",
+    "url": "lessons/k-count-backwards-within-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "7",
+   "answer_full": "7",
+   "work": "<p class=\"frame\">Before 8 is <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find the number before.",
+    "say": "“Read it yourself. What comes before 8?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Explore capacity",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Explore_capacity-exit-1",
+   "n": 1,
+   "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture.",
+   "ccss": "K.MD.A.1",
+   "source_lesson": {
+    "title": "Explore capacity",
+    "url": "lessons/pk-explore-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+   "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 563.4 160.39999999999998\" width=\"563.4\" height=\"160.39999999999998\"><svg x=\"0\" y=\"0.0\" width=\"196.39999999999998\" height=\"160.39999999999998\" viewBox=\"0 0 196.39999999999998 160.39999999999998\"><rect x=\"3\" y=\"3\" width=\"190.39999999999998\" height=\"154.39999999999998\" rx=\"14\" fill=\"#fdfdfd\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"170.39999999999998\" height=\"134.39999999999998\" viewBox=\"0 0 170.39999999999998 134.39999999999998\"><clipPath id=\"vmug0125134\"><path d=\"M6,14.063999999999998 L119.99999999999999,14.063999999999998 L119.99999999999999,128.39999999999998 L6,128.39999999999998 Z\"/></clipPath><path d=\"M6,14.063999999999998 L119.99999999999999,14.063999999999998 L119.99999999999999,128.39999999999998 L6,128.39999999999998 Z\" fill=\"#eef7fd\"/><path d=\"M6,14.063999999999998 L119.99999999999999,14.063999999999998 L119.99999999999999,128.39999999999998 L6,128.39999999999998 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M119.99999999999999,29.567999999999994 Q159.59999999999997,29.567999999999994 156.79999999999998,64.51199999999999 Q154.0,96.76799999999999 119.99999999999999,96.76799999999999\" fill=\"none\" stroke=\"#222\" stroke-width=\"5\"/></svg></svg><svg x=\"286.4\" y=\"8.699999999999989\" width=\"277.0\" height=\"143.0\" viewBox=\"0 0 277.0 143.0\"><rect x=\"3\" y=\"3\" width=\"271.0\" height=\"137.0\" rx=\"14\" fill=\"#fdfdfd\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"251.0\" height=\"117.0\" viewBox=\"0 0 251.0 117.0\"><clipPath id=\"vbowl0247117\"><path d=\"M6,17.700000000000003 L241.0,17.700000000000003 Q241.0,111.0 123.5,111.0 Q6,111.0 6,17.700000000000003 Z\"/></clipPath><path d=\"M6,17.700000000000003 L241.0,17.700000000000003 Q241.0,111.0 123.5,111.0 Q6,111.0 6,17.700000000000003 Z\" fill=\"#eef7fd\"/><path d=\"M6,17.700000000000003 L241.0,17.700000000000003 Q241.0,111.0 123.5,111.0 Q6,111.0 6,17.700000000000003 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we fill a cup with stones and count.",
+    "ell": "Frame: “The cup holds ___ stones.”",
+    "tier2": "Allow pointing instead of saying."
+   }
+  }
+ ]
+}

@@ -15,7 +15,7 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PC = window.AwsajPC; if (!TK || !W1 || !W2 || !PC) return;
   const { clamp, int, NS, P2S, R2S, HELPBTN, size, fracHTML, esc } = TK.util;
-  const BW = 424, CY = 186, BY = 396, PH = 492, MAXN = 12, SNAP = 0.03;
+  const CY = 186, MAXN = 12, SNAP = 0.03;
   const PAT = [0.55, 1.45, 0.8, 1.2, 0.65, 1.35, 0.9, 1.1, 0.7, 1.3, 0.95, 1.05];
   const REG = { pentagon: 5, hexagon: 6, octagon: 8 };
   const shapeOf = v => { const t = String(v || '').toLowerCase(); return /circ|pizza|cake|round/.test(t) ? 'circle' : /squ/.test(t) ? 'square' : /tri/.test(t) ? 'triangle' : /pent/.test(t) ? 'pentagon' : /hex/.test(t) ? 'hexagon' : /oct/.test(t) ? 'octagon' : 'rectangle'; };
@@ -36,6 +36,12 @@
     if (sh === 'triangle') { const [A, B, C] = pts, a = Math.hypot(B[0] - C[0], B[1] - C[1]), b = Math.hypot(A[0] - C[0], A[1] - C[1]), cc = Math.hypot(A[0] - B[0], A[1] - B[1]); c = [(a * A[0] + b * B[0] + cc * C[0]) / (a + b + cc), (a * A[1] + b * B[1] + cc * C[1]) / (a + b + cc)]; }
     const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
     return { sh, pts, cum, at, c, x0: Math.min(...xs), y0: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+  }
+  /* each shape's box: as wide as the shape (or its Equal? check), the check close under it, the view tight round them (no
+     wide empty margins: the shape draws as big as the room allows) */
+  function box(s) {
+    const g = geo(s.sh, 0), bw = Math.max(g.w, 290) + 10, by = g.y0 + g.h + 48;
+    return { bw, by, bar: Math.min(360, g.w), y0: g.y0 - 6, H: by + 86 + 4 - (g.y0 - 6) };
   }
   // the ways to cut a shape into n equal parts
   function ways(sh, n, cut) {
@@ -96,7 +102,7 @@
       return s;
     },
     fix(ctx) { const s = ctx.s; s.P.forEach(p => { const k = this.nParts(s, p); if (typeof p.on !== 'string' || p.on.length !== k) p.on = '0'.repeat(k); }); },
-    cx: (s, i) => 8 + i * BW + BW / 2,
+    cx: (s, i) => 4 + (i + 0.5) * box(s).bw,
     way(s, p) { const W = ways(s.sh, s.n, s.cut); return W[p.w % W.length]; },
     nParts(s, p) { const w = this.way(s, p); return w.t === 'g' ? w.a * w.b : s.n; },
     info(s, i) { const p = s.P[i], g = geo(s.sh, this.cx(s, i)), way = this.way(s, p), polys = partsOf(g, way, p.c, s.n), A = areas(polys); return { p, g, way, polys, A, eq: isEq(A) }; },
@@ -128,17 +134,27 @@
     },
     // the number of parts, when it is the problem's answer (not a number it gives), is a "?" until shown
     hideAnswer(cfg, A) { if (cfg.parts != null && A.hit(Number(cfg.parts))) cfg.hideParts = true; return cfg; },
-    // Show steps: count the parts, check each shape (equal or not), then the shaded fraction
+    // Show steps: count the parts (lit), check each shape (its Equal? lit), then the shaded parts one a step (lit) with the
+    // fraction so far
     steps(ctx) {
-      const s = ctx.s, out = [{ say: `Count the parts: ${s.n}`, run: S => { S.rev.n = true; } }];
-      s.P.forEach((p, i) => { const I = this.info(s, i); out.push({ say: `${s.P.length > 1 ? `Shape ${i + 1}: ` : ''}${I.eq ? `the parts are the same size. Each part is 1/${I.polys.length}` : 'the parts are not the same size'}`, run: S => { S.cur = i; S.rev['q' + i] = true; } }); });
-      const i = clamp(s.cur, 0, s.P.length - 1), I = this.info(s, i), k = [...I.p.on].filter(x => x === '1').length;
-      if (k && I.eq) out.push({ say: `${k} of ${I.polys.length} equal parts are shaded: ${k}/${I.polys.length}`, run: S => { S.cur = i; S.rev.f = true; } });
+      const s = ctx.s, i = clamp(s.cur, 0, s.P.length - 1), I0 = this.info(s, i);
+      const out = [{ say: `Count the parts: ${s.n}`, hi: I0.polys.map((_, j) => `[data-part="p${i}_${j}"]`), run: S => { S.rev.n = true; } }];
+      s.P.forEach((p, k) => { const I = this.info(s, k); out.push({ say: `${s.P.length > 1 ? `Shape ${k + 1}: ` : ''}${I.eq ? `the parts are the same size. Each part is 1/${I.polys.length}` : 'the parts are not the same size'}`, hi: `[data-q="q${k}"] > rect`, run: S => { S.cur = k; S.rev['q' + k] = true; } }); });
+      const d = I0.polys.length, on = [...I0.p.on].map((x, j) => x === '1' ? j : -1).filter(j => j >= 0), c = on.length;
+      if (c && I0.eq) {
+        const per = Math.max(1, Math.ceil(c / Math.max(1, 10 - out.length)));
+        for (let a = 0; a < c; a += per) {
+          const b = Math.min(c, a + per), m = b - a, last = b === c;
+          let say = a ? `${m}/${d}. ${a}/${d} + ${m}/${d} = ${b}/${d}` : `${m}/${d}`;
+          if (last) say += `. ${c} of ${d} equal parts are shaded: ${c}/${d}`;
+          out.push({ say, hi: on.slice(a, b).map(j => `[data-part="p${i}_${j}"]`), run: last ? S => { S.cur = i; S.rev.f = true; } : S => { S.cur = i; } });
+        }
+      }
       return out;
     },
     summary(ctx) { const s = ctx.s; return { shape: s.sh, n: s.n, free: s.free, pieces: s.P.map((p, i) => { const I = this.info(s, i); return { way: I.way.t + (I.way.d ? 'd' : ''), parts: I.polys.length, equal: I.eq, unequal: !!p.uq, on: p.on, areas: I.A.map(a => Math.round(a)) }; }), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, W = s.P.length * BW + 16, H = PH, sel = ctx.sel || {};
+      const { s, v } = ctx, B = box(s), BY = B.by, W = s.P.length * B.bw + 8, H = B.H, sel = ctx.sel || {};
       let g = '';
       s.P.forEach((p, i) => {
         const I = this.info(s, i), cx = this.cx(s, i), on = [...p.on], shown = ctx.shown('q' + i);
@@ -152,11 +168,11 @@
         if ((s.lab || s.all) && I.eq) I.polys.forEach((poly, j) => { const m = poly.reduce((a, q) => [a[0] + q[0] / poly.length, a[1] + q[1] / poly.length], [0, 0]), A = Math.abs(PC.area(poly)); if (A > 2600) g += `<g${on[j] === '1' || s.col[`p${i}_${j}`] ? ' class="pc-onsh"' : ''}>${PC.fracSVG(m[0], m[1], 1, I.polys.length, A > 9000 ? 30 : 24)}</g>`; });
         // the check under the shape: Equal? (tap to show) and, once shown, the parts' areas as one bar
         g += W2.qbox(cx, BY, 290, 64, 'q' + i, shown, I.eq ? 'Equal parts ✓' : 'Not equal ✗', 30, shown ? (I.eq ? 'pt-yes' : 'pt-no') : '').replace('>?</text>', '>Equal?</text>');
-        if (shown) { const tot = I.A.reduce((a, b) => a + b, 0); let x = cx - 180;
-          I.A.forEach((a, j) => { const w = 360 * a / tot; g += `<rect class="pt-bar" x="${x}" y="${BY + 50}" width="${w}" height="36" style="fill:${s.col[`p${i}_${j}`] || (on[j] === '1' ? '#f6c17a' : '')}"/>`; x += w; }); }
+        if (shown) { const tot = I.A.reduce((a, b) => a + b, 0); let x = cx - B.bar / 2;
+          I.A.forEach((a, j) => { const w = B.bar * a / tot; g += `<rect class="pt-bar" x="${x}" y="${BY + 50}" width="${w}" height="36" style="fill:${s.col[`p${i}_${j}`] || (on[j] === '1' ? '#f6c17a' : '')}"/>`; x += w; }); }
         g += '</g>';
       });
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${esc(s.sh)} cut into ${s.n} parts">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 ${B.y0} ${W} ${H}" xmlns="${NS}" role="img" aria-label="${esc(s.sh)} cut into ${s.n} parts">${g}</svg>`;
       size(ctx, W, H);
     },
     // ------------------------------------------------------------- moves
@@ -213,7 +229,7 @@
     partC(ctx, i, j) { const I = this.info(ctx.s, i || 0), poly = I.polys[clamp(j || 0, 0, I.polys.length - 1)], m = poly.reduce((a, q) => [a[0] + q[0] / poly.length, a[1] + q[1] / poly.length], [0, 0]); return P2S(ctx, m[0], m[1]); },
     help: [
       { demo: 'drag', say: 'Drag a cut line. Watch the parts change.', show: ctx => { const a = def.cutC(ctx, 0, 0); return { pts: [a, [a[0] + 40, a[1]]] }; } },
-      { demo: 'tap', say: 'Tap Equal? under a shape to check the parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.cx(ctx.s, 0), BY)] }) },
+      { demo: 'tap', say: 'Tap Equal? under a shape to check the parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.cx(ctx.s, 0), box(ctx.s).by)] }) },
       { demo: 'paint', say: 'Drag across parts to shade them.', show: ctx => ({ pts: [def.partC(ctx, 0, 0), def.partC(ctx, 0, 1)] }) },
       { demo: 'tap', say: 'Tap a part to shade it. Tap it again to rub it out.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0, 0)] }) },
       { demo: 'step', say: 'Use Parts − and + under the picture to cut it into more or fewer parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="n"][data-cd="1"]')] }) },
@@ -225,7 +241,7 @@
       'The bar under a checked shape shows the size of each part.'],
     coach: [
       { at: ctx => { const p = def.cutC(ctx, 0, 0); return p && { left: p[0] - 34, top: p[1] - 34, right: p[0] + 34, bottom: p[1] + 34, width: 68, height: 68 }; }, say: 'Drag a cut line to move it.', side: 'below' },
-      { at: ctx => R2S(ctx, def.cx(ctx.s, 0) - 145, BY - 32, 290, 64), say: 'Tap Equal? to check the parts.', side: 'right' },
+      { at: ctx => R2S(ctx, def.cx(ctx.s, 0) - 145, box(ctx.s).by - 32, 290, 64), say: 'Tap Equal? to check the parts.', side: 'right' },
       HELPBTN],
     geo, ways, partsOf, isEq,
   };

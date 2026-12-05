@@ -114,21 +114,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: >, = · 2: 0.5 · 3: =, < · 4: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg · 5: any number from 0.401 to 0.409",
+    "right": ">. =.",
     "mistake": "Writes < for 4.8 and 4.75: thinks more digits means greater."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The red 0 keeps the columns lined up.",
+   "ask": "Which number is greater?",
    "look_for": {
-    "right": "1: >, = · 2: 0.5 · 3: =, < · 4: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg · 5: any number from 0.401 to 0.409",
-    "mistake": "Writes < for 4.8 and 4.75: thinks more digits means greater."
+    "right": "0.5 (5 tenths are more than 4 tenths)",
+    "mistake": "Circling 0.48 because 48 &gt; 5."
    }
   },
   {
    "n": 15,
+   "say": "The whole numbers are the same.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "=. <.",
+    "mistake": "289.68 &gt; 289.7 because 68 &gt; 7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Write the zeros in pencil above each card.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg",
+    "mistake": "Putting 3.2 first because it is short."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use thousandths.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "Any number from 0.401 to 0.409, e.g. 0.405",
+    "mistake": "Saying there is no number between."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: >. =. · 2: 0.5 (5 tenths are more than 4 tenths) · 3: =. <. · 4: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg · 5: Any number from 0.401 to 0.409, e.g. 0.405",
+    "mistake": "Writes < for 4.8 and 4.75: thinks more digits means greater."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "0.70 is equal to 0.7.",
    "ask": "Which number is less than 0.7?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Read the sign first.",
    "ask": "Which statements are true?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Use the word tenths in your reason.",
    "ask": "Is Noor right?",
    "look_for": {

@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare numbers",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_numbers-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "3 ___ 8\n7 ___ 7",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "K.CC.C.7",
+   "source_lesson": {
+    "title": "Compare numbers",
+    "url": "lessons/k-compare-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 < 8 · 7 = 7",
+   "answer_full": "3 < 8 · 7 = 7",
+   "work": "<p class=\"big\">3 <span class=\"box sm\"></span> 8</p><p class=\"big\">7 <span class=\"box sm\"></span> 7</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 pairs.",
+    "say": "“Read it yourself. Say it, then write the sign.”",
+    "ell": "Read the pairs aloud.",
+    "tier2": "Read aloud; allow cubes.",
+    "if_stuck": "Reteach the prerequisite: the signs. Match sign cards to word cards: less than, greater than, equal to."
+   }
+  },
+  {
+   "id": "K_Compare_numbers-exit-2",
+   "n": 2,
+   "prompt": "8 is greater than my number. Circle the numbers it could be.",
+   "kind": "text",
+   "answer_line": "9 7 8 2",
+   "read_aloud": "Say: \"8 is greater than my number. Circle the numbers it could be.\"",
+   "ccss": "K.CC.C.7",
+   "source_lesson": {
+    "title": "Compare numbers",
+    "url": "lessons/k-compare-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "7 and 2",
+   "answer_full": "7 and 2",
+   "work": "<p class=\"choices\"><span class=\"ch\">9</span><span class=\"ch\">7</span><span class=\"ch\">8</span><span class=\"ch\">2</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find numbers less than 8.",
+    "say": "“Read it yourself. Which numbers are less than 8?”",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; allow the number track.",
+    "if_stuck": "Reteach the prerequisite: count back from 8 on a 0 to 10 track."
+   }
+  }
+ ]
+}

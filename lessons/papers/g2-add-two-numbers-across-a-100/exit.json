@@ -31,8 +31,8 @@
     "url": "lessons/g2-add-two-numbers-across-a-100/",
     "problem": "Exit 1"
    },
-   "answer": "13 tens: exchange · 419",
-   "answer_full": "13 tens: exchange · 419",
+   "answer": "11 tens: exchange · 419",
+   "answer_full": "11 tens: exchange · 419",
    "work": "<p class=\"frame\">284 + 135 = <span class=\"box\"></span></p>",
    "boxes": 2,
    "teacher": {

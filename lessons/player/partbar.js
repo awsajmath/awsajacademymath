@@ -44,7 +44,9 @@
   // decks: LESSON.partsNav (set by the page) or parts.json
   function loadDecks() {
     if (Array.isArray(L.partsNav)) { decks = L.partsNav.filter(d => d && d.key !== 'lesson'); return Promise.resolve(); }
-    if (!slug) { decks = []; return Promise.resolve(); }
+    // only a lesson page (lessons/<slug>/ with a Title slide) has a parts.json; the paper player (lessons/paper/) and
+    // other pages that load the player do not: no request (a 404 is a console error there)
+    if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) { decks = []; return Promise.resolve(); }
     return fetch(new URL('lessons/papers/' + slug + '/parts.json', siteRoot).href, { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null).catch(() => null).then(j => {
         const parts = j && Array.isArray(j.parts) ? j.parts : [];

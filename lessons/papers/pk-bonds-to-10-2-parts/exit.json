@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Bonds to 10 (2 parts)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Bonds_to_10_2_parts-exit-1",
+   "n": 1,
+   "prompt": "Show 2 parts of 10. Color the ten frame in 2 colors.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show 2 parts of 10. Color the ten frame in 2 colors.\" Point to the picture.",
+   "ccss": "K.OA.A.3, K.OA.A.4",
+   "source_lesson": {
+    "title": "Bonds to 10 (2 parts)",
+    "url": "lessons/pk-bonds-to-10-2-parts/",
+    "problem": "Exit 1"
+   },
+   "answer": "any two parts that make 10 (for example 6 and 4). “6 and 4 make 10.”",
+   "answer_full": "any two parts that make 10 (for example 6 and 4). “6 and 4 make 10.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 112\" width=\"268\" height=\"112\"><rect x=\"2\" y=\"2\" width=\"264\" height=\"108\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"4\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"56\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"108\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"160\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"212\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"56\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"108\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"160\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"212\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "Make 10 from 2 parts.",
+    "say": "“Show me 2 parts of 10.”",
+    "ell": "Frame: “___ and ___ make 10.”",
+    "tier2": "Allow real counters in 2 colors.",
+    "if_stuck": "Reteach the prerequisite: count on to 10: put a finger on the last counter and count the empty boxes on to 10."
+   }
+  },
+  {
+   "id": "PK_Bonds_to_10_2_parts-exit-2",
+   "n": 2,
+   "prompt": "8 and ___ make 10. Write the part.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"8 and ___ make 10. Write the part.\" Point to the picture.",
+   "ccss": "K.OA.A.3, K.OA.A.4",
+   "source_lesson": {
+    "title": "Bonds to 10 (2 parts)",
+    "url": "lessons/pk-bonds-to-10-2-parts/",
+    "problem": "Exit 2"
+   },
+   "answer": "2. 8 and 2 make 10.",
+   "answer_full": "2. 8 and 2 make 10.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386.0 112.0\" width=\"386.0\" height=\"112.0\"><g transform=\"translate(0.00 0.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"2\" y=\"2\" width=\"264\" height=\"108\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"4\" y=\"4\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"30.0\" cy=\"30.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"30.0\" cy=\"30.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"24.0096\" cy=\"22.886400000000002\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 24.0096 22.886400000000002)\"/><rect x=\"56\" y=\"4\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"82.0\" cy=\"30.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"82.0\" cy=\"30.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"76.0096\" cy=\"22.886400000000002\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 76.0096 22.886400000000002)\"/><rect x=\"108\" y=\"4\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"134.0\" cy=\"30.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"134.0\" cy=\"30.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"128.0096\" cy=\"22.886400000000002\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 128.0096 22.886400000000002)\"/><rect x=\"160\" y=\"4\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"186.0\" cy=\"30.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"186.0\" cy=\"30.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"180.0096\" cy=\"22.886400000000002\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 180.0096 22.886400000000002)\"/><rect x=\"212\" y=\"4\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"238.0\" cy=\"30.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"238.0\" cy=\"30.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"232.0096\" cy=\"22.886400000000002\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 232.0096 22.886400000000002)\"/><rect x=\"4\" y=\"56\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"30.0\" cy=\"82.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"30.0\" cy=\"82.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"24.0096\" cy=\"74.8864\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 24.0096 74.8864)\"/><rect x=\"56\" y=\"56\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"82.0\" cy=\"82.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"82.0\" cy=\"82.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"76.0096\" cy=\"74.8864\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 76.0096 74.8864)\"/><rect x=\"108\" y=\"56\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"134.0\" cy=\"82.0\" r=\"18.72\" fill=\"#d62828\" stroke=\"#b83232\" stroke-width=\"2\"/><circle cx=\"134.0\" cy=\"82.0\" r=\"13.478399999999999\" fill=\"none\" stroke=\"#b83232\" stroke-width=\"1.4\" opacity=\".5\"/><ellipse cx=\"128.0096\" cy=\"74.8864\" rx=\"5.2416\" ry=\"2.9952\" fill=\"white\" opacity=\".55\" transform=\"rotate(-30 128.0096 74.8864)\"/><rect x=\"160\" y=\"56\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"212\" y=\"56\" width=\"52\" height=\"52\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/></g><g transform=\"translate(298.00 12.00) scale(1.0000 1.0000) translate(-0.0 -0.0)\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"80\" rx=\"10\" fill=\"white\" stroke=\"#2f6fd1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"44.0\" y=\"61.599999999999994\" font-family=\"Andika, sans-serif\" font-size=\"48.0\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">?</text></g></svg>",
+   "teacher": {
+    "introduce": "Find the other part of 8.",
+    "say": "“8 and how many make 10?”",
+    "ell": "Frame: “___ is a part and ___ is a part.”",
+    "tier2": "Allow real counters.",
+    "if_stuck": "Reteach the prerequisite: count on to 10: put a finger on the last counter and count the empty boxes on to 10."
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Powers_of_10_with_exponents-exit-1",
+   "n": 1,
+   "prompt": "Find 6.3 × 10².",
+   "kind": "number",
+   "answer_line": "6.3 × 10² = ___",
+   "read_aloud": "Say: \"Find 6.3 × 10².\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+    "url": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+    "problem": "Exit 1"
+   },
+   "answer": "630",
+   "answer_full": "630",
+   "work": "<p class=\"frame\">6.3 × 10² = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we multiply 6.3 by 10².",
+    "ell": "Read it aloud: “6.3 times 10 squared.”",
+    "tier2": "Powers table allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Powers_of_10_with_exponents-exit-2",
+   "n": 2,
+   "prompt": "Find 45 ÷ 10³. How many places did the digits move? Which way?",
+   "kind": "text",
+   "answer_line": "45 ÷ 10³ = ___\nThe digits moved ___ places to the ___ .",
+   "read_aloud": "Say: \"Find 45 ÷ 10³. How many places did the digits move? Which way?\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+    "url": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.045. 3 places to the right.",
+   "answer_full": "0.045. 3 places to the right.",
+   "work": "<p class=\"frame\">45 ÷ 10³ = <span class=\"box\"></span></p><p class=\"frame\">The digits moved <span class=\"box\"></span> places to the <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we divide 45 by 10³ and explain the move.",
+    "ell": "Read it aloud. Teach “which way” = left or right.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

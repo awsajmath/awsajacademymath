@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "20, 30, 40 and 50",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_20_30_40_and_50-exit-1",
+   "n": 1,
+   "prompt": "How many tens? What number?",
+   "kind": "text",
+   "answer_line": "___ tens = ___",
+   "read_aloud": "Say: \"How many tens? What number?\" Point to the picture.",
+   "ccss": "K.CC.A.1, 1.NBT.B.2",
+   "source_lesson": {
+    "title": "20, 30, 40 and 50",
+    "url": "lessons/k-20-30-40-and-50/",
+    "problem": "Exit 1"
+   },
+   "answer": "There are 4 tens in 40.",
+   "answer_full": "There are 4 tens in 40.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 60\" width=\"570\" height=\"60\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"17.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"43.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"56\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"69.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"82\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"95.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"108\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"121.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"17.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"43.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"69.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"95.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"108\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"121.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"148\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"161.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"174\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"187.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"200\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"213.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"226\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"239.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"252\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"265.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"148\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"161.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"174\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"187.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"200\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"213.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"226\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"239.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"252\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"265.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"292\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"305.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"318\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"331.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"344\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"357.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"370\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"383.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"396\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"409.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"292\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"305.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"318\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"331.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"344\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"357.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"370\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"383.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"396\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"409.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"436\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"449.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"462\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"475.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"488\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"501.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"514\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"527.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"540\" y=\"4\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"553.0\" cy=\"17.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"436\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"449.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"462\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"475.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"488\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"501.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"514\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"527.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"540\" y=\"30\" width=\"26\" height=\"26\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"553.0\" cy=\"43.0\" r=\"9.62\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> tens = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count 4 full ten frames.",
+    "say": "“Read it yourself. Count the tens.”",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; let them touch each frame.",
+    "if_stuck": "Reteach the prerequisite: a full ten frame is 10. Fill a frame with real counters and say “1 ten”."
+   }
+  },
+  {
+   "id": "K_20_30_40_and_50-exit-2",
+   "n": 2,
+   "prompt": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?",
+   "kind": "number",
+   "answer_line": "Khalid: ___",
+   "read_aloud": "Say: \"Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?\"",
+   "ccss": "K.CC.A.1, 1.NBT.B.2",
+   "source_lesson": {
+    "title": "20, 30, 40 and 50",
+    "url": "lessons/k-20-30-40-and-50/",
+    "problem": "Exit 2"
+   },
+   "answer": "50",
+   "answer_full": "50",
+   "work": "<p class=\"frame\">Khalid: <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem Khalid has 1 more ten than Omar.",
+    "say": "“Read it yourself. 1 more ten.”",
+    "ell": "Read “1 more ten” aloud with a rod.",
+    "tier2": "Read aloud; allow rods.",
+    "if_stuck": "Reteach the prerequisite: 1 more ten. Add 1 rod to 4 rods and count in tens."
+   }
+  }
+ ]
+}

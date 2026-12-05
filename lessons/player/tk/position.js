@@ -39,11 +39,12 @@
     say(ctx) { const s = ctx.s; ctx.toast(s.hide && !ctx.shown('w') ? `Where is the ${nm(s.obj)}? Say it, then tap the ? to check.` : `The ${nm(s.obj)} is ${SPOTS[s.spot].w} the table.`); },
     // what the model shows (tools_touch_test): the position word when it shows (no numbers)
     shows(ctx) { return ctx.shown('w') ? [SPOTS[ctx.s.spot].w] : []; },
-    // Show steps: find the table, look at the thing, then the word
+    // Show steps: find the table (lit), look at the thing (lit), then the word (both lit)
     steps(ctx) {
-      const s = ctx.s, p = SPOTS[s.spot];
-      return [{ say: `Find the table. Now look at the ${nm(s.obj)}.`, run: S => { S.rev.w = false; } },
-        { say: `The ${nm(s.obj)} is ${p.w} the table.`, run: S => { S.rev.w = true; } }];
+      const s = ctx.s, p = SPOTS[s.spot], T = '[data-table] > rect', O = '[data-obj] > rect';
+      return [{ say: 'Find the table.', hi: T, run: S => { S.rev.w = false; } },
+        { say: `Now look at the ${nm(s.obj)}.`, hi: O, run: S => { S.rev.w = false; } },
+        { say: `The ${nm(s.obj)} is ${p.w} the table.`, hi: [O, T], run: S => { S.rev.w = true; } }];
     },
     summary: ctx => { const s = ctx.s; return { obj: s.obj, spot: s.spot, word: SPOTS[s.spot].w, hide: s.hide, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     objSVG(ctx, x, y, sc) {

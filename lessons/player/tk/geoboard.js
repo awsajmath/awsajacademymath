@@ -91,6 +91,8 @@
       }
       g += `<polygon class="gb-band${cur ? ' cur' : ''}${sel ? ' sel' : ''}" points="${PC.pstr(P)}" style="stroke:${c};fill:${c}"${live ? ` data-band="${b.id}"` : ''}/>`;
       if (live) g += `<polygon class="gb-hit" points="${PC.pstr(P)}" data-band="${b.id}"/>`;
+      // each side, unseen until Show steps lights it (data-side: band-side)
+      if (live && cp.length >= 3) cp.forEach((p, i) => { const q = cp[(i + 1) % cp.length]; g += `<line class="gb-sd" data-side="${b.id}-${i}" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="none" pointer-events="none"/>`; });
       if (live && cn.length >= 3 && (s.lab[b.id] || s.ar[b.id] || all)) {
         const cx = cp.reduce((a, p) => a + p[0], 0) / cp.length, cy = cp.reduce((a, p) => a + p[1], 0) / cp.length, ccw = PC.area(cp) > 0 ? 1 : -1;
         cp.forEach((p, i) => { const q = cp[(i + 1) % cp.length], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, L = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1;
@@ -191,16 +193,23 @@
       if (show.length) cfg.show = show;
       return cfg;
     },
-    // Show steps: number the sides, count the corners, then the squares inside and the side lengths (when they are asked)
+    // Show steps (Tim, 4 Dec): one side a step (lit, numbered, the count so far), then the corners, then the squares inside,
+    // the right angles and the side lengths when they are asked; the last step is the answer
     steps(ctx) {
       const s = ctx.s, b = this.curBand(s); if (!b) return [];
-      const c = counts(b), id = b.id, list = n => Array.from({ length: Math.min(n, 12) }, (_, k) => k + 1).join(', '); if (c.sides < 3) return [];
-      const out = [
-        { say: `Count the sides: ${list(c.sides)}`, run: S => { S.cur = id; S.lab[id] = true; S.rev.sides = true; } },
-        { say: `Count the corners: ${list(c.vertices)}. ${c.sides} sides and ${c.vertices} corners`, run: S => { S.rev.vertices = true; } }];
-      if (s.show.includes('angles')) out.push({ say: c.angles ? `The small squares mark ${c.angles} right angle${c.angles === 1 ? '' : 's'}` : 'There are no right angles', run: S => { S.rev.angles = true; } });
-      if (s.show.includes('area')) out.push({ say: `Count the squares inside: ${areaTxt(c.area)}`, run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.area = true; } });
-      if (s.show.includes('perimeter')) out.push({ say: c.whole ? `Add the side lengths: perimeter ${Math.round(c.perimeter)} units` : 'Some sides slant: they are longer than 1 unit each', run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.perimeter = true; } });
+      const c = counts(b), id = b.id; if (c.sides < 3) return [];
+      const cn = corners(b.pts), out = [], per = c.sides > 7 ? 2 : 1, SD = i => `[data-side="${id}-${i}"]`, pl = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+      for (let i = 0; i < c.sides; i += per) {
+        const is = Array.from({ length: Math.min(per, c.sides - i) }, (_, k) => i + k), to = i + is.length;
+        out.push({ say: to === 1 ? 'Side 1.' : `${is.length > 1 ? `Sides ${i + 1} and ${to}` : `Side ${to}`}. ${pl(to, 'side')} ${to === c.sides ? 'in all' : 'so far'}.`, hi: is.map(SD), run: S => { S.cur = id; S.lab[id] = true; if (to === c.sides) S.rev.sides = true; } });
+      }
+      out.push({ say: `${pl(c.vertices, 'corner')}. ${pl(c.sides, 'side')} and ${pl(c.vertices, 'corner')}.`, hi: cn.map(q => `[data-peg="${q[0]},${q[1]}"] .gb-peg`), run: S => { S.rev.vertices = true; } });
+      if (s.show.includes('angles')) out.push({ say: c.angles ? `${pl(c.angles, 'right angle')}.` : 'There are no right angles.', hi: c.angles ? '.gb-ra' : cn.map(q => `[data-peg="${q[0]},${q[1]}"] .gb-peg`), run: S => { S.rev.angles = true; } });
+      if (s.show.includes('area')) out.push({ say: `Count the squares inside: ${areaTxt(c.area)}.`, hi: '.gb-cells', run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.area = true; } });
+      if (s.show.includes('perimeter')) {
+        const ls = cn.map((q, i) => len(q, cn[(i + 1) % cn.length]));
+        out.push({ say: c.whole ? `${ls.map(l => Math.round(l)).join(' + ')} = ${Math.round(c.perimeter)}. The perimeter is ${Math.round(c.perimeter)} units.` : 'Some sides slant: they are longer than 1 unit each.', hi: cn.map((q, i) => SD(i)), run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.perimeter = true; } });
+      }
       return out;
     },
     // a tap acts at once (no pop-up): pegs stretch a band; a corner is picked, then a peg moves it there; a band is picked

@@ -22,7 +22,9 @@
     return out.map(([m, n]) => m === 'L' ? (n > 1 ? n + ' turns left' : 'turn left') : m === 'R' ? (n > 1 ? n + ' turns right' : 'turn right') : m === 'f' ? n + ' forward' : n + ' ' + m).join(', ');
   }
   const def = {
-    key: 'gridmap', aliases: ['coordgrid'], title: 'Grid map', icon: '🗺', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-gridmap',
+    key: 'gridmap', aliases: ['coordgrid'], title: 'Grid map', icon: '🗺', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-gridmap', fluid: 'both',
+    // a grid: in a tab its controls go beside it (the grid drawn bigger), under a wide grid
+    ctrlAt: ctx => ctx.s.C > ctx.s.R * 1.4 ? 'under' : 'side',
     winW: (ctx, AW) => Math.min(AW * 0.6, 860),
     init(cfg, ctx) {
       if (ctx.key === 'coordgrid') { const g = cfg; cfg = Object.assign({ coords: true, char: 'none', cols: g.xmax != null ? g.xmax : (g.size || 10), rows: g.ymax != null ? g.ymax : (g.size || 10), items: g.points }, g); }
@@ -75,27 +77,43 @@
     },
     // take the last move back: walk the moves again from the start, all but the last
     back(s) { const log = s.log.slice(0, -1); this.home(s); log.forEach(m => this.move(s, m === 'back' ? 'b' : m)); },
-    // Show steps: the route a part at a time ("3 down"), the last shows the moves and where it ends up; with no character,
-    // each point to plot
+    // Show steps: the route one square at a time (the character and its square lit, where it is now), or a part at a
+    // time on a long route; the last says where it ends up. With no character, each point to plot, lit
     steps(ctx) {
-      const s = ctx.s;
-      if (this.noChar(s)) return s.hidden.slice(0, 10).map(p => ({ say: `Plot (${p[0]}, ${p[1]}): ${p[0]} across, then ${p[1]} up`, run: S => { if (!S.plotted.some(q => q[0] === p[0] && q[1] === p[1])) S.plotted.push([p[0], p[1]]); } }));
+      const s = ctx.s, cell = (x, y) => `[data-cell="${x}_${y}"]`;
+      if (this.noChar(s)) return s.hidden.slice(0, 10).map(p => ({ say: `Plot (${p[0]}, ${p[1]}): ${p[0]} across, then ${p[1]} up`, hi: cell(p[0], p[1]), run: S => { if (!S.plotted.some(q => q[0] === p[0] && q[1] === p[1])) S.plotted.push([p[0], p[1]]); } }));
       let list = s.route && T2().parseRoute ? T2().parseRoute(s.route) : [];
       if (!list.length && s.goal) { const S = JSON.parse(JSON.stringify(s)); this.home(S); this.goTo(S, s.goal[0], s.goal[1]); list = S.log.map(m => m === 'back' ? 'b' : m); }
       if (!list.length) return [];
       const grp = []; list.forEach(m => { const l = grp[grp.length - 1]; if (l && l[0] === m) l[1]++; else grp.push([m, 1]); });
       const say = (m, n) => m === 'L' ? (n > 1 ? `Turn left ${n} times` : 'Turn left') : m === 'R' ? (n > 1 ? `Turn right ${n} times` : 'Turn right') : m === 'f' ? `${n} forward` : m === 'b' ? `${n} back` : `${n} ${m}`;
-      const G = grp.length > 10 ? [grp.slice(0, 9), grp.slice(9)] : null, groups = G ? G[0].concat([['*', G[1]]]) : grp;
-      return groups.map(([m, n], i) => ({
-        say: m === '*' ? n.map(([a, b]) => say(a, b)).join(', ') : say(m, n),
-        run: S => { if (!i) this.home(S); (m === '*' ? n : [[m, n]]).forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S, a); }); if (i === groups.length - 1) { S.rev.m = true; S.rev.p = true; } },
-      }));
+      // the parts: each square (a short route), else each run of one move, else the first 9 runs and the rest together
+      let parts;
+      if (list.length <= 10) { parts = []; grp.forEach(([m, n]) => { for (let k = 1; k <= n; k++) parts.push({ moves: [[m, 1]], say: say(m, k) }); }); }
+      else if (grp.length <= 10) parts = grp.map(([m, n]) => ({ moves: [[m, n]], say: say(m, n) }));
+      else parts = grp.slice(0, 9).map(([m, n]) => ({ moves: [[m, n]], say: say(m, n) })).concat([{ moves: grp.slice(9), say: grp.slice(9).map(([a, b]) => say(a, b)).join(', ') }]);
+      const S0 = JSON.parse(JSON.stringify(s)); this.home(S0);
+      return parts.map((p, i) => {
+        p.moves.forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S0, a); });
+        const at = this.posText(S0), x = S0.x, y = S0.y, last = i === parts.length - 1;
+        return { say: `${p.say}: ${s.coords ? 'at ' : ''}${at}${last ? `. It ends at ${at}` : ''}`, hi: ['[data-char]', cell(x, y)],
+          run: S => { if (!i) this.home(S); p.moves.forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S, a); }); if (last) { S.rev.m = true; S.rev.p = true; } } };
+      });
     },
     home(s) { s.x = s.st[0]; s.y = s.st[1]; s.h = s.h0; s.log = []; s.trail = [s.st.slice()]; },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, coords: s.coords, cols: s.C, rows: s.R, start: s.st, at: [s.x, s.y], face: WORD[s.h], moves: moveText(s.log), log: s.log.slice(), items: s.items.length, hidden: s.hidden.length, plotted: s.plotted.slice(), goal: s.goal, atGoal: !!(s.goal && s.goal[0] === s.x && s.goal[1] === s.y), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    geo(s) { const q = Math.floor(Math.min(110, 700 / s.C, 560 / s.R)), gw = q * s.C, gh = q * s.R, bx = s.coords ? 52 : 6, by = s.coords ? 50 : 6; return { q, W: gw + bx + (s.coords ? 56 : 6), H: gh + by + (s.coords ? 44 : 6), bx, by, gw, gh }; },
-    at(s, G, x, y) { return s.coords ? [G.bx + x * G.q, G.by + (s.R - y) * G.q] : [G.bx + (x + 0.5) * G.q, G.by + (s.R - 1 - y + 0.5) * G.q]; },
-    cellAt(s, G, p) { return s.coords ? [Math.round((p[0] - G.bx) / G.q), s.R - Math.round((p[1] - G.by) / G.q)] : [Math.floor((p[0] - G.bx) / G.q), s.R - 1 - Math.floor((p[1] - G.by) / G.q)]; },
+    // the grid fills its room (Tim, 4 Dec): its squares stretch a little (up to 1.2 times taller or wider) to the room's
+    // shape (s._ra, set in draw), then the grid is centered; qx / qy: a square's width / height, q: the smaller
+    geo(s) {
+      const q0 = Math.floor(Math.min(110, 700 / s.C, 560 / s.R)), bx = s.coords ? 50 : 6, by = s.coords ? 48 : 6, ex = s.coords ? 46 : 6, ey = s.coords ? 42 : 6, ra = s._ra || 0;
+      let qx = q0, qy = q0;
+      if (ra > 0) { const f = (q0 * s.C + bx + ex) / ra - by - ey; qy = Math.max(q0 / 1.2, Math.min(q0 * 1.2, f / s.R)); }
+      const gw = qx * s.C, gh = qy * s.R; let W = gw + bx + ex, H = gh + by + ey, ox = 0, oy = 0;
+      if (ra > 0) { if (W / H < ra) { ox = (H * ra - W) / 2; W = H * ra; } else { oy = (W / ra - H) / 2; H = W / ra; } }
+      return { q: Math.min(qx, qy), qx, qy, W, H, bx: bx + ox, by: by + oy, gw, gh };
+    },
+    at(s, G, x, y) { return s.coords ? [G.bx + x * G.qx, G.by + (s.R - y) * G.qy] : [G.bx + (x + 0.5) * G.qx, G.by + (s.R - 1 - y + 0.5) * G.qy]; },
+    cellAt(s, G, p) { return s.coords ? [Math.round((p[0] - G.bx) / G.qx), s.R - Math.round((p[1] - G.by) / G.qy)] : [Math.floor((p[0] - G.bx) / G.qx), s.R - 1 - Math.floor((p[1] - G.by) / G.qy)]; },
     inside: (s, x, y) => s.coords ? x >= 0 && y >= 0 && x <= s.C && y <= s.R : x >= 0 && y >= 0 && x < s.C && y < s.R,
     blocked(s, x, y) { return !this.inside(s, x, y) || s.obst.some(o => o[0] === x && o[1] === y); },
     item(s, G, it, cls = '') {
@@ -106,20 +124,23 @@
       return `<circle class="gm-ctr" cx="${cx}" cy="${cy}" r="${G.q * 0.24}"/>` + (lab ? `<text class="gm-ct w" x="${cx}" y="${cy + 1}" font-size="${Math.min(24, G.q * 0.3)}" text-anchor="middle" dominant-baseline="middle">${esc(lab)}</text>` : '');
     },
     draw(ctx) {
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {};
-      let g = '';
+      let g = '', labs = '';
       if (s.coords) {
         g += `<rect class="gm-paper" x="${G.bx}" y="${G.by}" width="${G.gw}" height="${G.gh}"/>`;
-        for (let i = 0; i <= s.C; i++) g += `<line class="gm-ln" x1="${G.bx + i * G.q}" y1="${G.by}" x2="${G.bx + i * G.q}" y2="${G.by + G.gh}"/>`;
-        for (let j = 0; j <= s.R; j++) g += `<line class="gm-ln" x1="${G.bx}" y1="${G.by + j * G.q}" x2="${G.bx + G.gw}" y2="${G.by + j * G.q}"/>`;
+        for (let i = 0; i <= s.C; i++) g += `<line class="gm-ln" x1="${G.bx + i * G.qx}" y1="${G.by}" x2="${G.bx + i * G.qx}" y2="${G.by + G.gh}"/>`;
+        for (let j = 0; j <= s.R; j++) g += `<line class="gm-ln" x1="${G.bx}" y1="${G.by + j * G.qy}" x2="${G.bx + G.gw}" y2="${G.by + j * G.qy}"/>`;
         g += W3.arrow(G.bx, G.by + G.gh, G.bx + G.gw + 40, G.by + G.gh, { head: 18, w: 5, cls: 'gm-ax x' }) + W3.arrow(G.bx, G.by + G.gh, G.bx, G.by - 36, { head: 18, w: 5, cls: 'gm-ax y' });
         g += `<text class="gm-axx" x="${G.bx + G.gw + 40}" y="${G.by + G.gh + 30}" font-size="28" text-anchor="middle">x</text><text class="gm-axy" x="${G.bx + 26}" y="${G.by - 18}" font-size="28" text-anchor="middle" dominant-baseline="middle">y</text>`;
         const fs = clamp(G.q * 0.42, 15, 24);
-        for (let i = 0; i <= s.C; i++) g += `<text class="gm-axx" x="${G.bx + i * G.q}" y="${G.by + G.gh + 24}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${i}</text>`;
-        for (let j = 1; j <= s.R; j++) g += `<text class="gm-axy" x="${G.bx - 16}" y="${G.by + (s.R - j) * G.q}" font-size="${fs}" text-anchor="end" dominant-baseline="middle">${j}</text>`;
+        // the axis numbers: drawn last, over the character, with a halo (Tim, 4 Dec: the turtle on (3, 0) hid the 3)
+        for (let i = 0; i <= s.C; i++) labs += `<text class="gm-axx gm-num" x="${G.bx + i * G.qx}" y="${G.by + G.gh + 24}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${i}</text>`;
+        for (let j = 1; j <= s.R; j++) labs += `<text class="gm-axy gm-num" x="${G.bx - 16}" y="${G.by + (s.R - j) * G.qy}" font-size="${fs}" text-anchor="end" dominant-baseline="middle">${j}</text>`;
         for (let i = 0; i <= s.C; i++) for (let j = 0; j <= s.R; j++) { const [cx, cy] = this.at(s, G, i, j), c = s.col['c' + i + '_' + j]; g += `<g data-cell="${i}_${j}"><circle class="gm-pt${sel.cell === i + '_' + j ? ' hi' : ''}" cx="${cx}" cy="${cy}" r="${Math.min(22, G.q * 0.42)}"${c ? ` style="fill:${c};fill-opacity:.6"` : ''}/></g>`; }
       } else {
-        for (let i = 0; i < s.C; i++) for (let j = 0; j < s.R; j++) { const [cx, cy] = this.at(s, G, i, j), c = s.col['c' + i + '_' + j]; g += `<g data-cell="${i}_${j}"><rect class="gm-sq${(i + j) % 2 ? ' b' : ''}${sel.cell === i + '_' + j ? ' hi' : ''}" x="${cx - G.q / 2}" y="${cy - G.q / 2}" width="${G.q}" height="${G.q}"${c ? ` style="fill:${c}"` : ''}/></g>`; }
+        for (let i = 0; i < s.C; i++) for (let j = 0; j < s.R; j++) { const [cx, cy] = this.at(s, G, i, j), c = s.col['c' + i + '_' + j]; g += `<g data-cell="${i}_${j}"><rect class="gm-sq${(i + j) % 2 ? ' b' : ''}${sel.cell === i + '_' + j ? ' hi' : ''}" x="${cx - G.qx / 2}" y="${cy - G.qy / 2}" width="${G.qx}" height="${G.qy}"${c ? ` style="fill:${c}"` : ''}/></g>`; }
         g += `<rect class="gm-edge" x="${G.bx}" y="${G.by}" width="${G.gw}" height="${G.gh}"/>`;
       }
       if (!this.noChar(s)) { const [sx, sy] = this.at(s, G, s.st[0], s.st[1]), r = G.q * 0.46; g += s.coords ? `<circle class="gm-start" cx="${sx}" cy="${sy}" r="${r * 0.7}"/>` : `<rect class="gm-start" x="${sx - r}" y="${sy - r}" width="${2 * r}" height="${2 * r}" rx="8"/><text class="gm-st" x="${sx}" y="${sy + r - 12}" font-size="${clamp(G.q * 0.2, 12, 18)}" text-anchor="middle">Start</text>`; }
@@ -137,7 +158,7 @@
         const [cx, cy] = this.at(s, G, s.x, s.y), body = T2().charSVG ? T2().charSVG(s.char, G.q * (s.coords ? 0.85 : 0.78), s.col.char) : '';
         g += `<g data-char="1" transform="translate(${cx} ${cy}) rotate(${['circle', 'square', 'triangle', 'heart'].includes(s.char) ? 0 : s.h * 90})"><circle class="w3-hit${sel.char ? ' sel' : ''}" r="${G.q * 0.48}"/>${body}</g>`;
       }
-      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.coords ? 'Coordinate grid' : 'Grid map'}">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.coords ? 'Coordinate grid' : 'Grid map'}">${g}${labs}</svg>`;
       size(ctx, G.W, G.H);
     },
     // one move on a state: a direction ('up' ...), 'f' / 'b' (forward / back), 'L' / 'R' (a quarter turn); false = blocked

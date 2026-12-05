@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Give instructions to build",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Give_instructions_to_build-exit-1",
+   "n": 1,
+   "prompt": "1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay.\" Point to the picture.",
+   "ccss": "K.G.A.1",
+   "source_lesson": {
+    "title": "Give instructions to build",
+    "url": "lessons/pk-give-instructions-to-build/",
+    "problem": "Exit 1"
+   },
+   "answer": "a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay",
+   "answer_full": "a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 686.0 292.0\" width=\"686.0\" height=\"292.0\"><svg x=\"0\" y=\"0.0\" width=\"542.0\" height=\"292.0\" viewBox=\"0 0 542.0 292.0\"><rect x=\"3\" y=\"3\" width=\"536.0\" height=\"286.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"11\" y=\"11\" width=\"520.0\" height=\"270.0\" viewBox=\"0.0 -7.3 520.0 277.3\"><rect x=\"0\" y=\"244\" width=\"520\" height=\"26\" fill=\"#bfe3a0\"/><line x1=\"0\" y1=\"244\" x2=\"520\" y2=\"244\" stroke=\"#6aa84f\" stroke-width=\"3\"/><rect x=\"75.92\" y=\"107.38\" width=\"24.96\" height=\"136.62\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"88.4\" cy=\"70.11999999999999\" rx=\"74.88\" ry=\"74.52\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"370.0\" y=\"196.95999999999998\" width=\"134.0\" height=\"7\" fill=\"#c9a06a\"/><rect x=\"364.0\" y=\"191.92000000000002\" width=\"12\" height=\"52.08\" fill=\"#a0692e\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"397.5\" y=\"191.92000000000002\" width=\"12\" height=\"52.08\" fill=\"#a0692e\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"431.0\" y=\"191.92000000000002\" width=\"12\" height=\"52.08\" fill=\"#a0692e\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"464.5\" y=\"191.92000000000002\" width=\"12\" height=\"52.08\" fill=\"#a0692e\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"498.0\" y=\"191.92000000000002\" width=\"12\" height=\"52.08\" fill=\"#a0692e\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"364.0\" y=\"202.0\" width=\"146.0\" height=\"9\" fill=\"#b07a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"364.0\" y=\"225.52\" width=\"146.0\" height=\"9\" fill=\"#b07a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"239.33000000000004\" y=\"178.48000000000002\" width=\"103.74\" height=\"65.52\" rx=\"6\" fill=\"#f2c94c\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"254.89100000000005\" y1=\"182.48000000000002\" x2=\"258.8910000000001\" y2=\"240.0\" stroke=\"#c99a1e\" stroke-width=\"2\"/><line x1=\"272.52680000000004\" y1=\"182.48000000000002\" x2=\"276.52680000000004\" y2=\"240.0\" stroke=\"#c99a1e\" stroke-width=\"2\"/><line x1=\"291.20000000000005\" y1=\"182.48000000000002\" x2=\"295.20000000000005\" y2=\"240.0\" stroke=\"#c99a1e\" stroke-width=\"2\"/><line x1=\"309.87320000000005\" y1=\"182.48000000000002\" x2=\"313.87320000000005\" y2=\"240.0\" stroke=\"#c99a1e\" stroke-width=\"2\"/><line x1=\"327.509\" y1=\"182.48000000000002\" x2=\"331.509\" y2=\"240.0\" stroke=\"#c99a1e\" stroke-width=\"2\"/><line x1=\"265.26500000000004\" y1=\"178.48000000000002\" x2=\"265.26500000000004\" y2=\"244.0\" stroke=\"#9c5a1e\" stroke-width=\"3\"/><line x1=\"317.13500000000005\" y1=\"178.48000000000002\" x2=\"317.13500000000005\" y2=\"244.0\" stroke=\"#9c5a1e\" stroke-width=\"3\"/></svg></svg><svg x=\"582.0\" y=\"94.0\" width=\"104.0\" height=\"104.0\" viewBox=\"0 0 104 104\"><svg x=\"4.0\" y=\"4.0\" width=\"96.0\" height=\"96.0\" viewBox=\"-0.80 -0.80 33.60 33.60\" overflow=\"visible\"><g stroke=\"#222\" stroke-width=\"1.20\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"9\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#222\"/><rect x=\"12.6\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#222\"/><rect x=\"19\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#222\"/><rect x=\"22.6\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#222\"/><circle cx=\"27.2\" cy=\"15\" r=\"1.8\" fill=\"#222\"/><circle cx=\"12\" cy=\"14.5\" r=\"5\" fill=\"#222\"/><circle cx=\"17.5\" cy=\"12.5\" r=\"5.5\" fill=\"#222\"/><circle cx=\"22.5\" cy=\"14.5\" r=\"5\" fill=\"#222\"/><circle cx=\"14\" cy=\"19.5\" r=\"4.5\" fill=\"#222\"/><circle cx=\"20.5\" cy=\"19.5\" r=\"4.5\" fill=\"#222\"/><circle cx=\"25\" cy=\"18\" r=\"3.5\" fill=\"#222\"/><circle cx=\"9.5\" cy=\"18\" r=\"3.5\" fill=\"#222\"/><ellipse cx=\"6.2\" cy=\"14.2\" rx=\"3.6\" ry=\"4.6\" transform=\"rotate(20 6.2 14.2)\" fill=\"#222\"/><ellipse cx=\"9.6\" cy=\"11.2\" rx=\"2.4\" ry=\"1.1\" transform=\"rotate(-20 9.6 11.2)\" fill=\"#222\"/><circle cx=\"7.6\" cy=\"9.6\" r=\"1.9\" fill=\"#222\"/><circle cx=\"5.2\" cy=\"13.4\" r=\"0.9\" fill=\"#222\"/><circle cx=\"5.1\" cy=\"13.5\" r=\"0.45\" fill=\"#222\"/></g><rect x=\"9\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#3B3B3B\"/><rect x=\"12.6\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#3B3B3B\"/><rect x=\"19\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#3B3B3B\"/><rect x=\"22.6\" y=\"20\" width=\"2.2\" height=\"9\" rx=\"1\" fill=\"#3B3B3B\"/><circle cx=\"27.2\" cy=\"15\" r=\"1.8\" fill=\"#F4F4F4\"/><circle cx=\"12\" cy=\"14.5\" r=\"5\" fill=\"#F4F4F4\"/><circle cx=\"17.5\" cy=\"12.5\" r=\"5.5\" fill=\"#F4F4F4\"/><circle cx=\"22.5\" cy=\"14.5\" r=\"5\" fill=\"#F4F4F4\"/><circle cx=\"14\" cy=\"19.5\" r=\"4.5\" fill=\"#F4F4F4\"/><circle cx=\"20.5\" cy=\"19.5\" r=\"4.5\" fill=\"#F4F4F4\"/><circle cx=\"25\" cy=\"18\" r=\"3.5\" fill=\"#F4F4F4\"/><circle cx=\"9.5\" cy=\"18\" r=\"3.5\" fill=\"#F4F4F4\"/><ellipse cx=\"6.2\" cy=\"14.2\" rx=\"3.6\" ry=\"4.6\" transform=\"rotate(20 6.2 14.2)\" fill=\"#3B3B3B\"/><ellipse cx=\"9.6\" cy=\"11.2\" rx=\"2.4\" ry=\"1.1\" transform=\"rotate(-20 9.6 11.2)\" fill=\"#3B3B3B\"/><circle cx=\"7.6\" cy=\"9.6\" r=\"1.9\" fill=\"#F4F4F4\"/><circle cx=\"5.2\" cy=\"13.4\" r=\"0.9\" fill=\"#FFFFFF\"/><circle cx=\"5.1\" cy=\"13.5\" r=\"0.45\" fill=\"#111111\"/></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem you tell me where to put the sheep. Then you put the hen.",
+    "ell": "Frame: “Put the sheep ___ the ___.”",
+    "tier2": "Allow real animals and a forced choice of 2 position words."
+   }
+  }
+ ]
+}

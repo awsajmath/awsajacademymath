@@ -166,26 +166,36 @@
           : { t: 'btn', k: 'every', label: 'Show every product', ic: 'eye', opt: true, run: () => { s.ys.forEach((_, a) => s.xs.forEach((_, b) => { s.rev['r' + a + '_' + b] = true; })); } });
       return out;
     },
-    // Show steps: each part's product, then add the parts; divide: each easy chunk, then add the chunks; fractions: shade, overlap
+    // Show steps: each part's product (lit) with the total so far; divide: each easy chunk (lit) and what is left, then add
+    // the chunks; fractions: shade across, down, the overlap
     steps(ctx) {
       const s = ctx.s, out = [];
       if (s.mode === 'frac') {
         const ov = s.fa.n * s.fb.n, all = s.fa.d * s.fb.d;
-        return [{ say: `Shade ${fstr(s.fa)} across`, run: S => { S.hl = 'fa'; } }, { say: `Shade ${fstr(s.fb)} down`, run: S => { S.hl = 'fb'; } },
-          { say: `The overlap is ${ov} of ${all} small parts: ${fstr(s.fa)} × ${fstr(s.fb)} = ${fprod(s)}`, run: S => { S.hl = 'fo'; S.rev.p = true; } }];
+        return [{ say: `Shade ${fstr(s.fa)} across`, hi: '.pa-fa', run: S => { S.hl = 'fa'; } }, { say: `Shade ${fstr(s.fb)} down`, hi: '.pa-fb', run: S => { S.hl = 'fb'; } },
+          { say: `The overlap is ${ov} of ${all} small parts: ${fstr(s.fa)} × ${fstr(s.fb)} = ${fprod(s)}`, hi: '.pa-fo', run: S => { S.hl = 'fo'; S.rev.p = true; } }];
       }
       if (s.mode === 'div') {
         let left = divLeft(s); const ch = s.ch.slice(), q = Math.floor(left / s.d + 1e-9);
-        place(q || 0).filter(p => p >= 1).slice(0, Math.max(0, 6 - ch.length)).forEach(p => { left = round(left - p * s.d, 6); ch.push(p); out.push({ say: `Take ${nfmt(p)} × ${nfmt(s.d)} = ${nfmt(p * s.d)}. ${nfmt(left)} left`, run: S => { def.chunk(S, p); S.rev['ca' + (S.ch.length - 1)] = true; } }); });
-        out.push({ say: `Add the chunks: ${ch.map(x => nfmt(x)).join(' + ')} = ${nfmt(sum(ch))}` + (left > 1e-9 ? `, remainder ${nfmt(left)}` : ''), run: S => { S.rev.q = true; } });
+        place(q || 0).filter(p => p >= 1).slice(0, Math.max(0, 6 - ch.length)).forEach(p => { left = round(left - p * s.d, 6); ch.push(p); const j = ch.length - 1, so = sum(ch);
+          out.push({ say: `Take ${nfmt(p)} × ${nfmt(s.d)} = ${nfmt(p * s.d)}. ${nfmt(left)} left` + (j ? `. ${nfmt(round(so - p, 6))} + ${nfmt(p)} = ${nfmt(so)}` : ''), hi: `[data-chunk="${j}"] > .pa-reg`, run: S => { def.chunk(S, p); S.rev['ca' + (S.ch.length - 1)] = true; } }); });
+        out.push({ say: `Add the chunks: ${ch.map(x => nfmt(x)).join(' + ')} = ${nfmt(sum(ch))}` + (left > 1e-9 ? `, remainder ${nfmt(left)}` : ''), hi: '[data-chunk] > .pa-reg', run: S => { S.rev.q = true; } });
         return out.slice(-10);
       }
       const ps = []; s.ys.forEach((y, i) => s.xs.forEach((x, j) => ps.push({ i, j, x, y, p: round(x * y, 6) })));
-      const tot = nfmt(num(def.total(s)));
-      if (ps.length === 1) return [{ say: `${nfmt(s.a)} × ${nfmt(s.b)} = ${tot}`, run: S => { S.rev.r0_0 = true; S.rev.p = true; } }];
-      if (ps.length <= 8) ps.forEach(o => out.push({ say: `${nfmt(o.y)} × ${nfmt(o.x)} = ${nfmt(o.p)}`, run: S => { S.rev['r' + o.i + '_' + o.j] = true; } }));
-      else out.push({ say: 'Find the product in each part', run: S => ps.forEach(o => { S.rev['r' + o.i + '_' + o.j] = true; }) });
-      out.push({ say: `Add the parts: ${ps.map(o => nfmt(o.p)).join(' + ')} = ${tot}`, run: S => { S.rev.p = true; } });
+      const tot = nfmt(num(def.total(s))), reg = o => `[data-reg="${o.i}_${o.j}"] > .pa-reg`;
+      if (ps.length === 1) return [{ say: `${nfmt(s.a)} × ${nfmt(s.b)} = ${tot}`, hi: reg(ps[0]), run: S => { S.rev.r0_0 = true; S.rev.p = true; } }];
+      // up to 10 parts: one a step; more: one row a step
+      const grp = ps.length <= 10 ? ps.map(o => [o]) : s.ys.map((_, i) => ps.filter(o => o.i === i));
+      let at = 0;
+      grp.forEach((G, k) => {
+        const v = round(G.reduce((a, o) => a + o.p, 0), 6), t0 = at; at = round(at + v, 6);
+        const what = G.length === 1 ? `${nfmt(G[0].y)} × ${nfmt(G[0].x)} = ${nfmt(v)}` : `${G.map(o => nfmt(o.p)).join(' + ')} = ${nfmt(v)}`;
+        let say = what + (k ? `. ${nfmt(t0)} + ${nfmt(v)} = ${nfmt(at)}` : '');
+        const last = k === grp.length - 1;
+        if (last) say += `. ${nfmt(s.a)} × ${nfmt(s.b)} = ${tot}`;
+        out.push({ say, hi: G.map(reg), run: S => { G.forEach(o => { S.rev['r' + o.i + '_' + o.j] = true; }); if (last) S.rev.p = true; } });
+      });
       return out;
     },
     summary(ctx) {

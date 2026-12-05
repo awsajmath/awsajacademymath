@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Write number sentences",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Write_number_sentences-exit-1",
+   "n": 1,
+   "prompt": "The parts are 3 and 4. Write the number sentence.",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___",
+   "read_aloud": "Say: \"The parts are 3 and 4. Write the number sentence.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Write number sentences",
+    "url": "lessons/k-write-number-sentences/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 + 4 = 7 (or 4 + 3 = 7)",
+   "answer_full": "3 + 4 = 7 (or 4 + 3 = 7)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">3</text><circle data-cell=\"0\" cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"148\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">4</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem the parts are 3 and 4. We write the sentence.",
+    "ell": "Read the question aloud and point to the parts.",
+    "tier2": "Read aloud; allow counters to build 3 and 4."
+   }
+  },
+  {
+   "id": "K_Write_number_sentences-exit-2",
+   "n": 2,
+   "prompt": "Complete the sentence.",
+   "kind": "number",
+   "answer_line": "9 = ___ + 2",
+   "read_aloud": "Say: \"Complete the sentence.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Write number sentences",
+    "url": "lessons/k-write-number-sentences/",
+    "problem": "Exit 2"
+   },
+   "answer": "7. 9 = 7 + 2 (9 is the whole)",
+   "answer_full": "7. 9 = 7 + 2 (9 is the whole)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">9</text><circle data-cell=\"0\" cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"148\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text></svg>",
+   "work": "<p class=\"frame\">9 = <span class=\"box\"></span> + 2</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem the whole is 9. We find the missing part.",
+    "ell": "Read aloud: “9 is equal to ___ plus 2.”",
+    "tier2": "Read aloud; allow 9 counters to split."
+   }
+  }
+ ]
+}

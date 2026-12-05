@@ -6,7 +6,7 @@
    Water − / + (one small mark; a "?" when the amount is the problem's answer or hidden), or for Compare: Fill, Half,
    Empty for the picked container. Behind the gear: Measure | Compare, Up to − / +, A number every − / +, Marks between
    − / +, the unit, Hide / Show the amount, Fill, Empty; Compare: 2 | 3 containers. The numbers sit outside the jug so
-   the water never covers them. Show steps: what each mark is worth, then the amount. */
+   the water never covers them. Show steps: one mark lit a step, counting up to the water, then the amount. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -100,14 +100,25 @@
     },
     // the amount is the problem's answer: it becomes a "?" (the water stays where it is)
     hideAnswer(cfg, A) { const v = num(cfg.value, NaN); if (cfg.scale !== false && Number.isFinite(v) && A.hit(v)) cfg.hide = true; return cfg; },
-    // Show steps: what each number and each small mark is worth, then where the water is
+    // Show steps (Tim, 4 Dec): one mark lit a step, counting up the jug to the water: the numbered marks ("100, 200"), then
+    // the small marks ("200 + 50 = 250"), then the water line with the amount. Compare: each container's water in turn
     steps(ctx) {
       const s = ctx.s;
-      if (s.plain) return [{ say: 'Look at how high the water is in each one', run: () => { } }].concat(s.lv.map((v, i) => ({ say: `The ${NAMES(s.lv.length)[i]} one is ${word(v)}`, run: S => { S.rev['w' + i] = true; } })));
-      const u = W3.nice(fix3(sub(s))), un = s.unit ? ' ' + s.unit : '';
-      const out = [{ say: `The numbers go up in ${W3.nice(s.step)}s`, run: () => { } }];
-      if (s.minor > 1) out.push({ say: `Each small mark is ${u}${un}`, run: () => { } });
-      out.push({ say: `The water is at ${amt(s)}`, run: S => { S.rev.v = true; } });
+      if (s.plain) return s.lv.map((v, i) => ({ say: `The ${NAMES(s.lv.length)[i]} one is ${word(v)}`, run: S => { S.rev['w' + i] = true; }, hi: `[data-jug="${i}"] .jg-water` }));
+      const n = W3.nice, un = s.unit ? ' ' + s.unit : '', d = sub(s), v = fix3(s.lv[0]), K = Math.round(v / d), M = Math.floor(K / s.minor), r = K - M * s.minor;
+      const tk = k => `[data-tick="${k}"]`, out = [];
+      // the numbered marks up to the water (more than 5: the first, then the last)
+      const maj = []; for (let j = 1; j <= M; j++) maj.push(j);
+      (maj.length > 5 ? [1, M] : maj).forEach((j, x, A) => out.push({ say: j === 1 ? `The numbers go up in ${n(s.step)}s: ${n(fix3(s.step))}${un}` : `${A.length === 2 && maj.length > 5 ? 'Count up in ' + n(s.step) + 's to ' : ''}${n(fix3(j * s.step))}${un}`, run: () => { }, hi: [`[data-mark="${j * s.minor}"] text`, tk(j * s.minor)] }));
+      // the small marks past the last number (more than 4: together)
+      const base = M * s.step;
+      if (r) {
+        if (!out.length) out.push({ say: `Each small mark is ${n(fix3(d))}${un}`, run: () => { }, hi: tk(1) });
+        const g = r > 4 ? [r] : Array.from({ length: r }, (_, k) => k + 1);
+        g.forEach(k => { const ks = []; for (let q = (r > 4 ? 1 : k); q <= k; q++) ks.push(tk(M * s.minor + q));
+          out.push({ say: `${r > 4 ? `${k} small marks of ${n(fix3(d))}` : `A small mark: ${n(fix3(d))} more`}. ${n(fix3(base))} + ${n(fix3(k * d))} = ${n(fix3(base + k * d))}${un}`, run: () => { }, hi: ks }); });
+      }
+      out.push({ say: `The water is at ${amt(s)}`, run: S => { S.rev.v = true; }, hi: '[data-jug="0"] .jg-lvl' });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { plain: s.plain, levels: s.lv.slice(), max: s.max, step: s.step, minor: s.minor, unit: s.unit, words: s.plain ? s.lv.map(word) : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -125,7 +136,7 @@
           const n = Math.round(s.max / sub(s));
           for (let k = 0; k <= n; k++) {
             const yy = y + h - k / n * h, maj = k % s.minor === 0, val = k * sub(s);
-            g += `<line class="jg-tick" x1="${x}" y1="${yy}" x2="${x + (maj ? 60 : 32)}" y2="${yy}" stroke-width="${maj ? 4 : 2.5}"/>`;
+            g += `<line class="jg-tick" data-tick="${k}" x1="${x}" y1="${yy}" x2="${x + (maj ? 60 : 32)}" y2="${yy}" stroke-width="${maj ? 4 : 2.5}"/>`;
             if (maj && k) g += `<g data-mark="${k}"><rect class="w3-hit${sel.mark === k ? ' sel' : ''}" x="${x - 116}" y="${yy - 22}" width="112" height="44" rx="10"/><text class="w3-ink" x="${x - 14}" y="${yy + 1}" font-size="${n / s.minor > 12 ? 24 : 30}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(W3.nice(fix3(val)))}</text></g>`;
           }
           g += `<text class="w3-mut" x="${x - 14}" y="${y + h + 4}" font-size="24" text-anchor="end" dominant-baseline="middle">0</text><text class="w3-mut" x="${x + w / 2}" y="${y + h + 36}" font-size="28" text-anchor="middle" dominant-baseline="middle">${esc(s.unit || '')}</text>`;

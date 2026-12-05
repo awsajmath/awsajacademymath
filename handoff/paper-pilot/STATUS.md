@@ -1,5 +1,35 @@
 # paper-pilot: status
 
+## K and PK4 slides (5 Dec): DONE
+- After cpv-lesson-fixes landed: rollout_boxes.py SLIDES_ONLY=1 k- pk- (229 lessons, 307 slides), warmup_inplace.py
+  (19 lessons). Single slide boxes with a 2+ digit answer: K 0, PK4 0, G1-G5 0. check_guide3 0; tests green.
+- Known, not from this branch: on main, 107 K/PK4 warm-up cells have a picture reaching past the card edge (wzoom.js
+  check); worth a picture pass.
+
+## Slide boxes and warm-ups (Tim, 4 Dec, late): G1-G5 DONE
+**Done (paper-pilot, on top of main)**
+- Every number answer on a G1-G5 slide is a joined box: single boxes with a 2+ digit answer G1 284 -> 0, G2 419 -> 0,
+  G3-G5 20 -> 0 (lessons/_kit/scan_slide_boxes.py). Slide counts unchanged.
+  rollout_boxes.py SLIDES_ONLY=1 (sheets untouched; slides paired by part and bar title); slide_boxes_inplace.py for
+  slides whose wording was edited after publishing (published words kept).
+- Check badges numbered 5, 6, 7 in G1 and G2 too; guide3 Check answers follow (guide3_check_numbers.py).
+- Warm-ups (Tim's 3 times table screenshot), in the builder (render_html) and on the published G1-G5 warm-ups
+  (warmup_inplace.py, 454 lessons): the shared clock (clock.py, blue hour, red minute) beside its choices, 190 px = 53%
+  of the card (the card's padding, badge and instruction line take the rest; 70% would make the player shrink the
+  whole cell); "Circle the time: 2 o'clock or half past 2?" -> "Circle the time." + choices in circle boxes (Check
+  slides too, from the builder); a warm-up line with no answer box gets the joined box beside its picture when the
+  sheet has one number box and the answer is that number (never a fraction).
+- Before/after: handoff/paper-pilot/warmup-before-* and warmup-after-* (g2-solve-one-step-word-problems-using-bar-models,
+  g1-10-more-10-less, g2-the-3-times-table).
+- Checks: check_guide3 0; menus 110/0, lessonlist 3057/0, paper_player 134/0, paper_pilot 952/0; every changed warm-up
+  and Check slide: nothing outside its cell (wzoom/wshot checks).
+
+**Next**
+- K (113 single boxes left) and PK4 (0 now): only after cpv-lesson-fixes lands its K/PK4 re-render on main. Then:
+  `SLIDES_ONLY=1 python3 lessons/_kit/rollout_boxes.py -j 4 k- pk-`, `slide_boxes_inplace.py k- pk-`,
+  `warmup_inplace.py k- pk-`, `guide3_check_numbers.py`, check_guide3, scan_slide_boxes.py k- pk-, the tests.
+- After any main merge that brings re-rendered G1-G5 pages: run the same three tools on those lessons (idempotent).
+
 ## Coordinator round (4 Dec, late): merge fixes
 - Merged origin/main twice (lesson errors, then picture-fixes PK4). PK lessons and PK guide3 entries are main's
   (this branch now has 0 differences from main in lessons/pk-* and lessons/guide3/pk-*).

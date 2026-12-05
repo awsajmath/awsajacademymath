@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The number line",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_The_number_line-exit-1",
+   "n": 1,
+   "prompt": "Circle the number 7.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the number 7.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "The number line",
+    "url": "lessons/k-the-number-line/",
+    "problem": "Exit 1"
+   },
+   "answer": "7",
+   "answer_full": "7",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 96\" width=\"660\" height=\"96\"><line x1=\"16\" y1=\"22\" x2=\"644\" y2=\"22\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"34.0\" y1=\"8\" x2=\"34.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"34.0\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"93.2\" y1=\"8\" x2=\"93.2\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"93.2\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"152.4\" y1=\"8\" x2=\"152.4\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"152.4\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"211.6\" y1=\"8\" x2=\"211.6\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"211.6\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"270.8\" y1=\"8\" x2=\"270.8\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"270.8\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"330.0\" y1=\"8\" x2=\"330.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"330.0\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"389.2\" y1=\"8\" x2=\"389.2\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"389.2\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><line x1=\"448.4\" y1=\"8\" x2=\"448.4\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"448.4\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><line x1=\"507.6\" y1=\"8\" x2=\"507.6\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"507.6\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><line x1=\"566.8\" y1=\"8\" x2=\"566.8\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"566.8\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"626.0\" y1=\"8\" x2=\"626.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"626.0\" y=\"80.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find 7.",
+    "say": "“Read it yourself. Start at 0.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10."
+   }
+  },
+  {
+   "id": "K_The_number_line-exit-2",
+   "n": 2,
+   "prompt": "How many jumps from 3 to 6?",
+   "kind": "number",
+   "answer_line": "___ jumps",
+   "read_aloud": "Say: \"How many jumps from 3 to 6?\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "The number line",
+    "url": "lessons/k-the-number-line/",
+    "problem": "Exit 2"
+   },
+   "answer": "3",
+   "answer_full": "3",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 148\" width=\"660\" height=\"148\"><line x1=\"16\" y1=\"74\" x2=\"644\" y2=\"74\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"34.0\" y1=\"60\" x2=\"34.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"34.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"93.2\" y1=\"60\" x2=\"93.2\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"93.2\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"152.4\" y1=\"60\" x2=\"152.4\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"152.4\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"211.6\" y1=\"60\" x2=\"211.6\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"211.6\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle data-cell=\"0\" cx=\"211.6\" cy=\"119.8\" r=\"24.5\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3.4\"/><line x1=\"270.8\" y1=\"60\" x2=\"270.8\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"270.8\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"330.0\" y1=\"60\" x2=\"330.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"330.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"389.2\" y1=\"60\" x2=\"389.2\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"389.2\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><circle data-cell=\"0\" cx=\"389.2\" cy=\"119.8\" r=\"24.5\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3.4\"/><line x1=\"448.4\" y1=\"60\" x2=\"448.4\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"448.4\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><line x1=\"507.6\" y1=\"60\" x2=\"507.6\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"507.6\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><line x1=\"566.8\" y1=\"60\" x2=\"566.8\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"566.8\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><line x1=\"626.0\" y1=\"60\" x2=\"626.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"626.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><path d=\"M211.6,68 Q241.2,12 270.8,68\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.6\"/><polygon points=\"270.8,69 260.8,57 272.8,56\" fill=\"#2f6fd1\"/><path d=\"M270.8,68 Q300.4,12 330.0,68\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.6\"/><polygon points=\"330.0,69 320.0,57 332.0,56\" fill=\"#2f6fd1\"/><path d=\"M330.0,68 Q359.6,12 389.2,68\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.6\"/><polygon points=\"389.2,69 379.2,57 391.2,56\" fill=\"#2f6fd1\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> jumps</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we count jumps from 3 to 6.",
+    "say": "“Read it yourself. Count when you land.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: count jumps. Walk a floor number line and say 1 number each time you land."
+   }
+  }
+ ]
+}

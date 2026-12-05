@@ -72,11 +72,16 @@
       if (A.hit(c)) { cfg.cols = '?'; cfg.area = c * r; } else if (A.hit(r)) { cfg.rows = '?'; cfg.area = c * r; }
       return cfg;
     },
-    // Show steps: count the rows, then the area
+    // Show steps (Tim, 4 Dec): one row a step (a few rows a step in a tall grid), its squares lit, with the running count;
+    // the last row gives the area
     steps(ctx) {
-      const s = ctx.s, l = []; for (let i = 1; i <= Math.min(s.R, 10); i++) l.push(i * s.C);
-      const out = [{ say: `Count the rows of ${s.C}: ${l.join(', ')}${s.R > 10 ? ' …' : ''}`, run: S => { S.rev.c = true; S.rev.r = true; } },
-        { say: `${s.R} rows of ${s.C} = ${s.C * s.R} squares`, run: S => { S.rev.a = true; } }];
+      const s = ctx.s, out = [], g = Math.max(1, Math.ceil(s.R / 9)), C = s.C, A = C * s.R;
+      for (let r0 = 0; r0 < s.R; r0 += g) {
+        const rs = Array.from({ length: Math.min(g, s.R - r0) }, (_, k) => r0 + k), was = r0 * C, now = was + rs.length * C, last = r0 + g >= s.R;
+        const nm = rs.length === 1 ? `Row ${r0 + 1}: ${C}` : `Rows ${r0 + 1} to ${r0 + rs.length}: ${rs.length} × ${C} = ${rs.length * C}`;
+        out.push({ say: `${nm}. ` + (r0 ? `${was} + ${rs.length * C} = ${now}.` : `So far: ${now}.`) + (last ? ` ${s.R} rows of ${C} = ${A} squares.` : ''),
+          run: S => { S.rev.c = true; S.rev.r = true; if (last) S.rev.a = true; }, hi: rs.map(r => `[data-r="${r}"]`) });
+      }
       return out;
     },
     resize(s, C, R) { s.C = C; s.R = R; [s.on, s.col].forEach(o => Object.keys(o).forEach(k => { const [r, c] = k.split('_').map(Number); if (r >= R || c >= C) delete o[k]; })); },

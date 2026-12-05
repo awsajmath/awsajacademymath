@@ -8,7 +8,7 @@
    one on the mat to move it, back to the bank (or off) to take it away; draw a ring around coins = swap them for 1 coin or
    note (when one is worth the same). Readings: the Price (when there is one), the Total "?" and the Change / Still to pay
    "?". Under the picture: Line them up (biggest first). Behind the gear: Price − / + (5 dh a tap) and Take them all away.
-   Show steps: line them up, count on from the biggest, the total, then the change. */
+   Show steps: line them up, then each coin lit in turn with its amount and the running total, then the change. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
@@ -98,15 +98,26 @@
       if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}); if (A.hit(total(s)) || A.hit(total(s) / 100)) cfg.total = false; } catch (e) { /* an odd set-up */ } }
       return cfg;
     },
-    // Show steps: line them up biggest first, count on, the total, then the change (or how much is still to pay)
+    // Show steps (Tim, 4 Dec): line them up biggest first, then light each coin (or note) in turn with its amount and the
+    // running total ("25 dh. 50 + 25 = 75 dh"); more than 9: the same coins together in one step; then the change
     steps(ctx) {
       const s = ctx.s, g = G(ctx), t = total(s), p = priceDh(s); if (!s.it.length) return [];
-      const vs = s.it.map(x => x.v).sort((a, b) => b - a), run = []; let a = 0; vs.forEach(v => { a += v; run.push(a); });
-      const f = v => g <= 2 ? String(v) : W2.money(v, g), list = run.slice(0, 10).map(f).join(', ') + (run.length > 10 ? ' …' : '');
-      const out = [{ say: 'Line them up, biggest first', run: S => { S.it.sort((x, y) => y.v - x.v); layout(S); } },
-        { say: vs.length > 1 ? `Count on: ${list}` : `There is 1 ${word(vs[0], ctx)}`, run: () => { } },
-        { say: `The total is ${W2.money(t, g)}`, run: S => { S.rev.t = true; } }];
-      if (p != null && p !== t) out.push({ say: t > p ? `${W2.money(t, g)} − ${W2.money(p, g)}: the change is ${W2.money(t - p, g)}` : `${W2.money(p, g)} − ${W2.money(t, g)}: ${W2.money(p - t, g)} still to pay`, run: S => { S.rev.d = true; } });
+      const M = v => W2.money(v, g), ord = s.it.slice().sort((x, y) => y.v - x.v);
+      // one coin a step, or (more than 9) the coins of one value together
+      let units = ord.map(x => [x]);
+      if (units.length > 9) { units = []; ord.forEach(x => { const u = units[units.length - 1]; if (u && u[0].v === x.v) u.push(x); else units.push([x]); }); }
+      if (units.length > 9) { const k = Math.ceil(units.length / 9), u2 = []; for (let i = 0; i < units.length; i += k) u2.push([].concat(...units.slice(i, i + k))); units = u2; }
+      const line = S => { S.it.sort((x, y) => y.v - x.v); layout(S); };
+      let a = 0;
+      const out = units.map((u, i) => {
+        const v = u.reduce((q, x) => q + x.v, 0), b = a, last = i === units.length - 1;
+        const what = u.length === 1 ? M(v) : u.every(x => x.v === u[0].v) ? `${u.length} × ${M(u[0].v)} = ${M(v)}` : M(v);
+        a += v;
+        return { say: `${what}. ${b ? `${M(b)} + ${M(v)} = ${M(a)}` : `${M(a)}`}${last ? `. The total is ${M(t)}` : ''}`,
+          run: S => { line(S); if (last) S.rev.t = true; }, hi: u.map(x => `[data-it="${x.id}"] .mo-coin > .c, [data-it="${x.id}"] .mo-note > .n`) };
+      });
+      if (p != null && p !== t) out.push({ say: t > p ? `${M(t)} − ${M(p)}: the change is ${M(t - p)}` : `${M(p)} − ${M(t)}: ${M(p - t)} still to pay`,
+        run: S => { line(S); S.rev.t = true; S.rev.d = true; }, hi: ord.map(x => `[data-it="${x.id}"] .mo-coin > .c, [data-it="${x.id}"] .mo-note > .n`) });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, total: total(s), price: priceDh(s), values: s.it.map(x => x.v), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

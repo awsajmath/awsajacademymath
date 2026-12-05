@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Bonds to 10 (3 parts)",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Bonds_to_10_3_parts-exit-1",
+   "n": 1,
+   "prompt": "Explain: “___ here, ___ there and ___ there. ___ in all.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Explain: “___ here, ___ there and ___ there. ___ in all.”\" Point to the picture.",
+   "ccss": "K.OA.A.1, K.OA.A.4",
+   "source_lesson": {
+    "title": "Bonds to 10 (3 parts)",
+    "url": "lessons/pk-bonds-to-10-3-parts/",
+    "problem": "Exit 1"
+   },
+   "answer": "“6 here, 3 there and 1 there. 10 in all.”",
+   "answer_full": "“6 here, 3 there and 1 there. 10 in all.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608.0 154.0\" width=\"608.0\" height=\"154.0\"><svg x=\"0\" y=\"0.0\" width=\"220.0\" height=\"154.0\" viewBox=\"0 0 220 154\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"150\" rx=\"16\" fill=\"white\" stroke=\"#4a6fb0\" stroke-width=\"3\"/><circle cx=\"44.0\" cy=\"44.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"110.0\" cy=\"44.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"176.0\" cy=\"44.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"44.0\" cy=\"110.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"110.0\" cy=\"110.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"176.0\" cy=\"110.0\" r=\"21.84\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"260.0\" y=\"33.0\" width=\"220.0\" height=\"88.0\" viewBox=\"0 0 220 88\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"84\" rx=\"16\" fill=\"white\" stroke=\"#4a6fb0\" stroke-width=\"3\"/><circle cx=\"44.0\" cy=\"44.0\" r=\"21.84\" fill=\"#f2d02a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"110.0\" cy=\"44.0\" r=\"21.84\" fill=\"#f2d02a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"176.0\" cy=\"44.0\" r=\"21.84\" fill=\"#f2d02a\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"520.0\" y=\"33.0\" width=\"88.0\" height=\"88.0\" viewBox=\"0 0 88 88\"><rect x=\"2\" y=\"2\" width=\"84\" height=\"84\" rx=\"16\" fill=\"white\" stroke=\"#4a6fb0\" stroke-width=\"3\"/><circle cx=\"44.0\" cy=\"44.0\" r=\"21.84\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we say 3 parts and how many in all.",
+    "say": "“Tell me: how many here, how many there and there? How many in all?”",
+    "ell": "Frame: “___ here, ___ there and ___ there. ___ in all.”",
+    "tier2": "Allow the child to touch and move real counters.",
+    "if_stuck": "Reteach the prerequisite: count to 10: touch each duck once and say one number for each. The last number is how many."
+   }
+  }
+ ]
+}

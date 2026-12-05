@@ -104,7 +104,10 @@
   /* ---------- where a tap lands: the slide, the You Do pop-up, or a sheet page (inside its frame) ---------- */
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
-    if (el.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
+    if (el.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
+    // the steps view (probsteps.js), in place or in its pop-up (also over the sheet): Magic color on its picture
+    const ps = el.closest('.ps-layer');
+    if (ps) return mode === 'color' && el.closest('.ps-parts') ? { doc: document, x, y, el, kind: 'steps', root: ps.querySelector('.ps-parts') } : null;
     if (pmode() === 'sheet') {
       const pg = el.closest('#sheet .spage'); if (!pg) return null;
       const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
@@ -133,7 +136,7 @@
     if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
     const at = document.elementFromPoint(e.clientX, e.clientY);
-    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui')) { down = null; return; }
+    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop')) { down = null; return; }
     down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
   }, true);
   window.addEventListener('pointerup', e => {
@@ -158,7 +161,7 @@
   window.addEventListener('click', e => {
     if (!mode || !swallow || performance.now() - swallow.t > 700) return;
     const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
-    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui'))) { e.stopPropagation(); e.preventDefault(); }
+    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop'))) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
   /* ---------- history (Undo) ---------- */
@@ -168,7 +171,8 @@
   window.addEventListener('pointerdown', e => {
     if (document.body.classList.contains('inking') && e.target && e.target.matches && e.target.matches('#ink, canvas.sink')) inkT[scopeNow()] = performance.now();
   }, true);
-  const isUndo = e => e.target && e.target.closest && e.target.closest('#undo');
+  const stepsOpen = () => { try { return !!(window.AwsajSteps && window.AwsajSteps.state().open); } catch (e) { return false; } };
+  const isUndo = e => e.target && e.target.closest && e.target.closest('#undo') && !stepsOpen();   // the steps view: the player undoes its ink
   const isClear = e => e.target && e.target.closest && e.target.closest('#clear');
   window.addEventListener('click', e => {
     if (!isUndo(e)) return;
@@ -200,6 +204,9 @@
   }
   function clearHere() {
     let root;
+    // the steps view is open: Clear wipes the step shown now only (its colors; the player wipes its ink)
+    const ps = stepsOpen() && document.querySelector('.ps-layer .ps-parts');
+    if (ps) { clearMarks(ps); return; }
     if (pmode() === 'sheet') { const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'); root = fr && fr.contentDocument && fr.contentDocument.body; }
     else { const pop = $('ydpop'); root = pop && !pop.hidden ? pop : slides[cur()]; }
     if (!root) return;
@@ -230,7 +237,7 @@
   }
   function colorAt(ctx) {
     const svg = outerSvg(ctx.el); if (!svg) return false;
-    if (!svg.closest('#stage section, #ydpop, .page')) return false;
+    if (!svg.closest('#stage section, #ydpop, .page, .ps-layer')) return false;
     const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
     const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s));
     const real = all.filter(s => !s.dataset.mg);

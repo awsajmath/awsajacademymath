@@ -133,21 +133,29 @@
       if (sm) { s.tray.forEach(p => out.push(`1/${p.d}`)); if (ctx.shown('sum')) out.push(sm.d === 1 ? String(sm.n) : `${sm.n}/${sm.d}`); }
       return [...new Set(out)];
     },
-    // Show steps: each shaded strip's fraction, the fractions where the line stands (equal), the comparison, the tray's sum
+    // Show steps (Tim, 4 Dec): one strip a step, its parts lit (the shaded parts, or the parts up to the line), its fraction
+    // and what we know so far (the equal fractions, the comparison); the tray one piece (or run) a step with the running sum
     steps(ctx) {
       const s = ctx.s, out = [], al = this.eqRows(s), shd = s.rows.filter(r => r.d > 1 && shN(r) && !al.includes(r)), sm = sumOf(s);
-      shd.slice(0, 6).forEach(r => out.push({ say: `The strip of ${P1.partWord(r.d, 2)}: ${shN(r)} parts are shaded, ${shN(r)}/${r.d}`, run: S => { S.rev['r' + r.id] = true; } }));
+      const on = r => `.fs-p.on[data-part^="${r.id}:"]`, upTo = (r, n) => Array.from({ length: n }, (_, i) => `[data-part="${r.id}:${i}"]`);
+      shd.slice(0, 6).forEach(r => out.push({ say: `The strip of ${P1.partWord(r.d, 2)}: ${shN(r)} parts are shaded. That is ${shN(r)}/${r.d}.`, run: S => { S.rev['r' + r.id] = true; }, hi: on(r) }));
       const at = r => `${Math.round(s.line * r.d)}/${r.d}`;
-      const sh0 = al.find(r => Math.abs(shN(r) / r.d - s.line) < EPS);
-      if (sh0 && al.length >= 2) out.push({ say: `${at(sh0)} is shaded. The line stands at the end of the shading`, run: S => { S.rev['e' + sh0.id] = true; } });
-      if (al.length >= 2) out.push({ say: `These strips end at the line: ${al.map(at).join(' = ')}`, run: S => { al.forEach(r => { S.rev['e' + r.id] = true; }); } });
-      else if (al.length) out.push({ say: `The line stands at ${at(al[0])}`, run: S => { S.rev['e' + al[0].id] = true; } });
+      const sh0 = al.find(r => Math.abs(shN(r) / r.d - s.line) < EPS), order = sh0 ? [sh0, ...al.filter(r => r !== sh0)] : al.slice();
+      order.slice(0, 6).forEach((r, i) => { const n = Math.round(s.line * r.d), so = order.slice(0, i + 1).map(at);
+        out.push({ say: i === 0 ? (sh0 === r ? `The strip of ${P1.partWord(r.d, 2)}: ${n} parts are shaded, ${at(r)}. The line stands at the end of them.` : `The strip of ${P1.partWord(r.d, 2)}: ${n} parts reach the line. That is ${at(r)}.`)
+          : `The strip of ${P1.partWord(r.d, 2)}: ${n} parts reach the line, ${at(r)}. So ${so.join(' = ')}.`, run: S => { S.rev['e' + r.id] = true; }, hi: upTo(r, n) }); });
       if (s.line == null && shd.length >= 2) {
         const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d, [x, y] = va >= vb ? [a, b] : [b, a];
-        out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}` : `The longer shading is more: ${shN(x)}/${x.d} is more than ${shN(y)}/${y.d}`, run: () => { } });
+        out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}.` : `The longer shading is more: ${shN(x)}/${x.d} is more than ${shN(y)}/${y.d}.`, run: () => { }, hi: [on(a), on(b)] });
       }
-      if (sm) out.push({ say: `Put the pieces end to end: ${sm.runs.map(x => `${x.n}/${x.d}`).join(' + ')} = ${sm.n}/${sm.d}`, run: S => { S.rev.sum = true; } });
-      return out.slice(0, 10);
+      if (sm) {
+        const L = sm.d, rs = sm.runs.length <= 4 && s.tray.length <= 6 ? s.tray.map(p => ({ n: 1, d: p.d, ids: [p.id] })) : (() => { let k = 0; return sm.runs.map(r => ({ n: r.n, d: r.d, ids: s.tray.slice(k, k += r.n).map(p => p.id) })); })();
+        let tot = 0;
+        rs.forEach((r, i) => { const was = tot; tot += r.n * L / r.d; const last = i === rs.length - 1;
+          out.push({ say: `${r.n}/${r.d}. ` + (i ? `${was}/${L} + ${r.n * L / r.d}/${L} = ${tot}/${L}` : `So far: ${r.n}/${r.d}`) + (last ? `. The pieces end to end make ${sm.n}/${sm.d}.` : '.'), run: last ? S => { S.rev.sum = true; } : () => { },
+            hi: r.ids.map(id => `[data-tp="${id}"] rect`) }); });
+      }
+      return out.length > 10 ? out.slice(0, 9).concat(out.slice(-1)) : out;
     },
     summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     fluid: 'both',                 // drawn again when its room changes (the label size and the parts' height follow the room)

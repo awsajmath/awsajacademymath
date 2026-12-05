@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare volume",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_volume-exit-1",
+   "n": 1,
+   "prompt": "A is nearly full. B is nearly empty. A has ___ water than B. Circle the word.",
+   "kind": "text",
+   "answer_line": "more less",
+   "read_aloud": "Say: \"A is nearly full. B is nearly empty. A has ___ water than B. Circle the word.\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare volume",
+    "url": "lessons/k-compare-volume/",
+    "problem": "Exit 1"
+   },
+   "answer": "more",
+   "answer_full": "more",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304.0 223.0\" width=\"304.0\" height=\"223.0\"><svg x=\"0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"34.6\" width=\"99.5\" height=\"134.4\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg><svg x=\"177.0\" y=\"0\" width=\"127.0\" height=\"223.0\" viewBox=\"0 0 127 223\"><svg x=\"0.0\" y=\"0.0\" width=\"127.0\" height=\"179.0\" viewBox=\"0 0 127.0 179.0\"><rect x=\"12\" y=\"152.4\" width=\"99.5\" height=\"16.6\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,171.0 L113.5,171.0 L113.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg><text x=\"63.5\" y=\"213.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">more</span><span class=\"ch\">less</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare nearly full and nearly empty.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Compare_volume-exit-2",
+   "n": 2,
+   "prompt": "Draw the water. Make the glass half full.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw the water. Make the glass half full.\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare volume",
+    "url": "lessons/k-compare-volume/",
+    "problem": "Exit 2"
+   },
+   "answer": "water halfway up",
+   "answer_full": "water halfway up",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 132 186\" width=\"132\" height=\"186\"><path d=\"M10,10 L10,178.0 L118.0,178.0 L118.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw half full.",
+    "ell": "Read the words aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

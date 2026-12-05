@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Conceptual subitizing",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Conceptual_subitising-exit-1",
+   "n": 1,
+   "prompt": "Say the parts and the whole. Then show 7 a different way.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture.",
+   "ccss": "K.CC.B.5, K.OA.A.3",
+   "source_lesson": {
+    "title": "Conceptual subitizing",
+    "url": "lessons/pk-conceptual-subitising/",
+    "problem": "Exit 1"
+   },
+   "answer": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
+   "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210.0 170.0\" width=\"210.0\" height=\"170.0\"><svg x=\"0\" y=\"0.0\" width=\"110.0\" height=\"170.0\" viewBox=\"0 0 110 170\"><rect x=\"3\" y=\"3\" width=\"104\" height=\"164\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"25\" r=\"22\" fill=\"#222\"/><circle cx=\"25\" cy=\"85\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"85\" r=\"22\" fill=\"#222\"/><circle cx=\"25\" cy=\"145\" r=\"22\" fill=\"#222\"/><circle cx=\"85\" cy=\"145\" r=\"22\" fill=\"#222\"/></svg><svg x=\"160.0\" y=\"60.0\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50 50\"><rect x=\"3\" y=\"3\" width=\"44\" height=\"44\" rx=\"16\" fill=\"#fdfdfd\" stroke=\"#3f9b3a\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"25\" r=\"22\" fill=\"#222\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we say the parts and the whole.",
+    "say": "“What do you see? Say the parts, then the whole.”",
+    "ell": "Frame: “___ is a part and ___ is a part. The whole is ___.”",
+    "tier2": "Allow counters to show the new way.",
+    "if_stuck": "Reteach the prerequisite: see small groups to 5 without counting. Flash dice faces 1 to 5. Say each one."
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "1 more, 1 less",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_1_more_1_less-exit-1",
+   "n": 1,
+   "prompt": "What is 1 less than 40? Use the track.",
+   "kind": "number",
+   "answer_line": "1 less: ___",
+   "read_aloud": "Say: \"What is 1 less than 40? Use the track.\" Point to the picture.",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 more, 1 less",
+    "url": "lessons/k-1-more-1-less/",
+    "problem": "Exit 1"
+   },
+   "answer": "39",
+   "answer_full": "39",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 58\" width=\"400\" height=\"58\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"32.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">36</text><rect data-cell=\"0\" x=\"60\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"88.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">37</text><rect data-cell=\"0\" x=\"116\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"144.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">38</text><rect data-cell=\"0\" x=\"172\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"200.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">39</text><rect data-cell=\"0\" x=\"228\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"256.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">40</text><circle data-cell=\"0\" cx=\"256.0\" cy=\"29.0\" r=\"21.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><rect data-cell=\"0\" x=\"284\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"312.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">41</text><rect data-cell=\"0\" x=\"340\" y=\"4\" width=\"56\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"368.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"middle\">42</text></svg>",
+   "work": "<p class=\"frame\">1 less: <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find 1 less than 40.",
+    "say": "“Read it yourself. Use the track.”",
+    "ell": "Read both lines aloud. Point to the track.",
+    "tier2": "Read aloud; allow the track.",
+    "if_stuck": "Reteach the prerequisite: count back across a ten: 41, 40, 39 on a track."
+   }
+  },
+  {
+   "id": "K_1_more_1_less-exit-2",
+   "n": 2,
+   "prompt": "What is 1 more than 34? Which digit changed?",
+   "kind": "text",
+   "answer_line": "1 more: ___\nThe tens ones digit changed.",
+   "read_aloud": "Say: \"What is 1 more than 34? Which digit changed?\"",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 more, 1 less",
+    "url": "lessons/k-1-more-1-less/",
+    "problem": "Exit 2"
+   },
+   "answer": "35. The ones digit changed.",
+   "answer_full": "35. The ones digit changed.",
+   "work": "<p class=\"frame\">1 more: <span class=\"box\"></span></p><p class=\"frame\">The <span class=\"pick\">tens</span> <span class=\"pick\">ones</span> digit changed.</p>",
+   "teacher": {
+    "introduce": "In this problem we find 1 more than 34.",
+    "say": "“Read it yourself. Which digit changed?”",
+    "ell": "Point to the tens digit and the ones digit before they start.",
+    "tier2": "Read aloud; allow real base 10.",
+    "if_stuck": "Reteach the prerequisite: tens and ones. Build 34 with sticks and cubes, then add 1 cube."
+   }
+  }
+ ]
+}

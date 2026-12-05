@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order objects and numbers",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Order_objects_and_numbers-exit-1",
+   "n": 1,
+   "prompt": "Order from smallest to greatest.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Order objects and numbers",
+    "url": "lessons/k-order-objects-and-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "2, 5, 8",
+   "answer_full": "2, 5, 8",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 98\" width=\"364\" height=\"98\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"54.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"132\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"182.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">2</text><rect x=\"260\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"310.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order numbers.",
+    "say": "“Read it yourself. Smallest first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: find the smallest and the greatest. Build 3 towers and line them up, shortest first."
+   }
+  },
+  {
+   "id": "K_Order_objects_and_numbers-exit-2",
+   "n": 2,
+   "prompt": "Circle the smallest number.",
+   "kind": "text",
+   "answer_line": "7 4 9",
+   "read_aloud": "Say: \"Circle the smallest number.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Order objects and numbers",
+    "url": "lessons/k-order-objects-and-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "work": "<p class=\"choices\"><span class=\"ch\">7</span><span class=\"ch\">4</span><span class=\"ch\">9</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the smallest.",
+    "say": "“Read it yourself. Which is the smallest?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers. Build 2 cube towers and stand them side by side: the taller one is greater."
+   }
+  }
+ ]
+}

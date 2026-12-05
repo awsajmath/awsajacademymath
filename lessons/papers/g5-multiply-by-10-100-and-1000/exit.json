@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply by 10, 100 and 1,000",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multiply_by_10_100_and_1000-exit-1",
+   "n": 1,
+   "prompt": "Find 4.7 × 100. How many places do the digits move?",
+   "kind": "text",
+   "answer_line": "4.7 × 100 = ___\nThe digits move ___ places to the left.",
+   "read_aloud": "Say: \"Find 4.7 × 100. How many places do the digits move?\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply by 10, 100 and 1,000",
+    "url": "lessons/g5-multiply-by-10-100-and-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "470. 2 places.",
+   "answer_full": "470. 2 places.",
+   "work": "<p class=\"frame\">4.7 × 100 = <span class=\"box\"></span></p><p class=\"frame\">The digits move <span class=\"box\"></span> places to the left.</p>",
+   "teacher": {
+    "introduce": "In this problem we multiply 4.7 by 100.",
+    "ell": "Read it aloud. Point to “places”.",
+    "tier2": "Place value chart allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Multiply_by_10_100_and_1000-exit-2",
+   "n": 2,
+   "prompt": "Find 0.629 × 1,000. Do the digits change?",
+   "kind": "text",
+   "answer_line": "0.629 × 1,000 = ___\nYes No",
+   "read_aloud": "Say: \"Find 0.629 × 1,000. Do the digits change?\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply by 10, 100 and 1,000",
+    "url": "lessons/g5-multiply-by-10-100-and-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "629. No: the same digits move 3 places to the left.",
+   "answer_full": "629. No: the same digits move 3 places to the left.",
+   "work": "<p class=\"frame\">0.629 × 1,000 = <span class=\"box\"></span></p><p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply 0.629 by 1,000.",
+    "ell": "Read it aloud. Teach “change” = become different.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

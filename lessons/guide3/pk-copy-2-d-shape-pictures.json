@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we copy a shape picture.", "ask": "How do we make a copy?", "look_for": {"right": "The same shapes in the same places, turned the same way.", "mistake": "Uses the right shapes in the wrong places."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: 5 ducks · 3: 20 · 4: the feather", "mistake": "Counts a star twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 19?", "look_for": {"right": "1: 6 · 2: 5 ducks · 3: 20 · 4: the feather", "mistake": "Says 10 after 19."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the circle?", "look_for": {"right": "A: the circle (on the right) · B: the red triangle (at the top)", "mistake": "Circles the square: does not check if it is round."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which shape is above the square?", "look_for": {"right": "A: the circle (on the right) · B: the red triangle (at the top)", "mistake": "Circles the circle below the square."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the circle?", "look_for": {"right": "5: the circle (on the right) · 6: the red triangle (at the top)", "mistake": "Circles the square: does not check if it is round."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which shape is above the square?", "look_for": {"right": "5: the circle (on the right) · 6: the red triangle (at the top)", "mistake": "Circles the circle below the square."}},
   {"n": 6, "say": "Use the same shapes in the same places.", "ask": "What does turn mean?", "look_for": {"right": "Spin the shape around.", "mistake": "Thinks a turned shape is a new shape."}},
   {"n": 7, "say": "I look at the dog.", "ask": "What shapes can you see?", "look_for": {"right": "A rectangle body, a circle head, triangle ears and tail.", "mistake": "Names the animal parts, not the shapes."}},
   {"n": 8, "say": "I copy the dog with real shapes.", "ask": "Is each shape in the same place?", "look_for": {"right": "Each shape in the same place, turned the same way.", "mistake": "Puts the ears pointing the wrong way."}},
@@ -12,8 +12,10 @@
   {"n": 10, "say": "Copy the flower on top of the outline.", "ask": "Which shape goes first?", "look_for": {"right": "The circle first, then the triangles, then the stem.", "mistake": "Puts triangles off the outline."}},
   {"n": 11, "say": "Let's copy the boat.", "ask": "Where does the triangle go?", "look_for": {"right": "Above the red shape, next to the mast.", "mistake": "Puts the sail under the boat."}},
   {"n": 12, "say": "Look at my copy.", "ask": "Is my copy the same?", "look_for": {"right": "Not the same: the top triangle points down.", "mistake": "Says it is the same: sees the shapes, not the turn."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which copy is the same?", "look_for": {"right": "1: the house on the right · 2: red bottom, brown mast, yellow sail · 3: the middle rocket", "mistake": "Circles the house with the square window."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "Which rocket is the same?", "look_for": {"right": "1: the house on the right · 2: red bottom, brown mast, yellow sail · 3: the middle rocket", "mistake": "Circles the rocket with the turned tip."}},
-  {"n": 15, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the triangle under the square: wrong place."}},
-  {"n": 16, "say": "Draw the missing shape.", "ask": "Where does the head go?", "look_for": {"right": "A circle for the head, at the top next to the body.", "mistake": "Draws the head at the bottom."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the house on the right", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the middle rocket", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which rocket is the same?", "look_for": {"right": "1: the house on the right · 2: the middle rocket", "mistake": "Circles the rocket with the turned tip."}},
+  {"n": 16, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the triangle under the square: wrong place."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the copy colored to match: red bottom, brown mast, yellow sail", "mistake": "Guesses without looking at the picture."}},
+  {"n": 18, "say": "Draw the missing shape.", "ask": "Where does the head go?", "look_for": {"right": "A circle for the head, at the top next to the body.", "mistake": "Draws the head at the bottom."}}
  ]}

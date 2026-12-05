@@ -82,6 +82,14 @@ This branch makes nothing smaller on slides. Not fixed here (branch `slide-size-
 - G1 Count in 2s, 5s and 10s and Count in 3s; G3 Partition: a number track or number sentence in a problem's work area does not show on the slide (generator). The new We Do 1s put it in the picture instead.
 - G5 Powers of 10: the × 1,000 chart in the new We Do 1 uses the lesson's existing long-arrow chart; it changes with the other charts when `pv_shift` gets hops (DESIGN_RULES).
 
+## Slide builder rollout (4 Dec, evening): state when work stopped (usage limit)
+Builder (`render_html.py`, `render_site.py`): the 6 content fixes, bigger You Do problems and choice boxes, one You Do problem per slide (Simplify 7), joined answer boxes on slides (paper-pilot's `jbox`, merged from `paper-pilot`; blanks mapped from the answer's words; one clause per line; joined end and halfway boxes on rounding lines), `lessons/papers/<slug>/exit.json` (awsaj-paper/1) per lesson. Tim's answers: K sheets 5 pages, "in all" across PK4 and K, PK4 sheet pictures full size.
+Grade split with paper-pilot: **PK4 and K are this branch's; G1 and G2 are paper-pilot's; G3 to G5 are on paper-pilot.**
+- **K (119 lessons): done** with the current builder (full renders: 5-page sheets, "in all", one You Do per slide, joined boxes, exit.json). Content audit 1 hit (k-recognise-notes-us-dollars-cents "Which note is worth more?", not CPV). No lost Tier 2 notes or tool data (distinct texts compared with HEAD; only duplicate copies from the old You Do list went). menus_test 110/0; pl1 on the 38 CPV K lessons: the same 75 "tool feedback" fails as before, 0 new. No embedded fonts.
+- **PK4: NOT yet re-rendered with the newest builder.** Its pages have the content fixes and bigger You Do row pictures, but not one-You-Do-per-slide, joined boxes or exit.json; pk-1-more and pk-represent-6-7-and-8 have them. Next: `rollout.py pk` (slides) plus full renders for pk-find-1-2-and-3, pk-find-6-7-and-8, pk-play-with-and-build-doubles (dot card fix in the defs, not yet on the pages).
+- Lesson-error fixes in the defs: PK4 dot cards (3 lessons), G1 Recognise tens and ones exit ("Is Tiny right?"; paper-pilot renders G1).
+Screenshots: `content-rollout/`, `one-problem-per-slide/` (PK4, G2, K), `joined-boxes/` (G3 slides 10 and 11, G2, G5, PK4).
+
 ## Left
 - The answer boxes stay in the old style until the joined-box job lands (not this branch).
 - Warm-ups and homework are not touched here (branch `warmup-audit`); some warm-ups still say "Find how many altogether".

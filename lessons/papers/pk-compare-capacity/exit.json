@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare capacity",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Compare_capacity-exit-1",
+   "n": 1,
+   "prompt": "Show the cup that holds more. Say: “The ___ holds more.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare capacity",
+    "url": "lessons/pk-compare-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "the big cup. “The big cup holds more.”",
+   "answer_full": "the big cup. “The big cup holds more.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328.0 170.0\" width=\"328.0\" height=\"170.0\"><svg x=\"0\" y=\"0.0\" width=\"150.0\" height=\"170.0\" viewBox=\"0 0 150.0 170\"><polygon points=\"10.88,37.4 125.12,37.4 108.80000000000001,164 27.200000000000003,164\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><path d=\"M121.12,57.8 Q144.0,57.8 140.0,96.89999999999999 Q138.0,122.4 116.96000000000001,122.4\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/></svg><svg x=\"250.0\" y=\"90.0\" width=\"78.0\" height=\"80.0\" viewBox=\"0 0 78.0 80\"><polygon points=\"5.12,17.6 58.88,17.6 51.2,74 12.8,74\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><path d=\"M54.88,27.200000000000003 Q72.0,27.200000000000003 68.0,45.6 Q66.0,57.6 55.040000000000006,57.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Look at the 2 cups.",
+    "ell": "Frame: “The ___ holds more.”",
+    "tier2": "Allow the child to pour water."
+   }
+  }
+ ]
+}
