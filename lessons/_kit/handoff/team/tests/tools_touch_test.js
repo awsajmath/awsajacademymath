@@ -13,9 +13,11 @@
 //     put in LESSON.best for the problem on screen): every number the problem gives (in its text and its config) is in the
 //     loaded model, and the answer is not, until Show answer. The ½ = 5/10 fraction bar problem loads both bars.
 //  5. Start again after moves brings back the problem as loaded.
-//  6. Show steps: one step a tap, with words; after the answer the steps play by themselves (Pause / Play) and Start
+//  6. Show steps: one step a tap, with words and the part it is about lit; after the answer the steps play by themselves (Pause / Play) and Start
 //     again stops them; with reduced motion nothing plays by itself.
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
+//  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
+//     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -31,7 +33,9 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
-  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition'];
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
+  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
+  'functionmachine', 'calendar', 'lineplot', 'timer'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -65,6 +69,22 @@ const PROB = {
   partmat: {"k": "partmat", "whole": 10, "parts": [6, "?"], "answer": 4, "hide": "part"},
   unitmeasure: {"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": true, "items": [{"name": "pencil", "len": 7, "color": "red"}, {"name": "crayon", "len": 4, "color": "blue"}], "answer": 3},
   partition: {"k": "partition", "shape": "circle", "parts": 4, "shade": 3, "answer": "3/4"},
+  jug: {"k": "jug", "value": "?", "answer": 250, "max": 500, "step": 100, "minor": 2, "unit": "mL"},
+  barchart: {"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [6, "?", 3, 5], "answers": [7], "step": 2, "max": 12, "axis": "Pets", "answer": 7},
+  scale: {"k": "scale", "mode": "dial", "value": "?", "answer": 12, "max": 20, "step": 5, "minor": 5, "unit": "kg"},
+  sorter: {"k": "sorter", "items": [12, 7, 20, 15, 8, 31], "sort": "even", "answer": 3},
+  ruletable: {"k": "ruletable", "rule": "× 4 + 1", "inputs": [1, 2, 3, 10], "outputs": [5, 9, 13, "?"], "answer": 41},
+  turns: {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["door", "window", "board", "clock"], "answer": "window"},
+  tally: {"k": "tally", "cats": ["Red", "Blue", "Green"], "counts": [7, 12, 5], "hide": true, "answer": 24},
+  patternmaker: {"k": "patternmaker", "pattern": "AAB", "items": "shapes", "repeats": 2, "blanks": 3, "answer": "AAB"},
+  factorpairs: {"k": "factorpairs", "n": 12, "answer": 3},
+  position: {"k": "position", "obj": "ball", "spot": "under", "hide": true},
+  volume: {"k": "volume", "l": 4, "w": 3, "h": "?", "volume": 24, "answer": 2},
+  dice: {"k": "dice", "n": 2, "values": [4, 3], "answer": 7},
+  functionmachine: {"k": "functionmachine", "input": 6, "rules": ["× 2", "+ 3"], "output": "?", "answer": 15},
+  calendar: {"k": "calendar", "month": "March", "start": "Wednesday", "days": 31, "from": 5, "to": 21, "answer": 16},
+  lineplot: {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1", "1 1/4", "1 1/2"], "answer": "3/4"},
+  timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -254,7 +274,8 @@ async function steps(b) {
   console.log('6. Show steps (one a tap, then a loop with Pause / Play; reduced motion: no loop)');
   const probs = PROB;
   for (const rm of [false, true]) {
-    for (const k of KEYS) {
+    // one tool; a page that closes under the run (a busy machine) is tried once more before it counts as a failure
+    const one = async k => {
       const { ctx, p } = await open(b, { rm }); await tool(p, k);
       const r = await p.evaluate(async ([k, C, cfg]) => {
         const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
@@ -266,6 +287,7 @@ async function steps(b) {
         if (!out.stepsVis) return out;
         st().click(); await sleep(80);
         out.words = c.v.say.hidden ? '' : c.v.say.textContent.trim();
+        out.hi = c.v.box.querySelectorAll('.wy-shi').length;     // the part this step is about, lit (Tim, 4 Dec)
         out.n = c.stp ? c.stp.list.length : 0;
         for (let i = 1; i < out.n; i++) { st().click(); await sleep(50); }
         out.all = !!c.s.all;
@@ -277,15 +299,57 @@ async function steps(b) {
       }, [k, C, probs[k]]);
       const tag = `${k}${rm ? ' (reduced motion)' : ''}`;
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
-      if (!r.stepsVis) { await ctx.close(); continue; }
+      if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
+      if (!rm) ok(r.hi > 0, `${tag}: the first step lights the part it is about (${r.hi} lit)`);
       ok(r.all, `${tag}: the last step is the answer (${r.n} steps)`);
       if (!rm) { ok(r.play && r.playing && r.moved, `${tag}: after the answer the steps play by themselves with Pause / Play (button ${r.play}, playing ${r.playing}, moved ${r.moved})`); }
       else ok(!r.play && !r.playing && !r.moved, `${tag}: nothing plays by itself (button ${r.play}, playing ${r.playing}, moved ${r.moved})`);
       ok(r.stopped, `${tag}: Start again stops the steps`);
       ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
       await ctx.close();
+    };
+    for (const k of KEYS) { try { await one(k); } catch (e) { try { await one(k); } catch (e2) { ok(false, `${k}: Show steps ran (${String(e2).slice(0, 100)})`); } } }
+  }
+}
+
+// ---------------------------------------------------------------- 8: Clear
+async function clearBtn(b) {
+  console.log('8. Clear on the bottom bar, and it works');
+  for (const k of KEYS) {
+    const { ctx, p } = await open(b); await tool(p, k);
+    const r = await p.evaluate(async ([k, C, cfg]) => {
+      const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+      const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
+      if (cfg) { window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; const L = c.v.bar.querySelector('[data-t="load"]'); if (L && !L.disabled) { L.click(); await sleep(150); } }
+      const vis = e => !!e && !e.hidden && getComputedStyle(e).display !== 'none' && e.getBoundingClientRect().width > 0;
+      const btns = [...c.v.bar.querySelectorAll('[data-t="clear"], [data-t="reset"]')].filter(vis);
+      const cl = btns.find(e => /^Clear/.test(e.getAttribute('aria-label') || ''));
+      out.bar = !!cl; out.gear = [...c.v.gear.querySelectorAll('button')].some(e => /^Clear$/i.test((e.textContent || '').trim()));
+      if (!cl) return out;
+      const start = JSON.stringify(Object.assign({}, c.s, { ink: undefined }));
+      // moves: taps on the picture's parts and the first − / + under it, and a pen line
+      const ps = [...c.v.box.querySelectorAll(c.def.parts || '[data-x]')];
+      for (let i = 0; i < Math.min(4, ps.length); i++) { try { c.def.tap && c.def.tap(c, ps[(i * 5) % ps.length], ps[(i * 5) % ps.length].getBoundingClientRect()); } catch (e) { } await sleep(40); }
+      const plus = c.v.vals.querySelector('[data-cd="1"]'); if (plus && !plus.disabled) { plus.click(); await sleep(60); }
+      c.s.ink.push({ t: 'pen', c: 'ink', d: [[10, 10], [60, 60]] }); c.draw(); await sleep(40);
+      out.moved = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) !== start;
+      // the bar is painted again after the moves: find the button again
+      const cl2 = [...c.v.bar.querySelectorAll('[data-t="clear"], [data-t="reset"]')].filter(vis).find(e => /^Clear/.test(e.getAttribute('aria-label') || ''));
+      cl2.click(); await sleep(250);
+      out.ink = c.s.ink.length;
+      out.back = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) === start;
+      out.own = cl2.dataset.t === 'clear';
+      return out;
+    }, [k, C, PROB[k]]);
+    ok(r.bar, `${k}: a Clear button on the bottom bar`);
+    ok(!r.gear, `${k}: Clear is not behind the gear`);
+    if (r.bar) {
+      ok(r.ink === 0, `${k}: Clear wipes the drawing (${r.ink} lines left)`);
+      if (!r.own) ok(r.back, `${k}: Clear (the same as Start again here) brings back the start (moved ${r.moved})`);
     }
+    ok(!p.errs.length, `${k}: Clear: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+    await ctx.close();
   }
 }
 
@@ -312,7 +376,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

@@ -63,11 +63,16 @@
       if (rows.length) cfg.hide = [...new Set((Array.isArray(cfg.hide) ? cfg.hide : []).concat(rows))];
       return cfg;
     },
-    // Show steps: count each hidden row in 5s, then add the rows for the total
+    // Show steps (Tim, 4 Dec): one row a step, its marks lit, counted in 5s, with the running total; the last row gives the total
     steps(ctx) {
-      const s = ctx.s, out = [];
-      s.cats.forEach((c, i) => { if (!ctx.shown('n' + i) && out.length < 9) out.push({ say: `${c}: count in 5s: ${fives(s.cnt[i])}`, run: S => { S.rev['n' + i] = true; S.last = i; } }); });
-      if (s.cats.length > 1 && !ctx.shown('tot')) out.push({ say: `Total: ${s.cnt.join(' + ')} = ${tot(s)}`, run: S => { S.rev.tot = true; } });
+      const s = ctx.s, out = [], n = s.cats.length, g = Math.max(1, Math.ceil(n / 9)), multi = n > 1;
+      let run = 0;
+      for (let j = 0; j < n; j += g) {
+        const rs = Array.from({ length: Math.min(g, n - j) }, (_, k) => j + k), add = rs.reduce((t, i) => t + s.cnt[i], 0), was = run; run += add;
+        const last = j + g >= n;
+        out.push({ say: rs.map(i => `${s.cats[i]}: count in 5s: ${fives(s.cnt[i])}`).join('. ') + '.' + (multi ? (j ? ` ${was} + ${add} = ${run}.` : ` So far: ${run}.`) : '') + (last && multi ? ` The total is ${tot(s)}.` : ''),
+          run: S => { rs.forEach(i => { S.rev['n' + i] = true; }); S.last = rs[rs.length - 1]; if (last && multi) S.rev.tot = true; }, hi: rs.map(i => `[data-add="${i}"] .w4-cell`) });
+      }
       return out;
     },
     summary: ctx => { const s = ctx.s; return { cats: s.cats.slice(), cnt: s.cnt.slice(), total: tot(s), table: s.table, hide: s.hide, last: s.last, coloured: Object.keys(s.col).length, ink: s.ink.length }; },

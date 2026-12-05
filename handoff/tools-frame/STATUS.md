@@ -56,7 +56,13 @@ again stops it).
 By problem type: base-ten with two rows (+ / −) and one row both use the column; the number track keeps its own row
 choice (one long row = wide, several rows = square). New conversions set `ctrlAt` from this table (CONVERT.md).
 
-## Base-ten style: 3 mockups for Tim (asked 4 Dec, not decided)
+## Fingers: our hands (Tim, 4 Dec)
+The fingers tool draws only `HANDS.hand(n, {tone, side})` (the copy in `tk/hands.js`): the left hand on the left, the right
+on the right, thumbs out, palms to the viewer; one tone for both (brown by default; Skin: Light, Brown, Dark brown in the
+gear). A tap gives that hand 1 more finger (after 5, a fist). Show steps numbers each raised finger, counting on.
+Fill 74% -> 95%. Before / after: `fingers-before-after.png`.
+
+## Base-ten style: Tim chose A (built 4 Dec)
 Rods stay upright and are now wider and chunkier (Tim): each rod and cube has a 3D top and side face as deep as the
 spare width allows (up to 14 units), and the controls sit beside the mat, so a rod is 30 x 175 px (was 20 x 118 with the
 controls under it, 16 x 112 before) on 27 + 15 at 1366 x 768. Built in the player (looks the same as now: wood color).
@@ -147,6 +153,8 @@ In all three the base-ten picture is small for the room; that is the tool's own 
 
 ## Files outside `lessons/player/tk/`
 - `lessons/player/aplus.js`: the tab dock (catPlace, wideOf, needW, openW). Needed for Tim's tab layout.
+- `lessons/player/tools.js`: one entry in the tk loader list, `'tk/hands.js'` before `'tk/fingers.js'` (Tim, 4 Dec: the
+  fingers tool draws our hands). `tk/hands.js` is an unchanged copy of `handoff/mockups/hands/hands.js` (the source).
 - `lessons/player/vendor/lucide.js`: 3 icons added by the earlier WIP (download, list-ordered, pause). Nothing else in the
   player was touched (the assessment-player branch also edits lessons/player/).
 

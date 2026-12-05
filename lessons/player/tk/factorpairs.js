@@ -8,17 +8,43 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W4 = window.AwsajW4; if (!TK || !W1 || !W4) return;
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
-  const CWD = 196, CHT = 64, PER = 4, MAXN = 400, TOP = 12, PAD = 20;
+  const CWD = 196, CHT = 64, PER = 4, MAXN = 400, TOP = 12, PAD = 10;
   const pairs = n => { const out = []; for (let a = 1; a * a <= n; a++) if (n % a === 0) out.push([a, n / a]); return out; };
   const cols = s => Math.ceil(s.n / s.rows);
   const maxR = s => Math.min(60, s.n);
-  const AY = s => TOP + Math.ceil(pairs(s.n).length / PER) * 78 + 24;
   const sp = s => { const c = cols(s); return Math.min(76, 640 / Math.max(1, c), 440 / Math.max(1, s.rows)); };
   const showArr = s => s.rows > 0 && cols(s) <= 60 && s.rows <= 60;
-  // the drawing is as wide as the cards or the array (and its corner handle), no wider: the picture fills the tool
-  const Wd = s => { const per = Math.min(pairs(s.n).length, PER), cw = per * (CWD + 14) - 14, aw = showArr(s) ? cols(s) * sp(s) + 20 + 52 : 0; return Math.max(420, cw, aw) + PAD * 2; };
+  /* the layout: the cards (per in a row, cs times their size) over the array, or in a column beside it (side). The drawing
+     is as wide as the cards or the array (and its corner handle), no wider; fit() picks the layout that draws the dots
+     biggest in the room and then fills it most (fluid: 'both': bigger cards in a tall room) */
+  function lay(s, f) {
+    f = f || s._fit || {};
+    const ps = pairs(s.n), cs = f.cs || 1, side = !!f.side, per = Math.max(1, Math.min(ps.length, f.per || PER)), rows = Math.ceil(ps.length / per);
+    const CW = CWD * cs, CH = CHT * cs, gx = 14, gy = 14 * cs, cw = per * (CW + gx) - gx, ch = rows * (CH + gy) - gy;
+    const arr = showArr(s), r = s.rows, c = cols(s), d = sp(s), aw = arr ? c * d + 20 + 52 : 0, ah = arr ? r * d + 20 + 36 : 0;
+    let W, H, cx0, cy0, ox, oy;
+    if (side && arr) {
+      W = PAD + cw + 30 + aw + PAD; H = TOP + Math.max(ch, ah) + 8;
+      cx0 = PAD + CW / 2; cy0 = TOP + Math.max(0, (ah - ch) / 2); ox = PAD + cw + 30 + 10; oy = TOP + 10 + Math.max(0, (ch - ah) / 2);
+    } else {
+      W = Math.max(cw, aw) + PAD * 2; cx0 = W / 2 - (per - 1) / 2 * (CW + gx); cy0 = TOP;
+      ox = (W - 52 - c * d) / 2; oy = TOP + ch + 24 + 10; H = arr ? oy + r * d + 10 + 36 : TOP + ch + 20;
+    }
+    return { W, H, cs, CW, CH, d, r, c, ox, oy, arr, card: i => [cx0 + (i % per) * (CW + gx), cy0 + Math.floor(i / per) * (CH + gy)] };
+  }
+  // the layout for this room: the dots as big as they can be (within 3%), then the cards as big as the room allows
+  function fit(ctx) {
+    const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, set = f => Object.defineProperty(s, '_fit', { value: f, writable: true, configurable: true, enumerable: false });
+    if (!(rm.w > 40 && rm.h > 40)) return set({});
+    const opts = [], n = Math.min(pairs(s.n).length, PER);
+    [false, true].forEach(side => { for (let per = 1; per <= n; per++) [1, 1.2, 1.4].forEach(cs => { const L = lay(s, { side, per, cs }), k = Math.min(rm.w / L.W, rm.h / L.H); opts.push({ f: { side, per, cs }, k, fill: (L.W * k) * (L.H * k) / (rm.w * rm.h), cpx: k * cs }); }); });
+    const top = Math.max(...opts.map(o => o.k)), ok = opts.filter(o => o.k >= top * 0.97);
+    // then the layout that fills the most of the room (the cards up to 1.4 times as big), the bigger cards first
+    ok.sort((a, b) => b.fill - a.fill || b.cpx - a.cpx);
+    set(ok[0].f);
+  }
   const def = {
-    key: 'factorpairs', title: 'Factor pairs', icon: '✖', place: 'tab', kit: 'Table', headH: 0, winId: 'p-factorpairs',
+    key: 'factorpairs', title: 'Factor pairs', icon: '✖', place: 'tab', kit: 'Table', fluid: 'both', headH: 0, winId: 'p-factorpairs',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg) { const n = clamp(int(cfg.n, 12), 1, MAXN); return { n, rows: 1, rev: { n: true, r: true } }; },
     // the number and the rows are the steppers under the picture: only how many pairs is a reading (a "?" to show)
@@ -52,14 +78,16 @@
       if (ctx.shown('k')) out.push(String(pairs(s.n).length));
       return out;
     },
-    // Show steps: each pair built as an array (a few at a time when there are many), then how many pairs
+    // Show steps: each pair (its card lit) built as an array, with how many pairs so far (a few at a time when there are
+    // many), then how many pairs
     steps(ctx) {
-      const s = ctx.s, ps = pairs(s.n), per = Math.ceil(ps.length / 8), out = [];
+      const s = ctx.s, ps = pairs(s.n), per = Math.ceil(ps.length / 8), out = [], pl = k => `${k} ${k === 1 ? 'pair' : 'pairs'}`;
       for (let i = 0; i < ps.length; i += per) {
-        const grp = ps.slice(i, i + per), last = grp[grp.length - 1];
-        out.push({ say: grp.map(p => `${p[0]} ${p[0] === 1 ? 'row' : 'rows'} of ${p[1]}: ${p[0]} × ${p[1]} = ${s.n}`).join('. '), run: S => { grp.forEach((p, j) => { S.rev['p' + (i + j)] = true; }); S.rows = last[0]; } });
+        const grp = ps.slice(i, i + per), last = grp[grp.length - 1], k = i + grp.length;
+        out.push({ say: grp.map(p => `${p[0]} ${p[0] === 1 ? 'row' : 'rows'} of ${p[1]}: ${p[0]} × ${p[1]} = ${s.n}`).join('. ') + `. ${pl(k)} so far`,
+          hi: grp.map((_, j) => `[data-pair="${i + j}"]`).concat(['[data-arr]']), run: S => { grp.forEach((p, j) => { S.rev['p' + (i + j)] = true; }); S.rows = last[0]; } });
       }
-      out.push({ say: `${s.n} has ${ps.length} factor ${ps.length === 1 ? 'pair' : 'pairs'}`, run: S => { S.rev.k = true; } });
+      out.push({ say: `${s.n} has ${ps.length} factor ${ps.length === 1 ? 'pair' : 'pairs'}`, hi: '[data-pair]', run: S => { S.rev.k = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s, ps = pairs(s.n); return { n: s.n, rows: s.rows, pairs: ps.map(p => p.join('x')), shown: ps.map((p, i) => ctx.shown('p' + i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -67,25 +95,22 @@
       const s = ctx.s; s.rows = clamp(Math.round(r), 1, maxR(s));
       if (s.n % s.rows === 0) { const a = Math.min(s.rows, s.n / s.rows), i = pairs(s.n).findIndex(p => p[0] === a); if (i >= 0) s.rev['p' + i] = true; }
     },
-    cardX(s, i) { const per = Math.min(pairs(s.n).length, PER); return Wd(s) / 2 + ((i % per) - (per - 1) / 2) * (CWD + 14); },
-    cardY: i => TOP + Math.floor(i / PER) * 78,
     draw(ctx) {
-      const { s, v } = ctx, ps = pairs(s.n), sel = ctx.sel || {}, W = Wd(s);
+      fit(ctx);
+      const { s, v } = ctx, ps = pairs(s.n), sel = ctx.sel || {}, L = lay(s), { W, H, CW, CH } = L;
       let g = '';
       ps.forEach((p, i) => {
-        const x = this.cardX(s, i), y = this.cardY(i), on = ctx.shown('p' + i), c = s.col['p' + i];
-        g += `<g data-pair="${i}"><rect class="w4-card${on ? '' : ' q'}${sel.pair === i ? ' hi' : ''}" x="${x - CWD / 2}" y="${y}" width="${CWD}" height="${CHT}" rx="14"${c ? ` style="fill:${c}"` : ''}/>` +
-          W4.txt(x, y + CHT / 2 + 1, on ? `${p[0]} × ${p[1]}` : '? × ?', 30, on ? 'w4-tok' : 'w4-tq') + '</g>';
+        const [x, y] = L.card(i), on = ctx.shown('p' + i), c = s.col['p' + i];
+        g += `<g data-pair="${i}"><rect class="w4-card${on ? '' : ' q'}${sel.pair === i ? ' hi' : ''}" x="${x - CW / 2}" y="${y}" width="${CW}" height="${CH}" rx="${14 * L.cs}"${c ? ` style="fill:${c}"` : ''}/>` +
+          W4.txt(x, y + CH / 2 + 1, on ? `${p[0]} × ${p[1]}` : '? × ?', 30 * L.cs, on ? 'w4-tok' : 'w4-tq') + '</g>';
       });
-      let H = AY(s) + 20;
-      if (showArr(s)) {
-        const r = s.rows, c = cols(s), d = sp(s), ox = (W - 52 - c * d) / 2, oy = AY(s), col = s.col.a, eq = s.n % r === 0;
+      if (L.arr) {
+        const { r, c, d, ox, oy } = L, col = s.col.a, eq = s.n % r === 0;
         g += `<g data-arr="1"><rect class="w4-arr${sel.arr ? ' hi' : ''}${eq ? ' eq' : ''}" x="${ox - 10}" y="${oy - 10}" width="${c * d + 20}" height="${r * d + 20}" rx="12"/>`;
         for (let k = 0; k < s.n; k++) { const i = Math.floor(k / c), j = k % c; g += `<circle class="w4-dot" cx="${ox + j * d + d / 2}" cy="${oy + i * d + d / 2}" r="${d * 0.4}"${col ? ` style="fill:${col}"` : ''}/>`; }
         g += '</g>';
         const hx = ox + c * d + 10, hy = oy + r * d + 10;
         g += `<g data-handle="1"><circle class="w4-grip" cx="${hx}" cy="${hy}" r="22"/><path class="w4-gripm" d="M${hx - 8} ${hy - 3} L${hx} ${hy + 6} L${hx + 8} ${hy - 3}"/></g>`;
-        H = hy + 36;
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Factor pairs of ${s.n}">${g}</svg>`;
       size(ctx, W, H);
@@ -121,13 +146,13 @@
         noRing: () => true,
       });
     },
-    pairC(ctx, i) { const s = ctx.s, ps = pairs(s.n); i = Math.min(i, ps.length - 1); return P2S(ctx, this.cardX(s, i), this.cardY(i) + CHT / 2); },
-    gripC(ctx, dr = 0) { const s = ctx.s, d = sp(s), c = cols(s); return P2S(ctx, (Wd(s) - 52 - c * d) / 2 + c * d + 10, AY(s) + (s.rows + dr) * d + 10); },
+    pairC(ctx, i) { const s = ctx.s, ps = pairs(s.n), L = lay(s); i = Math.min(i, ps.length - 1); const [x, y] = L.card(i); return P2S(ctx, x, y + L.CH / 2); },
+    gripC(ctx, dr = 0) { const L = lay(ctx.s); return P2S(ctx, L.ox + L.c * L.d + 10, L.oy + (L.r + dr) * L.d + 10); },
     help: [
       { demo: 'drag', say: 'Drag the corner down for more rows. Equal rows make a pair.', show: ctx => ({ pts: [def.gripC(ctx), def.gripC(ctx, 1)] }) },
       { demo: 'step', say: 'Use Rows − and + under the picture for 1 less or 1 more row.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="r"][data-cd="1"]')] }) },
       { demo: 'tap', say: 'Tap a ? card to show a pair and build it.', show: ctx => ({ tap: true, pts: [def.pairC(ctx, 0)] }) },
-      { demo: 'tap', say: 'Tap the array to turn it: rows become columns.', show: ctx => { const s = ctx.s, d = sp(s); return { tap: true, pts: [P2S(ctx, Wd(s) / 2 - 26, AY(s) + d / 2)] }; } },
+      { demo: 'tap', say: 'Tap the array to turn it: rows become columns.', show: ctx => { const L = lay(ctx.s); return { tap: true, pts: [P2S(ctx, L.ox + L.c * L.d / 2, L.oy + L.d / 2)] }; } },
       { demo: 'field', say: 'How many pairs? Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="k"]')] }) },
     ],
     tips: ['Start with 1 row and add rows one at a time: which numbers of rows are equal rows?',

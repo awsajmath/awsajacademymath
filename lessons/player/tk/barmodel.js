@@ -18,7 +18,8 @@
     equal: { groups: 3, each: 4, total: '?' }, share: { total: 12, groups: 3, each: '?' }, group: { total: 12, each: 4, groups: '?' },
   };
   const MODES = [['partwhole', 'Part-whole'], ['compare', 'Compare'], ['equal', 'Equal groups'], ['share', 'Share'], ['group', 'Group']];
-  const X = 40, BW = 1000, W = 1080, LW = 180;
+  // the bars grow taller to fill a tall room (fluid): s._bh is the bar height draw picks for the room's shape
+  const X = 24, BW = 1000, W = 1048, LW = 180, T = 12, BH0 = 92;
   const clone = o => JSON.parse(JSON.stringify(o));
 
   // every value of the model: { k, label, v (shown), q (a "?"), set(n) }
@@ -53,42 +54,43 @@
 
   // the drawing: rects for every part, by key, in drawing units
   function layout(s) {
-    const it = solve(s), R = {}, extra = {};
+    const it = solve(s), R = {}, extra = {}, bh = s._bh || BH0, gp = Math.round(bh * 0.18), y2 = T + bh + gp;
     let H = 0;
     if (s.mode === 'partwhole') {
       const ps = it.filter(x => x.k[0] === 'p'), kn = ps.filter(p => fin(len(p.v)) && len(p.v) > 0).map(p => len(p.v));
       const wv = len(it[0].v), fill = kn.length ? sum(kn) / kn.length : 1;
       const ws = W1.fitW(ps.map(p => fin(len(p.v)) && len(p.v) > 0 ? len(p.v) : fill), BW, 80);
-      R.w = [X, 24, BW, 92];
-      let x = X; ps.forEach((p, i) => { R[p.k] = [x, 132, ws[i], 92]; x += ws[i]; });
+      R.w = [X, T, BW, bh];
+      let x = X; ps.forEach((p, i) => { R[p.k] = [x, y2, ws[i], bh]; x += ws[i]; });
       extra.unitPx = fin(wv) && wv > 0 ? BW / wv : (kn.length ? BW / sum(ps.map((p, i) => ws[i] / BW * 1)) : 0);
       extra.scale = sum(ps.map(p => fin(len(p.v)) ? len(p.v) : 0)) || 1;
-      H = s.m.labels ? 280 : 244;
+      extra.ly = y2 + bh + 30; H = y2 + bh + (s.m.labels ? 58 : 4);
     } else if (s.mode === 'compare') {
       const bs = it.filter(x => x.k[0] === 'b'), L = bs.map(b => len(b.v)), known = L.filter(fin), mx = Math.max(1, ...known), AW = W - LW - 40;
-      bs.forEach((b, j) => { const l = fin(L[j]) && L[j] > 0 ? L[j] : mx * 0.6; R[b.k] = [LW, 24 + j * 122, Math.max(70, l / mx * AW), 84]; });
+      const st = bh + Math.round(bh * 0.28);
+      bs.forEach((b, j) => { const l = fin(L[j]) && L[j] > 0 ? L[j] : mx * 0.6; R[b.k] = [LW, T + j * st, Math.max(70, l / mx * AW), bh]; });
       extra.mx = mx; extra.AW = AW;
       const d = it.find(x => x.k === 'd');
       if (d && R.b0 && R.b1) {
         const a = R.b0, b = R.b1, short = a[2] < b[2] ? a : b, long = a[2] < b[2] ? b : a;
-        if (long[2] - short[2] > 4) R.d = [LW + short[2], short[1], long[2] - short[2], 84];
+        if (long[2] - short[2] > 4) R.d = [LW + short[2], short[1], long[2] - short[2], bh];
         extra.long = long;
       }
-      H = 24 + bs.length * 122;
+      H = T + bs.length * st - Math.round(bh * 0.28) + 4;
     } else {
       const g = it.find(x => x.k === 'g'), e = it.find(x => x.k === 'e');
       let n = Math.round(num(g.v)); if (!fin(n) || n < 1) n = 4; n = Math.min(n, 60);
-      R.t = [X, 24, BW, 92]; extra.n = n;
-      if (g.q && !(s.rev.g || s.all)) { R.e0 = [X, 132, BW / n, 92]; R.rest = [X + BW / n, 132, BW - BW / n, 92]; }
-      else for (let k = 0; k < n; k++) R['e' + k] = [X + k * BW / n, 132, BW / n, 92];
-      extra.e = e; H = 320;
+      R.t = [X, T, BW, bh]; extra.n = n;
+      if (g.q && !(s.rev.g || s.all || s.gsh)) { R.e0 = [X, y2, BW / n, bh]; R.rest = [X + BW / n, y2, BW - BW / n, bh]; }
+      else for (let k = 0; k < n; k++) R['e' + k] = [X + k * BW / n, y2, BW / n, bh];
+      extra.e = e; extra.by = y2 + bh + 12; H = extra.by + 88;
     }
     if (W1.unitWord(s.unit) && !it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v))) H += 40;
-    return { it, R, H: H + 10, extra };
+    return { it, R, H: H + 8, extra };
   }
 
   const def = {
-    key: 'barmodel', aliases: ['bar'], title: 'Bar model', icon: '▭', place: 'band', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barmodel',
+    key: 'barmodel', aliases: ['bar'], title: 'Bar model', icon: '▭', place: 'band', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barmodel', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg, ctx) {
       let c = Object.assign({}, cfg);
@@ -149,52 +151,109 @@
         s.mode === 'partwhole' ? { t: 'btn', k: 'addp', label: 'Add a part', ic: 'plus', opt: true, dis: s.m.parts.length >= 12, why: 'Up to 12 parts', run: () => { s.m.parts.push(1); const w = num(s.m.whole); if (!isQ(s.m.whole) && fin(w) && !solve(s).slice(1).some(y => y.q)) s.m.whole = w + 1; s.rev['p' + (s.m.parts.length - 1)] = true; } } : null,
       ];
     },
-    // Show steps: how each "?" is worked out from the others
+    // Show steps (Tim, 4 Dec): one part a step, lit, with its value and the running result; the last step is the answer
     steps(ctx) {
-      const s = ctx.s, it = solve(s), V = k => txt(s, (it.find(x => x.k === k) || {}).v), out = [];
-      it.filter(x => x.q).forEach(x => {
-        let say = '';
-        if (s.mode === 'partwhole') { const ps = it.slice(1); say = x.k === 'w' ? `${ps.map(p => txt(s, p.v)).join(' + ')} = ${V('w')}` : `${V('w')} − ${ps.filter(p => p.k !== x.k).map(p => txt(s, p.v)).join(' − ')} = ${txt(s, x.v)}`; }
-        else if (s.mode === 'compare') { const a = num(V('b0')), b = num(V('b1')); say = x.k === 'd' ? `${txt(s, Math.max(a, b))} − ${txt(s, Math.min(a, b))} = ${V('d')}` : `${x.label} = ${txt(s, x.v)}`; }
-        else say = x.k === 't' ? `${V('g')} × ${V('e')} = ${V('t')}` : x.k === 'e' ? `${V('t')} ÷ ${V('g')} = ${V('e')}` : `${V('t')} ÷ ${V('e')} = ${V('g')}`;
-        out.push({ say, run: S => { S.rev[x.k] = true; } });
-      });
+      const s = ctx.s, it = solve(s), I = k => it.find(x => x.k === k) || {}, T = v => txt(s, v), N = k => len(I(k).v), out = [];
+      const P = k => k === 'g' ? '[data-p="g"]' : `[data-p="${k}"] > rect`, rv = k => S => { S.rev[k] = true; }, all = S => { it.forEach(x => { S.rev[x.k] = true; }); };
+      // a run of parts, added one at a time (at most 8 steps: the later ones go together)
+      const adds = ps => {
+        let tot = 0; const per = Math.max(1, Math.ceil(ps.length / 8));
+        for (let i = 0; i < ps.length; i += per) {
+          const grp = ps.slice(i, i + per), add = sum(grp.map(p => N(p.k))), was = tot; tot += add;
+          const val = grp.length > 1 ? `${grp.length} parts: ${T(add)}` : (grp[0].label && !/^Part \d/.test(grp[0].label) ? `${grp[0].label}: ${T(add)}` : T(add));
+          out.push({ say: i === 0 ? `${val}.` : `${val}. ${T(was)} + ${T(add)} = ${T(tot)}.`, hi: grp.map(p => P(p.k)), run: S => grp.forEach(p => { S.rev[p.k] = true; }) });
+        }
+        return tot;
+      };
+      if (s.mode === 'partwhole') {
+        const ps = it.slice(1), w = it[0];
+        if (w.q) {
+          const tot = adds(ps);
+          out.push({ say: `The whole is ${T(tot)}.`, hi: P('w'), run: all });
+        } else {
+          out.push({ say: `The whole is ${T(w.v)}.`, hi: P('w'), run: rv('w') });
+          let left = N('w');
+          ps.filter(p => !p.q).forEach(p => { const was = left; left -= N(p.k); out.push({ say: `${T(p.v)}. ${T(was)} − ${T(p.v)} = ${T(left)} left.`, hi: P(p.k), run: rv(p.k) }); });
+          const qs = ps.filter(p => p.q);
+          out.push({ say: qs.length === 1 ? `The missing part is ${T(qs[0].v)}.` : `The missing parts are ${qs.map(p => T(p.v)).join(' and ')}.`, hi: qs.map(p => P(p.k)), run: all });
+        }
+      } else if (s.mode === 'compare') {
+        const bs = it.filter(x => x.k[0] === 'b'), d = I('d');
+        bs.filter(b => !b.q).forEach(b => out.push({ say: `${b.label}: ${T(b.v)}.`, hi: P(b.k), run: rv(b.k) }));
+        if (d.k && !d.q) out.push({ say: `The difference is ${T(d.v)}.`, hi: P('d'), run: rv('d') });
+        if (d.k && d.q && bs.length >= 2) { const a = N('b0'), b = N('b1'); out.push({ say: `${T(Math.max(a, b))} − ${T(Math.min(a, b))} = ${T(d.v)}. The difference is ${T(d.v)}.`, hi: P('d'), run: all }); }
+        else {
+          const qb = bs.filter(b => b.q);
+          qb.forEach((b, j) => {
+            const on = N(b.k === 'b0' ? 'b1' : 'b0'), dn = len(d.v);
+            const say = d.k && fin(on) && fin(dn) ? `${T(on)} ${b.k === 'b0' ? '+' : '−'} ${T(dn)} = ${T(b.v)}. ${b.label} is ${T(b.v)}.` : `${b.label} is ${T(b.v)}.`;
+            out.push({ say, hi: P(b.k), run: j === qb.length - 1 ? all : rv(b.k) });
+          });
+          if (!qb.length && !out.length) out.push({ say: 'The bars, all shown.', hi: bs.map(b => P(b.k)), run: all });
+        }
+      } else {
+        const t = I('t'), g = I('g'), e = I('e'), n = Math.round(num(g.v)), en = num(e.v), tn = num(t.v);
+        const unit = s.mode === 'share' ? 'share' : 'group', pl = k => k === 1 ? unit : unit + 's';
+        const boxes = () => { const per = Math.max(1, Math.ceil(n / 8)); const r = []; for (let i = 0; i < n; i += per) r.push([...Array(Math.min(per, n - i)).keys()].map(j => i + j)); return r; };
+        if (t.q) {
+          let tot = 0;
+          if (!e.q) out.push({ say: `${T(e.v)} in each ${unit}.`, hi: P('e0'), run: S => { S.rev.e = true; } });
+          if (fin(n) && n > 0 && n <= 60) boxes().forEach(grp => { const was = tot; tot += grp.length * en; out.push({ say: grp.length > 1 ? `${grp.length} more ${pl(2)}. ${T(was)} + ${T(grp.length * en)} = ${T(tot)}.` : grp[0] === 0 ? `${unit[0].toUpperCase() + unit.slice(1)} 1: ${T(en)}.` : `${unit[0].toUpperCase() + unit.slice(1)} ${grp[0] + 1}: ${T(was)} + ${T(en)} = ${T(tot)}.`, hi: grp.map(j => P('e' + j)), run: S => { S.rev.e = true; S.rev.g = true; } }); });
+          out.push({ say: `${T(g.v)} × ${T(e.v)} = ${T(t.v)}. The total is ${T(t.v)}.`, hi: P('t'), run: all });
+        } else if (e.q) {
+          out.push({ say: `${T(t.v)} in all.`, hi: P('t'), run: rv('t') });
+          out.push({ say: `${T(g.v)} ${pl(n)}.`, hi: P('g'), run: rv('g') });
+          out.push({ say: `${T(t.v)} ÷ ${T(g.v)} = ${T(e.v)}. ${T(e.v)} in each ${unit}.`, hi: '[data-p^="e"] > rect', run: all });
+        } else {
+          out.push({ say: `${T(t.v)} in all.`, hi: P('t'), run: rv('t') });
+          let tot = 0;
+          if (fin(n) && n > 0 && n <= 60 && fin(en)) boxes().forEach(grp => { const was = tot; tot += grp.length * en; out.push({ say: grp.length > 1 ? `${grp.length} more ${pl(2)} of ${T(en)}. ${T(was)} + ${T(grp.length * en)} = ${T(tot)}.` : grp[0] === 0 ? `${unit[0].toUpperCase() + unit.slice(1)} 1: ${T(en)}.` : `${unit[0].toUpperCase() + unit.slice(1)} ${grp[0] + 1}: ${T(was)} + ${T(en)} = ${T(tot)}.`, hi: grp.map(j => P('e' + j)), run: S => { S.rev.e = true; S.gsh = true; } }); });
+          out.push({ say: `${T(t.v)} ÷ ${T(e.v)} = ${T(g.v)}. ${T(g.v)} ${pl(n)}.`, hi: P('g'), run: all });
+        }
+      }
       return out;
     },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, values: solve(s).map(x => [x.k, x.v]), unit: s.unit, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       // text grows with A− / A+ (tz); the kit keeps the numbers readable (minFs: the bar numbers' own size)
-      const { s, v } = ctx, L = layout(s), sel = ctx.sel || {}, tz = ctx.z || 1;
+      const { s, v } = ctx, sel = ctx.sel || {}, tz = ctx.z || 1, rm = ctx.room();
+      // the bar height for the room's shape (the drawing's height is linear in it): taller bars in a taller room
+      const setBh = b => Object.defineProperty(s, '_bh', { value: b, writable: true, configurable: true, enumerable: false });
+      setBh(BH0); const h0 = layout(s).H; setBh(BH0 + 100); const h1 = layout(s).H;
+      const Ht = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
+      setBh(Ht && h1 > h0 ? clamp(Math.floor(BH0 + (Ht - h0) * 100 / (h1 - h0)), BH0, 260) : BH0);
+      const L = layout(s), bh = s._bh, kz = clamp(bh / BH0, 1, 1.9);
       let g = '', grips = '';
       const cell = (k, r, cls, val, showT) => {
         const hid = this.hidden(ctx, k), t = hid ? '?' : txt(s, val), c = s.col[k] || s.col[k.replace(/\d+$/, '') + '*'];
         return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
-          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz)), hid ? 'qtxt' : 'bm-lab')) + '</g>';
+          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz * kz)), hid ? 'qtxt' : 'bm-lab')) + '</g>';
       };
       const grip = (k, r) => `<rect class="bm-end" data-end="${k}" x="${r[0] + r[2] - 16}" y="${r[1] - 6}" width="32" height="${r[3] + 12}" rx="8"/><line class="bm-grip" x1="${r[0] + r[2] - 4}" x2="${r[0] + r[2] - 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/><line class="bm-grip" x1="${r[0] + r[2] + 4}" x2="${r[0] + r[2] + 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/>`;
       if (s.mode === 'partwhole') {
         g += cell('w', L.R.w, 'w', L.it[0].v);
         L.it.slice(1).forEach((p, i) => { g += cell(p.k, L.R[p.k], 'c' + (i % 4), p.v); });
         L.it.slice(1).forEach(p => { if (!p.q) grips += grip(p.k, L.R[p.k]); });
-        if (Array.isArray(s.m.labels)) L.it.slice(1).forEach((p, i) => { if (s.m.labels[i] != null) { const r = L.R[p.k]; g += W1.textSVG(r[0] + r[2] / 2, 250, String(s.m.labels[i]), W1.fitSize(s.m.labels[i], r[2], 30 * tz), 't-muted'); } });
+        if (Array.isArray(s.m.labels)) L.it.slice(1).forEach((p, i) => { if (s.m.labels[i] != null) { const r = L.R[p.k]; g += W1.textSVG(r[0] + r[2] / 2, L.extra.ly, String(s.m.labels[i]), W1.fitSize(s.m.labels[i], r[2], 30 * tz), 't-muted'); } });
       } else if (s.mode === 'compare') {
         const bs = L.it.filter(x => x.k[0] === 'b');
-        bs.forEach((b, j) => { const r = L.R[b.k]; g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
+        bs.forEach((b, j) => { const r = L.R[b.k]; g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz * kz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
         if (L.R.d) {
           const r = L.R.d, d = L.it.find(x => x.k === 'd'), hid = this.hidden(ctx, 'd'), t = hid ? '?' : txt(s, d.v), lg = L.extra.long;
           g += `<line class="bm-dash" x1="${lg[0] + lg[2]}" x2="${lg[0] + lg[2]}" y1="16" y2="${L.H - 12}"/>`;
-          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz : W1.fitSize(t, r[2], 34 * tz), hid ? 'qtxt' : 'atxt') + '</g>';
+          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : 'atxt') + '</g>';
         }
       } else {
         const t = L.it.find(x => x.k === 't'), gi = L.it.find(x => x.k === 'g'), e = L.it.find(x => x.k === 'e');
         g += cell('t', L.R.t, 'w', t.v);
         Object.keys(L.R).filter(k => /^e\d+$/.test(k)).forEach(k => { g += cell(k, L.R[k], 'c0', e.v, L.R[k][2] >= 30); });
-        if (L.R.rest) { const r = L.R.rest; g += `<g data-p="g"><rect class="bm-p q" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2, '. . .', 36, 'qtxt') + '</g>'; }
+        if (L.R.rest) { const r = L.R.rest; g += `<g data-p="g"><rect class="bm-p q" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2, '. . .', 36 * kz, 'qtxt') + '</g>'; }
         // the brace under the equal parts, and "n groups"
-        g += `<path class="bm-br" d="M${X} 236 v12 Q${X} 256 ${X + 10} 256 H${X + BW / 2 - 12} Q${X + BW / 2} 256 ${X + BW / 2} 268 Q${X + BW / 2} 256 ${X + BW / 2 + 12} 256 H${X + BW - 10} Q${X + BW} 256 ${X + BW} 248 v-12"/>`;
+        const by = L.extra.by, bq = by + 20, ty = by + 64;
+        g += `<path class="bm-br" d="M${X} ${by} v12 Q${X} ${bq} ${X + 10} ${bq} H${X + BW / 2 - 12} Q${X + BW / 2} ${bq} ${X + BW / 2} ${by + 32} Q${X + BW / 2} ${bq} ${X + BW / 2 + 12} ${bq} H${X + BW - 10} Q${X + BW} ${bq} ${X + BW} ${by + 12} v-12"/>`;
         const hid = this.hidden(ctx, 'g'), n = num(gi.v), wd = s.mode === 'share' ? (n === 1 ? 'share' : 'shares') : (n === 1 ? 'group' : 'groups');
-        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="278" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, 300, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, 300, txt(s, gi.v), 32 * tz, 'bm-lab')) +
-          `<text x="${W / 2 - 50 + 8 * (tz - 1)}" y="301" font-size="${30 * tz}" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
+        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="${ty - 22}" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, ty, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, ty, txt(s, gi.v), 32 * tz, 'bm-lab')) +
+          `<text x="${W / 2 - 50 + 8 * (tz - 1)}" y="${ty + 1}" font-size="${30 * tz}" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
       }
       g += grips;      // the resize handles on top (the compare gap starts where a bar ends)
       const uw = W1.unitWord(s.unit) && !L.it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v)) ? W1.unitWord(s.unit) : ''; if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="${30 * tz}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
